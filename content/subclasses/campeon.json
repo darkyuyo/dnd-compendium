@@ -1,0 +1,31 @@
+{
+  "id": "subclass-campeon",
+  "slug": "campeon",
+  "name": {
+    "es": "Campeón",
+    "en": "Champion"
+  },
+  "classSlug": "guerrero",
+  "className": {
+    "es": "Guerrero",
+    "en": "Fighter"
+  },
+  "description": {
+    "es": "Aspira a la excelencia física en combate. Un campeón se centra en desarrollar su destreza marcial en su incansable afán de victoria. Los campeones combinan un entrenamiento riguroso con un estado físico excelentepara asestar golpes devastadores, resistir ante el peligro y alcanzar la gloria. Ya sea en una competición atlética o en una sangrienta batalla, los campeones luchan porcoronarse como vencedores.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Atleta Sobresaliente",
+        "en": ""
+      },
+      "description": {
+        "es": "Gracias a tus capacidades atléticas, tienes ventaja en las tiradas de iniciativa y las pruebas de Fuerza (Atletismo). Además, justo después de causar un crítico, puedes moverte hasta la mitad de tu velocidad sin provocar ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

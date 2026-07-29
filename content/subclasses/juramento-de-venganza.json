@@ -1,0 +1,75 @@
+{
+  "id": "subclass-juramento-de-venganza",
+  "slug": "juramento-de-venganza",
+  "name": {
+    "es": "Juramento de Venganza",
+    "en": "Oath of Vengeance"
+  },
+  "classSlug": "paladin",
+  "className": {
+    "es": "Paladín",
+    "en": "Paladin"
+  },
+  "description": {
+    "es": "Castiga a los malhechores a toda costa. El juramento de venganza es el propósito solemne de castigar a quienes han cometido actos de gran maldad. Cuando las fuerzas del mal masacran a aldeanos indefensos, un tirano desafía la voluntad de los dioses, un gremio de ladrones se torna excesivamente violento o un dragón arrasa los campos de cultivo, surgen paladines que pronuncian el juramento de venganza, decididos a enderezar aquello que se ha torcido. Estos paladines comparten los siguientes principios: + No muestres piedad por los malvados. + Lucha contra la iniquidad y sus causas. + Ayuda alos perjudicados por las injusticias.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Juramento",
+        "en": ""
+      },
+      "description": {
+        "es": "DE VENGANZA La magia de tu juramento garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de paladín especificado en la tabla “Conjuros del juramento de venganza”, a partir de entonces siempre tendrás preparados los conjuros que se indican. SUBCLASE DEL JURAMENTO DE LOS ANTIGUOS CONJUROS DEL JURAMENTO DE VENGANZA Nivel de paladín Conjuros 3 Marca del cazador, perdición 5 Inmovilizar persona, paso brumoso ol Acelerar, protección contra energía 13 Destierro, puerta dimensional 17 Escudriñar, inmovilizar monstruo",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Voto de Enemistad",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando realizas la acción de atacar, puedes gastar uno de los usos de Canalizar divinidad para murmurar un voto de enemistad contra una criatura que puedas ver a 9 m o menos de ti. Tienes ventaja en las tiradas de ataque contra esa criatura durante 1 minuto o hasta que vuelvas a usar este rasgo. Silos puntos de golpe de la criatura se reducen a O antes de que termine el voto, podrás transferirlo a una criatura distinta a 9 m o menos de ti (no requiere acción).",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Vengador Implacable",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu concentración sobrenatural te permite impedir la retirada de un enemigo. Cuando aciertes un ataque de oportunidad contra una criatura, puedes reducir su velocidad a O hasta el final del turno actual. A continuación, puedes moverte hasta la mitad de tu velocidad como parte de la misma reacción. Este movimiento no provoca ataques de oportunidad.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Espíritu Vengativo",
+        "en": ""
+      },
+      "description": {
+        "es": "Inmediatamente después de que una criatura bajo los efectos de tu Voto de enemistad acierte o falle una tirada de ataque, podrás llevar a cabo una reacción para realizar un ataque cuerpo a cuerpo contra esa criatura si se encuentra dentro del alcance.",
+        "en": ""
+      }
+    },
+    {
+      "level": 20,
+      "name": {
+        "es": "Ángel Vengador",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción adicional, obtienes los beneficios presentados a continuación durante 10 minutos o hasta que les pongas fin (no requiere acción). Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo. También puedes restablecer su uso gastando un espacio de conjuro de nivel 5 (no requiere acción). Aura aterradora. Siempre que un enemigo comience su turno dentro de tu Aura de protección, esa criatura deberá superar una tirada de salvación de Sabiduría o tendrá el estado de asustada durante 1 minuto o hasta recibir daño. Las tiradas de ataque contra las criaturas asustadas tienen ventaja. Vuelo. Te crecen unas alas espectrales en la espalda, tienes una velocidad volando de 18 m y puedes levitar. SUBCLASE DEL JURAMENTO DE VENGANZA",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

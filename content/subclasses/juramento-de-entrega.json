@@ -1,0 +1,42 @@
+{
+  "id": "subclass-juramento-de-entrega",
+  "slug": "juramento-de-entrega",
+  "name": {
+    "es": "Juramento de Entrega",
+    "en": "Oath of Devotion"
+  },
+  "classSlug": "paladin",
+  "className": {
+    "es": "Paladín",
+    "en": "Paladin"
+  },
+  "description": {
+    "es": "Defiende los ideales de la justicia y el orden. El juramento de entrega vincula al paladín con los ideales de la justicia y el orden. Estos paladines encarnan el ideal del caballero de brillante armadura, se exigen a sí mismos los más altos estándares de conducta y algunos de ellos, para bien o para mal, esperan lo mismo del resto del mundo. Muchos de los que pronuncian este juramento veneran a dioses de la ley y la bondad, y emplean los mandamientos de estas deidades como vara de medir de su propia devoción. Otros conciben a los ángeles como el ideal al que aspirar eincorporan imágenes de alas angelicales en sus yelmos o blasones. Estos paladines comparten los siguientes principios: + Que tus palabras sean siempre promesas. + Protege a los débiles y nunca temas actuar. + Que tus actos honorables sirvan de ejemplo.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Arma Sagrada",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando realizas la acción de atacar, puedes gastar uno de los usos de Canalizar divinidad para imbuir de energía positiva un arma cuerpo a cuerpo que sostengas. Durante 10 minutos o hasta que vuelvas a usar este rasgo, sumas tu modificador por Carisma a las tiradas de ataque que hagas con esa arma (mínimo de +1), y cada vez que aciertes con ella, haces que inflija su tipo de daño normal o daño radiante. El arma también emite luz brillante en un radio de 6 m y luz tenue 6 m más allá. Puedes poner fin a este efecto antes (no requiere acción). El efecto también terminará si no llevas el arma contigo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del",
+        "en": ""
+      },
+      "description": {
+        "es": "JURAMENTO DE ENTREGA La magia de tujuramento garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de paladín especificado en la tabla “Conjuros del juramento de entrega”, a partir de entonces siempre tendrás preparados los conjuros que se indican. SUBCLASE DEL JURAMENTO DE ENTREGA SUBCLASE DEL",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

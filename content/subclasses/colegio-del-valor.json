@@ -1,0 +1,64 @@
+{
+  "id": "subclass-colegio-del-valor",
+  "slug": "colegio-del-valor",
+  "name": {
+    "es": "Colegio del Valor",
+    "en": "College of Valor"
+  },
+  "classSlug": "bardo",
+  "className": {
+    "es": "Bardo",
+    "en": "Bard"
+  },
+  "description": {
+    "es": "Canta las hazañas de los héroes de antaño. Los bardos del colegio del valor son narradores osados cuyos relatos conservan el recuerdo de los grandes héroes del pasado. Estos bardos cantan las hazañas de sus ídolos en salones abovedados o ante un público reunido en torno a refulgentes hogueras. Viajan para presenciar los grandes acontecimientos de primera mano y asegurarse de que su recuerdo no cae en el olvido. Con sus canciones, inspiran alas nuevas generaciones a lograr hitos similares a los de los héroes de antaño.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Entrenamiento Marcial",
+        "en": ""
+      },
+      "description": {
+        "es": "Ganas competencia con armas marciales y entrenamiento con armaduras medias y escudos. Además, puedes utilizar un arma sencilla o marcial como canalizador mágico para lanzar tus conjuros de bardo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Inspiración en Combate",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes emplear tu ingenio para cambiar las tornas de la batalla. Una criatura que tenga uno de tus dados de Inspiración bárdica podrá usarlo para lograr uno de los siguientes efectos. Defensa. Cuando una tirada de ataque acierte a la criatura, esta podrá usar su reacción para tirar el dado de Inspiración bárdica y sumar el resultado a su CA contra ese ataque, lo que podría hacer que falle. Ofensiva. Inmediatamente después de que la criatura acierte a un objetivo con una tirada de ataque, podrá tirar el dado de Inspiración bárdica y sumar el resultado al daño del ataque contra el objetivo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Ataque Adicional",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando lleves a cabo la acción de atacar en tu turno, podrás hacer dos ataques en lugar de uno. Además, podrás lanzar uno de tus trucos que tenga un tiempo de lanzamiento de una acción en vez de realizar uno de esos ataques.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Magia de Batalla",
+        "en": ""
+      },
+      "description": {
+        "es": "Tras lanzar un conjuro que tenga un tiempo de lanzamiento de una acción, podrás hacer un ataque con un arma como acción adicional. SUBCLASE DEL COLEGIO DEL VALOR",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

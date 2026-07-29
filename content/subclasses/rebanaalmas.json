@@ -1,0 +1,42 @@
+{
+  "id": "subclass-rebanaalmas",
+  "slug": "rebanaalmas",
+  "name": {
+    "es": "Rebanaalmas",
+    "en": "Soulknife"
+  },
+  "classSlug": "picaro",
+  "className": {
+    "es": "Pícaro",
+    "en": "Rogue"
+  },
+  "description": {
+    "es": "Golpea a tus enemigos con cuchillas psiónicas. Un rebanaalmas ataca empleando la mente, atravesando barreras tanto físicas como psíquicas. Estos pícaros descubren el poder psiónico de su interior y lo canalizan para llevar a cabo sus tareas. Como rebanaalmas, tus capacidades psiónicas podrían haber estado latentes desde la infancia, sin haber revelado todo su potencial hasta que experimentaste la tensión de la aventura. O puede que buscaras una orden de adeptos psíquicos y hayas pasado años aprendiendo a manifestar tu poder.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Cuchillas Psíquicas",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes hacer que tu poder se manifieste en forma de resplandecientes cuchillas de energía psíquica. Siempre que uses la acción de atacar o hagas un ataque de oportunidad, podrás hacer que aparezca una cuchilla psíquica en tu mano libre y realizar el ataque con esa arma. La cuchilla mágica tiene los siguientes atributos: Categoría de arma: cuerpo a cuerpo sencilla. Daño al acertar: 1d6 de daño psíquico más el modificador por característica usado para la tirada de ataque. Propiedades: arrojadiza (alcance 18/36 m), sutil. Maestría: molestar (puedes usar esta propiedad y no contará para el total de propiedades que puedes usar con Maestría con armas). La cuchilla se desvanecerá inmediatamente después de acertar o fallar contra su objetivo y no dejará ninguna marca aunque le inflija daño. Tras atacar con la cuchilla en tu turno, puedes realizar un ataque cuerpo a cuerpo o a distancia con una segunda cuchilla psíquica como acción adicional en el mismo turno si tu otra mano está libre para crearla. El dado de daño de este ataque extra es 1d4, en vez de 1d6.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Poder Psiónico",
+        "en": ""
+      },
+      "description": {
+        "es": "Albergas una fuente de energía psiónica en tu interior. Esta se representa mediante dados de energía psiónica, que alimentan ciertos poderes que tienes por esta subclase. La tabla “Dados de energía del rebanaalmas” muestra la cantidad de dados que tienes cuando alcanzas ciertos niveles de pícaro y el tamaño del dado. DADOS DE ENERGÍA DEL REBANAALMAS Nivel de pícaro Tamaño del dado Cantidad 3 d6 4 5 d8 6 9 de 8 1 d10 3 1 di0 10 17 d12 12",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

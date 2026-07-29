@@ -1,0 +1,108 @@
+{
+  "id": "subclass-juramento-de-gloria",
+  "slug": "juramento-de-gloria",
+  "name": {
+    "es": "Juramento de Gloria",
+    "en": "Oath of Glory"
+  },
+  "classSlug": "paladin",
+  "className": {
+    "es": "Paladín",
+    "en": "Paladin"
+  },
+  "description": {
+    "es": "CONJUROS DEL JURAMENTO DE ENTREGA Nivel de paladín Conjuros 3 Escudo de fe, protección contra el bien y el mal 5 Auxilio, zona de la verdad 9 Disipar magia, señal de esperanza 13 Guardián de la fe, libertad de movimiento 17 Comunión, golpe flamígero",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 7,
+      "name": {
+        "es": "Aura de Entrega",
+        "en": ""
+      },
+      "description": {
+        "es": "Tus aliados y tú tenéis inmunidad al estado de hechizados mientras estéis dentro de tu Aura de protección. Si un aliado hechizado entra en el aura, ese estado no tendrá efecto en él mientras esté dentro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Castigo Protector",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu castigo mágico ahora irradia energía protectora. Siempre que lances castigo divino, tus aliados y tú tenéis cobertura media mientras estéis dentro de tu Aura de protección. El aura tiene este beneficio hasta el principio de tu siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 20,
+      "name": {
+        "es": "Halo Sagrado",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción adicional, puedes imbuir de poder divino tu Aura de protección, lo que otorga los beneficios indicados a continuación durante 10 minutos o hasta que les pongas fin (no requiere acción). Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo. También puedes restablecer su uso gastando un espacio de conjuro de nivel 5 (no requiere acción). Daño radiante. Siempre que un enemigo comience su turno dentro del aura, esa criatura recibirá una cantidad de daño radiante igual a tu modificador por Carisma más tu bonificador por competencia. Luz solar. El aura está llena de luz brillante del sol. Protección sagrada. Tienes ventaja en las tiradas de salvación que te obliguen a hacer infernales o muertos vivientes. JURAMENTO DE GLORIA Esfuérzate por alcanzar la cima del heroísmo. Los paladines que pronuncian el juramento de gloria creen que ellos y sus compañeros están destinados a alcanzar la gloria mediante actos de heroísmo. Entrenan con diligencia y levantan los ánimos de sus compañeros para que estén preparados cuando toque responder a la llamada del destino. Estos paladines comparten los siguientes principios: + Esfuérzate para que te conozcan por tus gestas. + Afronta las dificultades con valentía. + Inspira a los demás para que busquen la gloria.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Atleta Sin Parangón",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción adicional, puedes gastar uno de los usos de Canalizar divinidad para potenciar tus capacidades atléticas. Durante 1 hora, tendrás ventaja en las pruebas de Fuerza (Atletismo) y Destreza (Acrobacias) y la distancia de tus saltos de longitud y de altura aumentará en 3 m (para esta distancia adicional, tendrás que gastar movimiento del modo habitual).",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Castigo Inspirador",
+        "en": ""
+      },
+      "description": {
+        "es": "Inmediatamente después de que lances castigo divino, puedes gastar uno de los usos de Canalizar divinidad y distribuir puntos de golpe temporales entre criaturas de tu elección (que puede incluirte a ti) que estén a 9 m o menos de ti. La cantidad total de puntos de golpe temporales es igual a 2d8 más tu nivel de paladín, repartidos como tú quieras entre las criaturas elegidas.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Juramento",
+        "en": ""
+      },
+      "description": {
+        "es": "DE GLORIA La magia de tu juramento garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de paladín especificado en la tabla “Conjuros del juramento de gloria”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL JURAMENTO DE GLORIA Nivel de paladín Conjuros 3 Heroísmo, saeta guía 5 Arma mágica, potenciar característica 9 Acelerar, protección contra energía 13 Compulsión, libertad de movimiento 17 Conocer las leyendas, presencia regia de Yolande",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Aura de Celeridad",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu velocidad aumenta en 3 m. Además, siempre que un aliado entre en tu Aura de protección por primera vez en un turno o comience su turno dentro de ella, la velocidad de ese aliado aumentará en 3 m hasta el final de su próximo turno. NiveEL 15: DEFENSA GLORIOSA Puedes convertir la defensa en un ataque súbito. Si una tirada de ataque os acierta a tio a otra criatura que puedas ver a 3 m o menos de ti, puedes llevar a cabo una reacción para sumar un bonificador a la CA del objetivo contra ese ataque, lo que podría hacer que falle. El bonificador es igual a tu modificador por Carisma (mínimo de +1). Si el ataque falla, como parte de esta reacción podrás hacer un ataque con un arma contra el atacante si está en el alcance de tu arma. Puedes usar este rasgo una cantidad de veces igual a tu modificador por Carisma (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 20,
+      "name": {
+        "es": "Leyenda Viviente",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes fortalecerte con las leyendas (ya sean veraces o exageradas) de tus grandes hazañas. Como acción adicional, obtienes los beneficios presentados a continuación durante 10 minutos. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo. También puedes restablecer su uso gastando un espacio de conjuro de nivel 5 (no requiere acción). Carismático. Estás bendecido por una presencia sobrenatural y tienes ventaja en todas las pruebas de Carisma. Golpe certero. Una vez en cada uno de tus turnos, si fallas una tirada de ataque con un arma, puedes hacer que el ataque acierte. Repetir tiradas de salvación. Si fallas una tirada de salvación, puedes llevar a cabo una reacción para repetirla. Deberás usar el resultado de la nueva tirada.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

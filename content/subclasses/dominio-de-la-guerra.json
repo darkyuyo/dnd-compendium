@@ -1,0 +1,53 @@
+{
+  "id": "subclass-dominio-de-la-guerra",
+  "slug": "dominio-de-la-guerra",
+  "name": {
+    "es": "Dominio de la Guerra",
+    "en": "War Domain"
+  },
+  "classSlug": "clerigo",
+  "className": {
+    "es": "Clérigo",
+    "en": "Cleric"
+  },
+  "description": {
+    "es": "Inspira valory castiga a los enemigos. La guerra se manifiesta de muchas formas. Puede convertir alas personas corrientes en héroes o puede ser desesperada y terrorífica, con actos de crueldad y cobardía capaces de eclipsar los ejemplos de excelencia y coraje. Los clérigos que utilizan la magia del dominio de la guerra destacan en el combate e inspiran a los demás a pelear en buena lid o brindar actos de violencia como si fueran oraciones. Los dioses del dominio de la guerra observan a los combatientes y los recompensan por sus hazañas. Entre ellos se incluyen los defensores del honor y la caballerosidad, así como los dioses de la destrucción y el saqueo. Otros dioses de la guerra adoptan una postura más neutral, por lo que promueven la guerra en todas sus manifestaciones y apoyan a los combatientes en cualquier circunstancia.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Dominio",
+        "en": ""
+      },
+      "description": {
+        "es": "DE LA GUERRA Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio de la guerra”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL DOMINIO DE LA GUERRA Nivel de clérigo Conjuros preparados 3 Arma espiritual, arma mágica, escudo de fe, saeta guía 5 Espíritus guardianes, manto del cruzado 7 Escudo de fuego, libertad del movimiento 9 Golpe de viento acerado, inmovilizar monstruo",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Golpe Guiado",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando tú o una criatura a 9 m o menos de ti falléis una tirada de ataque, podrás gastar un uso de Canalizar divinidad y conceder un bonificador de +10 a la tirada, lo que podría hacer que acierte. Cuando utilices este rasgo para mejorar la tirada de ataque de otra criatura, deberás llevar a cabo una reacción para ello.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Sacerdote Guerrero",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción adicional, puedes realizar un ataque con un arma o un ataque sin armas. Puedes utilizar esta acción adicional una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez). Recuperas todos los usos tras finalizar un descanso corto o largo.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

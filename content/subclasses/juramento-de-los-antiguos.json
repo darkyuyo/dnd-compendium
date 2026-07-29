@@ -1,0 +1,42 @@
+{
+  "id": "subclass-juramento-de-los-antiguos",
+  "slug": "juramento-de-los-antiguos",
+  "name": {
+    "es": "Juramento de los Antiguos",
+    "en": "Oath of the Ancients"
+  },
+  "classSlug": "paladin",
+  "className": {
+    "es": "Paladín",
+    "en": "Paladin"
+  },
+  "description": {
+    "es": "Preserva la vida y la luz en el mundo. El juramento de los antiguos es tan arcaico como los primeros elfos. Los paladines que pronuncian este juramento valoran la luz y aman las cosas bellas y revitalizantes del mundo más que cualquier principio de honor, valentía y justicia. A menudo adornan su armadura y sus prendas con imágenes que representan seres capaces de crecer, como hojas, astas o flores, para así reflejar su compromiso con el cuidado de la vida y la luz. Estos paladines comparten los siguientes principios: + Prende la luz de la esperanza. + Cobija la vida. + Deléitate con el arte y la risa.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Juramento",
+        "en": ""
+      },
+      "description": {
+        "es": "DE LOS ANTIGUOS La magia de tu juramento garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de paladín especificado en la tabla “Conjuros del juramento de los antiguos”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL JURAMENTO DE LOS ANTIGUOS Nivel de paladín Conjuros 3 Golpe apresador, hablar con los animales 5 Paso brumoso, rayo de luna 9 Crecimiento vegetal, protección contra energía 13 Piel pétrea, tormenta de hielo 17 Comunión con la naturaleza, paso arbóreo",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Ira de la Naturaleza",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción de magia, puedes gastar uno de los usos de Canalizar divinidad para invocar enredaderas espectrales alrededor de las criaturas cercanas. Todas las criaturas de tu elección que puedas ver a 4,5 m o menos de ti deberán superar una tirada de salvación de Fuerza o tendrán el estado de apresadas durante 1 minuto. Una criatura apresada repetirá la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

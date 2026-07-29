@@ -1,0 +1,31 @@
+{
+  "id": "subclass-patron-primigenio",
+  "slug": "patron-primigenio",
+  "name": {
+    "es": "Patrón Primigenio",
+    "en": "Great Old One Patron"
+  },
+  "classSlug": "brujo",
+  "className": {
+    "es": "Brujo",
+    "en": "Warlock"
+  },
+  "description": {
+    "es": "Desentierra saberes ocultos de seres inenarrables. Cuando eliges esta subclase, quizá te ates a un ser indescriptible del Reino Lejano o a un dios antiguo: entidades como Tharizdun, el Dios Encadenado; Zargon, el Ente que Regresa; Hadar, el Hambre Tenebrosa o el Gran Cthulhu, o quizá invoques a varias entidades sin subyugarte a una sola. Sus motivos son incomprensibles y seguramente el Primigenio no sea siquiera consciente de tu existencia, pero los secretos que has descubierto te permiten extraer poder mágico de él.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Primigenio",
+        "en": ""
+      },
+      "description": {
+        "es": "La magia de tu patrón garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de brujo especificado en la tabla “Conjuros del primigenio”, a partir de entonces siempre tendrás preparados los conjuros que se indican. SUBCLASE DEL",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

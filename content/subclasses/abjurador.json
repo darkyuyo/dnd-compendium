@@ -1,0 +1,75 @@
+{
+  "id": "subclass-abjurador",
+  "slug": "abjurador",
+  "name": {
+    "es": "Abjurador",
+    "en": "Abjurer"
+  },
+  "classSlug": "mago",
+  "className": {
+    "es": "Mago",
+    "en": "Wizard"
+  },
+  "description": {
+    "es": "Protege a tus compañeros y destierra a tus enemigos. Tu estudio de la magia se centra en conjuros de detención, destierro o protección que acaban con efectos dañinos, expulsan las influencias malignas y defienden a los débiles. Los abjuradores entran en acción cuando aparecen espíritus siniestros a los que exorcizar, cuando es necesario defender lugares importantes contra el espionaje mágico o cuando se deben cerrar portales a otros planos. Los grupos de aventureros valoran a los abjuradores por la protección que ofrecen frente a magias hostiles y amenazas diversas.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Experto en Abjuración",
+        "en": ""
+      },
+      "description": {
+        "es": "Elige dos conjuros de mago de la escuela de abjuración de",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Salvaguarda Arcana",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes tejer una protección mágica a tu alrededor. Cuando lances un conjuro de abjuración con un espacio de conjuro, puedes usar simultáneamente una hebra mágica del conjuro para crear sobre ti una salvaguarda que durará hasta que finalices un descanso largo. Esta salvaguarda tiene una cantidad de puntos de golpe máximos igual al doble de tu nivel de mago más tu modificador por Inteligencia. Cada vez que fueras a recibir daño, la salvaguarda lo hará en tu lugar. Si tienes alguna resistencia o vulnerabilidad, aplícalas antes de reducir los puntos de golpe de la salvaguarda. Si el daño reduce a O los puntos de golpe de la salvaguarda, recibirás el daño restante. La salvaguarda no podrá absorber daño mientras tenga O puntos de golpe, pero su magia permanecerá. Siempre que lances un conjuro de abjuración con un espacio de conjuro, la salvaguarda recuperará una cantidad de puntos de golpe igual al doble del nivel del espacio de conjuro. Como alternativa, puedes gastar un espacio de conjuro como acción adicional para que la salvaguarda recupere una cantidad de puntos de golpe igual al doble del nivel del espacio de conjuro gastado. Una vez creada la salvaguarda, deberás finalizar un descanso largo para poder formarla de nuevo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Salvaguarda Proyectada",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando una criatura que puedas ver a 9 m o menos de ti reciba daño, puedes utilizar una reacción para hacer que tu salvaguarda arcana absorba dicho daño. Si ese daño reduce a O los puntos de golpe de la salvaguarda, la criatura protegida recibirá el daño restante. Si esa criatura tiene alguna resistencia o vulnerabilidad, aplícalas antes de reducir los puntos de golpe de la salvaguarda.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Rompeconjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Siempre tienes los conjuros contrahechizo y disipar magia preparados. Además, puedes lanzar disipar magia como acción adicional y sumar tu bonificador por competencia a su prueba de característica. Cuando lanzas cualquiera de esos conjuros con un espacio de conjuro, el espacio no se gasta si el conjuro no consigue neutralizar otro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Resistenciaa Conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Tienes ventaja en las tiradas de salvación contra conjuros y posees resistencia contra el daño de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

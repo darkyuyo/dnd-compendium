@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { getClassBySlug } from "@/lib/content";
+import { getClassBySlug, getSubclassesByClassSlug } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
 
@@ -13,6 +13,7 @@ export default async function ClassDetailPage({ params }: Props) {
   setRequestLocale(locale);
   const charClass = await getClassBySlug(slug);
   if (!charClass) notFound();
+  const subclasses = await getSubclassesByClassSlug(slug);
   const messages = await getTranslations();
 
   return (
@@ -45,18 +46,44 @@ export default async function ClassDetailPage({ params }: Props) {
             <dd>{t(charClass.savingThrows, locale)}</dd>
           </div>
           <div>
-            <dt className="font-semibold text-[var(--accent)]">Armor</dt>
+            <dt className="font-semibold text-[var(--accent)]">
+              {messages("classes.armor")}
+            </dt>
             <dd>{t(charClass.armor, locale)}</dd>
           </div>
           <div className="sm:col-span-2">
-            <dt className="font-semibold text-[var(--accent)]">Weapons</dt>
+            <dt className="font-semibold text-[var(--accent)]">
+              {messages("classes.weapons")}
+            </dt>
             <dd>{t(charClass.weapons, locale)}</dd>
           </div>
           <div className="sm:col-span-2">
-            <dt className="font-semibold text-[var(--accent)]">Skills</dt>
+            <dt className="font-semibold text-[var(--accent)]">
+              {messages("classes.skills")}
+            </dt>
             <dd>{t(charClass.skills, locale)}</dd>
           </div>
         </dl>
+
+        {subclasses.length > 0 ? (
+          <div className="mt-6">
+            <h2 className="font-display text-xl font-bold text-[var(--accent)]">
+              {messages("subclasses.title")}
+            </h2>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {subclasses.map((sc) => (
+                <li key={sc.slug}>
+                  <Link
+                    href={`/subclasses/${sc.slug}`}
+                    className="rounded-md border border-[var(--border)] px-3 py-1.5 text-sm hover:bg-[var(--surface-2)]"
+                  >
+                    {t(sc.name, locale)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
 
         <h2 className="mt-8 font-display text-xl font-bold text-[var(--accent)]">
           {messages("classes.features")}

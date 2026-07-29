@@ -1,0 +1,64 @@
+{
+  "id": "subclass-adivino",
+  "slug": "adivino",
+  "name": {
+    "es": "Adivino",
+    "en": "Diviner"
+  },
+  "classSlug": "mago",
+  "className": {
+    "es": "Mago",
+    "en": "Wizard"
+  },
+  "description": {
+    "es": "ÁDIVINO Descifra los secretos del multiverso. Quienes buscan una comprensión más clara de su pasado, presente y futuro acuden al consejo de los adivinos. Como tal, te esfuerzas por retirar los velos del espacio, el tiempo y la consciencia y trabajas para dominar los conjuros del discernimiento, la visión remota, el conocimiento sobrenatural y los presagios del futuro.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Experto en Adivinación",
+        "en": ""
+      },
+      "description": {
+        "es": "Elige dos conjuros de mago de la escuela de adivinación de nivel 2 o inferior y añádelos a tu libro de conjuros sin coste. Además, siempre que consigas un nuevo nivel de espacios de conjuro de esta clase, puedes añadir un conjuro de mago de la escuela de adivinación a tu libro de conjuros sin coste. El conjuro elegido debe ser de un nivel para el que tengas espacios de conjuro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Presagio",
+        "en": ""
+      },
+      "description": {
+        "es": "Empiezas a vislumbrar retazos del futuro. Tras finalizar un descanso largo, tira 2420 y anota los resultados. Puedes sustituir cualquier prueba con d20 que hagáis tú o una criatura que puedas ver por uno de los resultados presagiados. Debes indicar que haces esto antes de llevar a cabo la tirada y solo puedes sustituir una tirada de esta forma una vez por turno. Cada resultado presagiado solo puede usarse una vez. Tras finalizar un descanso largo, pierdes todos los resultados presagiados que no hayas utilizado.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Adivino Avezado",
+        "en": ""
+      },
+      "description": {
+        "es": "Lanzar conjuros de adivinación te resulta tan fácil que solo requiere una pequeña parte de tus esfuerzos. Cuando lances un conjuro de adivinación usando un espacio de",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Presagio Mayor",
+        "en": ""
+      },
+      "description": {
+        "es": "Las visiones de tus sueños se intensifican y dibujan en tu mente una imagen más clara de lo que está por acontecer. Tira 3d20 cuando uses el rasgo Presagio en vez de dos.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

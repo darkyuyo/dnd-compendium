@@ -1,0 +1,64 @@
+{
+  "id": "subclass-señor-de-las-bestias",
+  "slug": "señor-de-las-bestias",
+  "name": {
+    "es": "Señor de las Bestias",
+    "en": "Beast Master"
+  },
+  "classSlug": "explorador",
+  "className": {
+    "es": "Explorador",
+    "en": "Ranger"
+  },
+  "description": {
+    "es": "Estrecha lazos con una bestia primigenia. Un señor de las bestias forma un vínculo místico con un animal especial y recurre a la magia primigenia y a una profunda conexión con el mundo natural.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Compañero Primigenio",
+        "en": ""
+      },
+      "description": {
+        "es": "Invocas mágicamente a una bestia primigenia que extrae fuerza de tu vínculo con la naturaleza. Elige un perfil para ella: bestia de los mares, bestia de tierra firme o bestia del cielo. También eliges el tipo de animal que es, siempre y cuando sea coherente con su perfil. Sea cual sea el tipo que elijas, la bestia tiene marcas primigenias que indican su origen místico. La bestia es amistosa contigo y tus aliados, obedece tus órdenes y desaparecerá si mueres. La bestia en combate. En combate, la bestia actúa durante tu turno. Se puede mover y usar su reacción por cuenta propia, pero la única acción que hace es la de esquivar, a menos que utilices una acción adicional para ordenarle que realice una acción que aparezca en su perfil u otra distinta. También puedes sacrificar uno de tus ataques cuando realices la acción de atacar para ordenar a la bestia que use la acción de golpe de bestia. Si tienes el estado de incapacitado, la bestia actúa por su cuenta y no está limitada a hacer la acción de esquivar. Devolver la bestia a la vida o sustituirla. Si la bestia ha muerto en la última hora, puedes usar una acción de magia para tocarla y gastar un espacio de conjuro. La bestia volverá a la vida después de 1 minuto con todos sus puntos de golpe recuperados. Tras finalizar un descanso largo, puedes invocar a una bestia primigenia diferente, que aparece en un espacio sin ocupar a 1,5 m de ti y eliges su perfil y aspecto. Si ya tienes una bestia por este rasgo, se desvanecerá cuando aparezca la nueva.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Entrenamiento Excepcional",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando utilices una acción adicional para ordenarle a la bestia primigenia que lleve acabo una acción, también puedes decirle que realice las acciones de ayudar, correr, destrabarse o esquivar empleando su acción adicional. Además, siempre que acierte con una tirada de ataque y cause daño, eliges si hace daño de fuerza o su tipo de daño normal.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Furia Bestial",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando le ordenas a la bestia primigenia que realice la acción de golpe de bestia, podrá usarla dos veces. Además, la primera vez cada turno que acierte a una criatura bajo el efecto de tu conjuro marca del cazador, la bestia inflige un daño de fuerza adicional igual al daño adicional de ese conjuro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Compartir Conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando lances un conjuro que te haga objetivo, puedes hacer que también afecte a tu bestia primigenia si se encuentra a 9 m o menos de ti. Y",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

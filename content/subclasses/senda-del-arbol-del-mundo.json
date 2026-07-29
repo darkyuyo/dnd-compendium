@@ -1,0 +1,53 @@
+{
+  "id": "subclass-senda-del-arbol-del-mundo",
+  "slug": "senda-del-arbol-del-mundo",
+  "name": {
+    "es": "Senda del Árbol del Mundo",
+    "en": "Path of the World Tree"
+  },
+  "classSlug": "barbaro",
+  "className": {
+    "es": "Bárbaro",
+    "en": "Barbarian"
+  },
+  "description": {
+    "es": "Localiza las raíces y las ramas del multiverso. Los bárbaros que siguen la senda del Árbol del Mundo conectan con el árbol cósmico Yggdrasil a través de su furia. Este árbol crece entre los Planos Exteriores, a los que vincula entre sí además de con el Plano Material. Estos bárbaros recurren a la magia del árbol para obtener vitalidad y como medio de transporte dimensional.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Vitalidad del Árbol",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu furia se nutre de la fuerza vital del Árbol del Mundo. Obtienes los siguientes beneficios: Oleada de vitalidad. Cuando te enfurezcas, obtendrás una cantidad de puntos de golpe temporales igual a tu nivel de bárbaro. Fuerza revitalizante. Al principio de cada uno de tus turnos mientras estés enfurecido, puedes elegir a otra criatura a 3 m 0 menos de ti para que obtenga puntos de golpe temporales. Para determinarlos, tira una cantidad de d6 igual a tu bonificación de daño por furia y suma los resultados. Si algunos de estos puntos de golpe temporales permanecen cuando dejes de estar enfurecido, se desvanecerán.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Ramas del Árbol",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando una criatura que puedas ver comience su turno a 9 mo menos de ti mientras estás enfurecido, podrás llevar a cabo una reacción para invocar unas ramas espectrales del Árbol del Mundo a su alrededor. El objetivo deberá superar una tirada de salvación de Fuerza (CD 8 más tu modificador por Fuerza y tu bonificador por competencia) o se teletransportará a un espacio sin ocupar que puedas ver a 1,5 m de ti o al espacio sin ocupar más cercano que puedas ver. Después de que el objetivo se teletransporte, puedes reducir su velocidad a O hasta el final del turno actual. NiveEL 10: RAÍCES APALEADORAS Durante tu turno, tu alcance es 3 m superior con cualquier arma cuerpo a cuerpo que tenga la propiedad de pesada o versátil, ya que los zarcillos del Árbol del Mundo se prolongan desde tu cuerpo. Cuando aciertes con un arma así en tu turno, podrás activar la propiedad de maestría de derribar o empujar, además de otra propiedad de maestría diferente que utilices con ese arma.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Viajar Por el Árbol",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando te enfureces y como acción adicional mientras estés enfurecido, puedes teletransportarte hasta 18 m a un espacio sin ocupar que puedas ver. Asimismo, una vez por furia, puedes aumentar el alcance del teletransporte a 45 m. Si lo haces, también puedes transportar hasta seis criaturas voluntarias que estén a 3 mo menos de ti. Cada criatura se teletransportará a un espacio sin ocupar de tu elección a 3 m o menos de tu espacio de destino.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

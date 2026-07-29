@@ -1,0 +1,42 @@
+{
+  "id": "subclass-circulo-de-las-estrellas",
+  "slug": "circulo-de-las-estrellas",
+  "name": {
+    "es": "Círculo de las Estrellas",
+    "en": "Circle of Stars"
+  },
+  "classSlug": "druida",
+  "className": {
+    "es": "Druida",
+    "en": "Druid"
+  },
+  "description": {
+    "es": "Utiliza los secretos que se ocultan en las constelaciones. El círculo de las estrellas lleva estudiando los patrones celestes desde tiempos inmemoriales para descubrir los secretos ocultos entre las constelaciones. Mediante la comprensión de dichos secretos, los druidas de este círculo aspiran a acceder a los poderes del cosmos.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Forma Estelar",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción adicional, puedes gastar un uso de tu rasgo Forma salvaje para adoptar una forma estelar en lugar de transformarte en una bestia. Mientras estés en tu forma estelar, sigues teniendo el mismo perfil, pero tu cuerpo se vuelve luminoso: tus articulaciones resplandecen como estrellas y están conectadas por líneas brillantes, como en un mapa estelar. Esta forma emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. La forma dura 10 minutos y termina antes de tiempo si la cancelas (no requiere acción), si tienes el estado de incapacitado, si mueres o si vuelves a usar este rasgo. Siempre que adoptes tu forma estelar, elige cuál de las siguientes constelaciones brillará en tu cuerpo; en función de tu elección, gozarás de ciertos beneficios mientras dure la forma: Arquero. En tu cuerpo aparece una constelación con forma de arquero. Cuando activas esta forma y como acción adicional en tus turnos siguientes mientras dure, puedes realizar un ataque de conjuro a distancia con el que lanzas una flecha luminosa a una criatura a 18 m o menos de ti. Si acierta, el ataque causará una cantidad de daño radiante igual a 148 más tu modificador por Sabiduría. Cáliz. En tu cuerpo aparece una constelación con forma de cáliz de vida. Siempre que gastes un espacio de conjuro para lanzar un conjuro que haga recuperar puntos de golpe a una criatura, tú u otra criatura a 9 m o menos de ti podréis recuperar una cantidad de puntos de golpe igual a 148 más tu modificador por Sabiduría. Dragón. En tu cuerpo aparece una constelación con forma de un sabio dragón. Cuando hagas una prueba de Inteligencia o Sabiduría o una tirada de salvación de Constitución para mantener la concentración, podrás sustituir un resultado de 9 o menos en el d20 por un 10.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Mapa Estelar",
+        "en": ""
+      },
+      "description": {
+        "es": "Has creado un mapa estelar como parte de tus estudios del firmamento. Es un objeto Diminuto y puedes utilizarlo como canalizador mágico para tus conjuros de druida. Escoge su forma de entre las opciones de la tabla “Mapa estelar” o tira un dado para decidirlo. Mientras sostienes el mapa, tienes los conjuros guía y saeta guía preparados, y puedes lanzar saeta guía sin gastar un espacio de conjuro. Puedes lanzarlo de esa forma una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo. Si pierdes el mapa, puedes realizar una ceremonia de 1 hora para crear un sustituto mágicamente. Esta ceremonia se puede llevar a cabo durante un descanso corto o largo y destruye el mapa anterior.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

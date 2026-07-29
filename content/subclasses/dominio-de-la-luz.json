@@ -1,0 +1,75 @@
+{
+  "id": "subclass-dominio-de-la-luz",
+  "slug": "dominio-de-la-luz",
+  "name": {
+    "es": "Dominio de la Luz",
+    "en": "Light Domain"
+  },
+  "classSlug": "clerigo",
+  "className": {
+    "es": "Clérigo",
+    "en": "Cleric"
+  },
+  "description": {
+    "es": "Trae la luz para repeler la oscuridad. El dominio de la luz se sirve del poder divino para producir fuegos abrasadores y revelaciones. Los clérigos que emplean este poder son almas iluminadas e imbuidas del brillo y el poder de la visión perceptiva de sus deidades, y asumen la misión de ahuyentar la mentira y traer la luz ala oscuridad.” El dominio de la luz se asocia con los dioses de la verdad, la vigilancia, la belleza, la perspicacia y la renovación. A algunos de estos dioses se les representa como el propio sol o como aurigas que guían al sol a través del cielo. Otros son centinelas que deshacen los engaños, mientras que algunos son deidades de la belleza y la creatividad que enseñan que el arte es un medio para perfeccionar el alma.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Dominio de la Luz",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio de la luz”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL DOMINIO DE LA LUZ Nivel de clérigo Conjuros preparados 3 Fuego feérico, manos ardientes, rayo abrasador, ver invisibilidad 5 Bola de fuego, luz del día 7 Muro defuego, ojo arcano 9 Escudriñar, golpe flamígero",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Fulgor Protector",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando una criatura que puedas ver a 9 m o menos de ti haga una tirada de ataque, puedes llevar a cabo una reacción para imponer desventaja a su tirada de ataque haciendo que una luz resplandezca ante ella antes de que acierte o falle. Puedes utilizar este rasgo una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez). Recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Resplandor del Amanecer",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción de magia, muestras tu símbolo sagrado y gastas un uso de Canalizar divinidad para emitir un destello luminoso en una emanación de 9 m originada en ti. Cualquier oscuridad mágica, como la que crea el conjuro oscuridad, se disipa en esa zona. Asimismo, todas las criaturas de tu elección situadas en esa zona deberán hacer una tirada de salvación de Constitución; sufrirán una cantidad de daño radiante igual a 2d10 más tu nivel de clérigo si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Fulgor Protector Mejorado",
+        "en": ""
+      },
+      "description": {
+        "es": "Recuperas todos los usos de tu Fulgor protector tras finalizar un descanso corto o largo. Además, cuando uses tu Fulgor protector, puedes conceder al objetivo del ataque al que reaccionas una cantidad de puntos de golpe temporales igual a 246 más tu modificador por Sabiduría.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Halo de Luz",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción de magia, puedes emitir un aura de luz solar que dura 1 minuto o hasta que la disipes (no requiere acción). Emitirás luz brillante en un radio de 18 m y luz tenue 9 m más allá. Los enemigos situados en la zona de luz brillante tendrán desventaja en las tiradas de salvación contra tu rasgo Resplandor del amanecer o contra cualquier conjuro que cause daño de fuego o radiante. Puedes usar este rasgo una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

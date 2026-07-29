@@ -20,6 +20,7 @@ import {
   FeatSchema,
   MonsterSchema,
   SpeciesSchema,
+  SubclassSchema,
   SpellSchema,
   WeaponSchema,
 } from "../src/lib/types";
@@ -90,11 +91,16 @@ async function mergeArraySection(
 }
 
 async function mergeDirItem(
-  section: "monsters" | "classes",
+  section: "monsters" | "classes" | "subclasses",
   incomingPath: string,
   asDir: boolean,
 ) {
-  const schema = section === "monsters" ? MonsterSchema : ClassSchema;
+  const schema =
+    section === "monsters"
+      ? MonsterSchema
+      : section === "classes"
+        ? ClassSchema
+        : SubclassSchema;
   const outDir = path.join(process.cwd(), "content", section);
   await fs.mkdir(outDir, { recursive: true });
 
@@ -120,8 +126,13 @@ async function validateAll() {
     console.log(`OK ${section}`);
   }
 
-  for (const section of ["monsters", "classes"] as const) {
-    const schema = section === "monsters" ? MonsterSchema : ClassSchema;
+  for (const section of ["monsters", "classes", "subclasses"] as const) {
+    const schema =
+      section === "monsters"
+        ? MonsterSchema
+        : section === "classes"
+          ? ClassSchema
+          : SubclassSchema;
     const dir = path.join(content, section);
     const files = (await fs.readdir(dir)).filter((f) => f.endsWith(".json"));
     for (const file of files) {

@@ -1,0 +1,64 @@
+{
+  "id": "subclass-hechiceria-de-magia-salvaje",
+  "slug": "hechiceria-de-magia-salvaje",
+  "name": {
+    "es": "Hechicería de Magia Salvaje",
+    "en": "Wild Magic Sorcery"
+  },
+  "classSlug": "hechicero",
+  "className": {
+    "es": "Hechicero",
+    "en": "Sorcerer"
+  },
+  "description": {
+    "es": "Desata una magia caótica. Tu magia innata proviene de las fuerzas del caos que subyacen en el orden de la creación. Es posible que tú o un antepasado hayáis estado expuestos a magia en bruto, quizá a través de un portal interplanar que llevaba a Limbo o los Planos Elementales. A lo mejor te bendijo un ser feérico o te marcó un demonio, o puede que tu magia se deba a un suceso casual, sin motivo aparente. Sea cual sea su origen, la magia bulle en tu interior, esperando la oportunidad de manifestarse.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Mareas del Caos",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes manipular el propio caos para otorgarte ventaja en una prueba con d20 antes de que tires el dado. Una vez que lo hagas, deberás lanzar un conjuro de hechicero con un espacio de conjuro o finalizar un descanso largo para poder usar este rasgo de nuevo. Si lanzas un conjuro de hechicero usando un espacio de conjuro antes de finalizar un descanso largo, tira automáticamente en la tabla “Sobrecarga de magia salvaje”.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Sobrecarga de Magia Salvaje",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu lanzamiento de conjuros puede desencadenar sobrecargas de magia descontrolada. Una vez por turno, puedes tirar 1420 nada más lanzar un conjuro de hechicero con un espacio de conjuro. Si sacas un 20, tira en la tabla “Sobrecarga de magia salvaje” para crear un efecto mágico. Si el efecto mágico es un conjuro, este será demasiado salvaje para verse afectado por tu metamagia.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Doblegar la Suerte",
+        "en": ""
+      },
+      "description": {
+        "es": "Tienes la capacidad de retorcer el destino con tu magia salvaje. Inmediatamente después de que otra criatura que puedas ver tire para una prueba con d20, puedes usar una reacción y gastar 1 punto de hechicería para tirar 1d4 y aplicar el resultado como bonificador o penalizador (tú eliges) a ese d20. NiIvEL 14: CAOS CONTROLADO Adgquieres un ápice de control sobre las sobrecargas de tu magia salvaje. Siempre que tires en la tabla “Sobrecarga de magia salvaje”, puedes lanzar dos veces y usar el resultado que quieras.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Sobrecarga Domada",
+        "en": ""
+      },
+      "description": {
+        "es": "Inmediatamente después de lanzar un conjuro de hechicero con un espacio de conjuro, puedes crear un efecto de tu elección de la tabla “Sobrecarga de magia salvaje” en lugar de tirar en la tabla. Puedes elegir cualquier efecto de la tabla excepto la última fila, y si el efecto elegido implica una tirada, debes hacerla. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo. SOBRECARGA DE MAGIA SALVAJE 1d100 01-04 05-08 09-12 13-16 17-20 21-24 25-28 29-32 33-36 Efecto Tira en esta tabla al principio de cada uno de tus turnos durante el próximo minuto, ignorando este resultado en esas tiradas. Una criatura amistosa contigo aparecerá en un espacio sin ocupar aleatorio a 18 m o menos de ti. La criatura está bajo el control de tu DM y desaparecerá 1 minuto después. Tira 1d4 para determinar la criatura: si el resultado es 1, aparecerá un modron duodron; si es 2, aparecerá un flumph, si es 3, aparecerá un modron monodron; si es 4, aparecerá un unicornio. Consulta el Manual de monstruos para conocer el perfil de la criatura. Durante el próximo minuto, recuperas 5 puntos de golpe al principio de cada uno la de tus turnos. Las criaturas tienen desventaja en las tiradas de salvación contra el siguiente conjuro que lances durante el próximo minuto y que implique hacer tiradas de salvación. 1] Sufres un efecto que dura 1 minuto salvo que la descripción indique algo diferente. Tira 143 para determinar el efecto: si el resultado es 1, te rodea una débil música etérea que solo tú y las criaturas a 1,5 m o menos de ti podéis oír; si es 2, tu tamaño aumenta en una categoría; si es 3, te crece una larga barba de plumas que permanece hasta que estornudas, momento en el cual las plumas salen despedidas de tu rostro y se desvanecen; si es 4, deberás gritar siempre que hables; si es 5, unas mariposas ilusorias revolotean a 3 m o menos de ti; b si es 6, te aparece un ojo en la frente, lo que te dará ventaja en pruebas de Sabiduría (Percepción); si es 7, te saldrán burbujas rosas flotando de la boca al hablar; si es 8, tu piel se volverá de un brillante color azul durante 24 horas o hasta que se le ponga fin al efecto con un conjuro levantar maldición. Durante el próximo minuto, todos tus conjuros con un tiempo de lanzamiento de una acción poseen un tiempo de lanzamiento de una acción adicional. Te teletransportas al Plano Astral hasta el final de tu siguiente turno. A continuación, vuelves al espacio que ocupabas antes o al más cercano sin ocupar",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

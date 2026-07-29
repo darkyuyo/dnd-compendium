@@ -13,6 +13,7 @@ const links = [
   { href: "/armor", key: "armor" as const },
   { href: "/equipment", key: "equipment" as const },
   { href: "/classes", key: "classes" as const },
+  { href: "/subclasses", key: "subclasses" as const },
   { href: "/species", key: "species" as const },
   { href: "/backgrounds", key: "backgrounds" as const },
   { href: "/feats", key: "feats" as const },

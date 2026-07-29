@@ -1,0 +1,64 @@
+{
+  "id": "subclass-colegio-de-la-danza",
+  "slug": "colegio-de-la-danza",
+  "name": {
+    "es": "Colegio de la Danza",
+    "en": "College of Dance"
+  },
+  "classSlug": "bardo",
+  "className": {
+    "es": "Bardo",
+    "en": "Bard"
+  },
+  "description": {
+    "es": "Muévete en armonía con el cosmos. Los bardos del colegio de la danza saben que las palabras de creación no pueden encerrarse en un discurso o una canción: las palabras se pronuncian a través del desplazamiento de los cuerpos celestes y fluyen por los movimientos de las criaturas menores. Estos bardos practican una forma de permanecer en armonía con la vorágine del cosmos que enfatiza la agilidad, la velocidad y la elegancia.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Juego de Pies Deslumbrante",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras no lleves armadura ni portes un escudo, obtienes los siguientes beneficios. Virtuoso de la danza. Tienes ventaja en cualquier prueba de Carisma (Interpretación) que hagas que implique bailar. Defensa sin armadura. Tu clase de armadura base es igual a 10 más tus modificadores por Destreza y Carisma. Ataques ágiles. Cuando gastes un uso de tu Inspiración bárdica como parte de una acción, una acción adicional o una reacción, puedes realizar un ataque sin armas como parte de esa acción, acción adicional o reacción. Daño bárdico. Puedes usar tu Destreza en lugar de tu Fuerza para las tiradas de ataque de tus ataques sin armas. Cuando causas daño con un ataque sin armas, puedes infligir una cantidad de daño contundente igual al resultado de una tirada con tu dado de Inspiración bárdica más tu modificador por Destreza, en lugar del daño normal del ataque. No gastas el dado con esta tirada.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Juego de Pies Conjunto",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando tires iniciativa, puedes gastar un uso de tu Inspiración bárdica si no tienes el estado de incapacitado. Cuando lo hagas, tira tu dado de Inspiración bárdica; tú y todos los aliados que estén a 9 m o menos de ti que puedan verte u oírte ganaréis un bonificador a la iniciativa igual al resultado.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Movimiento Inspirador",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando un enemigo que puedas ver termine su turno a 1,5 m o menos de ti, puedes llevar a cabo una reacción y gastar un uso de tu Inspiración bárdica para moverte hasta la mitad de tu velocidad. Después, un aliado que elijas que esté a 9 m o menos de ti también podrá moverse hasta la mitad de su velocidad usando su reacción. Los movimientos realizados con este rasgo no provocan ataques de oportunidad.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Evasión Dirigida",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando sufras un efecto que te permita hacer una tirada de salvación de Destreza para sufrir solo la mitad de daño, no recibes daño alguno si la superas y solo sufres la mitad si la fallas. Si cualquier criatura que esté a 1,5 m de ti hace la misma tirada de salvación de Destreza, puedes compartir este beneficio con ella para la tirada. No puedes usar este rasgo si tienes el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

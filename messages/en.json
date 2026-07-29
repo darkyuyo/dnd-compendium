@@ -12,6 +12,7 @@
     "armor": "Armor",
     "equipment": "Equipment",
     "classes": "Classes",
+    "subclasses": "Subclasses",
     "species": "Species",
     "backgrounds": "Backgrounds",
     "feats": "Feats",
@@ -63,11 +64,18 @@
   },
   "weapons": {
     "title": "Weapons",
-    "subtitle": "Simple and martial weapons."
+    "subtitle": "Simple and martial weapons.",
+    "damage": "Damage",
+    "cost": "Cost",
+    "weight": "Weight",
+    "mastery": "Mastery",
+    "properties": "Properties"
   },
   "equipment": {
     "title": "Equipment",
-    "subtitle": "Adventuring gear and general equipment."
+    "subtitle": "Adventuring gear and general equipment.",
+    "cost": "Cost",
+    "weight": "Weight"
   },
   "classes": {
     "title": "Classes",
@@ -75,7 +83,16 @@
     "hitDie": "Hit Die",
     "primaryAbility": "Primary Ability",
     "savingThrows": "Saving Throws",
+    "armor": "Armor",
+    "weapons": "Weapons",
+    "skills": "Skills",
     "features": "Class Features"
+  },
+  "subclasses": {
+    "title": "Subclasses",
+    "subtitle": "Class specializations and subclass features by level.",
+    "class": "Class",
+    "features": "Subclass Features"
   },
   "species": {
     "title": "Species",
@@ -87,7 +104,8 @@
   },
   "feats": {
     "title": "Feats",
-    "subtitle": "Origin, general, and fighting style feats."
+    "subtitle": "Origin, general, and fighting style feats.",
+    "prerequisite": "Prerequisite"
   },
   "guides": {
     "howToPlayTitle": "How to play",

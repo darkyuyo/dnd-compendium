@@ -20,6 +20,7 @@ export default async function HomePage({ params }: Props) {
     { href: "/monsters", title: t("nav.monsters"), description: t("monsters.subtitle") },
     { href: "/spells", title: t("nav.spells"), description: t("spells.subtitle") },
     { href: "/classes", title: t("nav.classes"), description: t("classes.subtitle") },
+    { href: "/subclasses", title: t("nav.subclasses"), description: t("subclasses.subtitle") },
     { href: "/species", title: t("nav.species"), description: t("species.subtitle") },
     { href: "/backgrounds", title: t("nav.backgrounds"), description: t("backgrounds.subtitle") },
     { href: "/feats", title: t("nav.feats"), description: t("feats.subtitle") },

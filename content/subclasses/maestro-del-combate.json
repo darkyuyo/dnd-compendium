@@ -1,0 +1,42 @@
+{
+  "id": "subclass-maestro-del-combate",
+  "slug": "maestro-del-combate",
+  "name": {
+    "es": "Maestro del Combate",
+    "en": "Battle Master"
+  },
+  "classSlug": "guerrero",
+  "className": {
+    "es": "Guerrero",
+    "en": "Fighter"
+  },
+  "description": {
+    "es": "Domina maniobras de combate avanzadas. Los maestros del combate estudian el arte de la batalla y aprenden técnicas marciales que transmiten generación tras generación. Los maestros más consumados son figuras equilibradas que combinan las habilidades de combate que han ido perfeccionando cuidadosamente con el estudio académico de la historia, la teoría y las artes.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Estudioso de la Guerra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ganas competencia con un tipo de herramientas de artesano de tu elección y en una habilidad de tu elección de las habilidades disponibles para los guerreros de nivel 1.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Supremacía en Combate",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu experiencia en el campo de batalla ha pulido tus técnicas de combate. Aprendes maniobras que emplean unos dados especiales llamados dados de supremacía. Maniobras. Aprendes tres maniobras de tu elección del apartado “Opciones de maniobras”, que aparece más adelante en la descripción de esta subclase. Muchas maniobras mejoran los ataques de alguna forma. Solo puedes emplear una maniobra por ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

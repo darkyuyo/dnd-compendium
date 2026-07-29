@@ -57,6 +57,7 @@ export type CharacterSheet = {
   className: string;
   classSlug?: string;
   subclass: string;
+  subclassSlug?: string;
   species: string;
   speciesSlug?: string;
   level: number;

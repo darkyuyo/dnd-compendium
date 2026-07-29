@@ -50,9 +50,11 @@ type PickerState = {
     | "equipment"
     | "feats"
     | "classes"
+    | "subclasses"
     | "species"
     | "backgrounds";
   title: string;
+  classSlug?: string;
   onSelect: (item: { slug: string; name: string; subtitle: string; href: string }) => void;
 } | null;
 
@@ -290,8 +292,13 @@ export function CharacterSheetEditor({
               kind: "classes",
               title: "Elegir clase",
               onSelect: (item) => {
-                update("className", item.name);
-                update("classSlug", item.slug);
+                setSheet((s) => ({
+                  ...s,
+                  className: item.name,
+                  classSlug: item.slug,
+                  subclass: "",
+                  subclassSlug: undefined,
+                }));
               },
             })}>+</button>
           </div>
@@ -310,7 +317,36 @@ export function CharacterSheetEditor({
           </div>
         </Field>
         <Field label="Subclase">
-          <input className={inputClass()} value={sheet.subclass} onChange={(e) => update("subclass", e.target.value)} />
+          <div className="flex gap-1">
+            <input
+              className={inputClass()}
+              value={sheet.subclass}
+              onChange={(e) => {
+                update("subclass", e.target.value);
+                if (!e.target.value) update("subclassSlug", undefined);
+              }}
+            />
+            <button
+              type="button"
+              className="shrink-0 rounded-md border border-[var(--border)] px-2 text-xs disabled:opacity-40"
+              disabled={!sheet.classSlug}
+              title={sheet.classSlug ? "Elegir subclase" : "Elige una clase primero"}
+              onClick={() => {
+                if (!sheet.classSlug) return;
+                setPicker({
+                  kind: "subclasses",
+                  title: "Elegir subclase",
+                  classSlug: sheet.classSlug,
+                  onSelect: (item) => {
+                    update("subclass", item.name);
+                    update("subclassSlug", item.slug);
+                  },
+                });
+              }}
+            >
+              +
+            </button>
+          </div>
         </Field>
         <Field label="Nivel">
           <NumberInput className={inputClass()} value={sheet.level} onChange={(n) => update("level", n)} />
@@ -871,6 +907,7 @@ export function CharacterSheetEditor({
           kind={picker.kind}
           locale={locale}
           title={picker.title}
+          classSlug={picker.classSlug}
           onClose={() => setPicker(null)}
           onSelect={picker.onSelect}
         />

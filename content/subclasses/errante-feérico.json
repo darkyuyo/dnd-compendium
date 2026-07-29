@@ -1,0 +1,75 @@
+{
+  "id": "subclass-errante-feérico",
+  "slug": "errante-feérico",
+  "name": {
+    "es": "Errante Feérico",
+    "en": "Fey Wanderer"
+  },
+  "classSlug": "explorador",
+  "className": {
+    "es": "Explorador",
+    "en": "Ranger"
+  },
+  "description": {
+    "es": "Sírvete del júbilo y la furia feéricos. Un aura mística te envuelve gracias a la bendición de un señor feérico o de un lugar de los Parajes Feéricos que te transformó. Consiguieras como consiguieras esta magia, ahora eres un errante feérico. Tu risa alegre ilumina los corazones de los oprimidos y tu destreza marcial infunde terror a tus enemigos, pues grande es el regocijo de los feéricos y terrible es su furia.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de Errante Feérico",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando alcances un nivel de explorador especificado en la tabla “Conjuros de errante feérico”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DE ERRANTE FEÉRICO Nivel de explorador Conjuro 3 Hechizar persona 5 Paso brumoso 9 Invocar feérico 13 AA Puerta dimensional Engañar También cuentas con una bendición feérica. Elígela de | la tabla “Dádivas de los Parajes Feéricos” o determínala | Susciase alazar. | ; DE CATADOR ¡ > $ DÁDIVAS DE LOS PARAJES FEÉRICOS 1d6 Dádiva 1 Unas mariposas ilusorias revolotean a tu alrededor mientras haces un descanso corto o largo. 2 Te brotan flores en el pelo cada amanecer. 3 Emanas un ligero olor a canela, lavanda, nuez moscada u otra hierba o especia agradable. 1d6 Dádiva 4 Tusombra baila cuando nadie la miradirectamente. 5 De tu cabeza brotan cuernos o astas. 6 Tupiel y tu cabello cambian de color cada amanecer.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Glamur",
+        "en": ""
+      },
+      "description": {
+        "es": "SOBRENATURAL Siempre que hagas una prueba de Carisma, obtienes un bonificador igual a tu modificador por Sabiduría (mínimo de +1). También ganas competencia en una de las siguientes habilidades a tu elección: Engaño, Interpretación o Persuasión.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Golpes Pavorosos",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes potenciar tus ataques con armas usando magia inquietante que proviene de las turbias hondonadas de los Parajes Feéricos. Cuando aciertas a una criatura con un arma, puedes infligir 144 de daño psíquico adicional al objetivo, que solo puede sufrir este daño adicional una vez por turno. El daño adicional aumenta a 1d6 cuando alcanzas el nivel 11 de explorador.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Giro Seductor",
+        "en": ""
+      },
+      "description": {
+        "es": "La magia de los Parajes Feéricos protege tu mente. Tienes ventaja en las tiradas de salvación para evitar o poner fin a los estados de asustado o hechizado. Además, siempre que tú o una criatura que puedas ver a 36 m o menos de ti tengáis éxito en una tirada desalvación para evitar o poner fin a los estados de asustado o hechizado, puedes usar una reacción para obligar a otracriatura distinta que puedas ver a 36 m o menos de ti a hacer una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros. Si la falla, el objetivo quedará asustado o hechizado (a tu elección) durante 1 minuto. El objetivo repetirá la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Refuerzos",
+        "en": ""
+      },
+      "description": {
+        "es": "FEÉRICOS Puedes lanzar invocar feérico sin ningún componente material. También puedes lanzarlo una vez sin gastar un espacio de conjuro y recuperas la capacidad de hacerlode esta forma tras finalizar un descanso largo. Cuando empieces a lanzar el conjuro, puedes modificarlo para que no requiera concentración. Si lo haces, la duración del conjuro es de 1 minuto para ese lanzamiento. NiveEL 15: ERRANTE BRUMOSO Puedes lanzar paso brumoso sin gastar un espacio de conjuro. Puedes hacerlo una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo. Además, siempre que lances paso brumoso, podrás elegir a una criatura voluntaria que puedas ver a 1,5 m o menos de ti para que te acompañe. Esa criatura se teletransportará a un espacio sin ocupar de tu elección a 1,5 m de tu espacio de destino.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

@@ -12,6 +12,7 @@
     "armor": "Armaduras",
     "equipment": "Equipo",
     "classes": "Clases",
+    "subclasses": "Subclases",
     "species": "Especies",
     "backgrounds": "Orígenes",
     "feats": "Dotes",
@@ -63,11 +64,18 @@
   },
   "weapons": {
     "title": "Armas",
-    "subtitle": "Armas simples y marciales."
+    "subtitle": "Armas simples y marciales.",
+    "damage": "Daño",
+    "cost": "Precio",
+    "weight": "Peso",
+    "mastery": "Maestría",
+    "properties": "Propiedades"
   },
   "equipment": {
     "title": "Equipo",
-    "subtitle": "Objetos de aventurero y equipo de uso general."
+    "subtitle": "Objetos de aventurero y equipo de uso general.",
+    "cost": "Precio",
+    "weight": "Peso"
   },
   "classes": {
     "title": "Clases",
@@ -75,7 +83,16 @@
     "hitDie": "Dado de golpe",
     "primaryAbility": "Característica principal",
     "savingThrows": "Tiradas de salvación",
+    "armor": "Armaduras",
+    "weapons": "Armas",
+    "skills": "Habilidades",
     "features": "Rasgos de clase"
+  },
+  "subclasses": {
+    "title": "Subclases",
+    "subtitle": "Especializaciones de clase y rasgos por nivel.",
+    "class": "Clase",
+    "features": "Rasgos de subclase"
   },
   "species": {
     "title": "Especies",
@@ -87,7 +104,8 @@
   },
   "feats": {
     "title": "Dotes",
-    "subtitle": "Dotes de origen, generales y de estilo de lucha."
+    "subtitle": "Dotes de origen, generales y de estilo de lucha.",
+    "prerequisite": "Requisito"
   },
   "guides": {
     "howToPlayTitle": "Cómo jugar",

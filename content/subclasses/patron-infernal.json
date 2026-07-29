@@ -1,0 +1,42 @@
+{
+  "id": "subclass-patron-infernal",
+  "slug": "patron-infernal",
+  "name": {
+    "es": "Patrón Infernal",
+    "en": "Fiend Patron"
+  },
+  "classSlug": "brujo",
+  "className": {
+    "es": "Brujo",
+    "en": "Warlock"
+  },
+  "description": {
+    "es": "Haz un trato con los Planos Inferiores. Tu pacto recurre a los Planos Inferiores, los reinos de la perdición. Puedes negociar con un señor demoníaco, como Demogorgon u Orcus, con un archidiablo como Asmodeo, o con un diablo de la sima, balor, yugoloth o una saga de la noche especialmente notable. Estos patrones desean la corrupción y la destrucción de todas las cosas (incluyéndote a ti en última instancia) y tu camino se verá definido por la medida en que luchas contra esos deseos.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Bendición del Oscuro",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando reduzcas a O los puntos de golpe de un enemigo, obtienes una cantidad de puntos de golpe temporales igual a tu modificador por Carisma más tu nivel de brujo (mínimo de 1 punto de golpe temporal). También obtienes este beneficio si otra criatura reduce a O los puntos de golpe de un enemigo a 3 m o menos de ti.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "La magia de tu patrón garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de brujo especificado en la tabla “Conjuros del infernal”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL INFERNAL Nivel de brujo Conjuros 3 Manos ardientes, orden imperiosa, rayo abrasador, sugestión 5 Bola de fuego, nube apestosa 7 Escudo de fuego, muro de fuego ) Geas, plaga de insectos SUBCLASE DEL",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

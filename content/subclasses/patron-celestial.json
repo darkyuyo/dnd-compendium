@@ -1,0 +1,64 @@
+{
+  "id": "subclass-patron-celestial",
+  "slug": "patron-celestial",
+  "name": {
+    "es": "Patrón Celestial",
+    "en": "Celestial Patron"
+  },
+  "classSlug": "brujo",
+  "className": {
+    "es": "Brujo",
+    "en": "Warlock"
+  },
+  "description": {
+    "es": "Invoca el poder de los cielos. Tu pacto recurre a los Planos Superiores, los reinos de la dicha eterna. Podrías llegar a un acuerdo con un empíreo, un couatl, una esfinge, un unicornio u otro ser de los cielos, o quizá prefieras recurrir a varios seres de este tipo para lograr objetivos comunes con los suyos. Tu pacto te permite experimentar una pizca de la luz sagrada que ilumina el multiverso.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Celestial",
+        "en": ""
+      },
+      "description": {
+        "es": "La magia de tu patrón garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de brujo especificado en la tabla “Conjuros del celestial”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL CELESTIAL Nivel de brujo Conjuros 3 Auxilio, curar heridas, llama sagrada, luz, restablecimiento menor, saeta guía 5 Luz del día, revivir Guardián de la fe, muro de fuego e) Invocar celestial, restablecimiento mayor",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Luz Sanadora",
+        "en": ""
+      },
+      "description": {
+        "es": "Obtienes la facultad de canalizar energía celestial para curar heridas. Tienes una reserva de d6 para alimentar esta sanación. La cantidad de dados de tu reserva es de 1 más tu nivel de brujo. Como acción adicional, puedes gastar dados de tu reserva para curarte a ti mismo o a una criatura que puedas ver a 18 m o menos de ti. La cantidad máxima de dados que puedes usar a la vez es igual a tu modificador por Carisma (un dado como mínimo). Tira los dados que gastes y restablece una cantidad de puntos de golpe igual al resultado total de la tirada. Tu reserva recupera todos los dados gastados tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Alma Radiante",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu vínculo con tu patrón te permite servir de canalizador de energía radiante. Tienes resistencia al daño radiante. Una vez por turno, si causas daño radiante o de fuego con un conjuro, puedes sumar tu modificador por Carisma al daño del conjuro contra uno de sus objetivos.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Resiliencia Celestial",
+        "en": ""
+      },
+      "description": {
+        "es": "Obtienes puntos de golpe temporales siempre que uses el rasgo Astucia mágica o finalices un descanso corto | o largo. La cantidad obtenida es igual a tu nivel de brujo | más tu modificador por Carisma. Además, eliges hasta cinco criaturas que puedas ver cuando obtengas los puntos. Cada una de ellas obtiene una cantidad de puntos de golpe temporales igual a la mitad de tu nivel de brujo más tu modificador por Carisma.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

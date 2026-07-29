@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Link } from "@/i18n/navigation";
 
 type Kind =
   | "spells"
@@ -10,6 +9,7 @@ type Kind =
   | "equipment"
   | "feats"
   | "classes"
+  | "subclasses"
   | "species"
   | "backgrounds";
 
@@ -20,6 +20,7 @@ type Props = {
   kind: Kind;
   locale: string;
   title: string;
+  classSlug?: string;
   onClose: () => void;
   onSelect: (item: Item) => void;
 };
@@ -29,6 +30,7 @@ export function CompendiumPicker({
   kind,
   locale,
   title,
+  classSlug,
   onClose,
   onSelect,
 }: Props) {
@@ -41,13 +43,14 @@ export function CompendiumPicker({
     const t = setTimeout(async () => {
       setLoading(true);
       const params = new URLSearchParams({ kind, locale, q });
+      if (classSlug) params.set("classSlug", classSlug);
       const res = await fetch(`/api/compendium/search?${params}`);
       const data = await res.json();
       setItems(data.items || []);
       setLoading(false);
     }, 200);
     return () => clearTimeout(t);
-  }, [open, kind, locale, q]);
+  }, [open, kind, locale, q, classSlug]);
 
   if (!open) return null;
 

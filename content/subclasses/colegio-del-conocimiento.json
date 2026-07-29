@@ -1,0 +1,64 @@
+{
+  "id": "subclass-colegio-del-conocimiento",
+  "slug": "colegio-del-conocimiento",
+  "name": {
+    "es": "Colegio del Conocimiento",
+    "en": "College of Lore"
+  },
+  "classSlug": "bardo",
+  "className": {
+    "es": "Bardo",
+    "en": "Bard"
+  },
+  "description": {
+    "es": "Explora las profundidades del conocimiento mágico. Los bardos del colegio del conocimiento recaban conjuros y secretos de diversas fuentes, como tratados intelectuales, ritos místicos y cuentos de campesinos. Los miembros del colegio se reúnen en bibliotecas y universidades para intercambiar sus conocimientos. También se encuentran en festivales o reuniones de Estado, donde pueden sacar a la luz casos de corrupción, desvelar mentiras o reírse de los vanidosos representantes de la autoridad.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Competencias Adicionales",
+        "en": ""
+      },
+      "description": {
+        "es": "Ganas competencia en tres habilidades de tu elección.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Palabras Cortantes",
+        "en": ""
+      },
+      "description": {
+        "es": "Aprendes a usar tu astucia para distraer, confundir y minar la confianza y las aptitudes de los demás de manera sobrenatural. Cuando una criatura que puedas ver a 18 m o menos de ti haga una tirada de daño o tenga éxito en una prueba de característica o una tirada de ataque, puedes llevar a cabo una reacción para gastar un uso de tu Inspiración bárdica; tira tu dado de Inspiración bárdica y resta el número obtenido al resultado de la tirada de la criatura, lo que reducirá el dañoo quizá convierta el éxito en un fallo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Descubrimientos Mágicos",
+        "en": ""
+      },
+      "description": {
+        "es": "Aprendes dos conjuros de tu elección. Estos conjuros pueden proceder de las listas de conjuros de clérigo, druida o mago, o de cualquier combinación de estas (consulta la lista de conjuros en la sección de la clase). Los conjuros que elijas deben ser trucos o conjuros para los que tengas espacios de conjuro, como se muestra en la tabla “Rasgos de bardo”. Siempre tienes preparados los conjuros elegidos y, cada vez que subas un nivel de bardo, podrás reemplazar uno de los conjuros por otro conjuro que cumpla estos requisitos.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Habilidad Sin Parangón",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando hagas una prueba de característica o una tirada de ataque y falles, podrás gastar un uso de Inspiración bárdica; tira el dado de Inspiración bárdica y suma el resultado al d20, lo que podría convertir un fallo en un éxito. Si fallas la tirada, la Inspiración bárdica no se gasta. a UBCLASE DE! COLEGIO DEL",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

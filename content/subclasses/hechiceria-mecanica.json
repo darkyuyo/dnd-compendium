@@ -1,0 +1,75 @@
+{
+  "id": "subclass-hechiceria-mecanica",
+  "slug": "hechiceria-mecanica",
+  "name": {
+    "es": "Hechicería Mecánica",
+    "en": "Clockwork Sorcery"
+  },
+  "classSlug": "hechicero",
+  "className": {
+    "es": "Hechicero",
+    "en": "Sorcerer"
+  },
+  "description": {
+    "es": "Canaliza las fuerzas cósmicas del orden. La fuerza cósmica del orden te ha imbuido de magia. Ese poder surge de Mechanus o de un reino similar, un plano de existencia modelado enteramente por la eficacia de la mecánica de un reloj. O tú o alguien de tu linaje habéis debido enredaros en las maquinaciones de los modrons, los organizados seres que habitan Mechanus. Incluso es posible que un antepasado tuyo participase en la Gran Marcha Modron. Sea cual sea su origen en tu caso, el poder del orden puede parecerle extraño a otros, pero, para ti, forma parte de un inmensoy glorioso sistema.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros Mecánicos",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando alcances un nivel de hechicero especificado en la tabla “Conjuros mecánicos”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS MECÁNICOS Nivel de hechicero Conjuros 3 Alarma, auxilio, protección contra el bien y el mal, restablecimiento menor 5 Disipar magia, protección contra energía 7 Invocar autómata, libertad de movimiento 9 Muro de fuerza, restablecimiento mayor Además, consulta la tabla “Manifestaciones del orden” y elige o determina al azar el modo en que quieres que se manifieste tu conexión con el orden mientras lanzas cualquiera de tus conjuros de hechicero. MANIFESTACIONES DEL ORDEN 1d6 Manifestación 1 Unos engranajes espectrales levitan tras de ti. 2 Las manecillas de un reloj giran en tus ojos. 3 Tupiel resplandece con un brillo metálico. 4 Objetos geométricos y ecuaciones flotantes recubren tu cuerpo. 5 Tucanalizador mágico adopta temporalmente la forma de un mecanismo de relojería Diminuto. 6 Tanto tú como aquellos afectados por tu magia podéis escuchar el tictac de los engranajes o el timbre de un reloj.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Restablecer Equilibrio",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu conexión con el plano del orden absoluto te permite ecualizar momentos caóticos. Cuando una criatura que puedas ver a 18 m o menos de ti esté a punto de tirar un d20 con ventaja o desventaja, puedes usar una reacción para impedir que la tirada tenga ventaja y desventaja. Puedes usar este rasgo una cantidad de veces igual a tu modificador por Carisma (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Bastión de la Ley",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes acceder a la gran ecuación de la existencia para imbuir a una criatura de un escudo resplandeciente de orden. Como acción de magia, puedes gastar de la 5 puntos de hechicería para crear una protección mágica a tu alrededor o alrededor de otra criatura que puedas ver a 9 m o menos de ti. Esta protección está representada por un número de d8 igual a la cantidad de puntos de hechicería gastados para crearla. Si la criatura protegida recibe daño, puede gastar varios de esos dados, tirarlos y restar el resultado al daño recibido. La protección durará hasta que finalices un descanso largo o hasta que vuelvas a usar este rasgo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Trance de Orden",
+        "en": ""
+      },
+      "description": {
+        "es": "Obtienes la capacidad de alinear tu consciencia con los infinitos cálculos de Mechanus. Como acción adicional, puedes entrar en este estado durante 1 minuto. Mientras dure, las tiradas de ataque contra ti no podrán tener ventaja y siempre que realices una prueba con d20, podrás sustituir un resultado de 9 o menos en el 420 por un 10. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes 5 puntos de hechicería (no requiere acción) para restablecer su uso.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Cabalgata Mecánica",
+        "en": ""
+      },
+      "description": {
+        "es": "Invocas espíritus del orden temporalmente para acabar con el desorden que te rodea. Como acción de magia, invocas los espíritus en un cubo de 9 m de lado que se origina en ti. Los espíritus tienen aspecto de modrons o de otros autómatas de tu elección. Los espíritus son intangibles e invulnerables y crean los efectos indicados a continuación dentro del cubo antesde desvanecerse. Cuando uses esta acción, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes 7 puntos de hechicería (no requiere acción) para restablecer su uso. Curar. Los espíritus permiten recuperar hasta 100 puntos de golpe, repartidos como tú elijas entre una cantidad de criaturas de tu elección que estén en el cubo. Reparar. Todos los objetos dañados que estén por completo en el cubo se reparan al instante. Disipar. Se acaban todos los conjuros de nivel 6 o inferior sobre criaturas u objetos de tu elección que estén en el cubo. ASuBcLAse DE HECHICERÍA MECÁNICA",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

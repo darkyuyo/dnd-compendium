@@ -10,6 +10,7 @@ import {
   MonsterSchema,
   SpeciesSchema,
   SpellSchema,
+  SubclassSchema,
   WeaponSchema,
   type Armor,
   type Background,
@@ -19,6 +20,7 @@ import {
   type Monster,
   type Species,
   type Spell,
+  type Subclass,
   type Weapon,
 } from "@/lib/types";
 
@@ -102,6 +104,24 @@ export async function getClasses(): Promise<Class[]> {
 export async function getClassBySlug(slug: string): Promise<Class | undefined> {
   const classes = await getClasses();
   return classes.find((c) => c.slug === slug);
+}
+
+export async function getSubclasses(): Promise<Subclass[]> {
+  return readJsonDir(path.join(contentRoot, "subclasses"), SubclassSchema);
+}
+
+export async function getSubclassBySlug(
+  slug: string,
+): Promise<Subclass | undefined> {
+  const items = await getSubclasses();
+  return items.find((s) => s.slug === slug);
+}
+
+export async function getSubclassesByClassSlug(
+  classSlug: string,
+): Promise<Subclass[]> {
+  const items = await getSubclasses();
+  return items.filter((s) => s.classSlug === classSlug);
 }
 
 export async function getSpecies(): Promise<Species[]> {

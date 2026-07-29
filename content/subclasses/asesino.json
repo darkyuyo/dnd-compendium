@@ -1,0 +1,75 @@
+{
+  "id": "subclass-asesino",
+  "slug": "asesino",
+  "name": {
+    "es": "Asesino",
+    "en": "Assassin"
+  },
+  "classSlug": "picaro",
+  "className": {
+    "es": "Pícaro",
+    "en": "Rogue"
+  },
+  "description": {
+    "es": "Practica el sombrío arte de la muerte. El entrenamiento de un asesino se centra en el uso del sigilo, el veneno y los disfraces para eliminar a sus oponentes con una eficacia mortífera. Aunque algunos pícaros que siguen este camino son asesinos a sueldo, espías o cazarrecompensas, las aptitudes de esta subclase son igual de útiles para aventureros que se enfrentan a una gran variedad de monstruos.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Asesinar",
+        "en": ""
+      },
+      "description": {
+        "es": "Se te da muy bien emboscar objetivos, lo que te otorga los siguientes beneficios. Golpes sorprendentes. Durante el primer asalto de cada combate, tienes ventaja en las tiradas de ataque contra cualquier criatura que aún no haya jugado un turno. Si tu Ataque furtivo acierta a cualquier objetivo durante ese asalto, el objetivo recibirá un daño adicional del tipo del arma igual a tu nivel de pícaro. Iniciativa. Tienes ventaja en las tiradas de iniciativa.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Herramientas de Asesino",
+        "en": ""
+      },
+      "description": {
+        "es": "Consigues útiles de envenenador y útiles para disfrazarse y tienes competencia con ellos.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Pericia en Infiltrarse",
+        "en": ""
+      },
+      "description": {
+        "es": "Eres experto en las siguientes técnicas que te ayudan en tus infiltraciones. Imitación magistral. Puedes imitar a la perfección el habla de otra persona, su caligrafía o ambas si pasas al menos 1 hora estudiándolas. Puntería ambulante. Tu velocidad no se reduce a O cuando usas Puntería certera.",
+        "en": ""
+      }
+    },
+    {
+      "level": 13,
+      "name": {
+        "es": "Envenenar Armas",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando utilizas la opción de veneno de tu Golpe astuto, el objetivo también recibirá 2d6 de daño de veneno si falla la tirada de salvación. Este daño ignora la resistencia al daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Golpe Mortal",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando aciertes con tu Ataque furtivo en el primer asalto de un combate, el objetivo deberá hacer una tirada de salvación de Constitución (CD 8 más tu modificador por Destreza y tu bonificador por competencia). Si no la supera, se duplicará el daño del ataque contra el objetivo.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

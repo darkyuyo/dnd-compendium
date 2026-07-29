@@ -116,6 +116,18 @@ export const ClassSchema = z.object({
 });
 export type Class = z.infer<typeof ClassSchema>;
 
+export const SubclassSchema = z.object({
+  id: z.string(),
+  slug: z.string(),
+  name: LocalizedStringSchema,
+  classSlug: z.string(),
+  className: LocalizedStringSchema,
+  description: LocalizedStringSchema,
+  features: z.array(ClassFeatureSchema).default([]),
+  source: SourceSchema,
+});
+export type Subclass = z.infer<typeof SubclassSchema>;
+
 export const SpeciesTraitSchema = z.object({
   name: LocalizedStringSchema,
   description: LocalizedStringSchema,

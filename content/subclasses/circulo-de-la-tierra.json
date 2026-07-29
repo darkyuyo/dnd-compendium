@@ -1,0 +1,75 @@
+{
+  "id": "subclass-circulo-de-la-tierra",
+  "slug": "circulo-de-la-tierra",
+  "name": {
+    "es": "Círculo de la Tierra",
+    "en": "Circle of the Land"
+  },
+  "classSlug": "druida",
+  "className": {
+    "es": "Druida",
+    "en": "Druid"
+  },
+  "description": {
+    "es": "Resplandor lunar mejorado. Una vez por turno, puedes causar 2d10 de daño radiante adicional a un objetivo al que aciertes con un ataque mientras utilizas tu Forma salvaje. CÍRCULO DE LA TIERRA Celebra el vínculo con el mundo natural. El círculo de la tierra se compone de místicos y sabios que custodian ritos y conocimientos antiguos. Estos druidas se reúnen en torno a círculos sagrados de árboles o menhires para susurrar secretos primordiales en lengua druídica. Los miembros más sabios del círculo son los sumos sacerdotes de sus comunidades.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Ayuda de la Tierra",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción de magia, puedes gastar un uso de tu rasgo Forma salvaje y elegir un punto a 18 m o menos de ti. Unas flores que otorgan vitalidad y espinas que la absorben aparecen por un instante en una esfera de 3 m de radio centrada en ese punto. Todas las criaturas de tu elección situadas en la esfera deberán hacer una tirada de salvación de Constitución contra tu CD de salvación de conjuros; sufrirán 2d6 de daño necrótico si la fallan o la mitad del daño si la superan. Además, una criatura de tu elección situada en esa zona recuperará 2d6 puntos de golpe. El daño y la curación aumentan en 1d6 cuando alcances los niveles 10 (3d6) y 14 (4d6) de druida.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Círculo",
+        "en": ""
+      },
+      "description": {
+        "es": "DE LA TIERRA Tras finalizar un descanso largo, elige un tipo de terreno: árido, polar, templado o tropical. Consulta a continuación la tabla que se corresponda con el tipo elegido. Tendrás preparados los conjuros que se mencionan para tu nivel de druida e inferiores. TERRENO ÁRIDO Nivel de druida Conjuros de círculo 3 Contorno borroso, descarga de fuego, manos ardientes 5 Bola de fuego 7 Marchitar 9 Muro de piedra TERRENO POLAR Nivel de druida Conjuros de círculo 3 Inmovilizar persona, nube de oscurecimiento, rayo de escarcha 5 Tormenta de aguanieve a) Tormenta de hielo Cono de frío TERRENO TEMPLADO Nivel de druida Conjuros de círculo 2) Agarre electrizante, dormir, paso brumoso as Relámpago 7 Libertad de movimiento 9 Paso arbóreo TERRENO TROPICAL Nivel de druida Conjuros de círculo 3 Rayo nauseabundo, salpicadura ácida, telaraña 5 Nube apestosa 7 Polimorfar 9 Plaga de insectos",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Recuperación Natural",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes lanzar un conjuro de nivel 1 o superior que tengas preparado por el rasgo Conjuros de círculo sin gastar un espacio de conjuro. Deberás finalizar un descanso largo antes de volver a hacerlo. Además, tras finalizar un descanso corto, puedes elegir espacios de conjuro gastados y recuperarlos. La suma de niveles de estos espacios de conjuro debe ser igual o inferior a la mitad de tu nivel de druida (redondeando hacia arriba) y ninguno de los espacios puede ser de",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Protección de la Naturaleza",
+        "en": ""
+      },
+      "description": {
+        "es": "Eres inmune al estado de envenenadoy tienes resistencia a un tipo de daño asociado con tu elección de terreno actual del rasgo Conjuros de círculo, como se muestra en la tabla “Protección de la naturaleza”. PROTECCIÓN DE LA NATURALEZA Tipo de terreno Resistencia Tipo deterreno Resistencia Árido Fuego Templado Relámpago Polar Frío Tropical Veneno",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Santuario de la Naturaleza",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción de magia, puedes gastar un uso de tu rasgo Forma salvaje y hacer que aparezcan árboles y enredaderas espectrales en un cubo de 4,5 m de lado sobre el suelo a 36 m o menos de ti. Permanecerán ahí 1 minuto o hasta que tengas el estado de incapacitado o mueras. Tus aliados y tú tendréis cobertura media mientras estéis en esa zona y tus aliados obtendrán la resistencia actual de tu Protección de la naturaleza mientras estén ahí. Como acción adicional, puedes mover el cubo hasta 18 m a una parte del suelo que esté a 36 m o menos de ti.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

@@ -15,7 +15,18 @@
       "es": "Contundente",
       "en": "Bludgeoning"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Versátil (1d8)",
+        "en": "Versatile (1d8)"
+      }
+    ],
+    "weight": "2 kg",
+    "cost": "2 pp",
+    "mastery": {
+      "es": "Derribar",
+      "en": "Topple"
+    },
     "source": "phb2024"
   },
   {
@@ -34,7 +45,26 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Arrojadiza (alcance 6/18)",
+        "en": "Thrown (range 6/18)"
+      },
+      {
+        "es": "ligera",
+        "en": "light"
+      },
+      {
+        "es": "sutil",
+        "en": "finesse"
+      }
+    ],
+    "weight": "0,5 kg",
+    "cost": "2 po",
+    "mastery": {
+      "es": "Mellar",
+      "en": "Nick"
+    },
     "source": "phb2024"
   },
   {
@@ -53,7 +83,18 @@
       "es": "Contundente",
       "en": "Bludgeoning"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Ligera",
+        "en": "light"
+      }
+    ],
+    "weight": "1 kg",
+    "cost": "1 pp",
+    "mastery": {
+      "es": "Ralentizar",
+      "en": "Slow"
+    },
     "source": "phb2024"
   },
   {
@@ -72,7 +113,18 @@
       "es": "Contundente",
       "en": "Bludgeoning"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      }
+    ],
+    "weight": "5 kg",
+    "cost": "2 pp",
+    "mastery": {
+      "es": "Empujar",
+      "en": "Push"
+    },
     "source": "phb2024"
   },
   {
@@ -91,7 +143,22 @@
       "es": "Cortante",
       "en": "Slashing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Arrojadiza (alcance 6/18)",
+        "en": "Thrown (range 6/18)"
+      },
+      {
+        "es": "ligera",
+        "en": "light"
+      }
+    ],
+    "weight": "1 kg",
+    "cost": "5 po",
+    "mastery": {
+      "es": "Molestar",
+      "en": "Vex"
+    },
     "source": "phb2024"
   },
   {
@@ -110,7 +177,18 @@
       "es": "Cortante",
       "en": "Slashing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Ligera",
+        "en": "light"
+      }
+    ],
+    "weight": "1 kg",
+    "cost": "1 po",
+    "mastery": {
+      "es": "Mellar",
+      "en": "Nick"
+    },
     "source": "phb2024"
   },
   {
@@ -129,7 +207,18 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Arrojadiza (alcance 9/36)",
+        "en": "Thrown (range 9/36)"
+      }
+    ],
+    "weight": "1 kg",
+    "cost": "5 pp",
+    "mastery": {
+      "es": "Ralentizar",
+      "en": "Slow"
+    },
     "source": "phb2024"
   },
   {
@@ -148,7 +237,22 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Arrojadiza (alcance 6/18)",
+        "en": "Thrown (range 6/18)"
+      },
+      {
+        "es": "versátil (1d8)",
+        "en": "Versatile (1d8)"
+      }
+    ],
+    "weight": "1,5 kg",
+    "cost": "1 po",
+    "mastery": {
+      "es": "Debilitar",
+      "en": "Sap"
+    },
     "source": "phb2024"
   },
   {
@@ -167,7 +271,22 @@
       "es": "Contundente",
       "en": "Bludgeoning"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Arrojadiza (alcance 6/18)",
+        "en": "Thrown (range 6/18)"
+      },
+      {
+        "es": "ligera",
+        "en": "light"
+      }
+    ],
+    "weight": "1 kg",
+    "cost": "2 po",
+    "mastery": {
+      "es": "Mellar",
+      "en": "Nick"
+    },
     "source": "phb2024"
   },
   {
@@ -187,6 +306,12 @@
       "en": "Bludgeoning"
     },
     "properties": [],
+    "weight": "2 kg",
+    "cost": "5 po",
+    "mastery": {
+      "es": "Debilitar",
+      "en": "Sap"
+    },
     "source": "phb2024"
   },
   {
@@ -205,7 +330,22 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "munición (alcance 24/96; flecha)",
+        "en": "ammunition (range 24/96; flecha)"
+      }
+    ],
+    "weight": "1 kg",
+    "cost": "25 po",
+    "mastery": {
+      "es": "Molestar",
+      "en": "Vex"
+    },
     "source": "phb2024"
   },
   {
@@ -224,7 +364,26 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "munición (alcance 24/96; virote)",
+        "en": "ammunition (range 24/96; virote)"
+      },
+      {
+        "es": "recarga",
+        "en": "loading"
+      }
+    ],
+    "weight": "2,5 kg",
+    "cost": "25 po",
+    "mastery": {
+      "es": "Ralentizar",
+      "en": "Slow"
+    },
     "source": "phb2024"
   },
   {
@@ -243,7 +402,22 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Arrojadizo (alcance 6/18)",
+        "en": "Thrown (range 6/18)"
+      },
+      {
+        "es": "sutil",
+        "en": "finesse"
+      }
+    ],
+    "weight": "125 g",
+    "cost": "5 pc",
+    "mastery": {
+      "es": "Molestar",
+      "en": "Vex"
+    },
     "source": "phb2024"
   },
   {
@@ -262,7 +436,17 @@
       "es": "Contundente",
       "en": "Bludgeoning"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Munición (alcance 9/36; proyectil)",
+        "en": "ammunition (range 9/36; proyectil)"
+      }
+    ],
+    "cost": "1 pp",
+    "mastery": {
+      "es": "Ralentizar",
+      "en": "Slow"
+    },
     "source": "phb2024"
   },
   {
@@ -270,7 +454,7 @@
     "slug": "alabarda",
     "name": {
       "es": "Alabarda",
-      "en": "Halberd"
+      "en": "Glaive"
     },
     "category": {
       "es": "Marcial cuerpo a cuerpo",
@@ -281,7 +465,26 @@
       "es": "Cortante",
       "en": "Slashing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "gran alcance",
+        "en": "reach"
+      },
+      {
+        "es": "pesada",
+        "en": "heavy"
+      }
+    ],
+    "weight": "3 kg",
+    "cost": "20 po",
+    "mastery": {
+      "es": "Hender",
+      "en": "Cleave"
+    },
     "source": "phb2024"
   },
   {
@@ -300,7 +503,22 @@
       "es": "Cortante",
       "en": "Slashing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Ligera",
+        "en": "light"
+      },
+      {
+        "es": "sutil",
+        "en": "finesse"
+      }
+    ],
+    "weight": "1,5 kg",
+    "cost": "25 po",
+    "mastery": {
+      "es": "Mellar",
+      "en": "Nick"
+    },
     "source": "phb2024"
   },
   {
@@ -319,7 +537,22 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Ligera",
+        "en": "light"
+      },
+      {
+        "es": "sutil",
+        "en": "finesse"
+      }
+    ],
+    "weight": "1 kg",
+    "cost": "10 po",
+    "mastery": {
+      "es": "Molestar",
+      "en": "Vex"
+    },
     "source": "phb2024"
   },
   {
@@ -338,7 +571,18 @@
       "es": "Cortante",
       "en": "Slashing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Versátil (1d10)",
+        "en": "Versatile (1d10)"
+      }
+    ],
+    "weight": "1,5 kg",
+    "cost": "15 po",
+    "mastery": {
+      "es": "Debilitar",
+      "en": "Sap"
+    },
     "source": "phb2024"
   },
   {
@@ -357,7 +601,22 @@
       "es": "Cortante",
       "en": "Slashing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "pesado",
+        "en": "heavy"
+      }
+    ],
+    "weight": "3 kg",
+    "cost": "50 po",
+    "mastery": {
+      "es": "Rozar",
+      "en": "Graze"
+    },
     "source": "phb2024"
   },
   {
@@ -376,7 +635,18 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Sutil",
+        "en": "finesse"
+      }
+    ],
+    "weight": "1 kg",
+    "cost": "25 po",
+    "mastery": {
+      "es": "Molestar",
+      "en": "Vex"
+    },
     "source": "phb2024"
   },
   {
@@ -384,7 +654,7 @@
     "slug": "guja",
     "name": {
       "es": "Guja",
-      "en": "Glaive"
+      "en": "Halberd"
     },
     "category": {
       "es": "Marcial cuerpo a cuerpo",
@@ -395,7 +665,26 @@
       "es": "Cortante",
       "en": "Slashing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "gran alcance",
+        "en": "reach"
+      },
+      {
+        "es": "pesada",
+        "en": "heavy"
+      }
+    ],
+    "weight": "3 kg",
+    "cost": "20 po",
+    "mastery": {
+      "es": "Rozar",
+      "en": "Graze"
+    },
     "source": "phb2024"
   },
   {
@@ -414,7 +703,22 @@
       "es": "Cortante",
       "en": "Slashing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "pesada",
+        "en": "heavy"
+      }
+    ],
+    "weight": "3,5 kg",
+    "cost": "30 po",
+    "mastery": {
+      "es": "Hender",
+      "en": "Cleave"
+    },
     "source": "phb2024"
   },
   {
@@ -433,7 +737,18 @@
       "es": "Cortante",
       "en": "Slashing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Versátil (1d10)",
+        "en": "Versatile (1d10)"
+      }
+    ],
+    "weight": "2 kg",
+    "cost": "10 po",
+    "mastery": {
+      "es": "Derribar",
+      "en": "Topple"
+    },
     "source": "phb2024"
   },
   {
@@ -441,7 +756,7 @@
     "slug": "lanza-de-caballeria",
     "name": {
       "es": "Lanza de caballería",
-      "en": "Lance"
+      "en": "Pike"
     },
     "category": {
       "es": "Marcial cuerpo a cuerpo",
@@ -452,7 +767,26 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos (salvo montado)",
+        "en": "Two-handed (unless mounted)"
+      },
+      {
+        "es": "gran alcance",
+        "en": "reach"
+      },
+      {
+        "es": "pesada",
+        "en": "heavy"
+      }
+    ],
+    "weight": "3 kg",
+    "cost": "10 po",
+    "mastery": {
+      "es": "Derribar",
+      "en": "Topple"
+    },
     "source": "phb2024"
   },
   {
@@ -471,7 +805,22 @@
       "es": "Cortante",
       "en": "Slashing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Gran alcance",
+        "en": "reach"
+      },
+      {
+        "es": "sutil",
+        "en": "finesse"
+      }
+    ],
+    "weight": "1,5 kg",
+    "cost": "2 po",
+    "mastery": {
+      "es": "Ralentizar",
+      "en": "Slow"
+    },
     "source": "phb2024"
   },
   {
@@ -490,7 +839,18 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Versátil (1d10)",
+        "en": "Versatile (1d10)"
+      }
+    ],
+    "weight": "2 kg",
+    "cost": "15 po",
+    "mastery": {
+      "es": "Debilitar",
+      "en": "Sap"
+    },
     "source": "phb2024"
   },
   {
@@ -510,6 +870,12 @@
       "en": "Bludgeoning"
     },
     "properties": [],
+    "weight": "1 kg",
+    "cost": "10 po",
+    "mastery": {
+      "es": "Debilitar",
+      "en": "Sap"
+    },
     "source": "phb2024"
   },
   {
@@ -528,7 +894,18 @@
       "es": "Contundente",
       "en": "Bludgeoning"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Versátil (1d10)",
+        "en": "Versatile (1d10)"
+      }
+    ],
+    "weight": "2,5 kg",
+    "cost": "15 po",
+    "mastery": {
+      "es": "Empujar",
+      "en": "Push"
+    },
     "source": "phb2024"
   },
   {
@@ -547,7 +924,22 @@
       "es": "Contundente",
       "en": "Bludgeoning"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "pesada",
+        "en": "heavy"
+      }
+    ],
+    "weight": "5 kg",
+    "cost": "10 po",
+    "mastery": {
+      "es": "Derribar",
+      "en": "Topple"
+    },
     "source": "phb2024"
   },
   {
@@ -566,7 +958,26 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "gran alcance",
+        "en": "reach"
+      },
+      {
+        "es": "pesada",
+        "en": "heavy"
+      }
+    ],
+    "weight": "9 kg",
+    "cost": "5 po",
+    "mastery": {
+      "es": "Empujar",
+      "en": "Push"
+    },
     "source": "phb2024"
   },
   {
@@ -585,7 +996,18 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Versátil (1d10)",
+        "en": "Versatile (1d10)"
+      }
+    ],
+    "weight": "1 kg",
+    "cost": "5 po",
+    "mastery": {
+      "es": "Debilitar",
+      "en": "Sap"
+    },
     "source": "phb2024"
   },
   {
@@ -604,7 +1026,22 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Arrojadizo (alcance 6/18)",
+        "en": "Thrown (range 6/18)"
+      },
+      {
+        "es": "versátil (1d10)",
+        "en": "Versatile (1d10)"
+      }
+    ],
+    "weight": "2 kg",
+    "cost": "5 po",
+    "mastery": {
+      "es": "Derribar",
+      "en": "Topple"
+    },
     "source": "phb2024"
   },
   {
@@ -623,7 +1060,26 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "munición (alcance 45/180; flecha)",
+        "en": "ammunition (range 45/180; flecha)"
+      },
+      {
+        "es": "pesado",
+        "en": "heavy"
+      }
+    ],
+    "weight": "1 kg",
+    "cost": "50 po",
+    "mastery": {
+      "es": "Ralentizar",
+      "en": "Slow"
+    },
     "source": "phb2024"
   },
   {
@@ -642,7 +1098,26 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Ligera",
+        "en": "light"
+      },
+      {
+        "es": "munición (alcance 9/36; virote)",
+        "en": "ammunition (range 9/36; virote)"
+      },
+      {
+        "es": "recarga",
+        "en": "loading"
+      }
+    ],
+    "weight": "1,5 kg",
+    "cost": "75 po",
+    "mastery": {
+      "es": "Molestar",
+      "en": "Vex"
+    },
     "source": "phb2024"
   },
   {
@@ -661,7 +1136,30 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "munición (alcance 30/120; virote)",
+        "en": "ammunition (range 30/120; virote)"
+      },
+      {
+        "es": "pesada",
+        "en": "heavy"
+      },
+      {
+        "es": "recarga",
+        "en": "loading"
+      }
+    ],
+    "weight": "9 kg",
+    "cost": "50 po",
+    "mastery": {
+      "es": "Empujar",
+      "en": "Push"
+    },
     "source": "phb2024"
   },
   {
@@ -680,7 +1178,26 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Munición (alcance 7",
+        "en": "ammunition (range 7"
+      },
+      {
+        "es": "5/30; dardo)",
+        "en": "5/30; dardo)"
+      },
+      {
+        "es": "recarga",
+        "en": "loading"
+      }
+    ],
+    "weight": "0,5 kg",
+    "cost": "10 po",
+    "mastery": {
+      "es": "Molestar",
+      "en": "Vex"
+    },
     "source": "phb2024"
   },
   {
@@ -699,7 +1216,26 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "A dos manos",
+        "en": "Two-handed"
+      },
+      {
+        "es": "munición (alcance 12/36; bala)",
+        "en": "ammunition (range 12/36; bala)"
+      },
+      {
+        "es": "recarga",
+        "en": "loading"
+      }
+    ],
+    "weight": "5 kg",
+    "cost": "500 po",
+    "mastery": {
+      "es": "Ralentizar",
+      "en": "Slow"
+    },
     "source": "phb2024"
   },
   {
@@ -718,7 +1254,22 @@
       "es": "Perforante",
       "en": "Piercing"
     },
-    "properties": [],
+    "properties": [
+      {
+        "es": "Munición (alcance 9/27; bala)",
+        "en": "ammunition (range 9/27; bala)"
+      },
+      {
+        "es": "recarga",
+        "en": "loading"
+      }
+    ],
+    "weight": "1,5 kg",
+    "cost": "250 po",
+    "mastery": {
+      "es": "Molestar",
+      "en": "Vex"
+    },
     "source": "phb2024"
   }
 ]

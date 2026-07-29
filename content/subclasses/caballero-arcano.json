@@ -1,0 +1,75 @@
+{
+  "id": "subclass-caballero-arcano",
+  "slug": "caballero-arcano",
+  "name": {
+    "es": "Caballero Arcano",
+    "en": "Eldritch Knight"
+  },
+  "classSlug": "guerrero",
+  "className": {
+    "es": "Guerrero",
+    "en": "Fighter"
+  },
+  "description": {
+    "es": "Refuerza tus habilidades de combate con magia arcana. Los caballeros arcanos combinan la maestría marcial ípica de los guerreros con el estudio minucioso de la magia. Sus conjuros complementan y amplían sus habilidades de combate al proporcionarles protección icional para reforzar su armadura y permitirles enfrentarse a muchos enemigos a la vez con magia explosiva. UN GUERRERO SE INTERPONE ENTRE UN ALIADO Y EL ATAQUE DE UN DRAGÓN NEGRO.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Lanzamiento de Conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Has aprendido a lanzar conjuros. Consulta el capítulo 7 para ver las reglas sobre el lanzamiento de conjuros. La información presentada a continuación detalla cómo usar esas reglas como caballero arcano. Trucos. Conoces dos trucos de tu elección de la lista de cor de mago (consulta esa clase para ver la lista Se recomiendan agarre electrizante y rayo de escarcha. Cada vez que subas un nivel de guerrero, podrás reemplazar uno de estos trucos por otro truco de tu elección de la lista de conjuros de mago. Cuando alcanzas el nivel 10 de guerrero, aprendes otro truco de mago de tu elección. Espacios de conjuro. La tabla “Lanzamiento de conjuros del caballero arcano” muestra cuántos espacios de conjuro tienes para lanzar tus conjuros de nivel 1 y superiores. Recuperas todos los espacios utilizados tras finalizar un descanso largo. CAPÍTUL: | CLASES DE PERSON LANZAMIENTO DE CONJUROS DEL CABALLERO ARCANO —Espacios de conjuro por cada Nivel de Conjuros nivel de conjuro— guerrero preparados L 2 3 4 3 3 Z = — == 4 4 3 = = E 5 4 3 = 7 = 6 4 3 — == = de 5 4 2 + = 3 6 4 2 = = | 9 6 4 2 = = 10 7 4 3 — = ” 8 4 3 = = | 12 8 4 3 = - | 13 9 4 3 2 - 14 10” 4 3 2 = 15 10 4 5) 2 = 16 Y 4 3 3 = 17 Al 4 3 3 = | 18 v 4 3 3 = | 19 12 4 3 3 1 20 13 4 3 2) 1 Conjuros preparados de nivel 1 y superiores. Preparas una serie de conjuros de nivel 1 y superiores, que son los que podrás lanzar con este rasgo. Para empezar, elige tres conjuros de nivel 1 de la lista de conjuros de mago. Se recomiendan escudo, manos ardientes y salto. El número de conjuros de tu lista aumenta conforme subes de nivel de guerrero, como se muestra en la columna “Conjuros preparados” de la tabla “Lanzamiento de conjuros del caballero arcano”. Cuando ese número aumente, elige conjuros adicionales de la lista de conjuros de mago hasta que el número de conjuros de tu lista coincida con el número de la tabla. Estos conjuros deben ser de un nivel para el que tengas espacios de conjuro. Por ejemplo, si eres una guerrera de nivel 7, podrías preparar cualquier combinación de cinco conjuros de mago de nivel 1o 2. Cambiar los conjuros preparados. Cada vez que subas un nivel de guerrero, puedes sustituir un conjuro de tu lista por otro conjuro de mago para el que tengas espacios de conjuro. Aptitud mágica. La Inteligencia es tu aptitud mágica en lo que respecta a tus conjuros de mago. Canalizador mágico. Puedes utilizar un canalizador arcano como canalizador mágico para tus conjuros de",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Vínculo de Guerra",
+        "en": ""
+      },
+      "description": {
+        "es": "Aprendes un ritual que te vincula mágicamente a un arma. Este ritual requiere 1 hora y puede tener lugar durante un descanso corto. El arma debe estar a tu alcance durante el ritual y, cuando este acabe, la tocarás y forjarás el vínculo. El vínculo falla si otro guerrero está vinculado al arma o si el arma es un objeto mágico al que esté sintonizado alguien más. Cuando te hayas vinculado con el arma, no podrán desarmarte de ella salvo que tengas el estado de incapacitado. Si está en el mismo plano de existencia, puedes invocar el arma como acción adicional y teletransportarla de inmediato a tu mano. Puedes tener hasta dos armas vinculadas, pero solo puedes invocar una cada vez con una acción adicional, Si tratas de vincularte con una tercera arma, deberás romper el vínculo con una de las otras dos.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Magia de Guerra",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando lleves a cabo la acción de atacar en tu turno, puedes sustituir uno de los ataques por el lanzamiento de uno de tus trucos de mago que tenga un tiempo de lanzamiento de una acción. NiveEL 10: GOLPE SOBRENATURAL Aprendes a hacer que los ataques con tus armas minen la resistencia de una criatura a tus conjuros. Cuando aciertes a una criatura con un ataque con un arma, tendrá desventaja en la siguiente tirada de salvación que haga contra un conjuro que lances antes del final de tu siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Carga Arcana",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando utilices tu rasgo Acción súbita, podrás teletransportarte hasta 9 m a un espacio sin ocupar que puedas ver. Puedes teletransportarte antes o después de la acción adicional.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Magia de Guerra Mejorada",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando lleves a cabo la acción de atacar en tu turno, puedes sustituir dos de los ataques por el lanzamiento de uno de tus conjuros de mago de nivel 1 o 2 que tenga un tiempo de lanzamiento de una acción.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

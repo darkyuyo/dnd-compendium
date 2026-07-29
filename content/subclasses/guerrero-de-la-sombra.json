@@ -1,0 +1,64 @@
+{
+  "id": "subclass-guerrero-de-la-sombra",
+  "slug": "guerrero-de-la-sombra",
+  "name": {
+    "es": "Guerrero de la Sombra",
+    "en": "Warrior of Shadow"
+  },
+  "classSlug": "monje",
+  "className": {
+    "es": "Monje",
+    "en": "Monk"
+  },
+  "description": {
+    "es": "Utiliza el poder de la sombra para el sigiloy el subterfugio. Los guerreros de la sombra recurren al poder del Páramo Sombrío para practicar el sigilo y el subterfugio. Se sienten cómodos en la oscuridad, ya que pueden rodearse de penumbra para esconderse, saltar entre las sombras y adoptar una forma fantasmal. SUBCLASE DE GUERRERO DE LA SOMBRA",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Artes Sombrías",
+        "en": ""
+      },
+      "description": {
+        "es": "Has aprendido a manejar el poder del Páramo Sombrío, lo que te proporciona los siguientes beneficios: Ilusiones sombrías. Conoces el truco ilu: La Sabiduría es tu aptitud mágica para lanzarlo. Oscuridad. Puedes gastar 1 punto de concentración para lanzar el conjuro oscuridad sin necesidad de componentes. Puedes ver dentro de la zona del conjuro cuando lo lanzas con este rasgo. Mientras se mantenga el conjuro, podrás mover la zona de oscuridad a un espacio a 18 m o menos de ti al principio de cada uno de tus turnos. Visión en la oscuridad. Obtienes visión en la oscuridad hasta 18 m. Si ya posees visión en la oscuridad, su alcance aumenta en 18 m. n menor.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Paso Entre Sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando estés por completo en una zona de luz tenue u oscuridad, puedes utilizar una acción adicional para teletransportarte hasta 18 m a un espacio sin ocupar que puedas ver y que también esté en condiciones de luz tenue u oscuridad. Luego tendrás ventaja en el siguiente ataque cuerpo a cuerpo que hagas antes del final de ese turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Paso Entre Sombras Mejorado",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes recurrir a tu conexión con el Páramo Sombrío para potenciar tu teletransportación. Cuando uses Paso entre sombras, puedes gastar 1 punto de concentración para eliminar el requisito de comenzar y terminar en una zona de luz tenue u oscuridad para ese uso del rasgo. Como parte de esta acción adicional, puedes hacer un ataque sin armas inmediatamente después de teletransportarte.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Capa de Sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción de magia cuando estés por completo en una zona de luz tenue u oscuridad, puedes gastar 3 puntos de concentración para envolverte en sombras durante 1 minuto, hasta que tengas el estado de incapacitado o hasta que termines tu turno en una zona de luz brillante. Mientras estés envuelto en estas sombras, obtienes los siguientes beneficios: Incorporeidad parcial. Puedes atravesar espacios ocupados como si fueran terreno difícil. Si terminas tu turno en un espacio así, irás a parar al último espacio sin ocupar en el que hayas estado. Invisibilidad. Tienes el estado de invisible. Ráfaga de sombras. Puedes utilizar tu Ráfaga de golpes sin gastar puntos de concentración.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

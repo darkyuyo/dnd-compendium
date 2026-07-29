@@ -1,0 +1,75 @@
+{
+  "id": "subclass-guerrero-de-los-elementos",
+  "slug": "guerrero-de-los-elementos",
+  "name": {
+    "es": "Guerrero de los Elementos",
+    "en": "Warrior of the Elements"
+  },
+  "classSlug": "monje",
+  "className": {
+    "es": "Monje",
+    "en": "Monk"
+  },
+  "description": {
+    "es": "Emplea ataques y explosiones de poder elemental. Los guerreros de los elementos recurren al poder de los Planos Elementales. Gracias a su concentración sobrenatural, estos monjes controlan momentáneamente la energía del Caos Elemental para fortalecerse tanto dentro como fuera de la batalla.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Armonía con los Elementos",
+        "en": ""
+      },
+      "description": {
+        "es": "Al principio de tu turno, puedes gastar 1 punto de concentración para imbuirte de energía elemental. La energía dura 10 minutos o hasta que tengas el estado de incapacitado. Mientras este rasgo esté activo, obtienes los siguientes beneficios: Alcance. Cuando realizas un ataque sin armas, tu alcance es 3 m superior al normal, ya que la energía elemental surge de ti. Golpes elementales. Siempre que aciertes con tu ataque sin armas, puedes hacer que cause el tipo de daño que quieras entre ácido, frío, fuego, relámpago o trueno en vez de su tipo de daño normal. Cuando inflijas uno de estos tipos con él, también puedes obligar al objetivo a hacer una tirada de salvación de Fuerza. Si la falla, puedes mover al objetivo hasta 3 m hacia ti o en dirección contraria, ya que la energía elemental se arremolina a su alrededor.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Manipular los Elementos",
+        "en": ""
+      },
+      "description": {
+        "es": "Conoces el conjuro elementalismo. La Sabiduría es tu aptitud mágica para lanzarlo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Explosión Elemental",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción de magia, puedes gastar 2 puntos de concentración para que la energía elemental explote en una esfera de 6 m de radio centrada en un punto a 36 m o menos de ti. Elige un tipo de daño: ácido, frío, fuego, relámpago o trueno. Todas las criaturas situadas en esa esfera deberán hacer una tirada de salvación de Destreza. Si la fallan, sufrirán una cantidad de daño del tipo elegido igual al resultado de tres tiradas de tu dado de Artes marciales. Si la superan, recibirán la mitad de ese daño.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Paso de los Elementos",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras tu Armonía con los elementos esté activa, tendrás también una velocidad nadando y una velocidad volando iguales a tu velocidad.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Paradigma Elemental",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras tu Armonía con los elementos esté activa, obtienes también los siguientes beneficios: Golpes potenciados. Una vez en cada uno de tus turnos, puedes causar a un objetivo una cantidad adicional de daño igual al resultado de una tirada de tu dado de Artes marciales cuando le aciertes con un ataque sin armas. El daño adicional será del mismo tipo que inflija el ataque. Paso destructivo. Cuando utilices tu Paso del viento, tu velocidad aumenta en 6 m hasta el final del turno. Durante ese tiempo, cualquier criatura de tu elección sufre una cantidad de daño igual al resultado de una tirada de tu dado de Artes marciales cuando entres en un espacio a 1,5 m o menos de ella. Elige el tipo de daño: ácido, frío, fuego, relámpago o trueno. Una criatura solo puede sufrir este daño una vez por turno. Resistencia al daño. Ganas resistencia a uno de los siguientes tipos de daño, a tu elección: ácido, frío, fuego, relámpago o trueno. Al principio de cada uno de tus turnos, puedes cambiar esta elección.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

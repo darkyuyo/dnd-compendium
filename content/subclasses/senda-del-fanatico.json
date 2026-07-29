@@ -1,0 +1,75 @@
+{
+  "id": "subclass-senda-del-fanatico",
+  "slug": "senda-del-fanatico",
+  "name": {
+    "es": "Senda del Fanático",
+    "en": "Path of the Zealot"
+  },
+  "classSlug": "barbaro",
+  "className": {
+    "es": "Bárbaro",
+    "en": "Barbarian"
+  },
+  "description": {
+    "es": "Expresa tu furia en una eufórica unión con una divinidad. Los bárbaros que siguen la senda del fanático reciben beneficios de un dios o panteón. Estos bárbaros experimentan su furia como un episodio eufórico de unión divina que les imbuye de poder. Habitualmente, se alían con sacerdotes y otros seguidores de su dios o panteón.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Furia Divina",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes canalizar el poder divino hacia tus ataques. En cada uno de tus turnos mientras estés enfurecido, la primera criatura a la que aciertes con un arma o un ataque sin armas sufrirá una cantidad de daño adicional igual a 1d6 más la mitad de tu nivel de bárbaro (redondeando hacia abajo). El daño adicional es necrótico o radiante, que eliges cada vez que lo causas.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Guerrero de los Dioses",
+        "en": ""
+      },
+      "description": {
+        "es": "Una entidad divina ayuda a garantizar que continúes la batalla. Cuentas con una reserva de cuatro d12 que puedes gastar para curarte. Como acción adicional, puedes gastar dados de la reserva, tirarlos y recuperar una cantidad de puntos de golpe igual al resultado total de la tirada. Tu reserva recupera todos los dados gastados tras finalizar un descanso largo. El número máximo de dados de la reserva aumenta en uno cuando alcanzas los niveles 6 (5 dados), 12 (6 dados) y 17 (7 dados) de bárbaro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Foco Fanático",
+        "en": ""
+      },
+      "description": {
+        "es": "Una vez por furia, si fallas una tirada de salvación, podrás repetirla con un bonificador igual a tu bonificación de daño por furia y deberás utilizar el nuevo resultado.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Presencia Ferviente",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción adicional, profieres un grito de guerra imbuido de energía divina. Hasta diez criaturas de tu elección que estén a 18 m o menos de ti obtendrán ventaja en las tiradas de ataque y tiradas de salvación hasta el principio de tu siguiente turno. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo,'a menos que gastes un uso de tu furia (no requiere acción) para restablecer su uso.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Furia de los Dioses",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando te enfureces, puedes adoptar la forma de un guerrero divino. Esta forma dura 1 minuto o hasta que tus puntos de golpe se reduzcan a 0. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo. Mientras tengas esta forma, obtendrás los siguientes beneficios: Resistencia. Tienes resistencia al daño necrótico, psíquico y radiante. Revitalización. Cuando los puntos de golpe de una criatura que esté a 9 m o menos de ti fueran a reducirse a O, puedes llevar a cabo una reacción para gastar un uso de tu furia y hacer que los puntos de golpe del objetivo cambien a una cantidad igual a tu nivel de bárbaro. Vuelo. Tienes una velocidad volando igual a tu velocidad y puedes levitar.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "phb2024"
+}

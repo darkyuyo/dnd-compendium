@@ -5,6 +5,7 @@ import {
   getEquipment,
   getFeats,
   getSpells,
+  getSubclasses,
   getWeapons,
   getBackgrounds,
   getSpecies,
@@ -17,6 +18,8 @@ export async function GET(request: Request) {
   const kind = searchParams.get("kind") || "spells";
   const locale = (searchParams.get("locale") || "es") as Locale;
   const q = (searchParams.get("q") || "").toLowerCase().trim();
+
+  const classSlug = searchParams.get("classSlug") || "";
 
   type Item = { slug: string; name: string; subtitle: string; href: string };
 
@@ -63,6 +66,17 @@ export async function GET(request: Request) {
       name: t(c.name, locale),
       subtitle: c.hitDie,
       href: `/${locale}/classes/${c.slug}`,
+    }));
+  } else if (kind === "subclasses") {
+    let subclasses = await getSubclasses();
+    if (classSlug) {
+      subclasses = subclasses.filter((s) => s.classSlug === classSlug);
+    }
+    items = subclasses.map((s) => ({
+      slug: s.slug,
+      name: t(s.name, locale),
+      subtitle: t(s.className, locale),
+      href: `/${locale}/subclasses/${s.slug}`,
     }));
   } else if (kind === "species") {
     items = (await getSpecies()).map((s) => ({
