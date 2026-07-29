@@ -7,6 +7,7 @@ import { useEffect, useState } from "react";
 const links = [
   { href: "/", key: "home" as const },
   { href: "/characters", key: "characters" as const },
+  { href: "/maps", key: "maps" as const },
   { href: "/monsters", key: "monsters" as const },
   { href: "/spells", key: "spells" as const },
   { href: "/weapons", key: "weapons" as const },

@@ -6,6 +6,7 @@
   "nav": {
     "home": "Home",
     "characters": "Characters",
+    "maps": "Maps",
     "monsters": "Monsters",
     "spells": "Spells",
     "weapons": "Weapons",
@@ -117,5 +118,35 @@
     "password": "Password",
     "submit": "Enter",
     "error": "Incorrect password."
+  },
+  "maps": {
+    "title": "My maps",
+    "subtitle": "Battle maps with fog of war for your table.",
+    "newMap": "New map",
+    "create": "+ Create map",
+    "creating": "Creating…",
+    "empty": "No maps yet. Create one to upload an image.",
+    "noImage": "No image",
+    "save": "Save map",
+    "saving": "Saving…",
+    "saved": "Saved",
+    "saveZoom": "Save zoom",
+    "zoomSaved": "Zoom saved",
+    "zoomLabel": "Zoom",
+    "uploadImage": "Upload image",
+    "changeImage": "Change image",
+    "uploading": "Uploading…",
+    "toolSelect": "Select",
+    "toolAdd": "Add fog",
+    "toolPan": "Pan view",
+    "deleteZone": "Delete zone",
+    "showGrid": "Grid",
+    "fullscreen": "Fullscreen",
+    "exitFullscreen": "Exit fullscreen",
+    "openPlayerWindow": "Open player view",
+    "panHint": "Drag the map (Select or Pan tool) to frame what players will see.",
+    "noImageYet": "Upload a map image to get started.",
+    "mapName": "Map name",
+    "gridHint": "Adjust zoom until a grid square is 2.5 cm on screen, then save zoom."
   }
 }

@@ -1,0 +1,402 @@
+"use client";
+
+import { useCallback, useEffect, useRef, useState } from "react";
+import { Link } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
+import type { FogZone, GameMap, MapViewport } from "@/lib/mapTypes";
+import { MapCanvas, type MapTool } from "@/components/map/MapCanvas";
+import { MapZoomControl } from "@/components/map/MapZoomControl";
+import { useMapBroadcast } from "@/hooks/useMapBroadcast";
+import { useStandalonePlayerLayout } from "@/hooks/useStandalonePlayerLayout";
+
+type MapEditorProps = {
+  initial: GameMap;
+  standalonePlayer?: boolean;
+};
+
+export function MapEditor({ initial, standalonePlayer = false }: MapEditorProps) {
+  const t = useTranslations("maps");
+  const [map, setMap] = useState<GameMap>(initial);
+  const [tool, setTool] = useState<MapTool>("select");
+  const [selectedZoneId, setSelectedZoneId] = useState<string | null>(null);
+  const [saving, setSaving] = useState(false);
+  const [uploading, setUploading] = useState(false);
+  const [saveMsg, setSaveMsg] = useState("");
+  const [containerSize, setContainerSize] = useState({ w: 0, h: 0 });
+  const [isEditorFullscreen, setIsEditorFullscreen] = useState(false);
+  const fileRef = useRef<HTMLInputElement>(null);
+  const editorFsRef = useRef<HTMLDivElement>(null);
+
+  const { viewport, fogZones, showGrid } = {
+    viewport: map.viewport,
+    fogZones: map.fogZones,
+    showGrid: map.showGrid ?? false,
+  };
+
+  useStandalonePlayerLayout(standalonePlayer);
+
+  const onSync = useCallback(
+    (payload: {
+      fogZones: FogZone[];
+      viewport: MapViewport;
+      showGrid: boolean;
+    }) => {
+      if (!standalonePlayer) return;
+      setMap((m) => ({
+        ...m,
+        fogZones: payload.fogZones,
+        viewport: payload.viewport,
+        showGrid: payload.showGrid,
+      }));
+    },
+    [standalonePlayer],
+  );
+
+  const { broadcast } = useMapBroadcast(map.id, onSync);
+
+  const applyMap = useCallback(
+    (updater: (current: GameMap) => GameMap) => {
+      setMap((current) => {
+        const next = updater(current);
+        broadcast(next.fogZones, next.viewport, next.showGrid ?? false);
+        return next;
+      });
+    },
+    [broadcast],
+  );
+
+  const updateFogZones = useCallback(
+    (zones: FogZone[]) => {
+      applyMap((m) => ({ ...m, fogZones: zones }));
+    },
+    [applyMap],
+  );
+
+  const updateViewport = useCallback(
+    (nextViewport: MapViewport) => {
+      applyMap((m) => ({ ...m, viewport: nextViewport }));
+    },
+    [applyMap],
+  );
+
+  const toggleShowGrid = useCallback(() => {
+    applyMap((m) => ({ ...m, showGrid: !m.showGrid }));
+  }, [applyMap]);
+
+  const handleContainerResize = useCallback((w: number, h: number) => {
+    setContainerSize((prev) =>
+      prev.w === w && prev.h === h ? prev : { w, h },
+    );
+  }, []);
+
+  async function save(mapToSave = map) {
+    setSaving(true);
+    setSaveMsg("");
+    const res = await fetch(`/api/maps/${mapToSave.id}`, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(mapToSave),
+    });
+    setSaving(false);
+    if (!res.ok) return;
+    const data = await res.json();
+    setMap(data.map);
+    setSaveMsg(t("saved"));
+    setTimeout(() => setSaveMsg(""), 2000);
+  }
+
+  async function saveZoom() {
+    const viewportWithRef: MapViewport = {
+      ...viewport,
+      refWidth: containerSize.w > 0 ? containerSize.w : viewport.refWidth,
+      refHeight: containerSize.h > 0 ? containerSize.h : viewport.refHeight,
+    };
+    const nextMap = { ...map, viewport: viewportWithRef };
+    setMap(nextMap);
+    await save(nextMap);
+    setSaveMsg(t("zoomSaved"));
+    setTimeout(() => setSaveMsg(""), 2000);
+  }
+
+  async function uploadImage(file: File) {
+    setUploading(true);
+    const form = new FormData();
+    form.append("image", file);
+    const res = await fetch(`/api/maps/${map.id}/image`, {
+      method: "POST",
+      body: form,
+    });
+    setUploading(false);
+    if (!res.ok) return;
+    const data = await res.json();
+    setMap(data.map);
+  }
+
+  function deleteSelectedZone() {
+    if (!selectedZoneId) return;
+    applyMap((m) => ({
+      ...m,
+      fogZones: m.fogZones.filter((z) => z.id !== selectedZoneId),
+    }));
+    setSelectedZoneId(null);
+  }
+
+  function openPlayerWindow() {
+    const parts = window.location.pathname.split("/");
+    const locale = parts[1] === "en" || parts[1] === "es" ? parts[1] : "es";
+    const url = `${window.location.origin}/${locale}/maps/${map.id}?view=player`;
+    const win = window.open(
+      url,
+      `map-player-${map.id}`,
+      `width=${screen.availWidth},height=${screen.availHeight},left=0,top=0`,
+    );
+    win?.focus();
+  }
+
+  async function toggleEditorFullscreen() {
+    if (!editorFsRef.current) return;
+    try {
+      if (document.fullscreenElement) {
+        await document.exitFullscreen();
+      } else {
+        await editorFsRef.current.requestFullscreen();
+      }
+    } catch {
+      /* fullscreen not available */
+    }
+  }
+
+  useEffect(() => {
+    function onFsChange() {
+      setIsEditorFullscreen(document.fullscreenElement === editorFsRef.current);
+    }
+    document.addEventListener("fullscreenchange", onFsChange);
+    return () => document.removeEventListener("fullscreenchange", onFsChange);
+  }, []);
+
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        if (standalonePlayer) {
+          window.close();
+          return;
+        }
+        if (document.fullscreenElement === editorFsRef.current) {
+          e.preventDefault();
+          document.exitFullscreen().catch(() => {});
+          return;
+        }
+        setSelectedZoneId(null);
+        return;
+      }
+
+      if (standalonePlayer) return;
+
+      if (e.key === "Delete" || e.key === "Backspace") {
+        if (selectedZoneId && !(e.target instanceof HTMLInputElement)) {
+          e.preventDefault();
+          deleteSelectedZone();
+        }
+      }
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [standalonePlayer, selectedZoneId, applyMap]);
+
+  const imgW = map.imageWidth || 1000;
+  const imgH = map.imageHeight || 1000;
+
+  const toolBtn = (active: boolean) =>
+    active
+      ? "bg-[var(--accent)] text-[var(--accent-fg)]"
+      : "bg-[var(--surface-2)]";
+
+  if (standalonePlayer) {
+    return (
+      <div className="fixed inset-0 z-50 h-screen w-screen bg-[#111]">
+        {map.imageUrl ? (
+          <MapCanvas
+            imageUrl={map.imageUrl}
+            imageWidth={imgW}
+            imageHeight={imgH}
+            fogZones={fogZones}
+            viewport={viewport}
+            mode="player"
+            fullscreen
+            adaptViewport
+            showGrid={showGrid}
+            onImageLoad={(w, h) =>
+              setMap((m) => ({ ...m, imageWidth: w, imageHeight: h }))
+            }
+          />
+        ) : (
+          <div className="flex h-full items-center justify-center text-[var(--muted)]">
+            {t("noImageYet")}
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  return (
+    <div className="space-y-4">
+      <header className="flex flex-wrap items-start justify-between gap-3">
+        <div className="space-y-2">
+          <Link
+            href="/maps"
+            className="text-sm text-[var(--muted)] hover:text-[var(--accent)]"
+          >
+            ← {t("title")}
+          </Link>
+          <input
+            type="text"
+            value={map.name}
+            onChange={(e) => setMap((m) => ({ ...m, name: e.target.value }))}
+            placeholder={t("mapName")}
+            className="font-display text-2xl font-bold text-[var(--accent)] w-full max-w-md rounded-md border border-transparent bg-transparent px-1 focus:border-[var(--border)] focus:outline-none"
+          />
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          {saveMsg ? (
+            <span className="text-sm text-[var(--muted)]">{saveMsg}</span>
+          ) : null}
+          <button
+            type="button"
+            onClick={openPlayerWindow}
+            className="rounded-lg border border-[var(--border)] px-4 py-2 text-sm font-semibold hover:bg-[var(--surface-2)]"
+          >
+            {t("openPlayerWindow")}
+          </button>
+          <button
+            type="button"
+            onClick={() => save()}
+            disabled={saving}
+            className="rounded-lg bg-[var(--accent)] px-4 py-2 text-sm font-semibold text-[var(--accent-fg)] disabled:opacity-60"
+          >
+            {saving ? t("saving") : t("save")}
+          </button>
+        </div>
+      </header>
+
+      <div className="space-y-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <input
+            ref={fileRef}
+            type="file"
+            accept="image/*"
+            className="hidden"
+            onChange={(e) => {
+              const f = e.target.files?.[0];
+              if (f) uploadImage(f);
+              e.target.value = "";
+            }}
+          />
+          <button
+            type="button"
+            onClick={() => fileRef.current?.click()}
+            disabled={uploading}
+            className="rounded-md border border-[var(--border)] px-3 py-1.5 text-sm hover:bg-[var(--surface-2)] disabled:opacity-60"
+          >
+            {uploading
+              ? t("uploading")
+              : map.imageUrl
+                ? t("changeImage")
+                : t("uploadImage")}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setTool("select")}
+            className={`rounded-md px-3 py-1.5 text-sm ${toolBtn(tool === "select")}`}
+          >
+            {t("toolSelect")}
+          </button>
+          <button
+            type="button"
+            onClick={() => setTool("add")}
+            className={`rounded-md px-3 py-1.5 text-sm ${toolBtn(tool === "add")}`}
+          >
+            {t("toolAdd")}
+          </button>
+          <button
+            type="button"
+            onClick={() => setTool("pan")}
+            className={`rounded-md px-3 py-1.5 text-sm ${toolBtn(tool === "pan")}`}
+          >
+            {t("toolPan")}
+          </button>
+
+          {selectedZoneId ? (
+            <button
+              type="button"
+              onClick={deleteSelectedZone}
+              className="rounded-md border border-red-400 px-3 py-1.5 text-sm text-red-600 hover:bg-red-50"
+            >
+              {t("deleteZone")}
+            </button>
+          ) : null}
+
+          <button
+            type="button"
+            onClick={toggleShowGrid}
+            className={`rounded-md px-3 py-1.5 text-sm ${toolBtn(showGrid)}`}
+          >
+            {t("showGrid")}
+          </button>
+
+          <MapZoomControl
+            zoom={viewport.zoom}
+            onZoomChange={(zoom) => updateViewport({ ...viewport, zoom })}
+          />
+
+          <button
+            type="button"
+            onClick={saveZoom}
+            className="rounded-md border border-[var(--border)] px-3 py-1.5 text-sm hover:bg-[var(--surface-2)]"
+          >
+            {t("saveZoom")}
+          </button>
+        </div>
+
+        <p className="text-xs text-[var(--muted)]">
+          {t("gridHint")} {t("panHint")}
+        </p>
+
+        {!map.imageUrl ? (
+          <p className="rounded-lg border border-dashed border-[var(--border)] p-8 text-center text-[var(--muted)]">
+            {t("noImageYet")}
+          </p>
+        ) : (
+          <div ref={editorFsRef} className="relative bg-[#111]">
+            <button
+              type="button"
+              onClick={toggleEditorFullscreen}
+              className="absolute right-3 top-3 z-10 rounded-md border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-sm hover:bg-[var(--surface-2)]"
+            >
+              {isEditorFullscreen ? t("exitFullscreen") : t("fullscreen")}
+            </button>
+            <MapCanvas
+              imageUrl={map.imageUrl}
+              imageWidth={imgW}
+              imageHeight={imgH}
+              fogZones={fogZones}
+              viewport={viewport}
+              mode="editor"
+              tool={tool}
+              selectedZoneId={selectedZoneId}
+              showGrid={showGrid}
+              fullscreen={isEditorFullscreen}
+              onFogZonesChange={updateFogZones}
+              onSelectZone={setSelectedZoneId}
+              onViewportChange={updateViewport}
+              onImageLoad={(w, h) =>
+                setMap((m) => ({ ...m, imageWidth: w, imageHeight: h }))
+              }
+              onContainerResize={handleContainerResize}
+            />
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}

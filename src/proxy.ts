@@ -18,10 +18,10 @@ export default async function proxy(request: NextRequest) {
     return NextResponse.redirect(new URL("/es/login", request.url));
   }
 
-  const isCharactersRoute =
-    /\/(es|en)\/characters(\/|$)/.test(pathname);
+  const isProtectedRoute =
+    /\/(es|en)\/(characters|maps)(\/|$)/.test(pathname);
 
-  if (isCharactersRoute) {
+  if (isProtectedRoute) {
     const token = request.cookies.get(SESSION_COOKIE)?.value;
     const userId = token ? await verifySessionToken(token) : null;
     if (!userId) {

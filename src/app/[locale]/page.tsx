@@ -17,6 +17,11 @@ export default async function HomePage({ params }: Props) {
           ? "Crea y edita hojas de personaje con foto y equipo del compendio."
           : "Create and edit character sheets with photo and compendium gear.",
     },
+    {
+      href: "/maps",
+      title: t("nav.maps"),
+      description: t("maps.subtitle"),
+    },
     { href: "/monsters", title: t("nav.monsters"), description: t("monsters.subtitle") },
     { href: "/spells", title: t("nav.spells"), description: t("spells.subtitle") },
     { href: "/classes", title: t("nav.classes"), description: t("classes.subtitle") },

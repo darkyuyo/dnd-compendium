@@ -6,6 +6,7 @@
   "nav": {
     "home": "Inicio",
     "characters": "Personajes",
+    "maps": "Mapas",
     "monsters": "Monstruos",
     "spells": "Conjuros",
     "weapons": "Armas",
@@ -117,5 +118,35 @@
     "password": "Contraseña",
     "submit": "Entrar",
     "error": "Contraseña incorrecta."
+  },
+  "maps": {
+    "title": "Mis mapas",
+    "subtitle": "Mapas de batalla con niebla de guerra para la mesa.",
+    "newMap": "Nuevo mapa",
+    "create": "+ Crear mapa",
+    "creating": "Creando…",
+    "empty": "Aún no tienes mapas. Crea el primero para subir una imagen.",
+    "noImage": "Sin imagen",
+    "save": "Guardar mapa",
+    "saving": "Guardando…",
+    "saved": "Guardado",
+    "saveZoom": "Guardar zoom",
+    "zoomSaved": "Zoom guardado",
+    "zoomLabel": "Zoom",
+    "uploadImage": "Subir imagen",
+    "changeImage": "Cambiar imagen",
+    "uploading": "Subiendo…",
+    "toolSelect": "Seleccionar",
+    "toolAdd": "Añadir niebla",
+    "toolPan": "Mover vista",
+    "deleteZone": "Eliminar zona",
+    "showGrid": "Rejilla",
+    "fullscreen": "Pantalla completa",
+    "exitFullscreen": "Salir de pantalla completa",
+    "openPlayerWindow": "Abrir vista jugador",
+    "panHint": "Arrastra el mapa con el ratón (en Seleccionar o Mover vista) para encuadrar lo que verán los jugadores.",
+    "noImageYet": "Sube una imagen de mapa para empezar.",
+    "mapName": "Nombre del mapa",
+    "gridHint": "Calibra el zoom hasta que un cuadro de la rejilla mida 2,5 cm en pantalla, luego guarda el zoom."
   }
 }
