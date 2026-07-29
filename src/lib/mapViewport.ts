@@ -22,6 +22,41 @@ export function clampZoom(zoom: number): number {
   return percentToZoom(zoomToPercent(zoom));
 }
 
+/** Pan values that center the scaled image inside the container. */
+export function centerViewport(
+  viewport: MapViewport,
+  containerW: number,
+  containerH: number,
+  imgW: number,
+  imgH: number,
+): MapViewport {
+  if (containerW <= 0 || containerH <= 0) return viewport;
+  const scaledW = imgW * viewport.zoom;
+  const scaledH = imgH * viewport.zoom;
+  return {
+    ...viewport,
+    panX: (containerW - scaledW) / 2,
+    panY: (containerH - scaledH) / 2,
+  };
+}
+
+/** Zoom toward a container point (keeps that point fixed on screen). */
+export function zoomViewportAt(
+  viewport: MapViewport,
+  newZoom: number,
+  centerX: number,
+  centerY: number,
+): MapViewport {
+  const zoom = clampZoom(newZoom);
+  const scale = zoom / viewport.zoom;
+  return {
+    ...viewport,
+    zoom,
+    panX: centerX - (centerX - viewport.panX) * scale,
+    panY: centerY - (centerY - viewport.panY) * scale,
+  };
+}
+
 export function pointerToImagePct(
   clientX: number,
   clientY: number,
@@ -47,15 +82,15 @@ export function adaptViewportToContainer(
   viewport: MapViewport,
   containerW: number,
   containerH: number,
+  imgW: number,
+  imgH: number,
 ): MapViewport {
-  if (
-    !viewport.refWidth ||
-    !viewport.refHeight ||
-    containerW <= 0 ||
-    containerH <= 0
-  ) {
-    return viewport;
+  if (containerW <= 0 || containerH <= 0) return viewport;
+
+  if (!viewport.refWidth || !viewport.refHeight) {
+    return centerViewport(viewport, containerW, containerH, imgW, imgH);
   }
+
   const sx = containerW / viewport.refWidth;
   const sy = containerH / viewport.refHeight;
   return {

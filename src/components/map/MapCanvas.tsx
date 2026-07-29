@@ -81,7 +81,13 @@ export function MapCanvas({
 
   const displayViewport =
     adaptViewport && containerSize.w > 0 && containerSize.h > 0
-      ? adaptViewportToContainer(viewport, containerSize.w, containerSize.h)
+      ? adaptViewportToContainer(
+          viewport,
+          containerSize.w,
+          containerSize.h,
+          imgW,
+          imgH,
+        )
       : viewport;
 
   // Grid lives in image space; parent applies scale(zoom), so divide by zoom for 2.5cm on screen.

@@ -8,6 +8,10 @@ import { MapCanvas, type MapTool } from "@/components/map/MapCanvas";
 import { MapZoomControl } from "@/components/map/MapZoomControl";
 import { useMapBroadcast } from "@/hooks/useMapBroadcast";
 import { useStandalonePlayerLayout } from "@/hooks/useStandalonePlayerLayout";
+import {
+  centerViewport,
+  zoomViewportAt,
+} from "@/lib/mapViewport";
 
 type MapEditorProps = {
   initial: GameMap;
@@ -88,6 +92,53 @@ export function MapEditor({ initial, standalonePlayer = false }: MapEditorProps)
       prev.w === w && prev.h === h ? prev : { w, h },
     );
   }, []);
+
+  const imgW = map.imageWidth || 1000;
+  const imgH = map.imageHeight || 1000;
+
+  // Center map on first load before zoom has been saved.
+  useEffect(() => {
+    if (!map.imageUrl || !map.imageWidth || containerSize.w <= 0) return;
+    if (map.viewport.refWidth) return;
+    if (map.viewport.panX !== 0 || map.viewport.panY !== 0) return;
+
+    updateViewport(
+      centerViewport(map.viewport, containerSize.w, containerSize.h, imgW, imgH),
+    );
+  }, [
+    map.imageUrl,
+    map.imageWidth,
+    map.viewport.refWidth,
+    map.viewport.panX,
+    map.viewport.panY,
+    containerSize.w,
+    containerSize.h,
+    imgW,
+    imgH,
+    updateViewport,
+  ]);
+
+  function handleZoomChange(zoom: number) {
+    if (containerSize.w <= 0 || containerSize.h <= 0) {
+      updateViewport({ ...viewport, zoom });
+      return;
+    }
+    updateViewport(
+      zoomViewportAt(
+        viewport,
+        zoom,
+        containerSize.w / 2,
+        containerSize.h / 2,
+      ),
+    );
+  }
+
+  function centerView() {
+    if (containerSize.w <= 0 || containerSize.h <= 0) return;
+    updateViewport(
+      centerViewport(viewport, containerSize.w, containerSize.h, imgW, imgH),
+    );
+  }
 
   async function save(mapToSave = map) {
     setSaving(true);
@@ -202,9 +253,6 @@ export function MapEditor({ initial, standalonePlayer = false }: MapEditorProps)
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [standalonePlayer, selectedZoneId, applyMap]);
-
-  const imgW = map.imageWidth || 1000;
-  const imgH = map.imageHeight || 1000;
 
   const toolBtn = (active: boolean) =>
     active
@@ -344,10 +392,15 @@ export function MapEditor({ initial, standalonePlayer = false }: MapEditorProps)
             {t("showGrid")}
           </button>
 
-          <MapZoomControl
-            zoom={viewport.zoom}
-            onZoomChange={(zoom) => updateViewport({ ...viewport, zoom })}
-          />
+          <MapZoomControl zoom={viewport.zoom} onZoomChange={handleZoomChange} />
+
+          <button
+            type="button"
+            onClick={centerView}
+            className="rounded-md border border-[var(--border)] px-3 py-1.5 text-sm hover:bg-[var(--surface-2)]"
+          >
+            {t("centerView")}
+          </button>
 
           <button
             type="button"
