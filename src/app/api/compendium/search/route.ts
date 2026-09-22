@@ -21,7 +21,14 @@ export async function GET(request: Request) {
 
   const classSlug = searchParams.get("classSlug") || "";
 
-  type Item = { slug: string; name: string; subtitle: string; href: string };
+  type Item = {
+    slug: string;
+    name: string;
+    subtitle: string;
+    href: string;
+    castingTime?: string;
+    range?: string;
+  };
 
   let items: Item[] = [];
 
@@ -31,6 +38,8 @@ export async function GET(request: Request) {
       name: t(s.name, locale),
       subtitle: `Nivel ${s.level} · ${t(s.school, locale)}`,
       href: `/${locale}/spells/${s.slug}`,
+      castingTime: t(s.castingTime, locale),
+      range: t(s.range, locale),
     }));
   } else if (kind === "weapons") {
     items = (await getWeapons()).map((w) => ({

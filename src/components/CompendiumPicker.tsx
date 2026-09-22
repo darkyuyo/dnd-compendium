@@ -13,7 +13,14 @@ type Kind =
   | "species"
   | "backgrounds";
 
-type Item = { slug: string; name: string; subtitle: string; href: string };
+export type CompendiumItem = {
+  slug: string;
+  name: string;
+  subtitle: string;
+  href: string;
+  castingTime?: string;
+  range?: string;
+};
 
 type Props = {
   open: boolean;
@@ -22,7 +29,7 @@ type Props = {
   title: string;
   classSlug?: string;
   onClose: () => void;
-  onSelect: (item: Item) => void;
+  onSelect: (item: CompendiumItem) => void;
 };
 
 export function CompendiumPicker({
@@ -35,7 +42,7 @@ export function CompendiumPicker({
   onSelect,
 }: Props) {
   const [q, setQ] = useState("");
-  const [items, setItems] = useState<Item[]>([]);
+  const [items, setItems] = useState<CompendiumItem[]>([]);
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {

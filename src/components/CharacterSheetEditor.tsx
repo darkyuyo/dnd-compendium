@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { CharacterSpellList } from "@/components/CharacterSpellList";
-import { CompendiumPicker } from "@/components/CompendiumPicker";
+import { CompendiumPicker, type CompendiumItem } from "@/components/CompendiumPicker";
 import {
   abilityModifier,
   normalizeCharacterSheet,
@@ -55,7 +55,7 @@ type PickerState = {
     | "backgrounds";
   title: string;
   classSlug?: string;
-  onSelect: (item: { slug: string; name: string; subtitle: string; href: string }) => void;
+  onSelect: (item: CompendiumItem) => void;
 } | null;
 
 function Field({
@@ -759,8 +759,8 @@ export function CharacterSheetEditor({
                                   id: crypto.randomUUID(),
                                   level,
                                   name: item.name,
-                                  castingTime: "",
-                                  range: "",
+                                  castingTime: item.castingTime ?? "",
+                                  range: item.range ?? "",
                                   concentration: false,
                                   ritual: false,
                                   material: false,
