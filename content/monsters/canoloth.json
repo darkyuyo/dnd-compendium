@@ -1,0 +1,142 @@
+{
+  "id": "monster-canoloth",
+  "slug": "canoloth",
+  "name": {
+    "es": "Canoloth",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (yugoloth)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "120 (16d8 + 48)",
+  "speed": {
+    "es": "1 5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 10,
+    "con": 17,
+    "int": 5,
+    "wis": 17,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Investigación +3, Percepción +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frfo, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "ácido, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 19",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, infernal, telepatía 18m",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Bloqueo Dimensional",
+        "en": ""
+      },
+      "description": {
+        "es": "Otras criaturas no se pueden teletransportar a un espacio a 18m o menos del canoloth ni desde esta zona. Cualquier intento de hacerlo se malgasta.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El cano 1oth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sentidos Asombrosos",
+        "en": ""
+      },
+      "description": {
+        "es": "El canoloth no puede ser sorprendido a menos que esté incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El canoloth realiza un ataque de mordisco o con su lengua y uno con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Carro",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d6 +4) de daño cortante más 9 (2d8) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lengua",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 9 m, un objetivo. Impacto: 10 (1d12 +4) de daño perforante más 7 (2d6) de daño de ácido. Si el objetivo es Mediano o más pequeño, quedará agarrado (CD 15 para escapar), será arrastrado hasta 9 m hacia el canoloth y quedará apresado hasta que el agarre termine. El canoloth solo puede agarrar a un objetivo a la vez con su lengua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d6 +4) de daño perforante más 18 (4d8) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los canoloths son un tipo de yugoloth que los poderes malignos emplean como rastreadores y guardianes infernales. Prefieren hacer pactos para proteger tesoros valiosos y lugares importantes y siempre cumplen lo que se les pide: nada más, pero tampoco nada menos.\n\nGracias a unos sentidos lo bastante agudos como para identificar las ubicaciones de criaturas invisibles cercanas, los canoloths responden sin error ante cualquier amenaza para lo que tengan a su cargo. Además, emiten un campo de distorsión mágica que impide que las criaturas cercanas a ellos se teletransporten.\n\nLos canoloths se enfrentan a los intrusos con una fuerza rápida y terrible, proyectando sus largas lenguas cubiertas de espinas para agarrar a sus enemigos y arrastrarlos hacia sí. Lo que suceda a continuación depende del contrato. A no ser que tenga instrucciones de matar, un canoloth simplemente retiene a su prisionero. Pero si recibe la orden de hacerlo, destroza a su presa arrancándole los miembros uno a uno.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

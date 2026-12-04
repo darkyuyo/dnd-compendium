@@ -1,0 +1,177 @@
+{
+  "id": "monster-fraz-urb-luu",
+  "slug": "fraz-urb-luu",
+  "name": {
+    "es": "Fraz-Urb'luu",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "caótico malvado",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "337 (27d10 + 189)",
+  "speed": {
+    "es": "12 m, volar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 12,
+    "con": 25,
+    "int": 26,
+    "wis": 24,
+    "cha": 26
+  },
+  "savingThrows": {
+    "es": "Des +8, Con +14, Int +15, Sab +14",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +1 S, Percepción +14, Sigilo +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frlo, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; contundente, cortante y perforante de ataques no mágicos; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 24",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Indetectable",
+        "en": ""
+      },
+      "description": {
+        "es": "Fraz-Urb'luu no puede ser el objetivo de la magia de adivinación, no se le puede percibir mediante sensores de escudriñamiento mágico y no puede ser detectado por habilidades que perciban demonios o infernales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Fraz-Urb'luu puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "Fraz-Urb'luu tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Fraz-Urb'luu realiza un ataque de mordisco y asesta dos puñetazos, y también utiliza su terror fantasmal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 3m, un objetivo. Impacto: 19 (3d6 +9) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Puñetazo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 3 m, un objetivo. Impacto: 22 (3d8 +9) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Fraz-Urb'luu lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 23): A voluntad: alterar el propio aspecto (puede volverse Mediano al cam-biar su apariencia), detectar magia, disipar magia.fuerzafantasmal 3jdla cada uno: apariencia, engañar, ilusión programada 1/día cada uno: alterar los recuerdos, proyectar imagen",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Terror fantasmal",
+        "en": ""
+      },
+      "description": {
+        "es": "Fraz-Urb'luu hace objetivo a una criatura que pueda ver a 36m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 23 o sufrirá 16 (3d10) de daño psfquico y, hasta el final de su siguiente turno, quedará asustado de Fraz-Urb'luu.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Fraz-Urb'luu puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Fraz-Urb'luu recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cola",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 4,5 m, un objetivo. Impacto: 20 (2d10 +9) de daño de fuerza. Si el objetivo es una criatura Grande o más pequeña, también quedará agarrada (CD 24 para escapar) y apresada hasta que el agarre termine. Fraz-Urb'luu solo puede agarrar a una criatura con la cola a la vez. Terror (cuesta 2 acciones). Fraz-Urb'luu usa su terror fantasmal.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Fraz-Urb'luu es el Príncipe del Engaño y el señor demoníaco de las ilusiones. Utiliza numerosos ardides y su astucia demoníaca para manipular a sus enemigos (tanto mortales como infernales) de forma que cumplan su voluntad. Fraz-Urb'luu puede crear parajes oníricos e ilusiones capaces de engañar hasta a los enemigos más perspicaces.\n\nDespués de pasar siglos encarcelado debajo del Castillo Falcongrís, en el mundo de Oerth, Fraz-Urb'luu se ha dedicado a recobrar lentamente su poder en el Abismo. Busca las piezas del legendario bastón de poder que le arrebataron quienes lo encarcelaron, y obliga a sus siervos a hacer lo propio.\n\nLa verdadera forma del Príncipe del Engaño es similar a una gran gárgola de unos 3,5 m de altura con un cuello largo y musculoso, un rostro sonriente enmarcado por orejas largas y puntiagudas y cabello lacio y oscuro, y alas de murciélago que reposan sobre sus fuertes hombros. Sin embargo, puede adoptar otras formas que van desde lo aterrador hasta lo hermoso.\n\nMuchos de los sectarios de Fraz-Urb'luu ni siquiera son conscientes de que sirven al Príncipe del Engaño, pues creen que su amo es un benefactor que otorga deseos, un dios o celestial olvidado o incluso otro infernal. Fraz-Urb'luu se hace pasar por todos estos y por muchos más. Sobre todo, gusta de perjudicar a sus adversarios infernales manipulando a cazadores de demonios, a los que lleva a cometer atrocidades cada vez mayores en nombre de sus causas y, al final, les revela su verdadera naturaleza antes de reclamar su alma.\n\nLa guarida de fraz-urb'luu\n\nLa guarida de Fraz-Urb'luu se encuentra en el reino abisal del Corazón de la Oquedad, una llanura cubierta de polvo blanco en la que apenas hay estructuras. La guarida en sí es la ciudad de Zoragmelok, una fortaleza circular rodeada de muros de adamantina rematados con filos y ganchos. Numerosas torres en espiral se alzan sobre cúpulas retorcidas y vastos anfiteatros formando un paisaje urbano surrealista y desorientador.\n\nEl valor de desafío de Fraz-Urb'luu es de 24 (62000 PX) mientras está en su guarida.\n\n1'2.7\n\nAcciones en guarida\n\nEn la posición 20 del orden de iniciativa (perdiendo empates\n\nde iniciativa), Fraz-Urb'luu puede realizar una de las siguien\n\ntes acciones en guarida; no puede realizar la misma acción\n\ndos asaltos seguidos:\n\nAflicción psíquica. Fraz-Urb'luu crea una ráfaga de aflicción.\n\nTodas las criaturas a las que pueda ver dentro de la gua\n\nrida deberán superar una tirada de salvación de Sabiduría\n\ncon CD 23 o recibirán 33 (6d10) de daño psíquico.\n\nConjurar muros y puertas. Fraz-Urb'luu hace que hasta\n\ncinco puertas de la guarida se conviertan en muros.\n\nTambién hace que aparezca esa misma cantidad de\n\npuertas en muros en los que antes no había ninguna.\n\nSimulacro. Fraz-Urb'luu elige un humanoide que esté en\n\nla guarida y crea instantáneamente un simulacro de esa\n\ncriatura (como si hubiera usado el conjuro simulacro).\n\nEl simulacro obedece las órdenes de Fraz-Urb'luu y se\n\ndestruye en la siguiente posición 20 del orden de iniciativa.\n\nEFECTOS REGIONALES\n\nLa región en la que se encuentra la guarida de Fraz-Urb'luu\n\nestá alterada por su magia, que provoca uno o más de los\n\nsiguientes efectos:\n\nCaminos tortuosos. Los caminos y senderos a 9 km\n\no menos de la guarida se vuelven tortuosos y se cruzan\n\nentre sí, lo que dificulta enormemente orientarse\n\npor la zona.\n\nPunzadas nostálgicas. Las criaturas inteligentes a 1,5 km\n\no menos de la guarida ven numerosas alucinaciones de\n\namigos y camaradas muertos hace mucho tiempo que\n\nse desvanecen casi al instante después de mirarlas.\n\nReino cautivador. A 9 km o menos de la guarida,\n\ntodas las pruebas de Carisma (Persuasión) y Sabiduría\n\n(Perspicacia) tienen desventaja, y todas las pruebas\n\nde Carisma (Engaño) y Carisma (Interpretación)\n\ntienen ventaja.\n\nSi Fraz-Urb'luu muere, estos efectos se desvanecen a lo largo\n\nde ldlO días.\n\nSectarios de fraz-urb'luu\n\nFraz-Urb'luu otorga a sus seguidores el atributo Ojo de Mentiroso.\n\nOjo de Mentiroso. Esta criatura tiene ventaja en las pruebas de Sabiduría (Percepción o Perspicacia).\n\nComo acción adicional, la criatura detecta la ubicación de todas las ilusiones y criaturas ocultas a 4,5 m o menos de ella.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

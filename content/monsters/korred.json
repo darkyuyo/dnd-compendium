@@ -1,0 +1,129 @@
+{
+  "id": "monster-korred",
+  "slug": "korred",
+  "name": {
+    "es": "Korred",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeño,",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico neutral",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "93 (11d6 + 55)",
+  "speed": {
+    "es": "9 m, excavar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 23,
+    "dex": 14,
+    "con": 20,
+    "int": 10,
+    "wis": 15,
+    "cha": 9
+  },
+  "skills": {
+    "es": "Atletismo +9, Percepción +5, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "senses": {
+    "es": "sentir vibraciones 36 m, visión en la oscuridad 36 m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "enano, gnomo, infracomún, silvano, terrano",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Camuflarse en la Piedra",
+        "en": ""
+      },
+      "description": {
+        "es": "El korred tiene ventaja en las pruebas de Destreza (Sigilo) realizadas para esconderse en terrenos rocosos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El korred realiza dos ataques con su garrote grande o piedra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garrote grande",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 1,5 m, un objetivo. Impacto: 10 (1d8 +6) de daño contundente o 19 (3d8 +6) de daño contundente si el korred está en el suelo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Piedra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +9 a impactar, alcance 18f36 m, un objetivo. Impacto: 10 (1d8 +6) de daño contundente o 19 (3d8 +6) de daño contundente si el korred está en el suelo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El korred lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13): A voluntad: comunión con la naturaleza (como una acción), fundirse con la piedra, moldear la piedra 1/día: baile irresistible de Otto",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Ordenar al cabello",
+        "en": ""
+      },
+      "description": {
+        "es": "El korred tiene al menos una cuerda de 15 m que le sale del pelo. El korred ordena a una de esas cuerdas que esté a 9 m o menos de él que se mueva hasta 6 m y enmarañe a una criatura Grande o más pequeña que el korred pueda ver. El objetivo deberá superar una tirada de salvación de Destreza con CD 13 o quedará agarrado por la cuerda (CD 13 para escapar). Hasta que el agarre termine, el objetivo estará apresado. El korred puede usar una acción adicional para soltar al objetivo, que también se liberará si el korred muere o queda incapacitado. Las cuerdas de pelo de korred tienen una CA de 20 y 20 puntos de golpe. Recuperan 1 punto de golpe al principio de cada turno del korred mientras la cuerda tenga al menos 1 punto de golpe y el korred esté vivo. Si la cuerda llega a 0 puntos de golpe, se destruye.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los korreds son feéricos impredecibles y misteriosos que tienen un vínculo muy fuerte con la tierra y la roca. Su pelo mágico y su entendimiento místico de los minerales hace que los enanos caza tesoros y otras criaturas que buscan riquezas bajo tierra acudan a los korreds.\n\nSon bastante solitarios, pero a veces confraternizan con otras criaturas elementales de la tierra, como los galeb duhr (consulta el Manual de Monstruos). Suelen reunirse con otros korreds para realizar danzas ceremoniales en las que usan piedras a modo de instrumentos que golpean con sus pezuñas y garrotes. En las profundidades del Plano Material, los korreds suelen rehuir a otras criaturas, pero se vuelven agresivos si se sienten ofendidos o el ruido de las actividades mineras les molesta.\n\nLos korreds son capaces de lanzar rocas mucho más grandes de lo que podría parecer, además de moldear la piedra como si fuese arcilla y deslizarse entre las rocas. Además, con solo pisar el suelo, adquieren una fuerza sobrenatural.\n\nCabello mágico\n\nLos korreds tienen el cuerpo cubierto de pelo, pero el que crece en sus cabezas es mágico. Si se corta, se transforma en el material que se utilizó para cortarlo. Los korreds suelen utilizar cizallas de hierro para cortar grandes trozos de su cabello mágico y después trenzan los mechones para crear cuerdas de hierro que pueden manipular, a las que dan vida para que se enreden o aten alrededor de criaturas u objetos. Para los korreds, su cabellera es motivo de orgullo y se ofenden enormemente si alguien intenta cortarla sin permiso.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

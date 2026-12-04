@@ -7,7 +7,7 @@ export const LocalizedStringSchema = z.object({
 
 export type LocalizedString = z.infer<typeof LocalizedStringSchema>;
 
-export const SourceSchema = z.enum(["phb2024", "mm", "ravenloft", "other"]);
+export const SourceSchema = z.enum(["phb2024", "mm", "ravenloft", "multiverso", "other"]);
 export type Source = z.infer<typeof SourceSchema>;
 
 export const SpellSchema = z.object({
@@ -48,6 +48,8 @@ export const MonsterSchema = z.object({
   type: LocalizedStringSchema,
   alignment: LocalizedStringSchema,
   armorClass: z.number(),
+  /** What the AC comes from, e.g. "armadura natural". */
+  armorNote: LocalizedStringSchema.optional(),
   hitPoints: z.string(),
   initiative: z.string().optional(),
   speed: LocalizedStringSchema,

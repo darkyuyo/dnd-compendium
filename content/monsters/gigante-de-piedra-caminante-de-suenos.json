@@ -1,0 +1,118 @@
+{
+  "id": "monster-gigante-de-piedra-caminante-de-suenos",
+  "slug": "gigante-de-piedra-caminante-de-suenos",
+  "name": {
+    "es": "Gigante de piedra caminante de sueños",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Gigante",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico neutral",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "161 (14d12 + 70)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 23,
+    "dex": 14,
+    "con": 21,
+    "int": 10,
+    "wis": 8,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Des +6, Con +9, Sab +3 Habílídades: Atletismo +14, Percepción +3",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 13",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, gigante",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Encanto del Caminante de Sueños",
+        "en": ""
+      },
+      "description": {
+        "es": "Los enemigos que empiecen su turno a 9 m o menos del gigante deberán realizar una tirada de salvación de Carisma con CO 13 si el gigante no está incapacitado. Si la falla, la criatura quedará hechizada por el gigante. Una criatura hechizada de esta manera puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si supera la tirada de salvación, será inmune al encanto del ca minante de sueños de este gigante durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante realiza dos ataques con su garrote grande o piedra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garrote grande",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 4,5 m, un objetivo. Impacto: 24 (4d8 +6) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Piedra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +10 a impactar, alcance 18/72 m, un objetivo. Impacto: 22 (3d10 +6) de daño contundente. Si el objetivo es una criatura, deberá superar una tirada de salvación de Fuerza con CD 17 o será derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Toque petrificador",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante toca una criatura Mediana o más pequeña a la que haya hechizado y que esté a 3 m o menos de él. El objetivo deberá hacer una tirada de salvación de Constitución con CO 17. Si la falla, el objetivo quedará petrificado y el gigante podrá adherirlo a su cuerpo de piedra. Los conjuros como restablecimiento mayor o similares que sirven para deshacer la petrificación no tienen ningún efecto sobre una criatura petrificada que esté adherida al gigante, a menos que el gigante esté muerto. Si es el caso, la magia funcionará como de costumbre: liberará a la criatura petrificada y acabará con el estado de petrificado que sufría.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Para los gigantes de piedra, la superficie del mundo es un reino extraño: es fluctuante y efímera, y está expuesta a los fuertes vientos y la lluvia repentina. Al ser tan increíblemente cambiante como un sueño, la consideran como tal. Como nada en ella es permanente, nada es real. Lo que suceda en la superficie no importa. Las promesas y los acuerdos no tienen por qué cumplirse, y la vida e incluso el arte tienen menos valor allí.\n\nEn ocasiones, los gigantes de piedra emprenden búsquedas \"oníricas\" por la superficie en busca de inspiración para su arte, para paliar el hastío acumulado durante décadas o por simple curiosidad. Algunos de estos gigantes acaban perdiéndose en el sueño, mientras que otros son desterrados a la superficie como castigo. Independientemente de cómo hayan acabado en la superficie, si no encuentran un refugio bajo la piedra, podrían convertirse en caminantes de sueños.\n\nLos caminantes de sueños ocupan un extraño lugar de respeto fuera del ordning de los gigantes de piedra. Aunque se les considera marginados, su familiaridad con el mundo de la superficie los convierte en guías valiosos y sus conocimientos pueden ayudar a otros gigantes de piedra a comprender los peligros de habitar un sueño.\n\nLos caminantes de sueños se disocian de la realidad debido al aislamiento, la vergüenza y un entorno que les resulta completamente ajeno. Sus delirios acaban tiñendo la realidad que los rodea y afectan a otras criaturas que se acercan demasiado. Al creer que viven en un sueño y que sus acciones no tienen consecuencias reales, actúan como les place y se convierten en verdaderas fuerzas del caos. En sus viajes por el mundo, van acumulando objetos y criaturas que les parecen especialmente importantes. Con el tiempo, estas cosas se pegan a su cuerpo y quedan incrustadas en la piedra.\n\nIfi",
+    "en": ""
+  },
+  "source": "multiverso"
+}

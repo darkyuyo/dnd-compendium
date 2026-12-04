@@ -1,0 +1,140 @@
+{
+  "id": "monster-eladrin-de-verano",
+  "slug": "eladrin-de-verano",
+  "name": {
+    "es": "Eladrin de verano",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico (elfo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico neutral",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "165 (22d8 + 66)",
+  "speed": {
+    "es": "1 5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 21,
+    "con": 16,
+    "int": 14,
+    "wis": 12,
+    "cha": 18
+  },
+  "skills": {
+    "es": "Atletismo +8, Intimidación +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "fuego",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 9",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, elfo, silvano",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Presencia Temible",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que no sea un eladrin que empiece su turno a 18 m o menos de él deberá realizar una tirada de salvación de Sabidurfa con CD 16. Si la falla, quedará asustada del eladrin durante 1 minuto. Una criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si una criatura supera la tirada de salvación o el efecto termina para ella, será inmune a la Presencia Temible de cualquier eladrin durante las siguientes 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El eladrin tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque mcíltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El eladrin realiza dos ataques con su espada larga o su arco largo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 13 (2d8 +4) de daño cortante o 1S (2d10 +4) de dai'io cortante si se usa a dos manos, más 9 (2d8) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +9 a impactar, alcance 4Sf180 m, un objetivo. Impacto: 14 (2d8 + S) de daño perforante más 9 (2d8) de daño de fuego.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso fetrico (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El eladrin se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 9 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": ""
+      },
+      "description": {
+        "es": "El eladrin suma 3 a su CA contra un ataque cuerpo a cuerpo que le fuera a impactar. Para poder hacer esto, debe ver a su atacante y estar empui'lando un arma cuerpo a cuerpo.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Cuando se enfadan, los eladrins entran en su forma de verano, un estado ardiente de intensa agitación que los transforma en guerreros agresivos y ansiosos por desatar su ira. La magia responde a su furia y mejora su habilidades de lucha, ayudándolos a moverse con asombrosa rapidez y a atacar con una fuerza formidable.\n\nI I7 II8",
+    "en": ""
+  },
+  "source": "multiverso"
+}

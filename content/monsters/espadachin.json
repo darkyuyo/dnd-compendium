@@ -1,0 +1,115 @@
+{
+  "id": "monster-espadachin",
+  "slug": "espadachin",
+  "name": {
+    "es": "Espadachín",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura de cuero, Defensa Elegante",
+    "en": ""
+  },
+  "hitPoints": "66 (12d8 + 12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 18,
+    "con": 12,
+    "int": 14,
+    "wis": 11,
+    "cha": 15
+  },
+  "skills": {
+    "es": "Acrobacias +8, Atletismo +5, Persuasión +6",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "uno cualquiera (normalmente común)",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Defensa Elegante",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras el espadachín no porte escudo y no lleve armadura o tenga armadura ligera, su CA incluye su modificador por Carisma.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El espadachín realiza un ataque con su daga y dos con su estoque.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +6 a impactar, alcance 1,5 m o 6/18 m a distancia, un objetivo. Impacto: 6 (1d4 +4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estoque",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Pies ligeros",
+        "en": ""
+      },
+      "description": {
+        "es": "El espadachín realiza las acciones de Correr o Destrabarse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los espadachines son sinvergüenzas encantadores que viven conforme a sus propios códigos de honor. Anhelan la fama, suelen verse envueltos en líos amorosos y se ganan la vida como piratas y corsarios sin quedarse mucho tiempo en el mismo sitio.\n\nMuchos espadachines tienen una costumbre con la que embellecen sus acciones para resultar más memorables. Puedes tirar en la tabla \"Costumbres de los espadachines\" o elegir una opción para encontrar la costumbre más adecuada para un espadachín.\n\nCostumbres de los espadachines\n\nd8: Costumbre\n\n• 1. Guiña un ojo y muestra una sonrisa encantadora.\n\n• 2. Hace reverencias de forma teatral.\n\n• 3. Voltea su daga en el aire constantemente.\n\n• 4. Termina las frases con un escandaloso \"¡jajá!\".\n\n• 5. Canta salomas pegadizas.\n\n• 6. Mueve hábilmente una moneda de plata entre los dedos.\n\n• 7. Lanza insultos originales.\n\n• 8. Hace florituras al atacar con el estoque.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

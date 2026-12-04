@@ -1,0 +1,108 @@
+{
+  "id": "monster-desgarrador-gris",
+  "slug": "desgarrador-gris",
+  "name": {
+    "es": "Desgarrador gris",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica neutral",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "189 (18d10 + 90)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 13,
+    "con": 20,
+    "int": 3,
+    "wis": 6,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Fue +8, Con +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +2",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 12 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El desgarrador gris realiza un ataque de mordisco y dos con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 3 m, un objetivo. Impacto: 13 (2d8 +4) de daño cortante, más 10 (3d6) de daño contundente si el objetivo está derribado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 17 (2d12 +4) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, deberá superar una tirada de salvación de Fuerza con CD 16 o será derribada.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Rabia sangrienta",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el desgarrador gris reciba daño, realizará un ataque con sus garras contra una criatura aleatoria que esté a su alcance y que no sea su amo.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "A los desgarradores grises les mueve un impulso curioso. Pese a su tamaño descomunal y su gran apetito, lo que de verdad anhelan es forjar un vínculo con una criatura inteligente y protegerla con su vida. La gran fuerza y ferocidad de los desgarradores grises hacen de ellos guardianes temibles, pero carecen de astucia.\n\nPara reproducirse, estas criaturas desarrollan nódulos en el cuerpo: son sus futuras crías, que al alcanzar la madurez se desprenden para llevar una vida independiente. Los desgarradores no cuidan de sus crías y tampoco se juntan con otros de su especie, pero tienen una necesidad abrumadora de forjar un vínculo con una criatura inteligente. Al encontrar a un amo que les convenza, cantan emitiendo un grito extraño y gorjean te al tiempo que arañan la tierra y hacen muestras de deferencia. Una vez formado el vínculo, el desgarrador gris sirve a su amo con devoción.\n\nPese a que puede ser un gran aliado, siempre será impredecible. En combate, lucha ferozmente y nunca daña voluntariamente a su amo, pero fuera de la batalla puede causar dificultades considerables. Podría seguir a su amo aunque le diga que se esté quieto, destrozar su casa, hacer agujeros en el casco de un barco, atacar por celos o algo peor.\n\nLa tabla \"Peculiaridades de los desgarradores grises\" presenta posibles características que puedes elegir voluntaria o aleatoriamente.\n\nPeculiaridades de los desgarradores\n\nGRISES\n\ndl2 Peculiaridad\n\nOdia a los caballos y otras monturas.\n\n• 2. Ruge con fuerza cuando alguien toca a la criatura a la que está vinculado.\n\n• 3. Es muy cariñoso.\n\n• 4. Arranca árboles y se los come.\n\n• 5. Sus flatulencias son terribles y lacrimógenas.\n\n• 6. Le lleva carne a la criatura con la que está vinculada.\n\n• 7. Excava compulsivamente.\n\n• 8. Ataca a los carros y carretas como si fueran monstruos terribles.\n\n• 9. Aúlla cuando llueve.\n\n• 10. Gime lastimeramente cuando está oscuro.\n\n• 11. Entierra los tesoros que encuentra.\n\n• 12. Persigue pájaros y salta para atraparlos, ajeno a la destrucción que causa.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

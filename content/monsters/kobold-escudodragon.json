@@ -1,0 +1,128 @@
+{
+  "id": "monster-kobold-escudodragon",
+  "slug": "kobold-escudodragon",
+  "name": {
+    "es": "Kobold escudodragón",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequef!o,",
+    "en": ""
+  },
+  "type": {
+    "es": "Dragón",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "cuero, escudo",
+    "en": ""
+  },
+  "hitPoints": "44 (8d6 + 16)",
+  "speed": {
+    "es": "6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 15,
+    "con": 14,
+    "int": 8,
+    "wis": 9,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Percepción +1",
+    "en": ""
+  },
+  "resistances": {
+    "es": "consulta Resistencia Dragontina más abajo",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, dracóníco",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en Manada",
+        "en": ""
+      },
+      "description": {
+        "es": "El kobold tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del kobold se encuentra a 1,5 m o menos de la criatura y no está incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Corazón del Dragón",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el kobold está asustado o paralizado por un efecto que permita hacer una tirada de salvación, podrá repetirla al principio de su turno para poner fin al efecto tanto en él como en el resto de kobolds que estén a 9 m o menos. Cualquier kobold que se beneficie de este atributo (incluido el escudodragón) tiene ventaja en su siguiente tirada de ataque.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Dragontina",
+        "en": ""
+      },
+      "description": {
+        "es": "El kobold tiene resistencia a un tipo de daño en función del color del dragón que le haya concedido poder (elige o tira 1d10): 1-2, ácido (negro o cobre); 3-4, frío (blanco o plata); 5-6, fuego (rojo, oro u oropel); 7-8, relámpago (azul o bronce); 9-10, veneno (verde).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el kobold tiene desventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El kobold realiza dos ataques con su lanza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +3 a impactar, alcance 1,5 m o 6(18 m a distancia, un objetivo. Impacto: 4 (1d6 +1) de daño perforan te o 5 (1d8 +1) de daño perforante si se usa a dos manos en un ataque cuerpo a cuerpo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los kobolds escudodragón son héroes de su pueblo. Casi todos los escudodragón comienzan siendo kobolds normales, hasta que un dragón los elige y les concede poder para proteger sus huevos. Una vez cada varios años, nace un kobold con una versión innata de las características de los escudodragón. En ambos casos, un kobold escudodragón es hábil en el combate cuerpo a cuerpo y lleva consigo un escudo de escamas de dragón. Además, está cubierto de cicatrices de combates a muerte.\n\nLos escudodragón ocupan un lugar de honor entre quienes veneran a los dragones, pero, al ser kobolds en el fondo, la mayoría piensan que no son dignos de su estatus e intentan demostrar desesperadamente su valía. No obstante, también tienen la capacidad de unirse frente a una muerte segura e inspirar a otros para que los acompañen a la batalla.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

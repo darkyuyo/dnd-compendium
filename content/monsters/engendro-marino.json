@@ -1,0 +1,100 @@
+{
+  "id": "monster-engendro-marino",
+  "slug": "engendro-marino",
+  "name": {
+    "es": "Engendro marino",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 11,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "32 (5d8 + 10)",
+  "speed": {
+    "es": "6 m, nadar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 8,
+    "con": 15,
+    "int": 6,
+    "wis": 10,
+    "cha": 8
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende acuano y común, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Parcialmente Anfibio",
+        "en": ""
+      },
+      "description": {
+        "es": "El engendro marino puede respirar tanto dentro del agua como fuera de ella, pero necesita sumergirse en el mar al menos una vez al día durante 1 minuto para evitar ahogarse.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El engendro marino realiza dos ataques sin armas y uno con su anatomía pisciforme.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ataque sin armas",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d4 +2) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Anatomía pisciforme",
+        "en": ""
+      },
+      "description": {
+        "es": "El engendro marino utiliza una de las siguientes opciones (elige una o tira 1d6): 1-2: Mordisco. Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d4 +2) de daño perforante. 3-4: Púas venenosas. Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, una criatura. Impacto: 3 (1d6) de daño de veneno y el objetivo deberá superar una tirada de salvación de Constitución con CD 12 o quedará envenenado durante 1 minuto. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. 5-6: Tentáculo. Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 3 m, un objetivo. Impacto: 5 (1d6 +2) de daño contundente y el objetivo quedará agarrado (CD 12 para escapar) si es una criatura Mediana o más pequeña. Hasta que el agarre termine, el engendro no podrá usar este tentáculo contra otro objetivo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Muchas de las historias que se narran en las salomas y que van de boca en boca por las tabernas de los puertos hablan de gente que se perdió en el mar, pero que no solo se ahogó y desapareció. El océano se llevó a algunos desafortunados que ahora viven como engendros marinos y aparecen entre las olas a modo de reflejos torturados de su antiguo ser. Están cubiertos de una costra de coral, los percebes se aferran a su fría piel y los pulmones que otrora estuvieron llenos de aire ahora pueden respirar también bajo el agua.\n\nLas historias proporcionan un sinfín de motivos para estas extrañas transformaciones. Desaconsejan, por ejemplo, enamorarse de un elfo marino o de un sirénido, desafiar las tormentas con la esperanza de hacerse con una buena pesca o entregar el corazón a un dios marino. Estos relatos admonitorios esconden la auténtica verdad: las cosas que merodean bajo las olas pretenden hacerse con los corazones y las mentes de los moradores de la superficie.\n\nKrakens, morkoths, sagas de los mares, marids, gigantes de las tormentas, dragones tortuga (los morkoths aparecen en este libro; los otros están en el Manual de Monstruos)... Todas estas criaturas y muchas otras pueden marcar a los mortales como si fueran su propiedad y convertirlos en sus secuaces. Los desafortunados podrían verse sometidos a uno de estos amos por un mal acuerdo o ser las víctimas de la maldición de uno de ellos. Una vez que ha adquirido una forma acuática, un engendro marino no podrá abandonar el agua durante mucho tiempo sin tentar a la muerte.\n\nLos engendros marinos pueden tener aspectos muy diversos. Los hay con un tentáculo por brazo, la mandíbula de un tiburón, las púas de un erizo de mar, la aleta de una ballena, Jos ojos de un pulpo, el pelo de algas marinas o cualquier combinación de rasgos por el estilo. Algunas de estas partes del cuerpo de seres acuáticos les proporcionan capacidades especiales.\n\nLos ENGENDROS MARINOS DE ROCAS\n\nMoradas\n\nQuienes visitan el archipiélago conocido como las Rocas Moradas (en el escenario de los Reinos Olvidados) se percatarán de un hecho curioso sobre los habitantes humanos de estas islas: no hay niños ni ancianos entre ellos. Esto se debe a que los bebés de los isleños se entregan a un kraken (consulta el Manual de Monstruos) llamado Slarkrethel. La experiencia transforma a los niños en fanáticos consagrados al kraken. Regresan del mar como humanos, pero cuando llegan a una edad avanzada, se transforman en engendros marinos y se reúnen con su maestro en las profundidades. Algunos niños regresan tras haber sufrido transformaciones parciales y deben esconderse de los forasteros hasta que se transforman por completo para guardar el secreto de las Rocas Moradas.\n\nLos sacerdotes del kraken (en este libro) se ocupan de los feligreses de la criatura. La mayoría de los sacerdotes han nacido en las islas, pero algunos son otro tipo de criaturas que viven en las aguas que rodean las Rocas Moradas, como sirénidos o merrows (ambos aparecen en el Manual de Monstruos) o incluso elfos marinos.\n\nII9",
+    "en": ""
+  },
+  "source": "multiverso"
+}

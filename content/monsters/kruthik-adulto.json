@@ -1,0 +1,110 @@
+{
+  "id": "monster-kruthik-adulto",
+  "slug": "kruthik-adulto",
+  "name": {
+    "es": "Kruthik adulto",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "39 (6d8 + 12)",
+  "speed": {
+    "es": "12 m, excavar 6 m, trepar 12m Habilídades: Percepción +5",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 16,
+    "con": 15,
+    "int": 7,
+    "wis": 12,
+    "cha": 8
+  },
+  "senses": {
+    "es": "sentir vibraciones 18 m, visión en la oscuridad 18 m, Percepción pasiva lS",
+    "en": ""
+  },
+  "languages": {
+    "es": "kruthik",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en Manada",
+        "en": ""
+      },
+      "description": {
+        "es": "El kruthík tiene ventaja en una tirada de ataque contra una criatura sí al menos uno de los aliados del kruthik se encuentra a 1,5 m o menos de la criatura y no está incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Excavador",
+        "en": ""
+      },
+      "description": {
+        "es": "El kruthík puede excavar a través de roca sólida a la mitad de su velocidad excavando y deja a su paso un túnel de 1,5 m de diámetro.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El kruthík realiza dos ataques de puñalada o púa.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Puñalada",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a werpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Púa",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +5 a impactar, alcance 6/18 m, un objetivo. Impacto: 5 (1 d4 +3) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los kruthiks son reptiles cubiertos de quitina que cazan en manada y anidan en extensas madrigueras subterráneas. Acuden a las fuentes de calor, como las forjas enanas y los estanques de lava derretida, y cavan sus guaridas lo más cerca posible de esos lugares. Conforme avanza su excavación, van dejando atrás túneles, lo que suele ser el primer indicio de que hay una colmena de kruthiks cerca. Los kruthiks también aprovechan las cámaras subterráneas ya formadas y las incorporan a sus guaridas cuando tengan la posibilidad.\n\nLos kruthiks se comunican mediante siseos y chasquidos. Normalmente, estos sonidos se suelen escuchar antes de un ataque de kruthiks. Cuando invaden su guarida, los guardias kruthiks golpean repetidamente el suelo de piedra con sus afiliadas patas para alertar al resto de la colmena.\n\nAdemás de tener un sentido del olfato muy desarrollado, los kruthiks ven en la oscuridad y pueden detectar vibraciones en la tierra que les rodea. El olor de sus compañeros muertos les sirve de advertencia y evitan las zonas en las que hayan caído muchos otros kruthiks. Acabar con un número significativo de kruthiks en una zona puede hacer que el resto de la colmena se traslade a otra parte.\n\nAunque pueden alimentarse de carroña, los kruthiks prefieren presas vivas. Con sus extremidades afiladas, empalan a sus enemigos hasta la muerte y después muelen la carne y los huesos con sus fuertes mandíbulas, capaces de masticar piedras. Cuando varios kruthiks acorralan a un solo enemigo, sienten un frenesí y se vuelven aún más letales.\n\nLos kruthiks toleran la presencia de autómatas, cienos, elementales y muertos vivientes, y los utilizan para ayudarles a proteger su colmena. Son lo bastante inteligentes como para tapar con barricadas algunos túneles y cavar otros nuevos para mantener a sus vecinos lejos de sus huevos.\n\nKruthik joven\n\nLos kruthiks nacen de huevos puestos por hembras adultas. Cada huevo mide más o menos como una cabeza de humano adulto y eclosiona transcurrido un mes. Las crías diminutas de kruthik son inofensivas y rara vez se alejan del nido. Se alimentan principalmente de despojos y de otras crías. Al cabo de un mes, los supervivientes se convierten en kruthiks jóvenes lo bastante grandes como para cazar y defenderse.\n\nKruthik adulto\n\nPara que un kruthikjoven llegue al tamaño de un adulto, necesita seis meses de alimentación constante. La esperanza de vida natural de un kruthik adulto suele ser de unos siete años.\n\nA los kruthiks adultos les salen protuberancias afiladas en las patas. Si no pueden alcanzar al enemigo con sus garras, lanzan estas púas del tamaño de dagas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

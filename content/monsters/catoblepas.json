@@ -1,0 +1,94 @@
+{
+  "id": "monster-catoblepas",
+  "slug": "catoblepas",
+  "name": {
+    "es": "Catoblepas",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "84 (8d10 + 40)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 12,
+    "con": 21,
+    "int": 3,
+    "wis": 14,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 15 ldiomas: -",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Hedor",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que no sea un catoblepas y que empiece su turno a 3 m o menos del catoblepas deberá superar una tirada de salvación de Constitución con CD 16 o quedará envenenada hasta el principio del siguiente turno de la criatura. Si la supera, la criatura será inmune al Hedor de cualquier catoblepas durante 1 hora.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cola",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 3 m, un objetivo. Impacto: 21 (5d6 +4) de daño contundente y el objetivo deberá superar una tirada de salvación de Constitución con CD 16 o quedará aturdido hasta el principio del siguiente turno del catoblepas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo mortal (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El catoblepas hace objetivo a una criatura que pueda ver a 9 m o menos de él. El objetivo deberá hacer una tirada de salvación de Constitución con CD 16; sufrirá 36 (8d8) de daño necrótico si la falla o la mitad del daño si la supera. Si la falla por 5 o más, en vez de eso, el objetivo recibirá 64 de daño necrótico. El objetivo muere si este rayo reduce sus puntos de golpe a 0.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El catoblepas, un conglomerado de partes hinchadas de búfalo, dinosaurio, jabalí e hipopótamo, es tan repugnante como los asquerosos pantanos en los que habita. Pese a su grotesca fisiología, un catoblepas muestra un comportamiento similar al de un animal natural y se pasea por su pantanoso hogar mordisqueando las plantas que le gustan, comiendo un poco carroña de vez en cuando y revolcándose en el lodo. Es posible encontrar a un catoblepas con la pareja que ha elegido de por vida y, en ocasiones, con una cría. Un catoblepas ataca a cualquiera que se le acerque demasiado, en especial si está protegiendo a su progenie.\n\nEl hedor de un catoblepas, similar al olor de un cadáver mezclado con gas de los pantanos y almizcle de mofeta, lo delata como un ser mucho más terrible de lo que sugiere su aspecto. Cuando ataca, un catoblepas muestra todo el alcance de su horrenda naturaleza. El cuello serpentino de la criatura apenas es capaz de elevar su cabeza, pero una mirada de sus ojos henchidos de sangre puede pudrir la carne. Al final de su cola posee un garrote que puede afectar tanto al cuerpo como al alma si alcanza de pleno a su objetivo, dejando a la víctima incapacitada para actuar mientras el catoblepas devora su cuerpo.\n\nTerritorio corrompido\n\nLa naturaleza de un catoblepas como criatura de enfermedades y putrefacción hace que el hábitat pantanoso en el que habita adquiera características similares a las suyas. Ese terreno húmedo se vuelve sombrío, enmarañado y más fétido de lo que lo era antes. Las cualidades beneficiosas del entorno se degradan, como las plantas curativas y el agua limpia, mientras que los gases del pantano adquieren algunas cualidades de la corrupción del catoblepas. Los animales de la zona se vuelven más agresivos y son más proclives a enfermar. Cerca del territorio de un catoblepas es probable que habiten criaturas degeneradas o que pretenden pasar inadvertidas.\n\nEl catoblepas en el folklore\n\nLa gente normal rara vez ve un catoblepas, pero la reputación de esta criatura es tan temible que en la cultura popular han arraigado las historias sobre ella. Cualquier rumor de que un catoblepas ha establecido su morada en las cercanías de un lugar se considera un mal presagio, incluso si se demuestra que el rumor es falso. En algunas tierras, la silueta de un catoblepas, con la cola extendida sobre su cuerpo y la cabeza gacha, es una figura heráldica siniestra que representa la muerte o la perdición.\n\nLos eruditos dicen que los dioses de la pestilent:ia y la corrupción crearon los catoblepas como encarnaciones de su influencia, mientras que otras historias los vinculan con la mala fortuna. Algunas de esas leyendas afirman que hay sagas que habitan en los pantanos que cuidan catoblepas como si fueran ganado, y que beben la leche de estos monstruos y los emplean como guardianes o mascotas. Otras afirman que quienes poseen un corazón impuro pueden domar a un catoblepas y, entre susurros, se habla de brujos malévolos y caballeros perversos que montan sobre ellos en combate.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

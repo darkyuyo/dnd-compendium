@@ -1,0 +1,129 @@
+{
+  "id": "monster-kith-rak-githyanki",
+  "slug": "kith-rak-githyanki",
+  "name": {
+    "es": "Kith'rak githyanki",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide (gith)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura de placas",
+    "en": ""
+  },
+  "hitPoints": "180 (24d8 + 72)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 16,
+    "con": 17,
+    "int": 16,
+    "wis": 15,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Con +7, Int +7, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +7, Percepción +6",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "gith",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El githyanki realiza tres ataques con su espadón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espadón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 11 (2d6 +4) de daño cortante más 17 (5d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros (psiónica)",
+        "en": ""
+      },
+      "description": {
+        "es": "El githyanki lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 15): A voluntad: mano de mago (la mano es invisible) 3/día cada uno: contorno borroso, indetectable (solo lanzador) 1/día cada uno: desplazamiento entre planos, telequinesis",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso astral (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El githyanki se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 9 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Reagrupar a las tropas",
+        "en": ""
+      },
+      "description": {
+        "es": "El githyanki pone fin mágica mente a los estados de asustado y hechizado que sufran él y cada criatura de su elección que pueda ver a 9 m o menos de él.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": ""
+      },
+      "description": {
+        "es": "El githyanki suma 4 a su CA contra un ataque cuerpo a cuerpo que le fuera a impactar. Para poder hacer esto, debe ver a su atacante y estar empuñando un arma cuerpo a cuerpo.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los githyankis descienden de un pueblo antiguo y comparten linaje con los githzerais (aparecen en este libro). Estos seres altos y demacrados tienen poderes psiónicos formidables y habitan principalmente en el Plano Astral. Entre los githyankis más conocidos se encuentran los belicosos seguidores de la reina liche Vlaakith, que siembran el terror por todo el Plano Astral y hacen incursiones en otros planos para hacerse con magia y riquezas de todo el multiverso.\n\nKith'rak githyanki\n\nLas militaristas culturas githyankis asignan rangos y responsabilidades a todos los ciudadanos. Cada sarth (un guerrero githyanki; consulta el Manual de Monstruos) está al mando de un grupo de diez guerreros, y diez sarths responden ante un poderoso kith'rak. Estos campeones se someten a un entrenamiento y a pruebas psiónicas implacables para garantizar que puedan ganarse el respeto de sus subordinados.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

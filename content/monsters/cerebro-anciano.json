@@ -1,0 +1,176 @@
+{
+  "id": "monster-cerebro-anciano",
+  "slug": "cerebro-anciano",
+  "name": {
+    "es": "Cerebro anciano",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración (azotamentes)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvada",
+    "en": ""
+  },
+  "armorClass": 10,
+  "hitPoints": "210 (20d10 + 100)",
+  "speed": {
+    "es": "1,5 m, nadar 3 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 10,
+    "con": 20,
+    "int": 21,
+    "wis": 19,
+    "cha": 24
+  },
+  "savingThrows": {
+    "es": "Int +10, Sab +9, Car +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +10, Engaño +12, Intimidación +12, Perspicacia +14, Persuasión +12",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 36 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende común, habla de las profundidades e infracomún, pero no puede hablar, telepatía 7,5 km",
+    "en": ""
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Repetidor Telepático",
+        "en": ""
+      },
+      "description": {
+        "es": "El cerebro anciano puede usar su telepatía para iniciar y mantener conversaciones telepáticas con un máximo de diez criaturas a la vez. El cerebro anciano puede permitir que esas criaturas se escuchen telepáticamente entre sf mientras están conectadas de esta manera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (Jfdía)",
+        "en": ""
+      },
+      "description": {
+        "es": "El cerebro anciano puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El cerebro anciano tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sentir Criaturas",
+        "en": ""
+      },
+      "description": {
+        "es": "El cerebro anciano detecta a las criaturas a 7,5 km o menos de él que tengan una puntuación de Inteligencia de 4 o más. Conoce la distancia a la que está cada criatura y la dirección en la que se halla, además de su puntuación de Inteligencia, pero no percibe nada más. Una criatura protegida por los conjuros indetectable, mente en blanco o similares evitará ser detectada de esta manera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 9 m, un objetivo. Impacto: 20 (4d8 +2) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, quedará agarrada (CD 15 para escapar) y recibirá 9 (1d8 + S) de daño psíquico al principio de cada uno de sus turnos hasta que el agarre termine. El cerebro anciano puede agarrar a un máximo de cuatro objetivos a la vez.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga mental (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "las criaturas que el cerebro anciano elija y que estén a 18m o menos de él deberán superar una tirada de salvación de Inteligencia con CD 18 o recibirán 32 (5d10 +5) de daño psíquico y quedarán aturdidas durante 1 minuto. Un objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros (psiónica)",
+        "en": ""
+      },
+      "description": {
+        "es": "El cerebro anciano lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 18): A voluntad: detectar pensamientos, levitar 3/día: alterar los recuerdos 1/día cada uno: desplazamiento entre planos (solo lanzador), dominar monstruo",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Enlace psíquico",
+        "en": ""
+      },
+      "description": {
+        "es": "El cerebro anciano hace objetivo a una criatura incapacitada que perciba con su atributo Sentir Criaturas y establece un enlace psíquico con ella. Mientras estén vinculados, el cerebro tendrá conocimiento de todo lo que perciba el objetivo, que se percatará de que algo está vinculado a su mente en cuanto deje de estar incapacitado. El cerebro anciano puede poner fin al vínculo en cualquier momento (no requiere acción). El objetivo puede usar una acción en su turno para hacer una tirada de salvación de Carisma con CD 18; si la supera, romperá el enlace y sufrirá 10 (3d6) de daño psíquico. El enlace también termina si el objetivo y el cerebro anciano están a más de 7,5 km de distancia. El cerebro anciano puede formar enlaces psíquicos con un máximo de diez criaturas a la vez.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sentir pensamientos",
+        "en": ""
+      },
+      "description": {
+        "es": "El cerebro anciano hace objetivo a una criatura con la que tenga un enlace psíquico para percibir su estado de ánimo y sus pensamientos principales (incluido lo que le preocupa, lo que le gusta y lo que odia).",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El cerebro anciano puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El cerebro anciano recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cortar enlace psíquico",
+        "en": ""
+      },
+      "description": {
+        "es": "El cerebro anciano hace objetivo a una criatura a 36 m o menos de él con la que tenga un enlace psíquico. El cerebro anciano rompe el vínculo, lo que hace que la criatura tenga desventaja en todas las pruebas de caracterfstica, tiradas de ataque y tiradas de salvación hasta el final del siguiente turno de la criatura. Pulso psíquico. El cerebro anciano hace objetivo a una criatura a 36 m o menos de él con la que tenga un enlace psíquico. El objetivo y los enemigos del cerebro anciano a 9 m o menos del objetivo reciben 10 (3d6) de daño psíquico. Romper concentración. El cerebro anciano hace objetivo a una criatura a 36 m o menos de él con la que tenga un enlace psíquico para romper su concentración en un conjuro que haya lanzado. Además, la criatura sufre 2 (1d4) de daño psíquico por cada nivel del conjuro. Tentáculo (cuesta 2 acciones). El cerebro anciano realiza un ataque con sus tentáculos.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Un cerebro anciano, la máxima expresión del dominio de los azotamentes, lleva a cabo sus maquinaciones enviando órdenes mentales a criaturas cercanas y lejanas desde su tanque lleno de una solución viscosa mientras sus siervos garantizan su subsistencia. Para él, las mentes de otras criaturas son lienzos en los que reescribe sus pensamientos y da forma a sus sueños.\n\nUn cerebro anciano sobrevive a base de consumir los cerebros de otras criaturas. Si los azotamentes a su servicio no le traen sustento directamente, extenderá sus tentáculos mentales para atraer criaturas de las que alimentarse.\n\nCuando un azotamentes muere, el resto de sirvientes usan su cerebro para alimentar a su amo, que absorbe el conocimiento y las experiencias que contiene. Los azotamentes conciben esta unidad con el cerebro anciano como un estado sagrado similar al más allá.\n\nMente colmena\n\nLos cerebros ancianos reciben este nombre entre los no ilícidos por ser el centro de comunicación de toda una colonia de azotamentes, cumpliendo una función similar a la del cerebro de un organismo. La colonia, vinculada al cerebro anciano, actúa como un solo ser y coordina sus movimientos como si cada ilfcido fuera el dedo de una mano.\n\nUn cerebro anciano considera que las cosas más importantes del multiverso son él mismo y sus deseos; para él, los azotamentes de la colonia no son más que extensiones de su voluntad. Cada uno gobierna su colonia en función de su personalidad única y del conocimiento y las experiencias acumuladas. Algunos son dirigentes tiránicos, mientras que otros actúan como sabios, consejeros y repositorios de información y conocimiento para los azotamentes que les proporcionan protección y sustento.\n\nLa guarida de un cerebro anciano\n\nLa guarida de un cerebro anciano se encuentra en lo más profundo de una colonia de azota mentes. El cerebro habita en un estanque ligeramente luminoso y lleno de agua salobre mezclada con sus fluidos vitales e infundida con energía psiónica.\n\nLas ambiciones de un cerebro anciano siempre se ven atenuadas por su relativa inmovilidad. Aunque sus sentidos telepáticos abarcan kilómetros y kilómetros, cambiar de ubicación entraña peligro. Si se le obliga a salir de su solución salobre, perecerá rápidamente, y transportar a un cerebro anciano en su estanque a través de túneles subterráneos angostos y tortuosos suele resultar difícil o directamente imposible.\n\nAcciones en guarida\n\nEn la posición 20 del orden de iniciativa (perdiendo empates\n\nde iniciativa), el cerebro anciano puede realizar una de las\n\nsiguientes acciones en guarida; no puede realizar la misma\n\nacción dos asaltos seguidos:\n\nAncll\\ie psiónico. El cerebro anciano hace objetivo a una\n\ncriatura que pueda percibir a 36 m o menos de él y la\n\nretiene por pura fuerza de voluntad. El objetivo deberá\n\nhacer una tirada de salvación de Carisma con CD 18.\n\nSi la falla, su velocidad quedará reducida a 0 y no podrá\n\nteletransportarse. Puede repetir la tirada de salvación al\n\nfinal de cada uno de sus turnos y, si tiene éxito, se librará\n\ndel efecto.\n\nInspiración psíquica. El cerebro anciano hace objetivo\n\na una criatura amistosa que pueda percibir a 36 m\n\no menos de él. El objetivo tiene una ráfaga de inspiración\n\ny gana ventaja en una tirada de ataque, prueba de caracte\n\nrística o tirada de salvación que realice antes del final\n\nde su siguiente turno.\n\nMuro de fuerza. El cerebro anciano lanza muro de fuerza.\n\nEfectos regionales\n\nEl territorio a 7,5 km o menos de un cerebro anciano\n\nse ve alterado por la presencia psiónica de la criatura,\n\nque crea uno o más de los siguientes efectos:\n\nEscucha telepática. El cerebro anciano puede escuchar\n\ncualquier conversación telepática a 7,5 km o menos de\n\nél. La criatura que inicia la conversación telepática realiza\n\nuna tirada de salvación de Sabiduría con CD 18 cuando\n\nestablece el contacto. Si la supera, se percata de que\n\nalguien la está escuchando, pero no llega a saber quién.\n\nParanoia. Las criaturas que se encuentren a 7,5 km\n\no menos de un cerebro anciano sienten que las están\n\nsiguiendo, aunque no sea verdad.\n\nSusurros psíquicos. Toda criatura con la que el cerebro\n\nanciano haya formado un enlace psíquico escucha\n\nsusurros débiles e incomprensibles en los rincones más\n\nprofundos de su mente. Estos vestigios psíquicos son los\n\npensamientos perdidos del cerebro anciano mezclados\n\ncon los de otras criaturas a las que está vinculado.\n\nSi el cerebro anciano muere, estos efectos terminan\n\ninmediatamente.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

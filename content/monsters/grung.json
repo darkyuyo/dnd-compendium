@@ -1,0 +1,138 @@
+{
+  "id": "monster-grung",
+  "slug": "grung",
+  "name": {
+    "es": "Grung",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeño,",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 12,
+  "hitPoints": "11 (2d6 + 4)",
+  "speed": {
+    "es": "7,5 m, trepar 7,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 7,
+    "dex": 14,
+    "con": 15,
+    "int": 10,
+    "wis": 11,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Des +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +2, Percepción +2, Sigilo +4, Supervivencia +2",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "grung",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": ""
+      },
+      "description": {
+        "es": "El grung puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Dependencia del Agua",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el grung no se sumerge en agua durante al menos 1 hora al día, sumará 1 nivel de cansancio al final de ese día. El grung solo puede recuperarse de este cansancio mediante magia o sumergiéndose en agua durante al menos 1 hora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Piel Venenosa",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que agarre al grung o entre en contacto directo con su piel deberá superar una tirada de salvación de Constitución con CD 12 o quedará envenenada durante 1 minuto. Una criatura envenenada que ya no esté en contacto directo con el grung puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Saltar sin Carrera",
+        "en": ""
+      },
+      "description": {
+        "es": "El grung puede hacer un salto de longitud de hasta 7,5 m o un salto de altura de hasta 4,5 m, tanto si ha cogido carrerilla como si no.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Daga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +4 a impactar, alcance 1,5 m o 6f18 m a distancia, un objetivo. Impacto: 4 (1d4 +2) de daño perforante más 5 (2d4) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Grung azul",
+        "en": ""
+      },
+      "description": {
+        "es": "la criatura se ve obligada a emitir un fuerte ruido al principio y al final de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Grung dorado",
+        "en": ""
+      },
+      "description": {
+        "es": "la criatura queda hechizada por el grung y puede hablar su idioma.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los grungs son criaturas similares a ranas que habitan en bosques y selvas tropicales. Estos anfibios prefieren la sombra y viven en los árboles, pero en el suelo tienen estanques bien vigilados a modo de criaderos. Aproximadamente tres meses después de la eclosión, un renacuajo grung tiene el mismo aspecto que un adulto y, tras otros seis meses, alcanza la madurez.\n\nLos grungs exhiben una amplia gama de colores, pero tienen sobre todo tonos verdes, azules, morados, rojos, naranjas y dorados. Todos secretan una sustancia que es inofensiva para ellos pero venenosa para otras criaturas. A veces, esa sustancia tiene un efecto especial en función del color del grung (consulta \"Variante: veneno grung\"). También usan este veneno para emponzoñar sus armas.\n\nEl perfil de este libro representa a un guerrero o cazador típico que vive en una comunidad grung o viaja por el mundo como mercenario, guardabosques, guardia o bandido.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

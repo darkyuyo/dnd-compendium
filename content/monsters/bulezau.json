@@ -1,0 +1,108 @@
+{
+  "id": "monster-bulezau",
+  "slug": "bulezau",
+  "name": {
+    "es": "Bulezau",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "52 (7d8 + 21)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 14,
+    "con": 17,
+    "int": 8,
+    "wis": 9,
+    "cha": 6
+  },
+  "resistances": {
+    "es": "frro, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 9",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, telepatra 18 m",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Poso Firme",
+        "en": ""
+      },
+      "description": {
+        "es": "El bulezau tiene ventaja en las tiradas de salvación de Fuerza y Destreza contra efectos que fuesen a derribarlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia Putrefacta",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando cualquier criatura que no sea un demonio empiece su turno a 9 m o menos del bulezau, esa criatura deberá superar una tirada de salvación de Constitución con CD 13 o recibirá 3 (1d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Saltar sin Carrera",
+        "en": ""
+      },
+      "description": {
+        "es": "El bulezau puede hacer un salto de longitud de hasta 6 m o un salto de altura de hasta 3 m, tanto si ha cogido carrerilla como si no.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cola punzante",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con armo cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d12 +2) de daño perforante más 4 (1d8) de daño necrótico. Si el objetivo es una criatura, deberá superar una tirada de salvación de Constitución con CD 13 para evitar contraer una enfermedad o quedará envenenada hasta que la enfermedad finalice. Mientras esté envenenado de este modo, el objetivo mostrará forúnculos supurantes, toserá moscas y perderá trozos de piel en descomposición. Deberá repetir la tirada de salvación cada 24 horas. Si la supera, la enfermedad finalizará. Si la falla, los puntos de golpe máximos del objetivo se reducirán en 4 (1d8). El objetivo muere si sus puntos de golpe máximos se reducen a 0.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los bulezaus, manifestaciones enfermas de la furia animal, encarnan la violencia de la naturaleza. Por todo el Abismo, estos demonios merodean en profundos cañones y altos riscos y muchos encuentran un puesto entre las filas de los ejércitos de los señores demoníacos como soldados de a pie en las interminables guerras abisales.\n\nLos bulezaus ansían la violencia. Este deseo de matar y su disposición a morir los convierte en miembros habituales de los séquitos de muchos señores demoníacos. Si no están bajo el control de demonios más grandes y poderosos, los bulezaus se reúnen en grupos inestables, que luchan y combaten entre ellos hasta que aparece un objetivo mejor o hasta que un demonio más fuerte los fwɢrza a entrar a su servicio.\n\nLos bulezaus están plagados de afecciones desfigurantes, como ojos con costras, gusanos que se retuercen en heridas abiertas y un hedor a carne podrida que los sigue allí donde van.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

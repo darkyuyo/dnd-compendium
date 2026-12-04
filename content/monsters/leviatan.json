@@ -1,0 +1,169 @@
+{
+  "id": "monster-leviatan",
+  "slug": "leviatan",
+  "name": {
+    "es": "Leviatán",
+    "en": ""
+  },
+  "size": {
+    "es": "Gargantuesco,",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral",
+    "en": ""
+  },
+  "armorClass": 17,
+  "hitPoints": "328 (16d20 + 160)",
+  "speed": {
+    "es": "12 m, nadar 36 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 27,
+    "dex": 24,
+    "con": 30,
+    "int": 2,
+    "wis": 18,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Sab +10, Car +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "ácido, veneno; agarrado, apresado, aturdido, cansancio, derribado, envenenado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 14 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "20",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Congelación Parcial",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el leviatán recibe 50 o más de daño de frío en un solo turno, se congela parcialmente. Hasta el final de su siguiente turno, sus velocidades se reducen a 6 m y tiene desventaja en las tiradas de ataque.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Forma de Agua",
+        "en": ""
+      },
+      "description": {
+        "es": "El leviatán puede entrar en el espacio de una criatura hostil y detenerse allí. Puede moverse a través de un espacio de solo 2,5 cm de ancho sin tener que apretarse.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Monstruo de Asedio",
+        "en": ""
+      },
+      "description": {
+        "es": "El leviatán inflige el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El leviatán puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El leviatán realiza un ataque con su golpe y otro con su cola.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cola",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +14 a impactar, alcance 6 m, un objetivo. Impacto: 19 (2d10 +8) de daño contundente más 10 (3d6) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +14 a impactar, alcance 6 m, un objetivo. Impacto: 21 (2d12 +8) de daño contundente más 13 (2d12) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Maremoto (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El leviatán crea mágicamente una ola que avanza desde un punto que pueda ver a 36 m de distancia. La ola puede medir hasta 75 m de largo, 75 de alto y 15 de ancho. Todas las criaturas situadas en la ola deberán superar una tirada de salvación de Fuerza con CD 24. Si la fallan, recibirán 45 (7d12) de daño contundente y serán derribadas. Si la superan, recibirán la mitad de ese daño y no serán derribadas. El agua se dispersa en todas direcciones y apaga a su paso cualquier llama desprotegida en la zona y a 75 m o menos de ella. Después, se desvanece.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El leviatán puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El leviatán recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Moverse",
+        "en": ""
+      },
+      "description": {
+        "es": "El leviatán se mueve hasta su velocidad. Golpe (cuesta 2 acciones). El leviatán realiza un ataque con su golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Un leviatán es una criatura inmensa que actúa como una fuerza de la naturaleza, arrastra navíos a las profundidades del mar y hace desaparecer asentamientos costeros bajo las olas. Cuando se le invoca, emerge como un gran cuerpo de agua y adopta la forma de una serpiente gigante.\n\nLos leviatanes, que normalmente solo se encuentran en el Plano Elemental del Agua, a veces pasan nadando por un portal hacia otro mundo en el que los tritones, elfos marinos y otras criaturas acuáticas intentan detenerlo. Al parecer, las sectas nihilistas realizan duros rituales con el objetivo de invocar a un leviatán y utilizarlo para destrozar comunidades costeras. Esos sectarios suelen considerar una bendición ahogarse en las aguas del elemental.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

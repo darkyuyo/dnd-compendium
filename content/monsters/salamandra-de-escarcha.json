@@ -1,0 +1,126 @@
+{
+  "id": "monster-salamandra-de-escarcha",
+  "slug": "salamandra-de-escarcha",
+  "name": {
+    "es": "Salamandra de escarcha",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "168 (16d12 + 64)",
+  "speed": {
+    "es": "18 m, excavar 12 m, trepar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 12,
+    "con": 18,
+    "int": 7,
+    "wis": 11,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Con +8, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +4",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "fuego",
+    "en": ""
+  },
+  "immunities": {
+    "es": "frlo",
+    "en": ""
+  },
+  "senses": {
+    "es": "sentir vibraciones 18 m, visión en la oscuridad 18 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "primordial",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Furia Ardiente",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando la salamandra recibe daño de fuego, su aliento helado se recarga automáticamente.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La salamandra realiza un ataque de mordisco y cuatro con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 3 m, un objetivo. Impacto: 8 (1d6 +5) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 4,5 m, un objetivo. Impacto: 9 (1d8 + S) de daño perforante más 5 (1d10) de daño de frlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento helado (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "La salamandra exhala un viento helado en un cono de 18 m. Todas las criaturas situadas en la zona deberán hacer una tirada de salvación de Constitución con CD 17; sufrirán 44 (8d10) de daño de frlo si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Las salamandras de escarcha son oriundas del Plano del Hielo, también conocido como el Yermo Helado, que se encuentra entre el Plano del Aire y el Plano del Agua. Les gusta cazar sobre todo criaturas de sangre caliente y, en ocasiones, cruzan portales para internarse en las regiones gélidas del Plano Material.\n\nEl ansia de las salamandras de escarcha por cazar seres de sangre caliente las lleva a atacar expediciones y asentamientos que otros depredadores evitarían, pues a menudo confunden el fuego de una fragua o una fogata con una presa grande y sabrosa. Los azers (consulta el Manual de Monstruos) aprovechan las tendencias de estas criaturas para cazarlas. Tras aventurarse en el Yermo Helado, encienden grandes hogueras para atraer a estas criaturas hacia sus trampas. Luego, las matan y les arrancan la piel y los colmillos para fabricar armas y armaduras.\n\nAunquɡ las salamandras de escarcha pueden abrirse paso por suelos de tierra, prefieren excavar en el hielo. Suelen revolcarse en montones de trozos de hielo para rascarse la espalda al tiempo que los trituran. Este hábito las lleva a crear extensas redes de cuevas de hielo, que amplían escarbando con sus garras en las paredes heladas de sus guaridas.\n\nLa guaridas de una cierta antigüedad son lo bastante espaciosas para que un ejército pequeño acampe en su interior. Para los viajeros inexpertos, estas cuevas son un refugio perfecto, pero nada más lejos de la realidad: las insaciables salamandras de escarcha devoran a cualquiera lo bastante imprudente como para pernoctar en su guarida.\n\nEn raras ocasiones, los gigantes de escarcha (consulta el Manual de Monstruos) capturan y domestican a estas criaturas, a las que usan para excavar en el hielo y crear puestos de avanzada y fortalezas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

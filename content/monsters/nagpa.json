@@ -1,0 +1,128 @@
+{
+  "id": "monster-nagpa",
+  "slug": "nagpa",
+  "name": {
+    "es": "Nagpa",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad (mago)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "203 (37d8 + 37)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 15,
+    "con": 12,
+    "int": 23,
+    "wis": 18,
+    "cha": 21
+  },
+  "savingThrows": {
+    "es": "Int +12, Sab +10, Car +11",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano+12, Engaño +11, Historia +12, Percepción +10, Perspicacia +10",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 20",
+    "en": ""
+  },
+  "languages": {
+    "es": "común y hasta otros cinco idiomas",
+    "en": ""
+  },
+  "challengeRating": "17",
+  "proficiencyBonus": "+6",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El nagpa realiza tres ataques con su bastón o con su rayo letal. Puede sustituir un ataque por un uso de lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 9 (2d6 +2) de daño contundente más 24 (7d6) de daPio necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo letal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +12 a impactar, alcance 36 m, un objetivo. Impacto: 30 (7d6 +6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El nagpa lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 20): A voluntad: detectar magia, ilusión menor, mano de mago, mensaje 2/día cada uno: bola de fuego, inmovilizar persona, muro de fuego, sugestión, volar 1/día cada uno: dominar persona, excursión etérea, romper la mente",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Corrupcíón",
+        "en": ""
+      },
+      "description": {
+        "es": "El nagpa hace objetivo a una criatura que pueda ver a 27 m o menos de él. El objetivo deberá hacer una tirada de salvación de Carisma con CD 20. Una criatura malvada realizará la tirada con desventaja. Si la falla, el objetivo quedará hechizado por el nagpa hasta el principio del siguiente turno del nagpa. Si la supera, el objetivo será inmune a la corrupción del nagpa durante las siguientes 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Parálisis (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El nagpa obliga a todas las criaturas a 9 m o menos de él, salvo a los muertos vivientes y autómatas, a realizar una tirada de salvación de Sabiduría con CD 20. Si la falla, el objetivo quedará paralizado durante 1 minuto. Un objetivo paralizado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los insaciables nabassus merodean por el multiverso en busca de almas que devorar. Si creen que pueden matar a una criatura e ingerir su alma, atacarán incluso aunque la otra criatura sea un demonio u otro nabassu.\n\nLa mayoría de los otros demonios rehúye de los nabassus y les obliga a vivir en la periferia del Abismo. Ahí, los nabassus matan a los demonios más débiles o, si la situación lo justifica, se reúnen en grupos para acabar con presas mayores. Algunos nabassus especialmente poderosos incluso se dedican a buscar amuletos de señores demoníacos.\n\nCuando la magia atrae demonios del Abismo al Plano Material, los nabassus intentan que los invoquen a ellos para darse un banquete con las almas de allí. Un nabassu invocado tratará de liberarse para poder devorar el alma de su invocador y, a continuación, las del resto de criaturas que logre atrapar. Una forma de que el invocador eluda este destino es proporcionar un suministro constante de almas al nabassu, lo que quizá persuada al demonio para que coopere (mientras lo alimenten).\n\n'402 Hace mucho tiempo, la Reina Cuervo lanzó una maldición a una camarilla de magos poderosos por haberse entrometido en un ritual que podría haber ayudado a evitar una guerra entre los dioses. Los transformó en unas criaturas escabrosas y con aspecto de pájaro conocidas como nagpas e hizo que solo fueran capaces de adquirir nuevos conocimientos y poderes mágicos de las ruinas de civilizaciones caídas y grandes desgracias.\n\nLos nagpas siguen temiendo a la Reina Cuervo y hacen lo posible por evitarla tanto a ella como a sus agentes. Cuando no lo consiguen, se convierten en seres serviles y aduladores, deseosos de complacer y así evitar que su fría mirada se fije más en ellos. Los trece nagpas originales siguen vivos gracias a su astucia y a su voluntad de hacer lo que sea necesario para sobrevivir.\n\nAnsían conseguir más poder a pesar de la maldición de la Reina Cuervo y, para lograrlo, tratan de causar la máxima destrucción posible. Desde las sombras, manipulan los acontecimientos para provocar desgracias. Pueden aplicar una gran variedad de conjuros para convertir a otras criaturas en sus agentes e inAuir en sus decisiones de forma sutil para convertirlos en cómplices inconscientes de su propia destrucción. Los nagpas son muy pacientes y ponen en marcha diversas estrategias al mismo tiempo para que, si una sale mal, puedan centrarse en otra rápidamente. Por lo general, los nagpas emergen de las sombras solo cuando quieren dar el golpe de gracia. Después, se deleitan con la enorme devastación que sus maquinaciones han causado y saquean bibliotecas, roban cajas fuertes y arrancan los secretos de las tradiciones arcanas y el poder de entre las ruinas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

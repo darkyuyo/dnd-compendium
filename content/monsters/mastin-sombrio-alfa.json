@@ -1,0 +1,115 @@
+{
+  "id": "monster-mastin-sombrio-alfa",
+  "slug": "mastin-sombrio-alfa",
+  "name": {
+    "es": "Mastín sombrío alfa",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 12,
+  "hitPoints": "44 (8d8 + 8)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 14,
+    "con": 13,
+    "int": 6,
+    "wis": 12,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante de ataques no mágicos bajo luz tenue o en la oscuridad",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 15 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Consciencia Etérea",
+        "en": ""
+      },
+      "description": {
+        "es": "El mastín sombrío puede ver criaturas y objetos etéreos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Debilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo luz brillante emitida por el sol, el mastín sombrío tiene desventaja en tiradas de ataque, pruebas de característica y tiradas de salvación.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 10 (2d6 +3) de daño perforante. Si el objetivo es una criatura, deberá superar una tirada de salvación de Fuerza con CD 13 o será derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aullido aterrador (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El mastín sombrío aúlla. Todas las bestias o humanoides que estén a 90 m o menos del mastín deberán superar una tirada de salvación de Sabiduría con CD 11 o quedarán asustadas de él durante 1 minuto. Un objetivo asustado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si un objetivo supera la tirada de salvación o el efecto termina para él, será inmune al aullido aterrador de cualquier mastín sombrío durante las siguientes 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Fundirse en las sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "Con luz tenue o en la oscuridad, el mastín sombrío y cualquier cosa que lleve consigo o lleve puesta se harán invisibles. La invisibilidad dura hasta que el mastín sombrío use una acción adicional para ponerle fin, ataque, esté bajo luz brillante o quede incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Estos mastines son sabuesos del Páramo Sombrío que se mueven sigilosamente por la oscuridad, siempre en busca de nuevas presas.\n\nMastín sombrío alfa\n\nCada manada de mastines sombríos está dirigida por un alfa, el más inteligente del grupo. Los aullidos de un alfa infunden terror a quienes los escuchan y son una señal inequívoca de que hay una manada al acecho.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

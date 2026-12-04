@@ -1,0 +1,128 @@
+{
+  "id": "monster-flind",
+  "slug": "flind",
+  "name": {
+    "es": "Flind",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (gno/1)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "coraza",
+    "en": ""
+  },
+  "hitPoints": "127 (15d8 + 60)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 14,
+    "con": 19,
+    "int": 11,
+    "wis": 13,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Con +8, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +5, Percepción +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, gnoll",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de Sed de Sangre",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el Aind no está incapacitado, cualquier criatura que tenga el atributo Rabia y esté a 3 m o menos de él puede realizar un ataque de mordisco como acción adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El flind realiza un ataque con su flagelo de caos, uno con el de dolor y otro con el de parálisis, o realiza tres ataques con su arco largo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Flagelo de caos",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 3 m, un objetivo. Impacto: 10 (1d10 +5) de daño contundente y el objetivo deberá hacer una tirada de salvación de Sabiduría con CD 16. Si la falla, deberá usar su reacción, si puede, para realizar un ataque cuerpo a cuerpo contra una criatura aleatoria que no sea el flind y que esté a su alcance. Si no hay ninguna criatura a su alcance, el objetivo se mueve la mitad de su velocidad en una dirección aleatoria.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Flagelo de dolor",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 3 m, un objetivo. Impacto: 10 (1d10 +5) de daño contundente más 16 (3d10) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Flagelo de par6/isis",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 3 m, un objetivo. Impacto: 10 (1d10 +5) de daño contundente y el objetivo deberá superar una tirada de salvación de Constitución con CD 16 o quedará paralizado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +6 a impactar, alcance 45/180 m, un objetivo. Impacto: 6 (1d8 +2) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los expertos en artes marciales son monjes disciplinados muy entrenados para los combates cuerpo a cuerpo. Algunos protegen monasterios, otros viajan por el mundo en busca de sabidurfa o nuevas formas de combate que dominar. Unos pocos se convierten en guardaespaldas y ofrecen su destreza luchando y su lealtad a cambio de comida y alojamiento.\n\nAlgunos artistas marciales se tatúan como homenaje a sus instructores o a aquello que les inspira, o también para recordar lecciones profundas, triunfos y derrotas. Puedes hacer una tirada en la tabla \"Tatuajes de experto en artes marciales\" para ver qué tipo de tatuaje lleva.\n\nTatuajes de experto e n artes marciales\n\nd8: Tatuaje\n\n• 1. Dibujo en los brazos con el que parecen ser de mármol o granito.\n\n• 2. Escamas de dragón coloridas.\n\n• 3. Un collage de elementales o feéricos juguetones.\n\n• 4. Constelaciones en la palma de las manos.\n\n• 5. Pasaje de un manual de lucha.\n\n• 6. Flores preciosas a la par que venenosas.\n\n• 7. Dos couatls entrelazados y plasmados con tinta metálica.\n\n• 8. Un paisaje detallado que muestra la belleza de la naturaleza. 1ĕ3 Liberar a un fénix de los Planos Interiores genera una explosión de fuego que se propaga por todo el cielo. Una inmensa ave ígnea se forma en el centro de las llamas y el humo: un elemental anciano poseído por la necesidad de reducir todo a cenizas. El fénix rara vez permanece en el mismo sitio durante mucho tiempo, ya que su afán es transformar el mundo en un infierno. Cuando el señor demoníaco Yeenoghu (que aparece en este libro) quiere crear un líder particularmente temible para una partida de guerra, transforma a un demoníaco que recibe el nombre de flind. Una partida de guerra compuesta de gnolls que sirven a su señor demoníaco contiene por lo general un solo flind, que dirige el rumbo del grupo. Gracias a su vínculo especial con Yeenoghu, los flinds pueden utilizar su percepción demoníaca para guiar a los gnolls hacia presas débiles a las que masacrar. A diferencia de otros líderes que prefieren esconderse tras sus secuaces, los fiinds encabezan a sus tropas en la batalla. Su flagelo provoca un dolor espantoso, parálisis y desorientación a sus enemigos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

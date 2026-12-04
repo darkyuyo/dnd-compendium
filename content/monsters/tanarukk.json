@@ -1,0 +1,130 @@
+{
+  "id": "monster-tanarukk",
+  "slug": "tanarukk",
+  "name": {
+    "es": "Tanarukk",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "95 (10d8 + 50)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 13,
+    "con": 20,
+    "int": 9,
+    "wis": 9,
+    "cha": 9
+  },
+  "skills": {
+    "es": "Intimidación +2, Percepción +2",
+    "en": ""
+  },
+  "resistances": {
+    "es": "fuego, veneno",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, común y uno cualquiera",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El tanarukk tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El tanarukk realiza un ataque de mordisco y uno con su espadón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espadón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 11 (2d6 +4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Agresivo",
+        "en": ""
+      },
+      "description": {
+        "es": "El tanarukk se mueve hasta su velocidad hacia un enemigo que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Furia desenfrenada",
+        "en": ""
+      },
+      "description": {
+        "es": "En respuesta a sufrir el impacto de un ataque cuerpo a cuerpo, el tanarukk puede realizar un ataque de mordisco o con su espadón con ventaja contra el atacante.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Cuando la influencia demoníaca corrompe a Jos líderes de un pueblo o una organización, estos quizá recurran a la magia abisal para crear tanarukks con el fin de utilizar a estos guerreros feroces para respaldar la fuerza de sus seguidores.\n\nEl señor demoníaco Bafomet (aparece en este libro) comparte gustosamente el secreto para crear tanarukks con quienes le suplican poder. La secta de Gruumsh también domina un ritual para este fin y la deidad se lo otorga a quienes considera dignos. Sea cual sea el proceso que se utilice, este corrompe al sujeto y lo transforma en un infernal despiadado.\n\nAunque se valora a los tanarukks como luchadores temibles, constituyen una amenaza para sus aliados fuera del campo de batalla. Cuando no están luchando, los tanarukks son destructivos e irascibles, por lo que sus aliados suelen mantenerlos encarcelados. De lo contrario, los tanarukks libres arrasan con todo y tratan de hacerse con el poder por la fuerza. La mayoría de estas rebeliones fracasan, pero tienen fuertes repercusiones. Si un tanarukk se apodera del liderazgo de un grupo, es inevitable que lo conduzca a realizar saqueos descontrolados o incluso a la guerra.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

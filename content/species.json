@@ -906,5 +906,2426 @@
       }
     ],
     "source": "ravenloft"
+  },
+  {
+    "id": "species-aarakocra",
+    "slug": "aarakocra",
+    "name": {
+      "es": "Aarakocra",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los aarakocras, un pueblo alado originario del Plano Elemental del Aire, vagan por el mundo surcando los cielos. Los primeros aarakocras servían a los duques del Viento de Aaqa (poderosos seres del aire) y estaban imbuidos del poder sobre el viento de sus señores. Sus descendientes aún poseen vestigios de ese poder.\n\nVistos desde abajo, los aarakocras tienen el aspecto de aves de gran tamaño, por lo que a veces se les llama \"hombres pájaro\". Su naturaleza humanoide solo se hace evidente cuando se posan en una rama o caminan por el suelo. Erguidos, los aarakocras suelen medir entorno a 1,5 m y poseen unas piernas largas y cada vez más delgadas que acaban en garras afiladas. Sus cuerpos están cubiertos de plumas, generalmente de color rojo, naranja, amarillo, marrón o gris. También sus cabezas son de ave y, a menudo, se parecen a la de un loro o un águila.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Garras",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes unas garras que puedes usar para hacer ataques sin armas. Cuando impactes con ellas, el ataque infligirá 1d6 + tu modificador por Fuerza de daño cortante, en lugar del daño contundente normal de un ataque sin armas.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Llamada al Viento",
+          "en": ""
+        },
+        "description": {
+          "es": "A partir del nivel 3, puedes lanzar el conjuro ráfaga de viento con este atributo sin necesidad de componentes materiales. Cuando lances el conjuro con este atributo, no podrás volver a hacerlo hasta que finalices un descanso largo. También puedes lanzar el conjuro usando cualquier espacio de conjuro que tengas de nivel 2 o superior.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar ráfaga de viento con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Volar",
+          "en": ""
+        },
+        "description": {
+          "es": "Gracias a tus alas, tienes una velocidad volando igual a tu velocidad caminando. No puedes usar esta velocidad volando si llevas puesta una armadura media o pesada.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-aasimar-multiverso",
+    "slug": "aasimar-multiverso",
+    "name": {
+      "es": "Aasimar",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Tanto si descienden de un ser celestial como si han sido imbuidos con poder celestial, los aasimars son mortales que portan en su alma una chispa de los Planos Superiores, que pueden avivar para generar luz, aliviar heridas o desatar la furia de los cielos.\n\nLos aasimars pueden surgir entre cualquier población de mortales. Se parecen a sus padres, pero viven hasta 160 años y suelen tener rasgos que insinúan su herencia celestial. Estos rasgos suelen ser sutiles y se vuelven más evidentes cuando el aasimar obtiene la capacidad de mostrar toda su naturaleza celestial. La tabla \"Rasgos celestiales de los aasimars\" contiene ejemplos que puedes elegir o usar de inspiración para crear los tuyos propios.\n\nRasgos celestiales de los aasimars\n\nd6: Rasgo celestial\n\n• 1. Pecas de color metálico, blanco o carbón.\n\n• 2. Ojos metálicos, luminosos u oscuros.\n\n• 3. Pelo de un color muy vívido.\n\n• 4. Una sombra con un tono inusual.\n\n• 5. Un halo fantasmal te corona la cabeza.\n\n• 6. Tu piel tiene brillos arcoíris.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Manos Curativas",
+          "en": ""
+        },
+        "description": {
+          "es": "Como acción, puedes tocar a una criatura y tirar una cantidad de d4 igual a tu bonificador por competencia. La criatura recupera una cantidad de puntos de golpe igual al resultado total de la tirada. Cuando uses este atributo, no podrás volver a hacerlo hasta que finalices un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Portador de Luz",
+          "en": ""
+        },
+        "description": {
+          "es": "Conoces el truco luz. El Carisma es tu aptitud mágica para lanzarlo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia Celestial",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes resistencia al daño necrótico y al radiante.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Revelación Celestial",
+          "en": ""
+        },
+        "description": {
+          "es": "Cuando alcances el nivel 3, elige una de las siguientes opciones de revelación. A partir de entonces, podrás usar una acción adicional para desatar la energía celestial de tu interior y obtendrás los beneficios de esa revelación. Tu transformación dura 1 minuto o hasta que le pongas fin como acción adicional. Cuando te transformes usando tu revelación, no podrás volver a hacerlo hasta que finalices un descanso largo:\n\nAlma Radiante. Dos alas espectrales luminosas brotan temporalmente de tu espalda. Hasta que finalice la transformación, tienes una velocidad volando igual a tu velocidad caminando y, una vez en cada uno de tus turnos, puedes infligir daño radiante adicional a un objetivo cuando le hagas daño con un ataque o un conjuro. Este daño adicional es igual a tu bonificador por competencia.\n\nConsunción Radiante. De tus ojos y tu boca brota temporalmente una luz abrasadora. Durante este tiempo, emites luz brillante en un radio de 3 m y luz tenue 3 m más allá y, al final de cada uno de tus turnos, cada criatura a 3 m o menos de ti recibirá una cantidad de daño radiante igual a tu bonificador por competencia. Hasta que finalice la transformación, una vez en cada uno de tus turnos, puedes infligir daño radiante adicional a un objetivo cuando le hagas daño con un ataque o un conjuro. Este daño adicional es igual a tu bonificador por competencia.\n\nMortaja Necrótica. Tus ojos se vuelven brevemente pozos de oscuridad y unas alas fantasmales que no permiten volar brotan temporalmente de tu espalda. Las criaturas que no sean tus aliados a 3 m o menos de ti y que te puedan ver deberán superar una tirada de salvación de Carisma (CD 8 + tu bonificador por competencia + tu modificador por Carisma) o quedarán asustadas de ti hasta el final de tu siguiente turno. Hasta que finalice la transformación, una vez en cada uno de tus turnos, puedes infligir daño necrótico adicional a un objetivo cuando le hagas daño con un ataque o un conjuro. Este daño adicional es igual a tu bonificador por competencia.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-cambiante",
+    "slug": "cambiante",
+    "name": {
+      "es": "Cambiante",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los cambiantes a veces también son llamados \"licadeudos\", ya que descienden de gente que contrajo licantropía total o parcial. Los cambiantes son humanoides con aspecto de bestia y no pueden cambiar por completo de forma, pero sí de realzar temporalmente sus rasgos animales si entran en un estado que denominan \"el cambio\".\n\nLos cambiantes son similares a los humanos en cuanto a altura y constitución, pero generalmente son más ágiles y flexibles. Sus rostros poseen facciones de bestia, a menudo con ojos grandes y orejas puntiagudas. Además, la mayoría de los cambiantes también cuentan con unos dientes caninos prominentes y casi todas las partes de su cuerpo están recubiertas por un pelo semejante al pelaje de un animal. A ojos de un observador, el aspecto de los cambiantes quizá recuerde al de un animal, pero se les puede identificar claramente como cambiantes incluso en su forma más salvaje.\n\nLa mayoría de los cambiantes se asemejan a un tipo concreto de licántropo. Puedes elegir el tipo de licántropo de tu pasado o tirar en la tabla \"Ancestro licántropo\" para determinarlo al azar. La tabla también ofrece una sugerencia sobre la opción de Cambio que podrías tener como resultado de tu ancestro.\n\nAncestro licántropo\n\nd6: Ancestro Opción de cambio sugerida\n\n• 1. Hombre oso Piel de bestia\n\n• 2. Hombre jabalí Piel de bestia\n\n• 3. Hombre rata Paso rápido\n\n• 4. Hombre tigre Paso rápido\n\n• 5. Hombre lobo (lupino) Dientes largos\n\n• 6. Hombre lobo (canino) Caza salvaje\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Cambio",
+          "en": ""
+        },
+        "description": {
+          "es": "Como acción adicional, puedes adoptar un aspecto más salvaje. Esta transformación dura 1 minuto, hasta que mueras o hasta que vuelvas a tu aspecto normal como acción adicional. Cuando cambies, obtendrás una cantidad de puntos de golpe temporales igual a 2 x tu bonificador por competencia. Puedes cambiar una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo. Siempre que cambies, obtendrás un beneficio adicional basado en una de las siguientes opciones (elígela cuando selecciones esta raza):\n\nCaza salvaje. Mientras estés cambiado, tendrás ventaja en las pruebas de Sabiduría y ninguna criatura a 9 m o menos de ti podrá realizar una tirada de ataque con ventaja contra ti, a menos que estés incapacitado.\n\nDientes largos. Cuando cambias, y como acción adicional en tus otros turnos mientras estás cambiado, puedes emplear tus colmillos alargados para realizar un ataque sin armas. Si impactas con tus colmillos, podrás infligir una cantidad de daño perforante igual 1d6 + tu modificador por Fuerza, en lugar del daño contundente normal de un ataque sin armas.\n\nPaso rápido. Mientras estás cambiado, tu velocidad caminando aumenta en 3 m. Además, puedes moverte hasta 3 m como reacción cuando una criatura termine su turno a 1,5 m o menos de ti. Este movimiento reactivo no provocará ataques de oportunidad.\n\nPiel de bestia. Obtienes 1d6 puntos de golpe temporales adicionales. Mientras estás cambiado, tienes un bonificador de +1 a tu Clase de Armadura.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Instintos de Bestia",
+          "en": ""
+        },
+        "description": {
+          "es": "Canalizando a la bestia de tu interior, tienes competencia en una de las siguientes habilidades a tu elección: Acrobacias, Atletismo, Intimidación o Supervivencia.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-centauro",
+    "slug": "centauro",
+    "name": {
+      "es": "Centauro",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Feérico",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "12 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los centauros galopan a través del multiverso y sus orígenes pueden trazarse hasta muchos reinos distintos. Los que se presentan en este libro proceden de los Parajes Feéricos y poseen una conexión mística con el mundo natural. De cintura para arriba, parecen elfos y poseen todas las variedades de piel de esta raza. De cintura para abajo, tienen cuerpo de caballo.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Afinidad Natural",
+          "en": ""
+        },
+        "description": {
+          "es": "Tu conexión feérica te proporciona una conexión intuitiva con el mundo natural y los animales que lo habitan. Por tanto, tienes competencia en una de las siguientes habilidades a tu elección: Medicina, Naturaleza, Supervivencia o Trato con Animales.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Carga",
+          "en": ""
+        },
+        "description": {
+          "es": "Si te mueves al menos 9 m en línea recta hacia un objetivo y luego impactas a ese objetivo con un ataque con arma cuerpo a cuerpo durante el mismo turno, puedes seguir ese ataque inmediatamente con una acción adicional y realizar un ataque contra el objetivo con tus cascos.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Cascos",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes unos cascos que puedes usar para hacer ataques sin armas. Cuando impactes con ellos, el ataque infligirá 1d6 + tu modificador por Fuerza de daño contundente, en lugar del daño contundente normal de un ataque sin armas.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Constitución Equina",
+          "en": ""
+        },
+        "description": {
+          "es": "Cuentas como un tamaño mayor cuando determinas tu capacidad de carga y el peso que puedes empujar o arrastrar. Además, cualquier tipo de escalada que requiera manos y pies te resulta especialmente difícil debido a tus patas equinas. Cuando realices ese tipo de escalada, moverte te costará el quíntuple de movimiento, en lugar del doble.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-duergar",
+    "slug": "duergar",
+    "name": {
+      "es": "Duergar",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los duergars son enanos cuyos ancestros fueron transformados tras siglos de vivir en los lugares más profundos de la Infraoscuridad. Este reino ctónico está saturado de energía mágica extraña y, con el paso de las generaciones, los primeros duergars absorbieron trazas de ella. Sus alteraciones aumentaron tras ser los sujetos de horrorosos experimentos realizados por azotamentes y otras aberraciones invasoras. Alimentados por la magia de la Infraoscuridad, estos experimentos hicieron que los primeros duergars adquirieran poderes psiónicos que se han transmitido a sus descendientes. Con el tiempo, se liberaron de sus tiranos aberrantes y se forjaron una nueva vida en la r nfraoscuridad y más allá de ella.\n\nAl igual que otros enanos, los duergars suelen vivir 350 años.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tipo de criatura",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres humanoide. También se te considera enano para cualquier requisito o efecto que requiera que seas enano.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Fortaleza Psiónica",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar o poner fin a los estados de aturdido o hechizado sobre ti mismo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Magia Duergar",
+          "en": ""
+        },
+        "description": {
+          "es": "A partir del nivel 3, puedes lanzar el conjuro agrandar/reducir sobre ti mismo con este atributo sin necesidad de componentes materiales. A partir del nivel 5, también puedes lanzar el conjuro invisibilidad sobre ti mismo con este atributo sin necesidad de componentes materiales. Cuando lances cualquiera de estos conjuros con este atributo, no podrás volver a lanzar ese conjuro con él hasta que finalices un descanso largo. También puedes lanzar estos conjuros usando espacios de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia Enana",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de envenenado sobre ti mismo. También posees resistencia al daño de veneno.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 36 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-eladrin",
+    "slug": "eladrin",
+    "name": {
+      "es": "Eladrin",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los eladrins son elfos de los Parajes Feéricos, un reino de peligrosa belleza y magia ilimitada. Con el empleo de esa magia, los eladrins pueden ir de un lugar a otro en un abrir y cerrar de ojos. Además, todos los eladrins están conectados a las emociones captadas en los Parajes Feéricos en forma de estaciones, afinidades que afectan al estado anímico y al aspecto del eladrin. La estación de un eladrin puede cambiar, aunque algunos permanecen en una misma para siempre. Elige tu estación o tira en la tabla \"Estaciones de los eladrins\". Tu atributo Trance te permite cambiar de estación.\n\nAl igual que otros elfos, los eladrins pueden llegar a vivir más de 750 años.\n\nEstaciones de los eladrins\n\nd4: Estación\n\n• 1. Otoño: paz y buena voluntad, cuando todo el mundo comparte la cosecha del verano.\n\n• 2. Invierno: contemplación y recogimiento, cuando la vibrante energía del mundo está adormecida.\n\n• 3. Primavera: entusiasmo y celebración, resaltados por la alegría y la esperanza al terminar la tristeza del invierno.\n\n• 4. Verano: valentía y agresividad, una época de energía desbordada y llamadas a la acción.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tipo de criatura",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres humanoide. También se te considera elfo para cualquier requisito o efecto que requiera que seas elfo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje Feérico",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de hechizado sobre ti mismo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Paso Feérico",
+          "en": ""
+        },
+        "description": {
+          "es": "Como acción adicional, puedes teletransportarte mágicamente hasta 9 m a un espacio sin ocupar que puedas ver. Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo. Cuando alcanzas el nivel 3, tu Paso Feérico gana un efecto adicional basado en tu estación; si el efecto requiere una tirada de salvación, la CD es igual a 8 + tu bonificador por competencia + tu modificador por Inteligencia, Sabiduría o Carisma (elígelo cuando selecciones esta raza):\n\nOtoño. Inmediatamente después de usar tu Paso Feérico, hasta dos criaturas de tu elección que puedas ver a 3 m o menos de ti deberán superar una tirada de salvación de Sabiduría o quedarán hechizadas por ti durante 1 minuto o hasta que tus compañeros o tú les hagáis algún daño.\n\nInvierno. Cuando uses tu Paso Feérico, una criatura de tu elección que puedas ver a 1,5 m o menos de ti antes de teletransportarte deberá superar una tirada de salvación de Sabiduría o quedará asustada de ti hasta el final de tu siguiente turno.\n\nPrimavera. Cuando uses tu Paso Feérico, podrás tocar a una criatura voluntaria a 1,5 m o menos de ti. Luego esa criatura se teletransportará en vez de ti y aparecerá en un espacio sin ocupar de tu elección que puedas ver a 9 m o menos de ti.\n\nVerano. Inmediatamente después de usar tu Paso Feérico, cada criatura de tu elección que puedas ver a 1,5 m o menos de ti recibirá una cantidad de daño de fuego igual a tu bonificador por competencia.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Sentidos Agudos",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes competencia en la habilidad Percepción.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Trance",
+          "en": ""
+        },
+        "description": {
+          "es": "No necesitas dormir y la magia no puede dormirte. Puedes finalizar un descanso largo en 4 horas si las pasas en una meditación similar a un trance, tiempo durante el cual conservas la consciencia. Siempre que termines este trance, puedes cambiar tu estación y puedes ganar dos competencias que no tengas, cada una con un arma o una herramienta de tu elección del Manual del jugador. Adquieres estas competencias místicamente, extrayéndolas de la memoria élfica compartida, y las conservarás hasta que finalices tu siguiente descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-elfo-marino",
+    "slug": "elfo-marino",
+    "name": {
+      "es": "Elfo marino",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los elfos marinos se enamoraron de la belleza salvaje del océano en los primeros días del multiverso. Mientras otros elfos viajaban de reino en reino, los elfos marinos navegaban por las corrientes y exploraban las aguas de muchos mundos. En la actualidad, estos elfos se pueden encontrar en cualquier lugar en el que haya mares, así como en el Plano Elemental del Agua.\n\nAl igual que otros elfos, los marinos pueden llegar a vivir más de 750 años.\n\nCreados por el dios Corellon, los primeros elfos eran seres feéricos que retozaban en distintos planos de existencia y cambiaban su forma física a voluntad. Fuera de la gloria de Arvandor, su lugar favorito eran los Parajes Feéricos, un reino de pasión desenfrenada. Fue a ese lugar esplendoroso adonde los elfos huyeron tras ser exiliados de la presencia de Corellon por conspirar con Lolth, la rival de su dios. Y fue ahí donde pasaron de ser criaturas feéricas a humanoides y perdieron su capacidad de modificar su forma a voluntad. Posteriormente, solían llorar al darse cuenta de lo que habían perdido, y la influencia de los Parajes Feéricos no hacía más que aumentar su tristeza. Pero en los Parajes también descubrieron las posibles alegrías de ser personas con formas fijas y volvieron a conocer la esperanza una vez que renunciaron a las maquinaciones de Lolth. La mayoría de los elfos fueron desde los Parajes Feéricos a otros mundos, ya que su espíritu viajero y su curiosidad los impulsaba a alcanzar los confines más lejanos del multiverso. En esos otros mundos, los elfos desarrollaron las formas físicas que ahora están asociadas con ellos. Debido a su naturaleza mutable original, cada grupo de elfos adquirió místicamente diversas características del entorno con el que se vinculó, ya fueran tierras forestales (elfos de los bosques), cruces feéricos en el Plano Material (altos elfos), la Infraoscuridad (drows), el Páramo Sombrío (shadar-kai), los Parajes Feéricos (eladrins) o los océanos (elfos marinos). En algunos lugares, Corellon ha desaparecido del recuerdo de los elfos, pero la sangre de este dios aún circula en su interior, aunque no sepan cuál es su origen. Esa sangre es lo que hace que evolucionen tras pasar siglos vinculados a un entorno concreto, así que solo es cuestión de tiempo que aparezcan otros tipos de elfos.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Velocidad",
+          "en": ""
+        },
+        "description": {
+          "es": "Tu velocidad caminando es de 9 m y tienes una velocidad nadando igual a tu velocidad caminando.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Tipo de criatura",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres humanoide. También se te considera elfo para cualquier requisito o efecto que requiera que seas elfo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Amistad con el Mar",
+          "en": ""
+        },
+        "description": {
+          "es": "Los animales acuáticos sienten una afinidad extraordinaria con tu pueblo. Puedes comunicar ideas sencillas a cualquier bestia que tenga velocidad nadando. Esta puede comprender tus palabras, aunque tú no tienes ninguna capacidad especial para comprenderla a ella.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje Feérico",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de hechizado sobre ti mismo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Sentidos Agudos",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes competencia en la habilidad Percepción.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Trance",
+          "en": ""
+        },
+        "description": {
+          "es": "No necesitas dormir y la magia no puede dormirte. Puedes finalizar un descanso largo en 4 horas si las pasas en una meditación similar a un trance, tiempo durante el cual conservas la consciencia. Siempre que termines este trance, puedes ganar dos competencias que no tengas, cada una con un arma o una herramienta de tu elección del Manual del jugador. Adquieres estas competencias místicamente, extrayéndolas de la memoria élfica compartida, y las conservarás hasta que finalices tu siguiente descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Vástago del Mar",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes respirar tanto dentro como fuera del agua y tienes resistencia al daño de frío.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-firbolg",
+    "slug": "firbolg",
+    "name": {
+      "es": "Firbolg",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Primos lejanos de los gigantes, los primeros firbolgs vagaban por los bosques primigenios del multiverso y la magia de estos lugares se entrelazó con sus almas. Siglos después, esa magia sigue vibrando en el interior de todo firbolg, incluso de aquellos que nunca han vivido bajo las ramas de un gran bosque.\n\nLa magia de un firbolg es de naturaleza ocultadora, lo que permitía a sus ancestros atravesar un bosque sin perturbarlo. Tan profunda es la conexión entre los espacios naturales del mundo y los firbolgs que estos se pueden comunicar con la flora y la fauna.\n\nLos firbolgs pueden vivir hasta 500 años.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Constitución Poderosa",
+          "en": ""
+        },
+        "description": {
+          "es": "Cuentas como un tamaño mayor cuando determinas tu capacidad de carga y el peso que puedes empujar, arrastrar o levantar.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Habla de las Bestias y las Hojas",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes la capacidad de comunicarte de manera limitada con las bestias, las plantas y la vegetación. Estas pueden comprender el significado de tus palabras, aunque tú no tienes ninguna capacidad especial para comprenderlas a ellas. Tienes ventaja en todas las pruebas de Carisma que hagas para influir en ellas.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Magia Firbolg",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes lanzar los conjuros detectar magia y disfrazarse con este atributo. Cuando uses esta versión de disfrazarse, puedes parecer hasta &O cm más alto o más bajo. Cuando lances cualquiera de estos conjuros con este atributo, no podrás volver a lanzar ese conjuro con él hasta que finalices un descanso largo. También puedes lanzar estos conjuros usando cualquier espacio de conjuro que tengas.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Paso Oculto",
+          "en": ""
+        },
+        "description": {
+          "es": "Como acción adicional, puedes hacer que tanto tú como todo el equipo que vistas o lleves contigo os hagáis invisibles mágicamente hasta el principio de tu siguiente turno o hasta que ataques, hagas una tirada de daño u obligues a alguien a realizar una tirada de salvación. Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-genasi-de-agua",
+    "slug": "genasi-de-agua",
+    "name": {
+      "es": "Genasí de agua",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Todos los genasíes, cuyo linaje se remonta hasta los genios de los Planos Elementales, pueden aprovechar el poder de uno de los elementos. Agua, aire, fuego y tierra: estos son los cuatro pilares del Plano Material y los cuatro tipos de genasíes. Algunos de ellos son descendientes directos de un genio, mientras que otros nacen de padres que no son genasíes, pero que vivían cerca de algún lugar imbuido de la magia de un genio.\n\nUn genasí suele vivir 120 años.\n\nLos genasíes de agua descienden de los marids, genios acuáticos del Plano Elemental del Agua. Los genasíes de agua están perfectamente adaptados a la vida subacuática y portan en su interior el poder de las olas. A menudo su piel es de distintos tonos de azul o verde, en ocasiones combinados. Si poseen un tono de piel humano, este tiene una textura reluciente que atrapa la luz, como si fueran gotas de agua o escamas casi invisibles. Su pelo puede parecerse a algas y ondula como si estuviera bajo los efectos de una corriente, o incluso puede ser como el agua.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Velocidad",
+          "en": ""
+        },
+        "description": {
+          "es": "Tu velocidad caminando es de 9 m y tienes una velocidad nadando igual a tu velocidad caminando.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Anfibio",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes respirar tanto dentro como fuera del agua.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Llamada a las Olas",
+          "en": ""
+        },
+        "description": {
+          "es": "Conoces el truco salpicadura ácida. A partir del nivel 3, puedes lanzar el conjuro crear o destruir agua con este atributo. A partir del nivel 5, también puedes lanzar el conjuro caminar sobre el agua con este atributo sin necesidad de componentes materiales. Cuando lances crear o destruir agua o caminar sobre el agua con este atributo, no podrás volver a lanzar ese conjuro con él hasta que finalices un descanso largo. También puedes lanzar cualquiera de esos conjuros usando espacios de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia al Ácido",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes resistencia al daño de ácido.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-genasi-de-aire",
+    "slug": "genasi-de-aire",
+    "name": {
+      "es": "Genasí de aire",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "10,5 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Todos los genasíes, cuyo linaje se remonta hasta los genios de los Planos Elementales, pueden aprovechar el poder de uno de los elementos. Agua, aire, fuego y tierra: estos son los cuatro pilares del Plano Material y los cuatro tipos de genasíes. Algunos de ellos son descendientes directos de un genio, mientras que otros nacen de padres que no son genasíes, pero que vivían cerca de algún lugar imbuido de la magia de un genio.\n\nUn genasí suele vivir 120 años.\n\nLos genasíes de aire descienden de los djinns, los genios del Plano Elemental del Aire. Encarnan muchos de los atributos aéreos de sus ancestros sobrenaturales, lo que les permite aprovechar su conexión con los vientos. La piel de un genasí de aire incluye muchas tonalidades de azul, junto con todos los tonos de la piel humana con matices azulados o cenicientos. A veces, esta piel está surcada por líneas similares a grietas de las que emana una energía de color blanquiazulado. El pelo de un genasí de aire puede mecerse por un viento fantasmal o estar hecho totalmente de nubes o vapor.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Aliento Interminable",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes aguantar la respiración indefinidamente mientras no estés incapacitado.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Relación con el Viento",
+          "en": ""
+        },
+        "description": {
+          "es": "Conoces el truco agarre electrizante. A partir del nivel 3, puedes lanzar el conjuro calda de pluma con este atributo sin necesidad de componentes materiales. A partir del nivel 5, también puedes lanzar el conjuro levitar con este atributo sin necesidad de componentes materiales. Cuando lances calda de pluma o levitar con este atributo, no podrás volver a lanzar ese conjuro con él hasta que finalices un descanso largo. También puedes lanzar cualquiera de esos conjuros usando espacios de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia al Relámpago",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes resistencia al daño de relámpago.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-genasi-de-fuego",
+    "slug": "genasi-de-fuego",
+    "name": {
+      "es": "Genasí de fuego",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Todos los genasíes, cuyo linaje se remonta hasta los genios de los Planos Elementales, pueden aprovechar el poder de uno de los elementos. Agua, aire, fuego y tierra: estos son los cuatro pilares del Plano Material y los cuatro tipos de genasíes. Algunos de ellos son descendientes directos de un genio, mientras que otros nacen de padres que no son genasíes, pero que vivían cerca de algún lugar imbuido de la magia de un genio.\n\nUn genasí suele vivir 120 años.\n\nDescendientes de los ifrits, los genios del Plano Elemental del Fuego, los genasíes de fuego canalizan la naturaleza llamativa y a menudo destructiva de las llamas. Su herencia se percibe en los tonos de su piel, que pueden ir del carbón intenso a tonalidades de rojo y naranja. Algunos poseen tonos de piel similares a los de los humanos, pero con marcas ardientes, como luces que forman lentos remolinos bajo la piel y recuerdan a rescoldos o líneas rojas brillantes que recorren su cuerpo como si fueran grietas. El pelo de los genasíes de fuego puede parecerse a hilos de fuego o a volutas de humo muy oscuro.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Recurrir al Fuego",
+          "en": ""
+        },
+        "description": {
+          "es": "Conoces el truco crear llama. A partir del nivel 3, puedes lanzar el conjuro manos ardientes con este atributo. A partir del nivel 5, también puedes lanzar el conjuro hoja de fuego con este atributo sin necesidad de componentes materiales. Cuando lances manos ardientes u hoja de fuego con este atributo, no podrás volver a lanzar ese conjuro con él hasta que finalices un descanso largo. También puedes lanzar cualquiera de esos conjuros usando espacios de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia al Fuego",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes resistencia al daño de fuego.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-genasi-de-tierra",
+    "slug": "genasi-de-tierra",
+    "name": {
+      "es": "Genasí de tierra",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Todos los genasíes, cuyo linaje se remonta hasta los genios de los Planos Elementales, pueden aprovechar el poder de uno de los elementos. Agua, aire, fuego y tierra: estos son los cuatro pilares del Plano Material y los cuatro tipos de genasíes. Algunos de ellos son descendientes directos de un genio, mientras que otros nacen de padres que no son genasíes, pero que vivían cerca de algún lugar imbuido de la magia de un genio.\n\nUn genasí suele vivir 120 años.\n\nLo genasíes de tierra han heredado la fuerza inalterable y el control sobre la tierra de los daos, los genios del Plano Elemental de la Tierra de los que descienden. La piel de un genasí de tierra puede tener los colores de la roca y la tierra o el tono de una piel humana con destellos brillantes, similares a polvo de piedras preciosas. Algunos genasíes de tierra poseen líneas que surcan su piel como si fueran grietas y muestran venas que relucen como si fueran gemas o un brillo tenue y amarillento. El pelo de un genasí de tierra puede tener la apariencia de estar labrado en piedra o cristal o parecer hebras de metal hilado.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Caminar por la Tierra",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes moverte por terreno difícil sin gastar movimiento adicional si usas tu velocidad caminando en tierra firme o un suelo edificado.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Fusión con la Piedra",
+          "en": ""
+        },
+        "description": {
+          "es": "Conoces el truco guardia de cuchillas. Puedes lanzarlo de manera normal, o también puedes lanzarlo como acción adicional una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo. A partir del nivel 5, puedes lanzar el conjuro pasar sin rastro con este atributo sin necesidad de componentes materiales. Cuando lances ese conjuro con este atributo, no podrás volver a hacerlo hasta que finalices un descanso largo. También puedes lanzarlo usando cualquier espacio de conjuro que tengas de nivel 2 o superior.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-githyanki",
+    "slug": "githyanki",
+    "name": {
+      "es": "Githyanki",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Antaño miembros de un mismo pueblo que escapó de la servidumbre a los azotamentes, los githyankis se separaron de sus primos, los githzerais, y huyeron al Plano Astral. En ese reino argénteo y atemporal, los githyankis perfeccionaron sus poderes psiónicos y construyeron una gran ciudad llamada Tu'narath. Desde entonces se han extendido por todo el multiverso, empezando por puestos de avanzada situados fuera del Plano Astral y llamados \"jardines de infancia\", en los que el tiempo pasa y sus hijos pueden hacerse adultos.\n\nLarguiruchos y con tonos de piel amarillentos, verdes y marrones, los githyankis complementan su capacidad física con su fuerza psiónica, imbuida en ellos por los azota mentes y cultivada durante eones en el Plano Astral. Ahora todos los githyankis pueden usar su vínculo psíquico con ese plano para acceder a fragmentos de conocimiento dejados atrás por seres que viajan, viven y mueren entre las plateadas nubes astrales.\n\nLos githyankis que residen en el Plano Astral pueden vivir indefinidamente.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Conocimiento Astral",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes acceder místicamente a un reservorio de experiencias de entidades conectadas al Plano Astral. Siempre que finalices un descanso largo, mientras proyectas momentáneamente tu consciencia en el Plano Astral, obtendrás competencia en una habilidad de tu elección y con un arma o herramienta de tu elección, seleccionadas del Manual del jugador. Estas competencias duran hasta el final de tu siguiente descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Psiónica Githyanki",
+          "en": ""
+        },
+        "description": {
+          "es": "Conoces el truco mano de mago y la mano es invisible cuando lanzas el truco con este atributo. A partir del nivel 3, puedes lanzar el conjuro salto con este atributo. A partir del nivel S, también puedes lanzar el conjuro paso brumoso con él. Cuando lances salto o paso brumoso con este atributo, no podrás volver a lanzar ese conjuro con él hasta que finalices un descanso largo. También puedes lanzar cualquiera de esos conjuros usando espacios de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabidurfa o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza). Ninguno de estos conjuros requiere componentes de conjuros cuando los lanzas con este atributo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia Psíquica",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes resistencia al daño psíquico.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-githzerai",
+    "slug": "githzerai",
+    "name": {
+      "es": "Githzerai",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los githzerais migraron al Caos en Perpetua Mutación de Limbo tras el cisma que dividió a sus ancestros de sus primos, los githyankis. Limbo es una agitada vorágine de materia y energía que se colapsa y cambia de forma sin finalidad ni dirección, hasta que una criatura impone su voluntad deliberadamente para estabilizarla. Mediante su potente poder psiónico, los githzerais se labraron un hogar entre el caos. Con el paso de los siglos, los exploradores githzerais se aventuraron a otros planos y mundos del multiverso.\n\nGeneralmente, los githzerais son esbeltos y poseen pieles moteadas con tonos de amarillo, verde o marrón. Eones de cultivar sus poderes mentales en el caos infinito de Limbo han otorgado a los githzerais la capacidad de moldear la energía psiónica para protegerse a sí mismos y sondear las mentes.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Disciplina Mental",
+          "en": ""
+        },
+        "description": {
+          "es": "Tus defensas psíquicas innatas te otorgan ventaja en las tiradas de salvación para evitar o poner fin a los estados de asustado o hechizado sobre ti mismo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Psiónica Githzerai",
+          "en": ""
+        },
+        "description": {
+          "es": "Conoces el truco mano de mago y la mano es invisible cuando lanzas el truco con este atributo. A partir del nivel 3, puedes lanzar el conjuro escudo con este atributo. A partir del nivel S, también puedes lanzar el conjuro detectar pensamientos con él. Cuando lances escudo o detectar pensamientos con este atributo, no podrás volver a lanzar ese conjuro con él hasta que finalices un descanso largo. También puedes lanzar cualquiera de esos conjuros usando espacios de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza). Ninguno de estos conjuros requiere componentes de conjuros cuando los lanzas con este atributo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia Psíquica",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes resistencia al daño psíquico.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-gnomo-de-las-profundidades",
+    "slug": "gnomo-de-las-profundidades",
+    "name": {
+      "es": "Gnomo de las profundidades",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los gnomos de las profundidades, o svirfneblins, son nativos de la Infraoscuridad y están imbuidos de la magia de ese reino subterráneo. Pueden camuflarse de forma sobrenatural y su magia svirfneblin los vuelve difíciles de localizar. Estas capacidades les han permitido sobrevivir durante generaciones entre los peligros de la Infraoscuridad.\n\nAl igual que otros gnomos, los svirfneblins pueden vivir siglos, hasta 500 años.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tipo de criatura",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres humanoide. También se te considera gnomo para cualquier requisito o efecto que requiera que seas gnomo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Camuflaje Svirfneblin",
+          "en": ""
+        },
+        "description": {
+          "es": "Cuando realices una prueba de Destreza (Sigilo), puedes hacerla con ventaja. Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Don de los Svirfneblins",
+          "en": ""
+        },
+        "description": {
+          "es": "A partir del nivel 3, puedes lanzar el conjuro disfrazarse con este atributo. A partir del nivel 5, también puedes lanzar el conjuro indetectable con él, sin necesidad de componentes materiales. Cuando lances cualquiera de estos conjuros con este atributo, no podrás volver a lanzar ese conjuro con él hasta que finalices un descanso largo. También puedes lanzar estos conjuros usando espacios de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia Mágica Gnoma",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carisma contra conjuros.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 36 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-goblin",
+    "slug": "goblin",
+    "name": {
+      "es": "Goblin",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los goblins son un pueblo subterráneo que se encuentra en todos los rincones del multiverso, a menudo junto a sus parientes, los hobgoblins y los osgos. Mucho antes de que el dios Maglubiyet los conquistara, los primeros goblins servían en la corte de la Reina del Aire y la Oscuridad, una de los grandes señores de los Parajes Feéricos. Los goblins prosperaron en el peligroso dominio de su reina gracias a una dádiva especial que recibieron de ella: un don sobrenatural para encontrar los puntos débiles en enemigos más grandes que ellos y para escabullirse de los problemas. Los goblins han llevado consigo este don feérico a mundos de todo el Plano Material, incluso si no recuerdan el reino feérico en el que habitaban antes del ascenso de Maglubiyet. Ahora muchos goblins persiguen sus propios destinos y huyen de las maquinaciones tanto de los señores feéricos como de los dioses.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tipo de criatura",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres humanoide. También se te considera trasgo para cualquier requisito o efecto que requiera que seas trasgo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Furia de los Pequeños",
+          "en": ""
+        },
+        "description": {
+          "es": "Cuando inflijas daño a una criatura con un ataque o un conjuro y el tamaño de esa criatura sea mayor que el tuyo, podrás hacer que el ataque o el conjuro inflija daño adicional a la criatura. Este daño adicional es igual a tu bonificador por competencia. Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia, no puedes usarlo más de una vez por turno y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Huida Veloz",
+          "en": ""
+        },
+        "description": {
+          "es": "En cada uno de tus turnos, puedes usar las acciones de Destrabarse o Esconderse como acción adicional.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje Feérico",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de hechizado sobre ti mismo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-goliat-multiverso",
+    "slug": "goliat-multiverso",
+    "name": {
+      "es": "Goliat",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los primeros goliats vivían en los picos montañosos más elevados, muy lejos de los últimos árboles, donde el aire tiene poco oxígeno y aúllan unos vientos gélidos. Parientes lejanos de los gigantes e imbuidos de la esencia del hogar montañoso de sus ancestros, los goliats miden entre 2 y 2,5 m de altura y poseen una amplia variedad de tonos de piel que recuerdan a distintos tipos de piedra.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Nacido en la Montaña",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes resistencia al daño de frío. También te aclimatas de modo natural a las altitudes elevadas, incluso si nunca has estado en ninguna. Esto incluye lugares situados a más de 6000 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Pequeño Gigante",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes competencia en la habilidad Atletismo y cuentas como un tamaño mayor cuando determinas tu capacidad de carga y el peso que puedes empujar, arrastrar o levantar.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia de Piedra",
+          "en": ""
+        },
+        "description": {
+          "es": "De forma sobrenatural, puedes aprovechar la firmeza de las piedras para evitar el daño. Cuando recibas daño, podrás usar tu reacción para tirar 1d12. Suma tu modificador por Constitución al resultado y reduce el daño en ese total. Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-hada",
+    "slug": "hada",
+    "name": {
+      "es": "Hada",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Feérico",
+      "en": ""
+    },
+    "size": {
+      "es": "Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los Parajes Feéricos son el hogar de muchas criaturas fantásticas, como las hadas. Las hadas son un pueblo de tamaño minúsculo, pero no tanto como sus amigos pixies y duendes. Las primeras hadas hablaban elfo, goblin o silvano, pero sus encuentros con visitantes humanos llevaron a que muchas de ellas aprendieran también el común.\n\nImbuidas de la magia de los Parajes Feéricos, la mayoría de las hadas parecen elfos Pequeños con alas de insecto, pero cada una de ellas tiene una característica física que la diferencia del resto. Para tu hada, tira en la tabla \"Características feéricas\" o elige una opción de ella. También puedes idear tu propia característica personal si ninguna de las sugerencias siguientes encaja con tu personaje.\n\nd8 Característica\n\nTus alas son como las de un pájaro. Tienes una piel brillante y multicolor. Posees unas orejas excepcionalmente grandes. Siempre te rodea una niebla rutilante. Tienes un pequeño cuerno espectral en la frente, como el de un unicornio. Tus piernas son similares las de un insecto. Emanas un olor a pastelitos recién horneados. Te rodea un frío apreciable pero inofensivo.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Magia de las Hadas",
+          "en": ""
+        },
+        "description": {
+          "es": "Conoces el truco saber druídico. A partir del nivel 3, puedes lanzar el conjuro fuego feérico con este atributo. A partir del nivel 5, también puedes lanzar el conjuro agrandar/reducir con este atributo. Cuando lances fuego feérico o agrandar/reducir con este atributo, no podrás volver a lanzar ese conjuro con él hasta que finalices un descanso largo. También puedes lanzar cualquiera de esos conjuros usando espacios de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Volar",
+          "en": ""
+        },
+        "description": {
+          "es": "Gracias a tus alas, tienes una velocidad volando igual a tu velocidad caminando. No puedes usar esta velocidad volando si llevas puesta una armadura media o pesada.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-hobgoblin",
+    "slug": "hobgoblin",
+    "name": {
+      "es": "Hobgoblin",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los orígenes de los hobgoblins se remontan a las cortes ancestrales de los Parajes Feéricos, donde aparecieron por primera vez junto a sus parientes goblins y osgos. Muchos de ellos fueron expulsados de los Parajes Feéricos por el dios conquistador Maglubiyet, pero el reino feérico les dejó su impronta: en cualquier lugar del multiverso donde se encuentren, siguen canalizando un aspecto de la regla de la reciprocidad de los Parajes Feéricos, que crea un vínculo místico entre quien da un regalo y quien lo recibe.\n\nEn algunos mundos, dichos vínculos llevan a los hobgoblins a formar comunidades con profundos lazos entre sí. En Eberron y los Reinos Olvidados han emergido grandes legiones de hobgoblins con filas de devotos soldados, famosos por su unidad.\n\nGeneralmente, los hobgoblins son más altos que sus primos goblins, pero no tan grandes como los osgos. Cuentan con orejas curvadas y puntiagudas y narices que se vuelven de color rojo o azul brillante cuando muestran sus emociones.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tipo de criatura",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres humanoide. También se te considera trasgo para cualquier requisito o efecto que requiera que seas trasgo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Don Feérico",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes usar este atributo para realizar la acción de Ayudar como acción adicional y puedes hacerlo una cantidad de veces igual a tu bonificador por competencia. Recuperas todos los usos tras finalizar un descanso largo. A partir del nivel 3, elige una de las siguientes opciones cada vez que realices la acción de Ayudar con este atributo:\n\nHospitalidad. La criatura a la que ayudas y tú ganáis una cantidad de puntos de golpe temporales igual a 1d6 + tu bonificador por competencia.\n\nPasaje. La criatura a la que ayudas y tú aumentáis vuestras velocidades caminando en 3 m hasta el principio de tu siguiente turno.\n\nRencor. Hasta el principio de tu siguiente turno, la primera vez que la criatura a la que ayudas impacte a un objetivo con una tirada de ataque, ese objetivo tendrá desventaja en la siguiente tirada de ataque que haga durante el siguiente minuto.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Fortuna de Muchos",
+          "en": ""
+        },
+        "description": {
+          "es": "Si fallas una tirada de ataque o no superas una prueba de característica o una tirada de salvación, puedes aprovechar tus vínculos de reciprocidad para obtener un bonificador a la tirada igual al número de aliados a los que puedas ver a 9 m o menos de ti (bonificador máximo de +3). Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje Feérico",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de hechizado sobre ti mismo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-hombre-lagarto",
+    "slug": "hombre-lagarto",
+    "name": {
+      "es": "Hombre lagarto",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Algunos sabios creen que los reptilianos hombres lagarto son primos lejanos de los dracónidos y los kobolds. Pese a su semejanza con esas otras gentes con escamas, los hombres lagarto son un pueblo por derecho propio y han vivido en los mundos del Plano Material desde su creación. Obsequiados por los dioses con unas notables defensas físicas y una conexión mística con el mundo natural, los hombres lagarto pueden sobrevivir valiéndose solo de su ingenio en situaciones que resultarían letales para otras razas. Debido a esto, muchos mitos de los hombres lagarto afirman que los dioses los trajeron al Plano Material para proteger sus maravillas naturales.\n\nLos hombres lagarto poseen escamas coloridas con patrones muy variados y sus rasgos faciales individuales también son tan diversos como los de los lagartos.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Velocidad",
+          "en": ""
+        },
+        "description": {
+          "es": "Tu velocidad caminando es de 9 m y tienes una velocidad nadando igual a tu velocidad caminando.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Aguantar la Respiración",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes aguantar la respiración hasta 15 minutos seguidos.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Armadura Natural",
+          "en": ""
+        },
+        "description": {
+          "es": "Posees una piel escamosa y resistente. Cuando no vistas armadura alguna, tu CA será de 13 + tu modificador por Destreza. Puedes usar tu armadura natural para determinar tu CA si la armadura que llevas daría como resultado una CA menor. Los beneficios de un escudo se aplicarán del modo normal mientras uses tu armadura natural.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Intuición de la Naturaleza",
+          "en": ""
+        },
+        "description": {
+          "es": "Gracias a tu conexión mística con la naturaleza, ganas competencia en dos de las siguientes habilidades a tu elección: Medicina, Naturaleza, Percepción, Sigilo, Supervivencia o Trato con Animales.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Mandíbulas Hambrientas",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes lanzarte a un frenesí alimentario. Como acción adicional, puedes hacer un ataque especial con tu mordisco. Si el ataque impacta, infligirá su daño normal y obtendrás una cantidad de puntos de golpe temporales igual a tu bonificador por competencia. Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Mordisco",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes unas fauces con colmillos que puedes usar para hacer ataques sin armas. Cuando impactes con ellas, el ataque infligirá 1d6 + tu modificador por Fuerza de daño cortante, en lugar del daño contundente normal de un ataque sin armas.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-kenku",
+    "slug": "kenku",
+    "name": {
+      "es": "Kenku",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los kenkus, una gente con plumas que recuerda a los cuervos, están bendecidos con una aguda capacidad de observación y una memoria de precisión sobrenatural. Sin embargo, ninguno de ellos puede recordar el origen del primer kenku y suelen bromear con que hay tantas historias sobre su procedencia como kenkus existen. Algunos de ellos describen su génesis como una maldición, al ser un pueblo de pájaros que no puede volar y está condenado a imitar las creaciones de otros. Otros kenkus recitan poemas crípticos pero hermosos que describen su advenimiento como una bendición por la cual se les envió al multiverso para observar y catalogar sus muchas maravillas.\n\nSea cual sea su auténtico origen, suelen encontrarse en el Páramo Sombrío y en el Plano Material y tienden a poseer una coloración similar a la de los cuervos.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres de tamaño Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Duplicación Experta",
+          "en": ""
+        },
+        "description": {
+          "es": "Cuando reproduces escritos u objetos artesanales creados por ti o por otros, tienes ventaja en todas las pruebas de característica que hagas para crear un duplicado exacto.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Imitación",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes imitar con precisión sonidos que hayas escuchados, incluidas voces. Una criatura que oiga los sonidos que produces solo puede darse cuenta de que son imitaciones si supera una prueba de Sabiduría (Perspicacia) contra una CD de 8 + tu bonificador por competencia + tu modificador por Carisma.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Memoria Kenku",
+          "en": ""
+        },
+        "description": {
+          "es": "Gracias a tu memoria sobrenaturalmente buena, tienes competencia en dos habilidades de tu elección. Además, cuando hagas una prueba de característica usando cualquier habilidad en la que tengas competencia, podrás concederte ventaja en la prueba antes de tirar el d20. Puedes concederte ventaja de esta forma una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-kobold",
+    "slug": "kobold",
+    "name": {
+      "es": "Kobold",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los kobolds son unas de las criaturas dracónicas de menor tamaño del multiverso, pero su linaje se puede apreciar en el brillo de sus escamas y en sus rugidos. Las leyendas cuentan que los primeros kobolds emergieron de la Infraoscuridad cerca de las guaridas de los dragones primigenios. En algunas regiones, los kobolds sirven a dragones cromáticos o metálicos e incluso llegan a adorarlos como a seres divinos. En otros lugares, los kobolds saben demasiado bien lo peligrosos que pueden ser esos dragones y ayudan a otros a defenderse contra la destrucción dracónica.\n\nSea cual sea su relación con los dragones, las escamas de los kobolds tienden a ser del color del óxido, aunque las de algunos son más parecidas a las de un dragón cromático o metálico. El grito de un kobold puede expresar muy diversas emociones, como rabia, resolución, euforia, miedo, etc. Independientemente de la emoción que expresen, su grito está repleto de poder dracónico.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Grito Dracónico",
+          "en": ""
+        },
+        "description": {
+          "es": "Como acción adicional, lanzas un grito a tus enemigos a 3 m o menos de ti. Hasta el principio de tu siguiente turno, tus aliados y tú tenéis ventaja en las tiradas de ataque contra cualquiera de esos enemigos que haya podido oírte. Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Legado Kobold",
+          "en": ""
+        },
+        "description": {
+          "es": "El vínculo de los kobolds con los dragones se puede manifestar de formas impredecibles en cada kobold. Elige una de las siguientes opciones de legado para tu kobold:\n\nHechicería Dracónica. Conoces un truco de tu elección escogido de entre los de la lista de conjuros de hechicero.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para ese truco (elígela cuando selecciones esta raza).\n\nTalento artesano. Tienes competencia en una de las siguientes habilidades a tu elección: Conocimiento Arcano, Investigación, Juego de Manos, Medicina o Supervivencia.\n\nTenacidad. Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de asustado sobre ti mismo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-liebren",
+    "slug": "liebren",
+    "name": {
+      "es": "Liebrén",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los liebrenes tienen sus orígenes en los Parajes Feéricos, donde hablaban silvano y encarnaban el espíritu de la libertad y el viaje. Con el tiempo, este pueblo conejil saltó a otros mundos, a los que llevó consigo la exuberancia del reino feérico y en los que aprendió nuevos idiomas.\n\nLos liebrenes son bípedos y poseen los característicos pies alargados de los conejos y un pelaje de diversos colores. Comparten los agudos sentidos y las potentes patas de las criaturas leporinas y están repletos de energía, como un muelle en tensión. Los liebrenes están bendecidos con un poco de suerte feérica y, durante las aventuras, no es raro que estén justo a unos pocos y afortunados metros del peligro.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Brincar a la Mínima",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes sumar tu bonificador por competencia a tus tiradas de iniciativa.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Juego de Pies Afortunado",
+          "en": ""
+        },
+        "description": {
+          "es": "Si fallas una tirada de salvación de Destreza, puedes usar tu reacción para tirar 1d4 y sumarlo a la tirada, lo que podría convertir el fracaso en un éxito. No puedes usar esta reacción si estás derribado o si tu velocidad es 0.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Salto Conejil",
+          "en": ""
+        },
+        "description": {
+          "es": "Como acción adicional, puedes saltar una distancia igual a 1,5 m x tu bonificador por competencia, sin provocar ataques de oportunidad. Solo puedes usar este atributo si tu velocidad es mayor que 0. Puedes usarlo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Sentidos Leporinos",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes competencia en la habilidad Percepción.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-minotauro",
+    "slug": "minotauro",
+    "name": {
+      "es": "Minotauro",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los minotauros son humanoides de torso ancho y fuerte y con cabeza similar a la de un toro. Bendecidos con un sentido de la orientación sobrenaturalmente preciso, los minotauros son guías magníficos. Algunos sabios creen que los minotauros fueron creados originalmente por la Señora del Dolor para patrullar los laberintos mágicos que utiliza para atrapar a sus enemigos.\n\nLos cuernos de los minotauros tienen tamaños que varían entre aproximadamente 30 cm de largo a fácilmente el triple de esa longitud. A menudo, se los labran para afilar las puntas, graban símbolos de poder en ellos o los recubren de bronce para evitar que se rompan durante el combate.\n\nUn pelo abundante crece en el cuello de los minotauros y baja por sus poderosas espaldas, y muchos cuentan con grandes matas de pelo en la barbilla y las mejillas. Sus piernas terminan en unas pesadas pezuñas hendidas y poseen colas largas y encopetadas.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Cuernos",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes unos cuernos que puedes usar para hacer ataques sin armas. Cuando impactes con ellos, el ataque infligirá 1d6 + tu modificador por Fuerza de daño perforante, en lugar del daño contundente normal de un ataque sin armas.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Cuernos Martilleantes",
+          "en": ""
+        },
+        "description": {
+          "es": "Inmediatamente después de impactar a una criatura con un ataque cuerpo a cuerpo como parte de la acción de Atacar en tu turno, puedes usar una acción adicional para intentar empujar a ese objetivo con tus cuernos. El objetivo debe estar a 1,5 m o menos de ti y tener un tamaño que esté, como mucho, una categoría por encima de la tuya. A menos que supere una tirada de salvación de Fuerza contra una CD igual a 8 + tu bonificador por competencia + tu modificador por Fuerza, lo empujarás a hasta 3 m de ti.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Embestida de Cuernos",
+          "en": ""
+        },
+        "description": {
+          "es": "Inmediatamente después de realizar la acción de Correr en tu turno y moverte al menos 6 m, puedes hacer un ataque cuerpo a cuerpo con tus cuernos como acción adicional.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Recordar Laberinto",
+          "en": ""
+        },
+        "description": {
+          "es": "Siempre sabes en qué dirección está el norte y tienes ventaja en cualquier prueba de Sabiduría (Supervivencia) que hagas para orientarte o rastrear.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-orco-multiverso",
+    "slug": "orco-multiverso",
+    "name": {
+      "es": "Orco",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los orcos atribuyen su creación al dios tuerto Gruumsh, un guerrero imparable y un poderoso Hder. Las cualidades divinas de Gruumsh resuenan en el interior de los orcos y les conceden un reflejo de su inigualable dureza y su incomparable tenacidad. Además, el dios preparó a sus hijos para que pudieran vivir tanto en la superficie como bajo tierra.\n\nEn algunos mundos, como Eberron, los orcos estuvieron entre los primeros defensores del orden natural frente a las invasiones de infernales y otras amenazas extraplanares. Las bendiciones de Gruumsh han hecho de los orcos guardianes incansables y aliados poderosos allí donde estén, incluso cuando dirigen su devoción hacia otros dioses.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Aguante Incansable",
+          "en": ""
+        },
+        "description": {
+          "es": "Cuando tus puntos de golpe se reducen a 0 pero no mueres instantáneamente, puedes volver a tener 1 punto de golpe. Cuando uses este atributo, no podrás volver a hacerlo hasta que finalices un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Constitución Poderosa",
+          "en": ""
+        },
+        "description": {
+          "es": "Cuentas como un tamaño mayor cuando determinas tu capacidad de carga y el peso que puedes empujar, arrastrar o levantar.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Descarga de Adrenalina",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes usar la acción de Correr como acción adicional. Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo. Siempre que uses este atributo, ganarás una cantidad de puntos de golpe temporales igual a tu bonificador por competencia.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-osgo",
+    "slug": "osgo",
+    "name": {
+      "es": "Osgo",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Ni osos ni goblins, los osgos son los parientes descomunales de goblins y hobgoblins. Con sus raíces en los Parajes Feéricos, los primeros osgos residían en lugares ocultos, en espacios sombríos de difícil acceso. Hace mucho tiempo, y sin que nos diéramos cuenta, llegaron al Plano Material, empujados a extenderse por todo el multiverso por el dios conquistador Maglubiyet. Siglos después, siguen poseyendo el don feérico de acechar desde donde no se les ve y muchos de ellos han escapado de la influencia de ese dios.\n\nCuentan con extremidades largas y están recubiertos de un pelaje espeso, con orejas puntiagudas y dientes afilados. Pese a su formidable constitución, los osgos son acechadores silenciosos gracias a una magia feérica que les permite esconderse en espacios aparentemente demasiado pequeños para ellos.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tipo de criatura",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres humanoide. También se te considera trasgo para cualquier requisito o efecto que requiera que seas trasgo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Ataque por Sorpresa",
+          "en": ""
+        },
+        "description": {
+          "es": "Si impactas a una criatura con una tirada de ataque, la criatura recibe 2d6 de daño adicional si aún no ha jugado un turno en el combate actual.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Constitución Poderosa",
+          "en": ""
+        },
+        "description": {
+          "es": "Cuentas como un tamaño mayor cuando determinas tu capacidad de carga y el peso que puedes empujar, arrastrar o levantar.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Extremidades Largas",
+          "en": ""
+        },
+        "description": {
+          "es": "Cuando haces un ataque cuerpo a cuerpo en tu turno, tienes 1,5 m de alcance adicional.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Furtivo",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres competente en la habilidad Sigilo. Además, sin tener que apretarte, puedes atravesar y pararte en un espacio por el que quepa una criatura Pequeña.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje Feérico",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de hechizado sobre ti mismo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-replicante",
+    "slug": "replicante",
+    "name": {
+      "es": "Replicante",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Feérico",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Gracias a su aspecto en continuo cambio, los replicantes viven en muchas sociedades pasando desapercibidos. Cada replicante puede adoptar el rostro que desee de forma sobrenatural. Para algunos de ellos, una nueva cara es solo un disfraz. Para otros, puede revelar un aspecto de su alma.\n\nLos primeros replicantes del multiverso aparecieron en los Parajes Feéricos y la esencia maravillosa y mutable de ese plano aún permanece en ellos, incluso en los que nunca han puesto un pie en el reino feérico. Cada replicante decide cómo usar su capacidad de cambio de forma, en la que canaliza el peligro o la alegría de los Parajes Feéricos. A veces adoptan nuevas formas solo por travesura o malicia, mientras que otras asumen una nueva identidad para enmendar injusticias o deleitar a los oprimidos.\n\nEn su auténtica forma, los replicantes parecen difuminados y con rasgos casi carentes de detalle. Es raro ver a un replicante con esa forma, ya que suelen cambiar de aspecto igual que otros cambian de ropajes. Una forma casual, creada en un instante, sin detalles ni historia, se conoce como \"máscara\". Una máscara sirve para expresar un estado de ánimo o cumplir un fin específico y no volver a usarse más. Sin embargo, muchos replicantes desarrollan identidades que poseen mayor profundidad y crean imágenes públicas completas, con historias y creencias. Un aventurero replicante puede tener imágenes públicas para muchas situaciones, como negociaciones, investigaciones o combates.\n\nVarios replicantes pueden compartir esas imágenes públicas; por ejemplo, una comunidad podría albergar a tres replicantes sanadores y cualquiera que esté de guardia adoptará la imagen de Andrea, la médica amable. Las imágenes públicas incluso se pueden transmitir en una familia, lo que permite a un replicantejoven aprovechar los contactos creados por los usuarios anteriores de esa imagen.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Cambiaformas",
+          "en": ""
+        },
+        "description": {
+          "es": "Como acción, puedes cambiar tu aspecto y tu voz. Tú determinas los detalles de los cambios, como tus colores, la longitud del pelo y el sexo. También puedes ajustar tu altura y tu peso y cambiar tu tamaño entre Mediano y Pequeño. Puedes presentarte como un miembro de otra raza, aunque esto no modificará tu perfil de juego. No puedes replicar el aspecto de una persona a la que nunca hayas visto y debes adoptar una forma que tenga las extremidades dispuestas como tú. Este atributo no cambia ni tu ropa ni tu equipo. Permanecerás en la nueva forma hasta que uses una acción para revertir a tu auténtica forma o hasta que mueras.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Instintos de Replicante",
+          "en": ""
+        },
+        "description": {
+          "es": "Gracias a tu conexión con el reino feérico, ganas competencia en dos de las siguientes habilidades a tu elección: Engaño, Interpretación, Intimidación, Perspicacia o Persuasión.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-satiro",
+    "slug": "satiro",
+    "name": {
+      "es": "Sátiro",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Feérico",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "10,5 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Originarios de los Parajes Feéricos, un reino de emoción pura, los sátiros prosperan gracias a la energía de la alegría. Tienen un aspecto élfico, pero sus piernas son similares a las de las cabras y cuentan con pezuñas hendidas y cuernos de carnero o cabra. La magia del reino feérico les ha otorgado una capacidad innata para actuar, divertir a los demás y resistir las intrusiones mágicas. Aunque suelen encontrarse en los Parajes Feéricos, a los sátiros también les gusta vagar por otros planos de existencia, sobre todo el Plano Material. Allí tratan de aportar a otros mundos un poco del esplendor de su plano natal.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Embestir",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes usar la cabeza y los cuernos para hacer ataques sin armas. Cuando impactes con ellos, el ataque infligirá 1d6 + tu modificador por Fuerza de daño contundente, en lugar del daño contundente normal de un ataque sin armas. ]uersuista. Como encarnación de la fiesta y la parranda, tienes competencia en las habilidades Interpretación y Persuasión, además de con un instrumento musical de tu elección.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia Mágica",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación contra conjuros.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Saltos Alegres",
+          "en": ""
+        },
+        "description": {
+          "es": "Siempre que hagas un salto de longitud o de altura, puedes tirar 1d8, multiplicar el resultado por 30 y sumar el resultado en centímetros a la distancia que recorres, incluso si no tomas carrerilla. Esta distancia adicional cuesta movimiento de forma normal",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-shadar-kai",
+    "slug": "shadar-kai",
+    "name": {
+      "es": "Shadar-kai",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los shadar-kai son los elfos del Páramo Sombrío, atraídos originalmente a ese reino aterrador por la Reina Cuervo. Con el paso de los siglos, algunos de ellos han seguido sirviéndola, mientras que otros se han aventurado al Plano Material para forjar sus propios destinos.\n\nAntaño, los shadar-kai eran feéricos, como el resto de los elfos, pero ahora existen en un estado entre la vida y la muerte debido a la transformación sufrida por la energía nefasta del Páramo Sombrío.\n\nLos shadar-kai poseen tonos de piel cenicientos y, mientras están en el Páramo Sombrío, también parecen marchitos, lo que refleja la naturaleza sombría de ese lugar oscuro.\n\nAl igual que otros elfos, los shadar-kai pueden llegar a vivir más de 750 años.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tipo de criatura",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres humanoide. También se te considera elfo para cualquier requisito o efecto que requiera que seas elfo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Bendición de la Reina Cuervo",
+          "en": ""
+        },
+        "description": {
+          "es": "Como acción adicional, puedes teletransportarte mágicamente hasta 9 m a un espacio sin ocupar que puedas ver. Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo. A partir del nivel 3, también obtienes resistencia a todo el daño cuando te teletransportas con este atributo. La resistencia dura hasta el principio de tu siguiente turno. Durante ese tiempo, tu apariencia es fantasmal y traslúcida.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje Feérico",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de hechizado sobre ti mismo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia Necrótica",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes resistencia al daño necrótico.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Sentidos Agudos",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes competencia en la habilidad Percepción.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Trance",
+          "en": ""
+        },
+        "description": {
+          "es": "No necesitas dormir y la magia no puede dormirte. Puedes finalizar un descanso largo en 4 horas si las pasas en una meditación similar a un trance, tiempo durante el cual conservas la consciencia. Siempre que termines este trance, puedes ganar dos competencias que no tengas, cada una con un arma o una herramienta de tu elección del Manual d jugador. Adquieres estas competencias místicamente, extrayéndolas de la memoria élfica compartida, y las conservarás hasta que finalices tu siguiente descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como sí hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-tabaxi",
+    "slug": "tabaxi",
+    "name": {
+      "es": "Tabaxi",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Creados por el Señor de los Gatos (un ser divino de los Planos Superiores) para combinar las cualidades de los humanoides y los felinos, los tabaxis son un pueblo variado tanto en su actitud como en su aspecto. En algunas tierras, los tabaxis viven como los felinos a los que se parecen, son curiosos por naturaleza y se encuentran a gusto en entornos lúdicos. En otros lugares, los tabaxis viven igual que otros pueblos y no muestran el comportamiento felino que pretendía el Señor de los Gatos.\n\nEl aspecto de los tabaxis es tan variado como sus actitudes. Algunos tienen pelajes con características o patrones parecidos a los de los tigres, los jaguares u otros grandes felinos, mientras que otros poseen aspectos más similares a los de un gato doméstico. También los hay con patrones únicos o que adaptan su pelaje a sus preferencias, ¡o incluso que carecen de pelo!\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Velocidad",
+          "en": ""
+        },
+        "description": {
+          "es": "Tu velocidad caminando es de 9 m y tienes una velocidad trepando igual a tu velocidad caminando.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Agilidad Felina",
+          "en": ""
+        },
+        "description": {
+          "es": "Tus reflejos y tu agilidad te permiten realizar movimientos veloces explosivos. Cuando te muevas durante tu turno en un combate, podrás duplicar tu velocidad hasta el final del turno. Cuando uses este atributo, no podrás volver a hacerlo hasta que te muevas 0 m en uno de tus turnos.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Garras de Gato",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes usar tus garras para hacer ataques sin armas. Cuando impactes con ellas, el ataque infligirá 1d6 + tu modificador por Fuerza de daño cortante, en lugar del daño contundente normal de un ataque sin armas.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Talento de Gato",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes competencia en las habilidades Percepción y Sigilo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-tortoga",
+    "slug": "tortoga",
+    "name": {
+      "es": "Tortoga",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los tortogas tienen un dicho: \"Llevamos nuestra casa a la espalda\". Este pueblo de gente tortuga habita en muchos mundos, en la mayoría de los casos viajando por sus costas, junto a cursos de agua y por el mar. Los tortogas no poseen una historia unificada sobre su creación, pero todos tienen la sensación de que están místicamente conectados al mundo natural. Llevar su refugio sobre la espalda proporciona a los tortogas una sensación especial de seguridad allí donde van, porque, incluso si visitan un país lejano y desconocido, cuentan con un sitio para descansar.\n\nLos tortogas muestran la misma gama de colores y patrones que se encuentran entre las tortugas y a muchos de ellos les encanta adornar sus caparazones de maneras distintivas.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Aguantar la Respiración",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes aguantar la respiración hasta 1 hora.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Armadura Natural",
+          "en": ""
+        },
+        "description": {
+          "es": "Tu caparazón te proporciona una CA de 17 (tu modificador por Destreza no afecta a este valor). No puedes llevar armaduras ligeras, medias ni pesadas, pero si utilizas un escudo, puedes aplicar el bonificador del escudo de manera normal.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Defensa con Caparazón",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes esconderte en tu caparazón como acción. Hasta que salgas, obtendrás un bonificador de +4 a tu CA y tendrás ventaja en las tiradas de salvación de Fuerza y Constitución. Mientras estés en el caparazón, estarás derribado, tu velocidad será 0 y no podrá aumentar, tendrás desventaja en las tiradas de salvación de Destreza, no podrás llevar a cabo reacciones y la única acción que podrás realizar es una acción adicional para salir del caparazón.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Garras",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes unas garras que puedes usar para hacer ataques sin armas. Cuando impactes con ellas, el ataque infligirá 1d6 + tu modificador por Fuerza de daño cortante, en lugar del daño contundente normal de un ataque sin armas.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Intuición de la Naturaleza",
+          "en": ""
+        },
+        "description": {
+          "es": "Gracias a tu conexión mística con la naturaleza, ganas competencia en una de las siguientes habilidades a tu elección: Medicina, Naturaleza, Percepción, Sigilo, Supervivencia o Trato con Animales.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-triton",
+    "slug": "triton",
+    "name": {
+      "es": "Tritón",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Originarios del Plano Elemental del Agua, muchos tritones entraron en el Plano Material hace siglos como respuesta a la amenaza creciente de los elementales malvados. Estos tritones se extendieron por los océanos de los mundos para proteger la superficie frente a los terrores de sus profundidades. Con el paso del tiempo, los tritones han ampliado su protección del lecho marino a la superficie del océano.\n\nLos tritones poseen manos y pies palmeados, pequeñas aletas en las pantorrillas y colores que tienden hacia los azules y los verdes.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Velocidad",
+          "en": ""
+        },
+        "description": {
+          "es": "Tu velocidad caminando es de 9 m y tienes una velocidad nadando igual a tu velocidad caminando.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Anfibio",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes respirar tanto dentro como fuera del agua.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Control del Aire y del Agua",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes lanzar nube de oscurecimiento con este atributo. A partir del nivel 3, puedes lanzar el conjuro ráfaga de viento con este atributo. A partir del nivel 5, también puedes lanzar el conjuro caminar sobre el agua con él. Cuando lances cualquiera de estos conjuros con este atributo, no podrás volver a lanzar ese conjuro con él hasta que finalices un descanso largo. También puedes lanzar estos conjuros usando cualquier espacio de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Emisario del Mar",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes comunicar ideas sencillas a cualquier bestia, elemental o monstruosidad que tenga velocidad nadando. La criatura puede comprender tus palabras, aunque tú no tienes ninguna capacidad especial para comprenderla a ella.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Guardia de las Profundidades",
+          "en": ""
+        },
+        "description": {
+          "es": "Tras habituarte a las gélidas profundidades del océano, tienes resistencia al daño de frío.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
+  },
+  {
+    "id": "species-yuan-ti",
+    "slug": "yuan-ti",
+    "name": {
+      "es": "Yuan-ti",
+      "en": ""
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": ""
+    },
+    "size": {
+      "es": "Mediano o Pequeño",
+      "en": ""
+    },
+    "speed": {
+      "es": "9 m",
+      "en": ""
+    },
+    "description": {
+      "es": "Los yuan-tis eran originalmente humanos que se transformaron en un pueblo ofidio mediante rituales ancestrales. Estos rituales hicieron que muchos yuan-tis se corrompieran y se volvieran monstruos, pero otros se convirtieron en un nuevo pueblo que combina características de los humanos y las serpientes.\n\nBendecidos con resistencia a los efectos mágicos y venenosos por los rituales que los crearon, cada uno de estos yuan-tis manifiesta su herencia serpentina de diversas formas: una lengua bifurcada, ojos de serpiente, nariz similar al de una sierpe o cualquier otra característica ofidia. Sea cual sea su aspecto, los yuan-tis tienen el poder de realizar un gran bien o un gran mal en el multiverso.\n\nMejoras de características\n\nCuando determines las puntuaciones de característica de tu personaje, aumenta una de ellas en 2 puntos y otra en 1, o aumenta tres puntuaciones distintas en 1. Sigue esta regla independientemente del método usado para determinar las puntuaciones, como tirar dados o comprar puntos. La sección \"Creación rápida\" de la clase de tu personaje ofrece sugerencias sobre qué puntuaciones aumentar, que puedes seguir o ignorar. En cualquier caso, no puedes aumentar ninguna puntuación por encima de 20.\n\nIdiomas\n\nTu personaje puede hablar, leer y escribir en común y en otro idioma que tu DM y tú acordéis que es apropiado para el personaje. El Manual del jugador ofrece una lista de idiomas entre los que elegir. El DM es libre de modificar esa lista para una campaña.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Tamaño",
+          "en": ""
+        },
+        "description": {
+          "es": "Eres Mediano o Pequeño. Eliges el tamaño cuando seleccionas esta raza.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Lanzamiento de Conjuros Serpentino",
+          "en": ""
+        },
+        "description": {
+          "es": "Conoces el truco rociada venenosa. Puedes lanzar encantar animal una cantidad ilimitada de veces con este atributo, pero solo puedes hacer objetivo a serpientes. A partir del nivel 3, también puedes lanzar sugestión con este atributo. Cuando lo lances, no podrás volver a hacerlo hasta que finalices un descanso largo. También puedes lanzarlo usando cualquier espacio de conjuro que tengas de nivel 2 o superior.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para lanzar estos conjuros con este atributo (elígela cuando selecciones esta raza).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia al Veneno",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de envenenado sobre ti mismo. También posees resistencia al daño de veneno.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia Mágica",
+          "en": ""
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación contra conjuros.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la Oscuridad",
+          "en": ""
+        },
+        "description": {
+          "es": "Puedes ver con luz tenue a 18 m o menos de ti como si hubiera luz brillante, y en la oscuridad como si hubiera luz tenue. En esa oscuridad, solo disciernes los colores como tonos de gris.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "multiverso"
   }
 ]

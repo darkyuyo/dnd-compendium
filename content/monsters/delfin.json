@@ -1,0 +1,84 @@
+{
+  "id": "monster-delfin",
+  "slug": "delfin",
+  "name": {
+    "es": "Delfín",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Bestia",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 12,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "11 (2d8 + 2)",
+  "speed": {
+    "es": "O m, nadar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 13,
+    "con": 13,
+    "int": 6,
+    "wis": 12,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Percepción +3",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 18 m, Percepción pasiva 13 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aguantar la Respiración",
+        "en": ""
+      },
+      "description": {
+        "es": "El delfrn puede aguantar la respiración durante 20 minutos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d6 +2) de daño contundente. Si el delfín recorre al menos 9 m en línea recta hacia el objetivo justo antes del impacto, le inflige 3 (1d6) de daño contundente adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los delfines son mamíferos marinos inteligentes y sociables que se alimentan de peces pequeños y calamares. Los adultos miden entre 1,5 y 1,8 m de largo.\n\nDelfín\n\nLos delfines, famosos por su carácter juguetón, son símbolos de sabiduría para las gentes del mar de numerosos mundos. Estos animales, que congenian con druidas y exploradores, pueden encontrarse en los océanos y en el Plano Elemental del Agua. Numerosas historias relatan cómo los delfines aparecen de la nada para proteger a alguien de los tiburones y otros depredadores acuáticos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

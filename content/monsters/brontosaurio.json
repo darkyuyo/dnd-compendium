@@ -1,0 +1,83 @@
+{
+  "id": "monster-brontosaurio",
+  "slug": "brontosaurio",
+  "name": {
+    "es": "Brontosaurio",
+    "en": ""
+  },
+  "size": {
+    "es": "Gargantuesca",
+    "en": ""
+  },
+  "type": {
+    "es": "Bestia (dinosaurio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "121 (9d20 + 27)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 9,
+    "con": 17,
+    "int": 2,
+    "wis": 10,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Con +6",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 10 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Cola",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 6 m, un objetivo. Impacto: 32 (6d8 + S) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pisotón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 6 m, un objetivo. Impacto: 27 (5d8 + S) de daño contundente y el objetivo deberá superar una tirada de salvación de Fuerza con CD 14 o será derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El Manual de Monstruos incluye perfiles de varios tipos de dinosaurios. En esta sección se presentan algunos más.\n\nBrontosaurio\n\nEste enorme dinosaurio cuadrúpedo es tan grande que la mayoría de depredadores lo dejan en paz. Su mortífera cola puede ahuyentar o matar amenazas de menor tamaño.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

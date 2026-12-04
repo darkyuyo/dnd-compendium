@@ -1,0 +1,104 @@
+{
+  "id": "monster-monturana-hembra",
+  "slug": "monturana-hembra",
+  "name": {
+    "es": "Monturaña hembra",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "30 (4d10 + 8)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 16,
+    "con": 14,
+    "int": 2,
+    "wis": 10,
+    "cha": 3
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +7",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 14 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Salto Extraordinario",
+        "en": ""
+      },
+      "description": {
+        "es": "La monturaña triplica la distancia de sus saltos de longitud; cada metro de su velocidad caminando que gaste para el salto le permite saltar 3 m.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arácnido",
+        "en": ""
+      },
+      "description": {
+        "es": "La monturaña puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d8 +3) de daño perforante más 9 (2d8) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pata pegajosa",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, una criatura Mediana o más pequeña. Impacto: el objetivo se pega a la pata de la monturaña y queda agarrado (CD 12 para escapar). La monturaña solo puede tener a una criatura agarrada al mismo tiempo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los monturañas son arañas cazadoras gigantescas que acechan en las profundidades de la Infraoscuridad. Las hembras son más grandes y fuertes que los machos, que suelen ser devorados por su pareja después del apareamiento. Numerosos habitantes de la Infraoscuridad han logrados domesticar monturañas, particularmente los duergars (aparecen en este libro). Por lo general, las hembras se usan como monturas en la batalla, mientras que los machos son animales de tiro.\n\nLas monturañas tratan de aniquilar a cualquier criatura que consideren una amenaza, incluidos otros miembros de su especie. Por ello, los dueños de monturañas domesticadas las guardan en cuadras separadas y les colocan anteojeras para que no ataquen a las demás.\n\nLas monturañas son lo bastante inteligentes como para aprender a obedecer señas y órdenes simples, pero incluso una monturaña entrenada podría atacar a su cuidador. Adiestrar a una monturaña requiere que el jinete forme un vínculo con ella, un proceso que comienza poco después de la eclosión. A medida que la bestia crezca, el jinete se centrará en controlar sus instintos depredadores.\n\nEn lugar de tejer telarañas, las monturañas excretan por las patas una sustancia viscosa que les permite trepar por paredes y techos y agarrar a sus presas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

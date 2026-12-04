@@ -1,0 +1,126 @@
+{
+  "id": "monster-troll-terrible",
+  "slug": "troll-terrible",
+  "name": {
+    "es": "Troll terrible",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Gigante",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "172 (15d12 + 75)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 15,
+    "con": 21,
+    "int": 9,
+    "wis": 11,
+    "cha": 5
+  },
+  "savingThrows": {
+    "es": "Sab +5, Car +2",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +10",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado, envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 20",
+    "en": ""
+  },
+  "languages": {
+    "es": "gigante",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "El troll recupera 10 puntos de golpe al principio de su turno. Si recibe daño de ácido o de fuego, recupera solo 5 puntos de golpe al principio de su siguiente turno. El troll solo morirá si recibe un ataque que inAija 10 o más daño de ácido o de fuego mientras tenga O puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El troll realiza un ataque de mordisco y cuatro con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +11 a impactar, alcance 3 m, un objetivo. Impacto: 16 (3d6 +6) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +11 a impactar, alcance 3 m, un objetivo. Impacto: 10 (1d8 +6) de daño perforante más 5 (1d10) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Torbellino de garras (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Todas las criaturas a 3 m o menos del troll deberán hacer una tirada de salvación de Destreza con CD 19; sufrirán 44 (8d10) de daño cortante si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Después de ser casi aniquilados y regenerarse a partir de meros trozos de carne, algunos trolls pueden adquirir rasgos muy extraños. Los trolls que se transforman radicalmente, como los trolls putrefactos, los trolls espirituales y los trolls ponzoñosos, que se describen a continuación, suelen surgir cuando Jos trolls se regeneran cerca de emanaciones mágicas, energía planar, enfermedades o muerte a gran escala, o si sus cuerpos sufrieron daño por parte de fuerzas elementales. Estas formas inusuales también pueden producirse y tomar forma por culpa de la magia ritual de lanzadores de conjuros malvados o por las propias prácticas de Jos trolls, como ocurre con Jos trolls terribles.\n\nThOLL ESPIRITUAL\n\nVaprak el destructor\n\nAunque Jos trolls rara vez son devotos o reflexionan sobre cuestiones espirituales, algunos temen y veneran a una entidad conocida como Vaprak el Destructor. La verdadera naturaleza de Vaprak es un misterio, pero siempre se representa como una criatura horrorosa, deforme y verdosa que recuerda mucho a un troll. Vaprak es propenso a sufrir arrebatos destructivos y siente un temor incontrolable a las conspiraciones y ambiciones de otras deidades.\n\nLos trolls que adoran a Vaprak creen que este dios devora el alma de quienes han sido cocinados o digeridos (que mueren por fuego o ácido). Si no, el dios escupe el alma de nuevo al mundo para que se regenere en un cuerpo nuevo.\n\nUn troll bombardeado con energía psíquica puede adoptar una forma incorpórea al regenerarse. La mente del troll sobrevive, pero el cuerpo es tan insustancial como una sombra. Puede que la criatura no se dé cuenta de ese cambio, ya que seguirá moviéndose y atacando con sus dientes y garras como siempre, pero ahora dañará las mentes de sus víctimas.\n\nUn troll que sobreviva a una fuerte dosis de veneno podría transformarse en un troll ponzoñoso. Los restos de veneno contaminan la sangre y los tejidos del troll e incluso se filtra por los poros para cubrir sus colmillos y garras. Estas criaturas son especialmente peligrosas en el combate cuerpo a cuerpo, ya que el veneno gotea de su piel y sale a chorros de cada herida que sufren.\n\nT'roll putrefacto\n\nUn troll imbuido de oleadas de energía necrótica mientras se regenera puede desarrollar una relación simbiótica con ese poder letal. El cuerpo del troll se atrofia y la carne se desprende del cuerpo tan rápido como se forma. Al final, un troll putrefacto es incapaz de regenerarse, aunque sigue curándose con normalidad. La energía necrótica fluye por la criatura y el mero hecho de estar junto a un troll putrefacto hace que otras criaturas se expongan a emanaciones letales.\n\nT'roll terrible\n\nLos trolls matan y comen casi de todo; en raras ocasiones, incluso a otros trolls. El efecto de este canibalismo es que el troll crezca hasta un tamaño descomunal. Los trolls terribles que surgen de este modo ansían más y más carne de troll para seguir creciendo.\n\nEste tipo de trolls también aumentan su tamaño injertándose carne. Si se ata un trozo de carne trémula de troll a una herida reciente de un troll terrible, su capacidad regeneradora hace que la nueva masa se incorpore a la musculatura del troll. Lo que resulta más aterrador son los múltiples brazos, ojos, garras y órganos que los trolls terribles arrancan a sus víctimas y se injertan a sí mismos de esta manera.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

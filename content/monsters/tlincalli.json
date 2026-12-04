@@ -1,0 +1,103 @@
+{
+  "id": "monster-tlincalli",
+  "slug": "tlincalli",
+  "name": {
+    "es": "Tlincalli",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "85 (10d10 + 30)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 13,
+    "con": 16,
+    "int": 8,
+    "wis": 12,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +4, Supervivencia +4",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "tlincalli",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El tlincalli realiza un ataque con su espada larga o su cadena con púas y otro con su aguijón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, una criatura. Impacto: 6 (1d6 +3) de daño perforante más 14 (4d6) de daño de veneno y el objetivo deberá superar una tirada de salvación de Constitución con CD 14 o quedará envenenado durante 1 minuto. Si la falla por 5 o más, el objetivo también quedará paralizado mientras esté envenenado. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cadena con púas",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 3 m, un objetivo. Impacto: 6 (1d6 +3) de daño perforan te y el objetivo quedará agarrado (CD 11 para escapar) si es una criatura Grande o más pequei'la. Hasta que el agarre termine, el objetivo estará apresado y el tlincalli no podrá usar la cadena con púas contra otro objetivo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d8 +3) de daño cortante u 8 (1 dlO +3) de daño cortante si se usa a dos manos.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Dispater, el sombrío señor de Dis, gobierna desde su palacio de hierro y parece ocultarse tras sus pasillos laberínticos, muros férreos, trampas diabólicas y siervos monstruosos. Consciente de que tiene enemigos en todas partes y temeroso de que le arrebaten el poder como a Moloch, a Gerión y a tantos otros, casi nunca viaja más allá de la ciudad que se extiende'junto a su palacio.\n\nDispater tiene motivos para ser cauto, pero la verdadera amenaza no viene de fuera. Su error más grande fue dejarse seducir por Titivilus, que lo engatusó para convertirse en el consejero principal del hogar de Dispater.\n\nAunque Titivilus no tiene tanta fuerza física ni poder como otros archidiablos, lo compensa con su astucia. Es un político inteligente que se ha abierto camino hasta convertirse en el segundo diablo más poderoso de Dis con solo decir lo correcto en el momento adecuado para conseguir lo que buscaba. Este maestro de la negociación es encantador, agradable y capaz de tergiversar las palabras para dejar a sus víctimas confundidas y convencidas de que él está de su lado. Mediante estas habilidades, Titivilus ha manipulado a todos aquellos con los que se ha topado hasta llegar al poder, bien sea para ganárselos para su causa o para eliminarlos por ser una amenaza.\n\nDesde que se convirtió en consejero, Titivilus ha convencido a Dispater de que se fraguan innumerables conspiraciones contra él y de que el propio Asmodeo trata de despojarlo de su poder. Como respuesta, Dispater se ha refugiado en su palacio y ha dejado que Titivilus tome las decisiones del día a día, incluso autorizándolo a atender y negociar los pactos con los mortales que tratan de invocar a Dispater. Titivilus representa ahora a su maestro y habla con su voz, un giro de los acontecimientos que ha conducido a que se rumoree que o bien Titivilus es Dispater disfrazado o bien ha derrocado al archiduque y lo ha reemplazado.\n\nTitivilus reconoce la precariedad de su cargo. Al fin y al cabo, que Dispater acepte sus planes y consejos solo durará hasta que algún otro conspirador se entrometa y revele la verdad. Para cubrirse las espaldas, Titivilus ha comenzado a reclutar forasteros para lidiar con diablos problemáticos, protegerse de las críticas y, sobre todo, crear complicaciones que pueda resolver él mismo, reforzando así su valía a los ojos de su maestro. Titivilus cree que los aventureros se ajustan perfectamente a estos cometidos y los recluta directamente o a través de intermediarios, para luego usarlos conforme requieran sus planes.\n\nTlincalli\n\nLos tlincallis, también conocidos como el pueblo escorpión, son criaturas cubiertas de quitina, humanoides de cintura para arriba y con la parte inferior como la de un escorpión enorme, rematada por un aguijón en la punta de su larga cola. Estas criaturas del desierto deambulan por regiones áridas y cazan al amanecer y al anochecer. Entretanto, se protegen del calor del día o del frío de la noche enterrándose en la arena o en la tierra, pero si el terreno les dificulta hacerlo, merodean por ruinas o cuevas poco profundas.\n\nLos tlincallis solo permanecen en un mismo lugar mientras la caza sea abundante en los alrededores, aunque pueden volver una y otra vez a un sitio por ese mismo motivo a lo largo de sus viajes. También se establecen temporalmente cuando llega la época de poner huevos e incubar a una nueva prole.\n\nEl pueblo escorpión deposita sus huevos en lugares templados y protegidos de los rayos del sol, a menudo entre grupos de cactus cerca de su asentamiento actual. Los huevos tienen cáscaras duras recubiertas por un veneno paralizante, parecido al que producen sus aguijones. La mayoría de los depredadores que osen romper los huevos estarán indefensos ante los tlincallis progenitores cuando se acercan a investigar.\n\nLos tlincallis comen lo que matan, ya cacen animales del desierto p una caravana, pero cuando tienen nuevas bocas que alimentar, procuran mantener con vida a algunas de sus presas. Tras utilizar sus aguijones para paralizar a las víctimas y sus cadenas con púas para atarlas, los tlincallis Uevan a los prisioneros a su campamento y los atan a cactus o formaciones rocosas. Cuando el sol se pone, las crías salen de la guarida para devorar vivos a los prisioneros.\n\nEstos depredadores se consideran grandes cazadores y respetan a quienes tengan una habilidad similar. Si un tlincalli se topa con un cazador más fuerte que él, como un dragón azul, sopesa cuidadosamente si servir al cazador superior, pasar de largo o luchar a muerte para acabar con la competencia.\n\nLos tlincallis rara vez construyen ciudades, elaboran prendas o extraen metales. En vez de ello, rebuscan lo que necesitan o quieren. Lo que sí hacen es fundir el metal que encuentren para forjar armas, armaduras y herramientas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

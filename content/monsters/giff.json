@@ -1,0 +1,130 @@
+{
+  "id": "monster-giff",
+  "slug": "giff",
+  "name": {
+    "es": "Giff",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "coraza",
+    "en": ""
+  },
+  "hitPoints": "60 (8d8 + 24)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 17,
+    "int": 11,
+    "wis": 12,
+    "cha": 12
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "común",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Conocimiento sobre Armas de Fuego",
+        "en": ""
+      },
+      "description": {
+        "es": "El dominio de las armas del giff le permite ignorar la propiedad \"recarga\" de mosquetes y pistolas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Embestida",
+        "en": ""
+      },
+      "description": {
+        "es": "El giff puede intentar arrollar a una criatura; si el giff se mueve al menos 6 m en línea recta y termina a 1,5 m o menos de una criatura Grande o más pequeña, esa criatura deberá superar una tirada de salvación de Fuerza con CD 14 o recibirá 7 (2d6) de daño contundente y será derribada.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El giff realiza dos ataques con su espada larga, su mosquete o su pistola.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño cortante o 9 (1 d10 +4) de daño cortante si se usa a dos manos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mosquete",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +4 a impactar, alcance 12/36 m, un objetivo. Impacto: 8 (1d12 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pistola",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +4 a impactar, alcance 9j27 m, un objetivo. Impacto: 7 (1d10 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Granada de fragmentación (1/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El gifflanza una granada a un máximo de 18 m que crea una explosión en una esfera de 6 m de radio. Todas las criaturas situadas en la zona deberán hacer una tirada de salvación de Destreza con CD 15; sufrirán 17 (5d6) de daño perforante si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Gerión está enzarzado en una pugna interminable contra Levistus por el control de Estigia. Los dos llevan siglos luchando y han derrocado al otro en innumerables ocasiones. En la actualidad, el señor de Estigia es Levistus, que está aprisionado en un gigantesco bloque de hielo por obra de Asmodeo. Aprovechando la coyuntura, Gerión está reuniendo a sus seguidores con la esperanza de que esta sea su oportunidad de destronar a su rival acérrimo.\n\nEntre los archidiablos, Gerión es famoso por sus capacidades marciales. Es un cazador feroz, un rastreador implacable y un guerrero que no duda en participar con sus tropas en la batalla, pues adora hendir la carne y el acero con sus garras y saborear la sangre de sus enemigos. Sin embargo, la ferocidad de Gerión también ha limitado su capacidad de recabar almas y forjar una jerarquía efectiva. Los sabios que estudian los Nueve Infiernos creen que la batalla por el control de Estigia es una prueba organizada por Asmodeo con el objetivo de purgar los peores impulsos de Gerión y Levistus... o de descubrir a alguien lo bastante competente como para reemplazar a ambos.\n\nLa guarida de gerión\n\nGerión ha recuperado recientemente su antigua fortaleza, Acero Gélido, un extenso complejo que se eleva en el corazón helado de Estigia. Vaga por sus pasillos escupiendo juramentos de venganza contra Asmodeo y urdiendo planes para hacerse con el poder de Levistus.\n\nEl valor de desafío de Gerión es de 23 (50000 PX) mientras está en su guarida.\n\nACCIONES EN GUARIDA En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), Gerión puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos:\n\nAtaduras aborrecibles. Gerión hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 21 o quedará apresado durante 1 minuto. Para librarse del efecto, el objetivo puede infligir daño a uno o más de sus aliados. Desterrar. Gerión lanza el conjuro destierro.\n\nRáfaga gélida. Gerión hace que una ráfaga gélida brote del suelo en un punto que pueda ver a 36 m o menos de él. El frío crea un cubo de 3 m de lado centrado en ese punto. Todas las criaturas situadas en la zona deberán superar una tirada de salvación de Constitución con CD 21 o recibirán 28 (8d6) de daño de frío.\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida de Gerión está\n\nalterada por su magia, que provoca uno o más de los siguien\n\ntes efectos:\n\nGritos atormentadores. A 1,5 km o menos de la guarida\n\nse oyen gritos y aullidos. Toda criatura que finalice un\n\ndescanso corto o largo en la zona deberá superar una\n\ntirada de salvación de Sabiduría con CD 21 o no obtendrá\n\nningún beneficio con el descanso.\n\nPortales infernales. Las criaturas inteligentes a 1,5 km\n\no menos de la guarida ven con frecuencia portales relu\n\ncientes que conducen a lugares que consideran seguros.\n\nQuienes atraviesen un portal acabarán en algún lugar\n\nde Estigia.\n\nViento glacial. A 1,5 km o menos de la guarida soplan\n\nfuertes vientos gélidos.\n\nSi Gerión muere, estos efectos se desvanecen a lo largo\n\nde ldlO días.\n\nSectarios de gerión\n\nGerión otorga capacidades especiales a sus seguidores. Los miembros de la secta pueden obtener el atributo Golpe Aplastante. Los líderes también pueden obtener el atributo Fuerza Indómita.\n\nGolpe Aplastante (se recarga tras un descanso corto o largo). Como acción adicional, la criatura gana un bonificador a la tirada de daño de su siguiente tirada de ataque con arma cuerpo a cuerpo que impacte durante el próximo minuto. El bonificador es igual a su modificador por Fuerza (mínimo de +1).\n\nFuerza Indómita (recarga 5-6). Como reacción al recibir daño, esta criatura puede tirar 1 d10 y restar el resultado al daño recibido.\n\nVariante: toque de cuerno\n\nGerión puede tener una acción que le permite invocar mino tauros.\n\nToque de cuerno (1/día). Gerión hace sonar su cuerno, lo que invoca 5d4 minotauros (consulta el Manual de Monstruos) en espacios sin ocupar de su elección a 180 m o menos de él. Los minotauros tiran iniciativa nada más aparecer y obedecen sus órdenes. Permanecen hasta que mueran o hasta que Gerión use una acción para desconvocar a algunos o a todos.\n\nNo es fácil pasar por alto a un giff, pues estos seres corpulentos miden algo más de 2 m de altura y tienen cabeza de hipopótamo. En el espacio salvaje y sus puertos asociados, la ocupación principal de los giffs es la de mercenarios espaciales. Estas tropas son conocidas por su entrenamiento marcial y su predilección por los explosivos y suelen estar armadas con pistolas y mosquetes relucientes. El perfil de esta página es el de uno de dichos mercenarios.\n\nEn la sociedad de los viajeros espaciales giffs, todo se articula en función de una jerarquía militar. Desde la cuna hasta la tumba, cada cual tiene su rango y los ascensos no dependen de la veteranía, sino que los otorgan los superiores como recompensa por el valor demostrado.\n\nMuchos regimientos de giffs se especializan en el uso de mosquetes y granadas. Cuanto mayor sea la explosión, más brillante sea el fogonazo y más denso sea el humo producido, mayor será la gloria del soldado que empuña el arma. Es bien sabido que los mercenarios giffs aceptan pagos en barriles de pólvora en lugar de oro, gemas u otra divisa.\n\nBarriles de pólvora\n\nAdemás de sus armas de pólvora personales, los barcos y las compañías mercenarias de los giffs llevan barriles con pólvora adicional. En caso de emergencia o de necesitar una gran explosión, se puede detonar un barril entero. Para ello, un giff prende la mecha del barril y luego lo lanza hasta 4,5 m como parte de la misma acción. El barril explota al principio del siguiente turno del giff. Todas las criaturas que estén a 6 m o menos del barril cuando explote deberán realizar una tirada de salvación de Destreza con CD 12. Si la fallan, recibirán 24 (7d6) de daño de fuego y serán derribadas. Si la superan, recibirán la mitad de ese daño y no serán derribadas.\n\nEl resto de barriles de pólvora a 6 m o menos de un barril que explote tienen un 50% de probabilidad de estallar también. Determina esto solo una vez por turno, sin importar cuántos barriles exploten a su alrededor.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

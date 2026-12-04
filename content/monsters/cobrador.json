@@ -1,0 +1,132 @@
+{
+  "id": "monster-cobrador",
+  "slug": "cobrador",
+  "name": {
+    "es": "Cobrador",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Autómata",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "210 (20d10 + 100)",
+  "speed": {
+    "es": "12 m, trepar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 16,
+    "con": 20,
+    "int": 3,
+    "wis": 11,
+    "cha": 4
+  },
+  "savingThrows": {
+    "es": "Des +8, Con +10, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +8",
+    "en": ""
+  },
+  "immunities": {
+    "es": "necrótico, ps(quico, veneno; contundente, cortante y perforante de ataques no mágicos con armas que no sean de adamantina; asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 9 m, visión en la oscuridad 18 m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende abisal, elfo e infracomún, pero no puede hablar Bonificador por competencia: +5",
+    "en": ""
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Rastreador Infalible",
+        "en": ""
+      },
+      "description": {
+        "es": "El amo del cobrador le asigna una presa. Puede ser una criatura u objeto determinado que conozca personalmente el amo o un tipo general de criatura u objeto que el amo haya visto antes. El cobrador sabe la distancia y la dirección en la que se encuentra la presa siempre y cuando los dos estén en el mismo plano de existencia. El cobrador solo puede tener una presa de este tipo al mismo tiempo. Además, sabe en todo momento la ubicación de su amo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El cobrador realiza dos ataques con sus patas delanteras y utiliza su haz de fuerza o su haz paralizador si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pata delantera",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +11 a impactar, alcance 3 m, un objetivo. Impacto: 15 (2d8 +6) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Haz de fuerza",
+        "en": ""
+      },
+      "description": {
+        "es": "El cobrador hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo deberá hacer una tirada de salvación de Destreza con CD 16; sufrirá 27 (5d10) de daño de fuerza si la falla o la mitad del daño si la supera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Haz paralizador (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El cobrador hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo deberá superar una tirada de salvación de Constitución con CD 18 o quedará paralizado durante 1 minuto. El objetivo paralizado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si la criatura paralizada es Mediana o más pequeña, el cobrador podrá recogerla como parte de su movimiento y andar o trepar con ella a máxima velocidad.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El cobrador lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13): 3/día cada uno: desplazamiento entre planos (solo lanzador y hasta una criatura incapacitada, que se considera voluntaria para el conjuro), telaraña",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El cobrador [N. de T.: de cobrar una pieza en el ámbito de la caza] es un poderoso autómata con aspecto de araña diseñado y construido por los seguidores de Lolth de la Infraoscuridad con un propósito inicial: recorrer el Abismo y capturar demonios para que los sectarios pudieran esclavizarlos o usarlos en sus rituales. Estos autómatas resultaron ser tan eficientes y aterradores que ahora cumplen diversas misiones.\n\nAunque los cobradores fueron creados para trabajar solo en el Abismo, a veces se recurre a ellos cuando un devoto poderoso de Lolth necesita que se obtenga alguna criatura viva u objeto intacto. Un cobrador solo se cede o vende a otros en circunstancias muy inusual es, ya que los sectarios de Lolth no quieren correr el riesgo de que sus creaciones se vuelvan contra ellos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

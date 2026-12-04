@@ -1,0 +1,108 @@
+{
+  "id": "monster-vegepigmeo-espinoso",
+  "slug": "vegepigmeo-espinoso",
+  "name": {
+    "es": "Vegepigmeo espinoso",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Planta",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "27 (5d8 + 5)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 12,
+    "con": 13,
+    "int": 2,
+    "wis": 10,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +3",
+    "en": ""
+  },
+  "resistances": {
+    "es": "relámpago; perforante",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 14 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Camuflaje Vegetal",
+        "en": ""
+      },
+      "description": {
+        "es": "El espinoso tiene ventaja en las pruebas vegetación que lo oculte.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cuerpo Espinoso",
+        "en": ""
+      },
+      "description": {
+        "es": "Al principio de su turno, el espinoso inAige 2 (1d4) de daño perforante a cualquier criatura que lo esté agarrando.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "El espinoso recupera 5 puntos de golpe al principio de su turno. Si recibe daño de fr(o, de fuego o necrótico, este atributo no funcionará al principio de su siguiente turno. El espinoso solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +3 a impactar, alcance 1,5 m, un objetivo. Impacto: 10 (2d8 +1) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los vegepigmeos son criaturas fungosas que viven en pequeños grupos, cazan para alimentarse y esparcen las esporas con las que se reproducen. También se les llama gente del moho o mohosos y viven en zonas húmedas y oscuras, por lo que normalmente se les ve en el subsuelo o en los bosques donde apenas penetra la luz solar. Los vegepigmeos sienten afinidad por otras plantas y hongos. Por ello, los grupos de vegepígmeos conviven bien con criaturas como los micónidos adultos, los chillones y los hongos violetas (todos aparecen en el Manual de Monstruos).\n\nAunque prefieren comer carne fresca, huesos y sangre, también pueden absorber los nutrientes del suelo y de muchos tipos de materia orgánica, así que rara vez tienen hambre. Pueden sisear y emitir otros sonidos expulsando aire por la boca, pero no pueden hablar en el sentido convencional. Entre ellos, se comunican siseando, haciendo gestos y con golpecitos. Los vegepigmeos no construyen ni fabrican muchas cosas por sí mismos: cualquier equipo que tengan lo adquieren de otras criaturas o lo construyen copiando estructuras simples que hayan visto antes.\n\nVegepigmeo espinoso\n\nSi una bestia como un perro u oso muere por acción del moho rojizo, el resultado es una criatura conocida como un espinoso: en lugar de un vegepigmeo bípedo. Los espinosos son menos inteligentes que otros vegepigmeos, pero son más grandes y feroces y tienen el cuerpo cubierto de espinas.\n\nMoho rojizo\n\nPocos saben con certeza de dónde viene el moho rojizo. Un relato histórico habla de que unos aventureros que se encontraban en la sierra descubrieron el moho rojizo y a los vegepigmeos en una peculiar mazmorra de metal llena de vida extraña. Otra historia dice que unos exploradores encontraron el moho rojizo en un cráter que dejó una estrella fugaz, donde el bosque aledaño se había infestado de vegepigmeos.\n\nEl moho solo se encuentra en lugares oscuros, cálidos y húmedos. El moho rojizo que se extiende por un objeto de metal se puede confundir con óxido y se debe superar una prueba de Inteligencia (Naturaleza) o de Sabiduría (Supervivencia) con CD 15 para identificarlo.\n\nCualquier criatura que se acerque a 1,5 m o menos del moho rojizo deberá realizar una tirada de salvación de Constitución con CD 13 mientras el moho expulsa una nube de esporas. Si la falla, la criatura quedará envenenada. Una criatura envenenada de esta manera recibirá 7 (2d6) de daño de veneno al principio de cada uno de sus turnos. La criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Cualquier tipo de magia que neutralice el veneno o cure las enfermedades acaba con la plaga. Si los puntos de golpe de una criatura se reducen a 0 por el moho, esta morirá. Si la criatura muerta es una bestia, un gigante o un humanoide, uno o varios vegepigmeos emergen de su cadáver 24 horas después: si el cuerpo es Pequeño, sale uno; si es Mediano, salen dos; si es Grande, salen cuatro; si es Enorme, salen ocho y si es Gargantuesco, salen dieciséis.\n\nPuede ser complicado acabar con el moho rojizo, ya que las armas y la mayoría de los tipos de daño no surten efecto sobre él. Los efectos que inflijan daño ácido, necrótico o radiante acaban con 30 cm cuadrados de moho rojizo por cada 1 de daño causado. Medio kilo de sal, cuatro litros de alcohol o la magia que cure las enfermedades acaba con el moho rojizo en un cuadrado de terreno de 3 m de lado. La luz del sol mata al moho rojizo que se exponga a ella.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

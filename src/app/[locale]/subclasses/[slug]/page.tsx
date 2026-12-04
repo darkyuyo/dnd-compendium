@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { sourceShort, sourceNotice } from "@/lib/sources";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getClassBySlug, getSubclassBySlug } from "@/lib/content";
@@ -24,7 +25,7 @@ export default async function SubclassDetailPage({ params }: Props) {
       backLabel={messages("nav.subclasses")}
       eyebrow={messages("nav.subclasses")}
       title={t(subclass.name, locale)}
-      badge={<SourceBadge source={subclass.source} label={messages("sources.ravenloftShort")} />}
+      badge={<SourceBadge source={subclass.source} label={sourceShort(messages, subclass.source)} />}
       subtitle={
         <>
           {messages("subclasses.class")}:{" "}
@@ -41,7 +42,7 @@ export default async function SubclassDetailPage({ params }: Props) {
         </>
       }
     >
-      <SourceNotice source={subclass.source} text={messages("sources.ravenloftNotice")} />
+      <SourceNotice source={subclass.source} text={sourceNotice(messages, subclass.source)} />
       <RichText text={t(subclass.description, locale)} />
 
       <section className="space-y-4">

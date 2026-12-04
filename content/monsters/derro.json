@@ -1,0 +1,104 @@
+{
+  "id": "monster-derro",
+  "slug": "derro",
+  "name": {
+    "es": "Derro",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeña,",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "armadura de cuero",
+    "en": ""
+  },
+  "hitPoints": "13 (3d6 + 3)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 12,
+    "int": 11,
+    "wis": 5,
+    "cha": 9
+  },
+  "skills": {
+    "es": "Sigilo +4",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 7",
+    "en": ""
+  },
+  "languages": {
+    "es": "enano, infracomún",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El derro tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el derro tiene desventaja en las tiradas de ataque y las pruebas de Sabidurfa (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Lanza con gancho",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +2 a impactar, alcance 1,5 m, un objetivo. Impacto: 3 (1d6) de daño perforante. Si el objetivo es Mediano o más pequeño, el derro puede elegir no hacerle daño y derribarlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta ligera",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +4 a impactar, alcance 24/96 m, un objetivo. Impacto: 6 (1d8 +2) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los derros se deslizan por los reinos subterráneos en busca de lugares seguros frente a los peligros de la Infraoscuridad. Temerosos y crueles a partes iguales, bandas de estos miembros de la raza enana atacan a quienes son más débiles que ellos, mientras que reverencian con gran ceremonia a cualquier criatura a la que consideren más poderosa. Un derro puede provocar lástima, pero una horda de ellos, carcajeándose, escupiendo y au-llando, es una visión aterradora.\n\nDifíciles de organizar en grupos y débiles individualmente, los derros hubieran muerto hace tiempo si no fuera por dos aspectos de su carácter: son cautelosos y desconfiados, lo que les resulta muy útil para sobrevivir entre los peligros de la Infraoscuridad y sus sociedades. También poseen una tendencia mayor de lo normal a desarrollar poderes de hechicería. Aquellos que lo hacen suelen ser líderes y son llamados \"sabios\".\n\nEl verdadero origen de los derros no está claro, ni siquiera entre ellos mismos, debido a fantasías pomposas y a un fanatismo galopante. La mayoría de los enanos no reconocen a Jos derros como parientes, pero las leyendas que los derros cuentan sobre su pueblo y la historia en la que creen los duergars comparten un cierto grado de verdad. De acuerdo con las historias de algunos duergars, los derros descienden de una comunidad enana que no logró escapar cuando los demás huyeron del gobierno de los azotamentes. Esos supervivientes quedaron tan distorsionados por el poder psiónico de los azotamentes que los enanos se convirtieron en aberraciones.\n\nLos derros narran sus propias historias de huida y supervivencia en la Infraoscuridad, en las cuales los azotamentes no son siempre el enemigo. Hablan de dos hermanos, los dioses Diirinka y Diinkarazan, y de cómo Diirinka traicionó a su hermano inteligentemente para robar el poder mágico del mal del que huían. El peligro al que se dice que se enfrentaban los hermanos en esta leyenda varía, dependiendo del enemigo contra el que los sabios quieran conducir a su pueblo, pero la esencia de la historia es siempre la misma: una lección de supervivencia a cualquier precio y un ejemplo de cómo el engaño y la crueldad pueden ser virtudes.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

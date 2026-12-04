@@ -1,0 +1,139 @@
+{
+  "id": "monster-banderhobb",
+  "slug": "banderhobb",
+  "name": {
+    "es": "Banderhobb",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "84 (8d10 + 40)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 12,
+    "con": 20,
+    "int": 11,
+    "wis": 14,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Atletismo +8, Sigilo +7",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende común y los idiomas de su creador, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Conexión Resonante",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el banderhobb tiene en su posesión incluso un trozo diminuto de una criatura o de un objeto, como un mechón de pelo o una astilla de madera, conoce la ruta más directa hasta esa criatura o ese objeto si se encuentran a 1,5 km o menos del banderhobb.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El banderhobb realiza un ataque de mordisco y uno con su lengua. Puede sustituir un ataque por un uso de su paso entre sombras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lengua",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 4,5 m, una criatura. Impacto: 10 (3d6) de daño necrótico y el objetivo deberá hacer una tirada de salvación de Fuerza con CD 16. Si la falla, será arrastrado hacia un espacio a 1,5 m o menos del banderhobb.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 15 (3d6 + S) de daño perforante y el objetivo quedará agarrado (CD 16 para escapar) si es una criatura Grande o más pequeña. Hasta que el agarre termine, el objetivo estará apresado y el banderhobb no podrá usar el ataque de mordisco ni el ataque con su lengua contra otro objetivo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Engullir",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, una criatura Mediana o más pequeña que el banderhobb tenga agarrada. Impacto: 15 (3d6 + S) de daño perforan te. La criatura también es engullida y el agarre termina. La criatura engullida está cegada y apresada, tiene cobertura completa contra los ataques y otros efectos fuera del banderhobb y recibe 10 (3d6) de daño necrótico al principio de cada uno de los turnos del banderhobb. Si los puntos de golpe de una criatura se reducen a 0 de esta manera, deja de recibir daño necrótico y queda estable. El banderhobb solo puede tener una criatura engullida al mismo tiempo. Mientras el banderhobb no esté incapacitado, podrá regurgitar a la criatura en cualquier momento (no requiere acción) en un espacio a 1,5 m o menos de él. La criatura sale derribada. Si el banderhobb muere, también regurgita a una criatura que tenga engullida.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Paso entre sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "El banderhobb se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver y tenga luz tenue u oscuridad.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Esconderse en las sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "Con luz tenue o en la oscuridad, el banderhobb realiza la acción de Esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un banderhobb es un híbrido de sombra y carne. Mediante una magia repugnante, estos componentes adquieren una forma erguida enorme y horrible que recuerda a un sapo bípedo. En esta forma, un banderhobb sirve temporalmente a su creador como matón, ladrón y secuestrador que engulle a los incautos.\n\nLas sagas han desarrollado un ritual para crear banderhobbs; una saga que conozca ese ritual podría estar dispuesta a enseñarlo por el precio adecuado. El proceso también es conocido por algunos otros feéricos perversos y por infernales poderosos, y también por unos pocos magos mortales.\n\nDurante su breve existencia, un banderhobb intenta cumplir las órdenes de su creador y lleva a cabo su misión sin preocuparse por el daño que sufre o causa. Su único deseo es servir y cumplir su labor. Un banderhobb al que se le asigne rastrear a un objetivo es especialmente peligroso si se le facilitan un mechón de pelo, una pertenencia personal u otro objeto relacionado con dicho objetivo. Poseer un objeto así le permite detectar la ubicación de la criatura a 1,5 km de distancia.\n\nUn banderhobb cumple sus deberes hasta que finaliza su existencia. Cuando muere, lo que suele suceder varios días después de su nacimiento, solo deja tras de sí una sustancia viscosa alquitranada y volutas de sombra. Las leyendas hablan de una siniestra torre en el Páramo Sombrío en la que, a veces, las sombras cambian de forma y por la que vagan los banderhobbs.\n\n6I Los bardos son poetas, narradores y artistas de gran talento que viajan por todas partes. Es habitual encontrarlos en tabernas o en compañía de alegres bandas de aventureros, de agresivos mercenarios y de patrones acaudalados.\n\nCada bardo es un maestro de al menos un tipo de interpretación. Puedes elegir el tipo principal de un bardo o tirar en la tabla \"Tipos de interpretación de los bardos\" para determinarlo.\n\nTipos de interpretación de los bardos\n\nd10: Tipo de interpretación\n\n• 1. Poesía\n\n• 2. Canto\n\n• 3. Gaita\n\n• 4. Flauta\n\n• 5. Baile\n\n• 6. Tambor\n\n• 7. Laúd\n\n• 8. Marionetas\n\n• 9. Mimo 10 Actuación",
+    "en": ""
+  },
+  "source": "multiverso"
+}

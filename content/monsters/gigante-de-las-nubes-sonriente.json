@@ -1,0 +1,139 @@
+{
+  "id": "monster-gigante-de-las-nubes-sonriente",
+  "slug": "gigante-de-las-nubes-sonriente",
+  "name": {
+    "es": "Gigante de las nubes sonriente",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Gigante",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico neutral",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "250 (20d12 + 120)",
+  "speed": {
+    "es": "12 m, volar 12m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 12,
+    "con": 22,
+    "int": 15,
+    "wis": 16,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Con +10, Int +6, Car +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +11, juego de Manos +9, Percepción +11, Perspicacia +7",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 21",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, gigante",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Controlar el clima (conjuro de nivel8)",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante puede lanzar el conjuro controlar el clima, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque miÍitiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante realiza dos ataques con su golpe o dos ataques con su impacto telequinético.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +12 a impactar, alcance 3 m, un objetivo. Impacto: 21 (3d8 +8) de daño contundente más 5 (1d10) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Impacto telequinético",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +7 a impactar, alcance 72 m, un objetivo. Impacto: 25 (4d10 +3) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante se transforma mágica mente para parecerse a una bestia o a un humanoide que haya visto o para recuperar su verdadera forma. Cualquier equipo que vista o lleve será absorbido por la nueva forma. Su perfil, salvo por el tamaño, no cambia. Si muere, recuperará su verdadera forma.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 15): A voluntad: detectar magia, ilusión menor, luz, nube de oscurecimiento 3/día cada uno: don de lenguas, imagen silenciosa, invisibilidad, sugestión 1/día cada uno: forma gaseosa, imagen mayor",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso de las nubes (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 18 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Por encima de todo, los gigantes de las nubes sonrientes honran y emulan la habilidad y la astucia de la deidad Memnor. Se trata de embaucadores supremos que emplean el juego de manos, el engaño, la distracción y la magia para conseguir riquezas. También poseen talento para ser impredecibles y un sentido del humor retorcido. Los sonrientes sobrepasan todos los límites del decoro con su comportamiento, y dicen y hacen cosas que incluso otros canallas consideran indignas.\n\nLos sonrientes toman su nombre de las extrañas máscaras de dos caras que llevan. La mitad sonriente de la cara suele parecerse más a una burla o una mueca de triunfo que a una sonrisa de satisfacción. La mitad ceñuda representa el descontento que sienten los sonrientes por el lugar que los gigantes de las nubes ocupan en el ordning, justo detrás de los gigantes de las tormentas. Las máscaras sirven de símbolo de la devoción de Jos sonrientes y también ocultan las auténticas expresiones faciales del portador.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

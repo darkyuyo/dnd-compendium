@@ -1,0 +1,122 @@
+{
+  "id": "monster-brujo-del-primigenio",
+  "slug": "brujo-del-primigenio",
+  "name": {
+    "es": "Brujo del Primigenio",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "16 con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "91 (14d8 + 28)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 16,
+    "con": 15,
+    "int": 12,
+    "wis": 12,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Sab +4, Car +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +4, Historia +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "psíquico",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "dos idiomas cualesquiera, telepatía 9 m",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura Susurrante",
+        "en": ""
+      },
+      "description": {
+        "es": "Al principio de cada turno del brujo, todas las criaturas que elija que estén a 3 m o menos de él deberán superar una tirada de salvación de Sabidurra con CD 15 o recibirán 10 (3d6) de daño psfquico si el brujo no está incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo realiza dos ataques con su daga.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +6 a impactar, alcance 1,5 m o 6/18 m a distancia, un objetivo. Impacto: 5 (1d4 +3) de daño perforante más 10 (3d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 15): A voluntad: armadura de mago (solo lanzador), detectar magia, gura, hablar con los muertos, ilusión menor, levitar, mano de mago, prestidigitación 1/día cada uno: detectar pensamientos, puerta arcana, visión veraz",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vacfo aul/ante",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo abre una brecha extraplanar momentánea a 18 m o menos de él. La brecha es un cubo de 6 m repleta de gritos. Todas las criaturas situadas en esa zona deberán hacer una tirada de salvación de Sabiduría con CD 15. Si la fallan, recibirán 9 (2d8) de daño psíquico y quedarán asustadas del brujo hasta el principio del siguiente turno del brujo. Si la superan, recibirán la mitad de ese daño y no quedarán asustadas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los brujos obtienen poder arcano mediante pactos mágicos con entes misteriosos. Aunque algunos emplean sus habilidades para servir a quienes les han otorgado su poder, otros prefieren utilizarlas para conspirar o incluso destruir a esas entidades.\n\nBrujo del primigenio\n\nLos brujos del Primigenio consiguen sus poderes mediante pactos mágicos con entes sobrenaturales procedentes de dimensiones lejanas y extrañas. Algunos de estos brujos tratan con sectarios de esas entidades y con aberraciones con las que comparten objetivos. Otros brujos del Ptimigenio son expertos en erradicar el caos y el mal inspirados por seres extraños de más allá de las estrellas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "monster-dhergoloth",
+  "slug": "dhergoloth",
+  "name": {
+    "es": "Dhergoloth",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (yugoloth)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "119 (14d8 + 56)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 10,
+    "con": 19,
+    "int": 7,
+    "wis": 10,
+    "cha": 9
+  },
+  "savingThrows": {
+    "es": "Fue +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "ácido, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 18 m, visión en la oscuridad 18 m, Percepción pasiva lO",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, infernal, telepatía 18 m",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El dhergoloth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El dhergoloth realiza dos ataques con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance l,5 m, un objetivo. Impacto: 12 (2d8 +3) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garras azotadoras (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El dhergoloth se mueve hasta su velocidad en línea recta y hace objetivo a todas las criaturas a 1,5 m o menos de él durante su movimiento. Cada objetivo deberá superar una tirada de salvación de Destreza con CD 14 o sufrirá 22 (3dl2 +3) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El dhergoloth lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 10): A voluntad: oscuridad, terror",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "El dhergoloth se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 18m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los dhergoloths son un tipo de yugoloths conocidos por lanzarse al combate como torbellinos de destrucción, atacando con sus cinco juegos de garras que se extienden desde sus cuerpos achaparrados con forma de barril. Aceptan contratos para acabar con sublevaciones, eliminar turbas y acabar con batidores y soldados de avanzada, y se deleitan con la carnicería que producen con una risa que resuena más que los gritos de sus víctimas.\n\nComo los dhergoloths son poco más que brutos, quienes Jos contratan deben darles instrucciones con mucho cuidado. Entienden las órdenes sencillas que no se tarda mucho en llevar a cabo, pero si se les encarga una labor compleja, o bien olvidan lo que se les ha dicho o bien simplemente no escuchan, y luego ejecutan la tarea de la forma más chapucera.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

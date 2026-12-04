@@ -1,0 +1,112 @@
+{
+  "id": "monster-aullador",
+  "slug": "aullador",
+  "name": {
+    "es": "Aullador",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "90 (12d10 + 24)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 16,
+    "con": 15,
+    "int": 5,
+    "wis": 14,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frlo, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende abisal, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en Manada",
+        "en": ""
+      },
+      "description": {
+        "es": "El aullador tiene ventaja en las tiradas de ataque contra una criatura si al menos uno de los aliados del aullador se encuentra a 1,5 m o menos de la criatura y no está incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El aullador realiza dos ataques de mordisco desgarrador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco desgarrador",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 10 (2d6 +3) de daño perforante más 22 (4d10) de daño pslquico si el objetivo está asustado. Este ataque ignora la resistencia al da PI o.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aullido apabullante (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El aullador emite un sonido desgarrador en un cono de 18 m. Todas las criaturas situadas en esa zona deberán superar una tirada de salvación de Sabidurla con CD 13 o sufrirán 16 (3d10) de daPio psíquico y quedarán asustadas hasta el final del siguiente turno del aullador. Mientras una criatura esté asustada por este efecto, queda incapacitada y su velocidad se reduce a la mitad. Los objetivos que superen la tirada de salvación son inmunes al aullido apabullante de todos los aulladores durante las siguientes 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "La presencia de un aullador siempre se ve anunciada por un chillido lejano. Incluso en la distancia, este sonido estremece a quienes lo escuchan, que comienzan a entrar en pánico a medida que suena más y más cerca. Cuando los aulladores salen de caza, el coraje no basta para enfrentarse a ellos.\n\nEstas criaturas de pesadilla son oriundas de Pandemónium, pero se pueden encontrar en la mayoría de los Planos Inferiores, donde se les entrena como sabuesos de guerra. Hasta cierto punto, es posible domesticar a un aullador, pero se necesita un entrenamiento brutal en el que se les obliga a reconocer a su amo como el líder indiscutible de la manada. Tras este proceso, una jauría bien entrenada seguirá a su líder sin dudarlo. Las manadas de aulladores recorren los campos de batalla de la Guerra de la Sangre y están también al servicio de mortales malvados lo bastante crueles y poderosos como para exigir su lealtad.\n\nLos aulladores usan su velocidad, su superioridad numérica y sus ruidos estremecedores para acorralar a su presa antes de masacrarla. Sus aullidos inundan la mente de las víctimas y hacen que les resulte imposible pensar con claridad. Quienes oyen a estas criaturas pueden hacer poco más que mirarlas horrorizados y avanzar a trompicones por el campo de batalla para ponerse a salvo. Los demonios valoran especialmente a los aulladores, ya que sus aullidos son capaces de neutralizar a un enemigo durante momentos cruciales de la batalla.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

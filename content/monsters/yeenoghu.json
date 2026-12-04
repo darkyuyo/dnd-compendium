@@ -1,0 +1,158 @@
+{
+  "id": "monster-yeenoghu",
+  "slug": "yeenoghu",
+  "name": {
+    "es": "Yeenoghu",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "caótico malvado",
+    "en": ""
+  },
+  "armorClass": 20,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "333 (23d12 + 184)",
+  "speed": {
+    "es": "15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 16,
+    "con": 23,
+    "int": 15,
+    "wis": 24,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +10, Con +15, Sab +14",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +9, Percepción +14",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; contundente, cortante y perforante de ataques no mágicos; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 24",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36m",
+    "en": ""
+  },
+  "challengeRating": "24",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Yeenoghu puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "Yeenoghu tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Yeenoghu realiza tres ataques con su mangual.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mangual",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 4,5 m, un objetivo. Impacto: 22 (2d12 +9) de daño de fuerza. Si es su turno, Yeenoghu puede hacer que el objetivo sufra uno de los siguientes efectos adicionales, cada uno de los cuales solo puede aplicar una vez por turno: Confusión. El objetivo deberá superar una tirada de salvación de Sabidurfa con CD 17 o quedará afectado por el conjuro confusión hasta el principio del siguiente turno de Yeenoghu. Fuerza. El objetivo recibe 13 (2d12) de daño de fuerza adicional. Panilisis. El objetivo deberá superar una tirada de salvación de Constitución con CD 17 o quedará paralizado hasta el principio del siguiente turno de Yeenoghu.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 3 m, un objetivo. Impacto: 20 (2d10 +9) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Yeenoghu lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 17): A voluntad: detectar magia 3/día cada uno: disipar magia, invisibilidad, terror 1/día: teletransporte",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Rabia",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando Yeenoghu reduce a 0 los puntos de golpe de una criatura con un ataque cuerpo a cuerpo, se mueve hasta la mitad de su velocidad y realiza un ataque de mordisco.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Yeenoghu puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Yeenoghu recupera las acciones legendarias gastadas al principio de su turno. Carga. Yeenoghu se mueve hasta su velocidad. Golpetazo. Yeenoghu realiza un ataque con su mangual. Si impacta, el objetivo deberá superar una tirada de salvación de Fuerza con CD 24 o será empujado hasta 4,5 m de distancia en línea recta respecto a Yeenoghu. Si la falla por 5 o más, el objetivo también será derribado. Ataque salvaje (cuesta 2 acciones). Yeenoghu realiza un ataque de mordisco distinto contra cada criatura a 3 m o menos de él.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "La Bestia de la Carnicería se presenta como un gnoll cubierto de cicatrices de 4,30 m de altura. Yeenoghu es el Señor de los Gnolls y sus creaciones están hechas a su retorcida imagen. Cuando el señor demoníaco cazaba por el Plano Material, manadas de hienas seguían sus pasos, y las que comieron lo que el gran Yeenoghu mataba se convirtieron en gnolls. Muy pocos más adoran a la Bestia de la Carnicería, pero quienes lo hacen tienden a adquirir aspecto d•e gnoll, encorvados y con dientes afilados y puntiagudos.\n\nYeenoghu solo busca la masacre y la destrucción sin sentido. Sus instrumentos favoritos son los gnolls, a quienes insta a realizar atrocidades cada vez mayores en su nombre, llegando incluso a imbuir a algunos de sus líderes con sus poderes, lo que los convierte en Hinds (que aparecen en este libro). Yeenoghu se complace en provocar el miedo antes de la muerte, y siembra la tristeza y la desesperación destruyendo cosas queridas. No parlamenta: si se le conoce, es para luchar con él... a no ser que se aburra y se marche. La Bestia de la Carnkería mantiene una antigua rivalidad con Bafomet, el Rey Astado (que aparece en este libro), y los dos señores demoníacos y sus seguidores se atacan unos a otros en cuanto se ven.\n\nEl Señor de los Gnolls está cubierto de pelaje moteado, tiene la piel apelmazada y su cara recuerda al cráneo de un depredador sonriente. Empuña un mangual de tres cabezas llamado el Carnicero, que puede invocar a su mano a voluntad, aunque es igual de probable que haga pedazos a su presa con los dientes.\n\nLa guarida de yeenoghu\n\nLa guarida de Yeenoghu en el Abismo se conoce como los Valles de la Muerte. Sus colinas y gargantas áridas le sirven de coto de caza, en el que persigue a los mortales capturados en un juego cruel. La guarida de Yeenoghu es un lugar de sangre y muerte, habitada por gnolls, hienas y gules (consulta el Manual de Monstruos), y en su capa del Abismo existen muy pocas estructuras o signos de civilización.\n\nEl valor de desafío de Yeenoghu es de 25 (75000 PX) mientras está en su guarida.\n\nACCIONES EN GUARIDA En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), Yeenoghu puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos:\n\nCarrera de la jauría. Todos los gnolls y hienas que Yeenoghu pueda ver podrán usar su reacción para moverse hasta su velocidad.\n\nIncitar a la jauría. Hasta la siguiente posición 20 del orden de iniciativa, todos los gnolls y las hienas del interior de la guarida están enfurecidos, lo que hace que tengan ventaja en las tiradas de ataque con arma cuerpo a cuerpo y que las tiradas de ataque contra ellos tengan ventaja. Púa férrea. Yeenoghu hace que una púa férrea de 1,5 m de alto y 2,5 cm de diámetro surja del suelo en un punto que pueda ver a 30 m o menos de él. Todas las criaturas situadas en el espacio en el que emerja la púa deberán hacer una tirada de salvación de Destreza con CD 24. Si la fallan, sufrirán 27 (6d8) de daño perforante y quedarán apresadas por estar empaladas en la púa. Una criatura puede usar una acción para Jjberarse a sí misma (o a una criatura a su alcance), lo que pondrá fin al estado de apresada.\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida de Yeenoghu\n\nestá alterada por su magia, que provoca uno o más de los\n\nsiguientes efectos:\n\nDepredadores salvajes. Las bestias depredadoras que\n\nestén a 9 km o menos de la guarida se vuelven extraña·\n\nmente salvajes y matan mucho más de lo que necesitan\n\npara comer. Los restos de las presas se abandonan para\n\nque se pudran en una exhibición antinatural de masacre\n\nsin sentido.\n\nTerreno con púas. A 1,5 km o menos de la guarida, de la\n\ntierra y las superficies de piedra brotan grandes púas\n\nde hierro, en las que Yeenoghu empala los cuerpos de\n\nsus víctimas.\n\nSi Yeenoghu muere, estos efectos se desvanecen a lo largo\n\nde ldlO días.\n\nSectarios de yeenoghu\n\nYeenoghu concede capacidades especiales a sus sectarios. Sus seguidores más devotos obtienen la acción de mandíbulas rechinantes y la acción adicional de rabia, mientras que los líderes de las sectas obtienen el atributo Aura de Sed de Sangre.\n\nMandfbulas rechinantes. Ataque con arma cuerpo a cuerpo: bonificador a impactar igual al bonificador por competencia de esta criatura más su modificador por Fuerza, alcance 1,5 m, un objetivo. Impacto: 1d4 +el modificador por Fuerza de esta criatura de daño perforante.\n\nRabia. Cuando esta criatura reduce a 0 los puntos de golpe de una criatura con un ataque cuerpo a cuerpo en su turno, puede usar una acción adicional para moverse hasta la mitad de su velocidad y realizar un ataque con sus mandfbulas rechinantes. Aura de Sed de Sangre. Si esta criatura no está incapacitada, cualquier criatura que tenga el atributo Rabia y esté a 3 m o menos de ella puede realizar un ataque con sus mandfbulas rechinantes como acción adicional.\n\n27I",
+    "en": ""
+  },
+  "source": "multiverso"
+}

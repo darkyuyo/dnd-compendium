@@ -1,3 +1,4 @@
+import { sourceBadge } from "@/lib/sources";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getSubclasses } from "@/lib/content";
 import { t } from "@/lib/localized";
@@ -20,7 +21,7 @@ export default async function SubclassesPage({ params }: Props) {
     subtitle: t(sc.className, locale),
     href: `/subclasses/${sc.slug}`,
     filterValues: { source: messages(`sources.${sc.source}`) },
-    badge: sc.source === "ravenloft" ? messages("sources.ravenloftShort") : undefined,
+    ...sourceBadge(messages, sc.source),
   }));
 
   const sourceOptions = [...new Set(subclasses.map((x) => x.source))].map((src) => ({

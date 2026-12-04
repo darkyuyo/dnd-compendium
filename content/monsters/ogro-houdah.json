@@ -1,0 +1,76 @@
+{
+  "id": "monster-ogro-houdah",
+  "slug": "ogro-houdah",
+  "name": {
+    "es": "Ogro houdah",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Gigante",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 1,
+  "hitPoints": "59 (7d10 + 21)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 8,
+    "con": 16,
+    "int": 5,
+    "wis": 7,
+    "cha": 7
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 8",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, gigante",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Houdah",
+        "en": ""
+      },
+      "description": {
+        "es": "El ogro lleva un fuerte compacto en la espalda que puede transportar hasta cuatro criaturas Pequeñas sin que deban apretarse. Para realizar un ataque cuerpo a cuerpo contra un objetivo que se encuentre a 1,5 m o menos del ogro, deberán utilizar lanzas o armas con gran alcance. Las criaturas del fuerte tienen cobertura tres cuartos contra ataques y efectos del exterior. Si el ogro muere, las criaturas del fuerte se ubicarán en espacios sin ocupar a 1,5 m del ogro.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Puñetazo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 11 (2d6 +4) de daño contundente",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los ogros adoran lanzarse de cabeza a la batalla, pero con suficiente tiempo y paciencia, algunos son capaces de llevar a cabo tareas especializadas. Sus nombres (ariete, bruto de las cadɞnas, houdah y lanzavirotes) reflejan sus funciones particulares. Estos trabajos se les asignan a medida para sacar partido a sus puntos fuertes.\n\nÜgro ariete\n\nUn ogro ariete lleva consigo un enorme garrote que utiliza principalmente para aporrear puertas hasta hacerlas añicos y que también le sirve para aplastar a los enemigos. A estos ogros se les instruye para hacer dos tareas sencillas: cargar para destruir las fortificaciones enemigas y utilizar sus armas para detener el avance enemigo.\n\nÜgro bruto de las cadenas\n\nUn ogro bruto de las cadenas empuña una gran cadena con púas que blande con ambas manos para trazar un amplio círculo y hacer trastabillar a sus enemigos. El ogro también puede enarbolarla y dar un golpazo demoledor desde arriba.\n\nÜgro houdah\n\nEl houdah es el menos común de los ogros especializados y lleva un fuerte de madera empalizado a su espalda. El fuerte sirve de plataforma de combate a un máximo de cuatro personas Pequeñas. A menudo, se les suele ver transportando goblins con arcos y lanzas a la batalla o, a veces, kobolds o gnomos de las profundidades (los tres aparecen en el Manual de Monstruos), pero también podrían transportar a otra gente Pequeña.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

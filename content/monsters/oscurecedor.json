@@ -1,0 +1,94 @@
+{
+  "id": "monster-oscurecedor",
+  "slug": "oscurecedor",
+  "name": {
+    "es": "Oscurecedor",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeño,",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico neutral",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura de cuero",
+    "en": ""
+  },
+  "hitPoints": "13 (3d6 + 3)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 16,
+    "con": 12,
+    "int": 10,
+    "wis": 12,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Acrobacias +5, Engaño +2, Percepción +5, Sigilo +7",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 9 m, visión en la oscuridad 36 m, Percepción pasiva 15 IdiomasӋ elfo, silvano",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Fogonazo Mortal",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el oscurecedor muere, de él sale un fogonazo de luz no mágica en un radio de 3 m y tanto su cuerpo como sus posesiones, excepto los objetos metálicos o mágicos, arden hasta quedar reducidos a cenizas. Cualquier criatura situada en esa zona deberá superar una tirada de salvación de Constitución con CD lO o quedará cegada hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo luz brillante, el oscurecedor tiene des ventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Daga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +5 a impactar, alcance 1,5 m o 6/18 m a distancia, un objetivo. Impacto: 5 (1d4 +3) de daño perforante más 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Antiguas leyendas hablan de un feérico seelie que traicionó a la Reina del Verano, quien, presa de la ira, maldijo a todos los miembros de su estirpe. El auténtico nombre del feérico seelie se ha borrado de la historia, pero las leyendas lo llaman Dubh Catha (\"Cuervo Oscuro\" en común), y otros feéricos se refieren a sus descendientes como \"dubh sith\", \"oscurecedores\". Los oscurecedores habitan en cavernas aisladas y cámaras situadas bajo las ciudades de otras especies, desde donde ejercen sus profesiones de ladrones y asesinos.\n\nÜscurecedor\n\nLa maldición de la Reina del Verano provoca que el cuerpo de un oscurecedor absorba la luz, la cual marchita a la criatura como si sufriera un envejecimiento rápido. Por este motivo, los oscurecedores cubren todo su cuerpo con ropajes cuando corren el riesgo de exponerse a la claridad. La luz que absorben los oscurecedores en el transcurso de su vida explota hacia el exterior cuando mueren e incinera las criaturas y la mayoría de sus posesiones.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

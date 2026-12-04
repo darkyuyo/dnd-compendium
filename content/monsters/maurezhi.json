@@ -1,0 +1,132 @@
+{
+  "id": "monster-maurezhi",
+  "slug": "maurezhi",
+  "name": {
+    "es": "Maurezhi",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "88 (16d8 + 16)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 17,
+    "con": 12,
+    "int": 11,
+    "wis": 12,
+    "cha": 15
+  },
+  "skills": {
+    "es": "Engaño +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, necrótico, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, elfo, telepatra 36 m",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Adoptar Forma",
+        "en": ""
+      },
+      "description": {
+        "es": "El maurezhi puede adoptar el aspecto de cualquier humanoide Mediano que se coma. Conserva esta forma durante 1d6 días. En este periodo, la apariencia se va deteriorando hasta que termina el efecto y la forma adoptada se desprende del cuerpo del demonio.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El maurezhi tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El maurezhi realiza un ataque de mordisco y uno con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 12 (2d8 +3) de daño cortante. Si el objetivo es una criatura que no sea un muerto viviente, deberá superar una tirada de salvación de Constitución con CD 12 o quedará paralizado durante 1 minuto. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 14 (2d10 +3) de daño perforante. Si el objetivo es un humanoide, su puntuación de Carisma se reduce en 1d4. la reducción dura hasta que el objetivo finalice un descanso corto o largo. El objetivo muere si esto reduce su Carisma a 0. 24 horas después, se levanta con la forma de un gul (consulta el Manual de Monstruos), a menos que lo hayan resucitado o su cadáver haya sido destruido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Alzar gul (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El maurezhi hace objetivo a un ghast o gul muerto (consulta el Manual de Monstruos) que pueda ver a 9 m o menos de él. El objetivo revive con todos sus puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los maurezhi surgieron cuando Doresain, el Rey de los Gules, corrompió a una sociedad élfica con el objetivo de crear un nuevo tipo de demonio que se encargase de liderar las manadas de gules y ghasts (ambos aparecen en el Manual de Monstruos) en el Plano Material.\n\nCuando un maurezhi se come el cadáver de un humanoide que ha asesinado (un proceso para el que necesita unos 10 minutos), adopta al instante la apariencia que la víctima tenía en vida. Su nuevo aspecto comienza a deteriorarse cuando pasan unos días y, finalmente, la forma original del demonio vuelve a aparecer.\n\nLos maurezhi son la encarnación del contagio y su mordisco pueden quitarle a su presa el sentido de consciencia. Si no se trata a tiempo, la víctima se infecta con un hambre impía de carne que se sobrepone a su personalidad y la transforma en un gul.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

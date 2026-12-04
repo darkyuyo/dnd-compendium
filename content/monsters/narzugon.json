@@ -1,0 +1,146 @@
+{
+  "id": "monster-narzugon",
+  "slug": "narzugon",
+  "name": {
+    "es": "Narzugon",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 20,
+  "armorNote": {
+    "es": "armadura de placas, escudo",
+    "en": ""
+  },
+  "hitPoints": "112 (15d8 + 45)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 10,
+    "con": 17,
+    "int": 16,
+    "wis": 14,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Des +5, Con +8, Car +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +12",
+    "en": ""
+  },
+  "resistances": {
+    "es": "ácido, frío; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 22",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, infernal, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Arreos Infernales",
+        "en": ""
+      },
+      "description": {
+        "es": "El narzugon lleva las espuelas de unos arreos infernales con los que puede invocar una pesadilla como acción.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El narzugon tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El narzugon realiza tres ataques con su lanza del fuego infernal. También utiliza su orden aterradora o su orden infernal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza del fuego infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 3 m, un objetivo. Impacto: 11 (1d12 + S) de daño perforante más 16 (3d lO) de daño de fuego. Si este daño mata a una criatura con alma, esta emerge del río Estigio como un lémur (consulta el Manual de Monstruos) en Averno al cabo de 1d4 horas. Si la criatura no es revivida antes, solo un conjuro deseo o matar al lémur y lanzar resurrección verdadera sobre el cuerpo original de la criatura podrá devolverla a la vida. Los autómatas y los diablos son inmunes a este efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Curación (1/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El narzugon o una criatura que toque recupera 100 puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orden aterradora",
+        "en": ""
+      },
+      "description": {
+        "es": "Todas las criaturas que no sean infernales y estén a 18m o menos del narzugon deberán superar una tirada de salvación de Carisma con CD 17 o quedarán asustadas del narzugon durante 1 minuto. Cada criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Una criatura que supere la tirada de salvación será inmune a la orden aterradora de este narzugon durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orden infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ningún aliado del narzugon que esté a 18m o menos de él puede ser asustado ni hechizado hasta el final del siguiente turno del narzugon.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los paladines que hacen pactos con diablos y se llevan al más allá su retorcido sentido del honor resultan muy valiosos para los archiduques de los Nueve Infiernos. Estos narzugons actúan como espeluznantes perversiones de los caballeros andantes y cumplen la voluntad de sus amos.\n\nLos narzugons empuñan lanzas forjadas en los infiernos que envían las almas de sus víctimas al río Estigio, donde renacen como lémures (consulta el Manual de Monstruos). Las lanzas llevan las marcas del narzugon y de su amo.\n\nTodos los narzugons tienen una pesadilla como montura (consulta el Manual de Monstruos). Estos corceles están sometidos con arreos infernales (a continuación) y deben responder a la llamada y las órdenes de quien lleve las espuelas.\n\nÜbjeto mágico: arreos infernales\n\nObjeto maravilloso, legendario (requiere sintonización por parte de una criatura de alineamiento malvado) Un jinete somete a una pesadilla a su servicio usando arreos infernales, que se componen de brida, bocado, riendas, silla y estribos, más las espuelas del jinete. Una pesadilla equipada con arreos infernales debe servir a quien lleve las espuelas hasta que el portador muera o se retiren los arreos.\n\nPuedes utilizar una acción para llamar a una pesadilla equipada con arreos infernales entrechocando las espuelas o pasándolas por sangre. La pesadilla aparece al principio de tu siguiente turno a 6 m o menos de ti. Actúa como tu aliada y juega su turno en tu orden de iniciativa. Permanecerá durante 1 día, hasta que ella o tú muráis o hasta que la desconvoques como acción. Si la pesadilla muere, reaparecerá en los Nueve Infiernos al cabo de 24 horas y podrás invocarla de nuevo.\n\nLos arreos no conjuran una pesadilla; primero hay que someterla para ponerle los arreos. Ninguna pesadilla acepta voluntariamente esta servidumbre forzada, pero algunas acaban creando un fuerte vínculo de lealtad con sus amos y se convierten en auténticas compañeras de fechorías.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

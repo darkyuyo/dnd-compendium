@@ -1,0 +1,124 @@
+{
+  "id": "monster-senor-de-la-colmena-kruthik",
+  "slug": "senor-de-la-colmena-kruthik",
+  "name": {
+    "es": "Señor de la colmena kruthik",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 20,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "102 (12d10 + 36)",
+  "speed": {
+    "es": "12 m, excavar 6 m, trepar 12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 16,
+    "con": 17,
+    "int": 10,
+    "wis": 14,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Percepción +8",
+    "en": ""
+  },
+  "senses": {
+    "es": "sentir vibraciones 18 m, visión en la oscuridad 18 m, Percepción pasiva 18",
+    "en": ""
+  },
+  "languages": {
+    "es": "kruthík",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en Manada",
+        "en": ""
+      },
+      "description": {
+        "es": "El kruthík tiene ventaja en una tirada de ataque contra una criatura sí al menos uno de los aliados del kruthík se encuentra a 1,5 m o menos de la criatura y no está incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Excavador",
+        "en": ""
+      },
+      "description": {
+        "es": "El kruthik puede excavar a través de roca sólida a la mitad de su velocidad excavando y deja a su paso un túnel de 3 m de diámetro.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El kruthik realiza dos ataques de puñalada o púa.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Puñalada",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 3 m, un objetivo. Impacto: 9 (1d10 +4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Púa",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +6 a impactar, alcance 9/36 m, un objetivo. Impacto: 7 (1d6 +4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Chorro de 6cido (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El kruthik escupe ácido en un cono de 4,5 m. Todas las criaturas situadas en la zona deberán hacer una tirada de salvación de Destreza con CD 14; sufrirán 22 (4d10) de daño de ácido si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los kruthiks son reptiles cubiertos de quitina que cazan en manada y anidan en extensas madrigueras subterráneas. Acuden a las fuentes de calor, como las forjas enanas y los estanques de lava derretida, y cavan sus guaridas lo más cerca posible de esos lugares. Conforme avanza su excavación, van dejando atrás túneles, lo que suele ser el primer indicio de que hay una colmena de kruthiks cerca. Los kruthiks también aprovechan las cámaras subterráneas ya formadas y las incorporan a sus guaridas cuando tengan la posibilidad.\n\nLos kruthiks se comunican mediante siseos y chasquidos. Normalmente, estos sonidos se suelen escuchar antes de un ataque de kruthiks. Cuando invaden su guarida, los guardias kruthiks golpean repetidamente el suelo de piedra con sus afiliadas patas para alertar al resto de la colmena.\n\nAdemás de tener un sentido del olfato muy desarrollado, los kruthiks ven en la oscuridad y pueden detectar vibraciones en la tierra que les rodea. El olor de sus compañeros muertos les sirve de advertencia y evitan las zonas en las que hayan caído muchos otros kruthiks. Acabar con un número significativo de kruthiks en una zona puede hacer que el resto de la colmena se traslade a otra parte.\n\nAunque pueden alimentarse de carroña, los kruthiks prefieren presas vivas. Con sus extremidades afiladas, empalan a sus enemigos hasta la muerte y después muelen la carne y los huesos con sus fuertes mandíbulas, capaces de masticar piedras. Cuando varios kruthiks acorralan a un solo enemigo, sienten un frenesí y se vuelven aún más letales.\n\nLos kruthiks toleran la presencia de autómatas, cienos, elementales y muertos vivientes, y los utilizan para ayudarles a proteger su colmena. Son lo bastante inteligentes como para tapar con barricadas algunos túneles y cavar otros nuevos para mantener a sus vecinos lejos de sus huevos.\n\nKruthik joven\n\nLos kruthiks nacen de huevos puestos por hembras adultas. Cada huevo mide más o menos como una cabeza de humano adulto y eclosiona transcurrido un mes. Las crías diminutas de kruthik son inofensivas y rara vez se alejan del nido. Se alimentan principalmente de despojos y de otras crías. Al cabo de un mes, los supervivientes se convierten en kruthiks jóvenes lo bastante grandes como para cazar y defenderse.\n\nSeñor de la colmena kruthik\n\nTodas las colonias kruthiks están gobernadas por un señor de la colmena. Cuando este muere, los miembros que le sobreviven abandonan la guarida y buscan una nueva. Cuando encuentran el lugar adecuado, el kruthik de mayor tamaño sufre una metamorfosis: crea un capullo a su alrededor y emerge varias semanas después como señor de la colmena, un kruthik más grande e inteligente que puede expulsar un chorro de ácido gástrico desde sus fauces. El señor de la colmena ocupa la cámara más grande de la guarida y siempre tiene a varios kruthiks adultos cerca que actúan como guardaespaldas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "monster-cria-de-neogi",
+  "slug": "cria-de-neogi",
+  "name": {
+    "es": "Cría de neogi",
+    "en": ""
+  },
+  "size": {
+    "es": "Diminuta",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvada",
+    "en": ""
+  },
+  "armorClass": 11,
+  "hitPoints": "7 (3d4)",
+  "speed": {
+    "es": "6 m, trepar 6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 3,
+    "dex": 13,
+    "con": 10,
+    "int": 6,
+    "wis": 10,
+    "cha": 9
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10 ldiomas: -",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Fortaleza Mental",
+        "en": ""
+      },
+      "description": {
+        "es": "El neogi tiene ventaja en las tiradas de salvación para evitar ser asustado o hechizado y la magia no puede dormirlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Ardcnido",
+        "en": ""
+      },
+      "description": {
+        "es": "El neogi puede trepar por superficies dif(ciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +3 a impactar, alcance 1,5 m, un objetivo. Impacto: 3 (1d4 +1) de daf'lo perforante más 3 (1d6) de daf'lo de veneno y el objetivo deberá superar una tirada de salvación de Constitución con CD 10 o quedará envenenado durante 1 minuto. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un neogi tiene el aspecto de una araña de gran tamaño con cabeza y cuello de anguila. Puede envenenar el cuerpo y la mente de sus objetivos y es capaz de subyugar incluso a seres que sean superiores físicamente.\n\nLos neogis normalmente viven en lugares remotos del Plano Material, así como en el Plano Astral y el Plano Etéreo. Abandonaron su mundo natal hace mucho tiempo para conquistar y devorar criaturas de otros reinos. Durante esta era, han logrado dominar a las moles sombrías y las usan para construir elegantes y finos navíos capaces de atravesar el multiverso.\n\nÜría de neogi\n\nLos neogis viven unos cien años. Cuando uno de ellos comienza a estar débil por haber llegado a una edad avanzada, los otros neogis del grupo lo doblegan y le inyectan un veneno especial. La toxina transforma al anciano en una masa hinchada de carne. Los neogis más jóvenes ponen sus huevos sobre él y, cuando las crías emergen, devoran al neogi viejo y a las otras crías hasta que solo quedan Jos recién nacidos más fuertes. Las crías de neogi que sobreviven comienzan a vivir bajo el control de los neogis adultos. Deben aprender cómo funciona su sociedad y labrarse un porvenir en ella. Todas comienzan su entrenamiento subyugando a una mole sombría.\n\nNeogi (adulto)\n\nLa mentalidad de los neogis resulta extraña para muchos pueblos. Como los neogis adultos tienen el poder de controlar la mente, consideran que hacerlo es algo completamente legítimo. Su sociedad no distingue entre individuos, aparte de la capacidad que tiene una criatura específica de controlar a las demás, y no comprenden los aspectos emocionales de la existencia que conocen los humanos y otros seres similares. Para un neogi, el odio es una sensación tan desconocida como el amor y mostrar lealtad en ausencia de una autoridad es una estupidez.\n\nLos neogis se marcan a sí mismos y a aquellos que capturan mediante tintes, magia transformadora y otras distinciones que representen rangos, logros y la identidad del líder del individuo. Mediante estas marcas, los neogis pueden identificar el lugar que ocupan los demás en la jerarquía y deben deferirse a aquellos que ocupen una posición superior o se arriesgarán a sufrir castigos severos.\n\nLos maestros neogis utilizan la magia como resultado de un pacto con los entes aberrantes que conocieron durante su viaje desde su mundo natal. Estos entes, conocidos por nombres como Acamar, Caiphon, Gibbeth y Hadar, parecen estrellas y encarnan la esencial del mal.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

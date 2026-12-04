@@ -1,0 +1,94 @@
+{
+  "id": "monster-cobra-de-hierro-mecanica",
+  "slug": "cobra-de-hierro-mecanica",
+  "name": {
+    "es": "Cobra de hierro mecánica",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Autómata",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 13,
+  "hitPoints": "91 (14d8 + 28)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 16,
+    "con": 14,
+    "int": 3,
+    "wis": 10,
+    "cha": 1
+  },
+  "skills": {
+    "es": "Sigilo +7",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende un idioma de su creador, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El mecanismo no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El mecanismo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño perforante. Si el objetivo es una criatura, deberá superar una tirada de salvación de Constitución con CD 13 o sufrirá un efecto aleatorio (tira 1d6): 1-2: Confusión. En su siguiente turno, el objetivo deberá usar su acción para hacer un ataque con arma contra una criatura aleatoria a la que pueda ver a 9 m o menos de él, con cualquier arma que tenga en la mano y moviéndose antes si es necesario para ponerse al alcance. Si no sostiene ningún arma, realizará un ataque sin armas. Si no hay ninguna criatura visible a 9 m o menos, realizará la acción de Correr y se moverá hacia la criatura más cercana. 3-4: Parálisis. El objetivo quedará paralizado hasta el final de su siguiente turno. S-6: Veneno. El objetivo recibirá 13 (3d8) de daño de veneno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los experimentos de los gnomos con la magia y los dispositivos mecánicos han dado lugar a muchos autómatas fallidos, pero también han logrado crear avances auténticos, como los mecanismos. Las comunidades de gnomos llevan generaciones compartiendo los métodos usados para crearlos.\n\nBatidor de bronce\n\nUn batidor de bronce rara vez sale del subsuelo. Sus ojos telescópicos observan a los enemigos de cerca mientras la mayor parte de su cuerpo segmentado permanece enterrada. Si es detectado, envía descargas eléctricas por el suelo hacia sus perseguidores mientras se retira.\n\nCobra de hierro\n\nUna cobra de hierro es exactamente lo que indica su nombre: una serpiente metálica con un mordisco venenoso. Los gnomos cargan este mecanismo con preparados alquímicos que pueden paralizar a una criatura y nublar su mente.\n\nDefensor de piedra\n\nLas gruesas placas rocosas fijadas a un defensor de piedra le brindan una gran protección. Su función principal es ejercer de guardaespaldas.\n\nLanzavirotes de roble\n\nUn lanzavirotes de roble no es una balista normal y corriente, sino un autómata capaz de lanzar sus proyectiles a largas distancias. Los virotes que dispara pueden desgarrar la carne, destruir armaduras o arrastrar a los enemigos hacia trampas o mecanismos orientados al combate cuerpo a cuerpo. Además, a distancias menores, estallan con una fuerza explosiva.\n\nDiseños individuales\n\nLos artesanos gnomos prefieren los mecanismos exclusivos a otros que funcionen a la perfección pero copien demasiados aspectos de otras creaciones. Un mecanismo se puede personalizar añadiendo una de las siguientes mejoras y un posible error de funcionamiento a su perfil. Puedes elegir o seleccionar al azar un par de modificaciones que encajen con el temperamento del constructor del mecanismo.\n\nMEJORAS DE MECANISMOS\n\nd10 Mejora Camuflaje. El mecanismo gana competencia en la habilidad Sigilo si no la tiene. Cuando está inmóvil, es idéntico a una máquina parada. Sensores. El alcance de la visión en la oscuridad del mecanismo aumenta en 18 m y gana competencia en la habilidad Percepción si no la tiene. Fortificado. La CA del mecanismo aumenta en 2. Aumento de velocidad. La velocidad del mecanismo aumenta en 3 m.\n\ncon menos de la mitad de sus puntos de golpe, pero con al menos 1, recupera 5 puntos de golpe. Si recibe daño de relámpago, esta característica no funcionará al principio de su siguiente turno. Estructura resistente. Los puntos de golpe máximos del mecanismo aumentan en una cantidad igual a su número de Dados de Golpe. Succión. El mecanismo obtiene una velocidad trepando\n\nResonador vocal. El mecanismo obtiene la capacidad de hablar en común o gnomo de forma rudifllentaria. Propulsión acuática. El mecanismo obtiene una velo\n\nDefectos de mecanismos\n\nd8: Defecto\n\n• 1. Sensores desajustados. Tira 1d6 al principio del turno del mecanismo. Si el resultado es 1, el mecanismo quedará cegado hasta el final de su turno.\n\n• 2. Puntería desviada. Tira 1d6 al principio del turno del mecanismo. Si el resultado es 1, el mecanismo hará las tiradas de ataque con desventaja hasta el final de su turno.\n\n• 3. Toma de tierra defectuosa. El mecanismo es vulnerable al daño de relámpago.\n\n• 4. Impronta recurrente. Tira 1d6 al principio del turno del mecanismo. Si el resultado es 1, el mecanismo cree que una criatura que pueda ver a 9 m o menos de él es su creador. El mecanismo no dañará voluntaria mente a esa criatura durante 1 minuto o hasta que esa criatura le ataque o le haga daño.\n\n• 5. Dirección limitada. El mecanismo debe moverse en línea recta. Puede girar hasta 90• antes de moverse y otra vez en mitad de su movimiento. Puede rotar libremente si no usa ninguna de sus velocidades en su turno.\n\n• 6. Sentido de preservación hiperactivo. Si el mecanismo tiene la mitad de sus puntos de golpe o menos al principio de su turno en combate, tira 1d6. Si el resultado es 1, se retira del combate si puede. De lo contrario, sigue luchando.\n\n• 7. Sobrecalentamiento. Tira 1d6 al principio del turno del mecanismo. Si el resultado es 1, el mecanismo quedará incapacitado hasta el final de su turno.\n\n• 8. Engranajes oxidados. El mecanismo tiene desventaja en las tiradas de iniciativa y su velocidad se reduce en 3 m. r89",
+    "en": ""
+  },
+  "source": "multiverso"
+}

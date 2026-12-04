@@ -1,0 +1,148 @@
+{
+  "id": "monster-garra-osea",
+  "slug": "garra-osea",
+  "name": {
+    "es": "Garra ósea",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "150 (20d10 + 40)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 16,
+    "con": 15,
+    "int": 13,
+    "wis": 15,
+    "cha": 9
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +6, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +6, Sigilo +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, necrótico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "común más un idioma hablado por su amo",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "La garra ósea no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rejuvenecimiento",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras su amo viva, una garra ósea destruida obtendrá un nuevo cuerpo tras 1 d10 horas, con todos sus puntos de golpe. El nuevo cuerpo aparecerá a 1,5 km o menos del amo de la garra ósea.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La garra ósea realiza dos ataques con su garra perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra perforan te",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 4,5 m, un objetivo. Impacto: 20 (3d10 +4) de daño perforante más 11 (2d10) de daño necrótico. Si el objetivo es una criatura, la garra ósea puede atraerlo hasta 3 m hacia sí y este quedará agarrado (CD 14 para escapar). La garra ósea tiene dos garras. Mientras una agarre a un objetivo, solo puede atacar a ese objetivo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Salto entre sombras (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Si la garra ósea está en luz tenue o en la oscuridad, cada criatura a su elección que esté a 4,5 m o menos de ella deberá superar una tirada de salvación de Constitución con CD 14 o recibirá 34 (5d12 +2) de daño necrótico. Luego la garra ósea se teletransportará hasta 18 m a un espacio sin ocupar que pueda ver. Puede llevar consigo a una criatura a la que esté agarrando y teletransportarla a un espacio sin ocupar que pueda ver a 1,5 m de su destino. Los espacios de destino de este teletransporte deben estar con luz tenue o en la oscuridad.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Esconderse en las sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "Con luz tenue o en la oscuridad, la garra ósea realiza la acción de Esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Alcance mortífero",
+        "en": ""
+      },
+      "description": {
+        "es": "En respuesta a que una criatura entre en un espacio a 4,5 m o menos de ella, la garra ósea realiza un ataque de garra perforante contra esa criatura.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un mago que fracase en su intento de convertirse en liche podría transformarse en una garra ósea en su lugar. Estos monstruos horrendos y carcajeantes comparten algunos de los atributos de los liches, pero mientras que estos son maestros inmortales de lo arcano, las garras óseas son esclavos del mal, el odio y el dolor.\n\nLa parte más importante del ritual de transformación se produce cuando el alma del aspirante a liche migra a una filacteria preparada. Si el mago es demasiado débil física o mágica mente para obligar al alma a introducirse en su nueva morada, esta busca un amo, una persona que se encuentre a pocos kilómetros de ella y cuyo corazón rebose odio. El alma se vincula a esa persona y se vuelve esclava de los deseos de su nuevo amo. La garra ósea se forma cerca de su maestro y algunas veces aparece ante este para recibir órdenes, mientras que, en otras ocasiones, solo trata de cumplir sus deseos.\n\nUna garra ósea solo puede servir a una criatura malvada. Si su amo encuentra la redención o abandona sinceramente el camino del mal, la garra ósea se destruye. De lo contrario, una garra ósea no puede ser destruida mientras viva su amo: suceda lo que le suceda a su cuerpo, volverá a formarse en cuestión de horas.\n\nAl servicio de su amo, una garra ósea se deleita en provocar un dolor horrible. Acecha como una araña en recovecos sombríos, esperando a que alguna víctima se ponga al alcance de sus largas y huesudas extremidades y, una vez atrapada, la criatura es arrastrada a la oscuridad para ser despedazada.\n\nUn gauth es una criatura tiránica y hambrienta, similar a un contemplador, que devora magia e intenta aprovecharse de los seres más débiles. Su cuerpo tiene aproximadamente 1,20 m de diámetro, seis apéndices oculares, un ojo central (a veces rodeado de varios ojos de menor tamaño) y cuatro tentáculos prensiles pequeños cerca de la boca. Tiene variaciones de color y textura similares a las de un verdadero contemplador.\n\nUn gauth puede sobrevivir a base de carne, pero prefiere nutrirse del poder que extrae de objetos mágicos. Si no se alimenta de magia durante varias semanas, se ve obligado a regresar a su plano de origen, por lo que busca constantemente nuevos objetos que consumir. Un gauth puede recurrir a otras criaturas para conseguir objetos que le den sustento.\n\nSi el ritual para invocar a un espectador sale mal, un gauth puede aprovecharse del vestigio de la conexión para llegar inmediatamente o varios minutos después al lugar del ritual. Puede presentarse como un contemplador ante las criaturas ignorantes para tratar de intimidadas, o como un espectador ante su invocador para extraer la magia de los objetos que le encomiende vigilar.\n\nUn contemplador (consulta el Manual de Monstruos) suele ahuyentar o matar a cualquier gauth que entre en su territorio, pero en ocasiones los obliga a ser sus subordinados. Los gauths son menos huraños que los contempladores, por lo que pueden formar pequeños grupos y colaborar, aunque es muy probable que se ignoren por completo.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

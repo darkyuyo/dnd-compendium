@@ -1,0 +1,104 @@
+{
+  "id": "monster-deinonychus",
+  "slug": "deinonychus",
+  "name": {
+    "es": "Deinonychus",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Bestia (dinosaurio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "26 (4d8 + 8)",
+  "speed": {
+    "es": "12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 15,
+    "con": 14,
+    "int": 4,
+    "wis": 12,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Percepción +3",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aballmzarse",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el deinonychus se mueve al menos 6 m en línea recta hacia una criatura y luego impacta a esa criatura con un ataque de garra durante el mismo turno, el objetivo deberá superar una tirada de salvación de Fuerza con CD 12 o será derribado. Si el objetivo está derribado, el deinonychus puede hacer un ataque de mordisco contra él como acción adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El deinonychus realiza un ataque de mordisco y dos con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d8 +2) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d8 +2) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El Manual de Monstruos incluye perfiles de varios tipos de dinosaurios. En esta sección se presentan algunos más.\n\nDeinonychus\n\nEste primo mayor del velocirraptor clava las garras en su objetivo para matarlo y alimentarse.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

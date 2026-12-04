@@ -1,0 +1,137 @@
+{
+  "id": "monster-vidente-semilla-estelar",
+  "slug": "vidente-semilla-estelar",
+  "name": {
+    "es": "Vidente semilla estelar",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "153 (18d8 + 72)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 12,
+    "con": 18,
+    "int": 22,
+    "wis": 19,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +6, Int +11, Sab +9, Car +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "psíquico; asustado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 19",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, habla de las profundidades, infracomún",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Movimiento Fuera de Fase",
+        "en": ""
+      },
+      "description": {
+        "es": "El vidente puede moverse a través de otras criaturas y objetos como si fueran terreno difícil, y su movimiento no provoca ataques de oportunidad. Cada criatura que atraviese recibe 5 (1 d10) de daño psíquico; una criatura solo puede sufrir este daño una vez por turno. El vidente recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El vidente realiza dos ataques con su bastón de cometa o su orbe psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón de cometa",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +11 a impactar, alcance 1,5 m, un objetivo. Impacto: 10 (1d8 +6) de daño contundente más 18 (4d8) de daño psíquico y, si el objetivo es una criatura, deberá superar una tirada de salvación de Constitución con CD 19 o quedará incapacitado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orbe psíquico",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +11 a impactar, alcance 36 m, una criatura. Impacto: 27 (5d10) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Alterar la distancia (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El vidente distorsiona el espacio alrededor de una criatura que pueda ver a 9 m o menos de él. Esa criatura deberá hacer una tirada de salvación de Sabiduría con CD 19. Si la falla, el objetivo, junto con cualquier equipo que vista o lleve consigo, es teletransportado hasta 18m a un espacio sin ocupar que el vidente pueda ver. Luego, cada criatura que esté a 3 m o menos del espacio original del objetivo recibe 39 (6d12) de daño psíquico. Si la supera, el objetivo sufrirá 19 (3d12) de daño psíquico y no será teletransportado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Distorsionar el espacio",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el vidente fuera a recibir el impacto de una tirada de ataque, se teletransporta junto con cualquier equipo que vista o lleve consigo, intercambiando su posición con otra semilla estelar que pueda ver a 18m o menos de él. La otra semilla estelar recibirá el impacto del ataque en su lugar.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "El Plano Material es tan solo una pequeña parte del multiverso. Más allá de los planos de existencia más conocidos se encuentran reinos ignotos, y algunos son tan hostiles que incluso un contacto momentáneo es suficiente para destrozarle la mente a una criatura mortal. Pese a ello, hay seres oriundos de estos reinos: entidades permanentemente hambrientas que siempre están buscando, batallando y, en ocasiones, soñando. Estos Males Ancianos son mucho más antiguos que la mayoría de seres mortales y siempre resultan funestos para las mentes de esas criaturas.\n\nPor mucho que deseen entrar en el Plano Material y dominarlo, los Males Ancianos no pueden o no quieren abandonar sus reinos. Algunos están aprisionados en sus dimensiones por fuerzas externas, otros están ligados inextricablemente a la realidad que habitan y los hay que simplemente no encuentran forma de escapar.\n\nLas criaturas conocidas como semillas estelares son los heraldos, sirvientes y soldados de los Males Ancianos, y pueden adoptar formas que les permiten viajar al Plano Material. Suelen aparecer tras la caída de un cometa, pero tal vez este fenómeno simplemente indique que hay semillas estelares cercanas que están listas para comunicarse. Cuando las señales son propicias, los sectarios se reúnen, leen en voz alta sus textos blasfemos y llevan a cabo los rituales fatídicos que guían a las semillas estelares hasta el mundo.\n\nBendiciones de los males ancianos\n\nLos discípulos de algunos Males Ancianos pueden otorgar dones sobrenaturales a los miembros de su secta, incluidas las semillas estelares. Los siguientes poderes son exclusivos de sectas concretas y, por lo general, cada criatura tiene solo uno.\n\nSECTA DE ATROPUS, EL MUNDO NACIDO MUERTO\n\nMirada de corrupción (recarga 6). El sectario hace objetivo a una criatura que pueda ver a 9 m o menos de él. El objetivo deberá superar una tirada de salvación de Constitución con CD 15 o recibirá 16 (3d10) de daño necrótico y quedará envenenado durante 1 minuto. El objetivo envenenado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.\n\nSECTA DE 80REM DEL LAGO DE LODO HIRVIENTE\n\nAbrazo de Borem (1/día). El sectario toca una criatura a 1,5 m o menos de él. El objetivo deberá superar una tirada de salvación de Destreza con CD 1 S o quedará cubierto de un lodo pegajoso y humeante. Mientras esté cubierto de lodo, se velocidad se reducirá a la mitad, no podrá usar reacciones y recibirá 10 (3d6) de daño de fuego al principio de cada uno de sus turnos. El efecto dura 1 minuto, hasta que el sectario quede incapacitado o muera, o hasta que el objetivo se sumerja en agua.\n\nSecta de tharizdun, el dios encadenado\n\nChispa de Tharizdun (recarga 6). Como acción adicional, el sectario\n\ntoca un arma sencilla, marcial o natural, si tiene una. La siguiente\n\ncriatura impactada por el arma que tocó deberá superar una tirada\n\nde salvación de Sabiduría con CD 1 S o tendrá desventaja en todas\n\nlas pruebas de característica. La criatura afectada puede repetir la\n\ntirada de salvación cada minuto posterior y, si tiene éxito, se librará\n\ndel efecto.\n\nSECTA DE TYRANTHRAXUS, EL fLAMÍGERO\n\nLlamas radiantes (1/día). Unas llamas multicolores rodean al sectario\n\ndurante 1 minuto, hasta que quede incapacitado o muera, o hasta\n\nque el sectario apague las llamas (no requiere acción). Mientras esté\n\nen llamas, el sectario tiene telepatía hasta 9 m y puede teletrans\n\nportarse como acción adicional hasta 9 m a un espacio sin ocupar\n\nque pueda ver. Además, todas las criaturas que empiecen su turno\n\na 1,5 m o menos del sectario deberán hacer una tirada de salvación\n\nde Destreza con CD 15; sufrirán 16 (3d10) de daí'lo radiante si la fallan\n\no la mitad del daño si la superan.\n\nEstas criaturas sin labios, con colmillos afilados, una son\n\nrisa perpetua y una mirada inquietante caminan sobre sus\n\npiernas delgadas y largos brazos. De manchas extrañas de\n\nsu piel grisácea brotan cerdas y pinchos, y sus largos dedos\n\nestán rematados por uñas rotas y sucias. Los esbirros son el\n\ntipo más débil de semilla estelar. Las semillas estelares más\n\npoderosas suelen ir acompañadas de un grupo de esbirros\n\nagitados y convulsos. Sus chillidos y chasquidos constantes\n\nproducen una energía psíquica discordante que altera los\n\npatrones de pensamiento de otras criaturas, que experimen\n\ntan colores centelleantes, alucinaciones, desorientación\n\ny oleadas de desesperanza.\n\nTitán semilla estelar\n\nEl titán, de piel brillante y translúcida, es una de las semillas estelares conocidas de mayor tamaño. Unos ojos pálidos y sin párpados dirigen miradas siniestras desde un rostro distorsionado por el exceso de dientes y la falta de nariz.\n\nEs poco habitual verlos en solitario, ya que suelen estar a las órdenes de un vidente semilla estelar (aparece en este libro). Un titán parece tener poca voluntad propia y se ve obligado a proteger a su amo.\n\nVidente semilla estelar\n\nUn vidente semilla estelar suele ser el líder de una secta dedicada a uno o varios Males Ancianos. Por lo general, es el únfco miembro que comprende del todo la aterradora naturaleza del ser al que venera la secta. El objetivo del vidente es canalizar enormes fuentes de energía y llevar a cabo ritos espantosos que creen un puente entre el Plano Material y la vorágine caótica que es el reino de un Mal Anciano.\n\nLos videntes semilla estelar que llegan al Plano Material lo hacen por lo general sin un cuerpo. Cuando un brujo u otro lanzador de conjuros establece contacto con uno de ellos, la entidad se hace con el control del cuerpo del mortal y lo convierte en un vidente semilla estelar. La identidad previa del mortal queda en gran parte oculta bajo una masa de piel tumoral que se acumula formando extraños patrones espirales en el cuerpo del vidente. Las manos del mortal se convierten en grandes apéndices similares a aletas capaces de agarrar el extraño bastón de vidente, creado a partir de carne, hueso y materia estelar.\n\nUn vidente está casi siempre acompañado por uno o más titanes semilla estelar (aparecen en este libro). Los titanes son unos combatientes formidables y son inmunes al daño psíquico que les inflige el vidente, que se propaga para atacar a otras criaturas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

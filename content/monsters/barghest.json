@@ -1,0 +1,143 @@
+{
+  "id": "monster-barghest",
+  "slug": "barghest",
+  "name": {
+    "es": "Barghest",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "60 (8d10 + 16)",
+  "speed": {
+    "es": "18m (9 m en forma de goblin)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 15,
+    "con": 14,
+    "int": 13,
+    "wis": 12,
+    "cha": 14
+  },
+  "skills": {
+    "es": "Engaño +4, Intimidación +4, Percepción +5, Sigilo +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "ácido, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 18 m, visión en la oscuridad 18 m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, común, goblin, infernal, telepatía 18 m",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Alimentarse del Alma",
+        "en": ""
+      },
+      "description": {
+        "es": "El barghest puede alimentarse del cadáver de un feérico o un humanoide que haya matado en los últimos 10 minutos. Este proceso dura al menos 1 minuto y destruye el cadáver. El alma de la víctima queda atrapada en el barghest durante 24 horas, después de lo cual es digerida y la persona no puede ser resucitada. Si el barghest muerte antes de digerir el alma, esta se libera. Mientras un alma esté atrapada en el barghest, cualquier magia que intente restaurar el alma a la vida tiene un 50% de probabilidad de fracasar y gastarse.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Destierro de Fuego",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el barghest inicie su turno envuelto en llamas de al menos 3 m de alto o de ancho, deberá superar una tirada de salvación de Carisma con CD 15 o será desterrado inmediatamente a Gehenna.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque miÍitiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El barghest realiza un ataque de mordisco y uno con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 13 (2d8 +4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El barghest lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12): A voluntad: ilusión menor, levitar, pasar sin rastro 1/día cada uno: hechizar persona, puerta dimensional, sugestión",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": ""
+      },
+      "description": {
+        "es": "El barghest se transforma en un goblin Pequeño o recupera su verdadera forma. Salvo por el tamaño y la velocidad, su perfil es igual en ambas formas. Cualquier equipo que vista o lleve no se transformará. Si muere, el barghest recuperará su verdadera forma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hace mucho tiempo, el dios Maglubiyet, conquistador y luego señor de los primeros trasgos, negoció con el General de Gehenna a cambio de ayuda. El General le proporcionó yugoloths, que murieron al servicio de Maglubiyet, pero cuando llegó el momento de cumplir su parte del acuerdo, Maglubiyet no lo hizo. Como venganza, el General de Gehenna creó los barghests devoradores de almas para que engulleran las almas de los trasgos.\n\nLa misión de todo barghest, implantada en él por el General de Gehenna, es consumir almas. Las come devorando los cuerpos de sus víctimas, preferiblemente trasgos.\n\nUn barghest ansía que llegue el día en el que pueda completar su misión, regresar a Gehenna y servir al General directamente en sus legiones de yugoloths, pero no mata trasgos indiscriminadamente. Al devorar las almas de los líderes trasgos y otros individuos poderosos de esas razas, un barghest obtiene un estatus elevado en la otra vida. Normalmente, los barghests mantienen en secreto su auténtica naturaleza y asaltan de vez en cuando a un goblin solitario si tienen ocasión, hasta que se hacen adultos y son capaces de buscar presas más poderosas.\n\nUn barghest evita el contacto con grandes incendios. Cualquier fuego mayor que su cuerpo sirve de portal a Gehenna y lo destierra a ese plano, donde es probable que un yugoloth lo mate o lo esclavice por su fracaso.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "monster-engendro-de-kyuss",
+  "slug": "engendro-de-kyuss",
+  "name": {
+    "es": "Engendro de Kyuss",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 10,
+  "hitPoints": "76 (9d8 + 36)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 11,
+    "con": 18,
+    "int": 5,
+    "wis": 7,
+    "cha": 3
+  },
+  "savingThrows": {
+    "es": "Sab +1",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; cansancio, envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 8",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende los idiomas que conocía en vida, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Gusanos",
+        "en": ""
+      },
+      "description": {
+        "es": "Sí el engendro de l<yuss es el objetivo de un efecto que cura una enfermedad o elimina una maldición, todos los gusanos que lo infestan morirán, por lo que perderá su acción de gusano excavador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El engendro de Kyuss no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "El engendro de l<yuss recupera 10 puntos de golpe al principio de su turno sí tiene al menos 1 punto de golpe y no está expuesto a la luz solar ni en contacto con un curso de agua. Sí recibe daño de ácido, de fuego o radiante, este atributo no funcionará al principio de su siguiente turno. El engendro solo será destruido sí empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El engendro de Kyuss realiza dos ataques con sus garras y utiliza su gusano excavador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño cortante más 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Gusano excavador",
+        "en": ""
+      },
+      "description": {
+        "es": "Un gusano salta desde el engendro de l<yuss hacía un humanoíde que el engendro pueda ver a 3 m o menos de él. El gusano se adhiere a la piel del objetivo a menos que este supere una tirada de salvación de Destreza con CD 11. El gusano es un muerto viviente Diminuto con CA 6, 1 punto de golpe, 2 (-4) para cada puntuación de caracterfstíca y una velocidad de 30 cm. Mientras el gusano esté adherido a la piel del objetivo, es posible matarlo de forma convencional o usar una acción para despegarlo (el engendro puede usar su gusano excavador para lanzar un gusano despegado a un human oíd e que pueda ver a 3 m o menos del gusano). Sí no lo matan ni despegan, el gusano penetra la piel del objetivo al final del siguiente turno del objetivo, lo que le inflige 1 de daño perforante. A partir de entonces, el objetivo sufre 7 (2d6) de daño necrótico por cada gusano que lo infeste (máximo de 10d6) al final de cada uno de sus turnos. Sí los puntos de golpe del objetivo se reducen a 0, muere y vuelve a la vida 10 minutos después como un engendro de Kyuss. Sí un objetivo infestado por gusanos es el objetivo de un efecto que cura una enfermedad o elimina una maldición, todos los gusanos que tenga en el cuerpo morirán.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Kyuss fue un sumo sacerdote de Orcus (aparece en este libro) que creó su primer engendro con los cadáveres que saqueó de diversas necrópolis. Incluso siglos después de la muerte de Kyuss, sus discípulos malévolos continúan llevando a cabo los ritos aborrecibles que él perfeccionó.\n\nDesde la distancia o en condiciones de poca luminosidad, un engendro de Kyuss se asemeja a un zombi al uso. Sin embargo, a medida que se acerque, se podrán apreciar los cientos de pequeños gusanos verdes que entran y salen de su cuerpo. Estos gusanos saltan sobre los humanoides cercanos y penetran su carne hasta llegar al cerebro. Una vez allí, el gusano mata a la criatura y reanima el cadáver, convirtiéndolo en un engendro de Kyuss que produce más gusanos.\n\nLos engendros de Kyuss son la manifestación del propósito de Orcus de reemplazar toda la vida con la muerte viviente. Si nada interfiere con él, un engendro de Kyuss solitario se dedica a viajar sin rumbo fijo. Ataca a cualquier criatura viva que encuentre con la única intención de crear más engendros que se reproducirán exponencialmente si nada los detiene, ya estén juntos o disgregados.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

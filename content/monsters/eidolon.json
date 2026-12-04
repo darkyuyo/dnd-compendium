@@ -1,0 +1,122 @@
+{
+  "id": "monster-eidolon",
+  "slug": "eidolon",
+  "name": {
+    "es": "Eidolón",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 9,
+  "hitPoints": "63 (18d8 - 18)",
+  "speed": {
+    "es": "O m, volar 12 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 7,
+    "dex": 8,
+    "con": 9,
+    "int": 14,
+    "wis": 19,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Sab +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "ácido, fuego, relámpago, trueno; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "frío, necrótico, veneno; agarrado, apresado, asustado, cansancio, derribado, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18m, Percepción pasiva 18",
+    "en": ""
+  },
+  "languages": {
+    "es": "los idiomas que conocía en vida",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Animación sagrada (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el eidolón se mueve a un espacio ocupado por una estatua sagrada, puede desvanecerse y hacer que esta se convierta en una criatura bajo su control. El eidolón usa el perfil de la estatua sagrada en lugar del suyo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Movimiento Incorpóreo",
+        "en": ""
+      },
+      "description": {
+        "es": "El eidolón puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto que no sea una estatua sagrada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El eidolón no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia a Expulsión",
+        "en": ""
+      },
+      "description": {
+        "es": "El eidolón tiene ventaja en las tiradas de salvación contra cualquier efecto que expulse muertos vivientes.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Pavor divino",
+        "en": ""
+      },
+      "description": {
+        "es": "Todas las criaturas que estén a 18 m o menos del eidolón que puedan verlo deberán superar una tirada de salvación de Sabiduría con CD 15 o quedarán asustadas del eidolón durante 1 minuto. Mientras estén asustadas de esta manera, deberán realizar la acción de Correr y alejarse del eidolón por la ruta más segura disponible al principio de cada uno de sus turnos; si no hay ningún sitio al que moverse, las criaturas también quedarán aturdidas hasta que puedan moverse de nuevo. Un objetivo asustado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si un objetivo supera la tirada de salvación o el efecto termina para él, será inmune al pavor divino de cualquier eidolón durante las siguientes 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Para proteger los sitios que consideran sagrados, los dioses suelen recurrir a los eidolones, espíritus fantasmales obligados a salvaguardar un lugar sacro. Los eidolones, creados con las almas de devotos fervorosos, moran en templos y criptas para asegurarse de que nadie los profane, dañe o saquee. Si un enemigo pone pie en un lugar protegido, el eidolón se introduce al instante en una estatua preparada especialmente para albergar su alma, anima esta efigie y utiliza su nueva forma para expulsar a los intrusos.\n\n¡ IAIII eiAtlrilll de otoí:lo te i111vitA A ce111Ar1 vete",
+    "en": ""
+  },
+  "source": "multiverso"
+}

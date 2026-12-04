@@ -1,0 +1,87 @@
+{
+  "id": "monster-rata-craneal",
+  "slug": "rata-craneal",
+  "name": {
+    "es": "Rata craneal",
+    "en": ""
+  },
+  "size": {
+    "es": "Diminuta",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 12,
+  "hitPoints": "2 (1d4)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 2,
+    "dex": 14,
+    "con": 10,
+    "int": 4,
+    "wis": 11,
+    "cha": 8
+  },
+  "senses": {
+    "es": "visión en la oscuridad 9 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "telepatía 9 m",
+    "en": ""
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Velo Telep61ico",
+        "en": ""
+      },
+      "description": {
+        "es": "La rata craneal es inmune a cualquier efecto que pudiera detectar sus emociones o leer sus pensamientos, así como a conjuros de adivinación.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 1 de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Iluminar",
+        "en": ""
+      },
+      "description": {
+        "es": "La rata craneal emite luz tenue desde su cerebro expuesto en un radio de 1,5 m o extingue la luz.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los azota mentes crean ratas craneales bombardeando ratas con energía psiónica. Las ratas craneales son algo más listas que las ratas comunes y así lo muestran con su comportamiento. Si se juntan suficientes ratas craneales como para formar un enjambre, fusionan sus mentes en una única inteligencia que posee los recuerdos acumulados de todos los miembros del enjambre. El resultado es que las ratas se vuelven más astutas y conservan esta inteligencia aumentada mientras el enjambre sobreviva. El enjambre también despierta las capacidades psiónicas latentes implantadas en cada rata craneal por los azotamentes que las crearon, lo que concede poderes psiónicos al enjambre.\n\nUna sola rata craneal utiliza su telepatía natural para comunicar hambre, miedo y otras emociones básicas. Un enjambre de ratas craneales que se comunica telepáticamente \"habla\" como una sola criatura y suele referirse a sí mismo de manera colectiva (por ejemplo, con los pronombres \"nosotros\" y \"nos\").\n\nAlgunas colonias de azota mentes usan ratas craneales como espías. Las alimañas invaden una comunidad y actúan como los ojos y los oídos del cerebro anciano (aparece en este libro) de la colonia, a quien transmiten sus pensamientos cuando forman el enjambre y están dentro del alcance de la telepatía de ese cerebro anciano.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

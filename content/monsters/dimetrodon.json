@@ -1,0 +1,73 @@
+{
+  "id": "monster-dimetrodon",
+  "slug": "dimetrodon",
+  "name": {
+    "es": "Dimetrodón",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Bestia (dinosaurio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 12,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "19 (3d8 + 6)",
+  "speed": {
+    "es": "9 m, nadar 6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 10,
+    "con": 15,
+    "int": 2,
+    "wis": 10,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Percepción +2",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 9 (2d6 +2) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El Manual de Monstruos incluye perfiles de varios tipos de dinosaurios. En esta sección se presentan algunos más.\n\nDimetrodón\n\nEste reptil con vela dorsal suele habitar en las zonas pobladas por dinosaurios. Caza en las costas y en aguas poco profundas, como si fuera un cocodrilo.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

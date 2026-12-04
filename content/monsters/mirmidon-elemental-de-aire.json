@@ -1,0 +1,87 @@
+{
+  "id": "monster-mirmidon-elemental-de-aire",
+  "slug": "mirmidon-elemental-de-aire",
+  "name": {
+    "es": "Mirmidón elemental de aire",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura de placas",
+    "en": ""
+  },
+  "hitPoints": "117 (18d8 + 36)",
+  "speed": {
+    "es": "9 m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 14,
+    "int": 9,
+    "wis": 10,
+    "cha": 10
+  },
+  "resistances": {
+    "es": "relámpago, trueno; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; derribado, envenenado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "aura no y otro idioma escogido por su creador",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El mirmidón realiza tres ataques con su mangua!. Mangua(. Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Relámpago (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El mirmidón realiza un ataque con su mangua!. Si impacta, el objetivo recibe 18 (4d8) de daño de relámpago adicional y deberá superar una tirada de salvación de Constitución con CD 13 o quedará aturdido hasta el final del siguiente turno del mirmidón.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un mirmidón elemental es un elemental conjurado y vinculado mágica mente a una armadura de placas creada mediante un ritual. Mientras la tenga puesta, no recuerda nada de su existencia anterior en libertad y solo existe para las órdenes de su creador.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { sourceShort, sourceNotice } from "@/lib/sources";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getBackgroundBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
@@ -22,9 +23,9 @@ export default async function BackgroundDetailPage({ params }: Props) {
       backLabel={messages("nav.backgrounds")}
       eyebrow={messages("nav.backgrounds")}
       title={t(background.name, locale)}
-      badge={<SourceBadge source={background.source} label={messages("sources.ravenloftShort")} />}
+      badge={<SourceBadge source={background.source} label={sourceShort(messages, background.source)} />}
     >
-      <SourceNotice source={background.source} text={messages("sources.ravenloftNotice")} />
+      <SourceNotice source={background.source} text={sourceNotice(messages, background.source)} />
       <RichText text={t(background.description, locale)} />
       <StatGrid
         items={[

@@ -1,0 +1,128 @@
+{
+  "id": "monster-bruma-vampirica",
+  "slug": "bruma-vampirica",
+  "name": {
+    "es": "Bruma vampírica",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 13,
+  "hitPoints": "30 (4d8 + 12)",
+  "speed": {
+    "es": "O m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 16,
+    "con": 16,
+    "int": 6,
+    "wis": 12,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Sab +3",
+    "en": ""
+  },
+  "resistances": {
+    "es": "ácido, frío, necrótico, relámpago, trueno; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; agarrado, apresado, cansancio, derribado, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 11 ldiomas: -",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma Brumosa",
+        "en": ""
+      },
+      "description": {
+        "es": "la bruma puede ocupar el espacio de otra criatura y viceversa. Además, si el aire puede atravesar un espacio, la bruma podrá atravesarlo sin apretarse. Moverse en el agua le cuesta el triple de movimiento, en lugar del doble. la bruma no puede manipular objetos de ninguna forma que requiera dedos o destreza manual.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hipersensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "la bruma recibirá 10 de daño radiante si empieza su turno bajo la luz solar. Además, tiene desventaja en las tiradas de ataque y las pruebas de característica hechas bajo la luz del sol.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "la bruma no necesita ni aire ni dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Prohibición",
+        "en": ""
+      },
+      "description": {
+        "es": "la bruma no puede entrar en una residencia sin invitación de uno de los habitantes.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sentir Vida",
+        "en": ""
+      },
+      "description": {
+        "es": "La bruma puede percibir la ubicación de cualquier criatura a 18m o menos de ella salvo que la criatura sea un autómata o un muerto viviente.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Consumir vida",
+        "en": ""
+      },
+      "description": {
+        "es": "la bruma toca a una criatura en su espacio. El objetivo deberá superar una tirada de salvación de Constitución con CD 13 (los muertos vivientes y los autómatas la superan automáticamente) o recibirá 10 (2d6 +3) de daño necrótico, la bruma recuperará 10 puntos de golpe y los puntos de golpe máximos del objetivo se reducirán en una cantidad igual al daí'lo necrótico recibido. la reducción dura hasta que el objetivo finalice un descanso largo. El objetivo muere si sus puntos de golpe máximos se reducen a 0.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Entre las nubes de niebla acechan las brumas vampíricas, los desdichados restos de vampiros que no han logrado descansar en paz. No hay forma de distinguirlas de la bruma en la que habitan, por lo que atacan sin que nadie las vea ni detecte para desangrar a sus víctimas.\n\nLas brumas vampíricas, a las que a veces se denomina brumas carmesís, son todo lo que queda de los vampiros que no lograron regresar a sus sepulturas tras ser derrotados o sufrir algún contratiempo. Al negarles el poder restaurador de estos lugares, los cuerpos de los vampiros se disuelven y se convierten en bruma. La transformación les arranca la inteligencia y la personalidad hasta que solo queda una sed impía e insaciable de sangre.\n\nLa bruma vampírica, imposible de distinguirse de la niebla salvo por el hedor carnal que rezuma, desciende sobre una criatura y hace que exude sangre por los poros o salga por los ojos, nariz y boca. Esta sangre emana de la víctima como un humo carmesí que la bruma ingiere. El proceso no causa dolor ni incomodidad en las víctimas, así que las brumas vampíricas pueden alimentarse de criaturas que estén durmiendo sin despertarlas. Cuanto más se alimenta una bruma, más roja se torna: primero se vuelve rosa, luego roja y, finalmente, adquiere una tonalidad escarlata. Cuando está saciada, suelta gotitas de sangre a modo de lluvia donde quiera que vaya.\n\nAl igual que los tiburones en el mar, las brumas vampíricas pueden oler la sangre a 1,5 km de distancia. Cualquier lesión, sin importar la gravedad, puede llamar su atención y atraerlas a sus víctimas. En la batalla, una bruma centra sus ataques en los objetivos lastimados, ya que las heridas abiertas son una fuente rápida de sangre.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

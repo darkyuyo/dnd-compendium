@@ -1,0 +1,147 @@
+{
+  "id": "monster-abishai-negro",
+  "slug": "abishai-negro",
+  "name": {
+    "es": "Abishai negro",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "58 (9d8 + 18)",
+  "speed": {
+    "es": "9 m, volar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 17,
+    "con": 14,
+    "int": 13,
+    "wis": 16,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +6, Sigilo +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "ácido, fuego, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "dracónico, infernal, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad del abishai.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai realiza un ataque de mordisco y dos con su cimitarra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d10 +3) de daño perforante más 9 (2d8) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Oscuridad reptante (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai lanza oscuridad a un punto a 36 m o menos de él sin necesidad de componentes de conjuro ni concentración. La Sabiduría es su aptitud mágica para lanzar este conjuro. Mientras el conjuro persista, el abishai puede mover la zona de oscuridad hasta 18 m como acción adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Esconderse en las sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "Con luz tenue o en la oscuridad, el abishai realiza la acción de Esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Todo abishai fue en un momento dado un mortal que, de algún modo, obtuvo el favor de Tiamat antes de morir y, como recompensa, se transformó en un diablo dracónico para servir a esta diosa en los Nueve Infiernos. Cada tipo de abishai está asociado con una de las cinco cabezas de dragón de Tiamat: azul, blanco, negro, rojo y verde.\n\nTiamat despliega abishais como sus agentes y los manda a representar sus intereses en los Infiernos y por todo el multiverso. Algunos reciben tareas sencillas, como entregar un mensaje a unos sectarios. Otros tienen responsabilidades mayores, como dirigir a grandes grupos, asesinar objetivos y servir en ejércitos. En todos los casos, los abishais son fanáticamente leales a Tiamat y están dispuestos a entregar sus vidas si es necesario.\n\nLos abishais están fuera de la jerarquía normal de los Nueve Infiernos, tienen su propia cadena de mando y, en último término, responden ante Tiamat (y Asmodeo, cuando este decide usarlos). Otros archidiablos pueden ordenar a los abishais que trabajen para ellos, pero la mayoría no suelen hacerlo, ya que nunca está claro si un abishai sigue las órdenes de Tiamat o de Asmodeo. Existe un riesgo inherente en contradecir una orden dada por Tiamat, pero interferir en los planes de Asmodeo es una invitación a la destrucción inevitable.\n\nAbishai negro\n\nLos abishais negros son asesinos e infiltrados expertos que pueden tejer sombras para enmascarar su presencia, lo que les permite llegar a un lugar desde el que asestar un golpe fatal a sus objetivos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,3 +1,4 @@
+import { sourceBadge } from "@/lib/sources";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getFeats } from "@/lib/content";
 import { t } from "@/lib/localized";
@@ -25,7 +26,7 @@ export default async function FeatsPage({ params }: Props) {
     title: t(feat.name, locale),
     subtitle: t(feat.category, locale),
     href: `/feats/${feat.slug}`,
-    badge: feat.source === "ravenloft" ? messages("sources.ravenloftShort") : undefined,
+    ...sourceBadge(messages, feat.source),
     filterValues: {
       category: t(feat.category, locale),
       source: messages(`sources.${feat.source}`),

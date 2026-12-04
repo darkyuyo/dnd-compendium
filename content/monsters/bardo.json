@@ -1,0 +1,124 @@
+{
+  "id": "monster-bardo",
+  "slug": "bardo",
+  "name": {
+    "es": "Bardo",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 1,
+  "hitPoints": "44 (8d8 + 8)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 14,
+    "con": 12,
+    "int": 10,
+    "wis": 13,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Des +4, Sab +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +4, Interpretación +6, Percepción +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "dos idiomas cualesquiera",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque mil/tiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El bardo realiza dos ataques con su espada corta o su arco corto. Puede sustituir un ataque por un uso de lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d6 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco corto",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +4 a impactar, alcance 24f96 m, un objetivo. Impacto: 5 (1d6 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cacofonía (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Todas las criaturas situadas en un cubo de 4,5 m con su origen en el bardo deberán hacer una tirada de salvación de Constitución con CD 12. Si la fallan, recibirán 9 (2d8) de daño de trueno y serán empujadas hasta 3 m respecto al bardo. Si la superan, recibirán la mitad de ese daño y no serán empujadas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El bardo lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12): A voluntad: luces danzantes, mano de mago, prestidigitación 1/día cada uno: dormir, hechizar persona, invisibilidad",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Mofa (2/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El bardo hace objetivo a una criatura a 9 m o menos de él. Si el objetivo puede oír al bardo, deberá superar una tirada de salvación de Carisma con CD 12 o tendrá desventaja en pruebas de característica, tiradas de ataque y tiradas de salvación hasta el principio del siguiente turno del bardo.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un banderhobb es un híbrido de sombra y carne. Mediante una magia repugnante, estos componentes adquieren una forma erguida enorme y horrible que recuerda a un sapo bípedo. En esta forma, un banderhobb sirve temporalmente a su creador como matón, ladrón y secuestrador que engulle a los incautos.\n\nLas sagas han desarrollado un ritual para crear banderhobbs; una saga que conozca ese ritual podría estar dispuesta a enseñarlo por el precio adecuado. El proceso también es conocido por algunos otros feéricos perversos y por infernales poderosos, y también por unos pocos magos mortales.\n\nDurante su breve existencia, un banderhobb intenta cumplir las órdenes de su creador y lleva a cabo su misión sin preocuparse por el daño que sufre o causa. Su único deseo es servir y cumplir su labor. Un banderhobb al que se le asigne rastrear a un objetivo es especialmente peligroso si se le facilitan un mechón de pelo, una pertenencia personal u otro objeto relacionado con dicho objetivo. Poseer un objeto así le permite detectar la ubicación de la criatura a 1,5 km de distancia.\n\nUn banderhobb cumple sus deberes hasta que finaliza su existencia. Cuando muere, lo que suele suceder varios días después de su nacimiento, solo deja tras de sí una sustancia viscosa alquitranada y volutas de sombra. Las leyendas hablan de una siniestra torre en el Páramo Sombrío en la que, a veces, las sombras cambian de forma y por la que vagan los banderhobbs.\n\n6I Los bardos son poetas, narradores y artistas de gran talento que viajan por todas partes. Es habitual encontrarlos en tabernas o en compañía de alegres bandas de aventureros, de agresivos mercenarios y de patrones acaudalados.\n\nCada bardo es un maestro de al menos un tipo de interpretación. Puedes elegir el tipo principal de un bardo o tirar en la tabla \"Tipos de interpretación de los bardos\" para determinarlo.\n\nTipos de interpretación de los bardos\n\nd10: Tipo de interpretación\n\n• 1. Poesía\n\n• 2. Canto\n\n• 3. Gaita\n\n• 4. Flauta\n\n• 5. Baile\n\n• 6. Tambor\n\n• 7. Laúd\n\n• 8. Marionetas\n\n• 9. Mimo 10 Actuación",
+    "en": ""
+  },
+  "source": "multiverso"
+}

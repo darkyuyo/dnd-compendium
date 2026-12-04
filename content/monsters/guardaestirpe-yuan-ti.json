@@ -1,0 +1,112 @@
+{
+  "id": "monster-guardaestirpe-yuan-ti",
+  "slug": "guardaestirpe-yuan-ti",
+  "name": {
+    "es": "Guardaestirpe yuan-ti",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "45 (7d8 + 14)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 14,
+    "con": 14,
+    "int": 6,
+    "wis": 11,
+    "cha": 4
+  },
+  "savingThrows": {
+    "es": "Fue +4, Des +4, Sab +2",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +2",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, común, dracónico",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Temerario",
+        "en": ""
+      },
+      "description": {
+        "es": "Al principio de su turno, el guardaestirpe puede obtener ventaja en todas las tiradas de ataque con arma cuerpo a cuerpo que haga durante ese turno, pero las tiradas de ataque contra él tendrán ventaja hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El guardaestirpe realiza un ataque de mordisco y dos con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Carro",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d6 +2) de darlo cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d8 +2) de darlo perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los guardaestirpes son humanoides convertidos por los yuan-tis en monstruosidades escamosas y simplonas que cumplen las órdenes de sus señores. El proceso de transformación deforma no solo el cuerpo del sujeto, sino también su mente, lo que resulta en que obedezca instintivamente a cualquier yuan-ti y que se llene de una rabia incontrolable cuando ve a cualquier criatura que no sea reptiliana.\n\nAunque los guardaestirpes ya no son capaces de pensar con la misma claridad que antes de su transformación, sí pueden realizar tareas sencillas pero importantes en la comunidad, como proteger huevos o patrullar para evitar intrusiones. Los yuan-tis llaman a los guardaestirpes \"histachii\", que significa \"cuidadores de huevos\".\n\nLa mayoría de los guardaestirpes se crean a partir de prisioneros humanos obligados a consumir un brebaje mágico que los incapacita para combatir la inevitable transformación. Un humano transformado en guardaestirpe pierde todo parecido con quien era anteriormente. Un guardaestirpe carece de pelo, está demacrado y posee una piel escamosa. Su lengqa es bifurcada y desprende un ligero olor a carne podrida. tos guardaestirpes pueden hablar, pero lo hacen en contadas ocasiones y prefieren comunicarse mediante siseos similares a los de una serpiente y ruidos guturales.\n\nCreación de un guardaestirpe\n\nLos yuan-tis crean guardaestirpes a partir de humanoides capturados. A cada sujeto se le suministra una poción especial que lo deja incapacitado inmediatamente y lo transforma en un guardaestirpe en un plazo de 1d6 +6 días. Un sujeto obligado a consumir el brebaje puede realizar una tirada de salvación de Constitución con CD 15; si la supera, recibirá 14 (4d6) de daño de veneno y no sufrirá otros efectos.\n\nUn conjuro como levantar maldición o restablecimiento menor puede poner fin al proceso de transformación en cualquier momento antes de que finalice. Una vez completado este proceso, solo un conjuro deseo puede revertir el efecto.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

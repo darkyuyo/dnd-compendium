@@ -1,0 +1,153 @@
+{
+  "id": "monster-wastrilith",
+  "slug": "wastrilith",
+  "name": {
+    "es": "Wastrilith",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "157 (15d10 + 75)",
+  "speed": {
+    "es": "9 m, nadar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 18,
+    "con": 21,
+    "int": 19,
+    "wis": 12,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Fue +9, Con +10",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": ""
+      },
+      "description": {
+        "es": "El wastrilith puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Corromper el Agua",
+        "en": ""
+      },
+      "description": {
+        "es": "Al principio de cada turno del wastrilith, el agua expuesta a 9 m o menos de él se contaminará. Bajo el agua, este efecto oscurece ligeramente la zona hasta que una corriente lo disipe. El agua que haya en recipientes seguirá corrupta hasta que se evapore. Una criatura que beba esta agua contaminada o nade en ella deberá realizar una tirada de salvación de Constitución con CD 18. Si la supera, la criatura será inmune al agua contaminada durante 24 horas. Si la falla, recibirá 14 (4d6) de daño de veneno y quedará envenenada durante 1 minuto. Después de ese tiempo, la criatura envenenada tendrá que repetir la tirada de salvación. Si la falla, recibirá 18 (4d8) de daño de veneno y quedará envenenada hasta que finalice un descanso largo. Si otro demonio bebe el agua contaminada como acción, obtiene 11 (2d10) puntos de golpe temporales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El wastrilith tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El wastrilith realiza un ataque de mordisco, dos con sus garras y utiliza el chorro captor.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 3 m, un objetivo. Impacto: 18 (4d6 +4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 3 m, un objetivo. Impacto: 30 (4d12 +4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Chorro captor",
+        "en": ""
+      },
+      "description": {
+        "es": "El wastrilith lanza mágica mente un chorro de agua a una criatura que pueda ver a 18 m o menos de él. El objetivo deberá hacer una tirada de salvación de Fuerza con CD 17 y tendrá desventaja si está bajo el agua. Si la falla, recibirá 22 (4d8 +4) de daño de ácido y será arrastrado hasta 18m hacia el wastrilith. Si la supera, recibirá la mitad de daño y no será arrastrado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Corriente marina",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el wastrilith está sumergido, convierte todo el agua a 18 m o menos de él en terreno difícil para otras criaturas hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los wastriliths habitan las aguas del Abismo y otras masas acuáticas contaminadas por la influencia maligna del plano, en las que se establecen como señores de las profundidades y gobiernan sus dominios con crueldad.\n\nUn wastrilith corrompe las aguas que lo rodean. Su presencia nociva incluso afecta a los manantiales de la zona cuando el demonio viaja por tierra. El agua corrupta contiene una parte de la esencia del wastrilith y responde a sus órdenes. Puede solidificarse para evitar que los enemigos escapen o estalla en erupciones que arrastran a las víctimas hacia él.\n\nLas criaturas que ingieren el agua contaminada por un wastrilith ponen en riesgo su mismísima alma. Quienes beben el líquido tóxico pueden debilitarse hasta acabar muriendo, o conservar la vida pero sometiéndose al yugo del caos y la maldad. Para representar esta corrupción, puedes aplicar a la criatura envenenada la regla opcional de la corrupción abisal, en el capítulo 2 de la Guía del Dunéeon Master.\n\nXvarts\n\nLos xvarts son criaturas cobardes y codiciosas originadas por un semidiós renegado, Raxivort. Poseen una piel azul, ojos naranjas y pelo ralo, reflejo del aspecto de su creador, y miden unos 90 cm.\n\nRaxivort pasó siglos vigilando el tesoro de Graz'zt (que aparece en este libro) y, llegado el momento, saqueó las cámaras de su señor. Uno de los tesoros que robó fue el Huso Infinito, una esquirla cristalina que podía transformar a una criatura incluso tan ínfima como Raxivort en un semidiós. Tras su apoteosis, Raxivort forjó las Alcantarillas Negras, un reino situado en Pandemónium que llenó con las criaturas que más amaba, ratas y murciélagos, con las cuales los xvarts siguen manteniendo amistad hasta el día de hoy. Solo pudo disfrutar de su reinado brevemente antes de que Graz'zt desatara su venganza. El príncipe demonio urgió a villanos de todas partes a que buscaran el Huso Infinito para sí mismos y destruyeran a Raxivort.\n\nHuyendo de sus perseguidores, Raxivort vagó por el multiverso y dio origen a los xvarts, quienes no solo se parecen a él, sino que también provocan que cualquier magia que pudiera revelar su ubicación señale al xvart más cercano en su lugar.\n\nAlgunos xvarts nacen con una parte de la energía divina de Raxivort. Generalmente, estos xvarts llegan a un pacto con él y emplean la magia a su servicio como brujos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

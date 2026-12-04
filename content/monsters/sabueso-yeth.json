@@ -1,0 +1,108 @@
+{
+  "id": "monster-sabueso-yeth",
+  "slug": "sabueso-yeth",
+  "name": {
+    "es": "Sabueso yeth",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "51 (6d10 + 18)",
+  "speed": {
+    "es": "12m, volar 12m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 17,
+    "con": 16,
+    "int": 5,
+    "wis": 12,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "contundente, cortante y perforan te de ataques no mágicos con armas que no sean de plata; asustado, cansancio, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende común, elfo y silvano, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Destierro a la Luz del Sol",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el sabueso yeth empieza su turno a la luz del sol, se transporta al Plano Etéreo. Mientras la luz del sol brille sobre el punto en el que se desvaneció, el sabueso deberá permanecer en la Profundidad Etérea. Después de la puesta del sol, regresará a la Frontera Etérea en el mismo punto, donde normalmente partirá en busca de su manada o su dueño. El sabueso es visible en el Plano Material mientras está en la Frontera Etérea y viceversa, pero no puede afectar a nada en el otro plano ni ser afectado por nada del otro plano. Una vez que esté adyacente a su dueño o a un compañero de la manada que esté en el Plano Material, un sabueso yeth en la Frontera Etérea puede regresar al Plano Material como una acción.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Enlace Telepático",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras el sabueso yeth esté en el mismo plano de existencia que su dueño, puede transmitirle mágica mente lo que detecta y ambos pueden comunicarse telepáticamente entre sí.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 11 (2d6 +4) de daño perforante más 14 (4d6) de daño psíquico si el objetivo está asustado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aullido espantoso",
+        "en": ""
+      },
+      "description": {
+        "es": "El sabueso yeth aúlla mágicamente. Todos los enemigos que estén a 90 m o menos del sabueso y que puedan oírlo deberán superar una tirada de salvación de Sabiduría con CD 13 o quedarán asustados del sabueso hasta el final del siguiente turno del sabueso o hasta que este quede incapacitado. Un objetivo asustado que empiece su turno a 9 m o menos del sabueso deberá usar todo su movimiento ese turno para alejarse todo lo posible de él, deberá terminar su movimiento antes de realizar una acción y deberá tomar la ruta más directa, incluso si en ella hay peligros. Los objetivos que superen la tirada de salvación serán inmunes al aullido de todos los sabuesos yeth durante las siguientes 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Concedidos por feéricos poderosos a individuos que los complacen, los sabuesos yeth sirven a sus dueños como perros de caza. Corren tras su presa y la agotan hasta que está demasiado exhausta para luchar. Solo la amenaza del amanecer impulsa a la manada a esconderse.\n\nLos feéricos poderosos, como la Reina del Aire y la Oscuridad, pueden crear jaurías de sabuesos yeth. El dueño de cada jauría puede comunicarse telepáticamente con sus sabuesos yeth para transmitir órdenes a la jauría desde lejos. Si el dueño de una jauría muere, los sabuesos buscan un nuevo amo, generalmente un vampiro malvado, un nigromante o una saga (todos aparecen en el Manual de Monstruos).\n\nUn sabueso yeth mide unos 1,5 m de alto en los hombros y pesa unos 200 kg. Su cabeza posee un rostro de aspecto humanoide y ojos rojos y brillantes, y la criatura desprende olor a humo.\n\nLos sabuesos yeth emiten un aullido fantasmagórico que provoca que la mayoría de las criaturas huyan aterrorizadas, y a estos que huyen, los persiguen y atormentan antes de matarlos. Los que se revuelven y luchan descubren que las armas mundanas pasan parcialmente a través de los sabuesos yeth como si estuvieran hechos de niebla, pero las armas mágicas y las de plata sí les afectan.\n\nLos sabuesos yeth no pueden permanecer bajo la luz del sol. La jauría caza de noche y trata de regresar a su oscura guarida antes del amanecer. Si un sabueso yeth se ve expuesto a la luz del sol natural, se desvanece y llega al Plano Etéreo, y su dueño solo puede recuperarlo tras la puesta del sol.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

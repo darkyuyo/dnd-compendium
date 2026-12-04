@@ -1,0 +1,126 @@
+{
+  "id": "monster-madera-anil",
+  "slug": "madera-anil",
+  "name": {
+    "es": "Madera añil",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Planta",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal neutral",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural, escudo",
+    "en": ""
+  },
+  "hitPoints": "75 (10d8 + 30)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 12,
+    "con": 16,
+    "int": 10,
+    "wis": 13,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Atletismo +7, Percepción +4, Sigilo +4",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "fuego",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, perforante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "silvano",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Camuflaje Vegetal",
+        "en": ""
+      },
+      "description": {
+        "es": "La madera añil tiene ventaja en las pruebas de Destreza (Sigilo) que haga en cualquier terreno con abundante vegetación que la oculte.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Paso Arbóreo",
+        "en": ""
+      },
+      "description": {
+        "es": "Una vez en cada uno de sus turnos, la madera añil puede usar 3 m de su movimiento para introducirse mágicamente en un árbol vivo a 1,5 m o menos de ella y salir de un segundo árbol vivo a 18m o menos de ella que pueda ver, y aparecerá en un espacio sin ocupar a 1,5 m del segundo árbol. Ambos árboles deben ser Grandes o de mayor tamaño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "La madera añil recupera 10 puntos de golpe al principio de su turno si está en contacto con el suelo. Si recibe daño de fuego, este atributo no funcionará al principio de su siguiente turno. La madera añil solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La madera añil realiza dos ataques con su garrote.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garrote",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 14 (4d4 +4) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Una madera añil es una poderosa planta bípeda imbuida del alma de alguien que entregó su vida para convertirse en un guardián eterno.\n\nEl ritual para crear una madera añil es un secreto primigenio transmitido a través de generaciones de sociedades que habitan en los bosques y círculos druídicos. _l)ealizar el ritual no es necesariamente un acto malvado si la futura víctima se sacrifica voluntariamente.\n\nDurante el ritual, a una persona viva se le abre el pecho y se le extrae el corazón. Se introduce una semilla en dicho corazón y Juego este se coloca en un árbol. Cualquier abertura o hueco sirven, pero suele tallarse una cavidad especial en el tronco. El árbol se baña y se riega con la sangre de la víctima sacrificada y su cuerpo se entierra entre las raíces. Pasados tres días, junto a la base del árbol nace un brote que crece rápidamente hasta adquirir forma bípeda.\n\nEste nuevo cuerpo, recubierto de una dura corteza y que porta un garrote nudoso y un escudo, ya está listo para cumplir con su deber. Aquel que haya realizado el ritual asigna su tarea a la madera añil y la criatura sigue estas ·órdenes sin detenerse.\n\nUna madera añil posee un agujero donde debería estar su corazón, igual que el cuerpo de su antiguo yo, enterrado en la tierra. Los que se convierten en maderas añiles intercambian su libre albedrío y todos sus sentimientos por una fuerza sobrenatural y un deber eterno. La única finalidad de su existencia es proteger los bosques y a las personas que los cuidan. El rostro de una madera añil está vacío y carece de expresión, excepto por las motas de luz que nadan en las cuencas de Jos ojos. Estos seres hablan poco y, si no se les pide que entren en acción, echan raíces en la tierra y se alimentan silenciosamente de ella.\n\nAl igual que los árboles, las maderas añiles solo necesitan luz del sol, aire y nutrientes de la tierra. Como no mueren de viejas, algunas sobreviven a su propósito original. El lugar que custodia una madera añil podría perder su poder o su importancia con el paso del tiempo, o aquellos que le encargaron defenderlo podrían morir. Si se ve liberada de sus deberes específicos, una madera añil podría dirigirse a otro lugar de gran belleza natural o con influencia feérica para custodiarlo.\n\nLas maderas añiles se ven atraídas por criaturas con lazos estrechos con la naturaleza y que protegen y respetan la tierra, como los druidas y los ents (ambos aparecen en el Manual de Monstruos). Algunos ents cuentan con maderas añiles que los sirven debido a antiguos pactos con druidas o feéricos que realizaron los rituales, mientras que otros consiguen los servicios de maderas añiles liberadas, quienes encuentran un nuevo propósito en atender a un guardián bondadoso.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

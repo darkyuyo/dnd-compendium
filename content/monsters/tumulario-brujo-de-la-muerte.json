@@ -1,0 +1,136 @@
+{
+  "id": "monster-tumulario-brujo-de-la-muerte",
+  "slug": "tumulario-brujo-de-la-muerte",
+  "name": {
+    "es": "Tumulario brujo de la muerte",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente (brujo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo neutral malvado",
+    "en": ""
+  },
+  "armorClass": 12,
+  "armorNote": {
+    "es": "15 con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "37 (5d8 + 15)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 14,
+    "con": 16,
+    "int": 12,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +3, Percepción +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "necrótíco; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; cansancio, envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "los idiomas que conoda en vida",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el brujo de la muerte tiene desventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte realiza dos ataques con su acción de consumir vida o su rayo sepulcral.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Consumir vida",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, una criatura. Impacto: 6 (1d8 +2) de daño necrótico. El objetivo deberá superar una tirada de salvación de Constitución con CD 13 o sus puntos de golpe máximos se reducirán en una cantidad igual al dai'lo recibido. La reducción dura hasta que el objetivo finalice un descanso largo. El objetivo muere si sus puntos de golpe máximos se reducen a 0. Un humanoide que muera por este ataque se alzará 24 horas después como un zombi (consulta el Manual de Monstruos) bajo el control del brujo de la muerte, a menos que se le devuelva a la vida o su cuerpo sea destruido. El brujo de la muerte no puede tener más de doce zombis bajo su control a la vez.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo sepulcral",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +5 a impactar, alcance 18 m, un objetivo. Impacto: 12 (2d8 +3) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13): A voluntad: armadura de mago, detectar magia, disfrazarse 1/día cada uno: inmovilizar persona, terror",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "La forja de un pacto entre un brujo y un patrón no es un suceso cualquiera; al menos, no para el brujo. Las consecuencias de incumplir ese pacto pueden ser terribles y, en algunos casos, letales. Un brujo que no respete un trato con un patrón malvado corre el riesgo de alzarse de la tumba como un brujo de la muerte, un muerto viviente repugnante impulsado a servir a su patrón sobrenatural.\n\nUn nigromante poderoso también podría descubrir los tortuosos métodos para crear un brujo de la muerte y luego subyugarlo, convirtiéndose en su patrón.\n\nTumulario brujo de la muerte\n\nPrivado de gran parte de su magia como castigo ɷspecial, un tumulario brujo de la muerte vive a caballo entre el brujo que era y la deplorable existencia de un tumulario.\n\n7'2.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

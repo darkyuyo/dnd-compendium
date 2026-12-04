@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
 import { RichText } from "@/components/RichText";
+import { isExtraSource, SOURCE_STYLES } from "@/lib/sources";
 
 /** Title block at the top of list pages. */
 export function PageHeader({
@@ -133,29 +134,33 @@ export function Badge({
 }
 
 /** Marks content that doesn't come from the core rulebooks. */
-export function SourceBadge({ source, label }: { source: string; label: string }) {
-  if (source !== "ravenloft") return null;
+export function SourceBadge({ source, label }: { source: string; label?: string }) {
+  if (!isExtraSource(source) || !label) return null;
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-full border border-[#5b2a6e]/40 bg-[#efe4f3] px-2.5 py-0.5 font-sans text-xs font-bold tracking-wide whitespace-nowrap text-[#4a1f5c]">
+    <span
+      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 font-sans text-xs font-bold tracking-wide whitespace-nowrap ${SOURCE_STYLES[source].badge}`}
+    >
       <svg viewBox="0 0 16 16" aria-hidden className="h-3 w-3">
-        <path
-          d="M8 1.5c-3 0-5 2.2-5 5 0 2 1 3.2 1 4.5V13l1.3-1 1.2 1L8 12l1.5 1 1.2-1 1.3 1v-2c0-1.3 1-2.5 1-4.5 0-2.8-2-5-5-5Zm-2 4.2a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"
-          fill="currentColor"
-        />
+        <path d={SOURCE_ICONS[source]} fill="currentColor" />
       </svg>
       {label}
     </span>
   );
 }
 
-/** Banner on detail pages for Ravenloft content. */
+const SOURCE_ICONS = {
+  // skull
+  ravenloft:
+    "M8 1.5c-3 0-5 2.2-5 5 0 2 1 3.2 1 4.5V13l1.3-1 1.2 1L8 12l1.5 1 1.2-1 1.3 1v-2c0-1.3 1-2.5 1-4.5 0-2.8-2-5-5-5Zm-2 4.2a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z",
+  // ringed planet
+  multiverso:
+    "M8 3.5a4.5 4.5 0 0 1 4.4 3.6c1.6.3 2.6.9 2.6 1.6 0 1.2-3.1 2.3-7 2.3s-7-1-7-2.3c0-.7 1-1.3 2.6-1.6A4.5 4.5 0 0 1 8 3.5Zm-4.3 6.4A4.5 4.5 0 0 0 8 12.5a4.5 4.5 0 0 0 4.3-2.6c-1.2.3-2.7.5-4.3.5s-3.1-.2-4.3-.5Z",
+} as const;
+
+/** Banner on detail pages for supplement content (Ravenloft, Multiverso…). */
 export function SourceNotice({ source, text }: { source: string; text: string }) {
-  if (source !== "ravenloft") return null;
-  return (
-    <p className="rounded-lg border border-[#5b2a6e]/25 bg-[#f4ecf7] px-4 py-2.5 text-sm text-[#4a1f5c]">
-      {text}
-    </p>
-  );
+  if (!isExtraSource(source) || !text) return null;
+  return <p className={`rounded-lg border px-4 py-2.5 text-sm ${SOURCE_STYLES[source].notice}`}>{text}</p>;
 }
 
 export function SectionTitle({ children }: { children: ReactNode }) {

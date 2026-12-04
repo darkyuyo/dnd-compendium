@@ -1,0 +1,126 @@
+{
+  "id": "monster-gnoll-marchito",
+  "slug": "gnoll-marchito",
+  "name": {
+    "es": "Gnoll marchito",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 12,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "11 (2d8 + 2)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 8,
+    "con": 12,
+    "int": 5,
+    "wis": 5,
+    "cha": 5
+  },
+  "immunities": {
+    "es": "veneno; cansancio, envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 7",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende gnoll, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El gnoll no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El gnoll realiza dos ataques de mordisco o con su garrote con pinchos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garrote con pinchos",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d4 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d4 +2) de daño necrótico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Rabia",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el gnoll reduce a 0 los puntos de golpe de una criatura con un ataque cuerpo a cuerpo en su turno, se mueve hasta la mitad de su velocidad y realiza un ataque de mordisco.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Golpe vengativo",
+        "en": ""
+      },
+      "description": {
+        "es": "En respuesta a que los puntos de golpe de un gnoll se reduzcan a 0 a 9 m o menos del marchito, este realiza un ataque de mordisco o con su garrote con pinchos.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "En ocasiones, los gnolls de Yeenoghu se vuelven unos contra otros, quizá para luchar por el control de una partida de guerra o debido al hambre extrema. Incluso en circunstancias normales, los gnolls que no se han cobrado víctimas durante cierto tiempo se ven acuciados por el hambre y sus impulsos violentos, por lo que tarde o temprano acabarán luchando entre sí.\n\nLos supervivientes devoran la carne de sus compañeros muertos, pero conservan los huesos. Luego, mediante rituales a Yeenoghu (que aparece en este libro), reaniman los restos y crean un gnoll marchito.\n\nLos marchitos viajan con sus camaradas y tratan de matar a cualquier criatura que se cruce en su camino. No necesitan sustento y no están movidos por el hambre, por lo que sus compañeros no deben preocuparse de que les dejen sin comida.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "monster-estatua-sagrada",
+  "slug": "estatua-sagrada",
+  "name": {
+    "es": "Estatua sagrada",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Autómata",
+    "en": ""
+  },
+  "alignment": {
+    "es": "mismo alineamiento que el eidolón",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "95 (10d10 + 40)",
+  "speed": {
+    "es": "7,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 8,
+    "con": 19,
+    "int": 14,
+    "wis": 19,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Sab +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "ácido, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "frío, necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "los idiomas que el eidolón conocía en vida",
+    "en": ""
+  },
+  "challengeRating": "—",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Apariencia Falsa",
+        "en": ""
+      },
+      "description": {
+        "es": "Si la estatua está quieta al principio del combate, tiene ventaja en su tirada de iniciativa. Además, si una criatura no ha visto a la estatua moverse o actuar, la criatura deberá superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que la estatua no es un objeto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Inerte",
+        "en": ""
+      },
+      "description": {
+        "es": "Sin un eidolón en su interior, la estatua es un objeto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Morador Espectral",
+        "en": ""
+      },
+      "description": {
+        "es": "El eidolón que entra en la estatua permanece en ella hasta que los puntos de golpe de esta se reduzcan a 0, hasta que use una acción adicional para salir o hasta que sea expulsado o sacado a la fuerza por un efecto como el del conjuro disipar el bien y el mal. Al salir de la estatua, el eidolón aparece en un espacio sin ocupar a 1,5 m de ella.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "La estatua no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La estatua realiza dos ataques con su golpe o piedra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 3 m, un objetivo. Impacto: 43 (6d12 +4) de darlo contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Piedra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +8 a impactar, alcance 18/72 m, un objetivo. Impacto: 37 (6d10 +4) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Para proteger los sitios que consideran sagrados, los dioses suelen recurrir a los eidolones, espíritus fantasmales obligados a salvaguardar un lugar sacro. Los eidolones, creados con las almas de devotos fervorosos, moran en templos y criptas para asegurarse de que nadie los profane, dañe o saquee. Si un enemigo pone pie en un lugar protegido, el eidolón se introduce al instante en una estatua preparada especialmente para albergar su alma, anima esta efigie y utiliza su nueva forma para expulsar a los intrusos.\n\n¡ IAIII eiAtlrilll de otoí:lo te i111vitA A ce111Ar1 vete",
+    "en": ""
+  },
+  "source": "multiverso"
+}

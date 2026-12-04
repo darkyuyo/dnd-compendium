@@ -1,0 +1,157 @@
+{
+  "id": "monster-sibriex",
+  "slug": "sibriex",
+  "name": {
+    "es": "Sibriex",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "150 (12d12 + 72)",
+  "speed": {
+    "es": "O m, volar 6 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 3,
+    "con": 23,
+    "int": 25,
+    "wis": 24,
+    "cha": 25
+  },
+  "savingThrows": {
+    "es": "Int +13, Car +13",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano+13, Historia +13, Percepción +13",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 23",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "18",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Contaminación",
+        "en": ""
+      },
+      "description": {
+        "es": "El sibriex emite un aura de corrupción de 9 m en todas las direcciones. En la zona del aura, la vegetación se marchita y el suelo es terreno difícil para otras criaturas. Cualquier criatura que empiece su turno dentro del aura deberá superar una tirada de salvación de Constitución con CD 20 o recibirá 14 (4d6) de daño de veneno. Las criaturas que la superen serán inmunes a la Contaminación de este sibriex durante 24 horas. Resistencia Legendaria (3/díaJ. El sibriex puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mdgica",
+        "en": ""
+      },
+      "description": {
+        "es": "El sibriex tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El sibriex realiza tres ataques con su cadena y usa chorrear bilis.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cadena",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +13 a impactar, alcance 4,5 m, un objetivo. Impacto: 20 (2d12 +7) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Chorrear bilis",
+        "en": ""
+      },
+      "description": {
+        "es": "El sibriex hace objetivo a una criatura que pueda ver a 36 m o menos de él. El objetivo deberá superar una tirada de salvación de Destreza con CD 20 o sufrirá 31 (9d6) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Deformar criatura",
+        "en": ""
+      },
+      "description": {
+        "es": "El sibriex hace objetivo a un máximo de tres criaturas que pueda ver a 36 m o menos de él. Cada objetivo deberá hacer una tirada de salvación de Constitución con CD 20. Si la supera, será inmune a los efectos de deformar criatura de este sibriex. Si la falla, será envenenado, lo que hará que sume 1 nivel de cansancio. Mientras esté envenenado por este efecto, deberá repetir la tirada de salvación al principio de cada uno de sus turnos. Si supera tres tiradas de salvación, dejará de estar envenenado y restará todos los niveles de cansancio causados por el veneno. Cada tirada de salvación que falle le hará sumar otro nivel de cansancio. Si el objetivo llega a 6 niveles de cansancio, morirá y se transformará de inmediato en un mane vivo (consulta el Manual de Monstruos) bajo el control del sibriex. Solo se puede deshacer esta transformación mediante un conjuro deseo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El sibriex lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 21): A voluntad: disipar magia, inmovilizar monstruo, orden imperiosa 1/día: romper la mente",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El sibriex puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El sibriex recupera las acciones legendarias gastadas al principio de su turno. lanzar conjuro. El sibriex utiliza su lanzamiento de conjuros. Roc.iar bilis. El sibriex utiliza chorrear bilis. Deformar (cuesta 2 acciones). El sibriex utiliza deformar criatura.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Los sibriex habitan en lugares remotos del Abismo, donde usan sus habilidades abyectas para crear nuevos horrores y buscar conocimientos ancestrales. Hay quien piensa que son tan antiguos como el propio Abismo, y su cuerpo segrega chorros de sangre y bilis que contaminan el terreno circundante.\n\n24:9 Los sibriex llevan milenios acumulando conocimiento de todos los planos y atesorándolo para cuando pueda resultarles útil. Su gran intelecto y la riqueza de información que poseen hacen que muchos acudan a ellos, incluidos los señores demoníacos. Algunos sibriex son consejeros y oráculos que manipulan a los demonios para conseguir sus propios objetivos, mientras que otros difunden sus conocimientos si con ello sacan algún beneficio.\n\nLos sibriex pueden canalizar el poder del Abismo para crear nuevos demonios a partir de otras criaturas. Algunos demonios les piden dones físicos, ya que son capaces de injertarles nuevas partes corporales que aumenten su fuerza, visión o resistencia. Sin embargo, los sibriex nunca ofrecen su ayuda gratuitamente y exigen un servicio o tesoro a cambio de la carne que proporcionan.\n\nVariante: deformación de la carne\n\nEl encuentro con un sibriex podría dejar irreconocible a una criatura. Si una criatura falla una tirada de salvación contra la acción de deformar criatura del sibriex, puedes tirar dados percentiles y consultar la tabla \"Deformación de la carne\" para determinar un efecto adicional, que desaparece cuando la criatura deja de sufrir los efectos de deformar criatura. Si la criatura se transforma en un mane, el efecto se convierte en una característica permanente de su cuerpo.\n\nUna criatura puede someterse voluntariamente a una deformación de su carne, un proceso dolorosísimo en el que la criatura debe permanecer a 9 m o menos del sibriex durante al menos 1 hora. Cuando el proceso termine, tira una vez en la tabla (o elige un efecto) para determinar qué transformación permanente sufrirá la criatura.\n\nDeformación de la carne\n\nd100: Efecto\n\n• 01-05. El cabello, los ojos y la piel del objetivo se vuelven azules, rojos, amarillos o multicolores.\n\n• 06-10. Al objetivo le crecen apéndices oculares donde antes tenía ojos.\n\n• 11-15. Al objetivo le salen garras que puede usar como dagas.\n\n• 16-20. Una de las piernas del objetivo se vuelve más larga que la otra, lo que reduce su velocidad caminando en 3 m.\n\n• 21-25. Los ojos del objetivo se iluminan y arrojan luz tenue en un cono de 4,5 m al abrirlos.\n\n• 26-30. Un par de alas, ya sean de plumas o piel, brotan de la espalda del objetivo, que obtiene una velocidad volando de 9 m.\n\n• 31-35. Las orejas del objetivo se desprenden de su cabeza y huyen, por lo que queda ensordecido.\n\n• 36-40. Dos de los dientes del objetivo se convierten en colmillos cortos.\n\n• 41-45. Al objetivo le salen escamas similares a corteza en la piel que le otorgan un bonificador de +1 a la CA pero reducen su puntuación de Carisma en 2 (hasta un mínimo de 1).\n\n• 46-50. Los brazos y piernas del objetivo se intercambian, por lo que solo puede moverse arrastrándose.\n\n• 51-55. Los brazos del objetivo se convierten en tentáculos con dedos en las puntas, lo que aumenta su alcance en 1,5 m.\n\n• 56-60. Las piernas del objetivo se vuelven muy largas y elásticas, lo que aumenta su velocidad caminando en 3 m.\n\n• 61-65. Al objetivo le crece una cola larga y delgada que puede usar a modo de látigo.\n\n• 66-70. Los ojos del objetivo se vuelven negros del todo y gana visión en la oscuridad hasta 36 m.\n\n• 71-75. El objetivo se hincha y triplica su peso.\n\n• 76-80. El objetivo se vuelve delgado y esquelético, reduciendo su peso a la mitad.\n\n• 81-85. La cabeza del objetivo triplica su tamai'ío.\n\n• 86-90. Las orejas del objetivo se convierten en alas que le dan una velocidad volando de 1,5 m.\n\n• 91-95. El cuerpo del objetivo se vuelve inusualmente frágil, por lo que será vulnerable al daño contundente, cortante y perforante. Al objetivo le crece otra cabeza, por lo que tendrá ventaja en las tiradas de salvación para evitar que",
+    "en": ""
+  },
+  "source": "multiverso"
+}

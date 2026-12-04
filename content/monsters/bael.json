@@ -1,0 +1,187 @@
+{
+  "id": "monster-bael",
+  "slug": "bael",
+  "name": {
+    "es": "Bael",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "legal malvado",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura de placas",
+    "en": ""
+  },
+  "hitPoints": "189 (18d10 + 90)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 17,
+    "con": 20,
+    "int": 21,
+    "wis": 24,
+    "cha": 24
+  },
+  "savingThrows": {
+    "es": "Des +9, Con +11, Int +11, Car +13",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +13, Percepción +13, Persuasión +13",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 23",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "19",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Pavor",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que no sea un diablo y que empiece su turno a 3 m o menos de Bael deberá superar una tirada de salvación de Sabiduría con CD 22 o quedará asustada de él hasta el principio de su siguiente turno. Una criatura superará esta tirada de salvación automáticamente si Bael lo desea o si está incapa.citado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "Bael recupera 20 puntos de golpe al principio de su turno. Si recibe daño de frío o radiante, este atributo no funcionará al principio de su siguiente turno. Bael solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Bael puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mógica",
+        "en": ""
+      },
+      "description": {
+        "es": "Bael tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Bael realiza dos ataques con su lucero del alba infernal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lucero del alba infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +13 a impactar, alcance 6 m, un objetivo. Impacto: 16 (2d8 +7) de daño de fuerza más 9 (2d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Bael lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 21): A voluntad: alterar el propio aspecto (puede volverse Mediano), detectar magia, hechizar persona, imagen mayor, invisibilidad 3/día cada uno: disipar magia, muro de fuego, sugestión, volar 1/día: dominar monstruo",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orden infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ningún aliado de Bael que esté a 18 m o menos de él puede ser asustado ni hechizado hasta el final del siguiente turno de Bael.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Te/etransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "Bael se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 36 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Bael puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Bael recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Magia infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Bael utiliza su lanzamiento de conjuros o su teJetransporte. Orden infernal. Bael usa su orden infernal. Ataque (cuesta 2 acciones). Bael realiza un ataque con su lucero del alba infernal.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Los demonios y los diablos están enzarzados en una lucha eterna por el control de los Planos Inferiores. Una de esas batallas enfrentó a las legiones de la archidiablesa Glasya contra las hordas aullantes del señor demoníaco Graz'zt (que aparece en este libro). Se dice que, cuando Glasya hirió a Graz'zt con su espada, del suelo empapado con su sangre surgieron los primeros babaus. Su repentina aparición contribuyó a la derrota de Glasya y garantizó a Graz'zt un puesto entre los señores demoníacos más importantes del Abismo.\n\nUn demonio babau tiene la astucia de un diablo y la sed de sangre de un demonio. Posee una piel curtida y tensada sobre su cadavérico esqueleto y un cuerno curvado que sobresale de la parte posterior de su cráneo alargado. La siniestra mirada de un babau puede debilitar a una criatura, mientras que sus garras brillan con un limo ácido.\n\nComo la Guerra de la Sangre entre diablos y demonios que se libra desde hace eones no parece acercarse a su fin, los archidiablos ambiciosos disfrutan de multitud de oportunidades para obtener fama, gloria y poder en esta lucha eterna. El duque Bael, uno de los vasallos más importantes de Mammón, ha adquirido prestigio y reconocimiento por sus victorias. Encargado de comandar a 66 compañías de diablos punzantes (consulta el Manual de Monstruos), Bael ha demostrado ser un genio táctico y ha logrado una gran estima tanto para sí como para su señor gracias a sus continuas victorias sobre las huestes abisales. Mammón confía en Bael para proteger sus territorios debido a la perspicacia bélica de este. En una época en la que muchos otros archidiablos han perdido sus cargos, Mammón nunca ha sido expulsado, una prueba de la habilidad de Bael en el campo de batalla.\n\nPor sus logros, a Bael se le ha otorgado el título de General de Bronce. Pese a sus galardones, no le ha ido tan bien en el lodazal que es la política infernal. Sus críticos dicen que es ingenuo, aunque nunca delante de él. Su principal interés siempre ha sido comandar soldados en el combate, por lo que le resulta frustrante que su ambición de ascender a un rango superior se vea obstaculizada constantemente por rivales con mayor astucia política.\n\nBael prefiere convertir a sus adversarios en siervos, y los mortales que están a su servicio logran su precario puesto a 1 caer víctimas de sus estratagemas superiores. Bael no tiene problema en perdonar la vida de los vencidos, siempre que le entreguen sus almas y se pongan a su servicio. Los demonios son una excepción: aunque está dispuesto a corromper a casi cualquier otro enemigo, siempre destruye a los demonios a los que derrota.\n\nBael lambién acepta mortales a su servicio si pueden brindarle alguna ventaja en sus tejemanejes políticos. Recluta personas inteligentes y confía en ellas para que representen sus intereses en la corte de Mammón, lo que le deja las manos libres para satisfacer sus ansias de combate.\n\nA pesar de su falta de interés por los asuntos ajenos a la batalla (o quizá debido a esto), Bael ha conseguido un pequeño número de sectarios que lo adoran. Los que rezan ante su altar lo llaman el Rey del Infierno y los más confundidos creen que es el señor de todos los diablos. En los círculos arcanos, ciertos escritos, como el terrorífico Libro de fuego, dicen que Bael reveló el conjuro invisibilidad al mundo, aunque algunos estudiosos de la magia refutan esas afirmaciones categóricamente. A veces Bael es representado como un sapo, un gato, un humano o una combinación de estas formas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

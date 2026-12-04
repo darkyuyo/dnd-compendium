@@ -1,0 +1,76 @@
+{
+  "id": "monster-buey",
+  "slug": "buey",
+  "name": {
+    "es": "Buey",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Bestia (ganado)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 10,
+  "hitPoints": "15 (2d10 + 4)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 10,
+    "con": 14,
+    "int": 2,
+    "wis": 10,
+    "cha": 4
+  },
+  "senses": {
+    "es": "Percepción pasiva 10 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Bestia de Carga",
+        "en": ""
+      },
+      "description": {
+        "es": "El buey se considera de un tamaño mayor para determinar su capacidad de carga.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cornada",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d6 +4) de daño perforante. Si el buey recorre al menos 6 m en línea recta hacia el objetivo justo antes del impacto, le inflige 7 (2d6) de daño perforante adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "En el multiverso hay muchos tipos de ganado, tanto domesticado como en estado salvaje. En muchas culturas, el ganado es casi como la familia para la gente que cuida de él.\n\nLos bueyes son ganado doméstico que se cría para producir leche y carne o para ejercer de animales de tiro. Muchas culturas incorporan al buey tanto a su trabajo como en su dieta.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

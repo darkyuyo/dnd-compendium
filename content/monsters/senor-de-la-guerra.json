@@ -1,0 +1,139 @@
+{
+  "id": "monster-senor-de-la-guerra",
+  "slug": "senor-de-la-guerra",
+  "name": {
+    "es": "Señor de la guerra",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura de placas",
+    "en": ""
+  },
+  "hitPoints": "229 (27d8 + 108)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 16,
+    "con": 18,
+    "int": 12,
+    "wis": 12,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Fue +9, Des +7, Con +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +9, Intimidación +8, Percepción +5, Persuasión +8",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "dos idiomas cualesquiera",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Indómito (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El señor de la guerra puede repetir una tirada de salvación si la falla. Deberá usar el nuevo resultado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Superviviente",
+        "en": ""
+      },
+      "description": {
+        "es": "El señor de la guerra recupera 10 puntos de golpe al principio de su turno si tiene menos de la mitad de sus puntos de golpe pero le queda al menos l.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El señor de la guerra realiza dos ataques con su espadón o su arco corto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espadón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 1,5 m, un objetivo. Impacto: 12 (2d6 +5) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco corto",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +7 a impactar, alcance 24/96 m, un objetivo. Impacto: 6 (1d6 +3) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El señor de la guerra puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El señor de la guerra recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ataque con arma",
+        "en": ""
+      },
+      "description": {
+        "es": "El señor de la guerra realiza un ataque con su espadón o su arco corto. Ordenar a un aliado. El señor de la guerra hace objetivo a un aliado que pueda ver a 9 m o menos de él. Si el objetivo puede ver u oír al señor de la guerra, puede hacer un ataque con arma como reacción y obtiene ventaja en la tirada de ataque. Asustar al enemigo (cuesta 2 acciones). El señor de la guerra hace objetivo a una criatura que pueda ver a 9 m o menos de él. Si el objetivo puede verlo o escucharlo, deberá superar una tirada de salvación de Sabiduría con CD 16 o quedará asustado del señor de la guerra hasta el final del siguiente turno del señor de la guerra.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Los señores de la guerra son comandantes legendarios cuyos nombres se pronuncian con admiración. Tras una serie de victorias decisivas, los señores de la guerra pueden asumir con facilidad la función de monarca o general y atraer seguidores dispuestos a dar la vida por su estandarte.\n\nLos señores de la guerra instan a sus tropas a entrar en combate dando órdenes a voz en grito. Puedes tirar en la tabla \"Gritos de señores de la guerra\" o elegir uno que convenga a tu campaña.\n\nGritos de señores de la guerra\n\nd8: Grito de guerra\n\n• 1. \"¡Recordad por qué luchamos!\".\n\n• 2. \"¡La victoria nos aguarda!\".\n\n• 3. \"¡Por la corona! \".\n\n• 4. \"¡Sin piedad con el enemigo!\".\n\n• 5. \"¡Luchad para que nos teman!\".\n\n• 6. \"¡Empuñad las armas! ¡Preparad los conjuros!\".\n\n• 7. \"¡Mandadlos al Abismo!\".\n\n• 8. ''¡Ya sabéis qué hacerl\".",
+    "en": ""
+  },
+  "source": "multiverso"
+}

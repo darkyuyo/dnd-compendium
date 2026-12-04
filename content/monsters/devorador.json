@@ -1,0 +1,118 @@
+{
+  "id": "monster-devorador",
+  "slug": "devorador",
+  "name": {
+    "es": "Devorador",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "189 (18d10 + 90)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 12,
+    "con": 20,
+    "int": 13,
+    "wis": 10,
+    "cha": 16
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, telepatía 36 m Bonific:ador por c:ompetenc:ia: +5",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "Un devorador no necesita aire ni bebida ni dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El devorador realiza dos ataques con sus garras y usa aprisionar alma o su desgarrar alma, si es posible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 1,5 m, un objetivo. Impacto: 12 (2d6 + S) de daño cortante más 21 (6d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aprisionar alma",
+        "en": ""
+      },
+      "description": {
+        "es": "El devorador elige un humanoide vivo con O puntos de golpe que pueda ver a 9 m o menos de él. Esa criatura es teletransportada al interior de las costillas del devorador y queda aprisionada allí. Mientras esté aprisionada de esta manera, la criatura está 1· apresada y tiene desventaja en las tiradas de salvación contra muerte. Si la criatura muere mientras está aprisionada, el devorador recupera 25 puntos de golpe y recarga inmediatamente su acción de desgarrar alma. Además, al principio de su siguiente turno, el devorador regurgita a la criatura asesinada como acción adicional y la criatura se convierte en un muerto viviente. Si la víctima tenía 2 Dados de Golpe o menos, se convierte en un zombi; si tenía entre 3 y 5 Dados de Golpe, se convierte en un gul; si no, se convierte en un tumulario (los tres aparecen en el Manual de Monstruos). Un devorador solo puede aprisionar a una criatura a la vez.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar alma (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El devorador crea un vórtice de energía que absorbe vida en un radio de 6 m centrado en sí mismo. Todas las criaturas situadas en la zona deberán hacer una tirada de salvación de Constitución con CD 18; sufrirán 44 (8d10) de daño necrótico si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "De todas las abominaciones liberadas por Orcus (que aparece en este libro), los devoradores se encuentran entre las más temidas. Estos muertos vivientes altos y parecidos a momias vagan por los planos consumiendo almas y difundiendo el credo de Orcus de sustituir toda la vida por la muerte eterna.\n\nA un demonio menor que demuestre su valía a Orcus se le puede conceder el privilegio de convertirse en devorador. El Príncipe de la Muerte en Vida transforma a ese demonio en un bípedo desecado de unos 2,5 m de alto con costillas huecas y luego llena a la nueva criatura con hambre de almas. Orcus concede a cada nuevo devorador la esencia de un demonio menos afortunado para alimentar la primera incursión del devorador en los planos. La mayoría de los devoradores permanecen en el Abismo o en el Plano Astral o el Plano Etéreo, llevando a cabo los planes de Orcus y defendiendo sus intereses en esos reinos. Cuando Orcus envía devoradores al Plano Material, suele asignarles la misión de crear, controlar y liderar una plaga de muertos vivientes. Esqueletos, zombis, gules, ghasts y sombras (todos los cuales aparecen en el Manual de Monstruos) se ven especialmente atraídos por la presencia de un devorador.\n\nLos devoradores cazan humanoides con el objetivo de consumir sus cuerpos y sus almas. Después de que un devorador haya llevado a un objetivo al borde de la muerte, tira del cuerpo de la víctima y atrapa a la criatura entre sus propias costillas. Mientras la víctima trata de evitar la muerte (generalmente sin éxito), el devorador tortura su alma con ruido telepático. Cuando la víctima fallece, sufre una horrible transformación y sale del cuerpo del devorador para empezar su nueva existencia como servidor muerto viviente del monstruo que lo creó.\n\n\"\"41'",
+    "en": ""
+  },
+  "source": "multiverso"
+}

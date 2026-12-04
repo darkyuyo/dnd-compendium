@@ -1,0 +1,129 @@
+{
+  "id": "monster-penumbrista-shadar-kai",
+  "slug": "penumbrista-shadar-kai",
+  "name": {
+    "es": "Penumbrista shadar-kai",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide (elfo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "17 con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "104 (16d8 + 32)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 18,
+    "con": 14,
+    "int": 15,
+    "wis": 12,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +8, Con +6",
+    "en": ""
+  },
+  "immunities": {
+    "es": "necrótico; cansancio, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, elfo",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Carga del Tiempo",
+        "en": ""
+      },
+      "description": {
+        "es": "Las bestias y los humanoides (excepto los elfos) tienen desventaja en las tiradas de salvación mientras estén a 3 m o menos del shadar-kai.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Linaje Feérico",
+        "en": ""
+      },
+      "description": {
+        "es": "El shadar-kai tiene ventaja en las tiradas de salvación para evitar ser hechizado y la magia no puede dormirlo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El shadar-kai realiza tres ataques con su lanza de las sombras. Puede sustituir un ataque por un uso de lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza de las sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +8 a impactar, alcance 1,5 m o 9/36 m a distancia, un objetivo. Impacto: 7 (1d6 +4) de daño perforante más 26 (4dl2) de daño necrótico. Impacto o fallo: la lanza regresa mágicamente a la mano del shadar-kai inmediatamente después de un ataque a distancia.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El shadar-kai lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 16): A voluntad: armadura de mago, hablar con los muertos, ilusión menor, ojo arcano, prestidigitación 1/día cada uno: confusión, imagen mayor, perdición, puerta arcana, oscuridad, terror, visión veraz",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Escape brumoso (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el shadar-kai reciba daño, se vuelve invisible y se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 18 m a un espacio sin ocupar que pueda ver. Permanece invisible hasta el principio de su siguiente turno o hasta que ataque o lance un conjuro.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "En la penumbra del Páramo Sombrío viven los shadar-kai, elfos cuyos ancestros servían a la Reina Cuervo, una diosa de la muerte y los recuerdos. Llegaron a ese reino en un pasado remoto, hace tanto que ahora están adaptados a su entorno tenebroso tanto física como mentalmente.\n\nTras eones de estar expuestos a la influencia del Páramo Sombrío, los shadar-kai suelen llevar vidas tristes y apenadas. En ese reino, tienen el pelo de un color pálido, la piel gris y arrugada y las articulaciones hinchadas, lo que les confiere un aspecto parecido al de un cadáver. Sin embargo, adoptan una apariencia más juvenil cuando se encuentran en otros planos, aunque su piel sigue conservando una tonalidad cenicienta y mortecina. Cuando están en el Páramo Sombrío, odian los espejos y evitan conservar objetos que les recuerden su edad.\n\nLos shadar-kai de la Reina Cuervo vigilan tanto el Páramo Sombrío como el Plano Material en busca de almas y tragedias que puedan satisfacer a su deidad. Se rumorea que pueden encauzar los acontecimientos del mundo hacia rumbos trágicos solo para que ella se divierta. La Reina Cuervo tiene fama de resultar enigmática incluso para sus más devotos seguidores. No obstante, sus esfuerzos solo son recompensados mediante presagios imprecisos que interpretan lo mejor que pueden.\n\nRECl-AMANTE OE 111-MIIS\n\nLa fortaleza de los recuerdos\n\nLos shadar-kai más fieles a la Reina Cuervo la sirven en la Fortaleza de los Recuerdos, su lúgubre castillo situado en el Páramo Sombrío. La fortaleza es un lugar triste y lleno de ecos incesantes del pasado. Las bandadas de cuervos que actúan de ojos y oídos de la Reina Cuervo oscurecen el cielo en los alrededores cuando salen de entre los muros con mensajes enigmáticos y presagios dirigidos a todos los rincones del multiverso.\n\nDentro de la fortaleza hay objetos que la Reina Cuervo encuentra irresistibles: posesiones impregnadas de sentimientos intensos de melancolía, nostalgia o remordimiento. Los shadar-kai le traen estos objetos a modo de obsequios, entre los que hay muebles, relojes, espejos, joyas y juguetes. En la fortaleza también se manifiestan visiones fantasmales de personas, lugares y mascotas. Cualquiera de estas cosas pueden aparecer de forma espontánea en su guarida, y todos los objetos y fantasmas son una representación metafórica de alguna historia (más o menos importante) que estuviera empapada de emoción pura.\n\nLos shadar-kai que salen del Páramo Sombrío normalmente se embarcan en búsquedas de los objetos más impregnados de melancolía que puedan llevar al castillo sombrío de la reina.\n\nDanzarín sombrío\n\nQuienes se han enfrentado a un danzarín sombrío describen la experiencia como algo parecido a luchar contra una oscuridad viviente. Cualquier rincón y recoveco a oscuras es un lugar por el que pueden emerger los ágiles y acrobáticos danzarines sombríos para tender una emboscada a su presa. Mediante esta táctica, atacan a sus enemigos desde cualquier ángulo con una ráfaga de cadenas que aprisionan y dañan la piel. Cuando su víctima está indefensa, la liquidan y saquean el cuerpo en busca de baratijas, en especial de cualquier cosa colorida y alegre para que puedan contemplarla cuando regresen a la penumbra del Páramo Sombrío.\n\nPenumbrista\n\nAunque son guerreros formidables, los penumbristas se suelen conformar con ocultarse entre las sombras y observar cómo su mera presencia afecta a sus víctimas. Su desoladora energía oprime el corazón y hace que quienes estén cerca sientan la proximidad de la muerte. Si alguien los detecta, los penumbristas utilizan la magia de las sombras para convertir al enemigo en un espantoso cadáver.\n\nReclamante de almas\n\nLos reclamantes de almas están atormentados por la desesperación que sienten al haber perdido los recuerdos de un pasado mejor y ansían la vitalidad de los demás. El doloroso vacío que recorre a un reclamante de almas se irradia al exterior y se manifiesta como un peso insoportable que consume el vigor de los que tengan la mala fortuna de toparse con ellos. Los que logran escapar del ataque de un reclamante de almas no pueden olvidar el sonido que hacen: el gemido de un alma atormentada, perdida en un pozo sin fondo de tragedia.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

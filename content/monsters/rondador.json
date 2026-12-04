@@ -1,0 +1,88 @@
+{
+  "id": "monster-rondador",
+  "slug": "rondador",
+  "name": {
+    "es": "Rondador",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica neutral",
+    "en": ""
+  },
+  "armorClass": 14,
+  "hitPoints": "18 (4d8)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 19,
+    "con": 10,
+    "int": 10,
+    "wis": 7,
+    "cha": 1
+  },
+  "savingThrows": {
+    "es": "Con +2",
+    "en": ""
+  },
+  "skills": {
+    "es": "Sigilo +8",
+    "en": ""
+  },
+  "immunities": {
+    "es": "cegado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 8",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende común, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Invísíbilídad Imperfecta",
+        "en": ""
+      },
+      "description": {
+        "es": "El rondador es invisible, pero hay 3 modos de verlo: Niños. Los niños humano id es de 10 años o menos pueden ver al rondador. Superficies reflectantes. Si se refleja en un espejo u otra superficie, el rondador se mostrará como un bípedo de piel lisa y apagada. Velas macabras. A la luz de una vela hecha con grasa extraída de un cadáver de identidad desconocida, el rondador aparece como una forma tenue y translúcida. Sin Rastro. El rondador no deja un rastro que indique dónde ha estado ni adónde se dirige.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d4 +4) de daño cortante más 3 (1d6) de daño necrótico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los ron dadores son los cascarones sin alma de los viajeros que se perdieron en el Páramo Sombrío y vagaron por sus tierras grises hasta olvidar quiénes eran. Al perder por completo su identidad, se han vuelto permanentemente invisibles. Solo los niños pueden ver a los rondadores sin la ayuda de un espejo o una vela especial. En las pocas ocasiones en que son visibles, se muestran como bípedos sin rasgos, sin cabello y de piel apagada.\n\nSi se lleva a cabo un ritual, es posible invocar a un rondador desde el Páramo Sombrío y obligarlo a obedecer las órdenes de su invocador durante 30 días. En este tiempo, si el rondador es visible, un observador astuto podría deducir quién lo invocó, pues adquiere un leve parecido con su amo.\n\nLos crueles y caóticos rondad ores cumplen sus órdenes de la manera más violenta posible. Tras ser invocados, no pueden regresar al Páramo Sombrío hasta que mueren, por lo que muchos se dedican a sembrar la violencia y el caos sin preocuparse demasiado por su integridad física.\n\nDespués de matar a una persona en el Plano Material, algunos rondadores se convierten en una versión silenciosa de la víctima. En casos extremos, han llegado a invadir aldeas, matar a todos los habitantes y convertir esas zonas en pueblos fantasma en los que cada día se preparan alimentos sin sabor, se tiende ropa incolora y se mueve el ganado de establo en establo hasta que muere de hambre.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

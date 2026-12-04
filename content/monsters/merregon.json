@@ -1,0 +1,128 @@
+{
+  "id": "monster-merregon",
+  "slug": "merregon",
+  "name": {
+    "es": "Merregon",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "45 (6d8 + 18)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 17,
+    "int": 6,
+    "wis": 12,
+    "cha": 8
+  },
+  "resistances": {
+    "es": "frío; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; asustado, envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende infernal pero no puede hablar, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El merregon tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad del merregon.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El merregon realiza tres ataques con su alabarda.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Alabarda",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 3 m, un objetivo. Impacto: 9 (1d10 +4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta pesada",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +4 a impactar, alcance 30/120 m, un objetivo. Impacto: 7 (1d10 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Guardaespaldas leal",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando una tirada de ataque impacte a otro infernal que esté a 1,5 m o menos del merregon, este recibirá el impacto intencionadamente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Las almas de los soldados, mercenarios y guardaespaldas caídos que sirvieron al mal sin reservas a menudo encuentran servidumbre eterna en los Nueve Infiernos como merregons. Estos soldados de infantería sin rostro son los legionarios de los Infiernos y su tarea consiste en defender su plano infernal y a sus dirigentes ante cualquier intruso.\n\nLos merregons carecen de individualidad, por lo que no necesitan rostros. Todos los legionarios merregons llevan una máscara de metal atornillada a la cabeza. Lalj marcas de la máscara indican los únicos elementos identificativos que importan del portador: el comandante al que sirven y la capa de los Nueve Infiernos que defienden.\n\nSu lealtad inquebrantable hace que muchos diablos escojan a los merregons como pilar de su séquito de protección. No retroceden ante ninguna tarea, independientemente del peligro que conlleve. A menos que se les ordene replegarse, jamás se retiran de un combate.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

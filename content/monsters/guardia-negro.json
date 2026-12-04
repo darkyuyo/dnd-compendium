@@ -1,0 +1,128 @@
+{
+  "id": "monster-guardia-negro",
+  "slug": "guardia-negro",
+  "name": {
+    "es": "Guardia negro",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide (paladín)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura de placas",
+    "en": ""
+  },
+  "hitPoints": "119 (14d8 + 56)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 11,
+    "con": 18,
+    "int": 11,
+    "wis": 14,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Sab +5, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +7, Engaño +5, Intimidación +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "uno cualquiera (normalmente común)",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El guardia negro realiza tres ataques usando su guja, su arco corto o ambos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cuja",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 3 m, un objetivo. Impacto: 9 (1d10 +4) de daño cortante más 9 (2d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco corto",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +3 a impactar, alcance 24(96 m, un objetivo. Impacto: 5 (1d6 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aspecto aterrador (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "Todos los enemigos que estén a 9 m o menos del guardia negro deberán superar una tirada de salvación de Sabiduría con CD 13 o quedarán asustados del guardia negro durante 1 minuto. Si un objetivo asustado termina su turno a más de 9 m del guardia negro, puede repetir la tirada de salvación y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El guardia negro lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13): 2/día cada uno: disipar magia, hallar corcel, orden imperiosa",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Castigo",
+        "en": ""
+      },
+      "description": {
+        "es": "Inmediatamente después de que el guardia negro impacte a un objetivo con una tirada de ataque, puede obligar a ese objetivo a hacer una tirada de salvación de Constitución con CD 13. Si la falla, el objetivo sufrirá uno de los siguientes efectos, a elección del guardia negro: Cegar. El objetivo quedará cegado durante 1 minuto. El objetivo cegado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Empujar. El objetivo será empujado hasta 3 m y caerá derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los guardias negros son paladines que rompieron sus juramentos sagrados y ahora se entregan a sus propias ambiciones depravadas. Se asocian con infernales y muertos vivientes y rechazan muchas de las creencias bondadosas de sus vidas anteriores.\n\nLos guardias negros suelen adornar su armadura y sus armas con accesorios terroríficos o están marcados por fenómenos sobrenaturales. Puedes elegir el accesorio de un guardia negro o tirar en la tabla \"Accesorios de los guardias negros\" para determinarlo.\n\nAccesorios d e los guardias negros\n\nd8: Accesorio\n\n• 1. Armadura grabada con imágenes estilizadas de batallas sangrientas.\n\n• 2. Yelmo con la forma de un jabalí demoníaco.\n\n• 3. Yelmo similar a una máscara mortuoria.\n\n• 4. Capa decorada con huellas de manos sangrientas.\n\n• 5. Volutas de humo negruzco que surgen de la armadura en las juntas.\n\n• 6. Decenas de moscas zumban alrededor del guardia negro.\n\n• 7. Una mano cortada cuelga de una cadena alrededor del cuello del guardia negro.\n\n• 8. Guja adornada con un trozo de tela con las palabras: \"Elijo la violencia\".",
+    "en": ""
+  },
+  "source": "multiverso"
+}

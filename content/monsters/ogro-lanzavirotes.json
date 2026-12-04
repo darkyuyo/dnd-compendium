@@ -1,0 +1,79 @@
+{
+  "id": "monster-ogro-lanzavirotes",
+  "slug": "ogro-lanzavirotes",
+  "name": {
+    "es": "Ogro lanzavirotes",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Gigante",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "armadura de pieles",
+    "en": ""
+  },
+  "hitPoints": "59 (7d10 + 21)",
+  "speed": {
+    "es": "12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 12,
+    "con": 16,
+    "int": 5,
+    "wis": 7,
+    "cha": 7
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 8",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, gigante",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Puñetazo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 9 (2d4 +4) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzavirotes",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +3 a impactar, alcance 36/144 m, un objetivo. Impacto: 17 (3d10 +1) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los ogros adoran lanzarse de cabeza a la batalla, pero con suficiente tiempo y paciencia, algunos son capaces de llevar a cabo tareas especializadas. Sus nombres (ariete, bruto de las cadɞnas, houdah y lanzavirotes) reflejan sus funciones particulares. Estos trabajos se les asignan a medida para sacar partido a sus puntos fuertes.\n\nÜgro ariete\n\nUn ogro ariete lleva consigo un enorme garrote que utiliza principalmente para aporrear puertas hasta hacerlas añicos y que también le sirve para aplastar a los enemigos. A estos ogros se les instruye para hacer dos tareas sencillas: cargar para destruir las fortificaciones enemigas y utilizar sus armas para detener el avance enemigo.\n\nÜgro bruto de las cadenas\n\nUn ogro bruto de las cadenas empuña una gran cadena con púas que blande con ambas manos para trazar un amplio círculo y hacer trastabillar a sus enemigos. El ogro también puede enarbolarla y dar un golpazo demoledor desde arriba.\n\nÜgro lanzavirotes\n\nUn ogro lanzavirotes lleva consigo una ballesta gigantesca: un arma tan grande que es básicamente como una balista portátil para un ogro. Un ogro lanzavirotes puede cargar su inmensa arma y disparar un proyectil letal tan rápido como un enano maneja una ballesta. Los virotes son tan grandes que pocos ogros pueden transportar más de media docena al mismo tiempo, pero en caso de quedarse sin munición, suelen recurrir a arrancar árboles pequeños o vigas de edificios y lanzarlos en su lugar.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

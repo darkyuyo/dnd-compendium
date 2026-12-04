@@ -1,0 +1,104 @@
+{
+  "id": "monster-afligido-perdido",
+  "slug": "afligido-perdido",
+  "name": {
+    "es": "Afligido perdido",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 1,
+  "hitPoints": "78 (12d8 + 24)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 12,
+    "con": 15,
+    "int": 6,
+    "wis": 7,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Atletismo +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante bajo luz tenue o en la oscuridad",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 8",
+    "en": ""
+  },
+  "languages": {
+    "es": "común",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El afligido realiza dos ataques con sus púas 1 braquiales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Púa braquial",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 3m, un objetivo. Impacto: 14 (2d10 +3) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atrapar (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 25 (4d10 +3) de daño perforante y el objetivo quedará agarrado (CD 14 para escapar) si es una criatura Mediana o más pequeña. Hasta que el agarre termine, el objetivo estará asustado y recibirá 27 (6d8) de daño psíquico al final de cada uno de sus turnos. El afligido solo puede agarrar a una criatura a la vez.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Apretar",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el afligido recibe daño, la criatura agarrada con su acción de atrapar recibe 18 (4d8) de daño psíquico.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "En ocasiones, la melancolía omnipresente del Páramo Sombrío se manifiesta en forma de extrañas criaturas nacidas de la desolación de este plano. Los afligidos son encarnaciones de las formas de sufrimiento propias de estos paisajes umbríos y aterrorizan a quienes se cruzan con ellos. Cada uno de ellos representa una faceta diferente de la desesperación o la angustia.\n\nAfligido perdido\n\nEl Páramo Sombrío desorienta a Jos viajeros hasta que se pierden irremediablemente en sus territorios tenebrosos. Los Perdidos son representaciones de la ansiedad y el miedo que experimentan las personas cuando no pueden encontrar el camino. Estos afligidos traslucen desesperación y terror.\n\nLos Perdidos se aferran a toda criatura que esté a su alcance. Sus víctimas sienten una oleada de miedo y pánico, y su mente se fractura ante la intensidad de esta agresión. Cuanto más luchen los aliados de la víctima para detener el agarre, más sufrirá la víctima.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

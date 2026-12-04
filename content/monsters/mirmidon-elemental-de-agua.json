@@ -1,0 +1,97 @@
+{
+  "id": "monster-mirmidon-elemental-de-agua",
+  "slug": "mirmidon-elemental-de-agua",
+  "name": {
+    "es": "Mirmidón elemental de agua",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura de placas",
+    "en": ""
+  },
+  "hitPoints": "127 (17d8 + 51)",
+  "speed": {
+    "es": "12 m, nadar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 15,
+    "int": 8,
+    "wis": 10,
+    "cha": 10
+  },
+  "resistances": {
+    "es": "ácido; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; derribado, envenenado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva lO",
+    "en": ""
+  },
+  "languages": {
+    "es": "acuano y otro idioma escogido por su creador",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El mirmidón realiza tres ataques con su tridente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tridente",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +7 a impactar, alcance 1,5 m o 6f18 m a distancia, un objetivo. Impacto: 7 (1d6 +4) de daño de fuerza u 8 (1d8 +4) de daño de fuerza si se usa a dos manos en un ataque cuerpo a cuerpo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpes glaciales (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El mirmidón realiza un ataque múltiple. Cada impacto infligirá 5 (ldlO) de daño de frío adicional. La velocidad de los objetivos golpeados por uno o más de estos ataques se reducirá en 3 m hasta el final del siguiente turno del mirmidón.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un mirmidón elemental es un elemental conjurado y vinculado mágica mente a una armadura de placas creada mediante un ritual. Mientras la tenga puesta, no recuerda nada de su existencia anterior en libertad y solo existe para las órdenes de su creador.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

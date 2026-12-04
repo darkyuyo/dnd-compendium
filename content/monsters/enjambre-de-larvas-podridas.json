@@ -1,0 +1,88 @@
+{
+  "id": "monster-enjambre-de-larvas-podridas",
+  "slug": "enjambre-de-larvas-podridas",
+  "name": {
+    "es": "Enjambre de larvas podridas",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Enjambre de bestias Diminutas",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 8,
+  "hitPoints": "22 (5d8)",
+  "speed": {
+    "es": "1,5 m, trepar 1,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 2,
+    "dex": 7,
+    "con": 10,
+    "int": 1,
+    "wis": 2,
+    "cha": 1
+  },
+  "vulnerabilities": {
+    "es": "fuego",
+    "en": ""
+  },
+  "resistances": {
+    "es": "cortante, perforante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "agarrado, apresado, asustado, derribado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 3 m, Percepción pasiva 6 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Enjambre",
+        "en": ""
+      },
+      "description": {
+        "es": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y es capaz de atravesar cualquier abertura por la que quepa un gusano Diminuto. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordiscos",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +0 a impactar, alcance O m, una criatura en el espacio del enjambre. Impacto: 7 (2d6) de daño perforante y el objetivo deberá superar una tirada de salvación de Constitución con CD lO o quedará envenenado. Al final de cada uno de los turnos del objetivo envenenado, este recibirá 3 (1d6) de daño de veneno. Cuando el objetivo envenenado reciba daño de fuego, podrá repetir la tirada de salvación y, si tiene éxito, se librará del efecto. Si el objetivo envenenado termina su turno con O puntos de golpe, morirá.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Las larvas podridas son gusanos del tamaño de un dedo que se alimentan de criaturas vivas y muertas, aunque también pueden sobrevivir a base de materia vegetal. Infestan cadáveres y montones de materia en descomposición y atacan a cualquiera que las moleste. Después de introducirse en una criatura, instintivamente se abren camino hacia los órganos vitales.\n\nLas larvas podridas retroceden ante las llamas y el fuego es el arma principal que usar contra ellas una vez que están dentro de un cuerpo. La magia que neutraliza el veneno también puede detenerlas antes de que maten a su huésped.\n\nLarva podrida\n\nLas larvas podridas son una amenaza tanto individualmente como en un enjambre. Consulta el perfil para ver las mecánicas de un enjambre de larvas podridas. Por sí sola, una larva podrida no tiene perfil.\n\nCualquier criatura que entre en contacto con una larva podrida deberá superar una tirada de salvación de Constitución con CD 10 o será envenenada, ya que la larva se introducirá en su cuerpo. La criatura envenenada recibirá 3 (1d6) de daño veneno al final de cada uno de sus turnos. Cuando la criatura envenenada reciba daño de fuego, podrá repetir la tirada de salvación y, si tiene éxito, se librará del efecto. Si la criatura envenenada termina su turno con O puntos de golpe, morirá por obra de la larva podrida.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

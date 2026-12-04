@@ -1,0 +1,94 @@
+{
+  "id": "monster-kruthik-joven",
+  "slug": "kruthik-joven",
+  "name": {
+    "es": "Kruthik joven",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeña,",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "9 (2d6 + 2)",
+  "speed": {
+    "es": "9 m, excavar 3 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 16,
+    "con": 13,
+    "int": 4,
+    "wis": 10,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Percepción +4",
+    "en": ""
+  },
+  "senses": {
+    "es": "sentir vibraciones 18 m, visión en la oscuridad 9 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "kruthik",
+    "en": ""
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en Manada",
+        "en": ""
+      },
+      "description": {
+        "es": "El kruthik tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del kruthik se encuentra a 1,5 m o menos de la criatura y no está incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Excavador",
+        "en": ""
+      },
+      "description": {
+        "es": "El kruthik puede excavar a través de roca sólida a la mitad de su velocidad excavando y deja a su paso un túnel de 75 cm de diámetro.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Puñalada",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d4 +3) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los kruthiks son reptiles cubiertos de quitina que cazan en manada y anidan en extensas madrigueras subterráneas. Acuden a las fuentes de calor, como las forjas enanas y los estanques de lava derretida, y cavan sus guaridas lo más cerca posible de esos lugares. Conforme avanza su excavación, van dejando atrás túneles, lo que suele ser el primer indicio de que hay una colmena de kruthiks cerca. Los kruthiks también aprovechan las cámaras subterráneas ya formadas y las incorporan a sus guaridas cuando tengan la posibilidad.\n\nLos kruthiks se comunican mediante siseos y chasquidos. Normalmente, estos sonidos se suelen escuchar antes de un ataque de kruthiks. Cuando invaden su guarida, los guardias kruthiks golpean repetidamente el suelo de piedra con sus afiliadas patas para alertar al resto de la colmena.\n\nAdemás de tener un sentido del olfato muy desarrollado, los kruthiks ven en la oscuridad y pueden detectar vibraciones en la tierra que les rodea. El olor de sus compañeros muertos les sirve de advertencia y evitan las zonas en las que hayan caído muchos otros kruthiks. Acabar con un número significativo de kruthiks en una zona puede hacer que el resto de la colmena se traslade a otra parte.\n\nAunque pueden alimentarse de carroña, los kruthiks prefieren presas vivas. Con sus extremidades afiladas, empalan a sus enemigos hasta la muerte y después muelen la carne y los huesos con sus fuertes mandíbulas, capaces de masticar piedras. Cuando varios kruthiks acorralan a un solo enemigo, sienten un frenesí y se vuelven aún más letales.\n\nLos kruthiks toleran la presencia de autómatas, cienos, elementales y muertos vivientes, y los utilizan para ayudarles a proteger su colmena. Son lo bastante inteligentes como para tapar con barricadas algunos túneles y cavar otros nuevos para mantener a sus vecinos lejos de sus huevos.\n\nKruthik joven\n\nLos kruthiks nacen de huevos puestos por hembras adultas. Cada huevo mide más o menos como una cabeza de humano adulto y eclosiona transcurrido un mes. Las crías diminutas de kruthik son inofensivas y rara vez se alejan del nido. Se alimentan principalmente de despojos y de otras crías. Al cabo de un mes, los supervivientes se convierten en kruthiks jóvenes lo bastante grandes como para cazar y defenderse.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

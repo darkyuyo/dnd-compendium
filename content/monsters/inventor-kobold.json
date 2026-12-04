@@ -1,0 +1,106 @@
+{
+  "id": "monster-inventor-kobold",
+  "slug": "inventor-kobold",
+  "name": {
+    "es": "Inventor kobold",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeño,",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 12,
+  "hitPoints": "13 (3d6 + 3)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 7,
+    "dex": 15,
+    "con": 12,
+    "int": 14,
+    "wis": 10,
+    "cha": 8
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, dracónico",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en Manada",
+        "en": ""
+      },
+      "description": {
+        "es": "El kobold tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del kobold se encuentra a 1,5 m o menos de la criatura y no está incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el kobold tiene desventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Daga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +4 a impactar, alcance 1,5 m o 6/18 m a distancia, un objetivo. Impacto: 4 (1d4 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Honda",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +4 a impactar, alcance 9/36 m, un objetivo. Impacto: 4 (1d4 +2) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arma inventada",
+        "en": ""
+      },
+      "description": {
+        "es": "El kobold utiliza una de las siguientes opciones (elige una o tira 1d8); solo puede usar cada una de ellas una vez al día: 1: Ácido. El kobold lanza un frasco con ácido. Ataque con arma a distancia: +4 a impactar, alcance 1,5/6 m, un objetivo. Impacto: 7 (2d6) de daño de ácido. 2: Fuego de alquimista. El kobold lanza un frasco de fuego de alquimista. Ataque con arma a distancia: +4 a impactar, alcance 1,5/6 m, un objetivo. Impacto: 2 (1d4) de daño de fuego al principio de cada uno de los turnos del objetivo. El objetivo puede poner fin a este efecto si usa su acción para realizar una prueba de Destreza con CD 10 para extinguir las llamas. 3: Cesta de ciempiés. El kobold lanza una pequeña cesta hacia un espacio de 1,5 m cuadrados que se encuentre a 6 m o menos de él. De la cesta sale un enjambre de insectos (ciempiés; consulta el Manual de Monstruos) que tiene 11 puntos de golpe y tira iniciativa. Al final de cada turno del enjambre, hay un 50% de probabilidad de que se disperse. 4: Vasija con limo verde. El kobold lanza una vasija de barro con limo verde al objetivo, que se rompe al impactar. Ataque con arma a distancia: +4 a impactar, alcance 1,5/6 m, un objetivo. Impacto: 5 (1d10) de daño de ácido y el objetivo queda cubierto de limo hasta que una criatura use su acción para rasparlo o limpiarlo. Un objetivo cubierto de limo recibe 5 (1d10) de daño de ácido al principio de cada uno de sus turnos. 5: Vasija de larvas podridas. El kobold lanza una vasija de barro hacia un espacio de 1,5 m cuadrados que se encuentre a 6 m o menos de él y se rompe al impactar. De la vasija rota sale un enjambre de larvas podridas (que aparecen en este libro) y se convierten en un peligro en dicho espacio. 6: Escorpión empalado. El kobold hace un ataque cuerpo a cuerpo con un escorpión (consulta el Manual de Monstruos) atado al final de una vara de 1,5 m de largo. Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 1 de daño perforante y el objetivo deberá hacer una tirada de salvación de Constitución con CD 9; sufrirá 4 (1d8) de daño de veneno si la falla o la mitad del daño si la supera. 7: Mofeta enjaulada. El kobold suelta una mofeta en un espacio sin ocupar a 1,5 m de él. La velocidad caminando de la mofeta es de 6 m y tiene una CA de 10, 1 punto de golpe y ningún ataque eficaz. Tira iniciativa y, en su turno, usa su acción para rociar al mizele a una criatura aleatoria que se encuentre a 1,5 m o menos de ella. El objetivo deberá superar una tirada de salvación de Constitución con CD 9 o tendrá arcadas y quedará incapacitado durante 1 minuto. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Las criaturas que no necesiten respirar o sean inmunes al veneno superarán automáticamente la tirada de salvación. Cuando la mofeta rocíe su almizcle, no podrá volver a hacerlo hasta que finalice un descanso corto o largo. 8: Nido de avispas embolsado. El kobold lanza una pequeña bolsa hacia un espacio de 1,5 m cuadrados que se encuentre a 6 m o menos de él. De la cesta sale un enjambre de insectos (avispas; consulta el Manual de Monstruos) que tiene 11 puntos de golpe y tira iniciativa. Al final de cada turno del enjambre, hay un 50 % de probabilidad de que se disperse.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un inventor kobold fabrica armas improvisadas para conseguir ventaja en las batallas. Estas armas suelen durar uno o dos ataques antes de romperse y, normalmente, solo funcionan si las usa el inventor, pero su eficacia puede ser sorprendente. Las armas no tienen por qué ser letales; a menudo cumplen su objetivo si distraen, asustan o confunden a una criatura el tiempo suficiente como para que el inventor la mate.\n\nr66",
+    "en": ""
+  },
+  "source": "multiverso"
+}

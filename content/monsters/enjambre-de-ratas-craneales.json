@@ -1,0 +1,115 @@
+{
+  "id": "monster-enjambre-de-ratas-craneales",
+  "slug": "enjambre-de-ratas-craneales",
+  "name": {
+    "es": "Enjambre de ratas craneales",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Enjambre de aberraciones Diminutas",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 12,
+  "hitPoints": "76 (17d8)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 14,
+    "con": 10,
+    "int": 15,
+    "wis": 11,
+    "cha": 14
+  },
+  "resistances": {
+    "es": "contundente, cortante, perforante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 9 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "telepatía 9 m",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Enjambre",
+        "en": ""
+      },
+      "description": {
+        "es": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y es capaz de atravesar cualquier abertura por la que quepa una rata Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Velo Telepótico",
+        "en": ""
+      },
+      "description": {
+        "es": "El enjambre es inmune a cualquier efecto que pudiera detectar sus emociones o leer sus pensamientos, así como a conjuros de adivinación.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordiscos",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 0 m, un objetivo en el espacio del enjambre. Impacto: 14 (4d6) de daño perforante o 7 (2d6) de daño perforante si el enjambre tiene la mitad o menos de sus puntos de golpe, más 22 (5d8) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros (psiónica)",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras le queden más de la mitad de sus puntos de golpe, el enjambre lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 13): A voluntad: delectar pensamientos, entender idiomas, orden imperiosa 1/día cada uno: confusión, dominar monstruo",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Iluminar",
+        "en": ""
+      },
+      "description": {
+        "es": "El enjambre emite luz tenue desde sus cerebros en un radio de 1,5 m, aumenta la iluminación a luz brillante en un radio de 1,5 a 6 m (y a luz tenue en una distancia adicional equivalente al radio elegido) o extingue la luz.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los azota mentes crean ratas craneales bombardeando ratas con energía psiónica. Las ratas craneales son algo más listas que las ratas comunes y así lo muestran con su comportamiento. Si se juntan suficientes ratas craneales como para formar un enjambre, fusionan sus mentes en una única inteligencia que posee los recuerdos acumulados de todos los miembros del enjambre. El resultado es que las ratas se vuelven más astutas y conservan esta inteligencia aumentada mientras el enjambre sobreviva. El enjambre también despierta las capacidades psiónicas latentes implantadas en cada rata craneal por los azotamentes que las crearon, lo que concede poderes psiónicos al enjambre.\n\nUna sola rata craneal utiliza su telepatía natural para comunicar hambre, miedo y otras emociones básicas. Un enjambre de ratas craneales que se comunica telepáticamente \"habla\" como una sola criatura y suele referirse a sí mismo de manera colectiva (por ejemplo, con los pronombres \"nosotros\" y \"nos\").\n\nAlgunas colonias de azota mentes usan ratas craneales como espías. Las alimañas invaden una comunidad y actúan como los ojos y los oídos del cerebro anciano (aparece en este libro) de la colonia, a quien transmiten sus pensamientos cuando forman el enjambre y están dentro del alcance de la telepatía de ese cerebro anciano.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

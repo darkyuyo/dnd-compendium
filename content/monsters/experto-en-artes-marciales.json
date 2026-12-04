@@ -1,0 +1,115 @@
+{
+  "id": "monster-experto-en-artes-marciales",
+  "slug": "experto-en-artes-marciales",
+  "name": {
+    "es": "Experto en artes marciales",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "Defensa sin Armadura",
+    "en": ""
+  },
+  "hitPoints": "60 (11d8 + 11)",
+  "speed": {
+    "es": "12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 17,
+    "con": 13,
+    "int": 11,
+    "wis": 16,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Acrobacias +5, Perspicacia +5, Sigilo +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": ""
+  },
+  "languages": {
+    "es": "uno cualquiera (normalmente común)",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Defensa sin Armadura",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras el experto no lleve armadura ni porte escudo, su CA incluye su modificador por Sabiduría.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El experto realiza tres ataques sin armas o cinco ataques con dardos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ataque sin armas",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d8 +3) de daño contundente. Una vez por turno, el experto puede provocar uno de los siguientes efectos adicionales (elige uno o tira 1d4): 1-2: Derribar. El objetivo deberá superar una tirada de salvación de Destreza con CD 13 o será derribado. 3-4: Empujar. El objetivo deberá superar una tirada de salvación de Fuerza con CD 13 o será empujado hasta 3 m de distancia del experto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Dardo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +5 a impactar, alcance 6f18 m, un objetivo. Impacto: 5 (1d4 +3) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Desviar proyectiles",
+        "en": ""
+      },
+      "description": {
+        "es": "En respuesta a sufrir el impacto de un ataque con arma a distancia, el experto desvía el proyectil. El daño que recibe se reduce en 1d10 +3. Si el daño se reduce a 0, el experto atrapa el proyectil si es lo bastante pequeño como para agarrarlo con una mano y siempre que tenga una libre.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los expertos en artes marciales son monjes disciplinados muy entrenados para los combates cuerpo a cuerpo. Algunos protegen monasterios, otros viajan por el mundo en busca de sabidurfa o nuevas formas de combate que dominar. Unos pocos se convierten en guardaespaldas y ofrecen su destreza luchando y su lealtad a cambio de comida y alojamiento.\n\nAlgunos artistas marciales se tatúan como homenaje a sus instructores o a aquello que les inspira, o también para recordar lecciones profundas, triunfos y derrotas. Puedes hacer una tirada en la tabla \"Tatuajes de experto en artes marciales\" para ver qué tipo de tatuaje lleva.\n\nTatuajes de experto e n artes marciales\n\nd8: Tatuaje\n\n• 1. Dibujo en los brazos con el que parecen ser de mármol o granito.\n\n• 2. Escamas de dragón coloridas.\n\n• 3. Un collage de elementales o feéricos juguetones.\n\n• 4. Constelaciones en la palma de las manos.\n\n• 5. Pasaje de un manual de lucha.\n\n• 6. Flores preciosas a la par que venenosas.\n\n• 7. Dos couatls entrelazados y plasmados con tinta metálica.\n\n• 8. Un paisaje detallado que muestra la belleza de la naturaleza. 1ĕ3 Liberar a un fénix de los Planos Interiores genera una explosión de fuego que se propaga por todo el cielo. Una inmensa ave ígnea se forma en el centro de las llamas y el humo: un elemental anciano poseído por la necesidad de reducir todo a cenizas. El fénix rara vez permanece en el mismo sitio durante mucho tiempo, ya que su afán es transformar el mundo en un infierno. Cuando el señor demoníaco Yeenoghu (que aparece en este libro) quiere crear un líder particularmente temible para una partida de guerra, transforma a un demoníaco que recibe el nombre de flind. Una partida de guerra compuesta de gnolls que sirven a su señor demoníaco contiene por lo general un solo flind, que dirige el rumbo del grupo. Gracias a su vínculo especial con Yeenoghu, los flinds pueden utilizar su percepción demoníaca para guiar a los gnolls hacia presas débiles a las que masacrar. A diferencia de otros líderes que prefieren esconderse tras sus secuaces, los fiinds encabezan a sus tropas en la batalla. Su flagelo provoca un dolor espantoso, parálisis y desorientación a sus enemigos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "monster-mutilador-semilla-estelar",
+  "slug": "mutilador-semilla-estelar",
+  "name": {
+    "es": "Mutilador semilla estelar",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 14,
+  "hitPoints": "71 (13d8 + 13)",
+  "speed": {
+    "es": "12 m, trepar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 18,
+    "con": 12,
+    "int": 11,
+    "wis": 12,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Sigilo +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frlo",
+    "en": ""
+  },
+  "immunities": {
+    "es": "psíquico; asustado, derribado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "habla de las profundidades",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Emboscador",
+        "en": ""
+      },
+      "description": {
+        "es": "El mutilador tiene ventaja en las tiradas de iniciativa.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El mutilador realiza dos ataques con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño cortante. Si la tirada de ataque tiene ventaja, el objetivo también sufre 7 (2d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Frenesí de garras (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El mutilador realiza seis ataques con sus garras. Antes o después de estos ataques, puede moverse hasta su velocidad sin provocar ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Esconderse en las sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "Con luz tenue o en la oscuridad, el mutilador realiza la acción de Esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El Plano Material es tan solo una pequeña parte del multiverso. Más allá de los planos de existencia más conocidos se encuentran reinos ignotos, y algunos son tan hostiles que incluso un contacto momentáneo es suficiente para destrozarle la mente a una criatura mortal. Pese a ello, hay seres oriundos de estos reinos: entidades permanentemente hambrientas que siempre están buscando, batallando y, en ocasiones, soñando. Estos Males Ancianos son mucho más antiguos que la mayoría de seres mortales y siempre resultan funestos para las mentes de esas criaturas.\n\nPor mucho que deseen entrar en el Plano Material y dominarlo, los Males Ancianos no pueden o no quieren abandonar sus reinos. Algunos están aprisionados en sus dimensiones por fuerzas externas, otros están ligados inextricablemente a la realidad que habitan y los hay que simplemente no encuentran forma de escapar.\n\nLas criaturas conocidas como semillas estelares son los heraldos, sirvientes y soldados de los Males Ancianos, y pueden adoptar formas que les permiten viajar al Plano Material. Suelen aparecer tras la caída de un cometa, pero tal vez este fenómeno simplemente indique que hay semillas estelares cercanas que están listas para comunicarse. Cuando las señales son propicias, los sectarios se reúnen, leen en voz alta sus textos blasfemos y llevan a cabo los rituales fatídicos que guían a las semillas estelares hasta el mundo.\n\nBendiciones de los males ancianos\n\nLos discípulos de algunos Males Ancianos pueden otorgar dones sobrenaturales a los miembros de su secta, incluidas las semillas estelares. Los siguientes poderes son exclusivos de sectas concretas y, por lo general, cada criatura tiene solo uno.\n\nSECTA DE ATROPUS, EL MUNDO NACIDO MUERTO\n\nMirada de corrupción (recarga 6). El sectario hace objetivo a una criatura que pueda ver a 9 m o menos de él. El objetivo deberá superar una tirada de salvación de Constitución con CD 15 o recibirá 16 (3d10) de daño necrótico y quedará envenenado durante 1 minuto. El objetivo envenenado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.\n\nSECTA DE 80REM DEL LAGO DE LODO HIRVIENTE\n\nAbrazo de Borem (1/día). El sectario toca una criatura a 1,5 m o menos de él. El objetivo deberá superar una tirada de salvación de Destreza con CD 1 S o quedará cubierto de un lodo pegajoso y humeante. Mientras esté cubierto de lodo, se velocidad se reducirá a la mitad, no podrá usar reacciones y recibirá 10 (3d6) de daño de fuego al principio de cada uno de sus turnos. El efecto dura 1 minuto, hasta que el sectario quede incapacitado o muera, o hasta que el objetivo se sumerja en agua.\n\nSecta de tharizdun, el dios encadenado\n\nChispa de Tharizdun (recarga 6). Como acción adicional, el sectario\n\ntoca un arma sencilla, marcial o natural, si tiene una. La siguiente\n\ncriatura impactada por el arma que tocó deberá superar una tirada\n\nde salvación de Sabiduría con CD 1 S o tendrá desventaja en todas\n\nlas pruebas de característica. La criatura afectada puede repetir la\n\ntirada de salvación cada minuto posterior y, si tiene éxito, se librará\n\ndel efecto.\n\nSECTA DE TYRANTHRAXUS, EL fLAMÍGERO\n\nLlamas radiantes (1/día). Unas llamas multicolores rodean al sectario\n\ndurante 1 minuto, hasta que quede incapacitado o muera, o hasta\n\nque el sectario apague las llamas (no requiere acción). Mientras esté\n\nen llamas, el sectario tiene telepatía hasta 9 m y puede teletrans\n\nportarse como acción adicional hasta 9 m a un espacio sin ocupar\n\nque pueda ver. Además, todas las criaturas que empiecen su turno\n\na 1,5 m o menos del sectario deberán hacer una tirada de salvación\n\nde Destreza con CD 15; sufrirán 16 (3d10) de daí'lo radiante si la fallan\n\no la mitad del daño si la superan.\n\nEstas criaturas sin labios, con colmillos afilados, una son\n\nrisa perpetua y una mirada inquietante caminan sobre sus\n\npiernas delgadas y largos brazos. De manchas extrañas de\n\nsu piel grisácea brotan cerdas y pinchos, y sus largos dedos\n\nestán rematados por uñas rotas y sucias. Los esbirros son el\n\ntipo más débil de semilla estelar. Las semillas estelares más\n\npoderosas suelen ir acompañadas de un grupo de esbirros\n\nagitados y convulsos. Sus chillidos y chasquidos constantes\n\nproducen una energía psíquica discordante que altera los\n\npatrones de pensamiento de otras criaturas, que experimen\n\ntan colores centelleantes, alucinaciones, desorientación\n\ny oleadas de desesperanza.\n\nMutilador semilla estelar\n\nUn mutilador es un ser reptante y encorvado con múltiples brazos largos. Por lo general son seis, pero puede tener cualquier cantidad entre cuatro y ocho. Los mutiladores se arrastran por el suelo o trepan por las paredes sin salir de las sombras y se esconden en lugares que parecen demasiado poco profundos o bien iluminados para ocultar algo. Dado su cuerpo demacrado y su postura encorvada, parecen más pequeños de lo que son en realidad. Los sectarios invocan a estas criaturas para que sean guardias y asesinos, funciones que desempeñan con notable habilidad.\n\nTitán semilla estelar\n\nEl titán, de piel brillante y translúcida, es una de las semillas estelares conocidas de mayor tamaño. Unos ojos pálidos y sin párpados dirigen miradas siniestras desde un rostro distorsionado por el exceso de dientes y la falta de nariz.\n\nEs poco habitual verlos en solitario, ya que suelen estar a las órdenes de un vidente semilla estelar (aparece en este libro). Un titán parece tener poca voluntad propia y se ve obligado a proteger a su amo.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

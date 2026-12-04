@@ -1,0 +1,207 @@
+{
+  "id": "monster-juiblex",
+  "slug": "juiblex",
+  "name": {
+    "es": "Juiblex",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "caótico malvado",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "350 (28d12 + 168)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 10,
+    "con": 23,
+    "int": 20,
+    "wis": 20,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +13, Sab +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +12",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "ácido, veneno; contundente, cortante y perforante de ataques no mágicos; agarrado, apresado, asustado, aturdido, cansancio, cegado, derribado, ensordecido, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 22",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Fétido",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que no sea un cieno y que empiece su turno a 3 m o menos de juiblex deberá superar una tirada de salvación de Constitución con CD 21 o quedará envenenada hasta el principio del siguiente turno de la criatura.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "juiblex recupera 20 puntos de golpe al principio de su turno. Si recibe daño de fuego o radiante, este atributo no funcionará al principio de su siguiente turno. juiblex solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (Jjdía)",
+        "en": ""
+      },
+      "description": {
+        "es": "Juiblex puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "juiblex tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arácnido",
+        "en": ""
+      },
+      "description": {
+        "es": "juiblex puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Movimiento Líquido",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción, esta criatura puede moverse hasta 6 m a través de espacios con un diámetro mínimo de 2,5 cm. Deberá terminar el movimiento en un espacio en el que quepa su tamaño real. De lo contrario, recibe 5 de daño de fuerza y regresa al espacio donde comenzó el movimiento.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Órganos Viscosos",
+        "en": ""
+      },
+      "description": {
+        "es": "Esta criatura tiene resistencia al daño contundente, cortante y perforante de ataques no mágicos. Siempre que sufra un crítico o sus puntos de golpe se reduzcan a 0, rociará ácido; todas las criaturas que estén a 1,5 m o menos de ella recibirán una cantidad de daño de ácido igual a su cantidad de Dados de Golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "juiblex realiza tres ataques de látigo ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lótigo ócido",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +14 a impactar, alcance 3 m o 18/36 m a distancia, un objetivo. Impacto: 21 (4d6 +7) de daño de ácido. Cualquier criatura que muera con este ataque será engullida por juiblex y su cadáver se disolverá al cabo de 1 minuto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Escupir limo (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "juiblex escupe limo corrosivo haciendo objetivo a una criatura que pueda ver a 18m o menos de él. El objetivo deberá superar una tirada de salvación de Destreza con CD 21 o sufrirá 55 (lOdlO) de daño de ácido. A menos que el objetivo evite recibir todo el daño, cualquier armadura de metal que lleve puesta recibirá un penalizador permanente de -1 a la CA que ofrece, y cualquier arma de metal que porte o lleve consigo recibirá un penalizador permanente de -1 a las tiradas de daño. El penalizador empeora cada vez que un objetivo sufre este efecto. Si el penalizador de un objeto llega a -5, se destruye. El conjuro reparar puede eliminar el penalizador de un objeto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "juiblex lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 20): A voluntad: detectar magia 3/día cada uno: contagio,forma gaseosa",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "juiblex puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. juiblex recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atacar",
+        "en": ""
+      },
+      "description": {
+        "es": "Juiblex realiza un ataque de látigo ácido. Toque corruptor (cuesta 2 acciones). Ataque con arma cuerpo a cuerpo: +14 a impactar, alcance 3 m, una criatura. Impacto: 21 (4d6 +7) de daño de veneno y el objetivo queda cubierto de limo. Hasta que se elimine el limo con una acción, el objetivo está envenenado y cualquier criatura, excepto Jos cienos, quedará envenenada mientras esté a 3 m o menos del objetivo.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "También conocido como el Señor sin Rostro y el Cieno Famélico en grimorios antiguos,Juiblex es el señor demoníaco de limos y cienos, una criatura nociva a la que no le preocupan las estratagemas ni los planes de otros de su calaña. Su único objetivo es consumir, digerir y convertir la materia viva en copias de su ser.\n\nJuiblex es un auténtico horror, un amasijo de limo borboteante negro y verde, con unos brillantes ojos rojos que flotan y se mueven por su interior. Puede alzarse hasta los 6 m de altura mientras ataca con sus pseudópodos pringosos para arrastrar a sus víctimas hacia él. Las criaturas consumidas por Juiblex acaban siendo aniquiladas.\n\nJ:-.a guarida de juiblex\n\nLa guarida principal dejuiblex se conoce como los Pozos de Cieno, un reino quejuiblex comparte con Zuggtmoy (que también aparece en este libro). Esta capa del Abismo, también conocida como Sbedaklah, es una ciénaga burbujeante de lodo fétido. El paisaje está cubierto de amplias extensiones de limos corrosivos y de los mares de cieno emergen extrañas formas orgánicas bajo las órdenes dejuiblex.\n\nEl valor de desafío dejuiblex es de 24 (62000 PX) mientras está en su guarida.\n\nACCIONES EN GUARIDA En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa),Juiblex puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos:\n\nLimo pegajoso.Juiblex llena de limo un cuadrado del terreno que pueda ver dentro de la guarida. La zona puede tener hasta 3 m de lado. Cuando el limo aparece, todas las criaturas situadas en la zona deberán superar una tirada de salvación de Fuerza con CD 21 o quedarán apresadas. Cuando una criatura entre en la zona por primera vez en un turno o termine su turno en ella, esa criatura deberá hacer la misma tirada de salvación.\n\nUna criatura apresada se quedará así mientras permanezca en la zona pegajosa o hasta que se libere. La criatura apresada o cualquier otra criatura que pueda llegar basta ella podrá usar su acción para intentar liberarse o liberarla superando una prueba de Fuerza con CD 21.\n\nEl limo dura 1 hora o hasta que se le quema con fuego. Si se le prende fuego al limo, se quema al cabo de 1 asalto. Cualquier criatura que comience su turno en el limo ardiendo recibe 22 (4d10) de daño de fuego. Limo resbaladizo.Juiblex llena de limo un cuadrado del terreno que pueda ver dentro de la guarida. La zona puede tener hasta 3 m de lado. Cuando aparece el limo, todas las criaturas que estén de pie sobre él deberán superar una tirada de salvación de Destreza con CD 21 o caerán derribadas y se deslizarán 3 m en una dirección aleatoria determinada con una tirada de un d8. Cuando una rót criatura entre en la zona por primera vez en un turno o termine su turno en ella, esa criatura deberá hacer la misma tirada de salvación.\n\nEl limo dura 1 hora o hasta que se le quema con fuego. Si se le prende fuego al limo, se quema al cabo de 1 asalto. Cualquier criatura que comience su turno en el limo ardiendo recibe 22 (4d10) de daño de fuego. Limo verde. Un limo verde (consulta la Gula del Dungeon Master) aparece en un punto del techo queJuiblex elige dentro de la guarida. El limo se desintegra al cabo de 1 hora.\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida dejuiblex está\n\nalterada por su magia, que provoca uno o más de los\n\nsiguientes efectos:\n\nAgua ácida. Las pequeñas masas de agua, como estan\n\nques o pozos, que se encuentren a 1,5 km o menos de\n\nla guarida se vuelven muy ácidas y corroen cualquier\n\nobjeto que entre en contacto con ellas.\n\nLimo. Las superficies que se encuentren a 9 km o menos\n\nde la guarida suelen estar cubiertas por una fina capa\n\nde limo resbaladizo y que se pega a cualquier cosa\n\nque lo toque.\n\nNaturaleza corrompida. A 9 km o menos de la guarida,\n\ntodas las pruebas de Sabiduría (Medicina) y Sabiduría\n\n(Supervivencia) tienen desventaja.\n\nSijuiblex muere, estos efectos se desvanecen a lo largo\n\nde 1dl0 días.\n\nEl Señor sin Rostro otorga capacidades especiales a sus\n\nseguidores. Los súbditos menores podrán obtener el atri\n\nbuto Movimiento Líquido. Los devotos más comprometidos\n\ncon el cieno podrán conseguir el atributo Órganos Viscosos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

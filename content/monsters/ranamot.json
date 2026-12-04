@@ -1,0 +1,132 @@
+{
+  "id": "monster-ranamot",
+  "slug": "ranamot",
+  "name": {
+    "es": "Ranamot",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "161 (14d12 + 70)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 23,
+    "dex": 13,
+    "con": 20,
+    "int": 2,
+    "wis": 12,
+    "cha": 5
+  },
+  "savingThrows": {
+    "es": "Con +9, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +9, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "fuego, relámpago",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 19 ldiomas: -",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": ""
+      },
+      "description": {
+        "es": "El ranamot puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Susceptibilidad a las Descargas",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el ranamot recibe daño de relámpago, su velocidad se reduce a la mitad y tiene desventaja en las tiradas de salvación de Destreza hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El ranamot realiza un ataque de mordisco y dos con sus tentáculos, y puede realizar un ataque con su lengua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo:+10 a impactar, alcance 1,5 m, un objetivo. Impacto: 22 (3d10 +6) de daño perforante y el objetivo será engullido si es una criatura Mediana o más pequeña. Una criatura engullida está cegada y apresada, tiene cobertura completa contra los ataques y otros efectos fuera del ranamot y recibe 10 (3d6) de daño de ácido al principio de cada uno de los turnos del ranamot. El ranamot puede tener hasta dos criaturas en la garganta. Si el ranamot.-ecibe 20 o más de daño en un solo turno por parte de una criatura que esté dentro de él, deberá superar una tirada de salvación de Constitución con CD 20 al final de ese turno o regurgitará a todas las criaturas engullidas, que caen derribadas en un espacio a 3 m o menos del ranamot. Si el ranamot muere, cualquier criatura engullida dejará de estar apresada por él y podrá gastar 3 m de movimiento para escapar del cadáver, del que saldrá derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 6 m, un objetivo. Impacto: 19 (3d8 +6) de daño contundente y el objetivo quedará agarrado (CD 16 para escapar) si es una criatura Enorme o más pequeña. Hasta que el agarre termine, el ranamot no podrá usar este tentáculo contra otro objetivo. El ranamot tiene cuatro tentáculos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lengua",
+        "en": ""
+      },
+      "description": {
+        "es": "El ranamot hace objetivo a una criatura Mediana o más pequeña que pueda ver a 6 m o menos de él. El objetivo deberá hacer una tirada de salvación de Fuerza con CD 18. Si la falla, será arrastrado a un espacio sin ocupar a 1,5 m del ranamot.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un ranamot es un depredador anfibio del tamaño de un elefante. Habita en pantanos y tiene cuatro tentáculos, una piel gruesa y gomosa, unas fauces llenas de colmillos con una lengua prensil y un apéndice extensible con tres ojos bulbosos que miran en diferentes direcciones.\n\nLos ranamots no son criaturas de este mundo. Un diario escrito supuestamente por el mago Lum hace mucho tiempo describe las extrañas cámaras cilíndricas de metal enterradas en el suelo de las que emergieron los ranamots, pero no existen testimonios fiables sobre la existencia de tales lugares.\n\nCada pocos años, un ranamot puede poner un huevo fértil sin aparearse, pero no se preocupa por él y podría incluso devorar a la cría. Por tanto, la supervivencia de un ranamot recién nacido depende de que su progenitor, indiferente a él, lo abandone. Desde que es una cría, el ranamot devora indiscriminadamente a otras criaturas de su dominio pantanoso y no para de crecer hasta alcanzar su tamaño final después de varios meses. Aprende a ocultar su cuerpo gigantesco en estanques de aguas turbias y solo asoma sus apéndices oculares, que usa para detectar a las criaturas cercanas. Cuando una presa se acerca, el ranamot sale de su estanque agitando los tentáculos y la lengua. Puede agarrar a varios objetivos a la vez; apresa a uno de ellos con la lengua para devorarlo y, con los demás tentáculos, mantiene a raya al resto.\n\nSi unos bullywugs (consulta el Manual de Monstruos) se topan con un ranamot, podrían considerarlo un dios y hacer todo lo posible para convencerlo de que les siga hacia su guarida. Los bullywugs pueden comunicarse con él a un nivel básico y domado (hasta cierto punto) ofreciéndole comida, por lo que la bestia quizá solo devore a unos pocos antes de seguir al resto. Los bullywugs le llevan comida a modo de ofrenda, le proporcionan una guarida cómoda, lo protegen de cualquier daño y procuran que todas sus crías alcancen la madurez.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

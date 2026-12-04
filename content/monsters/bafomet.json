@@ -1,0 +1,187 @@
+{
+  "id": "monster-bafomet",
+  "slug": "bafomet",
+  "name": {
+    "es": "Bafomet",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "caótico malvado",
+    "en": ""
+  },
+  "armorClass": 22,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "319 (22d12 + 176)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 30,
+    "dex": 14,
+    "con": 26,
+    "int": 18,
+    "wis": 24,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +9, Con +15, Sab +14",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +17, Percepción +14",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; contundente, cortante y perforante de ataques no mágicos; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 24",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Recordar Laberinto",
+        "en": ""
+      },
+      "description": {
+        "es": "Bafomet puede recordar perfectamente cualquier camino que haya recorrido y es inmune al conjuro laberinto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Bafomet puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "Bafomet tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Bafomet realiza un ataque de mordisco, uno de cornada y otro con Hiendecorazones. También usa su presencia aterradora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cornada",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +17 a impactar, alcance 3 m, un objetivo. Impacto: 17 (2d6 +10) de daño perforante. Si Bafomet recorre al menos 3 m en línea recta hacia el objetivo justo antes del impacto, le inflige 16 (3d10) de daño perforante adicional. Si el objetivo es una criatura, deberá superar una tirada de salvación de Fuerza con CD 25 o será empujada hasta 3 m y caerá derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hiendecorazones",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +17 a impactar, alcance 4,5 m, un objetivo. Impacto: 21 (2d10 +10) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +17 a impactar, alcance 3 m, un objetivo. Impacto: 19 (2d8 +10) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Bafomet lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 18): 3/día cada uno: disipar magia, dominar bestia, laberinto, muro de piedra 1/día: teletransporte",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia aterradora",
+        "en": ""
+      },
+      "description": {
+        "es": "Todas las criaturas a elección de Bafomet que estén a 36 m o menos de él y sean conscientes de su presencia deberán superar una tirada de salvación de Sabidurfa con CD 18 o quedarán asustadas de él durante 1 minuto. Una criatura asustada puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Estas tiradas de salvación posteriores tienen desventaja si Bafomet está en la línea de visión de la criatura. Si una criatura supera cualquiera de estas tiradas de salvación o el efecto termina para ella, será inmune a la presencia aterradora de Bafomet durante las siguientes 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Bafomet puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Bafomet recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ataque con Hiendecorazones",
+        "en": ""
+      },
+      "description": {
+        "es": "Bafomet realiza un ataque con Hiendecorazones. Carga (cuesta 2 acciones). Bafomet se mueve hasta su velocidad sin provocar ataques de oportunidad y luego realiza un ataque de cornada.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "El credo de Bafomet, Rey Astado y Príncipe de las Bestias, es que la civilización representa la debilidad y la brutalidad es la fuerza. Es adorado por quienes desean acabar con todo rastro de civismo y desatar sus naturalezas bestiales, pues Bafomet aspira a crear un mundo sin restricciones en el que las criaturas vivan según sus deseos más sanguinarios.\n\nLas sectas dedicadas a Bafomet emplean laberintos y nudos complejos como emblemas, crean Jugares secretos para recrearse (incluidos laberintos del tipo que gusta a su señor) y sus altares profanos están decorados con coronas y armas de hierro y latón manchadas de sangre.\n\nCon el tiempo, la influencia de Bafomet corrorhpe a sus sectarios, cuyos ojos se inyectan de sangre y su pelo se vuelve duro y grueso. Finalmente, de la frente del sectario crecen unos pequeños cuernos. Con el tiempo, un sectario devoto podría transformarse por completo en un mi nota uro, lo que se considera el mayor regalo del Príncipe de las Bestias.\n\nBafomet semeja un temible minotauro de 6 m de altura con seis cuernos de hierro, y en sus ojos rojos arde una luz infernal. Aunque está poseído de un ansia de sangre bestial, también tiene un intelecto cruel y astuto dedicado a subvertir toda civilización.\n\nBafomet empuña una enorme guja llamada Hiendecorazones y también carga contra sus enemigos y los destroza con sus cuernos, pisoteándolos contra el suelo y desgarrándolos con sus dientes como una bestia.\n\nLa guarida de bafomet\n\nLa guarida de Bafomet es su palacio, el Lyktion, que está en la capa del Abismo conocida como el Laberinto Infinito. Enclavado en Jos pasadizos retorcidos de este laberinto que abarca todo un plano, el Lyktion se mantiene en un estado inmaculado y está rodeado por un foso construido en forma de laberinto tridimensional. El propio palacio es una estructura gigantesca cuyo interior es igual de laberíntico que el plano en el que se encuentra. Está habitado por minotauros, goristros y quasits, todos los cuales aparecen en el Manual de Monstruos.\n\nACCIONES EN GUARIDA En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), Bafomet puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos:\n\nInver tir la gravedad. Bafomet elige una sala de la guarida que no tenga ninguna dimensión de más de 30 m. Hasta la siguiente posición 20 del orden de iniciativa, la gravedad se invierte en esa sala. Las criaturas o los objetos que estén allí cuando suceda caerán en la dirección en la que atraiga ahora la gravedad, a no ser que tengan algún medio de permanecer en el aire. Bafomet puede ignorar la inversión de la gravedad si está en la sala, aunque le gusta emplear esta acción para aterrizar en un techo y atacar a los objetivos que estén volando cerca de éL Sala ilusoria. Bafomet lanza espejismo arcano, que afecta a una sala de la guarida que no tenga ninguna dimensión de más de 30 m. El efecto acabará en la siguiente posición 20 del orden de iniciativa. El Carisma es la aptitud mágica de Bafomet para lanzar este conjuro. Sellar el camino. Bafomet sella una puerta u otra entrada dentro de la guarida. La abertura debe estar sin ocupar. Se rellenará con piedra maciza durante 1 minuto o hasta que Bafomet vuelva a realizar esta acción en guarida.\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida de Bafomet\n\nestá alterada por su magia, que provoca uno o más de los\n\nsiguientes efectos:\n\nBestias asustadas. Las bestias que se encuentren a 1,5 km\n\no menos de la guarida estarán asustadas y desorientadas,\n\ncomo si se encontraran bajo la amenaza constante de que\n\nlas estuvieran cazando, y podrían atacar o entrar en\n\npánico incluso sin ninguna amenaza visible cerca.\n\nLaberintos vegetales. La vida vegetal a 1,5 km o menos\n\nde la guarida crece frondosa y forma muros de árboles,\n\nsetos y otras plantas que crean pequeños laberintos.\n\nReino cautivador. A 9 km o menos de la guarida,\n\ntodas las pruebas de Carisma (Persuasión) y Carisma\n\n(Interpretación) tienen desventaja, y todas las pruebas\n\nde Carisma (Engaño) y Carisma (Intimidación) tienen\n\nventaja.\n\nSi Bafomet muere, estos efectos se desvanecen a lo largo\n\nde ldlO días.\n\nSectarios de bafomet\n\nBafomet otorga capacidades especiales a sus seguidores. Todos sus devotos ganan el atributo Recordar Laberinto que se explica a continuación. Concede a sus seguidores menores el atributo Rastreador Certero y Jos líderes de las sectas ganan el atributo Incitar a los Cazadores.\n\nRecordar Laberinto. Esta criatura puede recordar perfectamente cualquier camino que haya recorrido.\n\nRastreador Certero. Como acción adicional, esta criatura crea mágica mente un enlace psíquico con una criatura a la que pueda ver. Durante la siguiente hora, como acción adicional, esta criatura averigua la distancia actual a la que está el objetivo y en qué dirección se encuentra si está en el mismo plano de existencia. El enlace finaliza si esta criatura queda incapacitada o si usa esta habilidad con un objetivo distinto.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

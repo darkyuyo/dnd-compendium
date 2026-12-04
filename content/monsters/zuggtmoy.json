@@ -1,0 +1,179 @@
+{
+  "id": "monster-zuggtmoy",
+  "slug": "zuggtmoy",
+  "name": {
+    "es": "Zuggtmoy",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "caótica malvada",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "304 (32d10 + 128)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 15,
+    "con": 18,
+    "int": 20,
+    "wis": 19,
+    "cha": 24
+  },
+  "savingThrows": {
+    "es": "Des +9, Con +11, Sab +11",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +11",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frro, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; contundente, cortante y perforante de ataques no mágicos; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 21",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatra 36 m",
+    "en": ""
+  },
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Zuggtmoy puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "Zuggtmoy tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Zuggtmoy realiza cuatro ataques con sus pseudópodos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pseudópodo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +13 a impactar, alcance 3 m, un objetivo. Impacto: 15 (2d8 +6) de daño de fuerza más 9 (2d8) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Zuggtmoy lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 22): A voluntad: detectar magia, localizar animales o plantas 3jd(a cada uno: crecimiento vegetal, disipar magia, enmarañar 1/día cada uno: excursión etérea, teletransporte",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Esporas de control mental (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Zuggtmoy libera esporas que estallan en una nube que llena una esfera de 6 m de radio centrada en ella y que permanece durante 1 minuto. Todos los humanoides y las bestias situados en la nube cuando esta aparezca o que entren en ella después deberán hacer una tirada de salvación de Sabidurfa con CD 19. Si la supera, una criatura no podrá ser infectada por estas esporas durante 24 horas. Si la falla, la criatura estará infectada por una enfermedad llamada \"influencia de Zuggtmoy\" durante 24 horas. Mientras esté infectada de esta forma, la criatura estará hechizada por Zuggtmoy y no podrá reinfectarse con estas esporas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Esporas de infestación (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Zuggtmoy libera esporas que estallan en una nube que llena una esfera de 6 m de radio centrada en ella y que permanece durante 1 minuto. Cualquier criatura situada en la nube cuando esta aparezca o que entre en ella después deberá hacer una tirada de salvación de Constitución con CD 19. Si la supera, no podrá ser infectada por estas esporas durante 24 horas. Si la falla, la criatura estará infectada por una enfermedad llamada \"esporas de Zuggtmoy\", que dura hasta que la criatura es curada o muere. Mientras esté infectada de esta manera, la criatura no podrá reinfectarse y deberá repetir la tirada de salvación al final de cada 24 horas; si la supera, se librará del efecto. Si la falla, el cuerpo de la criatura infectada va siendo ocupado lentamente por un crecímiento fúngico, y después de tres fallos muere y es reanimada como un siervo espora si es un tipo de criatura que lo pueda ser (consulta la sección \"Micónidos\" del Manual de Monstruos).",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Servidumbre protectora",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando una tirada de ataque impacte a Zuggtmoy, una criatura a 3 m o menos de ella que esté hechizada por ella recibirá el impacto en su lugar.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Zuggtmoy puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Zuggtmoy recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atacar",
+        "en": ""
+      },
+      "description": {
+        "es": "Zuggtmoy hace un ataque con sus pseudópodos. Ejercer voluntad. Una criatura hechizada por Zuggtmoy a la que esta pueda ver debe usar su reacción, si dispone de ella, para moverse hasta su velocidad según le indique Zuggtmoy o para realizar un ataque con arma contra un objetivo que ella le indique.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Zuggtmoy, la Reina Demonio de los Hongos, Señora de la Podredumbre y la Descomposición, es una criatura alienígena cuyo único deseo es infectar a los vivos con esporas, transformarlos en sus sirvientes sin cerebro y, finalmente, convertirlos en anfitriones en descomposición de las setas, los mohos y otros hongos que engendra.\n\nZuggtmoy es totalmente inhumana, pero puede moldear su forma fungoide y dotarla de un aspecto aproximado al de un bípedo, como la figura esquelética que se muestra en grimorios y obras de arte antiguas, envuelta y recubierta por micelios y líquenes. En efecto, gran parte de su aspecto y su comportamiento, así como los de sus siervos, es una burla a la vida mortal y sus múltiples facetas.\n\nNo es raro que los sectarios de Zuggtmoy la sigan sin saberlo. La mayoría están infectados por hongos en menor o mayor grado, ya sea por la inhalación de las esporas de la reina, que controlan la mente, o por haber sido transformados hasta un punto en el que carne y hongo se han vuelto uno. Dichos sectarios son extensiones fúngicas de la voluntad de la Reina Demonio. Su devoción puede comenzar con las promesas aparentemente inofensivas que ofrecen esporas y hongos exóticos, pero pronto consume su cuerpo y su alma.\n\nLa guarida de zuggtmoy\n\nLa guarida principal de Zuggtmoy es su palacio en Shedaklah. Consta de dos docenas de inmensas setas de color amarillo pálido y marrón rancio. Estos inmensos hongos son algunos de los mayores que existen y están rodeados por un campo de bejines addicos y vapores venenosos. Los hongos están interconectados por puentes de políporos y en sus gomosos tallos hay horadadas incontables cámaras.\n\nACCIONES EN GUARIDA En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), Zuggtmoy puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos:\n\nDesatar esporas. Zuggtmoy usa sus esporas de infestación o sus esporas de control mental, centradas en una seta u otro hongo de su guarida en vez de en sí misma. Invocar hongos. Zuggtmoy hace que cuatro esporas de gas u hongos violeta (ambos en el Manual de Monstruos) aparezcan en espacios sin ocupar que ella elija dentro de la guarida. Se desvanecen tras 1 hora. Reagrupar a las plantas. Hasta cuatro criaturas de tipo planta que sean amistosas con Zuggtmoy y que ella pueda ver podrán usar sus reacciones para moverse hasta su velocidad y realizar un ataque con arma.\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida de Zuggtmoy\n\nestá alterada por su magia, que provoca uno o más de los\n\nsiguientes efectos:\n\nInfestación fúngica. Mohos y hongos crecen sobre las\n\nsuperficies a 9 km o menos de la guarida, incluso donde\n\nnormalmente no podrían brotar.\n\nNaturaleza corrompida. A 9 km o menos de la guarida,\n\ntodas las pruebas de Sabiduría (Medicina) y Sabiduría\n\n(Supervivencia) tienen desventaja.\n\nVegetación mutan te. La vegetación a 1,5 km o menos de\n\nla guarida se ve infestada por hongos parásitos y muta\n\nlentamente a medida que se ve superada.\n\nSi Zuggtmoy muere, estos efectos se desvanecen a lo largo\n\nde ldlO días.\n\nSectarios de zuggtmoy\n\nLos sectarios de Zuggtmoy son principalmente víctimas inconscientes de las extrañas esporas de los hijos de Zuggtmoy. Las esporas se meten en el interior del cerebro de una víctima y la convierten en un servidor fanático. Cada víctima gana el atributo Beso de las Esporas.\n\nBeso de las Esporas. Esta criatura es inmune a los estados de asustado y hechizado. Además, si sus puntos de golpe se reducen a 0, todas las criaturas que estén a 3 m o menos de ella recibirán una cantidad de daño de veneno igual a su cantidad de Dados de Golpe.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

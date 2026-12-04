@@ -1,0 +1,177 @@
+{
+  "id": "monster-gerion",
+  "slug": "gerion",
+  "name": {
+    "es": "Gerión",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "legal malvado",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "300 (24d12 + 144)",
+  "speed": {
+    "es": "9 m, volar 15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 17,
+    "con": 22,
+    "int": 19,
+    "wis": 16,
+    "cha": 23
+  },
+  "savingThrows": {
+    "es": "Des +10, Con +13, Sab +10, Car +13",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +13, Intimidación +13, Percepción +10",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "frío, fuego, veneno; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 20",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "22",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "Gerión recupera 20 puntos de golpe al principio de su turno. Si recibe daño radiante, este atributo no funcionará al principio de su siguiente turno. Gerión solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Gerión puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "Gerión tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Gerión realiza un ataque con sus garras y otro con su aguijón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 6 m, una criatura. Impacto: 14 (2d4 +9) de daño de fuerza y el objetivo deberá superar una tirada de salvación de Constitución con CD 21 o recibirá 13 (2dl2) de daño de veneno y quedará envenenado hasta que complete un descanso corto o largo. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual a la mitad del daño de veneno recibido. La reducción dura hasta que se elimine el estado de envenenado. El objetivo muere si sus puntos de golpe máximos se reducen a 0.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 4,5 m, un objetivo. Impacto: 23 (4d6 +9) de daño de frío. Si el objetivo es Grande o más pequeño, quedará agarrado (CD 24 para escapar) y apresado hasta que el agarre termine. Gerión solo puede agarrar una criatura a la vez. Si el objetivo ya está agarrado por Gerión, recibe 27 (6d8) de daño de frío adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Gerión lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 21): A voluntad: alterar el propio aspecto (puede volverse Mediano al cambiar su apariencia), detectar magia, invisibilidad (solo lanzador), localizar objeto, muro de hielo, sugestión, tormenta de hielo 1/día: destierro",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "Gerión se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 36m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Gerión puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Gerión recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Gerión hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 23 o, hasta el final de su siguiente turno, quedará asustado de Gerión. Teletransporte. Gerión utiliza su teletransporte. Aguijonazo raudo (cuesta 2 acciones). Gerión realiza un ataque con su aguijón.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Gerión está enzarzado en una pugna interminable contra Levistus por el control de Estigia. Los dos llevan siglos luchando y han derrocado al otro en innumerables ocasiones. En la actualidad, el señor de Estigia es Levistus, que está aprisionado en un gigantesco bloque de hielo por obra de Asmodeo. Aprovechando la coyuntura, Gerión está reuniendo a sus seguidores con la esperanza de que esta sea su oportunidad de destronar a su rival acérrimo.\n\nEntre los archidiablos, Gerión es famoso por sus capacidades marciales. Es un cazador feroz, un rastreador implacable y un guerrero que no duda en participar con sus tropas en la batalla, pues adora hendir la carne y el acero con sus garras y saborear la sangre de sus enemigos. Sin embargo, la ferocidad de Gerión también ha limitado su capacidad de recabar almas y forjar una jerarquía efectiva. Los sabios que estudian los Nueve Infiernos creen que la batalla por el control de Estigia es una prueba organizada por Asmodeo con el objetivo de purgar los peores impulsos de Gerión y Levistus... o de descubrir a alguien lo bastante competente como para reemplazar a ambos.\n\nLa guarida de gerión\n\nGerión ha recuperado recientemente su antigua fortaleza, Acero Gélido, un extenso complejo que se eleva en el corazón helado de Estigia. Vaga por sus pasillos escupiendo juramentos de venganza contra Asmodeo y urdiendo planes para hacerse con el poder de Levistus.\n\nEl valor de desafío de Gerión es de 23 (50000 PX) mientras está en su guarida.\n\nACCIONES EN GUARIDA En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), Gerión puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos:\n\nAtaduras aborrecibles. Gerión hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 21 o quedará apresado durante 1 minuto. Para librarse del efecto, el objetivo puede infligir daño a uno o más de sus aliados. Desterrar. Gerión lanza el conjuro destierro.\n\nRáfaga gélida. Gerión hace que una ráfaga gélida brote del suelo en un punto que pueda ver a 36 m o menos de él. El frío crea un cubo de 3 m de lado centrado en ese punto. Todas las criaturas situadas en la zona deberán superar una tirada de salvación de Constitución con CD 21 o recibirán 28 (8d6) de daño de frío.\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida de Gerión está\n\nalterada por su magia, que provoca uno o más de los siguien\n\ntes efectos:\n\nGritos atormentadores. A 1,5 km o menos de la guarida\n\nse oyen gritos y aullidos. Toda criatura que finalice un\n\ndescanso corto o largo en la zona deberá superar una\n\ntirada de salvación de Sabiduría con CD 21 o no obtendrá\n\nningún beneficio con el descanso.\n\nPortales infernales. Las criaturas inteligentes a 1,5 km\n\no menos de la guarida ven con frecuencia portales relu\n\ncientes que conducen a lugares que consideran seguros.\n\nQuienes atraviesen un portal acabarán en algún lugar\n\nde Estigia.\n\nViento glacial. A 1,5 km o menos de la guarida soplan\n\nfuertes vientos gélidos.\n\nSi Gerión muere, estos efectos se desvanecen a lo largo\n\nde ldlO días.\n\nSectarios de gerión\n\nGerión otorga capacidades especiales a sus seguidores. Los miembros de la secta pueden obtener el atributo Golpe Aplastante. Los líderes también pueden obtener el atributo Fuerza Indómita.\n\nGolpe Aplastante (se recarga tras un descanso corto o largo). Como acción adicional, la criatura gana un bonificador a la tirada de daño de su siguiente tirada de ataque con arma cuerpo a cuerpo que impacte durante el próximo minuto. El bonificador es igual a su modificador por Fuerza (mínimo de +1).\n\nFuerza Indómita (recarga 5-6). Como reacción al recibir daño, esta criatura puede tirar 1 d10 y restar el resultado al daño recibido.\n\nVariante: toque de cuerno\n\nGerión puede tener una acción que le permite invocar mino tauros.\n\nToque de cuerno (1/día). Gerión hace sonar su cuerno, lo que invoca 5d4 minotauros (consulta el Manual de Monstruos) en espacios sin ocupar de su elección a 180 m o menos de él. Los minotauros tiran iniciativa nada más aparecer y obedecen sus órdenes. Permanecen hasta que mueran o hasta que Gerión use una acción para desconvocar a algunos o a todos.\n\nNo es fácil pasar por alto a un giff, pues estos seres corpulentos miden algo más de 2 m de altura y tienen cabeza de hipopótamo. En el espacio salvaje y sus puertos asociados, la ocupación principal de los giffs es la de mercenarios espaciales. Estas tropas son conocidas por su entrenamiento marcial y su predilección por los explosivos y suelen estar armadas con pistolas y mosquetes relucientes. El perfil de esta página es el de uno de dichos mercenarios.\n\nEn la sociedad de los viajeros espaciales giffs, todo se articula en función de una jerarquía militar. Desde la cuna hasta la tumba, cada cual tiene su rango y los ascensos no dependen de la veteranía, sino que los otorgan los superiores como recompensa por el valor demostrado.\n\nMuchos regimientos de giffs se especializan en el uso de mosquetes y granadas. Cuanto mayor sea la explosión, más brillante sea el fogonazo y más denso sea el humo producido, mayor será la gloria del soldado que empuña el arma. Es bien sabido que los mercenarios giffs aceptan pagos en barriles de pólvora en lugar de oro, gemas u otra divisa.\n\nBarriles de pólvora\n\nAdemás de sus armas de pólvora personales, los barcos y las compañías mercenarias de los giffs llevan barriles con pólvora adicional. En caso de emergencia o de necesitar una gran explosión, se puede detonar un barril entero. Para ello, un giff prende la mecha del barril y luego lo lanza hasta 4,5 m como parte de la misma acción. El barril explota al principio del siguiente turno del giff. Todas las criaturas que estén a 6 m o menos del barril cuando explote deberán realizar una tirada de salvación de Destreza con CD 12. Si la fallan, recibirán 24 (7d6) de daño de fuego y serán derribadas. Si la superan, recibirán la mitad de ese daño y no serán derribadas.\n\nEl resto de barriles de pólvora a 6 m o menos de un barril que explote tienen un 50% de probabilidad de estallar también. Determina esto solo una vez por turno, sin importar cuántos barriles exploten a su alrededor.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

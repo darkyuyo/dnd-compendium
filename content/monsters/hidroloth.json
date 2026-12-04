@@ -1,0 +1,172 @@
+{
+  "id": "monster-hidroloth",
+  "slug": "hidroloth",
+  "name": {
+    "es": "Hidroloth",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (yugoloth)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "hitPoints": "135 (18d8 + 54)",
+  "speed": {
+    "es": "6 m, nadar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 21,
+    "con": 16,
+    "int": 19,
+    "wis": 10,
+    "cha": 14
+  },
+  "skills": {
+    "es": "Percepción +4, Perspicacia +4",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "fuego",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frlo, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "ácido, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 18 m, visión en la oscuridad 18 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, infernal, telepatla 18 m",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": ""
+      },
+      "description": {
+        "es": "El hidroloth puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Memoria Fiable",
+        "en": ""
+      },
+      "description": {
+        "es": "El hidroloth es inmune a las aguas del rlo Estigio, a si como a cualquier efecto que fuera a robarle o cambiar sus recuerdos o detectar o leer sus pensamientos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mógica",
+        "en": ""
+      },
+      "description": {
+        "es": "El hidroloth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ventaja Acuótica",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras esté sumergido en un líquido, el hidroloth tiene ventaja en las tiradas de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El hidroloth realiza dos ataques con sus garras o mordisco. Puede sustituir un ataque por un uso de lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 1,5 m, un objetivo. Impacto: 14 (2d8 + S) de daño de fuerza más 9 (2dl0) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 1,5 m, un objetivo. Impacto: 16 (2d10 +5) de daño de fuerza más 9 (2dl0) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El hidroloth lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 16): A voluntad: detectar magia, disipar magia, invisibilidad (solo lanzador), oscuridad 3/día cada uno: controlar agua, corona de la locura, sugestión, terror",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Robo de recuerdos (1/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El hidroloth hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo recibe 14 (4d6) de daño psíquico y deberá hacer una tirada de salvación de Inteligencia con CD 16. Si la supera, el objetivo será inmune al robo de recuerdos del hidroloth durante 24 horas. Si la falla, perderá todas sus competencias, no podrá lanzar conjuros, no entenderá ningún idioma y, si sus puntuaciones de Inteligencia y Carisma son superiores a 5, bajarán a 5. Cada vez que el objetivo finalice un descanso largo, podrá repetir la tirada de salvación y, si tiene éxito, se librará del efecto. Si le lanzan un conjuro de levantar maldición o restablecimiento mayor, el efecto acabará antes.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "El hidroloth se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 18 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Al igual que las aguas del río Estigio que habitan, los hidroloths roban los recuerdos de las criaturas a las que atacan con el fin de entregar estos pensamientos al señor al que sirvan en ese momento. Los hidroloths también se deleitan al encontrar objetos perdidos, sobre todo los que han acabado en las profundidades del río.\n\nSi hablamos de ataques anfibios o conflictos bajo el agua, Jos hidroloths no tienen rivales entre los yugoloths. A veces se ofrecen a atacar y hundir barcos o saquear asentamientos costeros a cambio de una contraprestación.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

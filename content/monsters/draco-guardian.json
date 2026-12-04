@@ -1,0 +1,93 @@
+{
+  "id": "monster-draco-guardian",
+  "slug": "draco-guardian",
+  "name": {
+    "es": "Draco guardián",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Dragón",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "52 (7d8 + 21)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 11,
+    "con": 16,
+    "int": 4,
+    "wis": 10,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Percepción +2",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende dracónico, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El draco guardián realiza un ataque de mordisco y uno con su cola.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cola",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de dat1o contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d8 +3) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un draco guardián es una criatura reptiliana creada a partir de escamas de dragón mediante un ritual extraño y espeluznante. Un draco bien entrenado es obediente, territorial y puede obedecer órdenes simples, por lo que es un magnífico guardián.\n\nLa secta de Tiamat lleva a cabo rituales para crear a estas criaturas, y lo mismo hacen otros grupos que tienen grandes conocimientos arcanos y un vínculo con los dragones. Para completar el ritual se requiere la ayuda de un dragón cromático, que participa en él para recompensar a sus aliados o adoradores con un sirviente valioso.\n\nEl ritual, que dura varios días, requiere 5 kg de escamas de dragón frescas (donadas por el dragón aliado con el grupo), una gran cantidad de carne fresca y un caldero de hierro. Al finalizar el proceso, del caldero emerge un huevo Pequeño que eclosiona al cabo de pocas horas.\n\nEl draco guardián recién nacido forja un vínculo con la primera criatura que lo alimenta (generalmente, la que planea entrenarlo). La bestia no deja de ser violenta, pero confía en su amo. Alcanza su tamaño máximo al cabo de dos o tres semanas, el tiempo suficiente para entrenarlo, y se le puede enseñar a hacer lo mismo que a un perro guardián.\n\nUn draco guardián se asemeja al tipo de dragón con cuyas escamas fue creado, pero no tiene alas y es pequeño y musculoso. No puede reproducirse y sus escamas no pueden usarse para crear otros dracos guardianes.\n\nVariante: dragos cromáticos\n\nCada tipo de escama de los dragones cromáticos crea un draco guardián similar a su progenitor, pero sin alas, más pequeño y con habilidades únicas. Estas características especiales se explican a continuación.\n\nDraco guardián azul. El draco tiene una velocidad excavando de 6 m y resistencia al daño de relámpago.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

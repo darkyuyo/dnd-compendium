@@ -1,0 +1,121 @@
+{
+  "id": "monster-saga-annis",
+  "slug": "saga-annis",
+  "name": {
+    "es": "Saga annis",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "90 (12d10 + 24)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 12,
+    "con": 14,
+    "int": 13,
+    "wis": 14,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Con +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engallo +5, Percepción +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "fr(o",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, gigante, silvano",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La annis realiza un ataque de mordisco y dos con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 15 (3d6 +5) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 15 (3d6 +5) de daño perforan te.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abrazo aplastante",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 36 (9d6 +5) de daño contundente y el objetivo quedará agarrado (CD 15 para escapar) si es una criatura Grande o más pequeña. Hasta que el agarre termine, el objetivo recibirá 36 (9d6 +5) de daño contundente al principio de cada uno de los turnos de la saga. La saga no puede realizar ataques mientras esté agarrando así a una criatura.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "La saga lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13): 3Jdla cada uno: disfrazarse (incluida la forma de un humanoide Mediano), nube de oscurecimiento",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los sacerdotes guerreros veneran a las deidades de la guerra, la protección y la estrategia. Planifican tácticas, lideran a los soldados en batalla, se enfrentan a lanzadores de conjuros enemigos y cuidan a los heridos. Los sacerdotes guerreros pueden dirigir un ejército o actuar como la mano derecha de un señor de la guerra (aparece en este libro) en el campo de batalla.\n\nLos sacerdotes suelen utilizar como ornamento un símbolo de su fe. Puedes tirar en la tabla \"Símbolos sagrados de sacerdotes guerreros\" o elegir el que más convenga para tu campaña.\n\nSíMBOLOS SAGRADOS DE SACERDOTES\n\nSímbolo sagrado d8 Vial de líquido iridiscente.\n\nAntorcha tallada para que parezca que la mano\n\no un ánfora.\n\nSaga annis\n\nLas sagas annis se guarecen en las montañas o las colinas. Estas sagas jorobadas son las de mayor tamaño y más físicamente imponentes de su raza, y miden unos 2,5 m de altura. Pueden hacer pedazos a un humanoide adulto sin problemas, pero les encanta cazar a los jóvenes, ya que prefieren su carne a cualquier otra.\n\nLas sagas annis dejan pruebas de su crueldad en las lindes de los bosques y otras zonas que consideran suyas para sembrar el terror y la desconfianza en las aldeas y los asentamientos de las cercanías. Para una saga annis, no hay nada más dulce que paralizar de miedo una comunidad que solfa estar llena de vida, de forma que la gente nunca se atreva a salir de noche, se reciba con sospecha a los forasteros y los padres adviertan a sus hijos: \"Sed buenos o se os llevará la annis\".\n\nCuando una annis se siente especialmente cruel, la saga adopta el aspecto de una amable anciana o anciano, se acerca a un niño en un lugar apartado y le entrega un símbolo de hierro (se describe debajo), mediante el cual el niño puede contarle a la saga un secreto mágicamente. Con el tiempo, la \"abuelita\" o el \"abuelito\" convence al niño de que está bien hacer malas acciones, comenzando por romper cosas o salir sin permiso y luego aumentando hasta empujar a alguien por las escaleras o prender fuego a una casa. Finalmente, la familia y la comunidad del niño, aterrorizadas, deben tomar decisiones dolorosas sobre qué hacer con ese joven aparentemente cruel.\n\nAl igual que las sagas annis traban amistad con niños para corromperlos, también pueden adoptar un grupo de ogros, trolls u otras criaturas (ogros y trolls aparecen en el Manual de Monstruos) e imponer su mando sobre ellos mediante la fuerza bruta, el insulto y la superstición.\n\nSímbolo de hierro\n\nUna saga annis puede arrancarse uno de sus dientes o sus uñas de hierro y pasar 1 minuto moldeándolo y puliéndolo hasta darle la forma de una moneda, un anillo o un espejo diminuto. Después, cualquier criatura que sostenga este simbo/o de hierro podrá mantener una conversación en voz baja con la saga, siempre que esa criatura y la saga estén a 15 km b menos la una de la otra. Cuando la saga hable a través del símbolo, el portador podrá escuchar el susurro, pero no otros sonidos que haya en el lugar donde esta se encuentre. De forma similar, la saga podrá escuchar al portador del símbolo, pero no los ruidos a su alrededor.\n\nUna saga puede tener hasta tres si m bolos de hierro activos a la vez. Como acción, la saga puede discernir la dirección en la que se encuentran estos símbolos activos y la distancia aproximada hasta ellos. La saga puede desactivar cualquiera de estos símbolos a cualquier distancia (no requiere acción), tras lo cual el símbolo conservará su forma actual, pero perderá toda su magia.\n\nAquelarres de sagas\n\nUna saga annis que forme parte de un aquelarre (consulta el cuadro \"Aquelarres de sagas\" del Manual de Monstruos) tiene un valor de desafío de 8 (3900 PX).\n\n/34",
+    "en": ""
+  },
+  "source": "multiverso"
+}

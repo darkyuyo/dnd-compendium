@@ -1,0 +1,153 @@
+{
+  "id": "monster-abishai-blanco",
+  "slug": "abishai-blanco",
+  "name": {
+    "es": "Abishai blanco",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "68 (8d8 + 32)",
+  "speed": {
+    "es": "9 m, volar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 11,
+    "con": 18,
+    "int": 11,
+    "wis": 12,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Fue +6, Con +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "frío, fuego, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "dracónico, infernal, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Temerario",
+        "en": ""
+      },
+      "description": {
+        "es": "Al principio de su turno, el abishai puede obtener ventaja en todas las tiradas de ataque con arma cuerpo a cuerpo durante ese turno, pero las tiradas de ataque contra él tendrán ventaja hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad del abishai.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai realiza un ataque con sus garras, uno de mordisco y uno con su espada larga.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d8 +3) de daño de fuerza u 8 (1d10 +3) de daño de fuerza si se usa a dos manos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d10 +3) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d4 +3) de daño perforante más 3 (1d6) de daño de frío.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Represalia feroz",
+        "en": ""
+      },
+      "description": {
+        "es": "En respuesta a recibir daño, el abishai realizará un ataque de mordisco contra una criatura aleatoria que esté a 1,5 m o menos de él. Si no hay ninguna criatura dentro de su alcance, el abishai se moverá hasta la mitad de su velocidad hacia un enemigo que pueda ver, sin provocar ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Todo abishai fue en un momento dado un mortal que, de algún modo, obtuvo el favor de Tiamat antes de morir y, como recompensa, se transformó en un diablo dracónico para servir a esta diosa en los Nueve Infiernos. Cada tipo de abishai está asociado con una de las cinco cabezas de dragón de Tiamat: azul, blanco, negro, rojo y verde.\n\nTiamat despliega abishais como sus agentes y los manda a representar sus intereses en los Infiernos y por todo el multiverso. Algunos reciben tareas sencillas, como entregar un mensaje a unos sectarios. Otros tienen responsabilidades mayores, como dirigir a grandes grupos, asesinar objetivos y servir en ejércitos. En todos los casos, los abishais son fanáticamente leales a Tiamat y están dispuestos a entregar sus vidas si es necesario.\n\nLos abishais están fuera de la jerarquía normal de los Nueve Infiernos, tienen su propia cadena de mando y, en último término, responden ante Tiamat (y Asmodeo, cuando este decide usarlos). Otros archidiablos pueden ordenar a los abishais que trabajen para ellos, pero la mayoría no suelen hacerlo, ya que nunca está claro si un abishai sigue las órdenes de Tiamat o de Asmodeo. Existe un riesgo inherente en contradecir una orden dada por Tiamat, pero interferir en los planes de Asmodeo es una invitación a la destrucción inevitable.\n\nAbishai blanco\n\nLos abishais blancos luchan con una furia insensata, por lo que son especialmente adecuados para respaldar las filas de los ejércitos de Tiamat. Los abishais blancos no conocen el miedo.al luchar y en el campo de batalla se transforman en torbellinos de destrucción.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,147 @@
+{
+  "id": "monster-oinoloth",
+  "slug": "oinoloth",
+  "name": {
+    "es": "Oinoloth",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (yugoloth)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "119 (14d8 + 56)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 17,
+    "con": 18,
+    "int": 17,
+    "wis": 16,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Con +8, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engallo +8, Intimidación +8, Percepción +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frfo, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "ácido, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "tisión ciega 18 m, visión en la oscuridad 18 m,",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El oinoloth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El oinoloth realiza dos ataques con sus garras y utiliza su lanzamiento de conjuros o su teletransporte.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Carro",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 14 (3d6 +4) de darlo cortante más 22 (4d10) de dalla necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Curación corrupta (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El oinoloth toca una criatura vol untaría a 1,5 m o menos de él. El objetivo recupera todos sus puntos de golpe. Además, el oinoloth puede poner fin a una enfermedad o a uno de los siguientes estados: cegado, ensordecido, envenenado o para!izado. A continuación, el objetivo suma 1 nivel de cansancio y sus puntos de golpe máximos se reducen en 7 (2d6). Esta reducción solo se puede eliminar con un conjuro deseo o lanzando restablecimiento mayor sobre el objetivo tres veces en menos de una hora. El objetivo muere si sus puntos de golpe máximos se reducen a 0.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El oinoloth lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 16): A voluntad: detectar magia, disipar magia, inmovilizar monstruo, invisibilidad (solo lanzador), oswridad 1/día cada uno: globo de invulnerabilidad, romper la mente",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Te/etransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "El oinoloth se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 18m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Propagación de pestes (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El oinoloth corrompe la zona en una esfera de 9 m de radio centrada en sr mismo. Esta corrupción dura 24 horas. Mientras la zona esté corrompida, todas las plantas normales que haya en ella se marchitan y mueren. Asimismo, cuando una criatura entre en la zona corrompida o comience su turno en ella, deberá realizar una tirada de salvación de Constitución con CD 16. Si la falla, recibirá 14 (4d6) de daño de veneno y quedará envenenada. Si la supera, será inmune a la propagación de pestes del oinoloth durante las siguientes 24 horas. La criatura envenenada no puede recuperar puntos de golpe. Cada 24 horas después, la criatura envenenada podrá repetir la tirada de salvación. Si la falla, sus puntos de golpe máximos se reducirán en 5 (1d10). Esta reducción durará hasta que se elimine el veneno y el objetivo morirá si sus puntos de golpe máximos se reducen a 0. El veneno termina una vez que la criatura haya superado tres tiradas de salvación contra él.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los oinoloths son desagradables espectros de muerte que llevan la peste adonde quiera que vayan. Cuando los ejércitos avistan sus horribles formas, su mera presencia provoca que los soldados rompan filas y huyan por temor a perecer por una de las espantosas plagas que los oinoloths desencadenan.\n\nLos oinoloths resuelven los problemas peliagudos matando a todos los que estén involucrados. Normalmente, se recurre a ellos como último recurso si un asedio se prolonga demasiado o si un ejército está resultando difícil de vencer. Una vez invocados, los oinoloths recorren la zona de exterminio para envenenar el terreno y hacer enfermar a las criaturas que se topen. A veces se les contrata para acabar con las pestes que ellos mismos han propagado, pero el precio por esta labor es alto y el esfuerzo convierte a las criaturas que salvan en despojos debilitados.\n\nPercepción pasiva 17\n\nIdiomas: abisal, infernal, telepatía 18m Orcus es el Príncipe Demonio de los Muertos Vivientes, también conocido como el Señor de la Sangre. Aunque se deleita con el sufrimiento de los vivos, prefiere de largo la compañía y la servidumbre de los muertos vivientes. Desea ver cómo la vida se extingue y cómo el multiverso se transforma en una enorme necrópolis poblada únicamente por muertos vivientes a sus órdenes.\n\nOrcus recompensa a aquellos que propagan la muerte en su nombre con una pequeña porción de su poder. Los menos favorecidos de estos se convierten en gules y zombis (ambos aparecen en el Manual de Monstruos) que sirven en sus legiones, mientras que sus siervos más privilegiados son los sectarios y nigromantes que matan a los vivos y luego manipulan a los muertos para emular a su maestro del terror.\n\nOrcus es una criatura bestial de corrupción con una apariencia enfermiza y en descomposición. Tiene la parte inferior del cuerpo como la de una cabra y el torso parece el de un humano, aunque su vientre está hinchado y podrido. Unas grandes alas de murciélago crecen de sus hombros, mientras que su cabeza es como el cráneo de una cabra en el que la carne casi está descompuesta. En una mano porta la legendaria Varita de Orcus, que se describe en la Gula del Dunóeon Master.\n\nLa guarida de ürcus\n\nOrcus tiene su guarida en la ciudad fortificada de Naratyr, en Tánatos, la capa del Abismo que gobierna. Naratyr, rodeada por un foso que se alimenta de las aguas del río Estigio, es una ciudad espeluznantemente silenciosa y fría cuyas calles pueden permanecer vacías durante horas. En su centro se encuentra el Castillo de Hueso, cuyas paredes interiores están hechas de carne y las alfombras, de pelo tejido. La ciudad está poblada por muertos vivientes errantes que luchan entre sí de manera constante.\n\nACCIONES EN GUARIDA En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), Orcus puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos:\n\nHabla letal. La voz de Orcus resuena por la guarida.\n\nSu habla provoca que una criatura a su elección se someta a 1 conjuro palabra de poder: matar. Orcus no necesita ver a la criatura, pero tiene que saber que el individuo se encuentra en la guarida. Siervos muertos vivientes. Orcus hace que hasta seis cadáveres que se encuentren la guarida se alcen como esqueletos, gules o zombis (todos aparecen en el Manual de Monstruos). Estos muertos vivientes obedecen sus órdenes telepáticas, que pueden llegar a cualquier parte de la guarida.\n\nS4ieción de los muertos. Orcus hace que unos brazos esqueléticos aparezcan en una zona del suelo en un cuadrado de 6 m que pueda ver. Permanecerán ahí hasta la siguiente posición 20 del orden de iniciativa. Todas las criaturas situadas en la zona cuando aparezcan los brazos deberán superar una tirada de salvación de Fuerza con CD 23 o quedarán apresadas hasta que los brazos desaparezcan o hasta que Orcus las libere (no requiere acción).\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida de Orcus\n\nestá alterada por su magia, que provoca uno o más de los\n\nsiguientes efectos:\n\nBestias muertas vivientes. Las bestias muertas se alzan\n\ncon regularidad como pantomimas de lo que fueron pre\n\nviamente, ahora como muertas vivientes. Por esta región\n\nsuelen merodear las versiones esqueleto y zombi de\n\nla fauna local.\n\nReino de podredumbre. El aire está impregnado del hedor\n\nde la carne en descomposición y se escucha el zumbido\n\nde las moscas por la región.\n\nSi Orcus muere, estos efectos se desvanecen a lo largo\n\nde ldlO días.\n\nSectarios de ürcus\n\nOrcus otorga a sus sectarios menores el atributo Alma Imperecedera y los líderes de la secta pueden obtener el atributo Aura de Muerte.\n\nAlma Imperecedera (se recarga tras un descanso corto o largo). Si los puntos de golpe de la criatura se reducen a 0, realizará de inmediato una tirada de salvación de Constitución con CD 10. Si la supera, su puntos de golpe se reducirán a 1 en su lugar. Aura de Muerte. Esta criatura emana un aura letal que se extiende 9 m en todas direcciones desde su espacio mientras no esté incapacitada. La cobertura completa bloquea el aura. Mientras estén dentro del aura, la criatura y cualquier muerto viviente amistoso serán inmunes al estado de asustado y tendrán resistencia al daño radiante. Los enemigos tienen desventaja en las tiradas de salvación contra muerte mientras estén dentro del aura.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

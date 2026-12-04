@@ -1,0 +1,94 @@
+{
+  "id": "monster-trampero",
+  "slug": "trampero",
+  "name": {
+    "es": "Trampero",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "68 (8d10 + 24)",
+  "speed": {
+    "es": "6 m, trepar 6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 10,
+    "con": 17,
+    "int": 2,
+    "wis": 13,
+    "cha": 4
+  },
+  "skills": {
+    "es": "Sigilo +2",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 9 m, visión en la oscuridad 18 m, Percepción pasiva 11 ldiomas: -",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Apariencia Falsa",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el trampero está quieto en el suelo, en una pared o en un techo al principio del combate, tiene ventaja en su tirada de iniciativa. Además, si una criatura no ha visto al trampero moverse o actuar, la criatura deberá superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que el trampero no es parte del suelo, la pared o el techo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arácnido",
+        "en": ""
+      },
+      "description": {
+        "es": "El trampero puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ahogar",
+        "en": ""
+      },
+      "description": {
+        "es": "Una criatura Grande o más pequeña que esté a 3 m o menos del trampero deberá superar una tirada de salvación de Destreza con CD 13 o quedará agarrada (CD 13 para escapar). Hasta que el agarre termine, el objetivo recibirá 13 (3d6 +3) de daño contundente más 3 (1 d6) de daño de ácido al principio de cada uno de sus turnos. Mientras esté agarrado de esta manera, el objetivo estará apresado, cegado y desprovisto de aire. El trampero solo puede ahogar a una criatura a la vez.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un trampero es una criatura parecida a un pez manta que acecha en entornos subterráneos. Puede cambiar el color y la textura de la parte exterior y dura de su cuerpo para camuflarse con el entorno, mientras que la parte interior y suave del mismo se adhiere al suelo, las paredes o el techo de su territorio de caza. Permanece inmóvil mientras espera a que se aproxime una presa y, cuando tiene un objetivo al alcance, se despega de la superficie y envuelve a la víc tima para estrujarla, ahogarla y luego digerirla. Tan solo deja esparcidos tras de sí los huesos, metales, tesoros y otros trozos que no pueda digerir.\n\nLa capacidad de un trampero de cambiar el color y la textura de su parte exterior le permite mimetizarse con cualquier superficie de piedra, tierra o madera para ocultarse, excepto ante un escrutinio riguroso. No puede cambiar su textura a la de una superficie cubierta de hierba o nieve, pero es lo bastante astuto como para cambiar de color y ocultarse bajo una capa fina de vegetación o nieve de verdad.\n\nUn trampero que acecha desde el suelo de su territorio de caza puede cubrir con su cuerpo cualquier resto que haya, para que solo parezcan irregularidades de la superficie. También podría adherirse a una pared cercana o a un techo y utilizar los restos como cebo. De esta forma, cualquier criatura que se detenga a investigar los huesos en busca de objetos de valor se puede convertir en su siguiente festín.\n\nLos tramperos tienen que comer una criatura del tamaño de un mediano una vez por semana para mantenerse saciados. Si cuentan con un suministro constante de comida, les gusta permanecer en un mismo lugar y convertirse en una amenaza en un pasadizo de una mazmorra transitada o en rutas naturales muy frecuentadas. Si la comida escasea, los tramperos entran en un estado de hibernación que puede durar meses, aunque siguen detectando si se acerca una presa. Si un trampero está a punto de morir de hambre, puede desafiar a sus instintos y abandonar su viejo territorio en busca de un lugar mejor para cazar.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

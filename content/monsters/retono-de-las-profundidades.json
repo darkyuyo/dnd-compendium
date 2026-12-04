@@ -1,0 +1,135 @@
+{
+  "id": "monster-retono-de-las-profundidades",
+  "slug": "retono-de-las-profundidades",
+  "name": {
+    "es": "Retoño de las profundidades",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 11,
+  "hitPoints": "67 (9d8 + 27)",
+  "speed": {
+    "es": "9 m (6 m y nadar 12 m en forma híbrida)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 13,
+    "con": 16,
+    "int": 10,
+    "wis": 12,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Sab +3, Car +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engai'lo +6, juego de Manos +3, Perspicacia +3, Sigilo +3",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "acuano, común, jerga de ladrones",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio (solo forma híbrida)",
+        "en": ""
+      },
+      "description": {
+        "es": "El retoño de las profundidades puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El retoño de las profundidades realiza dos ataques con su hacha de guerra o un ataque de mordisco y dos con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra (solo forma híbrida)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d6 +4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha de guerra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño cortante o 9 (1d10 +4) de daño cortante si se usa a dos manos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo forma híbrida)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, una criatura. Impacto: 6 (1d4 +4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Chillido psfquico (solo forma híbrida; se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "El retoño de las profundidades emite un chillido terrible que se oye hasta a 90 m. Las criaturas que estén a 9 m o menos de él deberán superar una tirada de salvación de Sabidurfa con CD 13 o quedarán aturdidas hasta el final del siguiente turno del retoño. En el agua, el chillido psíquico también transmite por telepatía los recuerdos de las últimas 24 horas del retoño a su amo independientemente de la distancia, siempre que ambos estén en la misma masa de agua.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": ""
+      },
+      "description": {
+        "es": "El retoño de las profundidades adopta una forma híbrida (de pez humanoide) o recupera su verdadera forma, semejante a la de un humano. Su perfil, salvo por la velocidad, es igual en cada forma. Cualquier equipo que vista o lleve no se transformará. Si muere, el retoño de las profundidades recuperará su verdadera forma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los retoños de las profundidades empezaron su vida como personas desaparecidas en la costa o salvadas de naufragios, a las que un poder submarino les ofreció una terrible elección: entregar su cuerpo y su alma o ahogarse. Los que aceptan son sometidos a un antiguo ritual muy extendido entre las criaturas acuáticas malvadas. Sus métodos son dolorosos y Jos resultados, inciertos, pero si funciona, la maliia transforma a una persona que respira aire en un cambiaformas que puede adoptar una forma acuática.\n\nUn retoño de las profundidades emerge de estas al servicio de su amo submarino, que probablemente sea un kraken o algún otro ser ancestral de los abismos. Aunque lleva la mente y el cuerpo de la persona que fue como una especie de máscara, la criatura está empeñada en cumplir los deseos de su amo. A veces un retoño de las profundidades regresa a su antiguo hogar, donde descubren inesperadamente que está vivo cuando ya se había perdido toda esperanza. En otras ocasiones, el retoño asume una nueva identidad. En cualquiera de los casos, el deber del retoño de las profundidades es infiltrarse en el mundo de los que respiran aire e informar a su amo. Cuando se le encomienda esta tarea, un retoño de las profundidades penetra poco a poco en la vida de un enemigo incauto como un nuevo amigo, un amante, el candidato perfecto para un trabajo o cualquier otro papel que permita al siervo llevar a cabo las órdenes de su amo.\n\nEl adoctrinamiento al que se somete a un retoño de las profundidades le quita toda empatía por aquellos a los que espía. Aunque un retoño puede comportarse como si estuviera enamorado, reírse del chiste de un amigo o parecer indignado ante una injusticia, todos estos actos resultan artificiales para él y son solo un medio para lograr un fin. La criatura cree que su forma real es la que adopta cuando regresa al mar que considera su hogar. Irónicamente, un retoño de las profundidades que muere en su forma acuática es privado de la magia que le permitía transformarse, dejando el cadáver de la persona que solía ser.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

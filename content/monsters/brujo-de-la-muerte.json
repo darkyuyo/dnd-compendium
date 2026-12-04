@@ -1,0 +1,136 @@
+{
+  "id": "monster-brujo-de-la-muerte",
+  "slug": "brujo-de-la-muerte",
+  "name": {
+    "es": "Brujo de la muerte",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente (brujo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 12,
+  "armorNote": {
+    "es": "15 con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "36 (8d8)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 15,
+    "con": 10,
+    "int": 14,
+    "wis": 12,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Int +4, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +4, Historia +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "necrótico; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; cansancio, envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "los idiomas que conoda en vida",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia a Expulsión",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte tiene ventaja en las tiradas de salvación contra cualquier efecto que expulse muertos vivientes.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte realiza dos ataques con su garra letal o su rayo sepulcral.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra letal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 9 (2d6 +2) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo sepulcral",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +5 a impactar, alcance 36 m, un objetivo. Impacto: 14 (2dl0 +3) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13): A voluntad: armadura de mago, detectar magia, disfrazarse, mano de mago 1/día cada uno: disipar magia, hambre de Hadar, invisibilidad, trepar cual arácnido",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "La forja de un pacto entre un brujo y un patrón no es un suceso cualquiera; al menos, no para el brujo. Las consecuencias de incumplir ese pacto pueden ser terribles y, en algunos casos, letales. Un brujo que no respete un trato con un patrón malvado corre el riesgo de alzarse de la tumba como un brujo de la muerte, un muerto viviente repugnante impulsado a servir a su patrón sobrenatural.\n\nUn nigromante poderoso también podría descubrir los tortuosos métodos para crear un brujo de la muerte y luego subyugarlo, convirtiéndose en su patrón.\n\nBrujo de la muerte\n\nUn ansia incontrolable de servir consume la mente de un brujo de la muerte recién despertado. Todos los objetivos y las ambiciones que tuviera en vida y que no agraden a su patrón desaparecen, ya que los deseos de su amo son el fin que lo guía. El brujo de la muerte se pone inmediatamente a trabajar al servicio de su patrón.\n\nSea cual sea el objetivo, siempre refleja Jos intereses de dicho patrón, que van desde preocupaciones nimias a asuntos de índole cósmica. Un brujo de la muerte bajo el yugo de un infernal podría tratar de destruir un templo específico dedicado a un dios del bien, mientras que uno que sirva a un Primigenio podría buscar los materiales necesarios para invocar a una entidad horrenda. Para cumplir un objetivo complicado, un brujo de la muerte podría verse obligado a servir a otra criatura poderosa o a reunir sus propios sirvientes.\n\nTumulario brujo de la muerte\n\nPrivado de gran parte de su magia como castigo ɷspecial, un tumulario brujo de la muerte vive a caballo entre el brujo que era y la deplorable existencia de un tumulario.\n\n7'2.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

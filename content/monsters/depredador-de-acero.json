@@ -1,0 +1,142 @@
+{
+  "id": "monster-depredador-de-acero",
+  "slug": "depredador-de-acero",
+  "name": {
+    "es": "Depredador de acero",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Autómata",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal neutral",
+    "en": ""
+  },
+  "armorClass": 20,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "207 (18d10 + 108)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 17,
+    "con": 22,
+    "int": 4,
+    "wis": 14,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Percepción +7, Sigilo +8, Supervivencia +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, necrótico, relámpago, trueno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "psíquico, veneno; contundente, cortante y perforante de ataques no mágicos; asustado, aturdido, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 9 m, visión en la oscuridad 18 m, Percepción pasiva 17",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende modron y los idiomas de su amo, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El depredador de acero no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El depredador de acero tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El depredador de acero realiza un ataque de mordisco y dos con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +12 a impactar, alcance 1,5 m, un objetivo. Impacto: 16 (2d8 +7) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo:+12 a impactar, alcance 1,5 m, un objetivo. Impacto: 18 (2dl0 +7) de daño de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El depredador de acero lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Sabiduría como aptitud mágica: 3/día cada uno: desplazamiento entre planos (solo lanzador), puerta dimensional (solo lanzador)",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rugido aturdidor (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El depredador de acero emite un rugido en un cono de 18 m. Todas las criaturas situadas en esa zona deberán hacer una tirada de salvación de Constitución con CD 19. Si la fallan, recibirán 33 (6dl0) de daño de trueno, soltarán todo lo que sostengan y quedarán aturdidas durante un minuto. Una criatura aturdida puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si la superan, recibirán la mitad de ese daño y no quedarán aturdidas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un depredador de acero es una máquina despiadada con un único propósito: localizar y matar a su objetivo sin importar la distancia ni los obstáculos.\n\nEn la ciudad de Sigil, un modron peculiar fabrica estas criaturas con una máquina especial. Sin embargo, el modron no siempre ha estado en la Ciudad de las Puertas, ya que antes se encontraba en su hogar original, el plano de Mechanus. Allí, el ingenioso modron fue elogiado por su invención, pero acabó usando sus creaciones en contra de sus superiores. Los depredadores de acero causaron estragos en la jerarquía de Jos modrons hasta que el modron renegado fue capturado y exiliado. Ahora tiene una tienda en Sigil y, por un elevado precio, cualquiera puede encargarle que fabrique un depredador de acero.\n\nDurante el proceso de creación, debe introducirse en la máquina del modron algo que identifique al futuro objetivo del depredador, como un mechón de pelo, un guante raído o un arma muy usada. Nada más salir de la máquina, el depredador de acero recién fabricado emprende la búsqueda de su presa. Percibe la ubicación de su objetivo aunque se encuentre en otro plano, pero esta detección solo es precisa en un radio de un kilómetro; para llegar a su posición exacta, se guía por la vista y el olfato.\n\nEn la batalla, el depredador ignora a todas las demás amenazas para atacar a su objetivo, a menos que otras criaturas le impidan llegar a él. Si es así, hará lo que haga falta para cumplir su misión.\n\nSi todo va según lo previsto, matará a su objetivo y luego regresará voluntariamente a Sigil, donde lo desmontarán y reutilizarán sus piezas para fabricar otro depredador de acero. No obstante, este instinto podría fallar si sufre daño en combate, en cuyo caso permanecerá en la zona cazando y matando a otras criaturas que se parezcan a su objetivo o simplemente vivan cerca. Estos depredadores fuera de control son peligrosos para cualquiera que se les acerque.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

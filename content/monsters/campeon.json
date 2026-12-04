@@ -1,0 +1,108 @@
+{
+  "id": "monster-campeon",
+  "slug": "campeon",
+  "name": {
+    "es": "Campeón",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura de placas",
+    "en": ""
+  },
+  "hitPoints": "143 (22d8 + 44)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 15,
+    "con": 14,
+    "int": 10,
+    "wis": 14,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Fue +9, Con +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +9, Intimidación +5, Percepción +6",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "uno cualquiera (normalmente común)",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El campeón realiza tres ataques con su espadón o su arco corto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espadón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 1,5 m, un objetivo. Impacto: 12 (2d6 +5) de daño cortante, más 7 (2d6) de daño cortante si al campeón le quedan más de la mitad de sus puntos de golpe totales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco corto",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +6 a impactar, alcance 24/96 m, un objetivo. Impacto: 5 (1d6 +2) de daño perforante, más 7 (2d6) de daño perforante si al campeón le quedan más de la mitad de sus puntos de golpe totales.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Tomar aliento (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "El campeón recupera 20 puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los campeones son poderosos combatientes que han perfeccionado sus habilidades de lucha en guerras o en arenas de gladiadores. Para los soldados y otras gentes que viven del combate, los campeones son tan influyentes como los nobles y su presencia es apreciada como señal de estatus entre los gobernantes.\n\nHabitualmente un campeón lleva un escudo de armas, un símbolo heráldico que se asocia en todas partes con ese campeón. Puedes crear un escudo de armas para un campeón o tirar en la tabla \"Escudos de armas de campeones\" para determinarlo.\n\nEscudos de armas de campeones\n\nd12: Escudo de armas\n\n• 1. Tres velas encendidas sobre un campo púrpura.\n\n• 2. Una serpiente marina enroscada en un tridente sobre un campo azul.\n\n• 3. Un cuerno de caza con franjas de oro sobre un campo gris.\n\n• 4. Un puño alzado que agarra un ancla sobre un campo azul y blanco dividido en cuartos.\n\n• 5. Una tortuga con una torre almenada encima de su caparazón sobre un campo blanco.\n\n• 6. Un cráneo de dragón sostenido en ambos lados por alas de dragón sobre un campo rojo.\n\n• 7. Unas patas de pollo amarillas sobre un campo negro.\n\n• 8. Un relámpago que parte una galera en dos sobre un campo azul.\n\n• 9. Dos bestias trémulas agachadas y enfrentadas sobre un campo amarillo.\n\n• 10. Unas zarzas nudosas sobre un campo verde.\n\n• 11. Un oso lechuza rojo con una corona de plata sobre un campo ajedrezado de cuadros negros y blancos.\n\n• 12. Un yunque negro agrietado en el medio sobre un campo naranja.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

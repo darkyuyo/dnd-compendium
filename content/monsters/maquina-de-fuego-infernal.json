@@ -1,0 +1,122 @@
+{
+  "id": "monster-maquina-de-fuego-infernal",
+  "slug": "maquina-de-fuego-infernal",
+  "name": {
+    "es": "Máquina de fuego infernal",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Autómata",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "216 (16d12 + 112)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 16,
+    "con": 24,
+    "int": 2,
+    "wis": 10,
+    "cha": 1
+  },
+  "savingThrows": {
+    "es": "Des +8, Sab +5, Car +0",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, psíquico; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; asustado, cansancio, ensordecido, envenenado, hechizado, inconsciente, paralizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende infernal, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma Inmutable",
+        "en": ""
+      },
+      "description": {
+        "es": "La máquina de fuego infernal es inmune a cualquier conjuro o efecto que fuera a alterar su forma.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "La máquina de fuego infernal no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mógica",
+        "en": ""
+      },
+      "description": {
+        "es": "La máquina de fuego infernal tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Avance aplastante",
+        "en": ""
+      },
+      "description": {
+        "es": "La máquina de fuego infernal se mueve hasta su velocidad en línea recta. Durante su movimiento, puede entrar en los espacios de criaturas Grandes o más pequeñas. Las criaturas en cuyo espacio entre la máquina de fuego infernal deberán hacer una tirada de salvación de Destreza con CD 18. Si la superan, serán empujadas al espacio más cercano fuera de la trayectoria de la máquina de fuego infernal. Si la fallan, serán derribadas y recibirán 28 (8d6) de daño contundente. Si la máquina de fuego infernal permanece en el espacio de una criatura derribada, esta también quedará apresada hasta que deje de estar en el mismo espacio que la máquina. Mientras esté apresada de esta manera, la criatura, u otra criatura a 1,5 m o menos de ella, puede hacer una prueba de Fuerza con CD 18. Si la supera, la criatura se moverá a un espacio sin ocupar de su elección a 1,5 m de la máquina de fuego infernal y dejará de estar apresada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Armas de fuego infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "La máquina de fuego infernal utiliza una de las siguientes opciones (elige una o tira 1d6): 1-2: Llamarada fundehuesos. La máquina de fuego infernal arroja una llamarada ácida en un cono de 18 m. Todas las criaturas situadas en el cono deberán hacer una tirada de salvación de Destreza con CD 20; sufrirán 11 (2dl0) de daño de fuego más 18 (4d8) de daño de ácido si la fallan o la mitad del daño si la superan. Las criaturas que fallen la tirada de salvación quedan empapadas en ácido ardiente y reciben 5 (1d10) de daño de fuego más 9 (2d8) de daño de ácido al final de sus turnos. Una criatura afectada u otra criatura a 1,5 m o menos de ella puede realizar una acción para limpiar el ácido ardiente. 3-4: Flagelo de relámpago. Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 4,5 m, una criatura. Impacto: 18 (3d8 +5) de daño contundente más 22 (5d8) de daño de relámpago. Hasta otras tres criaturas a elección de la máquina de fuego infernal que estén a 9 m o menos de ella deberán realizar una tirada de salvación de Destreza con CD 20; sufrirán 22 (5d8) de daño de relámpago si la fallan o la mitad del daño si la superan. 5-6: Cañón de trueno. La máquina de fuego infernal hace objetivo a un punto que pueda ver a 36 m o menos de ella. Todas las criaturas a 9 m o menos de ese punto deberán hacer una tirada de salvación de Destreza con CD 20; sufrirán 27 (5d10) de daño contundente más 19 (3d12) de daño de trueno si la fallan o la mitad del daño si la superan. Si la opción elegida mata a una criatura, su alma emerge del río Estigio como un lémur en Averno al cabo de 1d4 horas. Si la criatura no es revivida antes, solo un conjuro deseo o matar al lémur y lanzar resurrección verdadera sobre el cuerpo original de la criatura podrá devolverla a la vida. Los autómatas y los diablos son inmunes a este efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Las máquinas de fuego infernal son armas de destrucción semiautónomas. Los amnizus (aparecen en este libro) y otros generales diabólicos reservan estos autómatas para rechazar incursiones de demonios o cruzados mortales. Sin embargo, hay ocasiones en que uno de estos híbridos mágico-mecánicos escapa, enloquecido por su ansia de destrucción.\n\nLas máquinas de fuego infernal tienen diversas formas, pero todas comparten el mismo propósito: arrollar oleadas de enemigos. No pueden emplear sutilezas ni engaños, pero su capacidad destructiva es inmensa.\n\nLas criaturas mortales aniquiladas por estas máquinas están condenadas a unirse a las legiones infernales en cuestión de horas a menos que un poderoso experto en magia intervenga por ellas. Pocas cosas complacerían más a los archiduques de los Nueve Infiernos que modificar esta magia para poder \"reclutar\" también a Jos demonios abatidos, pero hasta el momento no han descubierto el modo de hacerlo.\n\nLos inevitables son seres casi imparables que tienen un único objetivo: hacer cumplir los contratos firmados en el Salón de la Concordancia de la ciudad de Sigil. Primus, el líder de los modrons, creó a los maruts y a otros inevitables para poner orden en los tratos entre el pueblo planar. Una amplia variedad de criaturas diversas, yugoloths incluidos, formalizarán contratos con los inevitables si lo piden.\n\nEl Salón de la Concordancia es una embajada de la ley pura que se encuentra en Sigil, la Ciudad de las Puertas. En este salón, las partes que aceptan unas condiciones mutuas (y que pagan el oro necesario para ello al kolyarut, un ente mecánico de jurisprudencia absoluta) pueden obtener su contrato grabado en una hoja de oro que se coloca en el torso de un marut. Desde ese momento y hasta que finalice el contrato, el marut está obligado a hacer cumplir las condiciones del mismo y castigará a cualquiera de las partes que las incumpla. Un marut solo empleará la fuerza letal si un contrato así lo exige, si este se incumple totalmente o si lo atacan.\n\nA los inevitables no les importa en absoluto la intención del contrato, sino solo la letra. El marut hace cumplir lo que está plasmado, no lo que se pretendía o lo que se supone que debería entenderse de sus cláusulas. El kolyarut rechaza los contratos cuyas cláusulas sean imprecisas, contradictorias o no se puedan hacer cumplir. Independientemente de eso, le es indiferente si las dos partes son conscientes o no del acuerdo al que están llegando.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

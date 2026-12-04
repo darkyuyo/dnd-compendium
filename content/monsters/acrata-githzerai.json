@@ -1,0 +1,139 @@
+{
+  "id": "monster-acrata-githzerai",
+  "slug": "acrata-githzerai",
+  "name": {
+    "es": "Ácrata githzerai",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide (gith)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 20,
+  "armorNote": {
+    "es": "defensa psíquica",
+    "en": ""
+  },
+  "hitPoints": "144 (17d8 + 68)",
+  "speed": {
+    "es": "9 m, volar 12 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 21,
+    "con": 18,
+    "int": 18,
+    "wis": 20,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Fue +8, Des +10, Int +9, Sab +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +9, Percepción +10, Perspicacia +10",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 20",
+    "en": ""
+  },
+  "languages": {
+    "es": "gith",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El githzerai puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Defensa Psíquica",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras el githzerai no lleve armadura ni porte escudo, su CA incluye su modificador por Sabiduría.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El githzerai realiza tres ataques sin armas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ataque sin armas",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 1,5 m, un objetivo. Impacto: 9 (1d8 + S) de daño contundente más 18 (4d8) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros (psiónica)",
+        "en": ""
+      },
+      "description": {
+        "es": "El githzerai lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 18): A voluntad: mano de mago (la mano es invisible) 3/día cada uno: telequinesis, ver invisibilidad 1/día cada uno: desplazamiento entre planos, globo de invulnerabilidad, muro de fuerza",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El githzerai puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El githzerai recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpear",
+        "en": ""
+      },
+      "description": {
+        "es": "El githzerai realiza un ataque sin armas. Teletransporte. El githzerai se teletransporta, junto con cualquier equipo que vista o lleve consigo, a un espacio sin ocupar que pueda ver a 9 m o menos de él. Cambiar la gravedad (cuesta 3 acciones). El githzerai lanza el conjuro invertir la gravedad utilizando la Sabiduría como aptitud mágica. El conjuro funciona como de costumbre, excepto que el githzerai puede orientar la zona en cualquier dirección y las criaturas y los objetos caen hacia el extremo de la zona.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Los githzerais son criaturas de otro mundo con poderes psiónicos que comparten un vínculo ancestral con Jos githyankis (aparecen en este libro). Los githzerais que siguen al gran líder Zaerith Menyar-Ag-Gith son un pueblo asceta que vive apartado del resto del cosmos, confinados en fortalezas que flotan por el caótico Limbo. En lugar de imponer su voluntad a otros, se centran en controlar y manipular su hogar, de una maleabilidad infinita.\n\nÁcrata githzerai\n\nLos ácratas son sabios y místicos githzerais que encabezan comunidades y cuidan las ciudadelas de adamantina que refuerzan su posición en Limbo y otros planos. Tienen facultades psiónicas formidables y son capaces de manipular con el pensamiento la sustancia informe del plano que habitan.\n\nLa guarida de un ácrata\n\nEn Limbo, los ácratas githzerais crean remansos de paz en\n\neste plano turbulento. Son capaces de usar su poder psiónico\n\npara moldear la sustancia informe y crear montañas, lagos\n\ny las estructuras que necesita toda comunidad githzerai.\n\nEl valor de desafío del ácrata es de 17 (18000 PX)\n\nmientras está en su guarida.\n\nACCIONES EN GUARIDA\n\nEn la posición 20 del orden de iniciativa (perdiendo\n\nempates de iniciativa), el ácrata puede realizar una de las\n\nsiguientes acciones en guarida; no puede realizar la misma\n\nacción dos asaltos seguidos:\n\nCrear objeto. El ácrata lanza el conjuro creación (como un\n\nconjuro de nivel 9) usando la sustancia informe de Limbo\n\nen lugar de materia de las sombras. Si se usa en Limbo,\n\nel objeto existe hasta que el ácrata deje de concentrarse,\n\nsea cual su composición. Si el ácrata se mueve a más de\n\n36 m del objeto, dejará de concentrarse.\n\nMover objeto. El ácrata puede mover mágica mente un\n\nobjeto que vea a 45 m o menos de él si supera una\n\nprueba de Sabiduría con ventaja. La CD dependerá del\n\ntamaño del objeto: 5 si es Diminuto, 10 si es Pequeño,\n\n15 si es Mediano, 20 si es Grande y 25 si es Enorme\n\no más grande.\n\nRayo psiónico. El ácrata lanza el conjuro relámpago\n\n(de nivel 5) y puede cambiar el tipo de daño de relámpago\n\na frío, fuego, psíquico, radiante o trueno. Si el conjuro\n\ninflige daño que no sea de fuego ni relámpago, no hace\n\narder los objetos inflamables.\n\nEFECTOS REGIONALES\n\nLa región en la que se encuentra la guarida del ácrata\n\nestá alterada por su presencia, que provoca uno o más de\n\nJos siguientes efectos:\n\nDar forma a la sustancia. En Limbo, el ácrata puede pasar\n\n10 minutos estabilizando una zona de 7,5 km centrada\n\nen él para hacer que la sustancia informe adopte cual\n\nquier forma inanimada que desee. Durante este proceso,\n\nel ácrata determina la forma y composición de lo que\n\nsea que cree.\n\nEstabilizar objeto. El ácrata estabiliza cualquier objeto\n\ncreado en Limbo y llevado al Plano Material mientras\n\nesté a 1,5 km o menos de él (no requiere acción).\n\nSi el ácrata muere, estos efectos finalizarán al cabo de\n\n1d6 asaltos. Todas sus creaciones se convierten en energía\n\ny materia caóticas que acaban transformándose en sustancia\n\ninforme. Esta, a su vez, se disipará al cabo de 1d6 asaltos.\n\nÁcRATA GITH1ERAI (CENTRO)",
+    "en": ""
+  },
+  "source": "multiverso"
+}

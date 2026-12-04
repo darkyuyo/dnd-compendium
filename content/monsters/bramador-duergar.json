@@ -1,0 +1,104 @@
+{
+  "id": "monster-bramador-duergar",
+  "slug": "bramador-duergar",
+  "name": {
+    "es": "Bramador duergar",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Autómata (enano)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "38 (7d8 + 7)",
+  "speed": {
+    "es": "6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 7,
+    "con": 12,
+    "int": 5,
+    "wis": 5,
+    "cha": 5
+  },
+  "immunities": {
+    "es": "veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 7",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende enano, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El bramador realiza un ataque con su perforadora y usa su grito sónico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Perforadora",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 10 (1d12 +4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Grito sónico",
+        "en": ""
+      },
+      "description": {
+        "es": "El bramador emite energía destructiva en un cubo de 4,5 m. Todas las criaturas situadas en la zona deberán superar una tirada de salvación de Fuerza con CD 11 o sufrirán 7 (2d6) de daño de trueno y serán derribadas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Núcleo de dolor",
+        "en": ""
+      },
+      "description": {
+        "es": "Inmediatamente después de que una criatura a 1,5 m o menos del bramador le impacte con una tirada de ataque, este realiza contra ella un ataque con su perforadora.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los perspicaces ingenieros duergars han construido numerosas máquinas de guerra, algunas de las cuales pueden acoplarse a uno de sus congéneres. Estos híbridos funcionan gracias a la energía psiónica de los duergars, y el que está dentro de la máquina puede canalizar psíquicamente el dolor para aumentar su fuerza en caso de ser atacado.\n\nEstas máquinas se usan en la guerra y para ayudar en los proyectos de construcción. Algunos duergars valientes se prestan voluntarios para convertirse en híbridos, mientras que otros se ven obligados a fusionarse por orden de los tiranos de la Infraoscuridad.\n\nA menos que esté incapacitado, el duergar que está dentro de la máquina puede salir de ella si realiza un descanso corto; el proceso terminará al finalizarlo.\n\nBramador duergar\n\nLos bramadores duergars usan energía sónica para triturar rocas hasta convertirlas en polvo y para derribar a los invasores.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

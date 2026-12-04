@@ -1,0 +1,156 @@
+{
+  "id": "monster-abishai-rojo",
+  "slug": "abishai-rojo",
+  "name": {
+    "es": "Abishai rojo",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 22,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "289 (34d8 + 136)",
+  "speed": {
+    "es": "9 m, volar 15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 23,
+    "dex": 16,
+    "con": 19,
+    "int": 14,
+    "wis": 15,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Fue +12, Con +10, Sab +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +10, Percepción +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; asustado, envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 18",
+    "en": ""
+  },
+  "languages": {
+    "es": "dracónico, infernal, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "19",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad del abishai.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai realiza un ataque con sus garras y uno de mordisco, y puede incitar fanatismo o utilizar su presencia aterradora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +12 a impactar, alcance 1,5 m, un objetivo. Impacto: 17 (2d10 +6) de daño de fuerza más 11 (2d10) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +12 a impactar, alcance 1,5 m, un objetivo. Impacto: 22 (3d10 +6) de daño perforante más 38 (7d10) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Incitar fanatismo",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai elige hasta cuatro otras criaturas a 18 m o menos de él que puedan verlo. Hasta el principio del siguiente turno del abishai, cada una de esas criaturas realiza sus tiradas de ataque con ventaja y no puede quedar asustada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Poder de la Reina de los Dragones",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai hace objetivo a un dragón que pueda ver a 36 m o menos de él. El dragón deberá hacer una tirada de salvación de Carisma con CD 18. Un dragón cromático realiza esta tirada con desventaja. Si la supera, el objetivo será inmune al poder de la Reina de los Dragones del abishai durante 1 hora. Si la falla, quedará hechizado por el abishai durante 1 hora. Mientras esté hechizado de esta forma, el objetivo considerará al abishai un amigo de confianza al que deberá hacer caso y proteger. Este efecto termina si el abishai o sus compañeros hacen daño al objetivo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia aterradora",
+        "en": ""
+      },
+      "description": {
+        "es": "Todas las criaturas a elección del abishai que estén a 36 m o menos de él y sean conscientes de su presencia deberán superar una tirada de salvación de Sabiduría con CD 18 o quedarán asustadas de él durante 1 minuto. Una criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si una criatura supera la tirada de salvación o el efecto termina para ella, será inmune a la presencia aterradora del abishai durante las siguientes 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Todo abishai fue en un momento dado un mortal que, de algún modo, obtuvo el favor de Tiamat antes de morir y, como recompensa, se transformó en un diablo dracónico para servir a esta diosa en los Nueve Infiernos. Cada tipo de abishai está asociado con una de las cinco cabezas de dragón de Tiamat: azul, blanco, negro, rojo y verde.\n\nTiamat despliega abishais como sus agentes y los manda a representar sus intereses en los Infiernos y por todo el multiverso. Algunos reciben tareas sencillas, como entregar un mensaje a unos sectarios. Otros tienen responsabilidades mayores, como dirigir a grandes grupos, asesinar objetivos y servir en ejércitos. En todos los casos, los abishais son fanáticamente leales a Tiamat y están dispuestos a entregar sus vidas si es necesario.\n\nLos abishais están fuera de la jerarquía normal de los Nueve Infiernos, tienen su propia cadena de mando y, en último término, responden ante Tiamat (y Asmodeo, cuando este decide usarlos). Otros archidiablos pueden ordenar a los abishais que trabajen para ellos, pero la mayoría no suelen hacerlo, ya que nunca está claro si un abishai sigue las órdenes de Tiamat o de Asmodeo. Existe un riesgo inherente en contradecir una orden dada por Tiamat, pero interferir en los planes de Asmodeo es una invitación a la destrucción inevitable.\n\nAbishai rojo\n\nLos abishais rojos no tienen parangón entre los demás abishais en cuanto a capacidad de liderazgo y poder bruto. Los abishais rojos comandan a otros diablos a la batalla o se encargan de sectas problemáticas para asegurarse de que llevan a cabo las órdenes de Tiamat. Un abishai rojo es una figura temible cuya visión puede servir de inspiración para sus aliados, llenándolos de una voluntad fanática de lucha.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "monster-flor-cadaverica",
+  "slug": "flor-cadaverica",
+  "name": {
+    "es": "Flor cadavérica",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Planta",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 12,
+  "hitPoints": "127 (15d10 + 45)",
+  "speed": {
+    "es": "6 m, trepar 6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 14,
+    "con": 16,
+    "int": 7,
+    "wis": 15,
+    "cha": 3
+  },
+  "immunities": {
+    "es": "cegado, ensordecido, envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 36 m (ciega más allá de este radio), Percepción pasiva 12 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Cadáveres",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando se encuentra una flor cadavérica por primera vez, esta contiene los cadáveres de 1d6 +3 humanoides. Una flor puede contener los restos de hasta nueve humanoides. Estos restos poseen cobertura completa contra los ataques y otros efectos fuera de la flor cadavérica. Si la flor muere, se pueden extraer los cadáveres de su interior.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hedor de la Muerte",
+        "en": ""
+      },
+      "description": {
+        "es": "Todas las criaturas que empiecen su turno a 3 m o menos de la flor cadavérica o de uno de sus zombis deberán realizar una tirada de salvación de Constitución con CD 14, a menos que la criatura sea un autómata o un muerto viviente. Si la falla, la criatura quedará envenenada hasta el principio de su siguiente turno. Si la supera, la criatura será inmune al Hedor de la Muerte de todas las flores cadavéricas durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arácnido",
+        "en": ""
+      },
+      "description": {
+        "es": "La flor cadavérica puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La flor cadavérica realiza tres ataques con sus tentáculos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 3 m, un objetivo. Impacto: 9 (2d6 +2) de daño contundente más 10 (3d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Recolectar muertos",
+        "en": ""
+      },
+      "description": {
+        "es": "La flor cadavérica engulle el cadáver de un humanoide que no esté protegido y se encuentre a 3 m o menos de ella, junto con cualquier equipo que el cadáver vista o lleve consigo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Digerir",
+        "en": ""
+      },
+      "description": {
+        "es": "La flor cadavérica digiere un cadáver que tenga en su cuerpo y recupera al instante 11 (2d10) puntos de golpe. No queda nada del cadáver digerido. Cualquier equipo del cadáver es expulsado de la flor cadavérica en su espacio.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Reanimar",
+        "en": ""
+      },
+      "description": {
+        "es": "La flor cadavérica anima un cadáver de su cuerpo y lo convierte en un zombi (consulta el Manual de Monstruos). El zombi aparecerá en un espacio sin ocupar a 1,5 m de la flor cadavérica y actuará inmediatamente después de ella en el orden de iniciativa. El zombi actúa como aliado de la flor cadavérica, pero no está bajo su control, y el hedor de la flor se le adhiere (consulta \"Hedor de la Muerte\").",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Una flor cadavérica puede brotar sobre la sepultura de un nigromante malvado o sobre los restos de muertos vivientes poderosos. A menos que se arranque de raíz y se queme mientras es todavía un plantón, la flor cadavérica crece hasta alcanzar un tamaño enorme tras varias semanas, para luego liberarse de la tierra y empezar a hacerse con cadáveres de humanoides en campos de batalla y cementerios. Mediante sus tentáculos fibrosos, introduce los restos en su cuerpo para alimentarse y repararse. La planta posee un sesgo malévolo y desprecia a los vivos.\n\nTanto si tiene cadáveres en su cuerpo como si no, una flor cadavérica exuda un hedor a podredumbre que puede abrumar los sentidos de las criaturas cercanas y hacer que sientan náuseas. El hedor, que le sirve de mecanismo de defensa, se desvanece en un periodo de 2d4 días después de la muerte de la flor cadavérica.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

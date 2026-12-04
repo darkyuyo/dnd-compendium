@@ -1,0 +1,128 @@
+{
+  "id": "monster-noctambulo",
+  "slug": "noctambulo",
+  "name": {
+    "es": "Noctámbulo",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 14,
+  "hitPoints": "337 (25d12 + 175)",
+  "speed": {
+    "es": "12 m, volar 12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 19,
+    "con": 24,
+    "int": 6,
+    "wis": 9,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Con +13",
+    "en": ""
+  },
+  "resistances": {
+    "es": "ácido, frío, fuego, relámpago, trueno; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "necrótico, veneno; agarrado, apresado, asustado, cansancio, derribado, envenenado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 9 ldiomas: -",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "20",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura Aniquiladora",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que empiece su turno a 9 m o menos del noctámbulo deberá superar una tirada de salvación de Constitución con CD 21 o recibirá 21 (6d6) de daño necrótico. Los muertos vivientes son inmunes a esta aura.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Devaravidas",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el noctámbulo reduce a 0 los puntos de golpe de una criatura, esta morirá y no podrá ser revivida salvo mediante un conjuro deseo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El noctámbulo no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El noctámbulo realiza dos ataques con su contacto enervante, uno de los cuales se puede reemplazar con su dedo de la fatalidad, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Contacto enervante",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +12 a impactar, alcance 4,5 m, un objetivo. Impacto: 28 (5d8 +6) de daño necrótico. El objetivo deberá superar una tirada de salvación de Constitución con CD 21 o sus puntos de golpe máximos se reducirán en una cantidad igual al daño necrótico recibido. La reducción dura hasta que el objetivo finalice un descanso largo. El objetivo muere si sus puntos de golpe máximos se reducen a 0.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Dedo de la fatalidad (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El noctámbulo señala a una criatura que pueda ver a 90 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabidurfa con CD 21 o sufrirá 39 (6dl2) de daño necrótico y quedará asustado hasta el final del siguiente turno del noctámbulo. Mientras esté asustada de esta manera, la criatura también estará paralizada. Si el objetivo supera la tirada de salvación, será inmune al dedo de la fatalidad del noctámbulo durante las siguientes 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El Plano Negativo es un lugar de muerte, un anatema para todos los organismos vivos. No obstante, hay quienes acceden a su poder letal y utilizan su energía para fines siniestros. La mayoría de individuos no dan la talla para semejante tarea. Aquellos que milagrosamente no mueren en el intento a veces se ven arrastrados al interior del plano y reemplazados por noctámbulos, aterradores muertos vivientes que devoran toda la vida que encuentran a su paso.\n\nSe puede alcanzar el Plano Negativo desde el Páramo Sombrío por los lugares en los que la frontera entre los planos sea más delgada. Entrar en el Plano Negativo resulta casi siempre letal, ya que absorbe la vida y el alma de las criaturas y, por tanto, destruye a la mayoría de un plumazo. Los pocos que sobreviven por pura suerte o por utilizar algún tipo inusual de magia protectora pronto se dan cuenta de que salir de ahí no resulta tan sencillo como entrar.\n\nPeor aún, por cada criatura que entra en el plano, se libera a un noctámbulo que ocupa su lugar. Para que una criatura atrapada escape, se debe atraer al noctámbulo liberado de vuelta al Plano Negativo ofreciéndole vidas que pueda devorar. Si se destruye al noctámbulo, la criatura atrapada no podrá escapar.\n\nPor lo general, un noctámbulo en el Plano Material se siente atraído por los elementos del mundo que se asocian a la criatura responsable de su creación, lo que puede dar alguna pista de quién es la criatura atrapada. Esta atracción no supone que exista una voluntad para involucrarse en el mundo, ni mucho menos; los noctámbulos existen para extinguir la vida y priorizan la destrucción de cualquier cosa asociada con la criatura atrapada.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "monster-gigante-de-escarcha-eterno",
+  "slug": "gigante-de-escarcha-eterno",
+  "name": {
+    "es": "Gigante de escarcha eterno",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Gigante",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura de retazos",
+    "en": ""
+  },
+  "hitPoints": "189 (14d12 + 98)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 25,
+    "dex": 9,
+    "con": 24,
+    "int": 9,
+    "wis": 10,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Fue +11, Con +11, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +11, Percepción +4",
+    "en": ""
+  },
+  "immunities": {
+    "es": "frío",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "gigante",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Cabezas Adicionales",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante tiene un 25% de probabilidad de tener más de una cabeza. De ser así, tiene ventaja en las pruebas de Sabiduría (Percepción) y en las tiradas de salvación para evitar los estados de asustado, aturdido, cegado, ensordecido, hechizado e inconsciente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante recupera lO puntos de golpe al principio de su turno. Si recibe daño de ácido o de fuego, este atributo no funcionará al principio de su siguiente turno. El gigante solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque mtíltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante realiza dos ataques con su hacha a dos manos o piedra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha a dos manos",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo:+11 a impactar, alcance 3 m, un objetivo. Impacto: 26 (3dl2 +7) de daño cortante o 30 (3d12 +11) de daño cortante si está enfurecido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Piedra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +11 a impactar, alcance 18/72 m, un objetivo. Impacto: 29 (4d10 +7) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Furia de Vaprak (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante entra en furia, que dura 1 minuto o hasta que quede incapacitado. Mientras esté enfurecido, obtiene los siguientes beneficios: • Tiene ventaja en las pruebas de Fuerza y en las tiradas de salvación de Fuerza. • Cuando realiza un ataque con arma cuerpo a cuerpo, gana un bonificador de +4 a la tirada de daño. • Tiene resistencia al daño contundente, cortante y perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Para mantener su estatus en el ordning o mejorarlo, un gigante de escarcha debe enfrentarse con frecuencia a enemigos poderosos en combate singular. Algunos recurren a la ayuda de la magia, pero los objetos encantados pueden perderse o ser robados; la verdadera grandeza radica en las capacidades personales. Al comprender esta verdad, un gigante de escarcha podría pedir un don sobrenatural a Vaprak el Destructor.\n\nVaprak es un dios feroz de la fuerza y el hambre que también tiene fieles entre Jos ogros y los trolls. Le gusta tentar a Jos gigantes de escarcha con sueños de gloria, seguidos de pesadillas en las que cometen actos de canibalismo sangriento. Quienes no se achantan ante tales visiones o las denuncian a Jos sacerdotes de Thrym reciben más. Si un gigante de escarcha llega a disfrutar de estos sueños y pesadillas, como es el caso para algunos, Vaprak encomienda a un troll una misión sagrada: encontrar al gigante de escarcha, reunirse con él en secreto y ofrecerle su cuerpo en nombre del dios para que lo devore. Solo Jos gigantes de escarcha más osados y resueltos pueden terminar este festín sangriento.\n\nQuienes consiguen devorar al troll enviado por Vaprak sin dejar siquiera los huesos se transforman en gigantes de escarcha eternos y obtienen una fuerza descomunal, un temperamento iracundo y la capacidad regenerativa de los trolls. Con estos dones, el gigante podrá erigirse en jarl rápidamente y defenderse fácilmente de sus rivales durante décadas. Sin embargo, si no rinde suficientes honores a Vaprak o desatiende las visiones del dios, las heridas que sufra sanarán mal, lo que provoca la descoloración de la piel y la aparición de cicatrices verrugosas y partes del cuerpo vestigiales, como dedos, extremidades e incluso cabezas adicionales. Si eso ocurriera, el eterno no podría ocultar el don de Vaprak y sería asesinado o condenado al exilio por su clan. En ocasiones se forman pequeñas comunidades de gigantes de escarcha eternos que llegan a reproducirse y pasar la \"bendición\" de Vaprak y el culto al dios a la siguiente generación.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "monster-comandante-incorporeo-armado",
+  "slug": "comandante-incorporeo-armado",
+  "name": {
+    "es": "Comandante incorpóreo armado",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "coraza, escudo",
+    "en": ""
+  },
+  "hitPoints": "127 (15d8 + 60)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 18,
+    "int": 11,
+    "wis": 12,
+    "cha": 14
+  },
+  "skills": {
+    "es": "Percepción +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "necrótico; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, cansancio, envenenado, inconsciente",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "los idiomas que conocía en vida",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Desafiar la Expulsión",
+        "en": ""
+      },
+      "description": {
+        "es": "El comandante y todos los incorpóreos armados que estén a 9 m o menos de él tienen ventaja en las tiradas de salvación contra efectos que expulsen muertos vivientes.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El comandante no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El comandante realiza dos ataques con su espada larga o su arco largo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1 d8 +4) de daño cortante o 9 (1 d10 +4) de daño cortante si se usa a dos manos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +5 a impactar, alcance 45f180 m, un objetivo. Impacto: 6 (1d8 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Llamamiento al honor (1jd(a)",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el comandante ha recibido daño este combate, se otorgará ventaja en las tiradas de ataque hasta el final de su siguiente turno y aparecerán 1d4 +1 guerreros incorpóreos armados en espacios sin ocupar a 9 m o menos de él. Los guerreros permanecerán hasta que sus puntos de golpe se reduzcan a 0 y sus turnos van justo después de los del comandante en el mismo orden de iniciativa.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Furia marcial",
+        "en": ""
+      },
+      "description": {
+        "es": "El comandante realiza un ataque con su espada larga o su arco largo que inflige 9 (2d8) de daño necrótico adicional si impacta y las tiradas de ataque contra él tienen ventaja hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Cuando un guerrero obsesionado con la gloria cae en combate sin honor, podría embrujar ese sitio como un incorpóreo armado.\n\nComandante incorpóreo armado\n\nLos comandantes incorpóreos armados embrujan campos de batalla y atacan a quienes cuestionan su valor, pero actúan con amabilidad ante quienes alaban sus cualidades.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

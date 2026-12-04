@@ -1,0 +1,187 @@
+{
+  "id": "monster-acorazado-astral",
+  "slug": "acorazado-astral",
+  "name": {
+    "es": "Acorazado astral",
+    "en": ""
+  },
+  "size": {
+    "es": "Gargantuesca",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad (titán)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 20,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "297 (17d20 + 119)",
+  "speed": {
+    "es": "4,5 m, volar 24 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 28,
+    "dex": 7,
+    "con": 25,
+    "int": 5,
+    "wis": 14,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante de ataques no m୦gicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado, aturdido, cansancio, derribado, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 19 ldiomas: -",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Cano Antimagia",
+        "en": ""
+      },
+      "description": {
+        "es": "El ojo del acorazado crea una zona de antimagia, como en el conjuro campo antimagia, en un cono de 45 m. Al principio de cada uno de sus turnos, decide en qué dirección se orienta el cono. Este no funciona mientras el ojo esté cerrado o el acorazado esté cegado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cortar el Cordón de Plata",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el acorazado causa un crítico contra una criatura que esté viajando mediante el conjuro proyección astral, puede cortar el cordón de plata del objetivo en lugar de infligir daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ente Astral",
+        "en": ""
+      },
+      "description": {
+        "es": "El acorazado no puede abandonar el Plano Astral ni se puede desterrar ni transportar fuera de ese plano de ningún otro modo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mazmorra Semiplanar",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier cosa que el acorazado engulle se transporta a un semiplano al que solo se puede entrar mediante un conjuro desea o con el mordisco y la acción de visita a la mazmorra del acorazado. Una criatura solo puede abandonar el semiplano si usa una magia que permita el viaje interplanar, como el conjuro desplazamiento entre planos. El semiplano se parece a una caverna de piedra de aproximadamente 300 m de diámetro con un techo de 30m de alto. Al igual que un estómago, contiene los restos de comidas pasadas. El acorazado no puede recibir daño desde dentro del semi-plano. Si el acorazado muere, el semi plano desaparece y todo lo que hay en su interior se materializa alrededor del cadáver del acorazado. El semiplano es indestructible de cualquier otro modo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El acorazado no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El acorazado puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El acorazado realiza un ataque de mordisco y dos con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 6 m, un objetivo. Impacto: 19 (3d6 +9) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 3 m, un objetivo. Impacto: 36 (5d10 +9) de daño de fuerza. Si el objetivo es una criatura Enorme o más pequeña y este daño reduce sus puntos de golpe a 0 o la deja incapacit¡¡da, el acorazado la engulle. El objetivo engullido, junto con todo lo que vista o lleve consigo, aparecerá en un espacio sin ocupar del suelo de la Mazmorra Semiplanar.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El acorazado puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una opción legendaria cada vez y solo al final del turno de otra criatura. El acorazado recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "El acorazado realiza un ataque con sus garras. Visita a la mazmonra (cuesta 2 acciones). Una criatura Enorme o más pequeña que el acorazado pueda ver a 18m o menos de él deberá superar una tirada de salvación de Carisma con CD 19 o será !eletransportada a un espacio sin ocupar en el suelo de la Mazmorra Semiplanar. Al final del siguiente turno del objetivo, este reaparecerá en el espacio que abandonó o en el espacio sin ocupar más cercano si dicho espacio está ocupado. Proyección psíquica (cuesta 3 acciones). Todas las criaturas a 18 m o menos del acorazado deberán hacer una tirada de salvación de Sabidurfa con CD 19; sufrirán 26 (4d10 +4) de daño psfquico si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Enormes y aterradores, los acorazados astrales acechan en el vacfo plateado del Plano Astral y la sola idea de su presencia provoca temblores en los viajeros interplanares. Los acorazados llevan deslizándose entre las brumas astrales desde el amanecer del multiverso, intentando devorar a todas las demás criaturas con las que se encuentran.\n\nRecubierto de la cabeza a la cola de capas de gruesas placas con pinchos, un acorazado posee dos extremidades nudosas que terminan en tenazas mejoradas con magia. En las profundidades de su único ojo parecen arremolinarse constelaciones, mientras que su cola serpenteante se mece en el vacfo argénteo. Todo lo que engulle se deposita en un semiplano único, un espacio cerrado que contiene eones de residuos, así como restos de viajeros. Este Jugar posee gravedad y aire respirable y, en él, la materia orgánica se descompone. Cuando el acorazado muere, su semiplano se desvanece y su contenido se libera en el Plano Astral.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

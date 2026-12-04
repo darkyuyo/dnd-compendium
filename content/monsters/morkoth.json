@@ -1,0 +1,139 @@
+{
+  "id": "monster-morkoth",
+  "slug": "morkoth",
+  "name": {
+    "es": "Morkoth",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "165 (22d10 + 44)",
+  "speed": {
+    "es": "7,5 m, nadar 15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 14,
+    "con": 14,
+    "int": 20,
+    "wis": 15,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Des +6, Int +9, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +9, Historia +9, Percepción +10, Sigilo +6",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 9 m, visión en la oscuridad 36 m, Percepción pasiva 20",
+    "en": ""
+  },
+  "languages": {
+    "es": "telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": ""
+      },
+      "description": {
+        "es": "El morkoth puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El morkoth realiza o bien dos ataques de mordisco y uno con sus tentáculos o tres ataques de mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 9 (2d6 +2) de daño cortante más 10 (3d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculos",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 4,5 m, un objetivo. Impacto: 15 (3d8 +2) de daño contundente y el objetivo quedará agarrado (CD 14 para escapar) si es una criatura Grande o más pequeña. Hasta que el agarre termine, el objetivo estará apresado y recibirá 15 (3d8 +2) de daño contundente al principio de cada uno de sus turnos, y el morkoth no podrá utilizar sus tentáculos contra otro objetivo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hipnosis",
+        "en": ""
+      },
+      "description": {
+        "es": "El morkoth proyecta un cono de energía mágica de 9 m. Todas las criaturas situadas en esa zona deberán hacer una tirada de salvación de Sabiduría con CD 17. Si la fallan, quedarán hechizadas por el morkoth durante 1 minuto. Mientras un objetivo esté hechizado de esta forma, utilizará sus acciones para Correr y acercarse lo máximo posible al morkoth, hasta encontrarse a 1,5 m o menos de él. Un objetivo hechizado puede repetir la tirada de salvación al final de cada uno de sus turnos o siempre que reciba daño y, si tiene éxito, se librará del efecto. Si una criatura supera la tirada de salvación o el efecto termina para ella, tendrá ventaja en las tiradas de salvación contra la hipnosis del morkoth durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El morkoth lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 17): A voluntad: detectar magia, mano de mago 3/día cada uno: disipar magia, oscuridad, puerta dimensional, recado, relámpago",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Reflejarconjuro",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el morkoth supera una tirada de salvación contra un conjuro o un ataque de conjuro falla contra él, el morkoth puede elegir a otra criatura (incluido al lanzador del conjuro) que pueda ver a 36 m o menos de él. El conjuro hace objetivo a la criatura elegida en vez de al morkoth. Si el conjuro requiere una tirada de salvación, la criatura elegida hace su propia tirada. Si el conjuro era un ataque, se realiza de nuevo la tirada de ataque contra la criatura elegida.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los morkoths, antiguos y taimados, son coleccionistas insaciables. Cada uno viaja por los planos en una isla móvil y extraña en pos de objetos valiosos, rarezas y desechos del m u ltiverso para enriquecer su enorme y creciente colección.\n\nLos primeros morkoths surgieron en el Plano Astral cuando el cuerpo petrificado de una deidad de la codicia y el conflicto colisionó con unos restos de materia celestial imbuidos de una magia capaz de dar vida. El choque liberó una tormenta de energía caótica que hizo que un sinfín de islas empezaran a vagar y girar en el vacío. Dentro de algunas de ellas, los trozos de la carne petrificada de la deidad volvieron a la vida en forma de morkoths: monstruosidades con tentáculos llenas de malicia y codicia.\n\nLos morkoths se guían por la avaricia y el egoísmo mezclados con un anhelo de conflictos. En sus islas acumulan una gran cantidad de tesoros, conocimientos y prisioneros. Algunos de ellos son los descendientes de personas que capturaron muchas generaciones atrás y que podrían no conocer ningún otro mundo fuera de la isla.\n\nUn morkoth puede permitir visitantes para intercambiar algo o a alguien que esté en su poder si se le ofrece algo que desee aún más. Sin embargo, no muestra piedad ninguna hacia quienes rompan un trato o traten de robarle. Un morkoth conoce todas las personas y objetos que tiene en su colección.\n\nLa isla de un morkoth tiene las cualidades de un paisaje onírico. Contiene un batiburrillo de objetos y criaturas que el morkoth ha ido coleccionando y algunos de sus tesoros datan de tiempos inmemoriales. Puede haber islas con iluminación natural, pero la mayoría están cubiertas de una luz crepuscular y en todas ellas pueden aparecer brumas y sombras sin previo aviso. El entorno es cálido y húmedo, con un clima subtropical o tropical para que el morkoth y sus \"huéspedes\" se encuentren a gusto.\n\nCada isla planea sobre corrientes planares y está protegida de la mayoría de efectos nocivos externos: una de ellas podría volar sobre el cielo de Averno en los Nueve infiernos sin que esto supusiera un peligro para ella ni para sus habitantes. Las islas de los morkoths pueden encontrarse en cualquier parte, desde el fondo del océano hasta el vacío del Plano Astral. Todo lo que haya en una o a cierta distancia de ella se verá arrastrado con la isla en su viaje por los planos. Por ello, en el dominio de un morkoth se puede encontrar gente que proviene de civilizaciones perdidas y criaturas u objetos de épocas pasadas.\n\nAlgunas islas viajan por una ruta específica y llegan a los mismos destinos de forma regular tras un ciclo de varios años. Otras están ligadas a un determinado lugar o a un grupo de ellos y también las hay que se mueven de manera errática por el cosmos. Algunos morkoths aprenden a dirigir el movimiento de su isla.\n\nLa guarida de un morkoth\n\nCada morkoth domina una isla entera, en la que dispone de un santuario central. Esta guarida suele ser una compleja red de túneles estrechos que conectan varias cámaras subterráneas, aunque tal vez incluya otras estructuras. El morkoth vive junto con las criaturas y objetos que más aprecia en una cámara espaciosa en el centro de la madriguera, donde se encuentran también los fragmentos celestiales que componen el centro de la isla. Aunque partes de la guarida y su núcleo se mantienen secos para proteger y conservar mejor los objetos y criaturas que colecciona el morkoth, la mayor parte de la guarida está bajo el agua.\n\nEn su guarida, un morkoth tiene un valor de desafío de 12 (8400 PX).\n\nAcciones en guarida\n\nEn la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), el morkoth puede realizar una de las siguientes acciones en guarida:\n\nHipnotizar. El morkoth utiliza su acción de hipnosis a partir de un punto a 36 m o menos de él. No necesita ver el punto de origen del efecto. Lanzar conjuro. El morkoth lanza disipar magia, oscuridad o paso brumoso usando la Inteligencia como aptitud mágica y sin gastar ningún espacio de conjuro.\n\nEfectos regionales\n\nLa isla que rodea una guarida de morkoth está deformada\n\npor la presencia de la criatura, lo que da lugar a los siguien\n\ntes efectos:\n\nAlterar el agua. Con un pensamiento (no requiere acción),\n\nel morkoth puede iniciar un cambio en el agua de su\n\nguarida que tiene efecto 1 minuto después. El agua\n\npuede ser clara y respirable como el aire o puede ser\n\nagua normal (desde turbia hasta cristalina).\n\nLocalizar criaturas y objetos. El morkoth es consciente\n\nde la llegada de cualquier objeto o criatura a su isla o su\n\nsantuario. Como acción, el morkoth puede localizar cual\n\nquier criatura u objeto que haya en la isla. Los visitantes\n\nse sentirán observados incluso cuando no sea así.\n\nPosesiones perdidas. Cada vez que una criatura que haya\n\nestado en la isla menos de un año finalice un descanso\n\ncorto o largo, deberá hacer una tirada de salvación de\n\nInteligencia con CD 10. Si la falla, perderá un objeto que\n\nposea (elegido por el jugador si la criatura es el personaje\n\nde ese jugador). El objeto permanecerá cerca, pero oculto\n\ndurante un breve periodo de tiempo, y se podrá recuperar\n\nsi se supera una prueba de Sabiduría (Percepción) con\n\nCD 15. Un objeto extraviado que no se recupere terminará\n\nen la guarida del morkoth 1 hora más tarde. Si la criatura\n\nva después a la guarida del morkoth, verá fácilmente sus\n\nposesiones perdidas y las podrá recuperar.\n\nSeñuelo sobrenatural. Las entradas a la guarida tienen\n\nun encantamiento que el morkoth puede activar o anular\n\nen cualquier momento mientras se encuentre en su gua\n\nrida y no esté incapacitado. Todas las criaturas que estén\n\na 9 m o menos de esa entrada y puedan verla deberán\n\nrealizar una tirada de salvación de Sabiduría con CD 15.\n\nSi la faJ!an, sentirán una necesidad imperiosa de utilizar\n\nsu movimiento en cada uno de sus turnos para entrar en\n\nla guarida y dirigirse a la ubicación del morkoth (el obje\n\ntivo no se da cuenta de que se dirige hacia una criatura).\n\nEl objetivo se dirigirá hacia el morkoth por la ruta más\n\ndirecta. En cuanto vea al morkoth, el objetivo podrá repetir\n\nla tirada de salvación y, si tiene éxito, se librará del efecto.\n\nTambién puede repetir la tirada de salvación al final de\n\ncada uno de sus turnos y cada vez que reciba daño.\n\nSi el morkoth muere, estos efectos regionales finalizarán\n\nde inmediato.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,3 +1,4 @@
+import { sourceBadge } from "@/lib/sources";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getMonsters } from "@/lib/content";
 import { t } from "@/lib/localized";
@@ -35,7 +36,7 @@ export default async function MonstersPage({ params }: Props) {
     subtitle: t(monster.type, locale),
     tag: monster.challengeRating,
     href: `/monsters/${monster.slug}`,
-    badge: monster.source === "ravenloft" ? messages("sources.ravenloftShort") : undefined,
+    ...sourceBadge(messages, monster.source),
     filterValues: {
       source: messages(`sources.${monster.source}`),
       type: baseType(t(monster.type, locale)),

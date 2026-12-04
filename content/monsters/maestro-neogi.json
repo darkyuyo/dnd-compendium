@@ -1,0 +1,159 @@
+{
+  "id": "monster-maestro-neogi",
+  "slug": "maestro-neogi",
+  "name": {
+    "es": "Maestro neogi",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración (brujo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvada",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "71 (11d8 + 22)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 16,
+    "con": 14,
+    "int": 16,
+    "wis": 12,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Sab +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +5, Engaño +6, Intimidación +6, Percepción +3, Persuasión +6",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 13",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, habla de las profundidades, infracomún, telepatía 9 m",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Fortaleza Mental",
+        "en": ""
+      },
+      "description": {
+        "es": "El neogi tiene ventaja en las tiradas de salvación para evitar ser asustado o hechizado y la magia no puede dormido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arácnido",
+        "en": ""
+      },
+      "description": {
+        "es": "El neogi puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de caracterfstica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad del neogi.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El neogi realiza un ataque de mordisco y uno con sus garras, o realiza dos ataques con el tentáculo de Hadar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (2d4 +3) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño perforante más 14 (4d6) de daño de veneno y el objetivo deberá superar una tirada de salvación de Constitución con CD 12 o quedará envenenado durante 1 minuto. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo de Hadar",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +6 a impactar, alcance 36 m, un objetivo. Impacto: 14 (3d6 +4) de daño necrótico y el objetivo no podrá llevar a cabo reacciones hasta el final del siguiente turno del neogi porque un tentáculo espectral se aferrará a él.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "La neogi lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14): A voluntad: guía, ilusión menor, mano de mago, prestidigitación 1/día cada uno: hambre de Hadar, inmovilizar persona, puerta dimensional",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Esclavizar (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "El neogi hace objetivo a una criatura que pueda ver a 9 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 14 o quedará hechizado mágicamente por el neogi durante 1 día o hasta que el neogi muera o se encuentre a más de 1,5 km del objetivo. El objetivo hechizado obedecerá las órdenes del neogi y no podrá llevar a cabo reacciones. Además, el neogi y el objetivo se podrán comunicar telepática mente entre sí a una distancia de hasta 1,5 km. Cuando el objetivo hechizado reciba daño, podrá repetir la tirada de salvación y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un neogi tiene el aspecto de una araña de gran tamaño con cabeza y cuello de anguila. Puede envenenar el cuerpo y la mente de sus objetivos y es capaz de subyugar incluso a seres que sean superiores físicamente.\n\nLos neogis normalmente viven en lugares remotos del Plano Material, así como en el Plano Astral y el Plano Etéreo. Abandonaron su mundo natal hace mucho tiempo para conquistar y devorar criaturas de otros reinos. Durante esta era, han logrado dominar a las moles sombrías y las usan para construir elegantes y finos navíos capaces de atravesar el multiverso.\n\nÜría de neogi\n\nLos neogis viven unos cien años. Cuando uno de ellos comienza a estar débil por haber llegado a una edad avanzada, los otros neogis del grupo lo doblegan y le inyectan un veneno especial. La toxina transforma al anciano en una masa hinchada de carne. Los neogis más jóvenes ponen sus huevos sobre él y, cuando las crías emergen, devoran al neogi viejo y a las otras crías hasta que solo quedan Jos recién nacidos más fuertes. Las crías de neogi que sobreviven comienzan a vivir bajo el control de los neogis adultos. Deben aprender cómo funciona su sociedad y labrarse un porvenir en ella. Todas comienzan su entrenamiento subyugando a una mole sombría.\n\nNeogi (adulto)\n\nLa mentalidad de los neogis resulta extraña para muchos pueblos. Como los neogis adultos tienen el poder de controlar la mente, consideran que hacerlo es algo completamente legítimo. Su sociedad no distingue entre individuos, aparte de la capacidad que tiene una criatura específica de controlar a las demás, y no comprenden los aspectos emocionales de la existencia que conocen los humanos y otros seres similares. Para un neogi, el odio es una sensación tan desconocida como el amor y mostrar lealtad en ausencia de una autoridad es una estupidez.\n\nLos neogis se marcan a sí mismos y a aquellos que capturan mediante tintes, magia transformadora y otras distinciones que representen rangos, logros y la identidad del líder del individuo. Mediante estas marcas, los neogis pueden identificar el lugar que ocupan los demás en la jerarquía y deben deferirse a aquellos que ocupen una posición superior o se arriesgarán a sufrir castigos severos.\n\nLos maestros neogis utilizan la magia como resultado de un pacto con los entes aberrantes que conocieron durante su viaje desde su mundo natal. Estos entes, conocidos por nombres como Acamar, Caiphon, Gibbeth y Hadar, parecen estrellas y encarnan la esencial del mal.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

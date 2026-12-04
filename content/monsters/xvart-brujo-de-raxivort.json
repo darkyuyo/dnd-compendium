@@ -1,0 +1,135 @@
+{
+  "id": "monster-xvart-brujo-de-raxivort",
+  "slug": "xvart-brujo-de-raxivort",
+  "name": {
+    "es": "Xvart brujo de Raxivort",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeña,",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 12,
+  "armorNote": {
+    "es": "lS con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "22 (5d6 + 5)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 14,
+    "con": 12,
+    "int": 8,
+    "wis": 11,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Sigilo +3",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 9 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Bendición de Raxivort",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el xvart reduzca a 0 los puntos de golpe de un enemigo, obtendrá 4 puntos de golpe temporales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lengua de Raxivort",
+        "en": ""
+      },
+      "description": {
+        "es": "El xvart puede comunicarse con murciélagos y ratas comunes y con murciélagos y ratas gigantes.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El xvart realiza dos ataques con su cimitarra o con su mordisco de Raxivort.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimita11a",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d6 +2) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco de Raxivort",
+        "en": ""
+      },
+      "description": {
+        "es": "A toque de conjuro a distancia: +3 a impactar, alcance 9 m, una criatura. Impacto: 7 (1d10 +2) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El xvart lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 11): A voluntad: armadura de mago (solo lanzador), detectar magia, ilusión menor, mano de mago, prestidigitación 1/día cada uno: invisibilidad, manos ardientes",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Inferior pero Astuto",
+        "en": ""
+      },
+      "description": {
+        "es": "El xvart realiza la acción de Destrabarse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los wastriliths habitan las aguas del Abismo y otras masas acuáticas contaminadas por la influencia maligna del plano, en las que se establecen como señores de las profundidades y gobiernan sus dominios con crueldad.\n\nUn wastrilith corrompe las aguas que lo rodean. Su presencia nociva incluso afecta a los manantiales de la zona cuando el demonio viaja por tierra. El agua corrupta contiene una parte de la esencia del wastrilith y responde a sus órdenes. Puede solidificarse para evitar que los enemigos escapen o estalla en erupciones que arrastran a las víctimas hacia él.\n\nLas criaturas que ingieren el agua contaminada por un wastrilith ponen en riesgo su mismísima alma. Quienes beben el líquido tóxico pueden debilitarse hasta acabar muriendo, o conservar la vida pero sometiéndose al yugo del caos y la maldad. Para representar esta corrupción, puedes aplicar a la criatura envenenada la regla opcional de la corrupción abisal, en el capítulo 2 de la Guía del Dunéeon Master.\n\nXvarts\n\nLos xvarts son criaturas cobardes y codiciosas originadas por un semidiós renegado, Raxivort. Poseen una piel azul, ojos naranjas y pelo ralo, reflejo del aspecto de su creador, y miden unos 90 cm.\n\nRaxivort pasó siglos vigilando el tesoro de Graz'zt (que aparece en este libro) y, llegado el momento, saqueó las cámaras de su señor. Uno de los tesoros que robó fue el Huso Infinito, una esquirla cristalina que podía transformar a una criatura incluso tan ínfima como Raxivort en un semidiós. Tras su apoteosis, Raxivort forjó las Alcantarillas Negras, un reino situado en Pandemónium que llenó con las criaturas que más amaba, ratas y murciélagos, con las cuales los xvarts siguen manteniendo amistad hasta el día de hoy. Solo pudo disfrutar de su reinado brevemente antes de que Graz'zt desatara su venganza. El príncipe demonio urgió a villanos de todas partes a que buscaran el Huso Infinito para sí mismos y destruyeran a Raxivort.\n\nHuyendo de sus perseguidores, Raxivort vagó por el multiverso y dio origen a los xvarts, quienes no solo se parecen a él, sino que también provocan que cualquier magia que pudiera revelar su ubicación señale al xvart más cercano en su lugar.\n\nAlgunos xvarts nacen con una parte de la energía divina de Raxivort. Generalmente, estos xvarts llegan a un pacto con él y emplean la magia a su servicio como brujos.\n\nXvart brujo de raxivort\n\nCualquiera que tenga pensado contratar yugoloths para una tarea suele acabar tratando con un yagnoloth. Estos infernales extraños son negociadores astutos que se encargan de redactar contratos para sus congéneres yugoloths. Una vez contratado un yagnoloth, este comunica los deseos del empleador a los yugoloths a los que dirige.\n\nAunque se suelen encargar de liderar a yugoloths inferiores, en último término los yagnoloths reciben sus órdenes de arcanaloths y ultroloths. Aparte de sus superiores, los yagnoloths poseen una autoridad completa sobre los yugoloths a sus órdenes y esperan que estos les obedezcan. Los yagnoloths siguen los dictados de los contratos que negocian, pero siempre incluyen un tecnicismo para escapar de sus obligaciones si la situación lo exige.\n\nUn yagnoloth posee un brazo de tamaño humano y otro gigantesco. Durante las negociaciones, el yagnoloth emplea el primero para redactar y firmar contratos. Si es necesaria una demostración de fuerza o se une a un combate, ataca con su brazo gigante, que posee un poder brutal.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

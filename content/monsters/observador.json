@@ -1,0 +1,109 @@
+{
+  "id": "monster-observador",
+  "slug": "observador",
+  "name": {
+    "es": "Observador",
+    "en": ""
+  },
+  "size": {
+    "es": "Diminuta",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración (contemplador)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 13,
+  "hitPoints": "13 (3d4 + 6)",
+  "speed": {
+    "es": "O m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 3,
+    "dex": 17,
+    "con": 14,
+    "int": 3,
+    "wis": 10,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Sab +2",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "derribado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 14 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Imitación",
+        "en": ""
+      },
+      "description": {
+        "es": "El observador puede imitar los sonidos básicos de cualquier idioma que haya escuchado. Una criatura que oiga estos sonidos puede darse cuenta de que son imitaciones si supera una prueba de Sabiduría (Perspicacia) con CD 10.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 1 de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayos oculares",
+        "en": ""
+      },
+      "description": {
+        "es": "El observador dispara dos de los siguientes rayos oculares mágicos al azar (tira 2d4 y repite los duplicados) contra una o dos criaturas a las que pueda ver a 18m o menos de él: 1: Rayo ofuscador. La criatura objetivo deberá superar una tirada de salvación de Sabiduría con CD 12 o quedará hechizada hasta el principio del siguiente turno del observador. Mientras el objetivo esté hechizado por este efecto, su velocidad se reduce a la mitad y tiene desventaja en las tiradas de ataque. 2: Rayo aterrador. La criatura objetivo deberá superar una tirada de salvación de Sabiduría con CD 12 o quedará asustada hasta el principio del siguiente turno del observador. 3: Rayo escarchado. El objetivo deberá superar una tirada de salvación de Destreza con CD 12 o sufrirá 10 (3d6) de daño de frío. 4: Rayo telequinético. Si el objetivo es una criatura Mediana o más pequeña, deberá superar una tirada de salvación de Fuerza con CD 12 o será alejada hasta 9 m de distancia del observador. Si el objetivo es un objeto Diminuto que no lleve o vista nadie, el observador lo moverá hasta 9 m en cualquier dirección. El observador también puede controlar objetos con este rayo, por ejemplo, manipular una herramienta sencilla o abrir un contenedor.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Agresivo",
+        "en": ""
+      },
+      "description": {
+        "es": "El observador se mueve hasta su velocidad hacia una criatura hostil que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un observador es una manifestación a pequeña escala de los sueños de un contemplador. Se asemeja al contemplador que le dio vida, pero su cuerpo mide solo 20 cm de ancho y tiene únicamente cuatro apéndices oculares. Sigue a su creador como un cachorro agresivo y, en ocasiones, forma pequeños grupos que patrullan la guarida de su amo en busca de alimañas que matar y criaturas solitarias que acosar.\n\nLos observadores no hablan ningún idioma, pero pueden imitar las palabras y frases que escuchan, repitiéndolas con voz aguda y tono burlón. A los contempladores les entretiene observar a estos pequeños seres, por lo que toleran su presencia como mascotas malcriadas. Algunos contempladores insisten a sus magos esbirros para que tengan un observador como familiar, ya que son capaces de ver a través de los ojos de estas criaturas.\n\nLos observadores salvajes (es decir, que no viven con un contemplador) son territoriales, se alimentan de insectos y animales pequeños y son conocidos por jugar con la comida. Un observador salvaje solitario evita los enfrentamientos con criaturas Medianas o más grandes, pero un grupo de ellos podría enfrentarse a presas de mayor tamaño. Algunos observadores siguen a quienes se adentran en su territorio, incordiándolos sin cesar e imitando ruidosamente lo que dicen, pero los dejan tranquilos si se van de la zona y huyen de cualquier cosa a la que no puedan matar.\n\nVariante: observador familiar\n\nLos lanzadores de conjuros interesados por los familiares insólitos suelen descubrir que los observadores están ansiosos por servir a alguien con poder mágico. A menos que su amo lo eduque de forma estricta, un observador familiar puede ser rebelde y comportarse de forma agresiva con otras criaturas Diminutas. Los observadores familiares tienen el siguiente atributo: Familiar. El observador puede servir a otra criatura como familiar. Creará un enlace telepático con su amo si este accede y es al menos un lanzador de conjuros de nivel 3. Mientras los dos estén vinculados, el amo puede sentir lo que percibe el observador si están a menos de 1,5 km de distancia. Si el amo le causa daño físico, el observador dejará de ser su familiar y romperá el enlace telepático.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

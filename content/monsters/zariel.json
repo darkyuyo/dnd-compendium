@@ -1,0 +1,197 @@
+{
+  "id": "monster-zariel",
+  "slug": "zariel",
+  "name": {
+    "es": "Zariel",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "legal malvada",
+    "en": ""
+  },
+  "armorClass": 21,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "420 (29d10 + 261)",
+  "speed": {
+    "es": "15 m, volar 45 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 27,
+    "dex": 24,
+    "con": 28,
+    "int": 26,
+    "wis": 27,
+    "cha": 30
+  },
+  "savingThrows": {
+    "es": "Int +16, Sab +16, Car +18",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +18, Percepción +16",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frfo, fuego, radiante; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "necrótico, veneno; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 26",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "26",
+  "proficiencyBonus": "+8",
+  "traits": [
+    {
+      "name": {
+        "es": "Regeneracitín",
+        "en": ""
+      },
+      "description": {
+        "es": "Zariel recupera 20 puntos de golpe al principio de su turno. Si recibe daño radiante, este atributo no funcionará al principio de su siguiente turno. Zariel solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Zariel puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mógica",
+        "en": ""
+      },
+      "description": {
+        "es": "Zariel tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad de Zariel.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Zariel realiza tres ataques con su mangual o su espada larga. Puede sustituir un ataque por un uso de su toque hórrido, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 3 m, un objetivo. Impacto: 17 (2d8 +8) de daño radiante o 19 (2d10 +8) de daño radiante si se usa a dos manos, más 36 (8d8) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mangual",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 3 m, un objetivo. Impacto: 17 (2d8 +8) de daño de fuerza más 36 (8d8) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Zariel lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 26): A voluntad: alterar el propio aspecto (puede volverse Mediana al cambiar su apariencia), bola de fuego, detectar el bien y el mal, imagen mayor, invisibilidad (solo lanzador), muro de fuego 3/día cada uno: barrera de cuchillas, dedo de la muerte, disipar el bien y el mal",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "Zariel se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 36 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Toque hórrido (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Zariel toca a una criatura a 3 m o menos de ella. El objetivo deberá superar una tirada de salvación de Constitución con CD 26 o recibirá 44 (8d10) de daño necrótico y quedará envenenado durante 1 minuto. Mientras esté envenenado de esta manera, el objetivo estará cegado y ensordecido. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Zariel puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Zariel recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "Zariel utiliza su teletransporte. Mirada inmoladora (cuesta 2 acciones). Zariel dirige su mirada mágica hacia una criatura que pueda ver a 36 m o menos de ella y le ordena que arda. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 26 o sufrirá 22 (4dl0) de daño de fuego.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Antaño una poderosa ángel encargada de vigilar las idas y venidas de la Guerra de la Sangre, Zariel sucumbió a la influencia corruptora de los Nueve Infiernos y cayó en desgracia. Asmodeo admiraba la pasión de Zariel por la guerra y le ofreció el mando de Averno. Zariel aceptó la oferta y él la transformó en una archidiablesa.\n\nEl ascenso de Zariel en el escalafón fue a costa del diablo de la sima que la precedió, Bel. Ambos se odjan mutuamente y, para mantener a Bel ocupado y fuera de su vista, la archidiablesa le encarga forjar armas, armaduras y terroríficas máquinas para matar demonios.\n\nPara recuperar los efectivos de sus legiones, Zariel necesita las almas de mortales para crear lémures, a los que luego puede ascender a formas de diablos superiores. Está especialmente interesada en hacerse con las almas de los mejores guerreros del Plano Material. Es una negociadora dura y hay pocas esperanzas de escapar de un pacto con ella. Sin embargo, espera lo mejor de sus siervos, por lo que permite que sus seguidores mortales vivan sus vidas, siempre que sigan perfeccionando sus talentos para aumentar su vaUa. Gracias a ello, todos los siervos de Zariel son eficientes, disciplinados y peligrosos.\n\nLa guarida de zariel\n\nZariel tiene su guarida en una ciudadela de basalto situada en Averno. Desde más de un kilómetro de distancia, se pueden escuchar los aullidos procedentes de las víctimas quemadas y encadenadas a las murallas de la fortaleza, los restos agonizantes de los que no lograron satisfacer a la archidiablesa. La fortaleza, con una superficie de trece kilómetros cuadrados, está rodeada de murallas reforzadas con altas torretas. Sobre la estructura reptan diablos de todo tipo para asegurarse de que ningún intruso supera sus defensas.\n\nACCIONES EN GUARIDA En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), Zariel puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos:\n\nBola de fuego. Zariel lanza el conjuro bola de fuego. Uusiones infernales. Zariel lanza el conjuro imagen mayor cuatro veces y hace objetivo a cuatro zonas distintas. Tiene preferencia por crear imágenes de personas queridas mientras se queman vivas. No necesita concentrarse en los conjuros, que terminan en el puesto 20 del orden de iniciativa del siguiente asalto. Todas las criaturas que puedan ver estas ilusiones deberán superar una tirada de salvación de Sabiduría con CD 26 o quedarán asustadas de la ilusión durante 1 minuto. Una criatura asustada puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida de Zariel\n\nestá alterada por su magia, que provoca uno o más de los\n\nsiguientes efectos:\n\nHumo. La zona a 3 km o menos de la guarida, pero no\n\na menos de 150 m, está repleta de humo, lo que hace que\n\nla zona sea muy oscura. El humo no se puede despejar.\n\nPaisaje infernal. La zona a 13,5 km o menos de la\n\nguarida está repleta de voces aullantes y de un hedor\n\na carne ardiendo.\n\nPiras funerarias. A 1,5 km o menos de la guarida,\n\ncada 18 m surgen del suelo chorros de llamas de 3 m de\n\naltura. Cualquier criatura u objeto que toque las llamas\n\nrecibirá 7 (2d6) de daño de fuego, aunque no puede sufrir\n\neste daño más de una vez por asalto.\n\nSi Zariel muere, estos efectos se desvanecen a lo largo\n\nde 1d10 días.\n\nSectarios de zariel\n\nZariel concede capacidades especiales a sus sectarios más leales. Pueden obtener el atributo Oleada Feroz y los líderes de la secta también pueden recibir el atributo Táctica Infernal.\n\nOleada Feroz (se recarga tras un descanso corto o largo). Cuando esta criatura impacte con una tirada de ataque que no sea un crítico, puede convertirla en un crítico. Tóctica Infernal. Inmediatamente después de la tirada de iniciativa, si esta criatura no está incapacitada, puede elegirse a sí misma y a un máximo de tres aliados que pueda ver. Puede intercambiar los resultados de iniciativa de las criaturas elegidas entre ellas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

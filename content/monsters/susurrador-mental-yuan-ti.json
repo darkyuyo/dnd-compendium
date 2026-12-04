@@ -1,0 +1,163 @@
+{
+  "id": "monster-susurrador-mental-yuan-ti",
+  "slug": "susurrador-mental-yuan-ti",
+  "name": {
+    "es": "Susurrador mental yuan-ti",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad (brujo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "71 (13d8 + 13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 14,
+    "con": 13,
+    "int": 14,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Sab +4, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +5, Sigilo +4",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, común, dracónico",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Bendición de Sseth",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el yuan-ti reduzca a 0 los puntos de golpe de un enemigo, obtendrá 9 puntos de golpe temporales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El yuan-ti tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "la oscuridad mágica no dificulta la visión en la oscuridad del yuan-ti.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El yuan·ti realiza dos ataques con su mordisco y uno con su cimitarra, o realiza dos ataques con sus colmillos espectrales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra (solo forma de yuan-ti)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d4 +3) de daño perforante más 7 (2d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Colmillos espectrales",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +5 a impactar, alcance 36 m, un objetivo. Impacto: 16 (3d8 +3) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros (solo forma de yuan-ti)",
+        "en": ""
+      },
+      "description": {
+        "es": "El yuan-ti lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13): A voluntad: encantar animal (solo serpientes), ilusión menor, mensaje, prestidigitación 3/día: sugestión 2/día cada uno: detectar pensamientos, patrón hipnótico",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar deforma",
+        "en": ""
+      },
+      "description": {
+        "es": "El yuan-ti se transforma en una serpiente Mediana o recupera su verdadera forma. Su perfil es el mismo en todas las formas. Cualquier equipo que vista o lleve no se transformará. Si muere, permanecerá en su forma actual.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los susurradores mentales son corruptos yuan-ti lanzadores de conjuros que han establecido un pacto con el dios serpiente Sseth, la Muerte Sibilante. Emplean sus capacidades para convertir a otros a su fe, aumentar su poder personal y confundir las mentes de sus enemigos.\n\nLos susurradores mentales son elusivos, manipuladores e impredecibles y están dispuestos a engañar o matar por igual a camaradas y rivales si eso les reporta algún beneficio. Los adoradores de Sseth participan en multitud de intrigas, a menudo en un difícil equilibrio entre dos facciones, por lo que dedican mucha energía a asegurarse de que ninguno de sus aliados conozca sus relaciones opuestas. Incluso entre las comunidades que adoran a Sseth, los susurradores mentales tienen la fama de ser prepotentes, taimados y propensos a huir ante la primera señal de problemas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

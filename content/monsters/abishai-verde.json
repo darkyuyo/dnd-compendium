@@ -1,0 +1,126 @@
+{
+  "id": "monster-abishai-verde",
+  "slug": "abishai-verde",
+  "name": {
+    "es": "Abishai verde",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "195 (26d8 + 78)",
+  "speed": {
+    "es": "9 m, volar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 17,
+    "con": 16,
+    "int": 17,
+    "wis": 12,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Int +8, Car +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +9, Percepción +6, Perspicacia +6, Persuasión +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frfo; contundente, cortante y perforan te de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "dracónico, infernal, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mógica",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad del abishai.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai realiza dos ataques de garra infernal o realiza un ataque de garra infernal y usa su lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Corra infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 12 (2d8 +3) de daño de fuerza. Si el objetivo es una criatura, deberá superar una tirada de salvación de Constitución con CD 16 o recibirá 16 (3d10) de daño de veneno y quedará envenenada durante 1 minuto. El objetivo envenenado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El abishai lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 17): A voluntad: alterar el propio aspecto, imagen mayor 3/día cada uno: detectar pensamientos, hechizar persona, terror 1/día cada uno: confusión, dominar persona, sugestión en masa",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Todo abishai fue en un momento dado un mortal que, de algún modo, obtuvo el favor de Tiamat antes de morir y, como recompensa, se transformó en un diablo dracónico para servir a esta diosa en los Nueve Infiernos. Cada tipo de abishai está asociado con una de las cinco cabezas de dragón de Tiamat: azul, blanco, negro, rojo y verde.\n\nTiamat despliega abishais como sus agentes y los manda a representar sus intereses en los Infiernos y por todo el multiverso. Algunos reciben tareas sencillas, como entregar un mensaje a unos sectarios. Otros tienen responsabilidades mayores, como dirigir a grandes grupos, asesinar objetivos y servir en ejércitos. En todos los casos, los abishais son fanáticamente leales a Tiamat y están dispuestos a entregar sus vidas si es necesario.\n\nLos abishais están fuera de la jerarquía normal de los Nueve Infiernos, tienen su propia cadena de mando y, en último término, responden ante Tiamat (y Asmodeo, cuando este decide usarlos). Otros archidiablos pueden ordenar a los abishais que trabajen para ellos, pero la mayoría no suelen hacerlo, ya que nunca está claro si un abishai sigue las órdenes de Tiamat o de Asmodeo. Existe un riesgo inherente en contradecir una orden dada por Tiamat, pero interferir en los planes de Asmodeo es una invitación a la destrucción inevitable.\n\nAbishai verde\n\nLos abishais verdes son muy hábiles a la hora de descubrir secretos y otra información confidencial, mientras que sus habilidades diplomáticas y su magia les garantizan poder manipular incluso a los rivales más astutos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

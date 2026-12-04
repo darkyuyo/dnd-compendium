@@ -1,0 +1,126 @@
+{
+  "id": "monster-nilbog",
+  "slug": "nilbog",
+  "name": {
+    "es": "Nilbog",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico (trasgo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico neutral",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "armadura de cuero",
+    "en": ""
+  },
+  "hitPoints": "7 (2d6)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 14,
+    "con": 10,
+    "int": 10,
+    "wis": 8,
+    "cha": 15
+  },
+  "skills": {
+    "es": "Sigilo +6",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 9",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, goblin",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Nilbogismo",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que intente dañar al nilbog deberá superar primero una tirada de salvación de Carisma con CD 12 o quedará hechizada hasta el final del siguiente turno de la criatura. Si está hechizada de esta manera, deberá utilizar su acción para alabar al nilbog. El nilbog no puede recuperar puntos de golpe, ni siquiera mediante curación mágica, salvo con su reacción de revés de la fortuna.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cetro del bufón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d6 +2) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El nilbog lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12): A voluntad: mano de mago, risa horrible de Tasha",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Palabra burlona",
+        "en": ""
+      },
+      "description": {
+        "es": "El nilbog hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 12 o recibirá 5 (2d4) de daño psíquico y tendrá desventaja en su siguiente tirada de ataque hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Huida veloz",
+        "en": ""
+      },
+      "description": {
+        "es": "El nilbog realiza las acciones de Des trabarse o de Esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Revés de la fortuna",
+        "en": ""
+      },
+      "description": {
+        "es": "En respuesta a que otra criatura dañe al nilbog, el nilbog reduce el daño a 0 y recupera 3 (1d6) puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Cuando Maglubiyet venció a los dioses de los goblins, una deidad embaucadora pensó que el último en reír lo haría mejor. Aunque Maglubiyet destrozó su esencia, este dios del engaño sobrevive en un ser dividido en diversos espíritus poseedores que siembran el caos si no los apaciguan. Los goblins no tienen un nombre para esta deidad ni se atreven a ponérselo por temor a que Maglubi͙ et lo utilice para atraparla y aplastarla como hizo con los otros dioses. Llaman nilbog (\"goblin\" al revés) tanto al espíritu poseedor como al goblin poseído por él y disfrutan del caos que siembra este ser.\n\nCuando los trasgos forman una hueste, hay una probabilidad de que un nilbog posea a un goblin, en especial si los goblins han sido maltratados por sus superiores. El goblin poseído se convierte en una criatura chistosa, traviesa y sin temor a las represalias. Este nilbog también obtiene poderes extraños que incitan a los demás a hacer lo contrario a lo que desean. Atacar al goblin poseído es imprudente y matarlo tan solo provoca que el espíritu posea a otro goblin. La única forma de evitar que un nilbog siembre el caos es tratarlo bien, mostrarle respeto y alabarlo.\n\nEntre las cortes feéricas, el riesgo de atraer a un nilbog ha hecho que surja la costumbre de contar siempre con al menos un bufón goblin. Este bufón puede ir donde quiera y hacer lo que le plazca, con la esperanza de evitar, con un poco de suerte, la aparición de un nilbog. El puesto de bufón está muy solicitado entre los goblins de las cortes: aunque el bufón no sea un nilbog, también a él se le debe consentir su comportamiento caótico.\n\nNilbogismo\n\nUn nilbog es un espíritu invisible que posee solo a los goblins. Cuando no tiene anfitrión, la velocidad volando del espíritu es de 9 m, no se le puede atacar y es inmune a todo tipo de daño y estados. Actúa en la posición 20 del orden de iniciativa (perdiendo empates) y la única acción que puede realizar es intentar poseer a un goblin a 1,5 m o menos de él.\n\nEl goblin objetivo del espíritu deberá superar una tirada de salvación de Carisma con CD 15 o quedará poseído. Mientras está poseído, el goblin utilizará el perfil del nilbog. Si supera la tirada, el espíritu no podrá poseer a ese goblin durante 24 horas.\n\nSi se mata al anfitrión o se pone fin a la posesión mediante un conjuro como círculo mágico, consagrar o protección contra el bien y el mal, el espíritu buscará otro goblin al que poseer. El espíritu puede abandonar a su anfitrión en cualquier momento, pero no lo hará voluntariamente salvo que sepa que hay otro posible anfitrión cerca. Un goblin desposeído del espíritu nilbog recupera su perfil normal y pierde los atributos que obtuvo mientras estaba poseído.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

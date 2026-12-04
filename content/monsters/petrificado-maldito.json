@@ -1,0 +1,108 @@
+{
+  "id": "monster-petrificado-maldito",
+  "slug": "petrificado-maldito",
+  "name": {
+    "es": "Petrificado maldito",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Autómata",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "19 (3d8 + 6)",
+  "speed": {
+    "es": "3 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 5,
+    "con": 14,
+    "int": 5,
+    "wis": 8,
+    "cha": 7
+  },
+  "vulnerabilities": {
+    "es": "contundente",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, cansancio, envenenado, hechizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 9",
+    "en": ""
+  },
+  "languages": {
+    "es": "los idiomas que conocra en vida",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Apariencia Falsa",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el petrificado maldito está quieto al principio del combate, tiene ventaja en su tirada de iniciativa. Además, si una criatura no ha visto al petrificado maldito moverse o actuar, la criatura deberá sJperar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que el petrificado maldito no es una estatua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El petrificado maldito no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Oportunista Astuto",
+        "en": ""
+      },
+      "description": {
+        "es": "El petrificado maldito tiene ventaja en las tiradas de ataque de los ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garras petrificantes",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 12 (2d8 +3) de daño cortante. Si el objetivo es una criatura, deberá superar una tirada de salvación de Constitución con CD 12 o comenzará a convertirse en piedra y quedará apresado hasta el final de su siguiente turno, momento en el que deberá repetir la tirada de salvación. El efecto finaliza si supera la segunda tirada de salvación; de lo contrario, el objetivo quedará petrificado durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los petrificados malditos se crean mediante un ritual alquímico horripilante que se lleva a cabo sobre un humanoide convertido en piedra. El ritual, que requiere una mezcla de sangre de basilisco y cenizas de las plumas calcinadas de una cocatriz, aviva el poco espíritu que le queda a la víctima petrificada, da vida la estatua y la convierte en un guardián útil.\n\nLos petrificados malditos poseen un impulso insidioso de matar a los vivos, pero son completamente leales a quien llevó a cabo el ritual para animarlos y tratan de cumplir sus órdenes lo mejor que pueden.\n\nEn combate, sus dedos se convierten en garras de piedra de las que gotea un lodo alquímico gris y espeso que transforma en estatua a quien lo toca.\n\nDurante el ritual de creación, dentro de su torso se forma una calavera de obsidiana del tamaño de un puño. La calavera no es visible mientras el petrificado maldito está activo, pero cuando muere, la estatua se rompe y la calavera cae al suelo. Debido a que es la pieza central del método alquímico utilizado para crear a estos seres atroces, dentro de ella resuena un leve eco de los recuerdos de la víctima original. Un usuario de magia habilidoso puede intentar extraer estos recuerdos para conocer el pasado de la víctima o conseguir conocimiento que de otro modo se extraviaría.\n\nSusurros crípticos\n\nPese a que una criatura transformada en petrificado maldito lleva muerta mucho tiempo, los vestigios de sus recuerdos perduran en el cráneo de obsidiana incrustado en su cuerpo de piedra. Al final de un descanso corto, un personaje puede hacer una prueba de Inteligencia (Conocimiento Arcano) con CD 20 para intentar extraer un recuerdo que dé respuesta a una pregunta que el personaje haga en voz alta al cráneo. Tanto si se supera como si se falla, esta prueba solo se podrá hacer una vez con cada calavera.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

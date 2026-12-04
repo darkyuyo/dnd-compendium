@@ -1,0 +1,146 @@
+{
+  "id": "monster-brujo-de-la-muerte-maestro",
+  "slug": "brujo-de-la-muerte-maestro",
+  "name": {
+    "es": "Brujo de la muerte maestro",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente (brujo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "16 con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "110 (20d8 + 20)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 16,
+    "con": 12,
+    "int": 15,
+    "wis": 12,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Int +5, Car +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +5, Historia +5, Percepción +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "necrótico; contundente, cortante y perforan te de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; cansancio, envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "los idiomas que conoda en vida",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia a Expulsión",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte tiene ventaja en las tiradas de salvación contra cualquier efecto que expulse muertos vivientes.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad del brujo de la muerte.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte realiza dos ataques con su garra letal o su rayo sepulcral.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Carro letal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 13 (3d6 +3) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo sepulcral",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro o distancia: +6 a impactar, alcance 36 m, un objetivo. Impacto: 13 (3d8) de daño necrótico. Si el objetivo es una criatura Grande o más pequeña, deberá superar una tirada de salvación de Fuerza con CD 16 o quedará apresada durante 1 minuto por unos zarcillos sombríos enrollados a su alrededor. Un objetivo apresado puede usar su acción para repetir la tirada de salvación y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo de la muerte lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14): A voluntad: armadura de mago, detectar magia, disfrazarse, ilusión menor 1/día cada uno: disipar magia, invisibilidad, oscuridad, puerta dimensional, volar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "La forja de un pacto entre un brujo y un patrón no es un suceso cualquiera; al menos, no para el brujo. Las consecuencias de incumplir ese pacto pueden ser terribles y, en algunos casos, letales. Un brujo que no respete un trato con un patrón malvado corre el riesgo de alzarse de la tumba como un brujo de la muerte, un muerto viviente repugnante impulsado a servir a su patrón sobrenatural.\n\nUn nigromante poderoso también podría descubrir los tortuosos métodos para crear un brujo de la muerte y luego subyugarlo, convirtiéndose en su patrón.\n\nBrujo de la muerte maestro\n\nAunque los brujos de la muerte existen para servir a sus patrones, conservan cierta libertad en lo que respecta a desarrollar tácticas y ejecutar planes. Los brujos de la muerte poderosos reclutan a criaturas menores para que los ayuden a llevar a cabo sus misiones y se convierten en las mentes maestras que organizan inmensas conspiraciones e intrigas, las cuales culminan en la realización de grandes actos de maldad.\n\nTumulario brujo de la muerte\n\nPrivado de gran parte de su magia como castigo ɷspecial, un tumulario brujo de la muerte vive a caballo entre el brujo que era y la deplorable existencia de un tumulario.\n\n7'2.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "monster-ogro-ariete",
+  "slug": "ogro-ariete",
+  "name": {
+    "es": "Ogro ariete",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Gigante",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 11,
+  "armorNote": {
+    "es": "armadura de pieles",
+    "en": ""
+  },
+  "hitPoints": "76 (9d10 + 27)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 8,
+    "con": 16,
+    "int": 5,
+    "wis": 7,
+    "cha": 7
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 8",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, gigante",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Monstruo de Asedio",
+        "en": ""
+      },
+      "description": {
+        "es": "El ogro inflige el doble de dai'!o a objetos y estructuras.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El ogro realiza dos ataques de porrazo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Porrazo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 15 (2d10 +4) de daño contundente y el ogro puede empujar al objetivo 1,5 m de distancia si es una criatura Enorme o más pequei'la.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Bloqueare/ camino",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando una criatura entra en un espacio a 1,5 m o menos del ogro, este realiza su ataque de porrazo contra la criatura. Si el ataque impacta, la velocidad del objetivo se reduce a 0 hasta el principio del siguiente turno del ogro.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los ogros adoran lanzarse de cabeza a la batalla, pero con suficiente tiempo y paciencia, algunos son capaces de llevar a cabo tareas especializadas. Sus nombres (ariete, bruto de las cadɞnas, houdah y lanzavirotes) reflejan sus funciones particulares. Estos trabajos se les asignan a medida para sacar partido a sus puntos fuertes.\n\nÜgro ariete\n\nUn ogro ariete lleva consigo un enorme garrote que utiliza principalmente para aporrear puertas hasta hacerlas añicos y que también le sirve para aplastar a los enemigos. A estos ogros se les instruye para hacer dos tareas sencillas: cargar para destruir las fortificaciones enemigas y utilizar sus armas para detener el avance enemigo.\n\nÜgro bruto de las cadenas\n\nUn ogro bruto de las cadenas empuña una gran cadena con púas que blande con ambas manos para trazar un amplio círculo y hacer trastabillar a sus enemigos. El ogro también puede enarbolarla y dar un golpazo demoledor desde arriba.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

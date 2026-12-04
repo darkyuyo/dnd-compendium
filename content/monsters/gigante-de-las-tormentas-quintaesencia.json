@@ -1,0 +1,133 @@
+{
+  "id": "monster-gigante-de-las-tormentas-quintaesencia",
+  "slug": "gigante-de-las-tormentas-quintaesencia",
+  "name": {
+    "es": "Gigante de las tormentas quintaesencia",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Gigante",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico bueno",
+    "en": ""
+  },
+  "armorClass": 12,
+  "hitPoints": "230 (20d12 + 100)",
+  "speed": {
+    "es": "15 m, nadar 15 m, volar 15 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 14,
+    "con": 20,
+    "int": 17,
+    "wis": 20,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Fue +14, Con +10, Sab +10, Car +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +8, Historia +8, Percepción +10",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío; contundente, cortante y perforan te de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "relámpago, trueno",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 18 m, Percepción pasiva 20",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, gigante",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (1/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante realiza dos ataques con su espada relámpago o utiliza su jabalina ventosa dos veces.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada relómpago",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +14 a impactar, alcance 4,5 m, un objetivo. Impacto: 40 (9d6 +9) de daño de relámpago. jabalina ventosa. El gigante forma una jabalina con el viento y la arroja a una criatura que pueda ver a 180 m o menos de él. La jabalina inflige 19 (3d6 +9) de daño de fuerza al objetivo y nunca falla. Tras el impacto, la jabalina desaparece.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El gigante recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ráfaga",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante hace objetivo a una criatura que pueda ver a 18m o menos de él y crea una ráfaga de viento mágica alrededor del objetivo, que deberá superar una tirada de salvación de Fuerza con CD 18 o será arrojado hasta 6 m en cualquier dirección horizontal que elija el gigante. Rayo (cuesta 2 acciones). El gigante lanza un rayo a una criatura que pueda ver a 180 m o menos de él. El objetivo deberá hacer una tirada de salvación de Destreza con CD 18; sufrirá 22 (4d10) de daño de trueno si la falla o la mitad del daño si la supera. Uno con la tormenta (cuesta 3 acciones). El gigante se desvanece y se incorpora a la tormenta que rodea su guarida. El gigante puede poner fin a este efecto al principio de cualquiera de sus turnos. Cuando lo haga, volverá a ser un gigante y aparecerá en cualquier lugar que elija dentro de su guarida. Mientras sea incorpóreo, el gigante solo puede realizar acciones en guarida y no puede ser el objetivo de ataques, conjuros u otros efectos. El gigante no puede usar esta habilidad si está fuera de su guarida o si otra criatura usa el conjuro controlar el clima o similares para hacer que la tormenta amaine.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Algunos gigantes de las tormentas buscan un modo de burlar a la muerte a medida que se acerca su fin inevitable. Ahondan en su poderosa conexión con los elementos y se funden con la naturaleza, transformándose en tormentas semiconscientes. La ventisca que azota incansablemente la cima de una montaña, el remolino que gira en torno a una isla remota o la tormenta eléctrica que aúlla incesantemente a lo largo de una costa escarpada podría ser, en efecto, la forma imperecedera de un gigante de las tormentas que se aferra a la existencia.\n\nUn gigante de las tormentas quintaesencia se despoja de sus armas y armaduras, pero obtiene el poder de improvisar armas elementales con el aire que lo rodea. Cuando el gigante ya no las necesita, o si muere, las armas desaparecen.\n\nUn quintaesencia puede retomar su forma de gigante original durante el tiempo suficiente para comunicarse con un mortal, llevar a cabo una tarea corta o defender su hogar contra los agresores.\n\nI39\n\nLa guarida de un quintaesencia\n\nUn gigante de las tormentas quintaesencia no necesita guarecerse en castillos ni mazmorras. Su guarida suele ser una región aislada o un accidente geográfico prominente, como una cumbre, una gran cascada, una isla remota, un lago cubierto de niebla, un hermoso arrecife de coral o un risco desértico y ventoso. La tormenta en la que vive el gigante podría ser una ventisca, un tifón, una tempestad de truenos o una tormenta de arena, en función del entorno.\n\nACCIONES EN GUARIDA Un gigante de las tormentas quintaesencia puede usar acciones en guarida en su forma de gigante y mientras sea una tormenta. En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), el gigante puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos:\n\nNiebla. El gigante crea una esfera de niebla (o de agua turbia si está en el agua) de 6 m de radio centrada en cualquier punto de su guarida. La esfera se propaga más allá de las esquinas y la zona está muy oscura. La niebla dura hasta que el gigante la disperse (no requiere acción) y el viento no la puede disipar. Retumbar ensordecedor. El gigante crea un trueno centrado en cualquier punto de su guarida. Todas las criaturas que estén a 6 m o menos de ese punto deberán superar una tirada de salvación de Constitución con CD 18 o quedarán ensordecidas hasta el final de su siguiente turno.\n\nTempestad. El gigante crea una línea de viento huracanado (o una fuerte corriente si está en el agua) de 18 m de largo y 3 m de ancho que se origina en cualquier punto de su guarida. Todas las criaturas situadas en esa línea deberán superar una tirada de salvación de Fuerza con CD 18 o serán empujadas 4,5 m en la dirección que sopla el viento. La ráfaga dispersa el gas o el vapor y apaga velas, antorchas y otras llamas desprotegidas de la zona. Las llamas protegidas, como las de los faroles, tienen un 50% de probabilidad de apagarse.\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida del quin\n\ntaesencia está alterada por su presencia, que provoca uno\n\no más de los siguientes efectos:\n\nRelámpagos. En un radio de 7,5 km de la guarida,\n\nlos relámpagos destellan y los truenos retumban\n\na todas horas.\n\nTormenta. En un radio de 1,5 km de la guarida, las lluvias,\n\nlas nevadas o las tormentas de polvo o arena (en función\n\ndel entorno) son constantes. La lluvia hace que los ríos\n\ny arroyos aumenten mucho su caudal o se desborden;\n\nla nieve, el polvo o la arena forman grandes dunas\n\no montículos.\n\nVendaval. En un radio de 1,5 km de la guarida sopla un\n\nviento fuerte que hace imposible encender un fuego\n\na menos que se haga en un lugar al abrigo del viento.\n\nSi el gigante muere, los relámpagos, truenos y vendavales\n\nde cerca de la guarida cesan de inmediato. La lluvia,\n\nla nieve y las tormentas de polvo amainan gradualmente\n\na lo largo de 1d8 días.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

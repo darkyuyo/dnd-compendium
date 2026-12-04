@@ -1,0 +1,133 @@
+{
+  "id": "monster-rastreador-reptante",
+  "slug": "rastreador-reptante",
+  "name": {
+    "es": "Rastreador reptante",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Cieno",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 14,
+  "hitPoints": "39 (6d8 + 12)",
+  "speed": {
+    "es": "9 m, nadar 9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 19,
+    "con": 15,
+    "int": 10,
+    "wis": 14,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Sigilo +8, Supervivencia +6",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "frío, fuego",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "agarrado, apresado, cansancio, cegado, derribado, ensordecido, inconsciente, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 36 m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende los idiomas que conocía en su forma anterior, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Apariencia Falsa",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el rastreador reptante está quieto al principio del combate, tiene ventaja en su tirada de iniciativa. Además, si una criatura no ha visto al rastreador reptante moverse o actuar, la criatura deberá superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que el rastreador no es un charco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Forma Líquida",
+        "en": ""
+      },
+      "description": {
+        "es": "El rastreador reptante puede entrar en el espacio de un enemigo y detenerse allí. También puede moverse a través de un espacio de solo 2,5 cm de ancho sin tener que apretarse.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arácnido",
+        "en": ""
+      },
+      "description": {
+        "es": "El rastreador reptante puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d10 +3) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Drenar vida",
+        "en": ""
+      },
+      "description": {
+        "es": "Una criatura Grande o más pequei'ia a la que el rastreador reptante pueda ver a 1,5 m o menos de él deberá superar una tirada de salvación de Destreza con CD 13 o quedará agarrada (CD 13 para escapar). Hasta que el agarre termine, el objetivo estará apresado y no podrá respirar, salvo que pueda respirar debajo del agua. Además, el objetivo agarrado recibirá 16 (3d10) de daño necrótico al principio de cada uno de sus turnos. El rastreador reptante solo puede agarrar a un objetivo a la vez. Mientras agarre al objetivo, el rastreador reptante solo recibe la mitad del daño que le inflijan (redondeado hacia abajo) y el objetivo recibe el daño restante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Sigilo acuoso",
+        "en": ""
+      },
+      "description": {
+        "es": "Si está bajo el agua, el rastreador reptante realiza la acción de Esconderse y hace la prueba de Destreza (Sigilo) con ventaja.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "En ocasiones, la sed de venganza hace que las víctimas de un agravio terrible se sometan a un ritual con el que se transforman en rastreadores reptantes, unos seres semilíquidos inteligentes. Inocuo e insidioso al mismo tiempo, un rastreador reptante penetra en lugares a Jos que una criatura normal no podría llegar y utiliza su cuerpo acuoso para dar muerte a su presa.\n\nLas sagas, Jos Jiches y los sacerdotes que veneran a dioses de la venganza saben cómo crear rastreadores reptantes mediante un ritual que solo se puede llevar a cabo sobre una criatura voluntaria que ansíe vengarse. El ritual drena todos los líquidos del cuerpo de la criatura y la mata. Sin embargo, en el charco que surge de los restos perdura su mente y su necesidad irrefrenable de desquitarse.\n\nUn rastreador reptante saborea el suelo que recorre para buscar cualquier rastro de su presa. Para matar, se alza y envuelve a una criatura para ahogarla al tiempo que le absorbe la sangre.\n\nVengarse de su objetivo no acaba con la existencia de un rastreador reptante ni con su sed de sangre. Algunos siguen cegados por su propósito y buscan ajustar cuentas con otros, como cualquier persona que apoyara a su objetivo original o fuera su amigo. La mayoría de las veces, sin embargo, los rastreadores no pueden soportar el hecho de estar atrapados en su forma líquida, en la que son incapaces de comunicarse y están movidos por su ansia de sangre. Por ello, tras cumplir con su propósito, la abrumada criatura ataca indiscriminadamente hasta que le dan muerte.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "monster-afligido-hambriento",
+  "slug": "afligido-hambriento",
+  "name": {
+    "es": "Afligido hambriento",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "225 (30d8 + 90)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 10,
+    "con": 17,
+    "int": 6,
+    "wis": 11,
+    "cha": 6
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante bajo luz tenue o en la oscuridad",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "común",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Hambre de Vitalidad",
+        "en": ""
+      },
+      "description": {
+        "es": "Si una criatura que esté a 18m o menos del afligido recupera puntos de golpe, este obtiene dos beneficios hasta el final de su siguiente turno: tiene ventaja en las tiradas de ataque y su mordisco inflige 22 (4d10) de daño necrótico adicional si impacta.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El afligido realiza un ataque de mordisco y uno con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 3 m, un objetivo. Impacto: 18 (4d6 +4) de daño cortante. Si el objetivo es Mediano o más pequeño, quedará agarrado (CD 16 para escapar) y apresado hasta que el agarre termine. Mientras agarre a una criatura, el afligido no podrá hacer ataques con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño perforante más 13 (3d8) de daño necrótico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "En ocasiones, la melancolía omnipresente del Páramo Sombrío se manifiesta en forma de extrañas criaturas nacidas de la desolación de este plano. Los afligidos son encarnaciones de las formas de sufrimiento propias de estos paisajes umbríos y aterrorizan a quienes se cruzan con ellos. Cada uno de ellos representa una faceta diferente de la desesperación o la angustia.\n\nAfligido hambriento\n\nLos Hambrientos son criaturas horribles con largas garras y grandes mandíbulas que harán lo que sea para saciar su apetito. Estos devoradores ávidos se llenan las fauces con la carne de sus víctimas y se deleitan con sus gritos. Al terminar, se alejan a trompicones y empiezan a buscar con sus ojos brillantes a otras criaturas que consumir.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

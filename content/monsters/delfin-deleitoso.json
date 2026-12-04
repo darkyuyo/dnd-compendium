@@ -1,0 +1,119 @@
+{
+  "id": "monster-delfin-deleitoso",
+  "slug": "delfin-deleitoso",
+  "name": {
+    "es": "Delfín deleitoso",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico bueno",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "27 (5d8 + 5)",
+  "speed": {
+    "es": "O m, nadar 18m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 13,
+    "con": 13,
+    "int": 11,
+    "wis": 12,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Sab +3, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Interpretación +5, Percepción +3",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 18 m, Percepción pasiva 13",
+    "en": ""
+  },
+  "languages": {
+    "es": "acuano, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aguantar la Respiración",
+        "en": ""
+      },
+      "description": {
+        "es": "El delfín puede aguantar la respiración durante 20 minutos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El delfín realiza dos ataques de golpe deslumbrante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe deslumbrante",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d6 +2) de daño contundente más 7 (2d6) de daño psíquico y el objetivo quedará cegado hasta el principio del siguiente turno del delfín.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Luz deleitosa (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El delfín emana luz mágicamente en un radio de 3 m durante un momento. El delfrn y cada criatura de su elección afectada por esa luz ganan 11 (2d10) puntos de golpe temporales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Salto feérico",
+        "en": ""
+      },
+      "description": {
+        "es": "El delfín se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver. justo antes de teletransportarse, el delfín puede elegir a una criatura que esté a 1,5 m o menos de él. Esa criatura puede teletransportarse con el delfín y aparecer en un espacio sin ocupar a 1,5 m del espacio de destino del delfín.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los delfines son mamíferos marinos inteligentes y sociables que se alimentan de peces pequeños y calamares. Los adultos miden entre 1,5 y 1,8 m de largo.\n\nDelfín deleitoso\n\nEn los Parajes Feéricos, los delfines deleitosos levantan el ánimo de quienes viajan por los mares de los Dominios del Deleite. Al tiempo que entonan cantos marinos telepáticamente, estos delfines saltan y se teletransportan por las luminosas aguas del Plano Feérico y el Plano Material, y son fieles aliados de cualquiera que luche contra las fuerzas de la oscuridad y la brutalidad que acechan bajo las olas.\n\nLos delfines deleitosos suelen acompañar a grupos de elfos marinos, tritones y tortogas como guardianes y amigos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

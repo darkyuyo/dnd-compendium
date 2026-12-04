@@ -1,0 +1,104 @@
+{
+  "id": "monster-salamandra-flamigera-guerrera",
+  "slug": "salamandra-flamigera-guerrera",
+  "name": {
+    "es": "Salamandra flamígera guerrera",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "escudo",
+    "en": ""
+  },
+  "hitPoints": "27 (5d8 + 5)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 13,
+    "con": 12,
+    "int": 7,
+    "wis": 11,
+    "cha": 8
+  },
+  "immunities": {
+    "es": "fuego",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "dracónico, ígneo",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": ""
+      },
+      "description": {
+        "es": "La salamandra flamígera puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La salamandra flamígera realiza dos ataques con su cimitarra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +3 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d6 +1) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Escupir fuego (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "La salamandra flamígera escupe fuego a una criatura a 3 m o menos de ella. La criatura deberá hacer una tirada de salvación de Destreza con CD 11; sufrirá 9 (2d8) de daño de fuego si la falla o la mitad del daño si la supera.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Las salamandras flamígeras, originarias del Plano Elemental del Fuego, se pueden encontrar en el Plano Material cerca de fuentes termales y volcanes. Estos anfibios necesitan agua caliente para vivir y se debilitan si pasan más de una semana lejos de una fuente de calor húmedo, por lo que cavan en la tierra en busca de fuentes de calor y crean guaridas con un sistema de canales y compuertas para que circule líquido caliente por toda la zona.\n\nSalamandra flamígera guerrera\n\nLas salamandras flamígeras guerreras escupen fuego y muchas mantienen una relación estrecha con los caminantes gigantescos (que aparecen en este libro). Las salamandras les proporcionan refugio, comida y zonas de apareamiento en sus guaridas, y las bestias, a su vez, se ofrecen a ser sus monturas.\n\nSalamandra flamígera\n\nHECHICERA DE lMIX\n\nLas salamandras flamígeras que sirven a lmix, el Príncipe de Fuego Malvado, viven en teocracias militaristas en las que se venera el fuego elemental en su vertiente más destructiva y se promueven la agresividad y la crueldad. Las salamandras fl.amígeras hechiceras de Imix dirigen estas teocracias o aconsejan a un sumo sacerdote.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

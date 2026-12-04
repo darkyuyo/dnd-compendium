@@ -1,0 +1,73 @@
+{
+  "id": "monster-hadrosaurio",
+  "slug": "hadrosaurio",
+  "name": {
+    "es": "Hadrosaurio",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Bestia (dinosaurio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 11,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "19 (3d10 + 3)",
+  "speed": {
+    "es": "12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 10,
+    "con": 13,
+    "int": 2,
+    "wis": 10,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Percepción +2",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Cola",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1 d10 +2) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El Manual de Monstruos incluye perfiles de varios tipos de dinosaurios. En esta sección se presentan algunos más.\n\nHadrosaurio\n\nUn hadrosaurio es un herbívoro semicuadrúpedo con crestas óseas en el cráneo. Si se domestica desde que es una cría, puede hacer las veces de montura.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

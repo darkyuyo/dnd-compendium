@@ -1,0 +1,157 @@
+{
+  "id": "monster-amnizu",
+  "slug": "amnizu",
+  "name": {
+    "es": "Amnizu",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 21,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "202 (27d8 + 81)",
+  "speed": {
+    "es": "9 m, volar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 13,
+    "con": 16,
+    "int": 20,
+    "wis": 12,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +9, Sab +7, Car +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frlo; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36m, Percepción pasiva 17",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, Infernal, telepatla 300 m",
+    "en": ""
+  },
+  "challengeRating": "18",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mógica",
+        "en": ""
+      },
+      "description": {
+        "es": "El amnizu tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad del amnizu.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El amnizu utiliza su podredumbre cegadora o su olvido si puede. También realiza dos ataques con su látigo del capataz.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lótigo del capataz",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +11 a impactar, alcance 3 m, un objetivo. Impacto: 9 (1d8 + S) de daño cortante más 16 (3dl0) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El amnizu lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 19): A voluntad: orden imperiosa 3/día: dominar monstruo 1/día: romper la mente",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Olvido (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El amnizu hace objetivo a una criatura que pueda ver a 18 m o menos de él. Esa criatura deberá superar una tirada de salvación de Inteligencia con CD 18 o recibirá 26 (4d12) de daño psíquico y quedará aturdida durante 1 minuto. Una criatura aturdida repite la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si el objetivo está aturdido el minuto completo, olvida todo lo que ha sentido, experimentado y aprendido durante las últimas S horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Podredumbre cegadora",
+        "en": ""
+      },
+      "description": {
+        "es": "El amnizu hace objetivo a una o dos criaturas que pueda ver a 18 m o menos de él. Cada objetivo deberá superar una tirada de salvación de Sabiduría con CD 19 o sufrirá 26 (4d12) de daño necrótico y quedará cegado hasta el principio del siguiente turno del amnizu.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Encanto innato",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando una criatura que esté a 18m o menos del amnizu haga una tirada de ataque contra él y otra criatura esté dentro del alcance del ataque, el atacante deberá realizar una tirada de salvación de Sabiduría con CD 19. Si la falla, el atacante deberá hacer objetivo a la criatura que esté más cerca de él, excluyendo al amnizu y a sí mismo. Si hay varias criaturas a la misma distancia, el atacante elige a cuál de ellas hace objetivo. Si supera la tirada de salvación, el atacante será inmune al encanto innato del amnizu durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los amnizus dirigen legiones infernales a la batalla y comandan guardianes en las puertas de los Infiernos. Los amnizus son arrogantes, intimidan tes y despiadados, pero también son estrategas muy inteligentes y e indefectiblemente leales, cualidades que Jos archiduques infernales valoran.\n\nAlgunos amnizus cumplen la misión de vigilar el río Estigio desde fortalezas a lo largo de las malogradas orillas del río a su paso por Dis y Estigia. Recogen las almas que llegan en forma de lémures (consulta el Manual de Monstruos). Los lémures no tienen personalidad ni recuerdos y solo los impulsa su deseo de hacer el mal. Los amnizus que patrullan esta zona taladran las normas de Jos Nueve Infiernos en las mentes de los recién llegados y forman legiones con ellos.\n\nVariante: invocación diabólica\n\nAlgunos amnizus tienen una acción que les permite invocar a otros diablos:\n\nInvocar diablo (1/día). El amnizu invoca 2d4 diablos barbados o 1d4 diablos punzantes (ambos aparecen en el Manual de Monstruos). Un diablo invocado aparece en un espacio sin ocupar a 18m o menos del amnizu, se comporta como aliado de este amnizu y no puede invocar a su vez a otros diablos. Permanecerá durante 1 minuto, hasta que el amnizu muera o hasta que su invocador lo desconvoque como acción.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

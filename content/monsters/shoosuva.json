@@ -1,0 +1,112 @@
+{
+  "id": "monster-shoosuva",
+  "slug": "shoosuva",
+  "name": {
+    "es": "Shoosuva",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "136 (16d10 + 48)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 13,
+    "con": 17,
+    "int": 7,
+    "wis": 14,
+    "cha": 9
+  },
+  "savingThrows": {
+    "es": "Des +4, Con +6, Sab +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, gnoll, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El shoosuva realiza un ataque de mordisco y uno con su aguijón de la cola.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón de la cola",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 4,5 m, una criatura. Impacto: 13 (2d8 +4) de daño perforante y el objetivo deberá superar una tirada de salvación de Constitución con CD 14 o será envenenado. Mientras esté envenenado de esta manera, el objetivo también estará paralizado. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 26 (4d10 +4) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Rabia",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el shoosuva reduce a 0 los puntos de golpe de una criatura con un ataque cuerpo a cuerpo en su turno, puede moverse hasta la mitad de su velocidad y realizar un ataque de mordisco.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un shoosuva es una hiena demonio que Yeenoghu (aparece en este libro) regala a un adorador especialmente poderoso (por lo general un colmillo de Yeenoghu; consulta el Manual de Monstruos). Poco después de que una partida de guerra fiel a Yeenoghu obtenga una gran victoria, el shoosuva se manifiesta y surge de una gran nube de humo fétida proveniente del Abismo. En batalla, este demonio babeante puede destrozar con sus mandíbulas a una víctima al tiempo que abate a otra con el aguijón venenoso de su cola. Una criatura inmovilizada por el veneno se convierte en una presa fácil para cualquier miembro cercano de la partida de guerra.\n\nCada shoosuva forja un vínculo con un adorador de Yeenoghu concreto y lucha junto a su amo. En las partidas de guerra fieles a Yeenoghu, los gnolls a los que se les ha otorgado un shoosuva tienen un esta tus muy elevado, tan solo por detrás de un flind (aparece en este libro).",
+    "en": ""
+  },
+  "source": "multiverso"
+}

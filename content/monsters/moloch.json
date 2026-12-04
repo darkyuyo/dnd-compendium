@@ -1,0 +1,197 @@
+{
+  "id": "monster-moloch",
+  "slug": "moloch",
+  "name": {
+    "es": "Moloch",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "legal malvado",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "253 (22d10 + 132)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 19,
+    "con": 22,
+    "int": 21,
+    "wis": 18,
+    "cha": 23
+  },
+  "savingThrows": {
+    "es": "Des +11, Con +13, Sab +11, Car +13",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +13, Intimidación +13, Percepción +11",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 21",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36m",
+    "en": ""
+  },
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "Moloch recupera 20 puntos de golpe al principio de su turno. Si recibe daño radiante, este atributo no funcionará al principio de su siguiente turno. Moloch solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Moloch puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "Moloch tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Moloch realiza un ataque de mordisco, uno con sus garras y otro con su látigo de múltiples colas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo:+15 a impactar, alcance 3 m, un objetivo. Impacto: 17 (2d8 +8) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ldtigo de múltiples colas",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +15 a impactar, alcance 9 m, un objetivo. Impacto: 13 (2d4 +8) de daño de relámpago más 11 (2d10) de daño de trueno. Si el objetivo es una criatura, deberá superar una tirada de salvación de Fuerza con CD 24 o será arrastrada hasta 9 m en línea recta hacia Moloch.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +15 a impactar, alcance 1,5 m, un objetivo. Impacto: 26 (4d8 +8) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de desesperación (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Moloch exhala en un cubo de 9 m. Todas las criaturas situadas en la zona deberán superar una tirada de salvación de Sabidurla con CD 21 o recibirán 27 (SdlO) de daf'lo psíquico, tirarán al suelo lo que sostengan y quedarán asustadas de Moloch durante 1 minuto. Mientras estén asustadas de esta manera, deberán realizar la acción de Correr y alejarse de Moloch por la ruta más segura disponible en cada uno de sus turnos; si no hay ningún sitio al que moverse, no tendrán que realizar la acción de Correr. Si una criatura termina su turno en un lugar en el que Moloch no esté en su línea de visión, podrá repetir la tirada de salvación y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Moloch lanza uno de los siguientes conjuros, que no requiere componentes materiales y utilrza el Carisma como aptitud mágica (CD de salvación de conjuros 21): A voluntad: alterar el propio aspecto (puede volverse Mediano al cambiar su apariencia), confusión, detectar magia, imagen mayor, muro de fuego, nube apestosa, sugestión, volar",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "Moloch se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 36 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Moloch puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Moloch recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atacar",
+        "en": ""
+      },
+      "description": {
+        "es": "Moloch realiza un ataque de mordisco, con sus garras o con su látigo de múltiples colas. Teletransporte. Moloch utiliza su teletransporte. Lanzar conjuro (cuesta 2 acciones). Moloch utiliza su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Tras ser exiliado de los Nueve Infiernos, Moloch haría cualquier cosa por recuperar su lugar. Otrora, Moloch se ganó un puesto entre los archidiablos gracias a la gloria obtenida por expulsar a los demonios de los Nueve Infiernos. Asmodeo le recompensó convirtiéndolo en el gobernante de Malbolge.\n\nDurante eones, Moloch gobernó su dominio y rivalizó con los otros archidiablos porque seguía anhelando más poder. Esta hostilidad favoreció a Asmodeo, ya que sabía que las intrigas de Moloch ayudaban a mantener a los otros archidiablos bajo control. Sin embargo, la situación se desmoronó cuando Moloch convirtió en su consejera a la saga de la noche llamada Malagard, cuyas palabras envenenadas lo convencieron poco a poco de que tratara de derrocar a Asmodeo. La conspiración estuvo a punto de llegar a buen puerto, pero al final fue frustrada. Moloch perdió su poder y lo sentenciaron a muerte, a la que solo eludió por escapar a tiempo usando un portal interplanar.\n\nMoloch no se demoró y comenzó a preparar su regreso. Reunió un ejército de diablos y monstruos y les ordenó realizar los últimos preparativos para invadir Jos Nueve Infiernos mientras él se aventuraba en el Plano Material en busca de un artefacto que garantizaría su triunfo. No obstante, mientras estaba allí, quedó atrapado y su ejército se vio a merced de sus enemigos, que lo aplastaron de inmediato.\n\nr96 Este fracaso privó a Moloch de casi todo su poder. Planea distintas formas de recuperar su antigua posición, pero cada vez que entra en los Nueve Infiernos, se convierte en un simple diablillo (consulta el Manual de Monstruos) y no puede recuperar sus poderes normales hasta marcharse. Por tanto, vive una existencia dividida: a veces conspira en Malbolge o en otras capas de los Infiernos, ntientras que en otras ocasiones vaga por Jos planos en busca de poder mágico o de secretos que quizá le ayuden a recuperar su cargo.\n\nSe rumorea que visita Si gil a menudo, donde negocia con los yugoloths para formar otro ejército con el que invadir Malbolge y arrebatarle el trono a Glasya. Despojado de todo en el presente, tiene poco que ofrecer a cambio, así que estaría dispuesto a negociar con mortales para que le ayuden a conseguir oro, joyas y otras riquezas a cambio de información sobre los Nueve Infiernos y otros planos.\n\nLa mayoría de los seguidores de Moloch lo han abandonado y ahora veneran a otros archidiablos, pero Jos ídolos que se construyeron para honrarlo siguen en pie en profundas mazmorras, donde sus ojos enjoyados y los restos del poder que albergan atraen a devotos monstruosos y a aventureros insensatos a lugares donde aún perdura su influencia repulsiva.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

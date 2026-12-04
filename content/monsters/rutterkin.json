@@ -1,0 +1,84 @@
+{
+  "id": "monster-rutterkin",
+  "slug": "rutterkin",
+  "name": {
+    "es": "Rutterkin",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 12,
+  "hitPoints": "37 (5d8 + 15)",
+  "speed": {
+    "es": "6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 15,
+    "con": 17,
+    "int": 5,
+    "wis": 12,
+    "cha": 6
+  },
+  "resistances": {
+    "es": "frlo, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende abisal, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Terror Inmovilizador",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando una criatura que no sea un demonio empiece su turno a 9 m o menos de uno o varios rutterkines, deberá realizar una tirada de salvación de Sabidurla con CD 11. La criatura tendrá desventaja en la tirada si está a 9 m o menos de seis o máf rutterkines. Si la falla, quedará asustada de los rutterkines durante 1 minuto. Mientras esté asustada de esta manera, la criatura estará apresada. Una criatura asustada puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si la supera, la criatura será inmune al Terror Inmovilizador de todos los rutterkines durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 12 (3d6 +2) de daño perforante. Si el objetivo es una criatura, deberá superar una tirada de salvación de Constitución con CD 13 para evitar contraer una enfermedad o quedará envenenada. Un objetivo envenenado puede repetir la tirada de salvación al final de cada descanso largo y, si tiene éxito, se librará del efecto. Si los puntos de golpe del objetivo se reducen a 0 mientras esté envenenado de esta forma, morirá y se transformará de inmediato en un mane vivo (consulta el Manual de Monstruos). Solo se puede deshacer esta transformación mediante un conjuro deseo. e MOrir por áeɩtro Al leer esto. i Besos!).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los rutterkines son demonios retorcidos que deambulan por el Abismo en grupos en una búsqueda constante de intrusos con el fin de rodearlos y devorarlos. Estos infernales protegen el Abismo de aquellos que no son demonios. Cuando detectan a un intruso, se concentran en grupo y avanzan juntos mientras emiten una ola de terror como avanzadilla de sus ataques que deja a sus víctimas aterradas y sin poderse mover del lugar.\n\nLas criaturas mordidas por los rutterkines se ven expuestas a una enfermedad terrible que las infecta con la influencia corruptiva del Abismo. Las víctimas que padecen la enfermedad sufren un dolor tremendo mientras sus cuerpos comienzan a deformarse y la carne empieza a retorcerse alrededor de los huesos, hasta que se transforman en demonios manes (consulta el Manual de Monstruos) y se unen a la multitud que sigue los pasos de los rutterkines que acabaron con ellos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

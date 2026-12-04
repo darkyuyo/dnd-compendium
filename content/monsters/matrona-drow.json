@@ -1,0 +1,184 @@
+{
+  "id": "monster-matrona-drow",
+  "slug": "matrona-drow",
+  "name": {
+    "es": "Matrona drow",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide (clérigo, elfo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "media armadura",
+    "en": ""
+  },
+  "hitPoints": "247 (33d8 + 99)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 18,
+    "con": 16,
+    "int": 17,
+    "wis": 21,
+    "cha": 22
+  },
+  "savingThrows": {
+    "es": "Con +9, Sab +11, Car +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +11, Perspicacia +11, Religión +9, Sigilo +10",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 21",
+    "en": ""
+  },
+  "languages": {
+    "es": "elfo, infracomún",
+    "en": ""
+  },
+  "challengeRating": "20",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Equipo Especial",
+        "en": ""
+      },
+      "description": {
+        "es": "La drow empuPia una vara de tentáculos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Linaje Feérico",
+        "en": ""
+      },
+      "description": {
+        "es": "La drow tiene ventaja en las tiradas de salvación para evitar ser hechizada y la magia no puede dormirla.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo la luz del sol, la drow tiene desventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La drow realiza dos ataques con su bastón demoníaco o un ataque con su bastón demoníaco y tres con la vara de tentáculos. Bastón demon(aco. Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d6 +4) de daPio contundente u 8 (1d8 +4) de daPio contundente si se usa a dos manos, más 14 (4d6) de daño psfquico. El objetivo deberá superar una tirada de salvación de Sabidur(a con CD 19 o quedará asustado de la drow durante 1 minuto. El objetivo asustado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vara de tentóculos",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 4,5 m, una criatura. Impacto: 3 (1d6) de daño contundente. Si el objetivo recibe tres impactos de la vara en un turno, deberá superar una tirada de salvación de Constitución con CD 15 o sufrirá los siguientes efectos durante 1 minuto: su velocidad se reducirá a la mitad, tendrá desventaja en las tiradas de salvación de Destreza y no podrá usar reacciones. Además, en cada uno de sus turnos, podrá realizar una acción o una acción adicional, pero no ambas. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "La drow lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 20): A voluntad: detectar magia, luces danzantes, orden imperiosa, taumaturgia 2/día cada uno: barrera de cuchillas, curar heridas, desplazamiento entre planos, destierro, inmovilizar persona, silencio 1/día cada uno: clarividencia, detectar pensamientos, disipar magia, fuego feérico, levitar (solo lanzador), oscuridad, portal, sugestión",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Llama divina (2/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Una columna de fuego divino de 3 m de radio y 12m de alto brota en una zona a hasta 36m de distancia de la drow. Todas las criaturas situadas en la columna deberán hacer una tirada de salvación de Destreza con CD 20; sufrirán 14 (4d6) de daño de fuego y 14 (4d6) de daño radiante si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Favor fugaz de Lolth",
+        "en": ""
+      },
+      "description": {
+        "es": "La drow otorga la bendición de la Reina AraPia a un aliado que pueda ver a 9 m o menos de ella. Este recibe 7 (2d6) de daño psíquico pero tiene ventaja en la siguiente tirada de ataque que realice antes del final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Invocar sirviente (1/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "La drow invoca mágicamente a un glabrezu o una yochlol (ambos descritos en el Manual de Monstruos). La criatura invocada aparece en un espacio sin ocupar a 18 m o menos de su invocadora, se comporta como su aliada y no puede invocar a su vez a otros demonios. Permanecerá durante 10 minutos, hasta que ella o su invocadora muera o hasta que esta la desconvoque como acción.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "La drow puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. La drow recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón demoníaco",
+        "en": ""
+      },
+      "description": {
+        "es": "La drow realiza un ataque con su bastón demoníaco. Controlar demonio. Un demonio aliado a 9 m o menos de la drow usa su reacción para hacer un ataque contra un objetivo elegido por la drow al que esta pueda ver. Lanzar conjuro (cuesta 2 acciones). La drow utiliza su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Toda casa noble drow que rinde culto a Lolth está dirigida por una matrona: una sacerdotisa influyente encargada de cumplir la voluntad de la diosa al tiempo que promueve los intereses de la familia. Las matronas encarnan las intrigas y la traición asociadas a la Reina Araña. Cada una se encuentra en el centro de una amplia red de conspiraciones, y entre ellas y sus enemigos se interponen numerosos demonios, arañas y soldados reclutados. Aunque las matronas ostentan un gran poder, este depende de conservar el favor de la veleidosa Reina Araña, que en ocasiones decide despojar a sus fieles de lo que les había otorgado. El perfil de este libro representa a una matrona en el apogeo de su poder.\n\nUna matrona casi nunca está sola. Por lo general, está acompañada por un consorte predilecto drow y un capitán de una casa drow (ambos aparecen en este libro). La sacerdotisa también podría estar rodeada de otras criaturas de la Infraoscuridad que le proporcionan protección o consejo.\n\nMadres de la rebelión\n\nAlgunas matronas renuncian a Lolth y se unen a la guerra contra la diosa. Estas drows pueden tener cualquier alineamiento y pierden las siguientes habilidades de su perfil: favor fugaz de Lolth, invocar sirviente y controlar demonio. Incluso sin estas capacidades, las matronas drows son oponentes formidables y varias de ellas ocupan posiciones de gran influencia en los ejércitos de la Infraoscuridad organizados contra los seguidores de Lolth.\n\nLa guarida de una matrona\n\nEl palacio de una matrona drow es su hogar y fortaleza. En todo el edificio hay sellos que le permiten usar las siguientes acciones en guarida mientras esté en su interior.\n\nLos templos de Lolth también hacen las veces de guarida de una matrona mientras esté en su interior, a menos que haya renunciado a la diosa o que otra matrona esté presente. Si hay dos o más matronas dentro de un templo de su diosa, ninguna de ellas puede usarlo como guarida.\n\nACCIONES EN GUARIDA En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), la drow puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos:\n\nDetectar intrusos. La drow proyecta su mente por la guarida y marca a cualquiera que pueda suponer una amenaza contra ella o su séquito. Hasta la posición 20 del orden de iniciativa del siguiente asalto, las criaturas hostiles que estén en el interior de la guarida no pueden esconderse de la matrona y la invisibilidad no funciona contra ella.\n\nLanzamiento telequinético. La drow hace objetivo a una criatura que pueda ver a 18 m o menos de ella e intenta expulsarla de su presencia. El objetivo deberá superar una tirada de salvación de Fuerza con CD 19 o saldrá despedido 2d6 x 3 m por los aires. Si la criatura choca contra un objeto sólido, recibirá 1d6 de daño contundente por cada 3 m que haya recorrido. Si la drow la suelta mientras esté en el aire, la criatura sufrirá el daño por caída normal. Telaraña espectral. Una telaraña espectral reluciente surge de un punto que la drow pueda ver a 36 m o menos de ella. Todas las criaturas que estén a 18 m o menos de ese punto deberán superar una tirada de salvación de Destreza con CD 19 o quedarán apresadas durante 1 minuto. Cada criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

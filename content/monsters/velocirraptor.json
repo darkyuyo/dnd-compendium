@@ -1,0 +1,144 @@
+{
+  "id": "monster-velocirraptor",
+  "slug": "velocirraptor",
+  "name": {
+    "es": "Velocirraptor",
+    "en": ""
+  },
+  "size": {
+    "es": "Diminuta",
+    "en": ""
+  },
+  "type": {
+    "es": "Bestia (dinosaurio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "10 (3d4 + 3)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 14,
+    "con": 13,
+    "int": 4,
+    "wis": 12,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Percepción +3",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en Manada",
+        "en": ""
+      },
+      "description": {
+        "es": "El velocirraptor tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del velocirraptor se encuentra a 1,5 m o menos de la criatura y no está incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El velocirraptor realiza un ataque con sus garras y uno de mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d4 +2) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, una criatura. Impacto: 5 (1d6 +2) de daPio perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Draco guardián blanco",
+        "en": ""
+      },
+      "description": {
+        "es": "El draco tiene una velocidad excavando de 6 m, una velocidad trepando de 9 m y resistencia al daño de frfo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Draco guardián negro",
+        "en": ""
+      },
+      "description": {
+        "es": "El draco puede respirar tanto dentro como fuera del agua, tiene una velocidad nadando de 9 m y es resistente al daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Draco guardián rojo",
+        "en": ""
+      },
+      "description": {
+        "es": "El draco tiene una velocidad trepando de 9 m y resistencia al dat1o de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Draco guardián verde",
+        "en": ""
+      },
+      "description": {
+        "es": "El draco puede respirar tanto dentro como fuera del agua, tiene una velocidad nadando de 9 m y es resistente al daño de veneno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El Manual de Monstruos incluye perfiles de varios tipos de dinosaurios. En esta sección se presentan algunos más.\n\nVelocirraptor\n\nEste dinosaurio con plumas es del tamaño de un pavo grande. Es un depredador agresivo y suele cazar en manadas para abatir a presas más grandes.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

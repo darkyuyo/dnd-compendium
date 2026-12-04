@@ -1,3 +1,4 @@
+import { sourceBadge } from "@/lib/sources";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getBackgrounds } from "@/lib/content";
 import { t } from "@/lib/localized";
@@ -20,7 +21,7 @@ export default async function BackgroundsPage({ params }: Props) {
     subtitle: t(b.feat, locale),
     href: `/backgrounds/${b.slug}`,
     filterValues: { source: messages(`sources.${b.source}`) },
-    badge: b.source === "ravenloft" ? messages("sources.ravenloftShort") : undefined,
+    ...sourceBadge(messages, b.source),
   }));
 
   const sourceOptions = [...new Set(backgrounds.map((x) => x.source))].map((src) => ({

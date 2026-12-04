@@ -1,0 +1,122 @@
+{
+  "id": "monster-gigante-de-fuego-acorazado",
+  "slug": "gigante-de-fuego-acorazado",
+  "name": {
+    "es": "Gigante de fuego acorazado",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Gigante",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 21,
+  "armorNote": {
+    "es": "armadura de placas, escudos dobles",
+    "en": ""
+  },
+  "hitPoints": "187 (15d12 + 90)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 27,
+    "dex": 9,
+    "con": 23,
+    "int": 8,
+    "wis": 10,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Des +4, Con +11, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +13, Percepción +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "gigante",
+    "en": ""
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Escudos Dobles",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante tiene dos escudos que, juntos, le otorgan +3 a su CA (ya sumado arriba).",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante realiza dos ataques con su escudo de fuego o piedra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Escudo de fuego",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +13 a impactar, alcance 1,5 m, un objetivo. Impacto: 22 (4d6 +8) de daño contundente más 7 (2d6) de daño de fuego más 7 (2d6) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Piedra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia:+13 a impactar, alcance 18f72 m, un objetivo. Impacto: 30 (4d10 +8) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Carga de escudo (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante se desplaza hasta 9 m en línea recta y puede moverse a través del espacio de cualquier criatura de tamaño inferior a Enorme. La primera vez que entre en el espacio de una criatura durante su movimiento, esta deberá superar una tirada de salvación de Fuerza con CD 21 o recibirá 36 (8d6 +8) de daño contundente más 14 (4d6) de daño de fuego, será empujada hasta 9 m y será derribada.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "La mayoría de gigantes de fuego valoran no solo la fuerza, sino también las habilidades de forja. De hecho, la fundición es el núcleo de cualquier comunidad de gigantes de fuego: es a la vez un templo, una escuela, un campo de pruebas y un centro político.\n\nA aquellos que destacan por su fuerza les suelen encomendar las tareas más simples, como manejar los fuelles de la forja o transportar carbón. Sin embargo, los más fuertes de todos pueden optar a un rol especializado, el de acorazado, con el que ganar prestigio.\n\nLos acorazados son gigantes de fuego increíblemente robustos que portan dos escudos enormes como hojas de arado. Estos escudos tienen pinchos en el exterior y un interior hueco en el que el acorazado vierte brasas ante la primera señal de peligro. Armado con estos dos escudos, el gigante puede crear un muro ígneo contra cualquier atacante y, tras el combate, lo único que queda del enemigo suelen ser manchas humeantes en el suelo.\n\nCuando no están luchando, los acorazados se mantienen en forma en la fundición acarreando con sus escudos enormes cantidades de carbón, piedra o minerales. En ocasiones, sus superiores les ordenan acompañar a una delegación diplomática o de guerra para que su porte feroz e intimidante fortalez.ca la posición de la comitiva.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

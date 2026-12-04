@@ -1,0 +1,100 @@
+{
+  "id": "monster-meazel",
+  "slug": "meazel",
+  "name": {
+    "es": "Meazel",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 13,
+  "hitPoints": "35 (10d8 - 10)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 17,
+    "con": 9,
+    "int": 14,
+    "wis": 13,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 13",
+    "en": ""
+  },
+  "languages": {
+    "es": "común",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño perforante más 3 (1d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estrangular",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo del tamai'lo del meazel o más pequeto. Impacto: 6 (1d6 +3) de darlo contundente y el objetivo quedará agarrado (CD 13 para escapar, con desventaja). Hasta que el agarre termine, el objetivo recibirá 10 (2d6 +3) de daño contundente al principio de cada uno de los turnos del meazel. El meazel no puede realizar ataques con armas mientras esté agarrando así a una criatura.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransportarse a las sombras (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El meazel, cualquier equipo que vista o lleve y cualquier criatura a la que esté agarrando se teletransportan a un espacio sin ocupar a 1 50 m o menos de él, siempre que el lugar de origen y el de destino tengan luz tenue o estén oscuros. El destino debe ser un lugar que el meazel haya visto antes, aunque no es necesario que esté en su línea de visión. Si el lugar de destino está ocupado, se teletransporta al espacio sin ocupar que esté más cerca. Cualquier otra criatura que el meazel teletransporte quedará maldita durante 1 hora o hasta que se ponga fin a la maldición con los conjuros levantar maldición o restablecimiento mayor. Hasta que termine la maldición, todos los muertos vivientes y todas las criaturas del Páramo Sombrío que estén a 90 m o menos de la criatura maldita podrán notar su presencia y esta no podrá esconderse de ellas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Esconderse en las sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "Con luz tenue o en la oscuridad, el meazel realiza la acción de Esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los meazels son ermitaños malignos que huyeron al Páramo Sombrío para escapar de su existencia mortal y contemplar su propia miseria. Cuando llegaron, las sombras los transformaron y su amargura los hizo seres retorcidos y crueles. Ahora, sus corazones están llenos de odio y les molesta cualquier tipo de intrusión en su sufrimiento, por lo que abordan a cualquiera que se acerque demasiado a sus guaridas.\n\nEl mal que corrompió a los meazels también les otorgó poderes mágicos que les permiten moverse entre las sombras con facilidad. Pueden pasar de un lugar de oscuridad a otro y aprovechan esta capacidad para tender emboscadas a sus presas. A veces atacan a sus víctimas rodeándolas por el cuello con sus cuerdas estranguladoras para después alejarse; en otras ocasiones, las llevan a un lugar aislado y dejan a la desgraciada criatura a merced de los horrores que allí habiten.\n\nToda criatura que los meazels arrastren por las sombras quedará maldita por su siniestra magia. La maldición actúa como un faro: afligidos (que aparecen en este libro), muertos vivientes y otros monstruos detectan su ubicación y llegan hasta las víctimas abandonadas para destrozarlas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "monster-alhoon",
+  "slug": "alhoon",
+  "name": {
+    "es": "Alhoon",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente (azoto mentes, mogo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutro/ malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "150 (20d8 + 60)",
+  "speed": {
+    "es": "9 m, volar 4,5 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 12,
+    "con": 16,
+    "int": 19,
+    "wis": 17,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Con +7, Int +8, Sab +7, Car +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +8, Engaño +7, Historia +8, Percepción +7, Perspicacia +7, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "fr(o, necrótico, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 17",
+    "en": ""
+  },
+  "languages": {
+    "es": "habla de las profundidades, infracomún, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia o Expulsión",
+        "en": ""
+      },
+      "description": {
+        "es": "El alhoon tiene ventaja en las tiradas de salvación contra cualquier efecto que expulse muertos vivientes.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mógica",
+        "en": ""
+      },
+      "description": {
+        "es": "El alhoon tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El alhoon realiza dos ataques de agarre escalofriante o rayo arcano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Agarre escalofriante",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 14 (4d6) de daño de frío y el alhoon recupera 14 puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo arcano",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +8 a impactar, alcance 36 m, un objetivo. Impacto: 28 (8d6) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga mental (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El alhoon emite mágicamente una descárga de energra psíquica en un cono de 18 m. Todas las criaturas que estén en la zona deberán superar una tirada de salvación de Inteligencia con CD 16 o recibirán 22 (4d8 +4) de daño psíquico y quedarán aturdidas durante 1 minuto. Un objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El alhoon lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 16): A voluntad: detectar magia, detectar pensamientos, disfrazarse, luces danzantes, mano de mago, prestidigitación 1/día cada uno: alterar los recuerdos, desplazamiento entre planos (solo lanzador), dominar monstruo, globo de invulnerabilidad, invisibilidad, muro de fuerza",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Negar conjuro (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El alhoon hace objetivo a una criatura que pueda ver a 18m o menos de él que esté lanzando un conjuro. Si el conjuro es de nivel 3 o inferior, falla, pero no se gastan espacios de conjuro ni cargas.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los azotamentes que buscan la magia arcana son exiliados por considerarlos desviados, y para ellos no existe la posibilidad de una comunión eterna con un cerebro anciano (aparece en este libro). El camino para convertirse en liche ofrece un modo alternativo de escapar a la permanencia de la muerte, pero es una ruta larga y repleta de obstáculos. Los alhoons son azotamentes que han empleado un atajo para lograr un estado similar al de un liche.\n\nLos cerebros ancianos prohíben a los azotamentes que busquen el poder mágico, excepto la psiónica, pero no se trata de una orden que deban hacer cumplir muy a menudo. Los ilícidos no aceptan señores que no sean de su propia especie, por lo que en su naturaleza no está inclinarse ante ningún dios o patrón sobrenatural. Sin embargo, la hechicería sigue siendo una tentación. En las páginas de un libro de conjuros, un ilícido ve un sistema para conseguir autoridad. A través de escritos del mago que lo escribió, el ilícido percibe el funcionamiento de una mente de gran inteligencia. La mayoría de los azota mentes que encuentran un libro de conjuros reaccionan con odio o indiferencia, pero, para algunos, estos libros son un portal a una nueva forma de pensar.\n\nDurante un tiempo, el estudio de este tipo de textos prohibidos puede ocultarse a los demás ilícidos e incluso a un cerebro anciano. Sin embargo, al final, los arcanistas azotamentes decididos a seguir la senda de la hechicería deben abandonar la colonia por su propia seguridad. Una vez prueban la libertad respecto a la colonia, algunos aprecian la privacidad, otros buscan comunicarse con mentes similares y los hay que incluso tratan de dominar una colonia elevándose a sí mismos a la posición de liderazgo que suele poseer un cerebro anciano. Sea como sea, todos estos arcanistas se enfrentan al mismo hecho cruel: cuando mueran, no se unirán al grupo de mentes en el cerebro anciano, ya que las mentes desviadas nunca son aceptadas como parte del colectivo. Para ellos, la muerte significa el olvido.\n\nEl camino del liche ofrece la salvación y la posibilidad de perseguir el conocimiento indefinidamente. Sin embargo, aprender el secreto para convertirse en liche requiere que un lanzador de conjuros arcano esté en la cúspide de su poder, un desafío significativo para los azotamentes, dada la escasez de mentores y entrenamiento a su disposición.\n\nFrente a esta realidad, un grupo de nueve arcanistas azotamentes emplearon su magia arcana y su poder psiónico para tejer una nueva verdad. Estos nueve se llamaron a sí mismos \"los Alhoon\", y aquellos que siguen sus pasos reciben el mismo nombre.\n\nMuerte en vida cooperativa\n\nPara convertirse en alhoons, los arcanistas azota mentes deben cooperar en la creación de un talismán para atrapar la mente, un recipiente del tamaño de un puño hecho de plata, esmeralda y amatista. El proceso requiere al menos tres arcanistas azotamentes y el sacrificio de un idéntico número de almas de víctimas vivas en un ritual de tres días de duración de lanzamiento de conjuros y comunión psiónica. Cuando se completa, se confiere a los azota mentes una muerte en vida por voluntad propia y se convierten en alhoons.\n\nAl principio, un alhoon puede ser difícil de distinguir de un azota mentes normal. La diferencia más obvia es la ausencia del revestimiento mucoso constante de un azotamentes. Sin esa protección, la piel de un alhoon se vuelve seca y se agrieta, y sus ojos podrían parecer consumidos y hundidos. Es fácil que cualquiera que no haya visto a un azota mentes no perciba estos indicios. Sin embargo, la carne de un alhoon se marchita rápidamente y las cuencas vacfas de sus ojos brillan con fríos puntos de luz, como los de otros liches.\n\nA diferencia de la filacteria de un liche auténtico, el talismán para atrapar la mente no devuelve a Jos alhoons a su estado de muerte en vida si son destruidos. En vez de eso, la mente de un alhoon destruido se transfiere al talismán, donde permanece en comunión con las mentes de cualquier otro alhoon atrapado ahí, además de con las almas de los sacrificados.\n\nLa muerte en vida que confiere un talismán para atrapar la mente solo dura el tiempo de vida de la víctima seleccionada. Así, un alhoon que sacrificara a un elfo de 200 años tendrá una existencia mucho mayor que otro que sacrificara a una persona de 35 años. Los alhoons pueden prolongar su existencia si repiten el ritual con nuevas víctimas, lo que, en la práctica, supone reiniciar su reloj.\n\nDestruir un talismán para atrapar la mente manda a los atrapados en él al olvido, y por eso los alhoons suelen colaborar para crear protecciones elaboradas para su talismán y su lugar preferido para el ritual. A veces el talismán para atrapar la mente se confía a un solo alhoon, pero esta es una situación peligrosa. Cualquiera que porte el talismán obtendrá ventaja en ataques, tiradas de salvación y pruebas contra los alhoons asociados con su creación; a su vez, estos alhoons tendrán desventaja en ataques, tiradas de salvación y pruebas contra el portador. Además, el portador podrá comunicarse telepáticamente con cualquier alma sacrificada que esté atrapada en él; asimismo, los alhoons en el interior del talismán podrán hablar telepáticamente con el portador. Una criatura que lleve el talismán no podrá evitar la comunicación de los alhoons, pero sí silenciar a las almas atrapadas.\n\nCuando una criatura descubre un secreto que un ser poderoso ha protegido con una maldición potente, a menudo el resultado es la creación de un alip. Los secretos protegidos de esta forma pueden ser desde el verdadero nombre de un señor demoníaco a las verdades ocultas del orden cósmico. La criatura consigue el secreto, pero la maldición aniquila su cuerpo y tan solo deja un ser espectral compuesto de fragmentos de la mente de la víctima y una demoledora agonía psíquica.\n\nCada alip se obsesiona por un conocimiento horripilante que atormenta los restos de su mente. En presencia de otras criaturas, un alip intenta aliviar esta carga compartiendo su secreto. La criatura únicamente puede transmitir un fragmento del conocimiento que lo maldijo, pero ese pedazo es suficiente para abrumar temporalmente al receptor con angustia mental y compulsiones violentas. Los supervivientes del ataque de un alip a veces conservan una obsesión por saber más sobre lo que dio origen a esta monstruosidad. En sus mentes resuenan frases extrañas y sus sueños están ocupados por visiones inverosímiles. La sensación de que en alguna parte de sus recuerdos hay una verdad colosal los atormenta durante días, meses e incluso años después de su desdichado encuentro.\n\nConocimiento insidioso\n\nUn alip podría intentar compartir su conocimiento para escapar de su maldición y llegar al más allá. Puede transferir conocimiento desde su mente si hace que otra criatura escriba lo que sabe. Este proceso puede durar días o incluso semanas. Un alip puede lograr este propósito acechando en el estudio o el lugar de trabajo de un erudito. Si el alip permanece oculto, su víctima se ve abrumada poco a poco por una energía frenética. Un académico impulsado por percepciones repentinas a trabajar día y noche produce cantidades ingentes de texto con apenas un vago recuerdo de qué contienen exactamente los documentos. Si el alip tiene éxito, abandona el mundo y su terrible secreto se oculta en algún Jugar del texto del erudito, esperando a ser descubierto por su próxima víctima.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

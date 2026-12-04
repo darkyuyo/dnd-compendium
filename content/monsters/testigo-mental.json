@@ -1,0 +1,118 @@
+{
+  "id": "monster-testigo-mental",
+  "slug": "testigo-mental",
+  "name": {
+    "es": "Testigo mental",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal neutral",
+    "en": ""
+  },
+  "armorClass": 1,
+  "hitPoints": "75 (10d10 + 20)",
+  "speed": {
+    "es": "O m, volar 6 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 14,
+    "int": 15,
+    "wis": 15,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Int +5, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +8",
+    "en": ""
+  },
+  "immunities": {
+    "es": "derribado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 18",
+    "en": ""
+  },
+  "languages": {
+    "es": "habla de las profundidades, infracomún, telepatía 180 m",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Repetidor Telepótico",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el testigo mental recibe un mensaje telepático, puede compartirlo telepática mente hasta con otras siete criaturas que pueda ver a 180 m o menos de él.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El testigo mental realiza un ataque de mordisco y uno con sus tentáculos, o usa su rayo ocular tres veces.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 16 (4d6 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentócu/os",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 3 m, una criatura. Impacto: 20 (4d8 +2) de daño psíquico. Si el objetivo es Grande o más pequeño, quedará agarrado (CD 13 para escapar) y deberá superar una tirada de salvación de Inteligencia con CD 13 o quedará apresado hasta que este agarre termine.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo ocular",
+        "en": ""
+      },
+      "description": {
+        "es": "El testigo mental dispara un rayo ocular mágico al azar (tira 1d6 y repite si el rayo ya se ha utilizado este turno) contra un objetivo que pueda ver a 36 m o menos de él: 1: Rayo de aversión. El objetivo deberá hacer una tirada de salvación de Carisma con CD 13. Si la falla, tendrá desventaja en las tiradas de ataque durante 1 minuto. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. 2: Rayo aterrador. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 13 o quedará asustado durante 1 minuto. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. 3: Rayo psíquico. El objetivo deberá superar una tirada de salvación de Inteligencia con CD 13 o sufrirá 27 (6d8) de daño psfquico. 4: Rayo ralentizador. El objetivo deberá hacer una tirada de salvación de Destreza con CD 13. Si la falla, su velocidad se reducirá a la mitad durante 1 minuto. Además, la criatura no podrá llevar a cabo reacciones y podrá realizar una acción o una acción adicional en su turno, pero no ambas. La criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. 5: Rayo aturdidor. El objetivo deberá superar una tirada de salvación de Constitución con CD 13 o quedará aturdido durante 1 minuto. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. 6: Rayo telequinético. Si el objetivo es una criatura, deberá hacer una tirada de salvación de Fuerza con CD 13. Si la falla, el testigo mental lo moverá hasta 9 m en cualquier dirección y quedará apresado por el agarre telequinético del rayo hasta el principio del siguiente turno del testigo mental o hasta que el testigo mental esté incapacitado. Si el objetivo es un objeto de 150 kg o menos que no lleve o vista nadie, se moverá telequinéticamente hasta 9 m en cualquier dirección. El testigo mental también puede controlar objetos con este rayo, por ejemplo, manipular una herramienta sencilla o abrir una puerta o un contenedor.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Si un contemplador queda aturdido y lo llevan al estanque de un cerebro anciano (aparece en este libro), podrán convertirlo en un testigo mental. Esto modificará algunos de sus rayos oculares y transformará cuatro de sus apéndices en tentáculos similares a los de un azota mentes. La devoción al cerebro anciano y la sumisión a las órdenes de los ilícidos se graban psíquicamente en el testigo mental.\n\nSu función principal consiste en mejorar la comunicación telepática de una colonia de azotamentes. Las criaturas que se comuniquen telepáticamente con un testigo mental podrán conversar a través de este con hasta otras siete criaturas que estén en su campo de visión, lo que les permite repartir órdenes e información rápidamente.\n\nSi se separa de sus amos ilícidos, el testigo mental buscará otras criaturas telepáticas para que le digan lo que tiene que hacer. Se conocen casos de testigos mentales aliados con flumphs (consulta el Manual de Monstruos) y seres planares como los demonios, lo que cambia su perspectiva y su alineamiento para concordar con los de sus nuevos amos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

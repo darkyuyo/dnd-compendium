@@ -1,0 +1,134 @@
+{
+  "id": "monster-salamandra-flamigera-hechicera-de-imix",
+  "slug": "salamandra-flamigera-hechicera-de-imix",
+  "name": {
+    "es": "Salamandra flamígera hechicera de Imix",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 10,
+  "armorNote": {
+    "es": "13 con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "33 (6d8 + 6)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 11,
+    "con": 12,
+    "int": 9,
+    "wis": 11,
+    "cha": 14
+  },
+  "immunities": {
+    "es": "fuego",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "dracónico, ígneo",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": ""
+      },
+      "description": {
+        "es": "La salamandra flamígera puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bendición de lmix",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando la salamandra flamígera reduzca a 0 los puntos de golpe de un enemigo, obtendrá S puntos de golpe temporales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad de la salamandra flamígera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La salamandra flamígera realiza tres ataques con su lucero del alba o su rayo de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lucero del alba",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +3 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d8 +1) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo de fuego",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +4 a impactar, alcance 36 m, un objetivo. Impacto: 5 (1 d6 +2) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "La salamandra flamígera lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12): A voluntad: armadura de mago, guía, luz, mano de mago, prestidigitación Presencia de Haask (1/día). El sectario se transforma en un ser Diminuto parecido a una babosa y se teletransporta al hombro de un humanoide que pueda ver a 9 m o menos de él. El humanoide deberá superar una tirada de salvación de Carisma con CD 15 o será hechizado por el sectario. Mientras esté hechizado, el sectario podrá controlarlo durante el próximo turno del objetivo. Al final de ese turno, el sectario se teletransporta a un espacio sin ocupar que pueda ver a 9 m o menos de él y vuelve a su forma original. El sectario no puede ser el objetivo directo de ningún ataque ni efecto mientras sea una babosa, pero las áreas de efecto sí le afectan.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Las salamandras flamígeras, originarias del Plano Elemental del Fuego, se pueden encontrar en el Plano Material cerca de fuentes termales y volcanes. Estos anfibios necesitan agua caliente para vivir y se debilitan si pasan más de una semana lejos de una fuente de calor húmedo, por lo que cavan en la tierra en busca de fuentes de calor y crean guaridas con un sistema de canales y compuertas para que circule líquido caliente por toda la zona.\n\nSalamandra flamígera\n\nHECHICERA DE lMIX\n\nLas salamandras flamígeras que sirven a lmix, el Príncipe de Fuego Malvado, viven en teocracias militaristas en las que se venera el fuego elemental en su vertiente más destructiva y se promueven la agresividad y la crueldad. Las salamandras fl.amígeras hechiceras de Imix dirigen estas teocracias o aconsejan a un sumo sacerdote.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

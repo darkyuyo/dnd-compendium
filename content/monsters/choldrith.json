@@ -1,0 +1,155 @@
+{
+  "id": "monster-choldrith",
+  "slug": "choldrith",
+  "name": {
+    "es": "Choldrith",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad (clérigo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "66 (12d8 + 12)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 16,
+    "con": 12,
+    "int": 11,
+    "wis": 14,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Atletismo +5, Religión +2, Sigilo +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "infracomún",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Caminar por Telarañas",
+        "en": ""
+      },
+      "description": {
+        "es": "El choldrith ignora todas las restricciones al movimiento causadas por cualquier tipo de red o telaraña.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Linaje Feérico",
+        "en": ""
+      },
+      "description": {
+        "es": "El choldrith tiene ventaja en las tiradas de salvación para evitar ser hechizado y la magia no puede dormirlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el choldrith tiene desventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sentir a través de Telarañas",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras esté en contacto con una telaraña, el choldrith sabe la ubicación exacta de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arácnido",
+        "en": ""
+      },
+      "description": {
+        "es": "El choldrith puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Daga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +5 a impactar, alcance 1,5 m o 6f18 m a distancia, un objetivo. Impacto: 5 (1d4 +3) de daño perforante más 10 (3d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El choldrith lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 12): A voluntad: guía, taumaturgia 1/día cada uno: inmovilizar persona, perdición",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Telaraña (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +5 a impactar, alcance 9/18 m, una criatura Grande o más pequeña. Impacto: el objetivo queda apresado por la telaraña. Como acción, el objetivo apresado puede hacer una prueba de Fuerza con CD 11, rompiendo la telaraña si tiene éxito. También se puede atacar a la telaraña para intentar destruirla (CA 10; 5 puntos de golpe; vulnerable al daño de fuego; inmune al daño contundente, al psíquico y al de veneno).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Daga espectral (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "El choldrith conjura una daga espectral Actante a 18m o menos de sí. El choldrith puede hacer un ataque de conjuro cuerpo a cuerpo (+4 a impactar) contra una criatura que se encuentre a 1,5 m o menos de la daga. Si impacta, el objetivo recibe 6 (1d8 +2) de daño de fuerza. La daga dura 1 minuto. Como acción adicional en turnos posterieres, el choldrith puede mover la daga hasta 6 m y repetir el ataque contra una criatura que esté a 1,5 m o menos de ella.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un cerebro anciano, la máxima expresión del dominio de los azotamentes, lleva a cabo sus maquinaciones enviando órdenes mentales a criaturas cercanas y lejanas desde su tanque lleno de una solución viscosa mientras sus siervos garantizan su subsistencia. Para él, las mentes de otras criaturas son lienzos en los que reescribe sus pensamientos y da forma a sus sueños.\n\nUn cerebro anciano sobrevive a base de consumir los cerebros de otras criaturas. Si los azotamentes a su servicio no le traen sustento directamente, extenderá sus tentáculos mentales para atraer criaturas de las que alimentarse.\n\nCuando un azotamentes muere, el resto de sirvientes usan su cerebro para alimentar a su amo, que absorbe el conocimiento y las experiencias que contiene. Los azotamentes conciben esta unidad con el cerebro anciano como un estado sagrado similar al más allá.\n\nMente colmena\n\nLos cerebros ancianos reciben este nombre entre los no ilícidos por ser el centro de comunicación de toda una colonia de azotamentes, cumpliendo una función similar a la del cerebro de un organismo. La colonia, vinculada al cerebro anciano, actúa como un solo ser y coordina sus movimientos como si cada ilfcido fuera el dedo de una mano.\n\nUn cerebro anciano considera que las cosas más importantes del multiverso son él mismo y sus deseos; para él, los azotamentes de la colonia no son más que extensiones de su voluntad. Cada uno gobierna su colonia en función de su personalidad única y del conocimiento y las experiencias acumuladas. Algunos son dirigentes tiránicos, mientras que otros actúan como sabios, consejeros y repositorios de información y conocimiento para los azotamentes que les proporcionan protección y sustento.\n\nLa guarida de un cerebro anciano\n\nLa guarida de un cerebro anciano se encuentra en lo más profundo de una colonia de azota mentes. El cerebro habita en un estanque ligeramente luminoso y lleno de agua salobre mezclada con sus fluidos vitales e infundida con energía psiónica.\n\nLas ambiciones de un cerebro anciano siempre se ven atenuadas por su relativa inmovilidad. Aunque sus sentidos telepáticos abarcan kilómetros y kilómetros, cambiar de ubicación entraña peligro. Si se le obliga a salir de su solución salobre, perecerá rápidamente, y transportar a un cerebro anciano en su estanque a través de túneles subterráneos angostos y tortuosos suele resultar difícil o directamente imposible.\n\nAcciones en guarida\n\nEn la posición 20 del orden de iniciativa (perdiendo empates\n\nde iniciativa), el cerebro anciano puede realizar una de las\n\nsiguientes acciones en guarida; no puede realizar la misma\n\nacción dos asaltos seguidos:\n\nAncll\\ie psiónico. El cerebro anciano hace objetivo a una\n\ncriatura que pueda percibir a 36 m o menos de él y la\n\nretiene por pura fuerza de voluntad. El objetivo deberá\n\nhacer una tirada de salvación de Carisma con CD 18.\n\nSi la falla, su velocidad quedará reducida a 0 y no podrá\n\nteletransportarse. Puede repetir la tirada de salvación al\n\nfinal de cada uno de sus turnos y, si tiene éxito, se librará\n\ndel efecto.\n\nInspiración psíquica. El cerebro anciano hace objetivo\n\na una criatura amistosa que pueda percibir a 36 m\n\no menos de él. El objetivo tiene una ráfaga de inspiración\n\ny gana ventaja en una tirada de ataque, prueba de caracte\n\nrística o tirada de salvación que realice antes del final\n\nde su siguiente turno.\n\nMuro de fuerza. El cerebro anciano lanza muro de fuerza.\n\nEfectos regionales\n\nEl territorio a 7,5 km o menos de un cerebro anciano\n\nse ve alterado por la presencia psiónica de la criatura,\n\nque crea uno o más de los siguientes efectos:\n\nEscucha telepática. El cerebro anciano puede escuchar\n\ncualquier conversación telepática a 7,5 km o menos de\n\nél. La criatura que inicia la conversación telepática realiza\n\nuna tirada de salvación de Sabiduría con CD 18 cuando\n\nestablece el contacto. Si la supera, se percata de que\n\nalguien la está escuchando, pero no llega a saber quién.\n\nParanoia. Las criaturas que se encuentren a 7,5 km\n\no menos de un cerebro anciano sienten que las están\n\nsiguiendo, aunque no sea verdad.\n\nSusurros psíquicos. Toda criatura con la que el cerebro\n\nanciano haya formado un enlace psíquico escucha\n\nsusurros débiles e incomprensibles en los rincones más\n\nprofundos de su mente. Estos vestigios psíquicos son los\n\npensamientos perdidos del cerebro anciano mezclados\n\ncon los de otras criaturas a las que está vinculado.\n\nSi el cerebro anciano muere, estos efectos terminan\n\ninmediatamente.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

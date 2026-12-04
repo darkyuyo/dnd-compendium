@@ -1,0 +1,124 @@
+{
+  "id": "monster-sacerdote-del-kraken",
+  "slug": "sacerdote-del-kraken",
+  "name": {
+    "es": "Sacerdote del kraken",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "75 (10d8 + 30)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 10,
+    "con": 16,
+    "int": 10,
+    "wis": 15,
+    "cha": 14
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "dos idiomas cualesquiera",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": ""
+      },
+      "description": {
+        "es": "El sacerdote puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El sacerdote realiza dos ataques con un rayo o un toque atronador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Toque atronador",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro cuerpo a cuerpo: +5 a impactar. alcance 1,5 m, un objetivo. Impacto: 27 (5d10) de daño de trueno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro o distancio: +5 a impactar, alcance 18 m, un objetiV'O. Impacto: 11 (2d10) de daPio de relámpago más 11 (2d10) de da PI o de trueno y el objetivo es derribado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El sacerdote lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabidurfa como aptitud mágica (CD de salvación de conjuros 13): A voluntad: crear o destruir aguo, orden imperioso 3/día cada: caminar sobre el agua, controlar agua, oscuridad, respirar bajo el agua 1/día: tentdculos negros de Evard",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Voz del kraken (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "Un kraken habla a través del sacerdote con una voz atronadora que se puede escuchar a 90 m. Las criaturas que elija el sacerdote que puedan oír las palabras del kraken (en abisal, infernal o primordial) deberán superar una tirada de salvación de Sabiduría con CD 14 o quedarán asustadas del sacerdote durante 1 minuto. Un objetivo asustado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Para aquellos que se han enfrentado a su furia, un kraken puede parecer un dios. Los que confunden su fuerza con poder divino o intentan apaciguarlo a través de la veneración a veces son recompensados con poder y se les encomienda la tarea de ser sacerdotes del kraken.\n\nTodos estos sacerdotes experimentan cambios físicos que refiejan el influjo de su amo, aunque la forma en que estos se manifiestan difiere de uno a otro. Por ejemplo, un sacerdote del kraken podría tener ojos negros como la tinta y un tentáculo con ventosas a modo de lengua, mientras que otro quizá tenga un rostro sin rasgos y el cuerpo cubierto de ojos y bocas de las que gotea agua marina. Estas horribles manifestaciones se hacen más patentes cuando el kraken posee a su siervo para pronunciar declaraciones funestas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

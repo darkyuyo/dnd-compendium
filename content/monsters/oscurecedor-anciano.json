@@ -1,0 +1,104 @@
+{
+  "id": "monster-oscurecedor-anciano",
+  "slug": "oscurecedor-anciano",
+  "name": {
+    "es": "Oscurecedor anciano",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico neutral",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura de cuero tachonado",
+    "en": ""
+  },
+  "hitPoints": "27 (5d8 + 5)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 17,
+    "con": 12,
+    "int": 10,
+    "wis": 14,
+    "cha": 13
+  },
+  "skills": {
+    "es": "Acrobacias +5, Engaño +3, Percepción +6, Sigilo +7",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 9 m, visión en la oscuridad 36 m, Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "elfo, silvano",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Muerte Ardiente",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el oscurecedor anciano muere, de él sale un fogonazo de luz mágica en un radio de 3 m y tanto su cuerpo como sus posesiones, excepto los objetos metálicos o mágicos, arden hasta quedar reducidos a cenizas. Cualquier criatura situada en esa zona deberá hacer una tirada de salvación de Constitución con CD 11. Si la falla, recibirá 7 (2d6) de daño radiante y quedará cegada hasta el final de su siguiente turno. Si la supera, sufrirá la mitad del daño y no quedará cegada.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El oscurecedor anciano realiza dos ataques con su cimitarra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance l,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño cortante más 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Oscuridad (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "El oscurecedor anciano lanza oscuridad, que no requiere componentes y utiliza la Sabiduría como aptitud mágica.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Antiguas leyendas hablan de un feérico seelie que traicionó a la Reina del Verano, quien, presa de la ira, maldijo a todos los miembros de su estirpe. El auténtico nombre del feérico seelie se ha borrado de la historia, pero las leyendas lo llaman Dubh Catha (\"Cuervo Oscuro\" en común), y otros feéricos se refieren a sus descendientes como \"dubh sith\", \"oscurecedores\". Los oscurecedores habitan en cavernas aisladas y cámaras situadas bajo las ciudades de otras especies, desde donde ejercen sus profesiones de ladrones y asesinos.\n\nÜscurecedor anciano\n\nUn oscurecedor sabio y respetado puede someterse a un ritual para convertirse en anciano. Otros ancianos marcan al solicitante con tatuajes luminosos que canalizan parte de la luz absorbida por el oscurecedor. Si el ritual se completa con éxito, la altura del oscurecedor aumenta y adquiere una forma similar a la de un elfo. Si fracasa, el oscurecedor perece.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

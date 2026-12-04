@@ -1,0 +1,114 @@
+{
+  "id": "monster-estrangulador",
+  "slug": "estrangulador",
+  "name": {
+    "es": "Estrangulador",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeña,",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "13 (3d6 + 3)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 14,
+    "con": 13,
+    "int": 4,
+    "wis": 12,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Sigilo +6",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "habla de las profundidades",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Sin Huesos",
+        "en": ""
+      },
+      "description": {
+        "es": "El estrangulador puede moverse a través de un espacio de solo 10 cm de ancho y ocuparlo sin tener que apretarse.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arócnido",
+        "en": ""
+      },
+      "description": {
+        "es": "El estrangulador puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de caracterfstica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Velocidad Aberrante (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "El estrangulador puede realizar una acción adicional en su turno.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El estrangulador realiza dos ataques con sus tentáculos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentóculo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 3 m, un objetivo. Impacto: 5 (1d4 +3) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, quedará agarrada (CD 15 para escapar). Hasta que el agarre termine, el objetivo estará apresado y el estrangulador no podrá usar este tentáculo contra otro objetivo. El estrangulador tiene dos tentáculos. Si este ataque es un crítico, el objetivo tampoco podrá respirar ni hablar hasta que el agarre termine.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El estrangulador es un depredador subterráneo mucho más peligroso de lo que su pequeño tamaño y sus extremidades alargadas y elásticas podrían sugerir.\n\nLos estranguladores poseen cartílagos en vez de un esqueleto óseo. Esta estructura interna flexible les permite adentrarse fácilmente en fisuras y huecos estrechos de las paredes de sus hogares cavernosos. En estos lugares, acechan silenciosos e invisibles a la espera de presas.\n\nEl método habitual de un estrangulador para atraer a sus víctimas consiste en colocar el cuerpo de su última captura justo fuera de su escondite. Siempre que tiene hambre, arranca unos pocos pedazos de carne para alimentarse. Mientras tanto, el cadáver sirve para llamar la atención de gente curiosa (exploradores del mundo exterior, drows, duergars o la presa favorita del estrangulador: goblins) y ponerlos a su alcance.\n\nCuando aparece un objetivo, las manos con forma de estrella de mar del estrangulador salen disparadas de su escondite, rodean la garganta de la víctima e inmovilizan a la desafortunada criatura contra la pared de la cueva. Como dispone de unos brazos largos, el estrangulador puede mantener su cuerpo en la profundidad del recoveco en el que se oculta, lejos del alcance de la mayoría de las armas normales.\n\nLos estranguladores suelen tender sus emboscadas en solitario más que en grupo, pero si se encuentra un estrangulador, es probable que haya otros cerca. Se comunican mediante aullidos agudos y espeluznantes que recorren grandes distancias por cuevas y túneles, pero que son difíciles de identificar o localizar en cualquier caverna ya que, por lo general, suelen tener mucho eco.\n\nI22",
+    "en": ""
+  },
+  "source": "multiverso"
+}

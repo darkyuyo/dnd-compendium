@@ -1,3 +1,4 @@
+import { sourceBadge } from "@/lib/sources";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getSpecies } from "@/lib/content";
 import { t } from "@/lib/localized";
@@ -20,7 +21,7 @@ export default async function SpeciesPage({ params }: Props) {
     subtitle: `${t(s.size, locale)} · ${t(s.speed, locale)}`,
     href: `/species/${s.slug}`,
     filterValues: { source: messages(`sources.${s.source}`) },
-    badge: s.source === "ravenloft" ? messages("sources.ravenloftShort") : undefined,
+    ...sourceBadge(messages, s.source),
   }));
 
   const sourceOptions = [...new Set(species.map((x) => x.source))].map((src) => ({

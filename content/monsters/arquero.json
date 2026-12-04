@@ -1,0 +1,104 @@
+{
+  "id": "monster-arquero",
+  "slug": "arquero",
+  "name": {
+    "es": "Arquero",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "cuero tachonado",
+    "en": ""
+  },
+  "hitPoints": "75 (10d8 + 30)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 18,
+    "con": 16,
+    "int": 11,
+    "wis": 13,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Acrobacias +6, Percepción +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "uno cualquiera (normalmente común)",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El arquero realiza dos ataques con su espada corta o su arco largo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d6 +4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +6 a impactar, alcance 45/180 m, un objetivo. Impacto: 8 (1d8 +4) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Ojo de arquero (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Inmediatamente después de realizar una tirada de ataque o de daño con un arma a distancia, el arquero puede tirar 1d10 y sumar el resultado al total.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los arqueros defienden castillos, cazan animales salvajes en Jos límites de la civilización, sirven de artilleros en unidades militares y, a veces, se ganan un buen dinero como bandidos o guardianes de caravanas.\n\nAlgunos arqueros y grupos de arqueros prestigiosos son conocidos por las plumas especiales de sus flechas. Puedes tirar en l a tabla \"Plumas de los arqueros\" para determinar las plumas distintivas que utiliza un arquero o un grupo de ellos.\n\nPlumas de los arqueros\n\nd12: Plumas\n\n• 1. Plumas de oso lechuza.\n\n• 2. Plumas de cocatriz.\n\n• 3. Plumas de pico de hacha.\n\n• 4. Plumas de planetar.\n\n• 5. Plumas de couatl.\n\n• 6. Plumas de pegaso.\n\n• 7. Plumas de grifo.\n\n• 8. Plumas de vrock.\n\n• 9. Plumas de peryton.\n\n• 10. Aspas de hojas de dríade.\n\n• 11. Aspas de escamas de draco.\n\n• 12. Aspas de alas de estirge.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

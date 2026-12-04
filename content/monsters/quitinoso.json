@@ -1,0 +1,124 @@
+{
+  "id": "monster-quitinoso",
+  "slug": "quitinoso",
+  "name": {
+    "es": "Quitinoso",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequei!a,",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura de pieles",
+    "en": ""
+  },
+  "hitPoints": "18 (4d6 + 4)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 12,
+    "int": 10,
+    "wis": 10,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Atletismo +4, Sigilo +4",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "infracomún",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Caminar por Telarañas",
+        "en": ""
+      },
+      "description": {
+        "es": "El quitinoso ignora todas las restricciones al movimiento causadas por cualquier tipo de red o telaraña.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Linaje Feérico",
+        "en": ""
+      },
+      "description": {
+        "es": "El quitinoso tiene ventaja en las tiradas de salvación para evitar ser hechizado y la magia no puede dormirlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el quitinoso tiene desventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sentir a través de Telarañas",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras esté en contacto con una telaraña, el quitinoso sabe la ubicación exacta de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El quitinoso realiza tres ataques con su daga.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +4 a impactar, alcance 1,5 m o 6f18 m a distancia, un objetivo. Impacto: 4 (1d4 +2) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Entregados a Lolth, los quitinosos son bípedos con varios brazos y cualidades arácnidas. La mayoría vive en colonias de la Infraoscuridad y combate a los enemigos de la Reina Demoníaca de las Arañas. Hace mucho tiempo, el culto a Lolth sometió prisioneros elfos a horrendos rituales que los transformaron en criaturas con atributos tanto élficos como arácnidos a los que sus creadores llamaron \"quitinosos\". La intención era crear guerreros serviles dedicados primero al culto y, después, y solo por asociación con ello, a Lolth. A la diosa, el plan le pareció inaceptable.\n\nComo castigo, la Reina Araña alteró los rituales de sus adoradores. El proceso solía transformar a los sujetos en las criaturas larguiruchas que sus devotos espera-ban, pero, en ocasiones, un elfo se transformaba en un choldrith (que aparece en este libro): una monstruosidad arácnida capaz de controlar y crear más quitinosos por sí misma. Estos choldriths pronto llevaron a los quitinosos a rebelarse y abandonar a sus creadores, tras lo cual fundaron colonias libres en otras partes de la Infraoscuridad. Sin embargo, en algunas ocasiones pueden encontrarse colonias en zonas remotas y sombrías del mundo de la superficie, en guerra contra los enemigos de Lolth.\n\nEl culto de Lolth sigue creando quitinosos cuando son necesarios. Excepto si aparece un choldrith, Jos quitinosos resultan buenos trabajadores y pueden ser útiles si el culto encuentra una colonia de quitinosos independiente y quiere infiltrarse en ella. Si el proceso de creación da como resultado un choldrith, el culto destruye a la criatura.\n\nComo sirvientes de Lolth, a los quitinosos les encantan las arañas y las crían tanto a ellas como a otros arácnidos, por ejemplo pescadores de cueva (también aparecen en este libro). Las colonias de quitinosos erigen santuarios a Lolth que actúan de balizas y atraen arañas y otros seres que la sirven. Cualquier Jugar en el que los quitinosos establezcan una colonia se convierte rápidamente en un sitio sombrío y traicionero recubierto de telarañas.\n\nLos quitinosos tienen un aspecto que recuerda a las arañas, pero su comportamiento es más similar al de los insectos sociales, como las hormigas. Se dividen entre castas de trabajadores y guerreros, y cuando en una colonia hay choldriths, estos ocupan los niveles superiores de su jerarquía. Cada quitinoso tiene una posición social que incluye deberes relacionados con su rango, y de todos ellos se espera que se sacrifiquen para proteger a los choldriths de la colonia. Todos los quitinosos tienen aparatos hiladores que producen telas de araña, las cuales se emplean para construir suelos, paredes, estructuras, objetos y trampas que benefician a la colonia. Un guerrero podría tener la responsabilidad de fabricar una armadura de telaraña (que es tan dura como las pieles o el cuero), mientras que un grupo de trabajadores podría estar encargado de excavar trampas y cubrirlas con telarañas frágiles disimuladas con tierra para que parezcan una superficie sólida.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

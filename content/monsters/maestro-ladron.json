@@ -1,0 +1,130 @@
+{
+  "id": "monster-maestro-ladron",
+  "slug": "maestro-ladron",
+  "name": {
+    "es": "Maestro ladrón",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "cuero tachonado",
+    "en": ""
+  },
+  "hitPoints": "84 (13d8 + 26)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 18,
+    "con": 14,
+    "int": 11,
+    "wis": 11,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Des +7, Int +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +7, Atletismo +3, Juego de Manos +7, Percepción +3, Sigilo +7",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": ""
+  },
+  "languages": {
+    "es": "uno cualquiera (normalmente común) y jerga de ladrones",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el ladrón sufre un efecto que le permita hacer una tirada de salvación de Destreza para sufrir solo la mitad de daño, no recibe ningún daño si la supera y solo sufre la mitad si la falla, siempre que no esté incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El ladrón realiza tres ataques con su espada corta o arco corto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a werpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d6 +4) de daño perforante más 3 (1d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco corto",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +7 a impactar, alcance 24/96 m, un objetivo. Impacto: 7 (1d6 +4) de daño perforante más 3 (1d6) de daño de veneno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Acción astuta",
+        "en": ""
+      },
+      "description": {
+        "es": "El ladrón realiza las acciones de Correr, Destrabarse o Esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Esquiva asombrosa",
+        "en": ""
+      },
+      "description": {
+        "es": "El ladrón reduce a la mitad el daño que recibe de un ataque. Para ello, el ladrón debe poder ver al atacante.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los maestros ladrones son conocidos por perpetrar golpes arriesgados. Su reputación tiende a romantizarse. Un maestro ladrón podría \"retirarse\" del trabajo sucio para dirigir un gremio de ladrones, poner en marcha alguna empresa tapadera o disfrutar de una tranquila vida llena de lujos.\n\nCuando un maestro ladrón consigue dar un golpe complicado, suele dejar en el lugar de los hechos una señal de visita para mofarse de sus víctimas. Puedes tirar en la tabla \"Señales de visita de maestro ladrón\" para determinar lo que deja a su paso.\n\nSeñales de visita de maestro ladrón\n\nd10: Señal de visita\n\n• 1. Un pequeño gato de papel doblado.\n\n• 2. Una pluma roja de pájaro.\n\n• 3. Un pétalo de rosa.\n\n• 4. Una figurilla hecha con ramas e hilo.\n\n• 5. Una notita en la que pone: \"¡Ha sido divertido!\" con letra bonita.\n\n• 6. Una cuenta de cristal que parece un ojo.\n\n• 7. Cáscaras de pistacho.\n\n• 8. Dos naipes apoyados el uno contra el otro, como una tienda de campaña.\n\n• 9. Una moneda sin valor con la marca de un mordisco.\n\n• 10. Un dibujo en tiza o carbón de un antifaz. Los magos buscan el poder mágico mediante el estudio de textos arcanos. Algunos recorren el mundo en busca de grimorios esotéricos, mientras que otros instruyen a magos inferiores o colaboran con compañeros para crear nuevos conjuros.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "monster-gnoll-cazador",
+  "slug": "gnoll-cazador",
+  "name": {
+    "es": "Gnoll cazador",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "armadura de cuero",
+    "en": ""
+  },
+  "hitPoints": "22 (4d8 + 4)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 14,
+    "con": 12,
+    "int": 8,
+    "wis": 12,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +4",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 13",
+    "en": ""
+  },
+  "languages": {
+    "es": "gnoll",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El gnoll realiza dos ataques de mordisco, lanza o arco largo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +4 a impactar, alcance 1,5 m o 6fl8 m a distancia, un objetivo. Impacto: 5 (1d6 +2) de daño perforante o 6 (1d8 +2) de daño perforante si se usa a dos manos en un ataque cuerpo a cuerpo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d4 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +4 a impactar, alcance 45/180 m, un objetivo. Impacto: 6 (1d8 +2) de daño perforante y la velocidad del objetivo se reducirá en 3 m hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Rabia",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el gnoll reduce a 0 los puntos de golpe de una criatura con un ataque cuerpo a cuerpo en su turno, se mueve hasta la mitad de su velocidad y realiza un ataque de mordisco.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los primeros gnolls fueron hienas transformadas mediante magia y corrompidas posteriormente por el señor demoníaco Yeenoghu. Las partidas de guerra de los gnolls, ya estén al servicio de Yeenoghu o se dediquen a garantizar la supervivencia de los suyos, debilitan a sus enemigos con ataques sorpresa y nunca dejan supervivientes.\n\nGnoll cazador\n\nLos cazadores son los gnolls más sigilosos de una partida de guerra. En la vanguardia, merodean eliminando a enemigos aislados para despejar el camino y que el resto de las tropas pueda avanzar.\n\nLos cazadores son particularmente diestros con el arco largo y disparan flechas con mortíferas púas en la punta. Aunque no maten a su objetivo con el primer disparo, el impacto de la flecha causa tanto dolor que la víctima se verá obligada a huir cojeando.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "monster-druida-tortoga",
+  "slug": "druida-tortoga",
+  "name": {
+    "es": "Druida tortoga",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "33 (6d8 + 6)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 10,
+    "con": 12,
+    "int": 11,
+    "wis": 15,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Naturaleza +2, Supervivencia +4, Trato con Animales +4",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "acuano, común",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aguantar la Respiración",
+        "en": ""
+      },
+      "description": {
+        "es": "La tortoga puede aguantar la respiración durante 1 hora.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La tortoga realiza cuatro ataques con sus garras o dos ataques con la ira de la naturaleza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d4 +2) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ira de la naturaleza",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +4 a impactar, alcance 27 m, un objetivo. Impacto: 9 (2d6 +2) de daño de un tipo a elección de la tortoga: frío, fuego, relámpago o trueno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Defensa con caparazón",
+        "en": ""
+      },
+      "description": {
+        "es": "La tortoga se esconde en su caparazón. Hasta que salga, recibe un bonificador de +4 a su CA y tiene ventaja en las tiradas de salvación de Fuerza y Constitución. Mientras esté en el caparazón, la tortoga estará derribada, su velocidad será O y no podrá aumentar, tendrá desventaja en las tiradas de salvación de Destreza, no podrá llevar a cabo reacciones y la única acción que podrá realizar es una acción adicional para salir del caparazón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "La tortoga lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 12): A voluntad: guía, saber druídico 2/día cada uno: curar heridas, hablar con los animales, inmovilizar persona, ola atronadora ToRroc;A",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Las tortogas son bípedos omnívoros con aspecto de tortuga y cuyo caparazón cubre la mayor parte de su cuerpo. Como llevan la casa a cuestas, las tortogas no suelen permanecer mucho tiempo en el mismo sitio.\n\nA la mayoría de tortogas les gusta ver cómo viven otros pueblos. Una tortoga puede pasarse décadas fuera de su tierra natal sin sentir nostalgia, ya que suele considerar a Jos compañeros que tenga en ese momento como su familia.\n\nDruida tortoga\n\nMuchas tortogas ven el mundo como un Jugar maravilloso. Viven para escuchar el sonido de la brisa que se cuela entre Jos árboles, para observar a una rana mientras croa sobre un nenúfar o para hacer cola en un mercado concurrido. Una tortoga druida se deleita más que la mayoría con estas cosas y canaliza la magia natural del mundo que la rodea.\n\nTüRTOGA\n\nEl perfil de la tortoga genérica que se muestra aquí representa a una guerrera, en especial a una que viaja de un lado a otro.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

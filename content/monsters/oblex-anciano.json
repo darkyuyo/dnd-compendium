@@ -1,0 +1,153 @@
+{
+  "id": "monster-oblex-anciano",
+  "slug": "oblex-anciano",
+  "name": {
+    "es": "Oblex anciano",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Cieno",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "115 (10d12 + 50)",
+  "speed": {
+    "es": "6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 16,
+    "con": 21,
+    "int": 22,
+    "wis": 13,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "1 nt +10, Ca r +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +10, Engaño +8, Historia +10, Naturaleza +10, Percepción +5, Religión +10",
+    "en": ""
+  },
+  "immunities": {
+    "es": "cansancio, cegado, derribado, ensordecido, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 18 m (ciego más allá de este radio), Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "común y otros seis idiomas",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Amorfo",
+        "en": ""
+      },
+      "description": {
+        "es": "El oblex puede moverse a través de un espacio de solo 2,5 cm de ancho sin tener que apretarse.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aversión al Fuego",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el oblex recibe daño de fuego, tendrá desventaja en las tiradas de ataque y en las pruebas de característica hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El oblex no necesita dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El oblex anciano realiza dos ataques con su pseudópodo y utiliza su acción de engullir recuerdos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pseudóqodo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 3 m, un objetivo. Impacto: 17 (4d6 +3) de daño contundente más 14 (4d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Engullir recuerdos",
+        "en": ""
+      },
+      "description": {
+        "es": "El oblex hace objetivo a una criatura que pueda ver a 1,5 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 18 o recibirá 44 (8d10) de daño psíquico y se le drenarán recuerdos hasta que finalice un descanso corto o largo o hasta que se beneficie de los conjuros curar o restablecimiento mayor. Los autómatas, cienos, muertos vivientes y plantas superarán la tirada de salvación automáticamente. Mientras sufra drenaje de recuerdos, el objetivo deberá tirar 1d4 y restar el resultado a sus pruebas de característica y tiradas de ataque. Cada vez posterior que se drenen recuerdos del objetivo, el dado aumenta un tamaño: el d4 se convierte en d6; el d6, en d8, etc., hasta que el dado se convierte en un d20, momento en el que el objetivo queda inconsciente durante 1 hora. Entonces, el efecto termina. El oblex aprende todos los idiomas que conoce el objetivo al que drena recuerdos y obtiene todas sus competencias en habilidades.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros (psiónica)",
+        "en": ""
+      },
+      "description": {
+        "es": "El oblex lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 18): A voluntad: detectar pensamientos, hechizar persona (como conjuro de nivel 5) 3/día cada uno: dominar persona, patrón hipnótico, puerta dimensional, telequinesis",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Suplantación sulfurosa",
+        "en": ""
+      },
+      "description": {
+        "es": "El oblex expulsa una parte de sí mismo que adopta el aspecto de una criatura Mediana o más pequeña cuyos recuerdos haya robado. Este simulacro tiene la misma apariencia, da la misma impresión y suena igual que la criatura por la que se hace pasar, aunque huele ligeramente a azufre. El oblex puede hacerse pasar por 2d6 +1 criaturas diferentes que estarán atadas a su cuerpo mediante un hilo de limo que puede extenderse hasta 36 m de distancia. El simulacro es una extensión del oblex, es decir, el oblex ocupa su espacio y el espacio del simulacro al mismo tiempo. La atadura es inmune al daño, pero se cortará si no existe una abertura de al menos 2,5 cm de ancho entre el oblex y el simulacro. El simulacro desaparece si se corta la atadura.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Al experimentar con los limos, gelatinas y púdines que infestan las profundidades de la Infraoscuridad, los azota mentes crearon una raza especial de cienos: el oblex, UD limo capaz de atacar las mentes de otras criaturas. Estas masas de gelatina son cazadores astutos que se alimentan de pensamientos y recuerdos. Cuanto más aguda sea la mente, mejor será el alimento. Por ello, los oblexes prefieren cazar objetivos que destaquen por su inteligencia, como magos y otros lanzadores de conjuros. Cuando la víctima adecuada está a su alcance, UD oblex se levanta para envolverla con su cuerpo. Al retirarse, roba la mente de la criatura y deja a su presa aturdida y confusa... o muerta.\n\nCuando los oblexes se alimentan de pensamientos, pueden crear copias inquietantes de sus presas que usarán como señuelo para atraer a más víctimas para sus señores azotamentes.\n\nÜblexes adultos y ancianos\n\nLos oblexes más viejos, llamados adultos y ancianos, han engullido tantos recuerdos que pueden crear copias de las criaturas que han devorado a partir de la materia de sus cuerpos y enviar a esos duplicados a atraer presas a sus garras mientras permanecen atados al cuerpo de limo mediante largos apéndices de una sustancia viscosa. Las criaturas copiadas no se distinguen de sus víctimas salvo por un leve olor a azufre. Los oblexes utilizan estas copias para guiar a las presas al peligro o infiltrarse en asentamientos donde puedan engullir víctimas superiores.\n\n2II 2I2",
+    "en": ""
+  },
+  "source": "multiverso"
+}

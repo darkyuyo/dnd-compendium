@@ -1,0 +1,114 @@
+{
+  "id": "monster-afligido-solitario",
+  "slug": "afligido-solitario",
+  "name": {
+    "es": "Afligido solitario",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "112 (15d8 + 45)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 12,
+    "con": 17,
+    "int": 6,
+    "wis": 11,
+    "cha": 6
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante bajo luz tenue o en la oscuridad",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "común",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Drenaje Psfquico",
+        "en": ""
+      },
+      "description": {
+        "es": "Al principio de cada uno de los turnos del afligido, todas las criaturas que estén a 1,5 m o menos de él deberán superar una tirada de salvación de Sabiduría con CD 15 o recibirán 10 (3d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ventaja Grupal",
+        "en": ""
+      },
+      "description": {
+        "es": "El afligido tiene ventaja en las tiradas de ataque mientras esté a 9 m o menos de al menos otras dos criaturas. De lo contrario, tiene desventaja en las tiradas de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El afligido realiza un ataque con su brazo arpón y utiliza su abrazo pesaroso.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Brazo arpón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 18 m, un objetivo. Impacto: 21 (4d8 +3) de daño perforante y el objetivo quedará agarrado (CD 15 para escapar) si es una criatura Grande o más pequeña. El afligido tiene dos brazos arpón y puede agarrar hasta dos criaturas a la vez.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abrazo pesaroso",
+        "en": ""
+      },
+      "description": {
+        "es": "Todas las criaturas agarradas por el afligido deberán hacer una tirada de salvación de Sabiduría con CD 1 S; sufrirán 18 (4d8) de daño psíquico si la fallan o la mitad del daño si la superan. En cualquiera de los casos, el afligido arrastra a cada una de esas criaturas un máximo de 9 m directamente hacia él.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "En ocasiones, la melancolía omnipresente del Páramo Sombrío se manifiesta en forma de extrañas criaturas nacidas de la desolación de este plano. Los afligidos son encarnaciones de las formas de sufrimiento propias de estos paisajes umbríos y aterrorizan a quienes se cruzan con ellos. Cada uno de ellos representa una faceta diferente de la desesperación o la angustia.\n\nAfligido solitario\n\nLa soledad aflige a numerosas criaturas que vagan por el Páramo Sombrío, pero la manifestación más dramática de la necesidad de compañía se da con Jos Solitarios. Cuando detectan a otras criaturas, estos seres sienten una necesidad imperiosa de contacto y arrastran a sus víctimas hacia ellos usando sus brazos similares a arpones.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

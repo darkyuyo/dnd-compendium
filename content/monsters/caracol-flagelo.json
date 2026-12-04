@@ -1,0 +1,114 @@
+{
+  "id": "monster-caracol-flagelo",
+  "slug": "caracol-flagelo",
+  "name": {
+    "es": "Caracol flagelo",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "52 (5d10 + 25)",
+  "speed": {
+    "es": "3 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 5,
+    "con": 20,
+    "int": 3,
+    "wis": 10,
+    "cha": 5
+  },
+  "immunities": {
+    "es": "fuego, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "sentir vibraciones 18 m, visión en la oscuridad 18 m, Percepción pasiva 10 ldiomas: -",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Concha Antimógica",
+        "en": ""
+      },
+      "description": {
+        "es": "El caracol tiene ventaja en las tiradas de salvación contra conjuros y las criaturas tienen desventaja en las tiradas de ataque de conjuro que hagan contra él. Si el caracol supera su tirada de salvación contra un conjuro o la tirada de ataque de un conjuro no le impacta, su concha convierte parte de la energía mágica en un estallido destructivo si el conjuro es de nivel 1 o superior. Todas las criaturas a 9 m o menos del caracol deberán hacer una tirada de salvación de Constitución con CD 15; sufrirán 3 (1d6) de daño de fuerza por cada nivel del conjuro si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El caracol realiza cinco ataques con su tentáculo flagelo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentóculo flagelo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 3 m, un objetivo. Impacto: 5 (1d4 +3) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Concha deslumbrante (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "La concha del caracol despide una luz deslumbrante de colores hasta el final de su siguiente turno. Durante este tiempo, la concha emite luz brillante en un radio de 9 m y luz tenue 9 m más allá, y las criaturas que puedan ver al caracol tendrán desventaja en las tiradas de ataque contra él. Además, cualquier criatura que esté en el radio de la luz brillante y pueda ver al caracol cuando use esta acción deberá superar una tirada de salvación de Sabiduría con CD 15 o quedará aturdida mientras la luz siga brillando.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Defensa con concha",
+        "en": ""
+      },
+      "description": {
+        "es": "El caracol flagelo se esconde en su concha. Hasta que salga, recibe un bonificador de +4 a su CA y está apresado. Puede salir de la concha como acción adicional durante su turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un caracol flagelo es una criatura elemental de tierra muy codiciada por su concha multicolor. Aunque parezca inofensivo, si una criatura lo bastante grande como para ser una amenaza se acerca demasiado, emitirá una luz deslumbrante y atacará con sus tentáculos como si fuesen mazas.\n\nSi lo dejan tranquilo, el caracol hará poco más que arrastrarse lentamente por el suelo. Se alimenta de todo lo que encuentre en la superficie, incluidas rocas, arena y tierra, y se detiene de tanto en tanto para saborear formaciones de cristales y otros depósitos minerales de gran tamaño. A su paso deja un rastro brillante que se solidifica rápidamente y forma una capa delgada y casi transparente. Este residuo vítreo se puede recoger y cortar para crear cristales de ventanas. También se puede calentar y moldear para crear otros objetos de vidrio. Algunas personas se ganan la vida buscando caracoles flagelo para recoger su baba solidificada.\n\nUsos de la concha de un caracol flagelo\n\nLa concha de un caracol flagelo pesa alrededor de 125 kg y tiene numerosos usos. Intactas, cada una puede venderse por 5000 po.\n\nMuchos cazadores las buscan por sus propiedades antimágicas. Con una concha, un armero experto puede fabricar tres escudos, cada uno de los cuales otorgará a su portador el atributo Concha Antimágica del caracol durante un mes. Cuando su magia se desvanece, se convierte en un escudo exótico que resulta ideal para fabricar un escudo de guarda contra conjuros.\n\nLa concha de un caracol flagelo también se puede utilizar para elaborar una túnica de colores hipnóticos si se muele y se añade al tinte que se aplica a la tela. Este polvo es también un componente del ritual que se usa para encantar la túnica.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "monster-sacerdote-guerrero",
+  "slug": "sacerdote-guerrero",
+  "name": {
+    "es": "Sacerdote guerrero",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide (clérigo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura de placas",
+    "en": ""
+  },
+  "hitPoints": "117 (18d8 + 36)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 10,
+    "con": 14,
+    "int": 11,
+    "wis": 17,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Con +6, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +5, Religión +4",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": ""
+  },
+  "languages": {
+    "es": "dos idiomas cualesquiera",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El sacerdote guerrero realiza dos ataques con su maza a dos manos y utiliza el fuego sacro.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Maza a dos manos",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 10 (2d6 +3) de daño contundente más 10 (3d6) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego sacro",
+        "en": ""
+      },
+      "description": {
+        "es": "El sacerdote guerrero hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo deberá hacer una tirada de salvación de Sabiduría con CD 1 S. Si la falla, recibirá 12 (2d8 +3) de daño radiante y quedará cegado hasta el principio del siguiente turno del sacerdote guerrero. Si la supera, recibirá la mitad del daño y no quedará cegado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El sacerdote guerrero lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 15): A voluntad: luz, piedad con los moribundos, taumaturgia 1/día cada uno: destierro, disipar magia, inmovilizar persona, golpe flamígero, guardián de la fe, orden imperiosa, restablecimiento menor, revivir",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Luz sanadora (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El sacerdote guerrero o una criatura a su elección que esté a 18m o menos recupera 12 (2d8 +3) puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los sacerdotes guerreros veneran a las deidades de la guerra, la protección y la estrategia. Planifican tácticas, lideran a los soldados en batalla, se enfrentan a lanzadores de conjuros enemigos y cuidan a los heridos. Los sacerdotes guerreros pueden dirigir un ejército o actuar como la mano derecha de un señor de la guerra (aparece en este libro) en el campo de batalla.\n\nLos sacerdotes suelen utilizar como ornamento un símbolo de su fe. Puedes tirar en la tabla \"Símbolos sagrados de sacerdotes guerreros\" o elegir el que más convenga para tu campaña.\n\nSíMBOLOS SAGRADOS DE SACERDOTES\n\nSímbolo sagrado d8 Vial de líquido iridiscente.\n\nAntorcha tallada para que parezca que la mano\n\no un ánfora.\n\nSímbolo de hierro\n\nUna saga annis puede arrancarse uno de sus dientes o sus uñas de hierro y pasar 1 minuto moldeándolo y puliéndolo hasta darle la forma de una moneda, un anillo o un espejo diminuto. Después, cualquier criatura que sostenga este simbo/o de hierro podrá mantener una conversación en voz baja con la saga, siempre que esa criatura y la saga estén a 15 km b menos la una de la otra. Cuando la saga hable a través del símbolo, el portador podrá escuchar el susurro, pero no otros sonidos que haya en el lugar donde esta se encuentre. De forma similar, la saga podrá escuchar al portador del símbolo, pero no los ruidos a su alrededor.\n\nUna saga puede tener hasta tres si m bolos de hierro activos a la vez. Como acción, la saga puede discernir la dirección en la que se encuentran estos símbolos activos y la distancia aproximada hasta ellos. La saga puede desactivar cualquiera de estos símbolos a cualquier distancia (no requiere acción), tras lo cual el símbolo conservará su forma actual, pero perderá toda su magia.\n\nAquelarres de sagas\n\nUna saga annis que forme parte de un aquelarre (consulta el cuadro \"Aquelarres de sagas\" del Manual de Monstruos) tiene un valor de desafío de 8 (3900 PX).\n\n/34",
+    "en": ""
+  },
+  "source": "multiverso"
+}

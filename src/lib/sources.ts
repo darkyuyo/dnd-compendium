@@ -1,0 +1,37 @@
+/** Supplement books that get a visible badge and notice (the core books get none). */
+export const EXTRA_SOURCES = ["ravenloft", "multiverso"] as const;
+export type ExtraSource = (typeof EXTRA_SOURCES)[number];
+
+export function isExtraSource(source: string): source is ExtraSource {
+  return (EXTRA_SOURCES as readonly string[]).includes(source);
+}
+
+/** Tailwind classes per supplement: badge pill and detail-page notice. */
+export const SOURCE_STYLES: Record<ExtraSource, { badge: string; notice: string }> = {
+  ravenloft: {
+    badge: "border-[#5b2a6e]/40 bg-[#efe4f3] text-[#4a1f5c]",
+    notice: "border-[#5b2a6e]/25 bg-[#f4ecf7] text-[#4a1f5c]",
+  },
+  multiverso: {
+    badge: "border-[#1f5f6e]/40 bg-[#e1f0f2] text-[#174a56]",
+    notice: "border-[#1f5f6e]/25 bg-[#eaf4f5] text-[#174a56]",
+  },
+};
+
+type Translate = (key: string) => string;
+
+/** Short badge label ("Ravenloft", "Multiverso"), or undefined for core books. */
+export function sourceShort(t: Translate, source: string): string | undefined {
+  return isExtraSource(source) ? t(`sources.${source}Short`) : undefined;
+}
+
+/** Banner text for detail pages, or "" for core books. */
+export function sourceNotice(t: Translate, source: string): string {
+  return isExtraSource(source) ? t(`sources.${source}Notice`) : "";
+}
+
+/** Fields for a FilteredList item. */
+export function sourceBadge(t: Translate, source: string) {
+  const badge = sourceShort(t, source);
+  return badge ? { badge, badgeSource: source } : {};
+}

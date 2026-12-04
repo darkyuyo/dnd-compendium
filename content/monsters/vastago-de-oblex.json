@@ -1,0 +1,104 @@
+{
+  "id": "monster-vastago-de-oblex",
+  "slug": "vastago-de-oblex",
+  "name": {
+    "es": "Vástago de oblex",
+    "en": ""
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": ""
+  },
+  "type": {
+    "es": "Cieno",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 13,
+  "hitPoints": "18 (4d4 + 8)",
+  "speed": {
+    "es": "6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 16,
+    "con": 15,
+    "int": 14,
+    "wis": 11,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Int +4, Car +2",
+    "en": ""
+  },
+  "immunities": {
+    "es": "cansancio, cegado, derribado, ensordecido, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 18m (ciego más allá de este radio), Percepción pasiva 12 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Amorfo",
+        "en": ""
+      },
+      "description": {
+        "es": "El oblex puede moverse a través de un espacio de solo 2,5 cm de ancho sin tener que apretarse.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aversión al Fuego",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el oblex recibe daño de fuego, tendrá desventaja en las tiradas de ataque y en las pruebas de caracterfstica hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El oblex no necesita dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Pseudópodo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con armo cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d4 +3) de daño contundente más 2 (1d4) de daño psfquico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Al experimentar con los limos, gelatinas y púdines que infestan las profundidades de la Infraoscuridad, los azota mentes crearon una raza especial de cienos: el oblex, UD limo capaz de atacar las mentes de otras criaturas. Estas masas de gelatina son cazadores astutos que se alimentan de pensamientos y recuerdos. Cuanto más aguda sea la mente, mejor será el alimento. Por ello, los oblexes prefieren cazar objetivos que destaquen por su inteligencia, como magos y otros lanzadores de conjuros. Cuando la víctima adecuada está a su alcance, UD oblex se levanta para envolverla con su cuerpo. Al retirarse, roba la mente de la criatura y deja a su presa aturdida y confusa... o muerta.\n\nCuando los oblexes se alimentan de pensamientos, pueden crear copias inquietantes de sus presas que usarán como señuelo para atraer a más víctimas para sus señores azotamentes.\n\nVástago de oblex\n\nUn oblex devora los recuerdos no solo para sustentarse, sino también para engendrar a nuevos oblexes. Cada vez que drena por completo los recuerdos de una víctima, adquiere la personalidad de la misma, pero corrompida por la naturaleza malévola del oblex. Cuantos más recuerdos robe un oblex, más crecerá hasta que se vea obligado a desprenderse de una personalidad que haya absorbido, ya que, de lo contrario, perderá el control y tendrá un comportamiento errático. De esta forma, nace un nuevo oblex.\n\nLos oblexes recién engendrados carecen de las capacidades de su progenitor. Solo tratan de alimentarse de recuerdos y crecer hasta que puedan hacerse pasar por sus víctimas.\n\nÜblexes adultos y ancianos\n\nLos oblexes más viejos, llamados adultos y ancianos, han engullido tantos recuerdos que pueden crear copias de las criaturas que han devorado a partir de la materia de sus cuerpos y enviar a esos duplicados a atraer presas a sus garras mientras permanecen atados al cuerpo de limo mediante largos apéndices de una sustancia viscosa. Las criaturas copiadas no se distinguen de sus víctimas salvo por un leve olor a azufre. Los oblexes utilizan estas copias para guiar a las presas al peligro o infiltrarse en asentamientos donde puedan engullir víctimas superiores.\n\n2II 2I2",
+    "en": ""
+  },
+  "source": "multiverso"
+}

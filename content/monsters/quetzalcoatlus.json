@@ -1,0 +1,84 @@
+{
+  "id": "monster-quetzalcoatlus",
+  "slug": "quetzalcoatlus",
+  "name": {
+    "es": "Quetzalcoatlus",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Bestia (dinosaurio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "30 (4d12 + 4)",
+  "speed": {
+    "es": "3 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 13,
+    "con": 13,
+    "int": 2,
+    "wis": 10,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Percepción +2",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Pasar Volando",
+        "en": ""
+      },
+      "description": {
+        "es": "El quetzalcoatlus no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 3 m, una criatura. Impacto: 12 (3d6 +2) de daño perforante. Si el quetzalcoatlus vuela al menos 9 m hacia el objetivo justo antes del impacto, le inflige 10 (3d6) de daño perforante adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El Manual de Monstruos incluye perfiles de varios tipos de dinosaurios. En esta sección se presentan algunos más.\n\nQuetzalcoatlus\n\nEste gigante emparentado con el pteranodon tiene una envergadura de más de 9 m. Aunque puede caminar como un cuadrúpedo, se siente más cómodo en el aire.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

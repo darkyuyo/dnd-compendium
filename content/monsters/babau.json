@@ -1,0 +1,111 @@
+{
+  "id": "monster-babau",
+  "slug": "babau",
+  "name": {
+    "es": "Babau",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "82 (11d8 + 33)",
+  "speed": {
+    "es": "12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 16,
+    "con": 16,
+    "int": 11,
+    "wis": 12,
+    "cha": 13
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "fr(o, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El baba u realiza dos ataques con sus garras. Puede sustituir un ataque por un uso de lanzamiento de conjuros o su mirada debilitadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d4 +4) de daño cortante más 2 (1d4) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El baba u lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 11): A voluntad: calentar metal, disipar magia, levitar, oscuridad, terror",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada debi/itadora",
+        "en": ""
+      },
+      "description": {
+        "es": "El baba u hace objetivo a una criatura que pueda ver a 6 m o menos de él. El objetivo deberá hacer una tirada de salvación de Constitución con CD 13. Si la falla, durante 1 minuto, el objetivo solo infligirá la mitad de daño con ataques con arma que usen la Fuerza. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los demonios y los diablos están enzarzados en una lucha eterna por el control de los Planos Inferiores. Una de esas batallas enfrentó a las legiones de la archidiablesa Glasya contra las hordas aullantes del señor demoníaco Graz'zt (que aparece en este libro). Se dice que, cuando Glasya hirió a Graz'zt con su espada, del suelo empapado con su sangre surgieron los primeros babaus. Su repentina aparición contribuyó a la derrota de Glasya y garantizó a Graz'zt un puesto entre los señores demoníacos más importantes del Abismo.\n\nUn demonio babau tiene la astucia de un diablo y la sed de sangre de un demonio. Posee una piel curtida y tensada sobre su cadavérico esqueleto y un cuerno curvado que sobresale de la parte posterior de su cráneo alargado. La siniestra mirada de un babau puede debilitar a una criatura, mientras que sus garras brillan con un limo ácido.\n\nComo la Guerra de la Sangre entre diablos y demonios que se libra desde hace eones no parece acercarse a su fin, los archidiablos ambiciosos disfrutan de multitud de oportunidades para obtener fama, gloria y poder en esta lucha eterna. El duque Bael, uno de los vasallos más importantes de Mammón, ha adquirido prestigio y reconocimiento por sus victorias. Encargado de comandar a 66 compañías de diablos punzantes (consulta el Manual de Monstruos), Bael ha demostrado ser un genio táctico y ha logrado una gran estima tanto para sí como para su señor gracias a sus continuas victorias sobre las huestes abisales. Mammón confía en Bael para proteger sus territorios debido a la perspicacia bélica de este. En una época en la que muchos otros archidiablos han perdido sus cargos, Mammón nunca ha sido expulsado, una prueba de la habilidad de Bael en el campo de batalla.\n\nPor sus logros, a Bael se le ha otorgado el título de General de Bronce. Pese a sus galardones, no le ha ido tan bien en el lodazal que es la política infernal. Sus críticos dicen que es ingenuo, aunque nunca delante de él. Su principal interés siempre ha sido comandar soldados en el combate, por lo que le resulta frustrante que su ambición de ascender a un rango superior se vea obstaculizada constantemente por rivales con mayor astucia política.\n\nBael prefiere convertir a sus adversarios en siervos, y los mortales que están a su servicio logran su precario puesto a 1 caer víctimas de sus estratagemas superiores. Bael no tiene problema en perdonar la vida de los vencidos, siempre que le entreguen sus almas y se pongan a su servicio. Los demonios son una excepción: aunque está dispuesto a corromper a casi cualquier otro enemigo, siempre destruye a los demonios a los que derrota.\n\nBael lambién acepta mortales a su servicio si pueden brindarle alguna ventaja en sus tejemanejes políticos. Recluta personas inteligentes y confía en ellas para que representen sus intereses en la corte de Mammón, lo que le deja las manos libres para satisfacer sus ansias de combate.\n\nA pesar de su falta de interés por los asuntos ajenos a la batalla (o quizá debido a esto), Bael ha conseguido un pequeño número de sectarios que lo adoran. Los que rezan ante su altar lo llaman el Rey del Infierno y los más confundidos creen que es el señor de todos los diablos. En los círculos arcanos, ciertos escritos, como el terrorífico Libro de fuego, dicen que Bael reveló el conjuro invisibilidad al mundo, aunque algunos estudiosos de la magia refutan esas afirmaciones categóricamente. A veces Bael es representado como un sapo, un gato, un humano o una combinación de estas formas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "monster-beso-mortifero",
+  "slug": "beso-mortifero",
+  "name": {
+    "es": "Beso mortífero",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración (contemplador)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "142 (15d10 + 60)",
+  "speed": {
+    "es": "O m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 18,
+    "int": 10,
+    "wis": 12,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Con +8, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "relámpago; derribado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "habla de las profundidades, infracomún",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Relámpago de Sangre",
+        "en": ""
+      },
+      "description": {
+        "es": "Una criatura que esté a 1,5 m o menos del beso mortífero recibirá 5 (1d10) de daño de relámpago siempre que impacte al beso mortífero con un ataque cuerpo a cuerpo que haga daño cortante o perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El beso mortífero realiza tres ataques con sus tentáculos. Hasta tres de estos ataques se pueden sustituir por su acción de chupar sangre, una sustitución por cada tentáculo que tenga agarrada a una criatura.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 6 m, un objetivo. Impacto: 11 (2d6 +4) de daño perforante y el objetivo quedará agarrado (CD 14 para escapar) si es una criatura Enorme o más pequeña. Hasta que el agarre termine, el objetivo estará apresado y el beso mortífero no podrá usar el mismo tentáculo contra otro objetivo. El beso mortífero tiene diez tentáculos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Chupar sangre",
+        "en": ""
+      },
+      "description": {
+        "es": "Una criatura agarrada por un tentáculo del beso mortrfero deberá hacer una tirada de salvación de Constitución con CD 16. Si la falla, el objetivo recibirá 22 (4d10) de daño de relámpago y el beso mortífero recuperará la mitad de esa cantidad de puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un beso mortífero es un contemplador menor que puede surgir cuando un auténtico contemplador tiene una pesadilla vívida sobre perder sangre. Su coloración y su forma se parecen a las del contemplador cuyo sueño provocó su aparición, pero su tono es más apagado y, en vez de rayos oculares mágicos, posee diez tentáculos alargados, cada uno de los cuales termina en una boca llena de dientes. Puede hablar por cualquiera de las fauces de sus tentáculos con una voz aguda y nasal.\n\nLos besos mortíferos temen a los auténticos contempladores, que pueden matarlos o someterlos con facilidad. Al carecer de la egolatría de sus parientes más fuertes, un beso mortífero suele someterse al gobierno de su creador o de cualquier otro contemplador con el que se encuentre, pero trata de escapar en cuanto ese contemplador está absorto.\n\nUn beso mortífero consume sangre ingerida, que también emplea para curarse y para generar energía eléctrica dentro de su cuerpo. Aterrorizado con morir de hambre, drena obsesiva mente la sangre incluso de criaturas pequeñas, como ratas, y deja tras de sí un rastro de cadáveres desangrados. Cuando se encuentra bajo tierra, emplea sus tentáculos como antenas, tanteando y examinando el entorno en todas las direcciones. En la superficie, suele mantener sus tentáculos retraídos cuando está al acecho y luego los lanza para pillar a sus adversarios con la guardia baja.\n\nUn beso mortífero carece de la sutileza para el combate y de la inteligencia de un verdadero contemplador. En la mayoría de los casos, se limita a adherirse a su presa con uno o más de sus tentáculos y le drena la sangre hasta que esta cae. Si se encuentra en una posición de superioridad y el enemigo no supone ninguna amenaza, puede juguetear con la comida, retrasando la muerte de su víctima.\n\nUn beso mortífero prefiere cazar en solitario. Si se encuentra con un congénere, puede luchar, huir o aliarse con él, dependiendo de su estado y de su orgullo.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "monster-bodak",
+  "slug": "bodak",
+  "name": {
+    "es": "Bodak",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "58 (9d8 + 18)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 16,
+    "con": 15,
+    "int": 7,
+    "wis": 12,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "necrótico, veneno; asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, los idiomas que conoda en vida",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Hipersensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "El boda k recibirá 5 de daño radiante si empieza su turno bajo la luz solar. Además, tiene desventaja en las tiradas de ataque y en las pruebas de característica hechas bajo la luz del sol.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada de la Muerte",
+        "en": ""
+      },
+      "description": {
+        "es": "Si una criatura que pueda ver los ojos del boda k empieza su turno a 9 m o menos de este, el bodak podrá obligarla a hacer una tirada de salvación de Constitución con CD 13 si no está incapacitado y puede verla. Si la falla por 5 o más, los puntos de golpe de la criatura se reducirán a 0 a menos que sea inmune al estado de asustado. De lo contrario, recibirá 16 (3d10) de daño psíquico si falla la tirada. A menos que le pille por sorpresa, una criatura puede apartar la mirada al principio de su turno para evitar hacer la tirada de salvación. Si lo hace, tendrá desventaja en las tiradas de ataque contra el boda k hasta el principio de su siguiente turno. Si la criatura mira al boda k antes de ese momento, deberá hacer la tirada de salvación de inmediato.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El bodak no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Puñetazo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d4 +2) de daño contundente más 9 (2d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada marchitadora",
+        "en": ""
+      },
+      "description": {
+        "es": "Una criatura a la que el bodak pueda ver a 18 m o menos de él deberá realizar una tirada de salvación de Constitución con CD 13; sufrirá 22 (4d10) de daño necrótico si la falla o la mitad del daño si la supera.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Aura de aniquilación",
+        "en": ""
+      },
+      "description": {
+        "es": "El bodak activa o desactiva esta aura mortífera. Mientras está activa, el aura inflige 5 de daño necrótico a cualquier criatura que termine su turno a 9 m o menos del boda k. los muertos vivientes y los infernales ignoran este efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los gigantes de las colinas consumen alimentos podridos y cadáveres de animales enfermos con el entusiasmo de niños al comerse el postre, pero rara vez les pasa algo por estos hábitos alimentarios. Cuando alguien de su especie no es capaz de retener la comida, los gigantes de las colinas devotos del dios Grolantor lo toman como el portador de un mensaje de la deidad.\n\nLos compatriotas del gigante enfermo lo separan del resto de la comunidad y, con frecuencia, lo encierran en una jaula o lo atan a un poste. Un sacerdote de Grolantor visita a d iario al gigante famélico y trata de leer augurios en los charcos de bilis que ha vomitado. Si se le pasa pronto la enfermedad, le permitirán volver con el resto. Si no, se le dejará pasar hambre hasta llegar a desesperación para que el hambre de Grolantor pueda recibir una boca en el mundo.\n\nUna boca de Grolantor se venera como si fuera una personifi cación sagrada de la angustiosa hambre del dios. A diferencia del típi co gigante de las co linas aletargado, una b o ca de Grolantor es delgada como un galgo, despierta como un pájaro y siempre está inquieta. Las bo cas se mantienen to do el tiempo encarceladas o encadenadas, ya que si las dejaran sueltas, seguramente matarían a cualquiera que se encontraran antes de lograr abatirlas o escaparían dejando tras de si u na masacre. Las únicas veces en que se deja sueltas a las bocas de Grolantor es durante una guerra, un asalto a un asentamiento enemigo o como último recurso de defensa por parte de los creyentes de Grolantor. Cuando una boca de Grolantor ha matado y comido a suficientes enemigos, se desmayará entre los restos ensangrentados de sus víctimas, lo que permitirá volver a capturarla con facilidad.\n\nUn boda k son los restos inmortales de alguien que adoraba a Orcus (que aparece en este libro). Carente de vida y alma, solo existe para provocar la muerte.\n\nUn adorador de Orcus puede realizar votos rituales mientras marca a cuchillo el símbolo del señor demoníaco en su pecho, sobre el corazón. El poder de Orcus fustiga el cuerpo, la mente y el alma y deja tan solo un cascarón consciente que consume la energía vital que tiene cerca. La mayoría de los bodaks surgen de esta manera y luego son desatados para extender la muerte en nombre de Orcus.\n\nLos bodaks son extensiones de la voluntad de Orcus fuera del Abismo y sirven a los objetivos del príncipe demoníaco y a otros de sus esbirros. Orcus puede recordar todo lo que un boda k vea o escuche. Si así lo decide, puede hablar a través de un bodak para dirigirse a sus enemigos o a sus seguidores directamente.\n\nUn boda k conserva impresiones vagas de su vida pasada. Busca a sus antiguos aliados y enemigos por igual para destruirlos y su alma deforme pretende borrar todo lo relacionado con su vida anterior. Los esbirros de Orcus son la única excepción a esta compulsión, ya que los bodaks los reconocen como almas afines y los libran de su ira. Cualquiera que conociese a la persona antes de su transformación en bodak puede reconocer gestos u otros indicios sutiles de su identidad original.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

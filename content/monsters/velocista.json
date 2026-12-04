@@ -1,0 +1,96 @@
+{
+  "id": "monster-velocista",
+  "slug": "velocista",
+  "name": {
+    "es": "Velocista",
+    "en": ""
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "hitPoints": "10 (3d4 + 3)",
+  "speed": {
+    "es": "36 m Habílidades: Acrobacias +8, juego de Manos +8, Percepción +5, Sigilo +8",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 4,
+    "dex": 23,
+    "con": 13,
+    "int": 10,
+    "wis": 12,
+    "cha": 7
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, silvano",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el velocista sufre un efecto que le permita hacer una tirada de salvación de Destreza para sufrir solo la mitad de daño, no recibe ningún daño si la supera y solo sufre la mitad si la falla, siempre que no esté incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Movimiento Borroso",
+        "en": ""
+      },
+      "description": {
+        "es": "las tiradas de ataque contra el velocista tienen desventaja salvo que esté incapacitado o su velocidad sea O.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El velocista realiza tres ataques con su daga.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +8 a impactar, alcance 1,5 m o 6/18 m a distancia, un objetivo. Impacto: 8 (1d4 +6) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los velocistas corren a toda prisa por los siniestros bosques que dominan los feéricos noseelie tanto en los Parajes Feéricos como en el mundo. Estos feéricos esbeltos parecen elfos en miniatura con rasgos salvajes y ojos fríos que resplandecen como joyas. Van a una velocidad mayor que la que el ojo puede percibir y tan solo dejan tras de sí un rastro borroso en el aire.\n\nLos velocistas deben su existencia (y su tormento) a la Reina del Aire y la Oscuridad, la temible gobernadora de la Corte Crepuscular. Los antecesores de los velocistas fueron una raza de feéricos vagos y egocéntricos que tardaron demasiadas veces en responder a las convocatorias de la reina. Para apremiarles y enseñarles a obedecerla, la reina aceleró sus relojes internos y los encogió. Su maldición les otorgó una velocidad increíble, pero también apresuró su paso por la vida: ningún velocista vive más de quince años.\n\nEl reino mortal es un lugar agotador a los ojos de un velocista: un huracán avanza lentamente por el cielo, una lluvia torrencial desciende hacia la tierra como relajados copos de nieve, los relámpagos se arrastran por UD camino serpenteante de una nube a otra. El mundo lento y aburrido parece estar habitado por criaturas aletargadas cuya habla profunda, semejante a un mugido, carece de significado.\n\nPara otras criaturas, los velocistas son imperceptiblemente rápidos y se desvanecen dejando tras de sí un contorno borroso por donde van. Su risa cruel es UD estallido de sonidos raudos y cortos; su voz, un chillido estridente. Otros seres solo pueden verlos, escucharlos y comprenderlos adecuadamente cuando los velocistas actúan despacio a propósito (algo que prefieren no hacer). Los velocistas \"quietos\" nunca lo están del todo, sino que caminan de un lado a otro y se desplazan por el mismo lugar como si no pudieran aguantarse las ganas de largarse de nuevo.\n\nLos vei?Cistas tienen una naturaleza caprichosa que casa\n\nbien con su energía: piensan tao rápido como corren y siempre andan tramando algo. La mayoría del tiempo lo pasan haciendo jugarretas a las criaturas más lentas. Rara vez desaprovechan la oportunidad de enredar los cordones de los zapatos de una persona, de moverle el taburete a una criatura que está a punto de sentarse o de desabrochar una silla de montar mientras nadie mira.\n\nNo obstante, la malicia astuta de los velocistas no se conforma con este tipo de travesuras. No cometen asesinatos directamente, pero pueden arruinar la vida de los demás ele muchas otras formas: robando una carta importante, birlando las monedas que se recaudan para los pobres, poniendo un artículo robado en el bolso de otra persona... A los velocistas les encanta causar sufrimiento que vaya más allá de una simple jugarreta, en especial cuando la culpa de sus acciones recae en otras personas y crean desavenencias.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

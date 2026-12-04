@@ -1,0 +1,167 @@
+{
+  "id": "monster-demogorgon",
+  "slug": "demogorgon",
+  "name": {
+    "es": "Demogorgon",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "caótico malvado",
+    "en": ""
+  },
+  "armorClass": 22,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "464 (32d12 + 256)",
+  "speed": {
+    "es": "15 m, nadar 15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 14,
+    "con": 26,
+    "int": 20,
+    "wis": 17,
+    "cha": 25
+  },
+  "savingThrows": {
+    "es": "Des +10, Con +16, Sab +11, Car +15",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +11, Perspicacia +19",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; contundente, cortante y perforan te de ataques no mágicos; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 29",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "26",
+  "proficiencyBonus": "+8",
+  "traits": [
+    {
+      "name": {
+        "es": "Dos Cabezas",
+        "en": ""
+      },
+      "description": {
+        "es": "Demogorgon tiene ventaja en las tiradas de salvación para evitar los estados de aturdido, cegado, ensordecido e inconsciente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Demogorgon puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "Demogorgon tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Demogorgon realiza dos ataques con sus tentáculos. Puede sustituir un ataque por un uso de su mirada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +17 a impactar, alcance 3 m, un objetivo. Impacto: 28 (3d12 +9) de daño de fuerza. Si el objetivo es una criatura, deberá superar una tirada de salvación de Constitución con CD 23 o sus puntos de golpe máximos se reducirán en una cantidad igual al daño recibido. La reducción dura hasta que el objetivo finalice un descanso largo. El objetivo muere si sus puntos de golpe máximos se reducen a 0.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Demogorgon lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 23): A voluntad: detectar magia, imagen mayor 3/día cada uno: disipar magia, telequinesis, terror 1/día cada uno: proyectar imagen, romper la mente",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada",
+        "en": ""
+      },
+      "description": {
+        "es": "Demogorgon dirige su mirada mágica hacia una criatura que pueda ver a 36m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 23 o sufrirá uno de los siguientes efectos (elige uno o tira 1d6): 1-2: Mirada cautivadora. El objetivo quedará aturdido hasta el principio del siguiente turno de Demogorgon o hasta que Demogorgon ya no esté en su línea de visión. 3-4: Mirada desconcertante. El objetivo sufrirá el efecto del conjuro confusión sin hacer ninguna tirada de salvación. El efecto dura hasta el principio del siguiente turno de Demogorgon. Demogorgon no necesita concentrarse en el conjuro. 5-6: Mirada hipnótica. El objetivo quedará hechizado por Demogorgon hasta el principio del siguiente turno de Demogorgon. Demogorgon elige cómo usa el objetivo hechizado su acción, su reacción y su movimiento.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Demogorgon puede realizar 2 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Demogorgon recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cola",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +17 a impactar, alcance 4,5 m, un objetivo. Impacto: 20 (2d10 +9) de daño contundente más 11 (2d10) de daño necrótico. Mirada. Demogorgon utiliza su mirada y debe usar su mirada cautivadora o su mirada desconcertante. Lanzar conjuro (cuesta 2 acciones). Demogorgon utiliza su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "El Príncipe de los Demonios, la Bestia Sibilante y el Maestro de las Profundidades Espirales: Demogorgon es la encarnación del caos, la confusión y la destrucción. Su objetivo es corromper todo lo que sea bondadoso y socavar el orden en el multiverso para que todo sea arrastrado entre aullidos a las profundidades infinitas del Abismo.\n\nEste señor demoníaco es una fusión de distintas formas. La parte inferior de su cuerpo es reptiliana, con pies palmeados y garras; unos tentáculos con ventosas brotan de los hombros de su torso simiesco, sobre el cual aparecen dos horrendas cabezas simiescas llamadas Aameul y Hathradiah. Su mirada provoca el desconcierto y la confusión a cualquiera que la sostenga.\n\nAlgo similar sucede con el signo retorcido en forma de Y del culto de Demogorgon, que lleva al delirio a quienes lo contemplan demasiado tiempo. Como resultado, todos los seguidores del Príncipe de los Demonios pierden el sentido de la realidad antes o después.\n\nLa guarida de demogorgon\n\nDemogorgon tiene su guarida en la Sima, un palacio situado en una capa del Abismo conocida como las Fa u ces Abiertas. La guarida de Demogorgon es un lugar de confusión y dualidad. La parte del palacio que se encuentra sobre el agua tiene la forma de dos torres serpenteantes, cada una coronada por un minarete con forma de calavera. Allí, las cabezas de Demogorgon contemplan los misterios de lo arcano mientras discuten cuál es el mejor modo de aniquilar a sus rivales. La mayor parte de este palacio se extiende bajo el agua, en cavernas frías y oscuras.\n\nAcciones en guarida\n\nEn la posición 20 del orden de iniciativa (perdiendo\n\nempates de iniciativa), Demogorgon puede realizar una\n\nde las siguientes acciones en guarida; no puede realizar\n\nla misma acción dos asaltos seguidos:\n\nDuplicado ilusorio. Demogorgon crea un duplicado ilusorio\n\nde sí mismo, que aparece en su espacio y dura hasta\n\nel puesto 20 del orden de iniciativa del siguiente asalto.\n\nEn su turno, Demogorgon puede mover el duplicado\n\nilusorio una distancia igual a su velocidad caminando\n\n(no requiere acción). La primera vez que una criatura\n\no un objeto interaccione físicamente con Demogorgon\n\n(por ejemplo, al impactarle con un ataque), hay un 50 %de\n\nprobabilidad de que se vea afectado el duplicado ilusorio,\n\nno Demogorgon, en cuyo caso la ilusión desaparecerá.\n\nOscuridad. Demogorgon lanza el conjuro oscuridad cuatro\n\nveces y hace objetivo a cuatro zonas distintas. No necesita\n\nconcentrarse en los conjuros, que terminan en el puesto 20\n\ndel orden de iniciativa del siguiente asalto.\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida de Demogorgon\n\nestá alterada por su magia, que provoca uno o más de los\n\nsiguientes efectos:\n\nAnimales enloquecidos. Las bestias que estén a 1,5 km\n\no menos de la guarida enloquecen y se vuelven violentas,\n\nincluso las criaturas que normalmente son dóciles.\n\nEn esa zona, cualquier prueba de característica que\n\nimplique Trato con Animales tiene desventaja.\n\nBestias venenosas. La zona a 9 km o menos de la\n\nguarida está sobrepoblada de serpientes y otras bestias\n\nvenenosas.\n\nReino cautivador. A 9 km o menos de la guarida,\n\ntodas las pruebas de Carisma (Persuasión) y Carisma\n\n(Interpretación) tienen desventaja, y todas las pruebas\n\nde Carisma (Engaño) y Carisma (Intimidación) tienen\n\nventaja.\n\nSi Demogorgon muere, estos efectos se desvanecen\n\na lo largo de ldlO días.\n\nSectarios de demogorgon\n\nEn general, los seguidores de Demogorgon son asesinos solitarios impulsados por la voz susurrante de su señor. Sus seguidores más bendecidos obtienen el atributo Dos Mentes del Caos.\n\nDos Mentes del Caos. Esta criatura tiene ventaja en todas las tiradas de salvación de Inteligencia, Sabiduría y Carisma.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

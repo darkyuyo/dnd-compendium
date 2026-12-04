@@ -1,0 +1,123 @@
+{
+  "id": "monster-mago-nigromante",
+  "slug": "mago-nigromante",
+  "name": {
+    "es": "Mago nigromante",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 12,
+  "armorNote": {
+    "es": "1 S con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "110 (20d8 + 20)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 14,
+    "con": 12,
+    "int": 17,
+    "wis": 12,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Int +7, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +7, Historia +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "necrótico",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "cuatro idiomas cualesquiera",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El nigromante hace tres ataques con su estallido arcano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido arcano",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro cuerpo a cuerpo o a distancia: +7 a impactar, alcance 1,5 m o 36 m a distancia, un objetivo. Impacto: 25 (4d10 +3) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El nigromante lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 15): A voluntad: luces danzantes, mano de mago, prestidigitación 2/día cada uno: armadura de mago, imponer maldición, puerta dimensional, telaraña 1/día: círculo de muerte",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Invo,ar muertos vivientes (1/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El nigromante invoca mágicamente cinco esqueletos o zombis (ambos aparecen en el Manual de Monstruos). Las criaturas invocadas aparecen en espacios sin ocupar a 18m o menos del nigromante, a quien obedecen. Sus turnos van justo después de los del nigromante. Cada una permanecerá durante 1 hora, hasta que ella o el nigromante mueran, o hasta que este la desconvoque como acción adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Cose,ha siniestra",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el nigromante mate a una criatura con daño necrótico, el nigromante recuperará 9 (2d8) puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los maestros ladrones son conocidos por perpetrar golpes arriesgados. Su reputación tiende a romantizarse. Un maestro ladrón podría \"retirarse\" del trabajo sucio para dirigir un gremio de ladrones, poner en marcha alguna empresa tapadera o disfrutar de una tranquila vida llena de lujos.\n\nCuando un maestro ladrón consigue dar un golpe complicado, suele dejar en el lugar de los hechos una señal de visita para mofarse de sus víctimas. Puedes tirar en la tabla \"Señales de visita de maestro ladrón\" para determinar lo que deja a su paso.\n\nSeñales de visita de maestro ladrón\n\nd10: Señal de visita\n\n• 1. Un pequeño gato de papel doblado.\n\n• 2. Una pluma roja de pájaro.\n\n• 3. Un pétalo de rosa.\n\n• 4. Una figurilla hecha con ramas e hilo.\n\n• 5. Una notita en la que pone: \"¡Ha sido divertido!\" con letra bonita.\n\n• 6. Una cuenta de cristal que parece un ojo.\n\n• 7. Cáscaras de pistacho.\n\n• 8. Dos naipes apoyados el uno contra el otro, como una tienda de campaña.\n\n• 9. Una moneda sin valor con la marca de un mordisco.\n\n• 10. Un dibujo en tiza o carbón de un antifaz. Los magos buscan el poder mágico mediante el estudio de textos arcanos. Algunos recorren el mundo en busca de grimorios esotéricos, mientras que otros instruyen a magos inferiores o colaboran con compañeros para crear nuevos conjuros.\n\nMago nigromante\n\nLos nigromantes estudian la interacción de la vida, la muerte y la muerte en vida. Algunos desentierran o compran cadáveres para crear siervos no muertos, pero unos pocos emplean sus poderes para hacer el bien y cazar muertos vivientes.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

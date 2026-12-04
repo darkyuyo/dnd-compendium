@@ -1,0 +1,93 @@
+{
+  "id": "monster-vargouille",
+  "slug": "vargouille",
+  "name": {
+    "es": "Vargouille",
+    "en": ""
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 12,
+  "hitPoints": "18 (4d4 + 8)",
+  "speed": {
+    "es": "1,5 m, volar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 14,
+    "con": 14,
+    "int": 4,
+    "wis": 7,
+    "cha": 2
+  },
+  "resistances": {
+    "es": "fr(o, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 8",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende abisal, infernal y cualquier otro idioma que supiera antes de convertirse en un vargouille, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d6 +2) de daño perforante más 10 (3d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Chillido impresionante (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El vargouille grita. Todo humanoide o bestia que esté a 9 m o menos del vargouille y pueda oírlo deberá superar una tirada de salvación de Sabiduría con CD 12 o quedará asustado del vargouille hasta el final del siguiente turno del mismo. Mientras un objetivo esté asustado de esta forma, estará aturdido. Si un objetivo supera la tirada de salvación o el efecto termina para él, será inmune al chillido impresionante de todos los vargouilles durante 1 hora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Maldición abisal",
+        "en": ""
+      },
+      "description": {
+        "es": "El vargouille hace objetivo a un humanoide incapacitado a 1,5 m o menos de él. El objetivo deberá superar una tirada de salvación de Carisma con CD 12 o quedará maldito. El objetivo pierde 1 punto de Carisma cada hora, ya que su cabeza adopta rasgos infernales. La maldición no avanza mientras el objetivo esté bajo la luz solar o en la zona de un conjuro luz del día. Ese tiempo no cuenta. Cuando el Carisma del objetivo maldito sea 2, morirá y su cabeza se desprenderá de su cuerpo para convertirse en un nuevo vargouille. Si se lanzan los conjuros levantar maldición, restablecimiento mayor o similares al objetivo antes de que la transformación se complete, se detendrá la maldición y se desharán los cambios que haya sufrido el objetivo por la misma.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los vargouilles son seres con una cabeza cercenada por cuerpo y alas en lugar de orejas. Estas criaturas no paran de chillar y aletear y salen del Abismo para infestar otros planos, como Carceri, en los que constituyen una amenaza. Cada vargouille porta una enfermedad con la que crea más seres de su especie, por lo que una bandada de vargouilles representa una plaga de caos y maldad.\n\nLos enjambres de vargouilles vuelan por las cavernas y los cielos del Abismo. Los demonios poderosos e inteligentes no los tienen mucho en cuenta, ya que saben que los vargouilles no pueden causarles ningún mal. Incluso el demonio más débil, como un mane o un dretch, solo teme a los vargouilles si aparecen muchos juntos. En los Planos Inferiores, los vargouilles rara vez tienen la oportunidad de ingerir presas vivas que no sean alimañas. Normalmente, beben a lengüetazos el icor que deja un infernal cuando mata a otro.\n\nComo ansían alimentarse de presas vivas, los vargouilles siempre intentan escapar de los Planos Inferiores. En ocasiones in usuales, cuando se invoca a un demonio a otro plano, puede que lleve con él a un vargouille pegado como si fuera una garrapata. Cuando un mortal toma precauciones para controlar a un demonio invocado, no suele tener en cuenta a los polizones, lo que permite a los vargouilles largarse fácilmente.\n\nLos vargouilles que vagan libremente por el Plano Material son una grave amenaza para todas las criaturas. Sus horribles chillidos pueden aterrorizar y paralizar a otras criaturas, lo que facilita que el vargouille les infecte con su maldición. Si esta sigue su curso, un espíritu abisal invadirá el cuerpo de la persona y provocará una transformación espantosa. En cuestión de horas, la cabeza de la víctima adoptará aspectos infernales como colmillos, tentáculos o cuernos. Al mismo tiempo, le crecerán las orejas y se convertirán en apéndices con forma de alas. En la fase final, la cabeza de la víctima se desprenderá del cuerpo entre borbotones de sangre y acabará convirtiéndose en otro vargouille, que, con frecuencia, se beberá con entusiasmo la sangre derramada de su antiguo cuerpo. La luz solar o la iluminación brillante de un conjuro luz del día pueden retrasar la transformación, pero, de cualquier otro modo, solo la magia es capaz de levantar esta maldición.\n\nĕ63",
+    "en": ""
+  },
+  "source": "multiverso"
+}

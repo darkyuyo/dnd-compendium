@@ -1,0 +1,128 @@
+{
+  "id": "monster-orthon",
+  "slug": "orthon",
+  "name": {
+    "es": "Orthon",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "media armadura",
+    "en": ""
+  },
+  "hitPoints": "105 (10d10 + 50)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 16,
+    "con": 21,
+    "int": 15,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +9, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +10, Sigilo +11, Supervivencia +10",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, visión verdadera 9 m, Percepción pasiva 20",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, infernal, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mógica",
+        "en": ""
+      },
+      "description": {
+        "es": "El orthon tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Daga infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 1,5 m, un objetivo. Impacto: 11 (2d4 +6) de daño de fuerza y el objetivo deberá hacer una tirada de salvación de Constitución con CD 17; sufrirá 22 (4d10) de daño de veneno si la falla o la mitad del daño si la supera. Si la falla, el objetivo también quedará envenenado durante 1 minuto. El objetivo envenenado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta de latón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +7 a impactar, alcance 30/120 m, un objetivo. Impacto: 14 (2d10 +3) de daño de fuerza. El objetivo sufre también uno de los siguientes efectos a elección del orthon; no puede usar el mismo efecto dos asaltos seguidos: Ácido. El objetivo deberá hacer una tirada de salvación de Constitución con CD 17; sufrirá 17 (5d6) de daño de ácido si la falla o la mitad del daño si la supera. Ceguera. El objetivo sufre 5 (ldlO) de daño radiante. Además, el objetivo y todas las criaturas que estén a 6 m o menos de él deberán superar una tirada de salvación de Destreza con CD 17 o quedarán cegadas hasta el final del siguiente turno del orthon. Conmoción. El objetivo y todas las criaturas que estén a 6 m o menos de él deberán realizar una tirada de salvación de Constitución con CD 17; sufrirán 13 (2d12) de daño de trueno si la fallan o la mitad del daño si la superan. Maraña. El objetivo deberá superar una tirada de salvación de Destreza con CD 17 o quedará apresado durante 1 hora por las hebras de una telaraña pegajosa. El objetivo puede escapar si utiliza una acción para realizar una prueba de Fuerza o Destreza con CD 17 y la supera. Parálisis. El objetivo sufre 22 (4dl0) de daño de relámpago y deberá superar una tirada de salvación de Constitución con CD 17 o quedará paralizado durante 1 minuto. El objetivo paralizado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Rastreo. Durante las siguientes 24 horas, el orthon sabe la distancia y la dirección en la que se encuentra el objetivo, siempre y cuando esté en el mismo plano de existencia. Si el objetivo se encuentra en otro plano, el orthon sabrá en cuál, pero no su ubicación exacta en el mismo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Campo de invisibilidad (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El orthon se vuelve invisible. Cualquier equipo que vista o lleve también será invisible siempre y cuando lo lleve encima. Esta invisibilidad termina inmediatamente después de que realice o le impacte una tirada de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Represalia explosiva",
+        "en": ""
+      },
+      "description": {
+        "es": "En respuesta a que sus puntos de golpe se reduzcan a lS o menos, el orthon explota. Todas las demás criaturas a 9 m o menos de él deberán realizar una tirada de salvación de Destreza con CD 17; sufrirán 9 (2d8) de daño de fuego más 9 (2d8) de daño de trueno si la fallan o la mitad del daño si la superan. El orthon, su daga infernal y su ballesta de latón se destruyen.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Cuando un archiduque de los Nueve Infiernos necesita seguir la pista y encontrar a una criatura para eliminarla o capturarla, suele recurrir a un orthon. Estos diablos son cazadores de recompensas infernales y se muestran incansables en la búsqueda de su presa por el multiverso.\n\nLos orthones son famosos por sus agudos sentidos. Como pueden volverse invisibles a voluntad, a menudo la presa ni siquiera se da cuenta de que la están siguiendo hasta que la ataca. Sin embargo, esta invisibilidad puede interrumpirse cuando el diablo sufre un ataque, así que un contraataque fuerte suele ser la mejor forma de defenderse contra uno.\n\nLos orthones valoran el desaffo que les plantea la persecución y, sobre todo, la emoción del combate singular. El orthon es leal, en primera instancia, a su archiduque, pero si no tiene un cometido inmediato, podría trabajar para cualquiera que le prometa una lucha digna contra un enemigo letal. Como viajan mucho, los orthones no tienen parangón como guías por las capas de los Nueve Infiernos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

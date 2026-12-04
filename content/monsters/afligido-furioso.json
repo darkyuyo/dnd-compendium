@@ -1,0 +1,108 @@
+{
+  "id": "monster-afligido-furioso",
+  "slug": "afligido-furioso",
+  "name": {
+    "es": "Afligido furioso",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "255 (30d8 + 120)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 10,
+    "con": 19,
+    "int": 8,
+    "wis": 13,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Percepción +11",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante bajo luz tenue o en la oscuridad",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 21",
+    "en": ""
+  },
+  "languages": {
+    "es": "común",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Dos Cabezas",
+        "en": ""
+      },
+      "description": {
+        "es": "El afligido tiene ventaja en las tiradas de salvación para evitar los estados de asustado, aturdido, cegado, ensordecido, hechizado e inconsciente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ira Creciente",
+        "en": ""
+      },
+      "description": {
+        "es": "Si otra criatura inflige daño al afligido, este tendrá ventaja en las tiradas de ataque hasta el final de su siguiente turno y la primera vez que impacte con un ataque de garfio en su siguiente turno, el objetivo recibirá 19 (3d12) de daño psíquico adicional. En su turno, el afligido tendrá desventaja en las tiradas de ataque si ninguna otra criatura le ha infligido daño desde el final de su turno anterior.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El afligido realiza dos ataques de garfio.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garfio",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 16 (2d12 +3) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "En ocasiones, la melancolía omnipresente del Páramo Sombrío se manifiesta en forma de extrañas criaturas nacidas de la desolación de este plano. Los afligidos son encarnaciones de las formas de sufrimiento propias de estos paisajes umbríos y aterrorizan a quienes se cruzan con ellos. Cada uno de ellos representa una faceta diferente de la desesperación o la angustia.\n\nAfligido furioso\n\nLos afligidos furiosos, o simplemente los Furiosos, subsisten a base de violencia y se vuelven más poderosos cuando sus enemigos contraatacan. Sin embargo, si una criatura decide no atacar, el afligido quedará confundido y sus ataques se debilitarán. Además, tiene dos cabezas que se pelean sin cesar.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

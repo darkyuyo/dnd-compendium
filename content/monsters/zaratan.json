@@ -1,0 +1,164 @@
+{
+  "id": "monster-zaratan",
+  "slug": "zaratan",
+  "name": {
+    "es": "Zaratán",
+    "en": ""
+  },
+  "size": {
+    "es": "Gargantuesco,",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral",
+    "en": ""
+  },
+  "armorClass": 21,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "307 (15d20 + 150)",
+  "speed": {
+    "es": "12 m, nadar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 30,
+    "dex": 10,
+    "con": 30,
+    "int": 2,
+    "wis": 21,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Sab +12, Car +11",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; aturdido, cansancio, envenenado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "sentir vibraciones 18 m, visión en la oscuridad 18 m, Percepción pasiva 15 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "22",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Monstruo de Asedio",
+        "en": ""
+      },
+      "description": {
+        "es": "El elemental inflige el doble de daño a objetos y estructuras (se incluye en su movimiento sísmico).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El zaratan puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El zaratan realiza un ataque de mordisco y uno con su pisotón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +17 a impactar, alcance 6 m, un objetivo. /\"!pacto: 28 (4d8 +10) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pisotón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con,ma cuerpo a cuerpo: +17 a impactar, alcance 6 m, un objetivo)mpacto: 26 (3d10 +10) de daño de trueno. Escupir roca.,Ataque con arma a distancia: +17 a impactar, alcance 36(72 m, un objetivo. Impacto: 31 (6d8 + lO) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Escupir guijarros (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El zaratan exhala guijarros en un cubo de 27 m. Todas las criaturas situadas en esa zona deberán hacer una tirada de salvación de Destreza con CD 25. Una criatura recibe 33 (6d10) de daño contundente si la falla o la mitad del daño si la supera. Una criatura que falle la tirada por 5 o más será derribada.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Movimiento sísmico",
+        "en": ""
+      },
+      "description": {
+        "es": "Después de moverse al menos 3 m por la tierra, el zaratan envía una onda sísmica a través del suelo en un círculo con un radio de 36 m centrado en sí mismo. La zona se vuelve terreno difícil durante 1 minuto. Todas las criaturas que estén en la zona y se estén concentrando deberán superar una tirada de salvación de Constitución con CD 25 o perderán la concentración. La onda sísmica inflige lOO de daño de trueno a todas las estructuras de la zona que estén en contacto con la tierra. Si una criatura está cerca de una estructura que se derrumbe, podría quedar enterrada; una criatura que esté a una distancia igual a la mitad de la altura de la estructura o más cerca deberá hacer una tirada de salvación de Destreza con CD 25. Si la falla, sufrirá 17 (5d6) de daño contundente, será derribada y quedará atrapada entre los escombros. Una criatura atrapada estará apresada y deberá superar una prueba de Fuerza (Atletismo) con CD 20 como acción para escapar. Otra criatura a 1,5 m o menos de la criatura enterrada puede usar su acción para despejar los escombros y dar ventaja en la prueba. Si tres criaturas utilizan sus acciones de esta forma, se supera la prueba de forma automática. Si la supera, la criatura sufrirá la mitad del daño y no será derribada ni quedará atrapada.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El zaratan puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El zaratan recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Moverse",
+        "en": ""
+      },
+      "description": {
+        "es": "El zaratan se mueve hasta su velocidad. Pisotón. El zaratan realiza un ataque con su pisotón. Emerger (cuesta 2 acciones). El zaratan emerge de su caparazón y realiza un ataque de escupir roca. Solo puede usar esta opción si está retraído en su caparazón. Escupir (cuesta 2 acciones). El zaratan realiza un ataque de escupir roca. Retraerse (cuesta 2 acciones). El zaratan se retrae al interior de su caparazón. Hasta que realice su acción de emerger, tiene resistencia a todo el daño y está apresado. La siguiente vez que realice una acción legendaria, deberá hacer sus acciones de revitalizar o de emerger. Revitalizar (cuesta 2 acciones). El zaratan solo puede usar esta opción si está retraído en su caparazón. Recupera 52 (5d20) puntos de golpe. La siguiente vez que realice una acción legendaria, deberá hacer su acción de emerger.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Los susurradores mentales son corruptos yuan-ti lanzadores de conjuros que han establecido un pacto con el dios serpiente Sseth, la Muerte Sibilante. Emplean sus capacidades para convertir a otros a su fe, aumentar su poder personal y confundir las mentes de sus enemigos.\n\nLos susurradores mentales son elusivos, manipuladores e impredecibles y están dispuestos a engañar o matar por igual a camaradas y rivales si eso les reporta algún beneficio. Los adoradores de Sseth participan en multitud de intrigas, a menudo en un difícil equilibrio entre dos facciones, por lo que dedican mucha energía a asegurarse de que ninguno de sus aliados conozca sus relaciones opuestas. Incluso entre las comunidades que adoran a Sseth, los susurradores mentales tienen la fama de ser prepotentes, taimados y propensos a huir ante la primera señal de problemas.\n\nZara tan\n\nCuando se invoca a un zaratan desde el Plano Elemental de la Tierra, el suelo se alza para adoptar la forma de un reptil descomunal cubierto por una armadura natural. Los pasos de un zara tan desencadenan ondas sísmicas tan potentes como para derribar estructuras. Expresa su furia barritando y con algunos pedruscos o ráfagas de guijarros que expulsa de sus fauces cavernosas. Si resulta gravemente herido, un zaratan retrae sus apéndices para refugiarse en su caparazón impenetrable, ganando tiempo hasta que se recupera y puede reanudar su camino.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

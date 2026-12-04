@@ -1,0 +1,139 @@
+{
+  "id": "monster-eladrin-de-primavera",
+  "slug": "eladrin-de-primavera",
+  "name": {
+    "es": "Eladrin de primavera",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico (elfo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico neutral",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "165 (22d8 + 66)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 16,
+    "con": 16,
+    "int": 18,
+    "wis": 11,
+    "cha": 18
+  },
+  "skills": {
+    "es": "Engaño +8, Persuasión +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "psíquico",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, elfo, silvano",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Presencia Dichosa",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que no sea un eladrin que empiece su turno a 18 m o menos de él deberá realizar una tirada de salvación de Sabiduría con CD 16. Si la falla, quedará hechizada por el eladrin durante 1 minuto. Si la supera, será inmune a la Presencia Dichosa de cualquier eladrin durante 24 horas. Cuando el eladrin haga daño a la criatura hechizada, esta podrá repetir la tirada de salvación y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El eladrin tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El eladrin realiza dos ataques con su espada larga o su arco largo. Puede sustituir un ataque por un uso de lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d8 +2) de daño cortante o 7 (1d10 +2) de daño cortante si se usa a dos manos, más 22 (5d8) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +7 a impactar, alcance 45/180 m, un objetivo. Impacto: 7 (1d8 +3) de daño perforante más 22 (5d8) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El eladrin lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 16): A voluntad: risa horrible de Tasha 1/día cada uno: imagen mayor, sugestión",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso feérico (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El eladrin se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 9 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los eladrins habitan en los verdes y exuberantes Parajes Feéricos y están emparentados con los elfos que se encuentran en el Plano Material. A diferencia del resto de elfos, que pueden contener sus impulsos salvajes, los eladrins se rigen por la emoción y, debido a su naturaleza mágica, experimentan cambios físicos según su estado de ánimo.\n\nLos eladrins llevan siglos viviendo en los Parajes Feéricos, por lo que la mayoría se ha convertido en criaturas feéricas; así son Jos que se presentan aquí. Sin embargo, algunos siguen siendo humanoides y se asemejan a sus parientes élficos.\n\nLa magia que fluye en los eladrins responde a su estado de ánimo y hace que alternen entre diferentes aspectos estacionales, cada uno de los cuales determina sus habilidades y su comportamiento. Algunos eladrins tienen el mismo aspecto durante años, mientras que otros podrían experimentan todo el abanico de emociones cada semana y cambiar de forma en consecuencia.\n\nNaturaleza mudable\n\nCuando un eladrin de los que se presentan aquí termine un descanso largo, puede vincularse con una estación diferente, siempre y cuando no esté incapacitado. Después de la transformación, usará el perfil de su nueva forma estacional en lugar del de la anterior. Cualquier daño que el eladrin haya sufrido en su forma anterior se aplica también a la nueva, y lo mismo ocurre con los estados u otros efectos continuos.\n\nCuando el dolor aflige a los eladrins, cambian a su forma de invierno y se sumen en la melancolía. Lágrimas heladas caen por sus mejillas y su tristeza palpable se manifiesta con el frío que emanan.\n\nEladrin de primavera\n\nLos eladrins de primavera, con sus corazones alborozados, retozan por sus reinos silvanos y llenan al aire de canciones y risas. Estos eladrins vivarachos engatusan a otras criaturas para que las invada la alegría primaveral, pero sus travesuras pueden ponerlas en peligro o causarles problemas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

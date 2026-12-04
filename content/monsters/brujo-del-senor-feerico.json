@@ -1,0 +1,122 @@
+{
+  "id": "monster-brujo-del-senor-feerico",
+  "slug": "brujo-del-senor-feerico",
+  "name": {
+    "es": "Brujo del Señor Feérico",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "16 con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "67 (15d8)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 16,
+    "con": 11,
+    "int": 11,
+    "wis": 12,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Sab +3, Car +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +2, Engal'lo +6, Naturaleza +2, Persuasión +6",
+    "en": ""
+  },
+  "immunities": {
+    "es": "hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "dos idiomas cualesquiera (normalmente silvano)",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo realiza dos ataques con su estoque o usa la palabra desconcertante dos veces.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estoque",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con armo cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d8 +3) de daño perforante más 7 (2d6) de daf'lo de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14): A voluntad: armadura de mago (solo lanzador), disfrazarse, hablar con los animales, ilusión menor, luces danzantes, mano de mogo, prestidigitación 1/día cada uno: hechizar persona, inmovilizar monstruo, puerto dimensional",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Po/abra desconcertante",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo murmura un sortilegio y hace objetivo a una criatura que pueda ver a 18m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 14 o recibirá 9 (2d8) de daño psíquico y tendrá desventaja en las tiradas de ataque hasta el final del siguiente turno del brujo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Escape brumoso (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "En respuesta a recibir dailo, el brujo se vuelve invisible y se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 18 m a un espacio sin ocupar que pueda ver. Permanece invisible hasta el principio de su siguiente turno o hasta que ataque, haga una tirada de daño o lance un conjuro.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los brujos obtienen poder arcano mediante pactos mágicos con entes misteriosos. Aunque algunos emplean sus habilidades para servir a quienes les han otorgado su poder, otros prefieren utilizarlas para conspirar o incluso destruir a esas entidades.\n\nBrujo del señor feérico\n\nLos brujos del Señor Feérico consiguen sus poderes mediante pactos mágicos con señores de los Parajes Feéricos. Estos brujos suelen tratar con criaturas ti •\n\nfeéricas inferiores como boggles, gorros rojos y velocistas (todos aparecen en este libro) o incluso con duendes y sátiros (ambos aparecen en el Manual de Monstruos).",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "monster-archidruida",
+  "slug": "archidruida",
+  "name": {
+    "es": "Archidruida",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide (druida)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura de pieles",
+    "en": ""
+  },
+  "hitPoints": "154 (28d8 + 28)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 14,
+    "con": 12,
+    "int": 12,
+    "wis": 20,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "1 nt +5, Sab +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Medicina +9, Naturaleza +5, Percepción +9",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 19",
+    "en": ""
+  },
+  "languages": {
+    "es": "drurdico más dos idiomas cualesquiera",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque maltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El archidruida realiza tres ataques con su bastón o su fuego salvaje. Puede sustituir un ataque por un uso de lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d6 +2) de daño contundente más 21 (6d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego salvaje",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +9 a impactar, alcance 36m, un objetivo. Impacto: 26 (6d6 + S) de daño de fuego y el objetivo quedará cegado hasta el principio del siguiente turno del druida.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El archidruida lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 17): A voluntad: enmarañar, hablar con los animales, sentidos de la bestia 3jdra cada uno: dominar bestia,fuego feérico, mensajero animal, paso arbóreo 1/día cada uno: comunión con la naturaleza (como una acción), curar heridas en masa",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma (2/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El archidruida se transforma mágicamente en una bestia o un elemental con un valor de desafio de 6 o menos y puede permanecer en esa forma durante un máximo de 9 horas. El archidruida puede elegir si su equipo cae al suelo, se funde con su nueva forma o lo lleva puesto o lo transporta con la nueva forma. El archidruida recuperará su verdadera forma si muere o queda inconsciente. El archidruida puede recuperar su verdadera forma como acción adicional. Mientras está en una nueva forma, el perfil del archidruida se sustituye por el de esa forma, excepto que el archidruida mantiene sus puntos de golpe actuales, sus puntos de golpe máximos, esta acción adicional, sus idiomas y su capacidad de hablar y su acción de lanzamiento de conjuros. Los ataques de su nueva forma se consideran mágicos en lo que respecta a ignorar las resistencias y la inmunidad a ataques no mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los archidruidas velan por las maravillas naturales de sus dominios. Apenas se relacionan con otra gente lejos de sus arboledas y santuarios druídicos, a menos que haya una gran amenaza para el orden natural o para una comunidad cercana. Normalmente, un archidruida tiene uno o más alumnos que son druidas (consulta el Manual de Monstruos) y su morada suele estar protegida por bestias y criaturas feéricas leales.\n\nCuando un archidruida usa su acción de cambiar de forma, puedes elegir la criatura en la que se convierte, respetando las restricciones de dicha acción, o puedes tirar en la tabla \"Formas predilectas de los archidruidas\" para determinar la forma que adopta el archidruida. Estas criaturas aparecen en el Manual de Monstruos, a menos que se indique algo distinto.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

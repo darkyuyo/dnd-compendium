@@ -1,0 +1,86 @@
+{
+  "id": "monster-rothe-de-las-profundidades",
+  "slug": "rothe-de-las-profundidades",
+  "name": {
+    "es": "Rothé de las profundidades",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Bestia (ganado)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 10,
+  "hitPoints": "13 (2d8 + 4)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 10,
+    "con": 14,
+    "int": 2,
+    "wis": 10,
+    "cha": 4
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10 ldiomas: -",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Bestia de Carga",
+        "en": ""
+      },
+      "description": {
+        "es": "El rothé se considera de un tamaño mayor para determinar su capacidad de carga.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cornada",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d6 +4) de daño perforante. Si el rothé recorre al menos 6 m en línea recta hacia el objetivo justo antes del impacto, le inflige 7 (2d6) de daño perforante adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Luces danzantes",
+        "en": ""
+      },
+      "description": {
+        "es": "El rothé lanza luces danzantes, que no requiere componentes y utiliza la Sabiduría como aptitud mágica.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "En el multiverso hay muchos tipos de ganado, tanto domesticado como en estado salvaje. En muchas culturas, el ganado es casi como la familia para la gente que cuida de él.\n\nLos bueyes son ganado doméstico que se cría para producir leche y carne o para ejercer de animales de tiro. Muchas culturas incorporan al buey tanto a su trabajo como en su dieta.\n\nRothé de las profundidades\n\nLos rothés de las profundidades son ganado de la Infraoscuridad que se comunica entre sí mediante el conjuro luces danzantes. Algunos eruditos especulan con que los rothés proceden originariamente de los Parajes Feéricos y se trajeron consigo la capacidad de lanzar ese conjuro. Otros atribuyen esa capacidad a los siglos que los rothés han pasado en la Infraoscuridad, donde la magia del ambiente transforma todo gradualmente.\n\nUn uro es un bovino grande y fiero con cuernos protuberantes. En muchas regiones hay manadas de uros en libertad, mientras que en otras, orcos y humanos los entrenan desde que son jóvenes para transportar jinetes al combate.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

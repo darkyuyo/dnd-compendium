@@ -1,0 +1,102 @@
+{
+  "id": "monster-gauth",
+  "slug": "gauth",
+  "name": {
+    "es": "Gauth",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración (contemplador)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvada",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "52 (7d8 + 21)",
+  "speed": {
+    "es": "O m, volar 6 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 16,
+    "int": 15,
+    "wis": 15,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Int +5, Sab +5, Car +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "derribado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36m, Percepción pasiva 15",
+    "en": ""
+  },
+  "languages": {
+    "es": "habla de las profundidades, infracomún",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Mirada Aturdidora",
+        "en": ""
+      },
+      "description": {
+        "es": "Si una criatura que pueda ver el ojo central del gauth comienza su turno a 9 m o menos de él, este podrá obligarla a hacer una tirada de salvación de Sabiduría con CD 14 si no está incapacitado y puede verla. Si la criatura falla la tirada, quedará aturdida hasta el principio de su siguiente turno. A menos que le pille por sorpresa, una criatura puede apartar la mirada al principio de su turno para evitar hacer la tirada de salvación. Si lo hace, no podrá ver al gauth hasta el principio de su siguiente turno, en el que podrá decidir si apartar la mirada de nuevo. Si la criatura mira al gauth antes de ese momento, deberá hacer la tirada salvación de inmediato. últimos Estertores. Cuando el gauth muere, la energía mágica de su interior explota y todas las criaturas a 3 m o menos él deberán hacer una tirada de salvación de Destreza con CD 14; sufrirán 13 (3d8) de daño de fuerza si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +3 a impactar, alcance 1,5 m, un objetivo. Impacto: 9 (2d8) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayos oculares",
+        "en": ""
+      },
+      "description": {
+        "es": "El gauth dispara tres de los siguientes rayos oculares mágicos al azar (tira 3d6 y repite los duplicados) contra de una a tres criaturas que pueda ver a 36 m o menos de él: 1: Rayo devorador de magia. El objetivo deberá superar una tirada de salvación de Destreza con CD 14 o uno de sus objetos mágicos perderá todas las propiedades mágicas hasta el principio del siguiente turno del gauth. El objeto también pierde 1d4 cargas (si procede). Decide el objeto afectado al azar e ignora los de un solo uso, como pociones y pergaminos. 2: Rayo debilitador. El objetivo deberá hacer una tirada de salvación de Constitución con CD 14; sufrirá 18 (4d8) de daño necrótico si la falla o la mitad del daño si la supera. 3: Rayo de fuego. El objetivo deberá superar una tirada de salvación de Destreza con CD 14 o sufrirá 22 (4d10) de daño de fuego. 4: Rayo paralizador. El objetivo deberá superar una tirada de salvación de Constitución con CD 14 o quedará paralizado durante 1 minuto. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. 5: Rayo de empuje. El objetivo deberá superar una tirada de salvación de Fuerza con CD 14 o será empujado hasta 4,5 m de distancia del gauth y su velocidad se reducirá a la mitad hasta el principio del siguiente turno del gauth. 6: Rayo somnífero. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 14 o se quedará dormido e inconsciente durante 1 minuto. El objetivo se despierta si recibe daño o si otra criatura utiliza una acción para despertarlo. Este rayo no afecta a los autómatas ni a los muertos vivientes.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un mago que fracase en su intento de convertirse en liche podría transformarse en una garra ósea en su lugar. Estos monstruos horrendos y carcajeantes comparten algunos de los atributos de los liches, pero mientras que estos son maestros inmortales de lo arcano, las garras óseas son esclavos del mal, el odio y el dolor.\n\nLa parte más importante del ritual de transformación se produce cuando el alma del aspirante a liche migra a una filacteria preparada. Si el mago es demasiado débil física o mágica mente para obligar al alma a introducirse en su nueva morada, esta busca un amo, una persona que se encuentre a pocos kilómetros de ella y cuyo corazón rebose odio. El alma se vincula a esa persona y se vuelve esclava de los deseos de su nuevo amo. La garra ósea se forma cerca de su maestro y algunas veces aparece ante este para recibir órdenes, mientras que, en otras ocasiones, solo trata de cumplir sus deseos.\n\nUna garra ósea solo puede servir a una criatura malvada. Si su amo encuentra la redención o abandona sinceramente el camino del mal, la garra ósea se destruye. De lo contrario, una garra ósea no puede ser destruida mientras viva su amo: suceda lo que le suceda a su cuerpo, volverá a formarse en cuestión de horas.\n\nAl servicio de su amo, una garra ósea se deleita en provocar un dolor horrible. Acecha como una araña en recovecos sombríos, esperando a que alguna víctima se ponga al alcance de sus largas y huesudas extremidades y, una vez atrapada, la criatura es arrastrada a la oscuridad para ser despedazada.\n\nUn gauth es una criatura tiránica y hambrienta, similar a un contemplador, que devora magia e intenta aprovecharse de los seres más débiles. Su cuerpo tiene aproximadamente 1,20 m de diámetro, seis apéndices oculares, un ojo central (a veces rodeado de varios ojos de menor tamaño) y cuatro tentáculos prensiles pequeños cerca de la boca. Tiene variaciones de color y textura similares a las de un verdadero contemplador.\n\nUn gauth puede sobrevivir a base de carne, pero prefiere nutrirse del poder que extrae de objetos mágicos. Si no se alimenta de magia durante varias semanas, se ve obligado a regresar a su plano de origen, por lo que busca constantemente nuevos objetos que consumir. Un gauth puede recurrir a otras criaturas para conseguir objetos que le den sustento.\n\nSi el ritual para invocar a un espectador sale mal, un gauth puede aprovecharse del vestigio de la conexión para llegar inmediatamente o varios minutos después al lugar del ritual. Puede presentarse como un contemplador ante las criaturas ignorantes para tratar de intimidadas, o como un espectador ante su invocador para extraer la magia de los objetos que le encomiende vigilar.\n\nUn contemplador (consulta el Manual de Monstruos) suele ahuyentar o matar a cualquier gauth que entre en su territorio, pero en ocasiones los obliga a ser sus subordinados. Los gauths son menos huraños que los contempladores, por lo que pueden formar pequeños grupos y colaborar, aunque es muy probable que se ignoren por completo.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

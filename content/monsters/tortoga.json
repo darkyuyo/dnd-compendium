@@ -1,0 +1,114 @@
+{
+  "id": "monster-tortoga",
+  "slug": "tortoga",
+  "name": {
+    "es": "Tortoga",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "22 (4d8 + 4)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 10,
+    "con": 12,
+    "int": 11,
+    "wis": 13,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Atletismo +4, Supervivencia +3",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "acuano, común",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aguantar la Respiración",
+        "en": ""
+      },
+      "description": {
+        "es": "La tortoga puede aguantar la respiración durante 1 hora.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d4 +2) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +4 a impactar, alcance 1,5 m o 6fl8 m a distancia, un objetivo. Impacto: 5 (1d6 +2) de daño perforante o 6 (1d8 +2) de daño perforante si se usa a dos manos en un ataque cuerpo a cuerpo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta ligera",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +2 a impactar, alcance 24/96 m, un objetivo. Impacto: 4 (1d8) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Defensa con caparazón",
+        "en": ""
+      },
+      "description": {
+        "es": "La tortoga se esconde en su caparazón. Hasta que salga, recibe un bonificador de +4 a su CA y tiene ventaja en las tiradas de salvación de Fuerza y Constitución. Mientras esté en el caparazón, la tortoga estará derribada, su velocidad será O y no podrá aumentar, tendrá desventaja en las tiradas de salvación de Destreza, no podrá llevar a cabo reacciones y la única acción que podrá realizar es una acción adicional para salir del caparazón.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Las tortogas son bípedos omnívoros con aspecto de tortuga y cuyo caparazón cubre la mayor parte de su cuerpo. Como llevan la casa a cuestas, las tortogas no suelen permanecer mucho tiempo en el mismo sitio.\n\nA la mayoría de tortogas les gusta ver cómo viven otros pueblos. Una tortoga puede pasarse décadas fuera de su tierra natal sin sentir nostalgia, ya que suele considerar a Jos compañeros que tenga en ese momento como su familia.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

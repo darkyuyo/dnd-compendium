@@ -1,0 +1,143 @@
+{
+  "id": "monster-inquisidor-drow",
+  "slug": "inquisidor-drow",
+  "name": {
+    "es": "Inquisidor drow",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide (clérigo, elfo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "coraza",
+    "en": ""
+  },
+  "hitPoints": "149 (23d8 + 46)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 15,
+    "con": 14,
+    "int": 16,
+    "wis": 21,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Con +7, Sab +10, Car +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +10, Perspicacia +10, Religión +8, Sigilo +7",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 20",
+    "en": ""
+  },
+  "languages": {
+    "es": "elfo, infracomún",
+    "en": ""
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Detectar Mentiras",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow reconoce cuándo una criatura a la que puede oír dice una mentira en un idioma que conozca.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Linaje Feérico",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow tiene ventaja en las tiradas de salvación para evitar ser hechizado y la magia no puede dormirlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el drow tiene desventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow realiza tres ataques con su lanza mortal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza mortal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d6 + S) de daño perforante más 18 (4d8) de daño necrótico. los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico recibido. La reducción dura hasta que el objetivo finalice un descanso largo. El objetivo muere si sus puntos de golpe máximos se reducen a 0.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 18): A voluntad: detectar magia, luces danzantes, mensaje, taumaturgia 1/día cada uno: clarividencia, detectar pensamientos, disipar magia, fuego feérico, levitar (solo lanzador), oscuridad, silencio, sugestión, visión veraz",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Daga espectral (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow conjura una daga espectral flotante a 18 m o menos de sí. El drow puede hacer un ataque de conjuro cuerpo a cuerpo (+10 a impactar) contra una criatura que se encuentre a 1,5 m o menos de la daga. Si impacta, el objetivo recibe 9 (1d8 + S) de daño de fuerza. la daga dura 1 minuto. Como acción adicional en turnos posteriores, el drow puede mover la daga hasta 6 m y repetir el ataque contra una criatura que esté a 1,5 m o menos de ella.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los adoradores de Lolth esperan que se produzcan traiciones en algún momento; no en vano, la Reina Araña las fomenta. Se puede tolerar cierto grado de maquinaciones y puñaladas traperas, pero el exceso de ellas podría debilitar a toda una comunidad. Para mantener una apariencia de orden y erradicar a los traidores, las sacerdotisas de Lolth recurren a los inquisidores. Estos son elegidos de entre los sacerdotes, y solo las matronas drows (descritas en este libro) de las casas nobles tienen el mismo grado de autoridad. Quienquiera que se oponga a la jerarquía se enfrentará a un interrogatorio doloroso y, por lo general, a una muerte atroz.\n\nVariante: invocación demoníaca\n\nAlgunos inquisidores drows tienen una acción que les permite invocar a una yochlol.\n\nInvocar demonio (1/día). El drow intenta invocar mágica mente a una yochlol (consulta el Manual de Monstruos), con un 50% de probabilidad de éxito. Si el intento falla, el drow sufre 5 (1d10) de daño psíquico. Si tiene éxito, el demonio invocado aparece en un espacio sin ocupar a 18 m o menos de su invocador, se comporta como su aliado y no puede invocar a su vez a otros demonios. Permanecerá durante 10 minutos, hasta que ella o su invocador muera o hasta que este la desconvoque como acción.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

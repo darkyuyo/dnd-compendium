@@ -1,0 +1,218 @@
+{
+  "id": "monster-hutijin",
+  "slug": "hutijin",
+  "name": {
+    "es": "Hutijin",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "legal malvado",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "200 (16d10 + 112)",
+  "speed": {
+    "es": "9 m, volar 18m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 27,
+    "dex": 15,
+    "con": 25,
+    "int": 23,
+    "wis": 19,
+    "cha": 25
+  },
+  "savingThrows": {
+    "es": "Des +9, Con +14, Sab +11",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +14, Percepción +11",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 21",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Desesperación Infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Todas las criaturas a 9 m o menos de Hutijin que no sean diablos tienen desventaja al hacer tiradas de salvación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "Hutijin recupera 20 puntos de golpe al principio de su turno. Si recibe daño radiante, este atributo no funcionará al principio de su siguiente turno. Hutijin solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Hutijin puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "Hutijin tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Hutijin realiza un ataque de mordisco, uno con sus garras, uno con su maza y otro con su cola.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cola",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +15 a impactar, alcance 3 m, un objetivo. Impacto: 19 (2d10 +8) de daño de trueno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo:+1 S a impactar, alcance 3 m, un objetivo. Impacto: 17 (2d8 +8) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Maza",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +15 a impactar, alcance 1,5 m, un objetivo. Impacto: 1S (2d6 +8) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo:+1 S a impactar, alcance 1,5 m, un objetivo. Impacto: 15 (2d6 +8) de daño de fuego. El objetivo deberá superar una tirada de salvación de Constitución con CD 22 o será envenenado. Mientras esté envenenado de esta manera, no podrá recuperar puntos de golpe y recibirá 10 (3d6) de daño de veneno al principio de cada uno de sus turnos. El objetivo envenenado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Hutijin lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 22): A voluntad: alterar el propio aspecto (puede volverse Mediano al cambiar su apariencia), detectar magia, inmovilizar monstruo, invisibilidad (solo lanzador), muro de fuego, relámpago, sugestión 3/día: disipar magia",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "Hutijin se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 36 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Voz sobrecogedora (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "En respuesta a recibir daño, Hutijin pronuncia una palabra de poder aterradora. Todas las criaturas que estén a 9 m o menos de él y no sean diablos deberán superar una tirada de salvación de Sabiduría con CD 22 o quedarán asustadas de él durante 1 minuto. Cada criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Las criaturas que superen la tirada de salvación contra este efecto serán inmunes a la voz sobrecogedora de Hutijin durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Hutijin puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Hutijin recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atacar",
+        "en": ""
+      },
+      "description": {
+        "es": "Hutijin realiza un ataque con sus garras, su maza o su cola. Teletransporte. Hutijin utiliza su teletransporte. Tormenta de relámpagos (cuesta 2 acciones). En un radio de 9 m, Hutijin desata relámpagos que solo pueden evitarse con una cobertura completa. Todas las demás criaturas situadas en la zona deberán hacer una tirada de salvación de Destreza con CD 22; sufrirán 18 (4d8) de daño de relámpago si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "En los Nueve Infiernos, la política es de todo menos predecible. No dejan de formarse nuevas alianzas, pero la mayoría terminan desmoronándose debido a las traiciones. Sin embargo, y pese a todas sus maquinaciones y puñaladas, los diablos dan ocasionalmente muestras de lealtad y sirven fielmente a sus amos. Un ejemplo de ello es Hutijin, duque de Cania y leal sirviente de Mefistófeles.\n\nPor todos los Infiernos, la mera mención del nombre de Hutijin acobarda y llena de odio a los diablos menores, pues el duque encabeza dos compañías de diablos de la sima (consulta el Manual de Monstruos). Al mando de estos soldados, Hutijin puede tumbar fácilmente a cualquier rival que sea una molestia y, al mismo tiempo, defender a Mefistófeles de los ejércitos que buscan arrebatarle el dominio. Hutijin ha acumulado suficiente poder como para desafiar al señor de Cania, pero su lealtad hacia él jamás ha flaqueado, lo cual podría indicar que Mefistófeles ejerce algún tipo de control sobre él.\n\nFuera de su plano de origen, Hutijin es un personaje relativamente desconocido, excepto para los mayores expertos en los Nueve Infiernos. No tiene sectas propias y sus sirvientes son escasos por una sencilla razón: odia a los mortales. Cuando lo invocan desde los Infiernos, paga al responsable con una muerte lenta y dolorosa.\n\nMefistófeles no permite a Hutijin hacer demasiadas incursiones en el Plano Material, ya que la ausencia del duque lo deja vulnerable ante sus rivales. Otros archidiablos son conscientes de cuánto desprecia Hutijin a los mortales y han diseminado en secreto el modo de invocarlo, con intención de distraerlo el tiempo suficiente para organizar una ofensiva contra Mefistófeles. Hutijin envía diablos al Plano Material a asesinar a quienes conocen su nombre para que deje de ser pronunciado, pero las invocaciones no cesan. Cuando se le reclama y deja su puesto, negocia lo más rápido que puede, generalmente cerrando un trato con un bajo coste para el invocador. Sin embargo, cuando se ha cumplido el trato, Hutijin castiga la interrupción con la muerte.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

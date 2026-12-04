@@ -1,0 +1,193 @@
+{
+  "id": "monster-titivilus",
+  "slug": "titivilus",
+  "name": {
+    "es": "Titivilus",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "legal malvado",
+    "en": ""
+  },
+  "armorClass": 20,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "150 (20d8 + 60)",
+  "speed": {
+    "es": "12 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 22,
+    "con": 17,
+    "int": 24,
+    "wis": 22,
+    "cha": 26
+  },
+  "savingThrows": {
+    "es": "Des +11, Con +8, Sab +11, Car +13",
+    "en": ""
+  },
+  "skills": {
+    "es": "Enga޹o +13, Intimidación +13, Perspicacia +11, Persuasión +13 Resistencia a da֜ o: frfo; contundente, cortante y perforante de ataques no mágicos con armas que no sean de plata",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "Titivilus recupera 10 puntos de golpe al principio de su turno. Si recibe da޹o de frío o radiante, este atributo no funcionará al principio de su siguiente turno. Titivilus solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Titivilus puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mógica",
+        "en": ""
+      },
+      "description": {
+        "es": "Titivilus tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ventriloquía",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando Titivilus habla, puede elegir un punto a 18m o menos de él y su voz saldrá de ese punto.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Titivilus realiza un ataque con su espada de plata y utiliza su palabra temible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada de plata",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño de fuerza o 9 (1dl0 +4) de daPio de fuerza si se usa a dos manos, más 16 (3d lO) de daño necrótico. Si el objetivo es una criatura, sus puntos de golpe máximos se reducen en una cantidad igual a la mitad del daño necrótico recibido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Titívilus lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 21): A voluntad: alterar el propio aspecto, imagen mayor, indetectable, recado, sugestión 3/día cada uno: alterar los recuerdos, engañar",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Palabra temible",
+        "en": ""
+      },
+      "description": {
+        "es": "Titivilus hace objetivo a una criatura que pueda ver a 3 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabidurla con CD 21 o quedará asustado de él durante 1 minuto. Mientras esté asustado de esta manera, deberá realizar la acción de Correr y alejarse de Titivilus por la ruta más segura disponible en cada uno de sus turnos; si no hay ningún sitio al que moverse, no tendrá que realizar la acción de Correr. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Palabras tergiversadoras",
+        "en": ""
+      },
+      "description": {
+        "es": "Titivilus hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo deberá superar una tirada de salvación de Carisma con CD 21 o quedará hechizado por Titivilus durante 1 minuto. El objetivo hechizado puede repetir la tirada de salvación sí Titívilus le inflige daño. Una criatura que supere la tirada de salvación será inmune a las palabras tergiversadoras de Titivilus durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "Titivilus se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 36 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Titivilus puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Titivilus recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orientación corruptora",
+        "en": ""
+      },
+      "description": {
+        "es": "Titivilus utiliza sus palabras tergiversadora;. De forma alternativa, hace objetivo a una criatura que haya hechizado y esté a 18m o menos de él. Ese objetivo hechizado deberá superar una tirada de salvación de Carisma con CD 21 o Titivilus decidirá cómo actúa el objetivo durante su siguiente turno. Teletransporte. Titivilus utiliza su teletransporte. Asalto (cuesta 2 acciones). Titivilus realiza un ataque con su espada de plata o utiliza su palabra temible.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Dispater, el sombrío señor de Dis, gobierna desde su palacio de hierro y parece ocultarse tras sus pasillos laberínticos, muros férreos, trampas diabólicas y siervos monstruosos. Consciente de que tiene enemigos en todas partes y temeroso de que le arrebaten el poder como a Moloch, a Gerión y a tantos otros, casi nunca viaja más allá de la ciudad que se extiende'junto a su palacio.\n\nDispater tiene motivos para ser cauto, pero la verdadera amenaza no viene de fuera. Su error más grande fue dejarse seducir por Titivilus, que lo engatusó para convertirse en el consejero principal del hogar de Dispater.\n\nAunque Titivilus no tiene tanta fuerza física ni poder como otros archidiablos, lo compensa con su astucia. Es un político inteligente que se ha abierto camino hasta convertirse en el segundo diablo más poderoso de Dis con solo decir lo correcto en el momento adecuado para conseguir lo que buscaba. Este maestro de la negociación es encantador, agradable y capaz de tergiversar las palabras para dejar a sus víctimas confundidas y convencidas de que él está de su lado. Mediante estas habilidades, Titivilus ha manipulado a todos aquellos con los que se ha topado hasta llegar al poder, bien sea para ganárselos para su causa o para eliminarlos por ser una amenaza.\n\nDesde que se convirtió en consejero, Titivilus ha convencido a Dispater de que se fraguan innumerables conspiraciones contra él y de que el propio Asmodeo trata de despojarlo de su poder. Como respuesta, Dispater se ha refugiado en su palacio y ha dejado que Titivilus tome las decisiones del día a día, incluso autorizándolo a atender y negociar los pactos con los mortales que tratan de invocar a Dispater. Titivilus representa ahora a su maestro y habla con su voz, un giro de los acontecimientos que ha conducido a que se rumoree que o bien Titivilus es Dispater disfrazado o bien ha derrocado al archiduque y lo ha reemplazado.\n\nTitivilus reconoce la precariedad de su cargo. Al fin y al cabo, que Dispater acepte sus planes y consejos solo durará hasta que algún otro conspirador se entrometa y revele la verdad. Para cubrirse las espaldas, Titivilus ha comenzado a reclutar forasteros para lidiar con diablos problemáticos, protegerse de las críticas y, sobre todo, crear complicaciones que pueda resolver él mismo, reforzando así su valía a los ojos de su maestro. Titivilus cree que los aventureros se ajustan perfectamente a estos cometidos y los recluta directamente o a través de intermediarios, para luego usarlos conforme requieran sus planes.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

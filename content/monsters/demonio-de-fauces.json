@@ -1,0 +1,87 @@
+{
+  "id": "monster-demonio-de-fauces",
+  "slug": "demonio-de-fauces",
+  "name": {
+    "es": "Demonio de fauces",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "33 (6d8 + 6)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 8,
+    "con": 13,
+    "int": 5,
+    "wis": 8,
+    "cha": 5
+  },
+  "resistances": {
+    "es": "frfo, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 9",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende abisal, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 11 (2d8 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vómito (recarga ó)",
+        "en": ""
+      },
+      "description": {
+        "es": "El demonio vomita en un cubo de 4,5 m. Todas las criaturas situadas en la zona deberán superar una tirada de salvación de Destreza con CD 11 o recibirán 11 (2dl O) de daño de ácido y será derribadas en el vómito.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los demonios de fauces comparten el hambre insaciable de matanzas y carne mortal que caracteriza a su señor, Yeenoghu, que también aparece en este libro. Cuando un demonio de fauces descansa 8 horas, todo lo que haya devorado pasa directamente a la garganta del Señor de la Ferocidad.\n\nLos demonios de fauces aparecen en partidas de guerra gnolls que veneran a Yeenoghu y suelen ser invocados como parte de las ofrendas rituales de humanoides recién aniquilados para su señor. Los gnolls no dirigen a estos demonios, que se limitan a acompañar a las partidas de guerra y a atacar a cualquier criatura contra la que se lancen los gnolls.\n\nLos demonios de fauces comen absolutamente de todo, por lo que sus estómagos contienen toda clase de rarezas, además de restos de sus últimas presas. Puedes elegir uno o más objetos adecuados para hallarse en el interior de un demonio de fauces de tu campaña o hacer una tirada en la tabla \"Contenido del estómago de demonios de fauces\".\n\nContenido del estómago de demonios\n\nDE FAUCES\n\nd8 Contenido del estómago\n\n• 1. Un odre intacto que aún tiene algo de vino.\n\n• 2. Una sartén de hierro.\n\n• 3. Restos de un estandarte de seda bordado con unas estrellas y lunas.\n\n• 4. Un guantelete corrofdo con la mano de un esqueleto asomando.\n\n• 5. Varias llaves.\n\n• 6. Una vieja bota de cuero.\n\n• 7. Una colmena.\n\n• 8. Dientes de humanoide.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

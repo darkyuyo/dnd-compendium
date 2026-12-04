@@ -1,0 +1,84 @@
+{
+  "id": "monster-afligido-aborrecible",
+  "slug": "afligido-aborrecible",
+  "name": {
+    "es": "Afligido aborrecible",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeña,",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "10 (4d6 - 4)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 7,
+    "dex": 12,
+    "con": 9,
+    "int": 5,
+    "wis": 6,
+    "cha": 5
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante bajo luz tenue o en la oscuridad",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 8 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Ataque en Manada Aborrecible",
+        "en": ""
+      },
+      "description": {
+        "es": "El afligido tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del afligido se encuentra a 1,5 m o menos de la criatura y no está incapacitado. De lo contrario, tiene desventaja en las tiradas de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +3 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d10 +1) de daño perforante y el afligido se aferra al objetivo con los dientes. Mientras esté aferrado, el afligido no puede atacar y el objetivo recibe 6 (1d10 +1) de daño necrótico al principio de cada uno de los turnos del afligido. Si el objetivo se mueve, el afligido aferrado se moverá con él sin tener que gastar movimiento. El afligido puede soltarse si gasta 1,5 m de movimiento en su turno. Una criatura, incluido el objetivo, puede usar su acción para tratar de separar al afligido.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "En ocasiones, la melancolía omnipresente del Páramo Sombrío se manifiesta en forma de extrañas criaturas nacidas de la desolación de este plano. Los afligidos son encarnaciones de las formas de sufrimiento propias de estos paisajes umbríos y aterrorizan a quienes se cruzan con ellos. Cada uno de ellos representa una faceta diferente de la desesperación o la angustia.\n\nAfligido aborrecible\n\nLos afligidos aborrecibles, a veces llamados simplemente los Aborrecibles, forman manadas para recorrer el Páramo Sombrío en busca de presas. La fuerza vital es el sustento de estos seres desesperados que se abalanzan sobre las criaturas que encuentran para clavarles Jos colmillos y saciarse.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

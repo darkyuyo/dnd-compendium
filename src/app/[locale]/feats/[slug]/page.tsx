@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { sourceShort, sourceNotice } from "@/lib/sources";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getFeatBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
@@ -22,10 +23,10 @@ export default async function FeatDetailPage({ params }: Props) {
       backLabel={messages("nav.feats")}
       eyebrow={messages("nav.feats")}
       title={t(feat.name, locale)}
-      badge={<SourceBadge source={feat.source} label={messages("sources.ravenloftShort")} />}
+      badge={<SourceBadge source={feat.source} label={sourceShort(messages, feat.source)} />}
       subtitle={t(feat.category, locale)}
     >
-      <SourceNotice source={feat.source} text={messages("sources.ravenloftNotice")} />
+      <SourceNotice source={feat.source} text={sourceNotice(messages, feat.source)} />
       {feat.prerequisite ? (
         <StatGrid
           items={[

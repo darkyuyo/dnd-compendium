@@ -1,0 +1,125 @@
+{
+  "id": "monster-pescador-de-cueva",
+  "slug": "pescador-de-cueva",
+  "name": {
+    "es": "Pescador de cueva",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "58 (9d8 + 18)",
+  "speed": {
+    "es": "6 m, trepar 6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 13,
+    "con": 14,
+    "int": 3,
+    "wis": 10,
+    "cha": 3
+  },
+  "skills": {
+    "es": "Percepción +2, Sigilo +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 18 m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Sangre Inflamable",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el pescador de cueva pierde la mitad de sus puntos de golpe o más, obtiene vulnerabilidad al darlo de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arácnido",
+        "en": ""
+      },
+      "description": {
+        "es": "El pescador de cueva puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El pescador de cueva realiza dos ataques con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: lO (2d6 +3) de daPio cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Retraer filamento",
+        "en": ""
+      },
+      "description": {
+        "es": "Una criatura Grande o más pequeña agarrada por el filamento adhesivo del pescador de cueva deberá hacer una tirada de salvación de Fuerza con CD 13. Si la falla, será arrastrada a un espacio sin ocupar a 1,5 m del pescador de cueva y este hará un ataque con sus garras contra él. Cualquier otra criatura que estuviera adherida al filamento es liberada. Hasta que el agarre contra el objetivo termine, el pescador de cueva no puede usar su filamento adhesivo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Filamento adhesivo",
+        "en": ""
+      },
+      "description": {
+        "es": "El pescador de cueva extiende un filamento pegajoso hasta 18m y este se adhiere a cualquier cosa que lo toque. Una criatura adherida al filamento quedará agarrada por el pescador de cueva (CD 13 para escapar) y las pruebas de característica hechas para escapar del agarre tendrán desventaja. Se puede atacar al filamento (CA 15; 5 puntos de golpe; inmunidad al darlo psíquico y al de veneno). Un arma que no consiga cortarlo se quedará pegada a él y será necesario usar una acción y superar una prueba de Fuerza con CD 13 para liberarla. Destruir el filamento no inflige daño al pescador de cueva. El filamento se deshace si el pescador de cueva vuelve a realizar esta acción adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un pescador de cueva es un arácnido subterráneo con una trompa larga que contiene aparatos hiladores y le permite producir filamentos pegajosos similares a los hilos de una telaraña, con los que atrapa a sus presas.\n\nUn pescador de cueva suele cazar animales pequeños, con preferencia por los murciélagos, para lo que extiende un filamento a través de una abertura por la que podría pasar ese tipo de presa. Luego trepa a un lugar que le sirve de escondite y se adhiere a la superficie para descansar y esperar. Cuando la presa se enreda en el filamento, el pescador de cueva tira del hilo para hacerse con su comida. Un grupo de pescadores de cueva puede colaborar para cubrir una zona de gran tamaño con filamentos, pero en cuanto uno captura un posible alimento, todos los pescadores de la zona compiten por el premio. Si una víctima escapa de la emboscada inicial, un pescador de cueva puede volver a capturar a su presa disparando un filamento.\n\nLa escasez de comida puede atraer a un grupo de pescadores a la superficie, a un cañón sombrío o a un bosque tenebroso donde haya presas como animales nativos de la zona y criaturas como viajeros o exploradores que pasen ocasionalmente por allí.\n\nPartes valiosas\n\nCasi todas las partes de un pescador de cueva resultan aprovechables una vez muerta la criatura. Sus filamentos se pueden tejer para crear una cuerda fina, resistente y casi invisible. El caparazón se utiliza para fabricar herramientas, armaduras y joyas. Su sangre contiene alcohol y sabe como un licor fuerte. Diversas bebidas espirituosas enanas incluyen sangre de pescador de cueva, y algunos enanos, en especial los berserkers, beben la sangre directamente. La carne del pescador de cueva es comestible y su sabor es similar a un cangrejo cocinado con un vino fuerte.\n\nHay pueblos que cazan pescadores de cueva para matarlos y conseguir sus filamentos, sus caparazones y su sangre, mientras que otros capturan los huevos y crfan a la progenie, que se puede adiestrar para proteger pasos o servir como bestias de guerra. Los pescadores de cueva tienen una aversión natural al fuego porque su sangre es inflamable, por lo que los habitantes de la Infraoscuridad suelen usar la amenaza del fuego cuando los entrenan.\n\nldiomas: -\n\nBonificador por competencia: +2",
+    "en": ""
+  },
+  "source": "multiverso"
+}

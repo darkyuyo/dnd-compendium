@@ -1,0 +1,167 @@
+{
+  "id": "monster-molideo",
+  "slug": "molideo",
+  "name": {
+    "es": "Molideo",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 19,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "216 (16d12 + 112)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 28,
+    "dex": 22,
+    "con": 25,
+    "int": 21,
+    "wis": 24,
+    "cha": 24
+  },
+  "savingThrows": {
+    "es": "Fue +16, Con +14, Sab +14, Car +14",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +21",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, aturdido, cegado, ensordecido, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36m, Percepción pasiva 31",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El molideo puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El mol ideo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El molideo realiza un ataque con su arma demoníaca, uno con su mordedura de serpiente y uno con su mordisco de lobo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arma demoníaca",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 4,5 m, un objetivo. Impacto: 35 (4d12 +9) de daño de fuerza. Si el objetivo tiene al menos una cabeza y el mol ideo ha sacado un 20 sobrevivir sin esa cabeza. El objetivo es inmune a este efecto si no recibe ningún daño, si tiene acciones legendarias o si es Enorme o más grande. Una criatura así recibe 27 (6d8) de daño de fuerza adicional por el impacto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordedura de serpiente",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 4,5 m, una criatura. Impacto: 16 (2d6 +9) de daño de veneno. El objetivo deberá superar una tirada de salvación de Constitución con CD 22 o sus puntos de golpe máximos se reducirán en una cantidad igual al daño recibido. La reducción dura hasta que el objetivo finalice un descanso largo. El objetivo se transforma en un mane (consulta el Manual de Monstruos) si esto reduce a 0 sus puntos de golpe máximos. Solo se puede poner fin a esta transformación mediante un conjuro deseo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco de lobo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 3 m, un objetivo. Impacto: 25 (3d10 +9) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El molideo lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 22): A voluntad: disipar magia, polimorfar, telequinesis, teletransporte 3jd(a: relámpago",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El molideo puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El molideo recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atacar",
+        "en": ""
+      },
+      "description": {
+        "es": "El molideo realiza un ataque con su arma demoníaca o con su mordedura de serpiente. Moverse. El mol ideo se mueve sin provocar ataques de oportunidad. Lanzar conjuro (cuesta 2 acciones). El mol ideo utiliza su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "El aterrador molideo habla en nombre del señor demoníaco al que sirve y ejecuta la voluntad de su amo. Este demonio mide unos 3,5 m y su cuerpo bípedo se compone de una cabeza de lobo babean te y una cabeza de serpiente con colmillos afilados. Su señor demoníaco puede hablar y ver a través de la cabeza de serpiente y utiliza al molideo para proteger sus tesoros, matar a sus enemigos y aterrorizar a las tropas para que le obedezcan.\n\nEl señor demoníaco de un molideo le otorga un arma poderosa que desaparece si el molideo muere. La forma del arma varía en función del creador, pero no afecta a sus capacidades.\n\nVariante: invocación demoníaca\n\nPuedes otorgar al molideo la capacidad de invocar otros demonios.\n\nInvocar demonio (1/día). Como acción, el mol ideo tiene una probabilidad del 50% de invocar a su elección 1d6 babaus (también en este libro), 1d4 chasmes o una marilith (el chasme y la marilith aparecen en el Manual de Monstruos). Un demonio invocado aparece en un espacio sin ocupar a 18 m o menos del mol ideo, se comporta como aliado de este mol ideo y no puede invocar a su vez a otros demonios. Permanecerá durante 1 minuto, hasta que él o el mol ideo mueran, o hasta que este lo desconvoque como acción.\n\nen la tirada de ataque, el objetivo es decapitado y muere si no puede",
+    "en": ""
+  },
+  "source": "multiverso"
+}

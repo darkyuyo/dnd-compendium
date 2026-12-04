@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { sourceShort, sourceNotice } from "@/lib/sources";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getSpeciesBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
@@ -22,9 +23,9 @@ export default async function SpeciesDetailPage({ params }: Props) {
       backLabel={messages("nav.species")}
       eyebrow={messages("nav.species")}
       title={t(species.name, locale)}
-      badge={<SourceBadge source={species.source} label={messages("sources.ravenloftShort")} />}
+      badge={<SourceBadge source={species.source} label={sourceShort(messages, species.source)} />}
     >
-      <SourceNotice source={species.source} text={messages("sources.ravenloftNotice")} />
+      <SourceNotice source={species.source} text={sourceNotice(messages, species.source)} />
       <StatGrid
         items={[
           { label: messages("species.creatureType"), value: t(species.creatureType, locale) },

@@ -1,0 +1,118 @@
+{
+  "id": "monster-mirmidon-elemental-de-fuego",
+  "slug": "mirmidon-elemental-de-fuego",
+  "name": {
+    "es": "Mirmidón elemental de fuego",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura de placas",
+    "en": ""
+  },
+  "hitPoints": "123 (19d8 + 38)",
+  "speed": {
+    "es": "12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 18,
+    "con": 15,
+    "int": 9,
+    "wis": 10,
+    "cha": 10
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "fuego, veneno; derribado, envenenado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "fgneo y otro idioma escogido por su creador",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Iluminar",
+        "en": ""
+      },
+      "description": {
+        "es": "El mirmidón emite luz brillante en un radio de 6 m y luz tenue en un radio de 12 m.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Susceptibilidad al Agua",
+        "en": ""
+      },
+      "description": {
+        "es": "El mirmidón sufrirá 2 (1d4) de daño de frío por cada 1,5 m que se mueva en agua de 30 cm o más de profundidad.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El mirmidón realiza tres ataques con su cimitarra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d6 +4) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpes ardientes (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El mirmidón realiza un ataque múltiple. Cada impacto infligirá 7 (2d6) de daño de fuego adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un mirmidón elemental es un elemental conjurado y vinculado mágica mente a una armadura de placas creada mediante un ritual. Mientras la tenga puesta, no recuerda nada de su existencia anterior en libertad y solo existe para las órdenes de su creador.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

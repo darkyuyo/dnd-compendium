@@ -1,0 +1,94 @@
+{
+  "id": "monster-caminante-gigantesco",
+  "slug": "caminante-gigantesco",
+  "name": {
+    "es": "Caminante gigantesco",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "22 (3d10 + 6)",
+  "speed": {
+    "es": "15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 13,
+    "con": 14,
+    "int": 4,
+    "wis": 12,
+    "cha": 6
+  },
+  "immunities": {
+    "es": "fuego",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11 ldiomas: -",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Absorción de Fuego",
+        "en": ""
+      },
+      "description": {
+        "es": "Siempre que reciba daño de fuego, el caminante gigantesco no sufre ese dai\\o y recupera una cantidad de puntos de golpe igual a la mitad del dai\\o de fuego infligido.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido de fuego (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El caminante gigantesco arroja una llamarada a un punto que pueda ver a 18m o menos de él. Todas las criaturas situadas en una esfera de 3 m de radio centrada en ese punto deberán hacer una tirada de salvación de Destreza con CD 12; sufrirán 14 (4d6) de daño de fuego si la fallan o la mitad del daño si la superan. El fuego se propaga más allá de las esquinas y los objetos inflamables de la zona arderán siempre y cuando no los lleve o vista alguien.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Estos monstruos feroces y majestuosos tienen características tanto de aves como de reptiles, pero no son ni lo uno ni lo otro. Los caminantes gigantescos poseen una afinidad sobrenatural por el fuego y pueden escupir llamaradas a enemigos lejanos. Se les suele encontrar en las zonas o regiones tropicales de alta actividad volcánica, que les proporcionan fuentes de agua y un calor extremo.\n\nLas salamandras flamígeras aprecian a estas bestias e intentan domarlas siempre que pueden. Les proporcionan refugio en sus guaridas y, a cambio, los caminantes acceden a ser las monturas de las salamandras flamígeras guerreras (que aparecen en este libro).",
+    "en": ""
+  },
+  "source": "multiverso"
+}

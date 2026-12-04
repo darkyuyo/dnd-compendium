@@ -1,0 +1,109 @@
+{
+  "id": "monster-guerrero-incorporeo-armado",
+  "slug": "guerrero-incorporeo-armado",
+  "name": {
+    "es": "Guerrero incorpóreo armado",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "camisa de malla, escudo",
+    "en": ""
+  },
+  "hitPoints": "45 (6d8 + 18)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 12,
+    "con": 17,
+    "int": 6,
+    "wis": 9,
+    "cha": 10
+  },
+  "resistances": {
+    "es": "necrótico; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, cansancio, envenenado, inconsciente",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 9",
+    "en": ""
+  },
+  "languages": {
+    "es": "los idiomas que conoda en vida",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El guerrero no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Hacha de guerra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d8 +4) de daño cortante o 9 (1d10 +4) de daño cortante si se usa a dos manos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +3 a impactar, alcance 45/180 m, un objetivo. Impacto: 5 (1d8 +1) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Furia marcial",
+        "en": ""
+      },
+      "description": {
+        "es": "El guerrero realiza un ataque con su hacha de guerra o su arco largo y las tiradas de ataque contra él tienen ventaja hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Cuando un guerrero obsesionado con la gloria cae en combate sin honor, podría embrujar ese sitio como un incorpóreo armado.\n\nGuerrero incorpóreo armado\n\nLos guerreros incorpóreos armados suelen hallarse en antiguos campos de batalla donde se acorraló y masacró sin cuartel a los soldados.\n\nróo",
+    "en": ""
+  },
+  "source": "multiverso"
+}

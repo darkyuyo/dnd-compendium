@@ -1,0 +1,133 @@
+{
+  "id": "monster-brujo-del-infernal",
+  "slug": "brujo-del-infernal",
+  "name": {
+    "es": "Brujo del Infernal",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "16 con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "78 (12d8 + 24)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 16,
+    "con": 15,
+    "int": 12,
+    "wis": 12,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Sab +4, Car +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +4, Engallo +7, Persuasión +7, Religión +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "fuego",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "dos idiomas cualesquiera (normalmente abisal o infernal)",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "La Suerte del Oscuro (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el brujo realiza una prueba de característica o una tirada de salvación puede sumar 1d10 a la tirada. Puede hacerlo después de realizar la tirada pero antes de que ocurran sus efectos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo realiza tres ataques con su cimitarra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño contundente más 14 (4d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Una llama verde explota en una esfera de 3 m de radio centrada en un punto a 36 m o menos del brujo. Todas las criaturas situadas en la zona deberán hacer una tirada de salvación de Destreza con CD 15; sufrirán 16 (3d10) de daño de fuego y 11 (2d10) de daño necrótico si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El brujo lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 15): A voluntad: alterar el propio aspecto, armadura de mago (solo lanzador). ilusión menor, mano de mago, prestidigitación 1/día cada uno: desplazamiento entre planos, destierro, sugestión",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Represalia infernal (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "En respuesta a recibir daño de una criatura visible a 18 m o menos del brujo, este la obligará a realizar una tirada de salvación de Constitución con CD 15; la criatura sufrirá 22 (4d10) de daño necrótico si la falla o la mitad del daño si la supera.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los brujos obtienen poder arcano mediante pactos mágicos con entes misteriosos. Aunque algunos emplean sus habilidades para servir a quienes les han otorgado su poder, otros prefieren utilizarlas para conspirar o incluso destruir a esas entidades.\n\nBrujo del infernal\n\nLos brujos del Infernal consiguen sus poderes mediante pactos mágicos con señores infernales de los Planos Inferiores. A menudo están acompañados de diablillos o quasits (consulta el Manual de Monstruos) y suelen tener filosofías extremistas: o se asocian con sectas infernales o dedican su existencia a destruirlas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

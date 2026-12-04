@@ -1,0 +1,152 @@
+{
+  "id": "monster-saga-bheur",
+  "slug": "saga-bheur",
+  "name": {
+    "es": "Saga bheur",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "91 (14d8 + 28)",
+  "speed": {
+    "es": "9 m, volar 1 5 m (levitar, Magia del Bastón Ceniciento)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 16,
+    "con": 14,
+    "int": 12,
+    "wis": 13,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Naturaleza +4, Percepción +4, Sigilo +6, Supervivencia +4",
+    "en": ""
+  },
+  "immunities": {
+    "es": "frío",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "aurano, común, gigante",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Caminar por el Hielo",
+        "en": ""
+      },
+      "description": {
+        "es": "La saga puede moverse y trepar por superficies heladas sin tener que realizar pruebas de caracterfstica. El terreno difícil compuesto de hielo o nieve no le cuesta movimiento adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Controlar el Clima (1/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "La saga puede lanzar el conjuro controlar el clima, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Magia del Bastón Ceniciento",
+        "en": ""
+      },
+      "description": {
+        "es": "La saga lleva consigo un bastón ceniciento, un bastón mágico. La saga puede usar su velocidad volando solo mientras va montada en el bastón. Si el bastón se pierde o se destruye, la saga debe crear otro, lo que le lleva un año y un día. Solo una saga bheur puede usar un bastón ceniciento.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La saga realiza dos ataques con su golpe o su esquirla de escarcha.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 10 (2d8 +1) de daño contundente más 18 (4d8) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Esquirla de escarcha",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +6 a impactar, alcance 18 m, un objetivo. Impacto: 30 (6d8 +3) de daño de frío y la velocidad del objetivo se reducirá en 3 m hasta el principio del siguiente turno de la saga.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Festín horripilante",
+        "en": ""
+      },
+      "description": {
+        "es": "La saga se alimenta del cadáver de un enemigo a su alcance que haya muerto durante el último minuto. Todas las criaturas a elección de la saga que estén a 18 m o menos de ella y puedan ver cómo lo devora deberán superar una tirada de salvación de Sabidurfa con CD 15 o quedarán asustadas de la saga durante 1 minuto. Mientras esté asustada de este modo, una criatura estará incapacitada, no podrá entender lo que dicen los demás, no podrá leer y solo dirá cosas sin sentido. Cada criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si una criatura supera la tirada de salvación o el efecto termina para ella, será inmune al festín horripilante de la saga durante las siguientes 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras sostenga el bastón ceniciento o vaya montada en él, la saga lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14): A voluntad: inmovilizar persona 1/día cada uno: cono de frío, muro de hielo, tormenta de hielo",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Las sagas bheur habitan en tierras frías, con preferencia por las montañas nevadas. Estas sagas se vuelven más activas durante el invierno y utilizan su magia de hielo y de control del clima para hacer miserable la vida en los asentamientos cercanos.\n\nLa piel de una saga bheur tiene la tonalidad azulada de una persona que ha muerto por congelación. La saga tiene el pelo blanco, carece de dientes y posee unos ojos pálidos rodeados por carne amoratada. Una saga bheur lleva consigo un bastón de madera gris y retorcido en el que puede montar como si fuera una escoba voladora y que aumenta su magia.\n\nLas sagas bheur se ven atraídas por las acciones egoístas inspiradas por el frío letal, como matar a un viajero para conseguir un abrigo de invierno o talar el bosque de una dríada para encender un fuego. Estas acciones le resultan especialmente llamativas si no están justificadas, como que un mercader codicioso acapare un exceso de alimentos para el invierno mientras otros mueren de hambre. Las bheurs emplean su capacidad para manipular el clima para azotar aldeas con un frío helador, con intención de provocar la desesperación y que sus habitantes se vuelvan unos contra otros.\n\nEn combate, una saga bheur también trata de inspirar terror. Cuando está cerca de un enemigo muerto recientemente, la saga puede renunciar a un ataque para alimentarse del cadáver. Ver esta carnicería es suficiente para aterrar a la mayoría de los que la contemplan.\n\nAquelarres de sagas\n\nUna saga bheur que forme parte de un aquelarre (consulta el cuadro \"Aquelarres de sagas\" del Manual de Monstruos) tiene un valor de desafío de 9 (5000 PX).\n\nĔ35",
+    "en": ""
+  },
+  "source": "multiverso"
+}

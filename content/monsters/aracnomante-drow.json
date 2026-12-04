@@ -1,0 +1,173 @@
+{
+  "id": "monster-aracnomante-drow",
+  "slug": "aracnomante-drow",
+  "name": {
+    "es": "Aracnomante drow",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide (elfo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "cuero tachonado",
+    "en": ""
+  },
+  "hitPoints": "162 (25d8 + 50)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 17,
+    "con": 14,
+    "int": 19,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Con +7, Int +9, Car +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +9, Naturaleza +9, Percepción +7, Sigilo +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "veneno",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 3 m, visión en la oscuridad 36 m, Percepción pasiva 17",
+    "en": ""
+  },
+  "languages": {
+    "es": "elfo, infracomún, puede comunicarse con arañas",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Caminar por Telarañas",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow ignora todas las restricciones al movimiento causadas por cualquier tipo de red o telaraña.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Linaje Feérico",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow tiene ventaja en las tiradas de salvación para evitar ser hechizado y la magia no puede dormido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz Solar",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el drow tiene desventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arácnido",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow realiza tres ataques usando su mordisco, su telaraña, su toque venenoso o una combinación de ellos. Puede sustituir un ataque por un uso de lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo forma de araña)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 12 (2d8 +3) de daño perforan te y el objetivo deberá hacer una tirada de salvación de Constitución con CD 15; sufrirá 31 (7d8) de daño de veneno si la falla o la mitad del daño si la supera. Si el daño de veneno reduce a 0 los puntos de golpe del objetivo, este permanecerá estable pero estará envenenado durante 1 hora, incluso si recupera puntos de golpe. Mientras dure este envenenamiento, estará paralizado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Toque venenoso (solo forma humanoide)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 35 (10d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Telaraña (solo forma de araña; recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +8 a impactar, alcance 9/18 m, un objetivo. Impacto: el objetivo queda apresado por la telaraña. Como acción, el objetivo apresado puede hacer una prueba de Fuerza con CD 15, rompiendo la telaraña si tiene éxito. También se puede atacar a la telaraña para intentar destruirla (CA lO; S pg; vulnerable al daño de fuego; inmune al daño contundente, al psíquico y al de veneno).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 17): A voluntad: luces danzantes, mano de mago 1/día cada uno: disipar magia, excursión etérea Juego feérico, invisibilidad, oscuridad, plaga de insectos, volar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "El drow se transforma mágicamente en una araña Grande (permanecerá en esa forma durante un máximo de 1 hora) o recupera su forma original. Su perfil, salvo por el tamaño, es igual en cada forma. Puede hablar y lanzar conjuros mientras está en forma de araña. Cualquier equipo que vista o lleve en forma humanoide se funde con la forma de araña. No puede activar, usar, empuñar ni beneficiarse de ninguno de sus objetos. Si muere, recuperará su forma humanoide.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los lanzadores de conjuros drows que se entregan por completo a Lolth, la Reina Araña, en ocasiones recorren la senda oscura de la aracnomancia. Al ofrecer su cuerpo y su alma a Lolth, obtienen un poder formidable y una conexión sobrenatural con las arañas ancestrales de los horripilantes Fosos de la Telaraña Demoníaca, cuya magia canalizan.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

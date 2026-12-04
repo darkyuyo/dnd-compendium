@@ -1,0 +1,118 @@
+{
+  "id": "monster-berbalang",
+  "slug": "berbalang",
+  "name": {
+    "es": "Berbalang",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "49 (14d8 - 14)",
+  "speed": {
+    "es": "9 m, volar 12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 16,
+    "con": 9,
+    "int": 17,
+    "wis": 11,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Des +5, Int +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +5, Historia +5, Percepción +2, Perspicacia +2, Religión +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El berbalang realiza un ataque de mordisco y uno con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (2d4 +3) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (1d10 +3) de daño perforante más 4 (1d8) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El berbalang lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica: A voluntad: hablar con los muertos 1/día: desplazamiento entre planos (solo lanzador)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Duplicado espectral (se recarga tras un descanso corto o largo)",
+        "en": ""
+      },
+      "description": {
+        "es": "El berbalang crea un duplicado espectral de sí mismo en un espacio sin ocupar que pueda ver a 18m o menos de éL Mientras el duplicado exista, el berbalang estará inconsciente. Un berbalang solo puede tener un duplicado al mismo tiempo. El duplicado desaparecerá si sus puntos de golpe o los del berbalang se reducen a 0 o si el berbalang lo desconvoca (no requiere acción). El duplicado tiene el mismo perfil y conocimientos que el berbalang y este sabe todo lo que experimenta el duplicado. Todo el daño que infligen los ataques del duplicado es da PI o psíquico.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los berbalangs reptan por los restos petrificados de dioses muertos que vagan a la deriva por el Plano Astral. Obsesionados por conseguir secretos tanto de los dioses en los que habitan como de los huesos de criaturas muertas, invocan los espíritus de los fallecidos y los obligan a revelarles lo que aprendieron en vida.\n\nLos berbalangs prefieren hablar solo con cosas muertas y, específicamente, solo con los espíritus a los que invocan con intención de descubrir secretos. Registran sus historias en los huesos que antaño pertenecieron a esas criaturas y así conservan la información que obtienen.\n\nLa búsqueda de conocimiento impulsa todo lo que hacen los berbalangs. Aunque aprenden sus secretos principalmente de los muertos, no les importa espiar a los vivos para adquirir conocimiento de ellos también. Un berbalang puede crear un duplicado espectral de sí mismo y mandar la copia a recopilar información a otros planos, en los que observa sitios donde se reúnen los dioses y sus sirvientes. Cuando un berbalang está percibiendo el entorno a través del duplicado, su cuerpo real está inconsciente y no puede protegerse. Por eso, suelen usar a sus duplicados solo durante breves periodos de tiempo antes de devolver la consciencia a su cuerpo.\n\nEl conocimiento que acumulan los berbaJangs los convierte en grandes fuentes de información para la gente poderosa que viaja por los planos. Sin embargo, los berbalangs ignoran a los solicitantes, a no ser que les lleven un secreto de su gusto o los huesos de una criatura especialmente interesante. Algunos githyankis han realizado pactos con los berbalangs y los han usado para espiar a sus enemigos y vigilar sus jardines de infancia en el Plano Material.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

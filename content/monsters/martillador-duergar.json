@@ -1,0 +1,115 @@
+{
+  "id": "monster-martillador-duergar",
+  "slug": "martillador-duergar",
+  "name": {
+    "es": "Martillador duergar",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Autómata (enano)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "33 (6d8 + 6)",
+  "speed": {
+    "es": "6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 7,
+    "con": 12,
+    "int": 5,
+    "wis": 5,
+    "cha": 5
+  },
+  "immunities": {
+    "es": "veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 7",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende enano, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Monstruo de Asedio",
+        "en": ""
+      },
+      "description": {
+        "es": "El martillador inAige el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El martillador realiza un ataque con sus garras y otro con su martillo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Gorro",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Martillo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 10 (2d6 +3) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Núcleo de dolor",
+        "en": ""
+      },
+      "description": {
+        "es": "Inmediatamente después de que una criatura a 1,5 m o menos del martillador le impacte con una tirada de ataque, este realiza contra ella un ataque con su martillo.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los perspicaces ingenieros duergars han construido numerosas máquinas de guerra, algunas de las cuales pueden acoplarse a uno de sus congéneres. Estos híbridos funcionan gracias a la energía psiónica de los duergars, y el que está dentro de la máquina puede canalizar psíquicamente el dolor para aumentar su fuerza en caso de ser atacado.\n\nEstas máquinas se usan en la guerra y para ayudar en los proyectos de construcción. Algunos duergars valientes se prestan voluntarios para convertirse en híbridos, mientras que otros se ven obligados a fusionarse por orden de los tiranos de la Infraoscuridad.\n\nA menos que esté incapacitado, el duergar que está dentro de la máquina puede salir de ella si realiza un descanso corto; el proceso terminará al finalizarlo.\n\nMartillador duergar\n\nLos martilladores duergars son máquinas excavadoras y de asedio que se utilizan para cavar túneles y sitiar las fortificaciones enemigas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

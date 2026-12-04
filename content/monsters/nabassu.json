@@ -1,0 +1,146 @@
+{
+  "id": "monster-nabassu",
+  "slug": "nabassu",
+  "name": {
+    "es": "Nabassu",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "190 (20d8 + 100)",
+  "speed": {
+    "es": "12 m, volar 18m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 14,
+    "con": 21,
+    "int": 14,
+    "wis": 15,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Fue +11, Des +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 17",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Devorar Alma",
+        "en": ""
+      },
+      "description": {
+        "es": "Un nabassu puede comerse el alma de una criatura que haya matado durante la última hora si la criatura no es un autómata o un muerto viviente. El proceso requiere que el nabassu esté a 1,5 m o menos del cuerpo durante al menos 10 minutos, después de los cuales obtendrá una cantidad de Dados de Golpe (d8) igual a la mitad de la cantidad de Dados de Golpe de la criatura. Tira los dados y aumenta los puntos de golpe del nabassu según el resultado. Por cada 4 Dados de Golpe que el nabassu obtenga de esta forma, sus ataques infligirán 3 (1d6) de daño adicional si impactan. El nabassu conserva estos beneficios durante 6 días. Las criaturas devoradas por un nabassu solo pueden volver a la vida mediante un conjuro deseo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El nabassu tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sombras Demoníacas",
+        "en": ""
+      },
+      "description": {
+        "es": "El nabassu oscurece los alrededores de su cuerpo en un radio de 3 m. La luz no mágica no puede iluminar esta zona de luz tenue.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El nabassu realiza un ataque de mordisco y uno con sus garras y utiliza su mirada robaalmas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +11 a impactar, alcance 1,5 m, un objetivo. Impacto: 28 (4d10 +6) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +11 a impactar, alcance 1,5 m, un objetivo. Impacto: 38 (5d12 +6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada robaalmas",
+        "en": ""
+      },
+      "description": {
+        "es": "El nabassu hace objetivo a una criatura que pueda ver a 9 m o menos de él. Si el objetivo no es un autómata o un muerto viviente, deberá superar una tirada de salvación de Carisma con CD 16 o sufrirá 13 (2d12) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico infligido y el nabassu recupera la mitad de esa cantidad de puntos de golpe. La reducción dura hasta que el objetivo finalice un descanso corto o largo. El objetivo muere si sus puntos de golpe máximos se reducen a 0, y si el objetivo es un humanoide, se alza de inmediato como un gul (consulta el Manual de Monstruos) bajo el control del nabassu.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los insaciables nabassus merodean por el multiverso en busca de almas que devorar. Si creen que pueden matar a una criatura e ingerir su alma, atacarán incluso aunque la otra criatura sea un demonio u otro nabassu.\n\nLa mayoría de los otros demonios rehúye de los nabassus y les obliga a vivir en la periferia del Abismo. Ahí, los nabassus matan a los demonios más débiles o, si la situación lo justifica, se reúnen en grupos para acabar con presas mayores. Algunos nabassus especialmente poderosos incluso se dedican a buscar amuletos de señores demoníacos.\n\nCuando la magia atrae demonios del Abismo al Plano Material, los nabassus intentan que los invoquen a ellos para darse un banquete con las almas de allí. Un nabassu invocado tratará de liberarse para poder devorar el alma de su invocador y, a continuación, las del resto de criaturas que logre atrapar. Una forma de que el invocador eluda este destino es proporcionar un suministro constante de almas al nabassu, lo que quizá persuada al demonio para que coopere (mientras lo alimenten).\n\n'402 Hace mucho tiempo, la Reina Cuervo lanzó una maldición a una camarilla de magos poderosos por haberse entrometido en un ritual que podría haber ayudado a evitar una guerra entre los dioses. Los transformó en unas criaturas escabrosas y con aspecto de pájaro conocidas como nagpas e hizo que solo fueran capaces de adquirir nuevos conocimientos y poderes mágicos de las ruinas de civilizaciones caídas y grandes desgracias.\n\nLos nagpas siguen temiendo a la Reina Cuervo y hacen lo posible por evitarla tanto a ella como a sus agentes. Cuando no lo consiguen, se convierten en seres serviles y aduladores, deseosos de complacer y así evitar que su fría mirada se fije más en ellos. Los trece nagpas originales siguen vivos gracias a su astucia y a su voluntad de hacer lo que sea necesario para sobrevivir.\n\nAnsían conseguir más poder a pesar de la maldición de la Reina Cuervo y, para lograrlo, tratan de causar la máxima destrucción posible. Desde las sombras, manipulan los acontecimientos para provocar desgracias. Pueden aplicar una gran variedad de conjuros para convertir a otras criaturas en sus agentes e inAuir en sus decisiones de forma sutil para convertirlos en cómplices inconscientes de su propia destrucción. Los nagpas son muy pacientes y ponen en marcha diversas estrategias al mismo tiempo para que, si una sale mal, puedan centrarse en otra rápidamente. Por lo general, los nagpas emergen de las sombras solo cuando quieren dar el golpe de gracia. Después, se deleitan con la enorme devastación que sus maquinaciones han causado y saquean bibliotecas, roban cajas fuertes y arrancan los secretos de las tradiciones arcanas y el poder de entre las ruinas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

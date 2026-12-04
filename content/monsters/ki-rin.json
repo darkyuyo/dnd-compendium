@@ -1,0 +1,159 @@
+{
+  "id": "monster-ki-rin",
+  "slug": "ki-rin",
+  "name": {
+    "es": "Ki-rin",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Celestial",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal buena",
+    "en": ""
+  },
+  "armorClass": 20,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "153 (18d10 + 54)",
+  "speed": {
+    "es": "18 m, volar 36 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 16,
+    "con": 16,
+    "int": 19,
+    "wis": 20,
+    "cha": 20
+  },
+  "skills": {
+    "es": "Percepción +9, Perspicacia +9, Religión +8",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, visión verdadera 9 m, Percepción pasiva 19",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatla 36 m",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El ki-rin puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mógica",
+        "en": ""
+      },
+      "description": {
+        "es": "El ki-rin tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El ki-rin realiza dos ataques con sus pezuñas y uno con su cuerno, o realiza dos ataques con fuego sagrado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cuerno",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 1,5 m, un objetivo. Impacta: 14 (2d8 +5) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pezuñas",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance 4,5 m, un objetivo. Impacto: 10 (2d4 +5) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego sagrado",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +9 a impactar, alcance 36 m, un objetivo. Impacto: 18 (3d8 + S) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El ki-rin lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabidurla como aptitud mágica (CD de salvación de conjuros 17): A voluntad: imagen mayor (versión de nivel 6), luz, taumaturgia 3fdla cada uno: curar heridas, disipar magia, recado, restableci-miento menor 1fdla cada uno: calmar emociones, crear comida y agua, desplazamiento entre planos, destierro, protección contra el bien y el mal, restablecimiento mayor, revivir, viajar con el viento",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El ki-rin puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El ki-rin recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Castigo",
+        "en": ""
+      },
+      "description": {
+        "es": "El ki-rin realiza un ataque con su cuerno, sus pezuñas o con fuego sagrado. Moverse. El ki-rin se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Los ki-rins son criaturas nobles y celestiales. En los Planos Exteriores, los ki-rins que están a las órdenes de deidades benevolentes tienen un papel directo en la lucha eterna entre el bien y el mal. En muchas regiones del mundo mortal, se considera que los ki-rins son señales del destino, guardianes de lo sagrado y contrapeso de las fuerzas del mal.\n\nLos ki-rins encarnan el bien y el simple hecho de mirarlos puede provocar miedo o asombro. Normalmente, un ki-rin tiene el aspecto de un ciervo musculoso cubierto de escamas doradas y pelaje dorado en algunas partes. Cuenta con unas largas crin y cola, unas pezuñas hendidas de color cobre y un cuerno con forma espiral también en tonos cobre en la cabeza, entre sus luminosos ojos violeta. Si le da la brisa o está volando, las escamas y el pelo de la criatura parecen brillar con un fuego dorado sagrado.\n\nMás allá de su color, el aspecto de los ki-rins cambia en función de la deidad a la que veneren y la función que realicen para ella. Algunos parecen unicornios gigantes, que suelen trabajar como guardianes. Otros presentan rasgos dracónicos y son agresivos enemigos del mal. Lo más habitual es que tengan solo un cuerno, pero los ki-rins más feroces pueden contar con dos o con una cornamenta similar a la de un gran ciervo.\n\nEn muchas regiones, la gente humilde cree que ver a un ki-rin es un presagio de buena suerte. Cuando presencian el vuelo de un ki-rin, lo consideran una bendición y los acontecimientos de ese día son especialmente propicios. Si un ki-rin aparece durante una ceremonia, como en el anuncio de un nacimiento o una coronación, todos los presentes interpretan que la criatura está diciendo que la persona homenajeada podría convertirse en un gran aliado de las fuerzas del bien. Por otra parte, también es habitual que los ki-rins aparezcan en batallas importantes para ofrecer inspiración y fuerza a los va lectores del bien o para rescatar a héroes de una muerte segura.\n\nLos ki-rins suelen venerar a deidades que promueven la valentía, la lealtad, el altruismo y la verdad, así como el progreso de las sociedades justas. Por ejemplo, en los Reinos Olvidados, los ki-rins apoyan principalmente a Torro, aunque también a sus aliados Tyr e Ilmater. Los ki-rins que veneran a deidades buenas van allá donde se les ordena: un ki-rin de un Plano Superior podría visitar el Plano Material para realizar una misión, normalmente como batidor, mensajero o espía. Un ki-rin que viva en el Plano Material reclama y vigila un territorio, y puede proteger una zona que englobe varias naciones.\n\nGuarida lujosa\n\nEn los planos celestiales, los ki-rins residen en elegantes nidos elevados y repletos de objetos lujosos. En el Plano Material, los ki-rins buscan ubicaciones similares para su guarida, como una cumbre alta o una nube solidificada con la magia del ki-rin. El lugar elegido casi siempre es de difícil acceso, por lo que solamente los mortales con la tenacidad necesaria para realizar el abrumador viaje hasta la guarida de un ki-rin serán dignos de hablar con su habitante. Muchos de los que lo consiguen terminan prometiendo servir a la criatura. En su guarida, estudian bajo su tutela y se convierten en sus agentes en el mundo. Estos seguidores viajan de incógnito en busca de información sobre males cada vez mayores u ocultos, o podrían ser héroes de la causa de su señor y poner fin a todas las fechorías que encuentren a su paso.\n\nDesde fuera, la guarida de un ki-rin no se distingue de un paraje natural y los visitantes tienen difícil encontrarla y acceder a ella. Por dentro, la guarida es un lugar sereno y cómodo, a medio camino entre un palacio y un templo. Si el ki-rin tiene criaturas a su servicio, su guarida servirá como un santuario en el que, además de descansar, el ki-rin enseña misterios sagrados.\n\nAcciones en guarida\n\nEn la posición 20 del orden de iniciativa (perdiendo empates\n\nde iniciativa), un ki-rin puede realizar una de las siguientes\n\nacciones en guarida; debe finalizar un descanso largo antes\n\nde volver a realizar la acción elegida:\n\nCrear comodidades. El ki-rin conjura uno o más objetos\n\npermanentes elaborados con materiales suaves de origen\n\nvegetal (incluidos objetos fabricados como almohadas,\n\ncuerda, mantas y ropa), que en total pueden ocupar\n\nun espacio que no sea superior a un cubo de 6 m.\n\nLos objetos se materializan 1 minuto más tarde en un\n\nespacio sin ocupar del suelo de la guarida que elija el ki-rin.\n\nCrear madera. El ki-rin conjura uno o más objetos perma\n\nnentes de madera o materiales resistentes similares de\n\norigen vegetal, que en total pueden ocupar un espacio\n\nque no sea superior a un cubo de 3 m. Los objetos se\n\nmaterializan 1 minuto más tarde en un espacio sin ocupar\n\ndel suelo de la guarida que elija el ki-rin.\n\nCrear piedra y metal. El ki-rin conjura uno o más obje\n\ntos temporales de piedra o metal, que en total pueden\n\nocupar un espacio que no sea superior a un cubo de 60 cm.\n\nLos objetos se materializan 1 minuto más tarde en\n\nun espacio sin ocupar del suelo de la guarida que elija\n\nel ki-rin y se desvanecen transcurrida 1 hora.\n\nr64\n\nEfectos regionales\n\nGracias a la naturaleza celestial del ki-rin, la región que\n\nrodea a su guarida se transforma. Los viajeros que pasen\n\ncerca de ella podrán encontrarse cualquiera de los siguientes\n\nefectos mágicos:\n\nAguas puras. El agua que Auye a 4,5 km o menos de la\n\nguarida del ki-rin es pura. Cualquier intento de corromper\n\nel agua intencionadamente no durará más de 3 minutos.\n\nClima controlado. Un ki-rin puede lanzar el conjuro\n\ncontrolar el clima mientras esté a 4,5 km o menos de\n\nsu guarida. El punto de origen del conjuro siempre es el\n\npunto en el exterior más cercano al centro de la guarida.\n\nEl ki-rin no necesita una ruta clara hacia el cielo ni\n\nconcentrarse en el cambio del clima para que persista.\n\nDescenso seguro. A 4,5 km o menos de la guarida,\n\nel viento empuja a las criaturas que caigan sin deberse\n\na una acción del ki-rin o sus aliados. Estas criaturas\n\ndescienden a una velocidad de 18 m por asalto y no\n\nreciben daño por caída. Las aberraciones, los infernales\n\ny los muertos vivientes no obtienen este beneficio y caen\n\nde manera normal.\n\nNaturaleza bendita. Las bestias, plantas y celestiales\n\nque se encuentren a 4,5 km o menos de la guarida del\n\nki-rin crecerán con más vigor y evolucionarán hacia una\n\nforma idealizada. Es muy raro que estas criaturas sean\n\nagresivas frente a quienes no son sus presas habituales.\n\nReino del descanso. Se suprimen las malcliciones,\n\nlas enfermedades y los envenenamientos de las criatu\n\nras que se encuentren a 4,5 km o menos de la guarida,\n\na menos que se trate de aberraciones, infernales o muertos\n\nvivientes.\n\nCuando el ki-rin muere, todos estos efectos desaparecen\n\ninmecliatamente, aunque el efecto vigorizante sobre la flora\n\ny la fauna perdura 3 años.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

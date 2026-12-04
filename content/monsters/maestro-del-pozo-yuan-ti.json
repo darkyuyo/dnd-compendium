@@ -1,0 +1,153 @@
+{
+  "id": "monster-maestro-del-pozo-yuan-ti",
+  "slug": "maestro-del-pozo-yuan-ti",
+  "name": {
+    "es": "Maestro del pozo yuan-ti",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad (brujo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "88 (16d8 + 16)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 14,
+    "con": 13,
+    "int": 14,
+    "wis": 12,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Sab +4, Car +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +6, Sigilo +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, común, dracónico",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El yuan-ti tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vista del Diablo",
+        "en": ""
+      },
+      "description": {
+        "es": "La oscuridad mágica no dificulta la visión en la oscuridad del yuan-ti.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El yuan·ti realiza tres ataques de mordisco o dos ataques con sus colmillos espectrales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d4 +3) de daño perforante más 7 (2d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Colmillos espectrales",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +6 a impactar, alcance 36 m, un objetivo. Impacto: 16 (3d8 +3) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hibernación de Merrshaulk (1/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El yuan·ti hace objetivo a un máximo de cinco criaturas que pueda ver a 18 m o menos de él. Cada objetivo deberá superar una tirada de salvación de Constitución con CD 13 o caerá en un sueño mágico y estará inconsciente durante 10 minutos. Un objetivo dormido se despierta si recibe daño o si alguien utiliza una acción para sacudirlo o abofetearlo para despertarlo. Este sueño mágico no surtirá efecto en las criaturas que sean inmunes a ser hechizadas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros (solo forma de yuan-ti)",
+        "en": ""
+      },
+      "description": {
+        "es": "El yuan·ti lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14): A voluntad: encantar animal (solo serpientes), guía, mano de mago, mensaje 3/día: sugestión 2/día cada uno: inmovilizar persona, invisibilidad",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": ""
+      },
+      "description": {
+        "es": "El yuan-ti se transforma en una serpiente Mediana o recupera su verdadera forma. Su perfil es el mismo en todas las formas. Cualquier equipo que vista o lleve no se transformará. Si muere, permanecerá en su forma actual.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Con serpientes en lugar de brazos, los maestros del pozo son corruptos yuan-ti sacerdotes que han llegado a un pacto con el dios Merrshaulk y pretenden sacarlo de su sueño mediante el sacrificio de humanoides. Se trata de los yuan-tis más tradicionales y creen que son los más capacitados para lograr los objetivos de su pueblo.\n\nLos maestros del pozo están muy involucrados en el plan a largo plazo de los yuan-tis de apoderarse de los gobiernos humanoides, así como en la misión continua de proteger sus ciudades para que no sean descubiertas ni atacadas por sus enemigos. Se oponen a cualquier comportamiento temerario y defienden un método lento y cauteloso en todos los asuntos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,166 @@
+{
+  "id": "monster-alkilith",
+  "slug": "alkilith",
+  "name": {
+    "es": "Alkilith",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "168 (16d8 + 96)",
+  "speed": {
+    "es": "12 m, trepar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 19,
+    "con": 22,
+    "int": 6,
+    "wis": 11,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Des +8, Con +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Sigilo +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "ácido, frío, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende abisal, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Amorfo",
+        "en": ""
+      },
+      "description": {
+        "es": "El alkilith puede moverse a través un espacio de solo 2,5 cm de ancho sin tener que apretarse.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Apariencia Falsa",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el alkilith está quieto al principio del combate, tiene ventaja en su tirada de iniciativa. Además, si una criatura no ha visto al alkilith moverse o actuar, la criatura deberá superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que el alkilith no es un limo o un hongo normales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fomentar la Confusión",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que no sea un demonio y que empiece su turno a 9 m o menos del alkilith deberá superar una tirada de salvación de Sabiduría con CD 18 o escuchará un tenue zumbido en su cabeza durante un momento y tendrá desventaja en su siguiente tirada de ataque, tirada de salvación o prueba de característica. Si la tirada de salvación contra Fomentar la Confusión falla por 5 o más, en vez de eso, la criatura estará sujeta al conjuro confusión durante 1 minuto (el alkilith no necesita concentración). Mientras esté bajo el efecto de esa confusión, la criatura será inmune a Fomentar la Confusión.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Grieta Abisal",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el alkilith rodea una puerta, una ventana o una abertura similar de manera continua durante 6d6 días, esa abertura se convierte en un portal permanente a una capa del Abismo al azar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El alkilith no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El alkilith tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual Arácnido",
+        "en": ""
+      },
+      "description": {
+        "es": "El alkilith puede trepar por superficies difíciles, como recorrer techos boca abajo, sin realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El alkilith realiza tres ataques con sus tentáculos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 4,5 m, un objetivo. Impacto: 18 (4d6 +4) de daño de ácido.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un alkilith puede confundirse fácilmente con una especie de crecimiento fúngico repugnante que aparece en puertas, ventanas y otros portales. Estas infestaciones pringosas ocu!Úmla naturaleza demoníaca del alkilith. Por eso, lo que debería ser una seria advertencia simplemente parece algo extraño pero, por lo demás, inofensivo. Allí donde los alkiliths echan raíces, debilitan el tejido de la realidad y crean un portal a través del cual pueden entrar demonios más peligrosos.\n\nLa aparición de un alkilith en el mundo anuncia un gran mal y una catástrofe inminente. Un alkilith busca una abertura, como una ventana o una puerta, en torno a la que pueda echar raíces, estira su cuerpo alrededor de esa abertura y se fija a ella con una secreción pegajosa. Si no se le altera, la abertura se sintoniza con el Abismo y acaba por convertirse en un portal a ese plano (consulta la sección \"Portales interplanares\" de la Guía del Dungeon Master).\n\nLos alkiliths proceden de pedazos desprendidos del horrendo y tembloroso cuerpo dejuiblex (que aparece en este libro). Adquieren consciencia de sí mismos poco a poco y buscan la forma de llegar al Plano Material. Como la mayoría de los sectarios los consideran demasiado peligrosos como para invocarlos (al fin y al cabo, pueden crear portales al Abismo), los alkiliths deben encontrar otras rutas de salida de su plano natal.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

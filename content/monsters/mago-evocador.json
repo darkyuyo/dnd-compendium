@@ -1,0 +1,107 @@
+{
+  "id": "monster-mago-evocador",
+  "slug": "mago-evocador",
+  "name": {
+    "es": "Mago evocador",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 12,
+  "armorNote": {
+    "es": "15 con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "121 (22d8 + 22)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 14,
+    "con": 12,
+    "int": 17,
+    "wis": 12,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Int +7, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +7, Historia +7",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "cuatro idiomas cualesquiera",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El evocador hace tres ataques con su estallido arcano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido arcano",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro cuerpo a cuerpo o o distancia: +7 a impactar, alcance 1,5 m o 36 m a distancia, un objetivo. Impacto: 25 (4d10 +3) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Explosión esculpida (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El evocador libera una explosión mágica de un tipo de daño concreto: frfo, fuego, relámpago o trueno. La magia estalla en una esfera de 6 m de radio centrada en un punto a 45 m o menos del evocador. Todas las criaturas situadas en esa zona deberán hacer una tirada de salvación de Destreza con CD 15. El evocador puede seleccionar hasta tres criaturas que pueda ver en la zona para que ignoren la explosión, ya que esculpe la energía alrededor de ellas. Si falla la tirada de salvación, una criatura recibirá 40 (9d8) de daño del tipo elegido y será derribada. Si la supera, la criatura recibirá la mitad de ese daño y no será derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El evocador lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 15): A voluntad: luz, mono de mogo, mensaje, prestidigitación 2/día cada uno: armadura de mogo, relámpago, tormenta de hielo 1/día: muro de hielo",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los maestros ladrones son conocidos por perpetrar golpes arriesgados. Su reputación tiende a romantizarse. Un maestro ladrón podría \"retirarse\" del trabajo sucio para dirigir un gremio de ladrones, poner en marcha alguna empresa tapadera o disfrutar de una tranquila vida llena de lujos.\n\nCuando un maestro ladrón consigue dar un golpe complicado, suele dejar en el lugar de los hechos una señal de visita para mofarse de sus víctimas. Puedes tirar en la tabla \"Señales de visita de maestro ladrón\" para determinar lo que deja a su paso.\n\nSeñales de visita de maestro ladrón\n\nd10: Señal de visita\n\n• 1. Un pequeño gato de papel doblado.\n\n• 2. Una pluma roja de pájaro.\n\n• 3. Un pétalo de rosa.\n\n• 4. Una figurilla hecha con ramas e hilo.\n\n• 5. Una notita en la que pone: \"¡Ha sido divertido!\" con letra bonita.\n\n• 6. Una cuenta de cristal que parece un ojo.\n\n• 7. Cáscaras de pistacho.\n\n• 8. Dos naipes apoyados el uno contra el otro, como una tienda de campaña.\n\n• 9. Una moneda sin valor con la marca de un mordisco.\n\n• 10. Un dibujo en tiza o carbón de un antifaz. Los magos buscan el poder mágico mediante el estudio de textos arcanos. Algunos recorren el mundo en busca de grimorios esotéricos, mientras que otros instruyen a magos inferiores o colaboran con compañeros para crear nuevos conjuros.\n\nMago evocador\n\nLos evocadores usan la energía arcana para destruir. Muchos ejércitos emplean evocadores para desatar la destrucción sobre el enemigo.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

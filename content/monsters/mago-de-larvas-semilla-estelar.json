@@ -1,0 +1,158 @@
+{
+  "id": "monster-mago-de-larvas-semilla-estelar",
+  "slug": "mago-de-larvas-semilla-estelar",
+  "name": {
+    "es": "Mago de larvas semilla estelar",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "168 (16d8 + 96)",
+  "speed": {
+    "es": "9 m '",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 12,
+    "con": 23,
+    "int": 18,
+    "wis": 12,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +6, Car +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "psíquico; apresado, asustado, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "habla de las profundidades",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Descomponerse en Gusanos",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando los puntos de golpe del mago se reducen a 0, se desintegra y convierte en un enjambre de insectos (consulta el Manual de Monstruos) que aparece en el mismo espacio. El mago recobrará su forma original al cabo de 24 horas a menos que se destruya el enjambre.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El mago realiza tres ataques con su golpe o su rayo sobrenatural.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 3 m, un objetivo. Impacto: 7 (1d8 +3) de daño contundente y el objetivo deberá superar una tirada de salvación de Constitución con CD 19 o quedará envenenado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo sobrenatural",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +8 a impactar, alcance 18 m, un objetivo. Impacto: 19 (3d lO+3) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El mago lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 16): A voluntad: ilusión menor, mano de mago, mensaje 1/día: dominar monstruo Plaga de gusanos (recarga 6). Todas las criaturas que no sean una semilla estelar y que estén a 3 m o menos del mago deberán superar una tirada de salvación de Destreza con CD 19 o recibirán 22 (5d8) de daño necrótico y quedarán apresadas y cegadas por una masa de gusanos. Cada criatura afectada recibe 22 (5d8) de daño necrótico al principio de cada uno de los turnos del mago. La criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Alimentarse de la debilidad",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando una criatura a 6 m o menos del mago falle una tirada de salvación, este obtendrá 10 puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El mago puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El mago recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": ""
+      },
+      "description": {
+        "es": "El mago realiza un ataque con su golpe. Rayo sobrenatural (cuesta 2 acciones). El mago realiza un ataque con su rayo sobrenatural. Alimentarse (cuesta 3 acciones). Todas las criaturas apresadas por la plaga de gusanos del mago reciben 13 (3d8) de daño necrótico y el mago obtiene 6 puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "El Plano Material es tan solo una pequeña parte del multiverso. Más allá de los planos de existencia más conocidos se encuentran reinos ignotos, y algunos son tan hostiles que incluso un contacto momentáneo es suficiente para destrozarle la mente a una criatura mortal. Pese a ello, hay seres oriundos de estos reinos: entidades permanentemente hambrientas que siempre están buscando, batallando y, en ocasiones, soñando. Estos Males Ancianos son mucho más antiguos que la mayoría de seres mortales y siempre resultan funestos para las mentes de esas criaturas.\n\nPor mucho que deseen entrar en el Plano Material y dominarlo, los Males Ancianos no pueden o no quieren abandonar sus reinos. Algunos están aprisionados en sus dimensiones por fuerzas externas, otros están ligados inextricablemente a la realidad que habitan y los hay que simplemente no encuentran forma de escapar.\n\nLas criaturas conocidas como semillas estelares son los heraldos, sirvientes y soldados de los Males Ancianos, y pueden adoptar formas que les permiten viajar al Plano Material. Suelen aparecer tras la caída de un cometa, pero tal vez este fenómeno simplemente indique que hay semillas estelares cercanas que están listas para comunicarse. Cuando las señales son propicias, los sectarios se reúnen, leen en voz alta sus textos blasfemos y llevan a cabo los rituales fatídicos que guían a las semillas estelares hasta el mundo.\n\nBendiciones de los males ancianos\n\nLos discípulos de algunos Males Ancianos pueden otorgar dones sobrenaturales a los miembros de su secta, incluidas las semillas estelares. Los siguientes poderes son exclusivos de sectas concretas y, por lo general, cada criatura tiene solo uno.\n\nSECTA DE ATROPUS, EL MUNDO NACIDO MUERTO\n\nMirada de corrupción (recarga 6). El sectario hace objetivo a una criatura que pueda ver a 9 m o menos de él. El objetivo deberá superar una tirada de salvación de Constitución con CD 15 o recibirá 16 (3d10) de daño necrótico y quedará envenenado durante 1 minuto. El objetivo envenenado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.\n\nSECTA DE 80REM DEL LAGO DE LODO HIRVIENTE\n\nAbrazo de Borem (1/día). El sectario toca una criatura a 1,5 m o menos de él. El objetivo deberá superar una tirada de salvación de Destreza con CD 1 S o quedará cubierto de un lodo pegajoso y humeante. Mientras esté cubierto de lodo, se velocidad se reducirá a la mitad, no podrá usar reacciones y recibirá 10 (3d6) de daño de fuego al principio de cada uno de sus turnos. El efecto dura 1 minuto, hasta que el sectario quede incapacitado o muera, o hasta que el objetivo se sumerja en agua.\n\nSecta de tharizdun, el dios encadenado\n\nChispa de Tharizdun (recarga 6). Como acción adicional, el sectario\n\ntoca un arma sencilla, marcial o natural, si tiene una. La siguiente\n\ncriatura impactada por el arma que tocó deberá superar una tirada\n\nde salvación de Sabiduría con CD 1 S o tendrá desventaja en todas\n\nlas pruebas de característica. La criatura afectada puede repetir la\n\ntirada de salvación cada minuto posterior y, si tiene éxito, se librará\n\ndel efecto.\n\nSECTA DE TYRANTHRAXUS, EL fLAMÍGERO\n\nLlamas radiantes (1/día). Unas llamas multicolores rodean al sectario\n\ndurante 1 minuto, hasta que quede incapacitado o muera, o hasta\n\nque el sectario apague las llamas (no requiere acción). Mientras esté\n\nen llamas, el sectario tiene telepatía hasta 9 m y puede teletrans\n\nportarse como acción adicional hasta 9 m a un espacio sin ocupar\n\nque pueda ver. Además, todas las criaturas que empiecen su turno\n\na 1,5 m o menos del sectario deberán hacer una tirada de salvación\n\nde Destreza con CD 15; sufrirán 16 (3d10) de daí'lo radiante si la fallan\n\no la mitad del daño si la superan.\n\nEstas criaturas sin labios, con colmillos afilados, una son\n\nrisa perpetua y una mirada inquietante caminan sobre sus\n\npiernas delgadas y largos brazos. De manchas extrañas de\n\nsu piel grisácea brotan cerdas y pinchos, y sus largos dedos\n\nestán rematados por uñas rotas y sucias. Los esbirros son el\n\ntipo más débil de semilla estelar. Las semillas estelares más\n\npoderosas suelen ir acompañadas de un grupo de esbirros\n\nagitados y convulsos. Sus chillidos y chasquidos constantes\n\nproducen una energía psíquica discordante que altera los\n\npatrones de pensamiento de otras criaturas, que experimen\n\ntan colores centelleantes, alucinaciones, desorientación\n\ny oleadas de desesperanza.\n\nTitán semilla estelar\n\nEl titán, de piel brillante y translúcida, es una de las semillas estelares conocidas de mayor tamaño. Unos ojos pálidos y sin párpados dirigen miradas siniestras desde un rostro distorsionado por el exceso de dientes y la falta de nariz.\n\nEs poco habitual verlos en solitario, ya que suelen estar a las órdenes de un vidente semilla estelar (aparece en este libro). Un titán parece tener poca voluntad propia y se ve obligado a proteger a su amo.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

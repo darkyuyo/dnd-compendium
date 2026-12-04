@@ -1,0 +1,169 @@
+{
+  "id": "monster-tempestad-anciana",
+  "slug": "tempestad-anciana",
+  "name": {
+    "es": "Tempestad anciana",
+    "en": ""
+  },
+  "size": {
+    "es": "Gargantuesco,",
+    "en": ""
+  },
+  "type": {
+    "es": "Elemental",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral",
+    "en": ""
+  },
+  "armorClass": 19,
+  "hitPoints": "264 (16d20 + 96)",
+  "speed": {
+    "es": "O m, volar 36 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 23,
+    "dex": 28,
+    "con": 23,
+    "int": 2,
+    "wis": 21,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Sab +12, Car +11",
+    "en": ""
+  },
+  "resistances": {
+    "es": "contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "relámpago, trueno, veneno; agarrado, apresado, aturdido, cansancio, derribado, envenenado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 15 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma de Aire",
+        "en": ""
+      },
+      "description": {
+        "es": "La tempestad puede entrar en el espacio de una criatura hostil y detenerse allí. Puede moverse a través de un espacio de solo 2,5 cm de ancho sin tener que apretarse.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Monstruo de Asedio",
+        "en": ""
+      },
+      "description": {
+        "es": "La tempestad inflige el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pasar Volando",
+        "en": ""
+      },
+      "description": {
+        "es": "La tempestad no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "La tempestad puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tormenta Viviente",
+        "en": ""
+      },
+      "description": {
+        "es": "La tempestad siempre está en el centro de una tormenta de 1d6 +6 km de diámetro. En esa zona llueve o nieva copiosamente, por lo que está ligeramente oscura. La intensa lluvia también eltingue las llamas des protegidas y provoca desventaja en las pruebas de Sabiduría (Percepción) que usen el oído. Además, en la zona de la tormenta soplan fuertes vientos que provocan desventaja en las tiradas de ataque a distancia, extinguen las llamas desprotegidas y dispersan la niebla.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "La tempestad realiza dos ataques con su golpe atronador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe atronador",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +16 a impactar, alcance 6 m, un objetivo. Impacto: 23 (4d6 +9) de daño de trueno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tormenta de relámpagos (recarga 6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Todas las criaturas a 36 m o menos de la tempestad deberán hacer una tirada de salvación de Destreza con CD 21; sufrirán 27 (6d8) de daño de relámpago si la fallan o la mitad del daño si la superan. Si un objetivo falla la tirada por 5 o más, también quedará aturdido hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "La tempestad puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. La tempestad recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Moverse",
+        "en": ""
+      },
+      "description": {
+        "es": "La tempestad se mueve hasta su velocidad. Relámpago (cuesta 2 acciones). La tempestad puede hacer que caiga un relámpago en cualquier punto que esté en la zona de su tormenta. Todas las criaturas a 1,5 m o menos de ese punto deberán hacer una tirada de salvación de Destreza con CD 21; sufrirán 16 (3d10) de daño de relámpago si la fallan o la mitad del daño si la superan. Vendaval aullante (cuesta 3 acciones). La tempestad lanza una ráfaga de truenos y viento en una línea de 90 m de largo y 6 m de ancho. Los objetos situados en la zona recibirán 22 (4d10) de daño de trueno. Todas las criaturas situadas en la zona deberán superar una tirada de salvación de Destreza con CD 21 o recibirán 22 (4d10) de daño de trueno y serán arrojadas por los aires lejos de la línea hasta una distancia máxima de 18 m. Si un objetivo lanzado por los aires choca con un objeto inamovible (como una pared o el suelo) o con otra criatura, sufrirá 3 (1d6) de daño contundente por cada 3 m recorridos antes del impacto. Si el objetivo choca contra otra criatura, esta última deberá superar una tirada de salvación de Destreza con CD 19 o sufrirá el mismo daño por el impacto y será derribada.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "En los cuerpos de las tempestades ancianas se manifiestan terribles tormentas. Estos seres, hechos de nubes, viento, lluvia y relámpagos, tienen forma de serpiente y se deslizan por el cielo. Anegan la tierra que tienen debajo y la acribillan con sus relámpagos, y al volar levantan vendavales que acrecientan más aún el caos que generan.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

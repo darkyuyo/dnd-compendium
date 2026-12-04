@@ -1,0 +1,129 @@
+{
+  "id": "monster-merrenoloth",
+  "slug": "merrenoloth",
+  "name": {
+    "es": "Merrenoloth",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (yugoloth)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 13,
+  "hitPoints": "40 (9d8)",
+  "speed": {
+    "es": "9 m, nadar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 17,
+    "con": 10,
+    "int": 17,
+    "wis": 14,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Des +5, Int +5 Habílidades: Historia +5, Naturaleza +5, Percepción +4, Supervivencia +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "ácido, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 18 m, visión en la oscuridad 18 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, infernal, telepatía 18 m",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El merrenoloth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El merrenoloth realiza un ataque con su remo y utiliza su mirada terrorífica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Remo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 8 (2d4 +3) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El merrenoloth lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 13): A voluntad: detectar magia, disipar magia, hechizar persona, oscuridad, ráfaga de viento 3/día: controlar agua",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada terrorFfica",
+        "en": ""
+      },
+      "description": {
+        "es": "El merrenoloth hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 13 o quedará asustado del merrenoloth durante 1 minuto. El objetivo asustado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "El merrenoloth se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 18m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los merrenoloths son los adustos capitanes de las embarcaciones que navegan por el río Estigio, sin sucumbir ante las peores tormentas ni errar su rumbo. Con sus remos encendidos cuales antorchas, ahuyentan a cualquiera que intente abordar su barca por la fuerza.\n\nAcciones en guarida\n\nEn la posición 20 del orden de iniciativa (perdiendo empa\n\ntes de iniciativa) y mientras capitanee una embarcación,\n\nel merrenoloth puede realizar una de las siguientes acciones\n\nen guarida; no puede realizar la misma acción dos asaltos\n\nseguidos:\n\nImpulso. Un fuerte viento impulsa la embarcación\n\ny aumenta su velocidad 9 m hasta la posición 20 del orden\n\nde iniciativa del siguiente asalto.\n\nReparación. La nave recupera 22 (4d10) puntos de golpe.\n\nTempestad. Un vendaval se levanta en un radio de 18 m\n\nde la nave. Hasta la posición 20 del orden de iniciativa del\n\nsiguiente asalto, la zona será terreno difícil. Cuando una\n\ncriatura Mediana o más pequeña entre volando en la zona\n\no empiece su turno volando en ella, deberá superar una\n\ntirada de salvación de Fuerza con CD 13 o será derribada.\n\nEFECTOS REGIONALES\n\nEl merrenoloth imbuye a su nave de una magia que crea\n\nuno o más de los siguientes efectos:\n\nInfalible. La embarcación no pierde nunca el rumbo\n\nhacia el destino que designa el merrenoloth.\n\nInsumergible. La embarcación no se hunde ni aunque\n\nse agriete el casco.\n\nSi el merrenoloth muere, estos efectos se desvanecen\n\na lo largo de 1d6 horas.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

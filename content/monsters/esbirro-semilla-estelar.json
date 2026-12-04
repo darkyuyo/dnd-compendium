@@ -1,0 +1,80 @@
+{
+  "id": "monster-esbirro-semilla-estelar",
+  "slug": "esbirro-semilla-estelar",
+  "name": {
+    "es": "Esbirro semilla estelar",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeña,",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvada",
+    "en": ""
+  },
+  "armorClass": 11,
+  "hitPoints": "17 (5d6)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 13,
+    "con": 10,
+    "int": 9,
+    "wis": 11,
+    "cha": 6
+  },
+  "immunities": {
+    "es": "psíquico",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10",
+    "en": ""
+  },
+  "languages": {
+    "es": "habla de las profundidades",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de Chillidos",
+        "en": ""
+      },
+      "description": {
+        "es": "Las criaturas que estén a 6 m o menos del esbirro y no sean aberraciones tienen desventaja en las tiradas de salvación y en las tiradas de ataque contra criaturas que no sean un esbirro semilla estelar.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco confundidor",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +3 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (2d4 +1) de daño perforante y el objetivo deberá superar una tirada de salvación de Sabiduría con CD 10 o las tiradas de ataque contra él tendrán ventaja hasta el principio del siguiente turno del esbirro.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "El Plano Material es tan solo una pequeña parte del multiverso. Más allá de los planos de existencia más conocidos se encuentran reinos ignotos, y algunos son tan hostiles que incluso un contacto momentáneo es suficiente para destrozarle la mente a una criatura mortal. Pese a ello, hay seres oriundos de estos reinos: entidades permanentemente hambrientas que siempre están buscando, batallando y, en ocasiones, soñando. Estos Males Ancianos son mucho más antiguos que la mayoría de seres mortales y siempre resultan funestos para las mentes de esas criaturas.\n\nPor mucho que deseen entrar en el Plano Material y dominarlo, los Males Ancianos no pueden o no quieren abandonar sus reinos. Algunos están aprisionados en sus dimensiones por fuerzas externas, otros están ligados inextricablemente a la realidad que habitan y los hay que simplemente no encuentran forma de escapar.\n\nLas criaturas conocidas como semillas estelares son los heraldos, sirvientes y soldados de los Males Ancianos, y pueden adoptar formas que les permiten viajar al Plano Material. Suelen aparecer tras la caída de un cometa, pero tal vez este fenómeno simplemente indique que hay semillas estelares cercanas que están listas para comunicarse. Cuando las señales son propicias, los sectarios se reúnen, leen en voz alta sus textos blasfemos y llevan a cabo los rituales fatídicos que guían a las semillas estelares hasta el mundo.\n\nBendiciones de los males ancianos\n\nLos discípulos de algunos Males Ancianos pueden otorgar dones sobrenaturales a los miembros de su secta, incluidas las semillas estelares. Los siguientes poderes son exclusivos de sectas concretas y, por lo general, cada criatura tiene solo uno.\n\nSECTA DE ATROPUS, EL MUNDO NACIDO MUERTO\n\nMirada de corrupción (recarga 6). El sectario hace objetivo a una criatura que pueda ver a 9 m o menos de él. El objetivo deberá superar una tirada de salvación de Constitución con CD 15 o recibirá 16 (3d10) de daño necrótico y quedará envenenado durante 1 minuto. El objetivo envenenado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.\n\nSECTA DE 80REM DEL LAGO DE LODO HIRVIENTE\n\nAbrazo de Borem (1/día). El sectario toca una criatura a 1,5 m o menos de él. El objetivo deberá superar una tirada de salvación de Destreza con CD 1 S o quedará cubierto de un lodo pegajoso y humeante. Mientras esté cubierto de lodo, se velocidad se reducirá a la mitad, no podrá usar reacciones y recibirá 10 (3d6) de daño de fuego al principio de cada uno de sus turnos. El efecto dura 1 minuto, hasta que el sectario quede incapacitado o muera, o hasta que el objetivo se sumerja en agua.\n\nSecta de tharizdun, el dios encadenado\n\nChispa de Tharizdun (recarga 6). Como acción adicional, el sectario\n\ntoca un arma sencilla, marcial o natural, si tiene una. La siguiente\n\ncriatura impactada por el arma que tocó deberá superar una tirada\n\nde salvación de Sabiduría con CD 1 S o tendrá desventaja en todas\n\nlas pruebas de característica. La criatura afectada puede repetir la\n\ntirada de salvación cada minuto posterior y, si tiene éxito, se librará\n\ndel efecto.\n\nSECTA DE TYRANTHRAXUS, EL fLAMÍGERO\n\nLlamas radiantes (1/día). Unas llamas multicolores rodean al sectario\n\ndurante 1 minuto, hasta que quede incapacitado o muera, o hasta\n\nque el sectario apague las llamas (no requiere acción). Mientras esté\n\nen llamas, el sectario tiene telepatía hasta 9 m y puede teletrans\n\nportarse como acción adicional hasta 9 m a un espacio sin ocupar\n\nque pueda ver. Además, todas las criaturas que empiecen su turno\n\na 1,5 m o menos del sectario deberán hacer una tirada de salvación\n\nde Destreza con CD 15; sufrirán 16 (3d10) de daí'lo radiante si la fallan\n\no la mitad del daño si la superan.\n\nEstas criaturas sin labios, con colmillos afilados, una son\n\nrisa perpetua y una mirada inquietante caminan sobre sus\n\npiernas delgadas y largos brazos. De manchas extrañas de\n\nsu piel grisácea brotan cerdas y pinchos, y sus largos dedos\n\nestán rematados por uñas rotas y sucias. Los esbirros son el\n\ntipo más débil de semilla estelar. Las semillas estelares más\n\npoderosas suelen ir acompañadas de un grupo de esbirros\n\nagitados y convulsos. Sus chillidos y chasquidos constantes\n\nproducen una energía psíquica discordante que altera los\n\npatrones de pensamiento de otras criaturas, que experimen\n\ntan colores centelleantes, alucinaciones, desorientación\n\ny oleadas de desesperanza.\n\nEsbirro semilla estelar\n\nEsetRRO SEM ILLA ESTELAR Un mago de larvas es una combinación escalofriante de un cuerpo mortal y una sustancia sobrenatural. En ocasiones, un sectario poderoso (normalmente un brujo u otro lanzador de conjuros) de una entidad anélida como Kyuss o Kezef contacta con un emisario de un Mal Anciano que llegó en un cometa. En estos casos, el emisario puede fusionarse con la ·a criatura mortal para crear un mago de larvas. La personali-dad del sectario original no sobrevive a la transformación y el ser resultante es completamente ajeno al anterior.\n\nTitán semilla estelar\n\nEl titán, de piel brillante y translúcida, es una de las semillas estelares conocidas de mayor tamaño. Unos ojos pálidos y sin párpados dirigen miradas siniestras desde un rostro distorsionado por el exceso de dientes y la falta de nariz.\n\nEs poco habitual verlos en solitario, ya que suelen estar a las órdenes de un vidente semilla estelar (aparece en este libro). Un titán parece tener poca voluntad propia y se ve obligado a proteger a su amo.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

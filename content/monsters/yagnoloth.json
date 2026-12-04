@@ -1,0 +1,156 @@
+{
+  "id": "monster-yagnoloth",
+  "slug": "yagnoloth",
+  "name": {
+    "es": "Yagnoloth",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (yugoloth)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "147 (14d10 + 70)",
+  "speed": {
+    "es": "12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 14,
+    "con": 21,
+    "int": 16,
+    "wis": 15,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +6, Int +7, Sab +6, Car +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +8, Percepción +6, Perspicacia +6, Persuasión +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "ácido, veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 18 m, visión en la oscuridad 18 m, Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, infernal, telepatía 18 m",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El yagnoloth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El yagnoloth realiza un ataque con su toque electrificado y uno con su brazo inmenso, o realiza un ataque con su brazo inmenso y utiliza su astucia en batalla, si puede, o su teletransporte.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Brazo inmenso",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 4,5 m, un objetivo. Impacto: 23 (3d12 +4) de daño de fuerza. Si el objetivo es una criatura, deberá superar una tirada de salvación de Constitución con CD 16 o quedará aturdida hasta el final del siguiente turno del yagnoloth.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Toque electrificado",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 27 (6d8) de daño de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Astucia en batalla (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Hasta dos yugoloths aliados que estén a 18 m o menos del yagnoloth y que puedan oírlo pueden usar sus reacciones para realizar un ataque cuerpo a cuerpo cada uno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Drenar vida",
+        "en": ""
+      },
+      "description": {
+        "es": "El yagnoloth toca a una criatura incapacitada a 4,5 m o menos de él. El objetivo recibirá 36 (7d8 +4) de daño necrótico y el yagnoloth obtendrá una cantidad de puntos de golpe temporales igual a la mitad del daPio causado. El objetivo deberá superar una tirada de salvación de Constitución con CD 16 o sus puntos de golpe máximos se reducirán en una cantidad igual a la mitad del daño necrótico recibido. Esta reducción durará hasta que el objetivo finalice un descanso largo y el objetivo morirá si sus puntos de golpe máximos se reducen a 0.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El yagnoloth lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 16): A voluntad: detectar magia, disipar magia, invisibilidad (solo lanzador), oscuridad, sugestión 3/día: relámpago",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "El yagnoloth se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 18m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los wastriliths habitan las aguas del Abismo y otras masas acuáticas contaminadas por la influencia maligna del plano, en las que se establecen como señores de las profundidades y gobiernan sus dominios con crueldad.\n\nUn wastrilith corrompe las aguas que lo rodean. Su presencia nociva incluso afecta a los manantiales de la zona cuando el demonio viaja por tierra. El agua corrupta contiene una parte de la esencia del wastrilith y responde a sus órdenes. Puede solidificarse para evitar que los enemigos escapen o estalla en erupciones que arrastran a las víctimas hacia él.\n\nLas criaturas que ingieren el agua contaminada por un wastrilith ponen en riesgo su mismísima alma. Quienes beben el líquido tóxico pueden debilitarse hasta acabar muriendo, o conservar la vida pero sometiéndose al yugo del caos y la maldad. Para representar esta corrupción, puedes aplicar a la criatura envenenada la regla opcional de la corrupción abisal, en el capítulo 2 de la Guía del Dunéeon Master.\n\nXvarts\n\nLos xvarts son criaturas cobardes y codiciosas originadas por un semidiós renegado, Raxivort. Poseen una piel azul, ojos naranjas y pelo ralo, reflejo del aspecto de su creador, y miden unos 90 cm.\n\nRaxivort pasó siglos vigilando el tesoro de Graz'zt (que aparece en este libro) y, llegado el momento, saqueó las cámaras de su señor. Uno de los tesoros que robó fue el Huso Infinito, una esquirla cristalina que podía transformar a una criatura incluso tan ínfima como Raxivort en un semidiós. Tras su apoteosis, Raxivort forjó las Alcantarillas Negras, un reino situado en Pandemónium que llenó con las criaturas que más amaba, ratas y murciélagos, con las cuales los xvarts siguen manteniendo amistad hasta el día de hoy. Solo pudo disfrutar de su reinado brevemente antes de que Graz'zt desatara su venganza. El príncipe demonio urgió a villanos de todas partes a que buscaran el Huso Infinito para sí mismos y destruyeran a Raxivort.\n\nHuyendo de sus perseguidores, Raxivort vagó por el multiverso y dio origen a los xvarts, quienes no solo se parecen a él, sino que también provocan que cualquier magia que pudiera revelar su ubicación señale al xvart más cercano en su lugar.\n\nAlgunos xvarts nacen con una parte de la energía divina de Raxivort. Generalmente, estos xvarts llegan a un pacto con él y emplean la magia a su servicio como brujos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

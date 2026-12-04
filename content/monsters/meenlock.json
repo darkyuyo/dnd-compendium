@@ -1,0 +1,109 @@
+{
+  "id": "monster-meenlock",
+  "slug": "meenlock",
+  "name": {
+    "es": "Meenlock",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeño,",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral malvado",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "31 (7d6 + 7)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 7,
+    "dex": 15,
+    "con": 12,
+    "int": 11,
+    "wis": 10,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +6, Supervivencia +2",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de Miedo",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier bestia o humanoide que empiece su turno a 3 m o menos del meenlock deberá superar una tirada de salvación de Sabiduría con CD 11 o quedará asustada hasta el principio del siguiente turno de la criatura.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la Luz",
+        "en": ""
+      },
+      "description": {
+        "es": "Bajo luz brillante, el meenlock tiene desventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (2d4 +2) de daño cortante y el objetivo deberá superar una tirada de salvación de Constitución con CD 11 o quedará paralizado durante 1 minuto. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Teletransportarse a las sombras (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El meenlock se teletransporta a un espacio sin ocupar a 9 m o menos de él, siempre que el lugar de origen y el de destino tengan luz tenue o estén oscuros. El lugar de destino no tiene por qué estar en su línea de visión.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los meenlocks son feéricos terroríficos que pretenden acabar con todo aquello que destile bondad, inocencia y belleza. Estas criaturas bípedas tienen cabeza y garras de crustáceo y suelen vivir en los bosques, pero también se adaptan bien a entornos urbanos y subterráneos.\n\nEl miedo es la semilla de la que surgen los meenlocks. Cuando el terror se apodera de una criatura en los Parajes Feéricos o en algún Jugar con gran influencia feérica, uno o más meenlocks pueden emerger de manera espontánea de entre las sombras o la oscuridad. Si nace más de uno, también se crea mágicamente una guarida. La tierra cruje y gime conforme se abren túneles estrechos y retorcidos a su paso. Uno de esos pasadizos es la única entrada a la guarida y una gran cámara central hace las veces de madriguera. Dentro, todas las superficies están cubiertas por un musgo negro que amortigua el sonido.\n\nLos meenlocks son capaces de detectar de forma natural zonas oscuras y sombrías cerca de ellos y pueden teJetransportarse de un lugar oscuro a otro, lo que les permite acercarse sigilosamente a su presa o huir si se ven en desventaja. Estas criaturas también proyectan un aura sobrenatural que inspira terror a todo el que esté cerca.\n\nTortura telepática\n\nHasta cuatro meenlocks pueden torturar telepáticamente a una criatura incapacitada, a la que llenan la mente de sonidos perturbadores e imágenes horribles. Los meenlocks que estén haciendo eso no podrán utilizar su telepatía para nada más durante ese tiempo, aunque sí pueden moverse y realizar acciones y reacciones de manera normal. Esta tortura no surtirá efecto en las criaturas que sean inmunes al estado de asustado. Si la criatura no lo es y permanece incapacitada durante 1 hora, deberá realizar una tirada de salvación de Sabiduría; sufrirá 10 (3d6) de daño psíquico si la falla o la mitad del daño si la supera. La CD de salvación es de 10 +el número de meenlocks que participen en la tortura y solo se tendrán en cuenta aquellos que estén a la vista de la víctima durante toda esa hora y no estén incapacitados. Este proceso se puede repetir. Los humanoides cuyos puntos de golpe se reduzcan a 0 como resultado de este daño se transformarán de inmediato en un meenlock con la vida al máximo y quedarán bajo el control del DM. Solo un conjuro deseo o la intercesión divina podrán devolver a la criatura transformada a su estado anterior.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

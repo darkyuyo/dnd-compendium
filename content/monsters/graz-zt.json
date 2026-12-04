@@ -1,0 +1,179 @@
+{
+  "id": "monster-graz-zt",
+  "slug": "graz-zt",
+  "name": {
+    "es": "Graz'zt",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "caótico malvado",
+    "en": ""
+  },
+  "armorClass": 20,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "346 (33d10 + 165)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 15,
+    "con": 21,
+    "int": 23,
+    "wis": 21,
+    "cha": 26
+  },
+  "savingThrows": {
+    "es": "Des +9, Con +12, Sab +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +15, Percepción +12, Perspicacia +12, Persuasión +15",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; contundente, cortante y perforante de ataques no mágicos; asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión verdadera 36 m, Percepción pasiva 22",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "24",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Graz'zt puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "Graz'zt tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "Graz'zt realiza dos ataques con Oleada de Aflicción. Puede sustituir un ataque por un uso de lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Oleada de Aflicción (espadón)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +13 a impactar, alcance 3 m, un objetivo. Impacto: 20 (4d6 +6) de daño de fuerza más 14 (4d6) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "Graz'zt lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 23): A voluntad: detectar magia, disipar magia, hechizar persona 3/día cada uno: dominar persona, oscuridad, telequinesis, teletransporte 1/día cada uno: dominar monstruo, invisibilidad mejorada",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": ""
+      },
+      "description": {
+        "es": "Graz'zt se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 36 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": ""
+      },
+      "description": {
+        "es": "Graz'zt cambia a una forma que se asemeja a un humanoide Mediano o recupera su verdadera forma. Salvo por el tamaño, su perfil es igual en todas las formas. Cualquier equipo que vista o lleve no se transformará.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Negar conjuro (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "Graz'zt intenta interrumpir un conjuro si puede ver a su lanzador a 18 m o menos de él. Si el conjuro es de nivel 3 o inferior, falla y no tiene efecto. Si el conjuro es de nivel 4 o superior, Graz'zt realiza una prueba de Carisma contra una CD de 10 +el nivel del conjuro. Si la supera, el conjuro falla y no tiene efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "Graz'zt puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. Graz'zt recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atacar",
+        "en": ""
+      },
+      "description": {
+        "es": "Graz'zt realiza un ataque con Oleada de Aflicción. Magia abisal. Graz'zt utiliza su lanzamiento de conjuros o su teletransporte. ¡Baila, títere mío! Una criatura hechizada por Graz'zt a la que este pueda ver debe usar su reacción para moverse hasta su velocidad según le indique Graz'zt.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "La apariencia de este señor demoníaco nos enseña que no todo lo bello es bueno. Cada centímetro de su cuerpo de más de dos metros y medio de altura y cada mirada de sus ojos ardientes promete una mezcla de dolor y placer. Graz'zt puede transformarse a voluntad y adoptar cualquier forma humanoide que le agrade a él o a quienes le miren, y todas son igualmente tentadoras, cada cual a su manera. Sin embargo, en todas sus formas su belleza está impregnada de una maldad sutil que se puede apreciar, por ejemplo, en unos rasgos que reflejan crueldad o en los seis dedos de sus manos y pies.\n\nGraz'zt se rodea de los objetos más refinados y de los sirvientes más atractivos, y se engalana con sedas y cueros de factura llamativa e inquietante. Su guarida y las de sus sectarios son templos del placer en los que nada está prohibido salvo la moderación y la bondad.\n\nLas sectas que le rinden culto son sociedades secretas de hedonismo que suelen usar su desenfreno para subyugar a otros mediante chantajes, adicciones y manipulación. A sus citas secretas van vestidos con máscaras de alabastro con expresiones de éxtasis, atuendos ostentosos y adornos por todo el cuerpo.\n\nAunque prefiere el encanto y la manipulación sutil, Graz'zt es capaz de dar rienda suelta a una violencia terrible si le provocan. Empuña su espadón, Angdrelve, también llamado Oleada de Aflicción, cuya hoja ondulada y afilada rezuma ácido cuando él se lo ordene.\n\nLa guarida de graz'zt\n\nLa guarida principal de Graz'zt es su Palacio Argénteo, una estructura grandiosa de la ciudad de Zelatar, ubicada en el dominio abisal de Azzagrat. Graz'zt despide una influencia demoníaca que toma tma forma física: una onda que deforma la realidad a su alrededor. Si pasa el tiempo suficiente en un lugar concreto, Graz'zt puede alterarlo mediante su poder.\n\nLa guarida de Graz'zt es un templo a la ostentación y el hedonismo. Está adornada profusamente con decoraciones tan suntuosas que incluso el más rico de los mortales quedaría asombrado ante sus excesos. En el interior de las guaridas de Graz'zt, tanto los devotos como los súbditos se ven obligados a saciar el ansia de esplendor de su amo.\n\nAcciones en guarida\n\nEn la posición 20 del orden de iniciativa (perdiendo empates\n\nde iniciativa), Graz'zt puede realizar una de las siguientes\n\nacciones en guarida; no puede realizar la misma acción\n\ndos asaltos seguidos:\n\nConjurar espejos. Las superficies lisas de la guarida\n\nse tornan igual de reflectantes que un espejo pulido.\n\nHasta que use una acción en guarida diferente,\n\nlas criaturas que estén en el interior de la misma\n\ntienen desventaja en las pruebas de Destreza (Sigilo)\n\nrealizadas para esconderse.\n\nOrden imperiosa. Graz'zt lanza el conjuro orden imperiosa\n\na cada criatura de su elección que esté en la guarida.\n\nNo necesita verlas a todas, pero tiene que saber que un\n\nindividuo se encuentra en la guarida para hacerle objetivo.\n\nOrdena lo mismo a todos los objetivos.\n\nEfectos regionales\n\nLa región en la que se encuentra la guarida de Graz'zt\n\nestá alterada por su magia, que provoca uno o más de los\n\nsiguientes efectos:\n\nBestias inquietas. Las bestias salvajes a 9 km o menos\n\nde la guarida se pelean y aparean frecuentemente,\n\ncomo si estuvieran en época de celo.\n\nEspejos por doquier. Las superficies planas a 1,5 km\n\no menos de la guarida que estén hechas de piedra o metal\n\nse vuelven muy reflectantes, como si estuvieran pulidas,\n\ny se convierten mágicamente en espejos.\n\nReino cautivador. A 9 km o menos de la guarida,\n\ntodas las pruebas de Sabiduría (Perspicacia) tienen\n\ndesventaja, y todas las pruebas de Carisma (Engaño)\n\ny Carisma (Persuasión) tienen ventaja.\n\nSi Graz'zt muere, estos efectos se desvanecen a lo largo\n\nde ldlO días.\n\nSectarios de graz'zt\n\nGraz'zt otorga capacidades especiales a sus seguidores. Los sectarios pueden obtener el atributo Deleite Doloroso. Los líderes también pueden obtener el atributo Maestro de Placeres.\n\nDeleite Doloroso. Siempre que esta criatura sufra un crítico, puede realizar un ataque con arma cuerpo a cuerpo como reacción.\n\nMaestro de Placeres. Como reacción al recibir daño, esta criatura puede otorgarse mágica mente S puntos de golpe temporales a sí misma y a hasta tres aliados que estén a 9 m o menos de ella.\n\nI51",
+    "en": ""
+  },
+  "source": "multiverso"
+}

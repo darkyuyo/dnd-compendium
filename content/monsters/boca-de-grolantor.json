@@ -1,0 +1,98 @@
+{
+  "id": "monster-boca-de-grolantor",
+  "slug": "boca-de-grolantor",
+  "name": {
+    "es": "Boca de Grolantor",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Gigante (gigante de las calinas)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "105 (10d12 + 40)",
+  "speed": {
+    "es": "1S m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 10,
+    "con": 18,
+    "int": 5,
+    "wis": 7,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Percepción +1",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "gigante",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Boca del Caos",
+        "en": ""
+      },
+      "description": {
+        "es": "El gigante es inmune al conjuro confusión. En cada uno de sus turnos, utiliza todo su movimiento para llegar hasta la criatura más cercana o aquello que perciba como alimento. Tira 1d10 al principio de cada turno del gigante para determinar su acción de ese turno: 1-3: el gigante da tres puñetazos a una criatura aleatoria a su alcance. Si no hay ninguna criatura a su alcance, el gigante monta en cólera y obtiene ventaja en todas las tiradas de ataque hasta el final de su siguiente turno. 4-S: el gigante da un puñetazo a cada criatura a su alcance. Si no hay ninguna criatura a su alcance, se da el puñetazo a sí mismo. 6-7: el gigante realiza un ataque de mordisco contra una criatura aleatoria a su alcance. Si no hay ninguna criatura a su alcance, pone los ojos en blanco y queda aturdido hasta el principio de su siguiente turno. 8-10: el gigante realiza un ataque de mordisco y da dos puñetazos a una criatura aleatoria a su alcance. Si no hay ninguna criatura a su alcance, el gigante monta en cólera y obtiene ventaja en todas las tiradas de ataque hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, una criatura. Impacto: 1 5 (3d6 + S) de daño perforan te y el gigante recupera mágica mente una cantidad de puntos de golpe igual al dai'lo infligido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Puñetazo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 3 m, un objetivo. Impacto: 18 (3d8 + S) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los gigantes de las colinas consumen alimentos podridos y cadáveres de animales enfermos con el entusiasmo de niños al comerse el postre, pero rara vez les pasa algo por estos hábitos alimentarios. Cuando alguien de su especie no es capaz de retener la comida, los gigantes de las colinas devotos del dios Grolantor lo toman como el portador de un mensaje de la deidad.\n\nLos compatriotas del gigante enfermo lo separan del resto de la comunidad y, con frecuencia, lo encierran en una jaula o lo atan a un poste. Un sacerdote de Grolantor visita a d iario al gigante famélico y trata de leer augurios en los charcos de bilis que ha vomitado. Si se le pasa pronto la enfermedad, le permitirán volver con el resto. Si no, se le dejará pasar hambre hasta llegar a desesperación para que el hambre de Grolantor pueda recibir una boca en el mundo.\n\nUna boca de Grolantor se venera como si fuera una personifi cación sagrada de la angustiosa hambre del dios. A diferencia del típi co gigante de las co linas aletargado, una b o ca de Grolantor es delgada como un galgo, despierta como un pájaro y siempre está inquieta. Las bo cas se mantienen to do el tiempo encarceladas o encadenadas, ya que si las dejaran sueltas, seguramente matarían a cualquiera que se encontraran antes de lograr abatirlas o escaparían dejando tras de si u na masacre. Las únicas veces en que se deja sueltas a las bocas de Grolantor es durante una guerra, un asalto a un asentamiento enemigo o como último recurso de defensa por parte de los creyentes de Grolantor. Cuando una boca de Grolantor ha matado y comido a suficientes enemigos, se desmayará entre los restos ensangrentados de sus víctimas, lo que permitirá volver a capturarla con facilidad.\n\nUn boda k son los restos inmortales de alguien que adoraba a Orcus (que aparece en este libro). Carente de vida y alma, solo existe para provocar la muerte.\n\nUn adorador de Orcus puede realizar votos rituales mientras marca a cuchillo el símbolo del señor demoníaco en su pecho, sobre el corazón. El poder de Orcus fustiga el cuerpo, la mente y el alma y deja tan solo un cascarón consciente que consume la energía vital que tiene cerca. La mayoría de los bodaks surgen de esta manera y luego son desatados para extender la muerte en nombre de Orcus.\n\nLos bodaks son extensiones de la voluntad de Orcus fuera del Abismo y sirven a los objetivos del príncipe demoníaco y a otros de sus esbirros. Orcus puede recordar todo lo que un boda k vea o escuche. Si así lo decide, puede hablar a través de un bodak para dirigirse a sus enemigos o a sus seguidores directamente.\n\nUn boda k conserva impresiones vagas de su vida pasada. Busca a sus antiguos aliados y enemigos por igual para destruirlos y su alma deforme pretende borrar todo lo relacionado con su vida anterior. Los esbirros de Orcus son la única excepción a esta compulsión, ya que los bodaks los reconocen como almas afines y los libran de su ira. Cualquiera que conociese a la persona antes de su transformación en bodak puede reconocer gestos u otros indicios sutiles de su identidad original.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "monster-mago-adivino",
+  "slug": "mago-adivino",
+  "name": {
+    "es": "Mago adivino",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 12,
+  "armorNote": {
+    "es": "1 S con armadura de mago",
+    "en": ""
+  },
+  "hitPoints": "90 (20d8)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 14,
+    "con": 11,
+    "int": 18,
+    "wis": 12,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Int +7, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +7, Historia +7",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "cuatro idiomas cualesquiera",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El adivino hace tres ataques con su estallido arcano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido arcano",
+        "en": ""
+      },
+      "description": {
+        "es": "A toque de conjuro cuerpo a cuerpo o a distancia: +7 a impactar, alcance 1,5 m o 36 m a distancia, un objetivo. Impacto: 20 (3d10 +4) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El adivino lanza uno de los siguientes conjuros. que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 1 S): A voluntad: luz, mano de mago, mensaje, prestidigitación 2/día cada uno: armadura de mago, detectar magia, detectar pensamientos, enlace telepático de Rary, localizar objeto, ojo arcano, relámpago, volar 1/día: visión veraz",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Revelación abrumadora (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El adivino crea mágicamente una explosión de luz en una esfera de 3 m de radio centrada en un punto a 36 m o menos de él. Todas las criaturas situadas en esa zona deberán hacer una tirada de salvación de Sabiduría con CD 15. Si la fallan, recibirán 45 (10d8) de daño psíquico y quedarán aturdidas hasta el final del siguiente turno del adivino. Si la superan, sufrirán la mitad del daño y no quedarán aturdidas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Presagio (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando el adivino o una criatura que pueda ver realice una tirada de ataque, una tirada de salvación o una prueba de característica, el adivino tirará 1d20 y elegirá si quiere utilizar esa tirada en lugar del resultado de la tirada de ataque, la tirada de salvación o la prueba de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los maestros ladrones son conocidos por perpetrar golpes arriesgados. Su reputación tiende a romantizarse. Un maestro ladrón podría \"retirarse\" del trabajo sucio para dirigir un gremio de ladrones, poner en marcha alguna empresa tapadera o disfrutar de una tranquila vida llena de lujos.\n\nCuando un maestro ladrón consigue dar un golpe complicado, suele dejar en el lugar de los hechos una señal de visita para mofarse de sus víctimas. Puedes tirar en la tabla \"Señales de visita de maestro ladrón\" para determinar lo que deja a su paso.\n\nSeñales de visita de maestro ladrón\n\nd10: Señal de visita\n\n• 1. Un pequeño gato de papel doblado.\n\n• 2. Una pluma roja de pájaro.\n\n• 3. Un pétalo de rosa.\n\n• 4. Una figurilla hecha con ramas e hilo.\n\n• 5. Una notita en la que pone: \"¡Ha sido divertido!\" con letra bonita.\n\n• 6. Una cuenta de cristal que parece un ojo.\n\n• 7. Cáscaras de pistacho.\n\n• 8. Dos naipes apoyados el uno contra el otro, como una tienda de campaña.\n\n• 9. Una moneda sin valor con la marca de un mordisco.\n\n• 10. Un dibujo en tiza o carbón de un antifaz. Los magos buscan el poder mágico mediante el estudio de textos arcanos. Algunos recorren el mundo en busca de grimorios esotéricos, mientras que otros instruyen a magos inferiores o colaboran con compañeros para crear nuevos conjuros.\n\nMago adivino\n\nLos adivinos ven el futuro y saben que el conocimiento es poder. Pueden parecer distantes y misteriosos, insinuando presagios y secretos, o ser sabelotodos que revelan conocimientos para mejorar su propio estatus.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

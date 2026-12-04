@@ -1,0 +1,119 @@
+{
+  "id": "monster-dybbuk",
+  "slug": "dybbuk",
+  "name": {
+    "es": "Dybbuk",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 14,
+  "hitPoints": "37 (5d8 + 15)",
+  "speed": {
+    "es": "O m, volar 12 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 19,
+    "con": 16,
+    "int": 16,
+    "wis": 15,
+    "cha": 14
+  },
+  "skills": {
+    "es": "Engaño +6, Intimidación +4, Percepción +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "ácido, frío, fuego, relámpago, trueno; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; agarrado, apresado, asustado, cansancio, derribado, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 36 m, Percepción pasiva 14",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, común, telepatía 36 m",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Movimiento Incorpóreo",
+        "en": ""
+      },
+      "description": {
+        "es": "El dybbuk puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El dybbuk tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 13 (2d8 +4) de daño necrótico. Si el objetivo es una criatura, sus puntos de golpe máximos también se reducen en 3 (1d6). la reducción dura hasta que el objetivo finalice un descanso corto o largo. El objetivo muere si sus puntos de golpe máximos se reducen a 0.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El dybbuk lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12): A voluntad: puerta dimensional 3/día: fuerzo fantasmal Poseer cadáver (recarga 6). El dybbuk se desvanece y posee un cadáver intacto a 1,5 m o menos de él que sea de una bestia o humanoide de tamaño Grande o más pequeño. El dybbuk obtiene 20 puntos de golpe temporales. El tamaño del dybbuk pasa a ser el del cadáver que controle y no puede usar su Movimiento Incorpóreo. Por lo demás, su perfil no cambia. La posesión dura hasta que el dybbuk pierda sus puntos de golpe temporales o le ponga fin como acción adicional. Cuando la posesión finaliza, el dybbuk aparece en un espacio sin ocupar a 1,5 m del cadáver.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Controlar cadáver",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras el dybbuk esté poseyendo un cadáver, puede hacer algo inquietante con él, como vomitar sangre, girar la cabeza por completo o caminar a dos patas si es un cuadrúpedo. Cualquier bestia o humanoide que presencie estos actos deberá superar una tirada de salvación de Sabiduría con CD 12 o quedará asustado del dybbuk durante 1 minuto. Una criatura asustada puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Las criaturas que superen una tirada de salvación contra esta habilidad serán inmunes a sus efectos durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los dybbuks son demonios que aterrorizan a los mortales del Plano Material poseyendo cadáveres y dándoles una apariencia de vida, tras lo cual los usan para llevar a cabo todo tipo de actividades sórdidas.\n\nEn su forma natural, los dybbuks se asemejan a medusas voladoras translúcidas que arrastran sus largos tentáculos al moverse por el aire. Sin embargo, rara vez se dejan ver así, pues prefieren poseer un cadáver que juzguen apto para desplazarse, despertando al cuerpo de la muerte. A los dybbuks les produce una gran satisfacción aterrorizar a otras criaturas haciendo que el cuerpo que han poseído cometa actos grotescos, como vomitar sangre, expulsar montones de gusanos vivos y retorcer sus extremidades de formas imposibles mientras se arrastran por el suelo.\n\nII3",
+    "en": ""
+  },
+  "source": "multiverso"
+}

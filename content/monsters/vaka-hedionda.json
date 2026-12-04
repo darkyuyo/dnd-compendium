@@ -1,0 +1,80 @@
+{
+  "id": "monster-vaka-hedionda",
+  "slug": "vaka-hedionda",
+  "name": {
+    "es": "Vaka hedionda",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (ganado)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "sin alineamiento",
+    "en": ""
+  },
+  "armorClass": 10,
+  "hitPoints": "15 (2d10 + 4)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 10,
+    "con": 14,
+    "int": 2,
+    "wis": 10,
+    "cha": 4
+  },
+  "resistances": {
+    "es": "frfo, fuego, veneno",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 10 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Hedor",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que no sea una vaka hedionda que empiece su turno a 1,5 m o menos de la va ka hedionda deberá superar una tirada de salvación de Constitución con CD 12 o quedará envenenada hasta el principio del siguiente turno de la criatura. Si supera la tirada de salvación, la criatura será inmune al Hedor de todas las va kas hediondas durante 1 hora.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cornada",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d6 +4) de daño perforante. Si la vaka hedionda recorre al menos 6 m en línea recta hacia el objetivo justo antes del impacto, le inflige 7 (2d6) de daño perforante adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "En el multiverso hay muchos tipos de ganado, tanto domesticado como en estado salvaje. En muchas culturas, el ganado es casi como la familia para la gente que cuida de él.\n\nLos bueyes son ganado doméstico que se cría para producir leche y carne o para ejercer de animales de tiro. Muchas culturas incorporan al buey tanto a su trabajo como en su dieta.\n\nVaka hedionda\n\nLas vakas hediondas son bisontes deformes cuyo origen se encuentra en los Planos Inferiores. Estas criaturas de\n\nrgo color naranja y verde se defienden exudando un miasma tan repugnante que llega a ser tóxico. Algunos magos malévolos y crueles han invocado vakas hediondas al Plano Material, disfrazándolas de bueyes, y han soltado a estos bisontes infernales en aldeas inocentes.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

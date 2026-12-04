@@ -1,0 +1,114 @@
+{
+  "id": "monster-neotelido",
+  "slug": "neotelido",
+  "name": {
+    "es": "Neotélido",
+    "en": ""
+  },
+  "size": {
+    "es": "Gargantuesca,",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "232 (15d20 + 75)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 27,
+    "dex": 7,
+    "con": 21,
+    "int": 3,
+    "wis": 16,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Int +1, Sab +8, Car +6",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 36 m (ciego más allá de este radio), Percepción pasiva 13 ldiomas:-",
+    "en": ""
+  },
+  "languages": {
+    "es": "—",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El neotélido tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sentir Criaturas",
+        "en": ""
+      },
+      "description": {
+        "es": "El neotélido detecta la presencia de criaturas a 1,5 km o menos de él que tengan una puntuación de Inteligencia de 4 o más. Conoce la distancia a la que está cada criatura y la dirección en la que se halla, además de su puntuación de Inteligencia, pero no percibe nada más. Una criatura protegida por los conjuros indetectable, mente en blanco o similares evitará ser detectada de esta manera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Tentáculos",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +13 a impactar, alcance 4,5 m, un objetivo. Impacto: 21 (3d8 +8) de daño contundente más 11 (2d10) de daño psíquico. Si el objetivo es una criatura Grande o más pequeña, deberá superar una tirada de salvación de Fuerza con CD 18 o será engullida por el neotélido. Una criatura engullida está cegada y apresada, tiene cobertura completa contra los ataques y otros efectos fuera del neotélido y sufre 21 (6d6) de daño de ácido al principio de cada uno de los turnos del neotélido. Si el neotélido sufre 30 de daño o más en un solo turno por parte de una criatura que esté dentro de él, deberá superar una tirada de salvación de Constitución con CD 18 al final de ese turno o regurgitará a todas las criaturas engullidas, que caen derribadas en un espacio a 3 m o menos del neotélido. Si el neotélido muere, una criatura engullida dejará de estar apresada por él y podrá gastar 6 m de movimiento para escapar del cadáver, del que saldrá derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento ácido (recarga S-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El neotélido exhala ácido en un cono de 18 m. Todas las criaturas situadas en la zona deberán hacer una tirada de salvación de Destreza con CD 18; sufrirán 35 (1 Od6) de daño de ácido si la fallan o la mitad del daño si la superan.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros (psiónica)",
+        "en": ""
+      },
+      "description": {
+        "es": "El neotélido lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 16): A voluntad: levitar 1/día cada uno: confusión, romper la mente, telequinesis",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un neotélido es una especie de gusano cubierto de baba de un tamaño descomunal que nace como resultado de un ciclo reproductivo de los azotamentes que salió terriblemente mal. Cuando una colonia de ilícidos se desmorona, normalmente tras un asalto externo, y matan al cerebro anciano (aparece en este libro), los renacuajos de la colonia se ven de pronto liberados de su destino. Dejan de ser comida, pero sus cuidadores tampoco los siguen alimentando. Movidos por un hambre imperiosa, comienzan a devorarse los unos a los otros y solo un renacuajo de los miles del estanque de la colonia sobrevive y emerge como neotélido.\n\nLos neotélidos no conocen nada más allá de su existencia depredadora. Merodean por los pasajes subterráneos y usan sus capacidades psiónicas rudimentarias para buscar cerebros e incapacitarlos con el fin de saciar su hambre constante, lo que les vuelve cada vez más agresivos. Estas criaturas usan los conductos de sus tentáculos para segregar enzimas capaces de disolver los tejidos, con las que reducen a sus víctimas a simples charcos de cieno y de las que solo se salvan los cerebros palpitantes. No conocen su vínculo con los ilícidos, así que no hacen distinciones con ellos cuando cazan.\n\nLos awtamentes consideran a los neotélidos peligrosas abominaciones. Por eso, con el fin de evitar esta amenaza, suelen comer o destruir a cualquier renacuajo que crezca un poco más de la cuenta sin haber sido implantado en un cerebro. Los neotélidos no son lo bastante inteligentes para que los detecten los cerebros ancianos, así que los azotamentes permanecen siempre alerta ante la mínima señal de su presencia y organizan partidas de caza para exterminar cualquiera de estos gusanos asesinos que encuentren.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

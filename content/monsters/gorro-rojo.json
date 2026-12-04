@@ -1,0 +1,114 @@
+{
+  "id": "monster-gorro-rojo",
+  "slug": "gorro-rojo",
+  "name": {
+    "es": "Gorro rojo",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeño,",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótico malvado",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "45 (6d6 + 24)",
+  "speed": {
+    "es": "7,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 13,
+    "con": 18,
+    "int": 10,
+    "wis": 12,
+    "cha": 9
+  },
+  "skills": {
+    "es": "Atletismo +6, Percepción +3",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 13",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, silvano",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Botas de Hierro",
+        "en": ""
+      },
+      "description": {
+        "es": "El gorro rojo tiene desventaja en las pruebas de Destreza (Sigilo).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuerza Desproporcionada",
+        "en": ""
+      },
+      "description": {
+        "es": "En los agarres, el gorro rojo se considera Mediano. Además, empuñar un arma pesada no impone desventaja en sus tiradas de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El gorro rojo realiza tres ataques con su hoz retorcida.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoz retorcida",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance l,5 m, un objetivo. Impacto: 9 (2d4 +4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Persecución férrea",
+        "en": ""
+      },
+      "description": {
+        "es": "El gorro rojo se mueve hasta su velocidad hacia una criatura que pueda ver y le da una patada con sus botas de hierro. El objetivo deberá superar una tirada de salvación de Destreza con CD 14 o sufrirá 20 (3d10 +4) de daño contundente y será derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Un gorro rojo es una criatura feérica homicida que nace del ansia de sangre. Aunque son pequeños, tienen una fuerza formidable que emplean para cazar y matar sin vacilación ni arrepentimiento.\n\nEn los Parajes Feéricos o los lugares donde ese plano toca el mundo material en una travesía feérica, si una criatura consciente actúa movida por un deseo intenso de derramar sangre, uno o varios gorros rojos podrían aparecer en el lugar en que la sangre de la persona asesinada empapa el suelo. Al principio, un gorro rojo que está naciendo tiene el aspecto de un hongo ensangrentado cuyo sombrerete empieza a asomar del suelo. Cuando un rayo de luna lo roza, de la tierra emerge una criatura que recuerda a un gnomo arrugado y demasiado pequeño con joroba y complexión fibrosa. La criatura lleva un gorro puntiagudo de cuero, ropa de un material similar, unas pesadas botas de hierro y una pesada arma con filo. Desde el momento en que un gorro rojo despierta, su único deseo es matar y tratará de satisfacerlo constantemente.\n\nLos gorros rojos carecen de sutileza. Su objetivo en la vida son los enfrentamientos directos y el caos del combate mortal. Aunque quieran ser sigilosos, sus botas de hierro les obligan a dar pasos pesados y estruendosos. Sin embargo, cuando un gorro rojo está cerca de una posible presa, es capaz de acortar la distancia a toda velocidad y blandir su arma antes de que el objetivo pueda reaccionar.\n\nEl deseo de matar de los gorros rojos procede de su voluntad por sobrevivir. Para preservar su existencia antinatural, deben empapar sus gorros en la sangre fresca de sus víctimas. Cuando los gorros rojos nacen, sus sombreros están cubiertos de sangre húmeda y saben que, si no la reponen al menos una vez cada tres días, desaparecerán como si nunca hubiesen existido.\n\nAlgunos gorros rojos pueden percibir al ser cuyos actos homicidas causaron su nacimiento. Normalmente, utilizan esta conexión innata para encontrar a su creador y convertirlo en su primera víctima, aunque también podrían tratar de localizarlo para deleitarse con la proximidad de un espíritu afín. Aunque los gorros rojos no suelen trabajar en grupo, un único responsable de la creación de varios gorros rojos en el mismo lugar podría atraer a todo un grupo para servirle como cómplices e imitar la obra homicida del individuo. Algunas sagas y magos malvados conocen los métodos para invocar a los gorros rojos de los Parajes Feéricos y organizarlos en grupos para que actúen como siervos siniestros.\n\nDe cualquier forma, si un gorro rojo colabora con otros seres, exige que le paguen con víctimas. Un patrón que trate de reprimir la necesidad natural de sangre de un gorro rojo se arriesga a convertirse en su siguiente objetivo.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

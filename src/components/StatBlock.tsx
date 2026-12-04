@@ -61,6 +61,7 @@ export async function StatBlock({ monster, locale }: Props) {
         <p>
           <strong className="text-[var(--stat-label)]">{m("armorClass")}</strong>{" "}
           {monster.armorClass}
+          {monster.armorNote ? ` (${t(monster.armorNote, locale)})` : null}
           {monster.initiative ? (
             <>
               <span className="mx-2 text-[var(--stat-muted)]">·</span>

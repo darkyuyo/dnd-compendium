@@ -1,0 +1,118 @@
+{
+  "id": "monster-gish-githyanki",
+  "slug": "gish-githyanki",
+  "name": {
+    "es": "Gish githyanki",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Humanoide (gith, mago)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "cualquier alineamiento",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "media armadura",
+    "en": ""
+  },
+  "hitPoints": "130 (20d8 + 40)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 15,
+    "con": 14,
+    "int": 16,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Con +6, Int +7, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +6, Perspicacia +6, Sigilo +6",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "gith",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El githyanki o bien realiza tres ataques con su espada larga o su descarga telequinética, o bien realiza uno de esos ataques y utiliza su lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d8 +3) de daño cortante u 8 (1d10 +3) de daño cortante si se usa a dos manos, más 22 (5d8) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga telequinética",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +7 a impactar, alcance 36 m, un objetivo. Impacto: 28 (8d6) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros (psiónico)",
+        "en": ""
+      },
+      "description": {
+        "es": "El githyanki lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 15): A voluntad: luz, mano de mago (la mano es invisible), mensaje 3/día cada uno: bola de Juego, indetectable (solo lanzador), invisibilidad 1/día cada uno: desplazamiento entre planos, puerta dimensional, telequinesis",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso astral (recarga 4-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El githyanki se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 9 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los githyankis descienden de un pueblo antiguo y comparten linaje con los githzerais (aparecen en este libro). Estos seres altos y demacrados tienen poderes psiónicos formidables y habitan principalmente en el Plano Astral. Entre los githyankis más conocidos se encuentran los belicosos seguidores de la reina liche Vlaakith, que siembran el terror por todo el Plano Astral y hacen incursiones en otros planos para hacerse con magia y riquezas de todo el multiverso.\n\nGish githyanki\n\nUn gish combina sus competencias mágicas con la maestría de la espada, lo que hace de él un adversario temible en la batalla. Sus habilidades especializadas son perfectas para llevar a cabo asesinatos, incursiones y actos de espionaje.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

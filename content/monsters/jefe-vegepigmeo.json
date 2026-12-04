@@ -1,0 +1,128 @@
+{
+  "id": "monster-jefe-vegepigmeo",
+  "slug": "jefe-vegepigmeo",
+  "name": {
+    "es": "Jefe vegepigmeo",
+    "en": ""
+  },
+  "size": {
+    "es": "Pequeña,",
+    "en": ""
+  },
+  "type": {
+    "es": "Planta",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutral",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "33 (6d6 + 12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 14,
+    "con": 14,
+    "int": 7,
+    "wis": 12,
+    "cha": 9
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "relámpago; perforante",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 13",
+    "en": ""
+  },
+  "languages": {
+    "es": "vegepigmeo",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Camuflaje Vegetal",
+        "en": ""
+      },
+      "description": {
+        "es": "El vegepigmeo tiene ventaja en las pruebas de Destreza (Sigilo) que haga en cualquier terreno con abundante vegetación que lo oculte.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": ""
+      },
+      "description": {
+        "es": "El vegepigmeo recupera 5 puntos de golpe al principio de su turno. Si recibe daño de frío, de fuego o necrótico, este atributo no funcionará al principio de su siguiente turno. El vegepigmeo solo morirá si empieza su turno con O puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El vegepigmeo realiza dos ataques con sus garras o dos ataques cuerpo a cuerpo con su lanza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d6 +2) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo o a distancia: +4 a impactar, alcance 1,5 m o 6j18 m a distancia, un objetivo. Impacto: 5 (1d6 +2) de daño perforante o 6 (1 d8 +2) de daño perforante si se usa a dos manos en un ataque cuerpo a cuerpo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Esporas (1/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "Una nube de esporas tóxicas de 4,5 m de radio emana del vegepigmeo. Las esporas se esparcen más allá de las esquinas. Todas las criaturas situadas en la zona que no sean plantas deberán superar una tirada de salvación de Constitución con CD 12 o quedarán envenenadas. Un objetivo envenenado de esta manera recibirá 9 (2d8) de daño de veneno al principio de cada uno de sus turnos. El objetivo puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los vegepigmeos son criaturas fungosas que viven en pequeños grupos, cazan para alimentarse y esparcen las esporas con las que se reproducen. También se les llama gente del moho o mohosos y viven en zonas húmedas y oscuras, por lo que normalmente se les ve en el subsuelo o en los bosques donde apenas penetra la luz solar. Los vegepigmeos sienten afinidad por otras plantas y hongos. Por ello, los grupos de vegepígmeos conviven bien con criaturas como los micónidos adultos, los chillones y los hongos violetas (todos aparecen en el Manual de Monstruos).\n\nAunque prefieren comer carne fresca, huesos y sangre, también pueden absorber los nutrientes del suelo y de muchos tipos de materia orgánica, así que rara vez tienen hambre. Pueden sisear y emitir otros sonidos expulsando aire por la boca, pero no pueden hablar en el sentido convencional. Entre ellos, se comunican siseando, haciendo gestos y con golpecitos. Los vegepigmeos no construyen ni fabrican muchas cosas por sí mismos: cualquier equipo que tengan lo adquieren de otras criaturas o lo construyen copiando estructuras simples que hayan visto antes.\n\nJefe vegepigmeo\n\nA medida que un vegepigmeo envejece, se vuelve más fuerte y desarrolla cúmulos de esporas en su cuerpo. Los otros vegepigmeos tratan a estos como jefes. Un jefe puede expulsar sus esporas de repente para infectar a las criaturas cercanas. Si una criatura muere mientras está infectada, su cuerpo produce vegepigmeos de la misma forma que el moho rojizo.\n\nMoho rojizo\n\nPocos saben con certeza de dónde viene el moho rojizo. Un relato histórico habla de que unos aventureros que se encontraban en la sierra descubrieron el moho rojizo y a los vegepigmeos en una peculiar mazmorra de metal llena de vida extraña. Otra historia dice que unos exploradores encontraron el moho rojizo en un cráter que dejó una estrella fugaz, donde el bosque aledaño se había infestado de vegepigmeos.\n\nEl moho solo se encuentra en lugares oscuros, cálidos y húmedos. El moho rojizo que se extiende por un objeto de metal se puede confundir con óxido y se debe superar una prueba de Inteligencia (Naturaleza) o de Sabiduría (Supervivencia) con CD 15 para identificarlo.\n\nCualquier criatura que se acerque a 1,5 m o menos del moho rojizo deberá realizar una tirada de salvación de Constitución con CD 13 mientras el moho expulsa una nube de esporas. Si la falla, la criatura quedará envenenada. Una criatura envenenada de esta manera recibirá 7 (2d6) de daño de veneno al principio de cada uno de sus turnos. La criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Cualquier tipo de magia que neutralice el veneno o cure las enfermedades acaba con la plaga. Si los puntos de golpe de una criatura se reducen a 0 por el moho, esta morirá. Si la criatura muerta es una bestia, un gigante o un humanoide, uno o varios vegepigmeos emergen de su cadáver 24 horas después: si el cuerpo es Pequeño, sale uno; si es Mediano, salen dos; si es Grande, salen cuatro; si es Enorme, salen ocho y si es Gargantuesco, salen dieciséis.\n\nPuede ser complicado acabar con el moho rojizo, ya que las armas y la mayoría de los tipos de daño no surten efecto sobre él. Los efectos que inflijan daño ácido, necrótico o radiante acaban con 30 cm cuadrados de moho rojizo por cada 1 de daño causado. Medio kilo de sal, cuatro litros de alcohol o la magia que cure las enfermedades acaba con el moho rojizo en un cuadrado de terreno de 3 m de lado. La luz del sol mata al moho rojizo que se exponga a ella.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { SearchBar } from "@/components/SearchBar";
 import { FilterChips } from "@/components/FilterChips";
 import type { Locale } from "@/i18n/routing";
+import { isExtraSource, SOURCE_STYLES } from "@/lib/sources";
 
 export type ListItem = {
   slug: string;
@@ -15,6 +16,8 @@ export type ListItem = {
   tag?: string;
   /** Small label after the title, e.g. "Ravenloft". */
   badge?: string;
+  /** Source of the badge, for its colour. */
+  badgeSource?: string;
   href: string;
   filterValues?: Record<string, string>;
 };
@@ -131,7 +134,13 @@ export function FilteredList({
                       {item.title}
                     </span>
                     {item.badge ? (
-                      <span className="shrink-0 rounded-full border border-[#5b2a6e]/30 bg-[#efe4f3] px-1.5 py-px text-[0.65rem] font-bold uppercase tracking-wide text-[#4a1f5c]">
+                      <span
+                        className={`shrink-0 rounded-full border px-1.5 py-px text-[0.65rem] font-bold uppercase tracking-wide ${
+                          item.badgeSource && isExtraSource(item.badgeSource)
+                            ? SOURCE_STYLES[item.badgeSource].badge
+                            : SOURCE_STYLES.ravenloft.badge
+                        }`}
+                      >
                         {item.badge}
                       </span>
                     ) : null}

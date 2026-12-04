@@ -1,0 +1,102 @@
+{
+  "id": "monster-nupperibo",
+  "slug": "nupperibo",
+  "name": {
+    "es": "Nupperibo",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 13,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "11 (2d8 + 2)",
+  "speed": {
+    "es": "6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 11,
+    "con": 13,
+    "int": 3,
+    "wis": 8,
+    "cha": 1
+  },
+  "skills": {
+    "es": "Percepción +1",
+    "en": ""
+  },
+  "resistances": {
+    "es": "ácido, frío Inmunidad a da no: fuego, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "asustado, cegado, envenenado, hechizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 6 m (ciego más allá de este radio), Percepción pasiva 11",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende infernal, pero no puede hablar",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Nube de Alimañas",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura que no sea un diablo que empiece su turno a 6 m o menos de uno o varios nupperibos deberá superar una tirada de salvación de Constitución con CD 11 o recibirá 5 (2d4) de daño de ácido. Una criatura que esté en las zonas de dos o más nupperibos hará la tirada con desventaja.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rastreador Motivado",
+        "en": ""
+      },
+      "description": {
+        "es": "En los Nueve Infiernos, el nupperibo puede rastrear infaliblemente a cualquier criatura que haya sufrido daño de la Nube de Alimañas de un nupperibo durante las 24 horas anteriores.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 6 (1d6 +3) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los Nueve Infiernos no rechazan ningún alma, pero las verdaderamente inútiles (aquellas cuyos actos de maldad en vida fueran obra principalmente del descuido y la inacción) solo pueden convertirse en nupperibos. Estas patéticas criaturas arrastran los pies de un lado a otro y solo están dispuestas a actuar cuando las nubes de alimañas que revolotean a su alrededor encuentran presas que atacar o cuando un poder infernal superior se lo ordena.\n\nIndividualmente, los nupperibos son débiles, pero rara vez están solos y pueden resultar peligrosos cuando forman grupos. Nubes de molestos insectos, estirges (consulta el Manual de Monstruos) y otras alimañas los rodean y conforman una especie de aura terrorífica y apestosa que atormenta a cualquier criatura que no sea un diablo que se acerque.\n\nLo único que entiende un nupperibo es su deseo de destruir a los seres no infernales. En cuanto la nube de alimañas de un nupperibo percibe un posible alimento, cualquier nupperibo que se encuentre cerca perseguirá a la presa incansablemente hasta que ella o los nupperibos mueran o cualquier otra víctima posible se cruce en el camino de los diablos y los distraiga.\n\nLos nupperibos obedecen sin pensar cualquier orden que reciban telepáticamente de otro diablo. Esta lealtad ciega los convierte en las tropas infernales más fáciles de enviar a la batalla, pero su presencia en una legión no sirve para enaltecer su estatus general.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "monster-anatema-yuan-ti",
+  "slug": "anatema-yuan-ti",
+  "name": {
+    "es": "Anatema yuan-ti",
+    "en": ""
+  },
+  "size": {
+    "es": "Enorme",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general neutro/ malvado",
+    "en": ""
+  },
+  "armorClass": 16,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "189 (18d12 + 72)",
+  "speed": {
+    "es": "12 m, nadar 12 m, trepar 12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 23,
+    "dex": 13,
+    "con": 19,
+    "int": 19,
+    "wis": 17,
+    "cha": 20
+  },
+  "skills": {
+    "es": "Percepción +11, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "ácido, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; envenenado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 9 m, visión en la oscuridad 18 m, Percepción pasiva 21",
+    "en": ""
+  },
+  "languages": {
+    "es": "abisal, común, dracónico",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de Ofidiofobia",
+        "en": ""
+      },
+      "description": {
+        "es": "Cualquier criatura a elección del anatema que no sea una serpiente o un yuan-ti y que empiece su turno a 9 m o menos del anatema deberá superar una tirada de salvación de Sabidurfa con CD 17 o quedará asustada de las serpientes y los yuantis. Un objetivo asustado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si un objetivo supera la tirada de salvación o el efecto termina para él, será inmune al aura de este anatema durante las siguientes 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El anatema tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Seis Cabezas",
+        "en": ""
+      },
+      "description": {
+        "es": "El anatema tiene ventaja en las tiradas de salvación para evitar los estados de asustado, aturdido, cegado, ensordecido, hechizado e inconsciente.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple (solo forma de anatema)",
+        "en": ""
+      },
+      "description": {
+        "es": "El anatema realiza dos ataques con sus garras o un ataque con su oleada de mordiscos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Constreñir (solo forma de serpiente)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 4,5 m, una criatura Grande o más pequeña. Impacto: 16 (3d6 +6) de daño contundente más 7 (2d6) de daño de ácido y el objetivo quedará agarrado (CD 16 para escapar). Hasta que el agarre termine, el objetivo estará apresado y recibirá 16 (3d6 +6) de daño contundente más 7 (2d6) de daño de ácido al principio de cada uno de sus turnos. El anatema solo puede constreñir a una criatura a la vez.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra (solo forma de anatema)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance 3 m, un objetivo. Impacto: 13 (2d6 +6) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Oleada de mordiscos (sola formo de anatema)",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con armo cuerpo a cuerpo: +10 a impactar, alcance 3 m, una criatura. Impacto: 27 (6d6 +6) de daño perforante más 14 (4d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros (solo formo de anatema)",
+        "en": ""
+      },
+      "description": {
+        "es": "El anatema lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 17): A voluntad: encantar animal (solo serpientes) 3/día cada uno: enmarañar, oscuridad, polimorfor, sugestión, terror",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": ""
+      },
+      "description": {
+        "es": "El anatema se transforma en una serpiente constrictora Enorme o recupera su verdadera forma. Su perfil es el mismo en todas las formas. Cualquier equipo que vista o lleve no se transformará.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Como pahe de su intento por alcanzar la divinidad, una abominación yuan-ti puede realizar un ritual que, de tener éxito, lo transformará en una forma superior: un anatema yuan-tí. Este ritual exige el sacrificio de cientos de serpientes y requiere que l a abominación se bañe en la sangre de sus enemigos. La transformación es rápida pero dolorosa.\n\nLos anatemas se consideran semidioses en camino de convertirse en divinidades mayores. Exigen obediencia a las criaturas más débiles y emplean todos los recursos a su disposición para combatir contra sus vecinos y conseguir los prisioneros, los sacrificios, la gloria y las riquezas que los anatemas creen que necesitan para alcanzar la auténtica divinidad.\n\nLos anatemas no envejecen, lo que les permite perseguir sus objetivos hasta el final de los días. Los auténticamente poderosos pueden gobernar varias ciudades yuan-ti y tener regiones enteras bajo su control.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

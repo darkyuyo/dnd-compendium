@@ -1,0 +1,173 @@
+{
+  "id": "monster-senor-de-las-calaveras",
+  "slug": "senor-de-las-calaveras",
+  "name": {
+    "es": "Señor de las calaveras",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Muerto viviente (hechicero)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal malvado",
+    "en": ""
+  },
+  "armorClass": 18,
+  "armorNote": {
+    "es": "armadura de placas",
+    "en": ""
+  },
+  "hitPoints": "112 (15d8 + 45)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 16,
+    "con": 17,
+    "int": 16,
+    "wis": 15,
+    "cha": 21
+  },
+  "skills": {
+    "es": "Atletismo +7, Historia +8, Percepción +12, Sigilo +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "frío, necrótico; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, aturdido, cansancio, cegado, ensordecido, envenenado, hechizado, inconsciente",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 22",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos los idiomas que conocía en vida",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el señor de las calaveras sufre un efecto que le permita hacer una tirada de salvación de Destreza para sufrir solo la mitad de dailo, no recibe ningún daño si la supera y solo sufre la mitad si la falla, siempre que no esté incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El sei'lor de las calaveras no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El señor de las calaveras puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Señor de la Tumba",
+        "en": ""
+      },
+      "description": {
+        "es": "Los aliados muertos vivientes del sei'lor de las calaveras tienen ventaja en las tiradas de salvación si están a 9 m o menos de él y recuperan 1d6 puntos de golpe si empiezan su turno en esa zona.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El señor de las calaveras realiza tres ataques con su bastón de hueso o con su rayo letal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón de hueso",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance 1,5 m, un objetivo. Impacto: 7 (1d8 +3) de daño contundente más 21 (6d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo letal",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque de conjuro a distancia: +10 a impactar, alcance 18 m, un objetivo. Impacto: 27 (5d8 + S) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El señor de las calaveras lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 18): A voluntad: mano de mago, mensaje 2/día cada uno: puerta dimensional, terror 1/día cada uno: cono de frío, nube aniquiladora",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El señor de las calaveras puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El señor de las calaveras recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atacar",
+        "en": ""
+      },
+      "description": {
+        "es": "El señor de las calaveras realiza un ataque con su bastón de hueso o con su rayo letal. Moverse. El sei'lor de las calaveras se mueve hasta su velocidad sin provocar ataques de oportunidad. Invocar muertos vivientes (cuesta 2 acciones). El señor de las calaveras invoca hasta cinco esqueletos o zombis (ambos aparecen en el Manual de Monstruos) en espacios sin ocupar a 9 m o menos de él. Permanecen hasta que sean destruidos. Los muertos vivientes invocados de esta manera tiran iniciativa, actúan en el siguiente turno disponible y obedecen al señor de las calaveras. El señor de las calaveras no puede tener al mismo tiempo más de cinco muertos vivientes invocados con esta habilidad.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Los señores de las calaveras se han hecho con el control de vastas regiones del Páramo Sombrío. En estas tierras devastadas libran guerras contra sus rivales, dirigiendo hordas de muertos vivientes para reforzar su dominio. No obstante, el peor enemigo de un señor de las calaveras siempre acaba siendo él mismo, pues es un híbrido compuesto de tres individuos aborrecibles que conspiran constantemente contra los otros dos.\n\nLas luchas internas y la traición dieron vida a los señores de las calaveras. El primero de ellos apareció a raíz del intento de Vecna de conquistar el mundo de Falcongrfs, después de que el vampiro Kas traicionara a Vecna y le hiciera perder el ojo y la mano. Aprovechando esta coyuntura y la confusión resultante, los señores de la guerra de Vecna se alzaron unos contra otros, lo cual terminó frustrando los planes de su señor. Furioso, Vecna reunió a sus generales y capitanes y los fusionó de tres en tres, creando abominaciones obligadas a luchar consigo mismas por toda la eternidad. Desde el exilio a las sombras de los primeros señores de las calaveras, otros han surgido, creados generalmente a partir de otros líderes que traicionaron a sus señores.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

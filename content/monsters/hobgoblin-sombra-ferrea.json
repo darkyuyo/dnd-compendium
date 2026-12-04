@@ -1,0 +1,124 @@
+{
+  "id": "monster-hobgoblin-sombra-ferrea",
+  "slug": "hobgoblin-sombra-ferrea",
+  "name": {
+    "es": "Hobgoblin sombra férrea",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Feérico (trasgo)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal neutral",
+    "en": ""
+  },
+  "armorClass": 15,
+  "armorNote": {
+    "es": "Defensa sin Armadura",
+    "en": ""
+  },
+  "hitPoints": "32 (5d8 + 10)",
+  "speed": {
+    "es": "12m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 16,
+    "con": 15,
+    "int": 14,
+    "wis": 15,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Acrobacias +5, Atletismo +4, Sigilo +5",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 12",
+    "en": ""
+  },
+  "languages": {
+    "es": "común, goblin",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Defensa sin Armadura",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras el hobgoblin no lleve armadura ni porte escudo, su CA incluye su modificador por Sabiduría.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El hobgoblin realiza cuatro ataques, cada uno de los cuales puede ser un ataque sin armas o con su dardo. También puede usar su paseo en las sombras una vez, ya sea antes o después de uno de los ataques.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ataque sin armas",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d4 +3) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Dardo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma a distancia: +5 a impactar, alcance 6/18 m, un objetivo. Impacto: 5 (1d4 +3) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": ""
+      },
+      "description": {
+        "es": "El hobgoblin lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 12): A voluntad: ilusión menor, prestidigitación 1/día cada uno: disfrazarse, hechizar persona, imagen silenciosa",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Paseo en las sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "El hobgoblin se teletransporta, junto con cualquier equipo que vista o lleve consigo, hasta 9 m a un espacio sin ocupar que pueda ver. Tanto el espacio de partida como el de destino deben estar con luz tenue o en la oscuridad.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los hobgoblins sombras férreas son artistas marciales al servicio de cortes feéricas y mortales como policía secreta, exploradores y asesinos. Se dedican a espiar para descubrir intrigas, rebeliones y traiciones, y solucionan estos problemas sin el menor asomo de piedad. Tienen una agilidad y resistencia solo igualadas por su férreo compromiso con la voluntad de sus amos y combinan de forma mortífera la lucha sin armas y la magia de las sombras para engañar y derrotar a sus enemigos. Mientras están en misiones secretas, llevan máscaras monstruosas para ocultar su identidad e infundir miedo a sus enemigos.\n\nLas sombras férreas se suelen reclutar de las filas de los ejércitos de hobgoblins de los Parajes Feéricos o entre los hobgoblins que llevan siglos residiendo en el Plano Material.\n\nLos candidatos se someten a una serie de pruebas diseñadas para revelar cualquier indicio de traición. Los que no las superan son asesinados; los que sí, reciben una f͡ rmación secreta en las artes de la magia y el sigilo. Este adoctrinamiento es un proceso lento y arduo. Muchos aspirantes no lo terminan, y pueden pasar años y años hasta que las sombras férreas acepten a alguien nuevo en sus filas. Cuando el entrenamiento de un recluta finaliza, se le encomiendan asesinatos y misiones de espionaje.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

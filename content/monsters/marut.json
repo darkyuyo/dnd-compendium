@@ -1,0 +1,156 @@
+{
+  "id": "monster-marut",
+  "slug": "marut",
+  "name": {
+    "es": "Marut",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Autómata (inevitable)",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general legal neutral",
+    "en": ""
+  },
+  "armorClass": 22,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "432 (32d10 + 256)",
+  "speed": {
+    "es": "12 m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 28,
+    "dex": 12,
+    "con": 26,
+    "int": 19,
+    "wis": 14,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Int +12, Sab +10, Car +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +12, Percepción +10, Perspicacia +10",
+    "en": ""
+  },
+  "resistances": {
+    "es": "trueno; contundente, cortante y perforante de ataques no mágicos",
+    "en": ""
+  },
+  "immunities": {
+    "es": "veneno; asustado, envenenado, hechizado, inconsciente, paralizado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva 20",
+    "en": ""
+  },
+  "languages": {
+    "es": "todos pero no suele hablar",
+    "en": ""
+  },
+  "challengeRating": "25",
+  "proficiencyBonus": "+8",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma Inmutable",
+        "en": ""
+      },
+      "description": {
+        "es": "El marut es inmune a cualquier conjuro o efecto que fuera a alterar su forma.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza Inusual",
+        "en": ""
+      },
+      "description": {
+        "es": "El marut no necesita aire ni comida ni bebida y tampoco necesita dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Legendaria (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El marut puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia Mágica",
+        "en": ""
+      },
+      "description": {
+        "es": "El marut tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El marut realiza dos ataques con su golpe infalible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe infalible",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: impacto automático, alcance 1,5 m, un objetivo. Impacto: 60 de daño de fuerza y el objetivo será empujado hasta 1,5 m respecto al marut si es Enorme o más pequeño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desplazamiento entre planos (3/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El marut lanza el conjuro de desplazamiento entre planos, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica. El marut puede lanzar el conjuro de forma normal o lanzarlo sobre una criatura reticente que pueda ver a 18m o menos de él. Si elige la segunda opción, la criatura objetivo deberá superar una tirada de salvación de Carisma con CD 20 o será desterrada a un drculo de teletransportación del Salón de la Concordancia de Sigil.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Edicto llameante (recarga 5-6)",
+        "en": ""
+      },
+      "description": {
+        "es": "El torso del marut emana energía arcana en un cubo de 18 m. Todas las criaturas situadas en la zona reciben 45 de daño radiante. Las criaturas que reciban cualquier cantidad de este daño deberán superar una tirada de salvación de Sabiduría con CD 20 o quedarán aturdidas hasta el final del siguiente turno del marut.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Las máquinas de fuego infernal son armas de destrucción semiautónomas. Los amnizus (aparecen en este libro) y otros generales diabólicos reservan estos autómatas para rechazar incursiones de demonios o cruzados mortales. Sin embargo, hay ocasiones en que uno de estos híbridos mágico-mecánicos escapa, enloquecido por su ansia de destrucción.\n\nLas máquinas de fuego infernal tienen diversas formas, pero todas comparten el mismo propósito: arrollar oleadas de enemigos. No pueden emplear sutilezas ni engaños, pero su capacidad destructiva es inmensa.\n\nLas criaturas mortales aniquiladas por estas máquinas están condenadas a unirse a las legiones infernales en cuestión de horas a menos que un poderoso experto en magia intervenga por ellas. Pocas cosas complacerían más a los archiduques de los Nueve Infiernos que modificar esta magia para poder \"reclutar\" también a Jos demonios abatidos, pero hasta el momento no han descubierto el modo de hacerlo.\n\nLos inevitables son seres casi imparables que tienen un único objetivo: hacer cumplir los contratos firmados en el Salón de la Concordancia de la ciudad de Sigil. Primus, el líder de los modrons, creó a los maruts y a otros inevitables para poner orden en los tratos entre el pueblo planar. Una amplia variedad de criaturas diversas, yugoloths incluidos, formalizarán contratos con los inevitables si lo piden.\n\nEl Salón de la Concordancia es una embajada de la ley pura que se encuentra en Sigil, la Ciudad de las Puertas. En este salón, las partes que aceptan unas condiciones mutuas (y que pagan el oro necesario para ello al kolyarut, un ente mecánico de jurisprudencia absoluta) pueden obtener su contrato grabado en una hoja de oro que se coloca en el torso de un marut. Desde ese momento y hasta que finalice el contrato, el marut está obligado a hacer cumplir las condiciones del mismo y castigará a cualquiera de las partes que las incumpla. Un marut solo empleará la fuerza letal si un contrato así lo exige, si este se incumple totalmente o si lo atacan.\n\nA los inevitables no les importa en absoluto la intención del contrato, sino solo la letra. El marut hace cumplir lo que está plasmado, no lo que se pretendía o lo que se supone que debería entenderse de sus cláusulas. El kolyarut rechaza los contratos cuyas cláusulas sean imprecisas, contradictorias o no se puedan hacer cumplir. Independientemente de eso, le es indiferente si las dos partes son conscientes o no del acuerdo al que están llegando.",
+    "en": ""
+  },
+  "source": "multiverso"
+}

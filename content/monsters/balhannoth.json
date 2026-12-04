@@ -1,0 +1,133 @@
+{
+  "id": "monster-balhannoth",
+  "slug": "balhannoth",
+  "name": {
+    "es": "Balhannoth",
+    "en": ""
+  },
+  "size": {
+    "es": "Grande",
+    "en": ""
+  },
+  "type": {
+    "es": "Aberración",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 17,
+  "armorNote": {
+    "es": "armadura natural",
+    "en": ""
+  },
+  "hitPoints": "114 (12d10 + 48)",
+  "speed": {
+    "es": "7,5 m, trepar 7,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 8,
+    "con": 18,
+    "int": 6,
+    "wis": 15,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Con +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +6",
+    "en": ""
+  },
+  "immunities": {
+    "es": "cegado",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión ciega 150 m (ciego más allá de este radio), Percepción pasiva 16",
+    "en": ""
+  },
+  "languages": {
+    "es": "entiende habla de las profundidades, telepatra 1,5 km",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia Legendaria (2/día)",
+        "en": ""
+      },
+      "description": {
+        "es": "El balhannoth puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El balhannoth realiza un ataque de mordisco y dos con sus tentáculos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 1,5 m, un objetivo. Impacto: 19 (3d10 +3) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentóculo",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance 3 m, un objetivo. Impacto: 10 (2d6 +3) de daño contundente y el objetivo quedará agarrado (CD 15 para escapar) y se moverá hasta 1,5 m hacia el balhannoth. Hasta que el agarre termine, el objetivo estará apresado y el balhannoth no podrá usar este tentáculo contra otros objetivos. El balhannoth tiene cuatro tentáculos.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Acciones legendarias",
+        "en": ""
+      },
+      "description": {
+        "es": "El balhannoth puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El balhannoth recupera las acciones legendarias gastadas al principio de su turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desvanecerse",
+        "en": ""
+      },
+      "description": {
+        "es": "El balhannoth se vuelve invisible mágica mente durante un máximo de 10 minutos o hasta inmediatamente después de que realice una tirada de ataque. Mordisco. El balhannoth realiza un ataque de mordisco contra una criatura que tenga agarrada. Teletransporte. El balhannoth se teletransporta, junto con cualquier equipo que vista o lleve consigo y cualquier criatura que tenga agarrada, hasta 18m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Nativo del Páramo Sombrío, el cruel y depredador balhannoth altera la realidad de su guarida para que el sitio parezca tentador a los ojos de los viajeros. Una forma limitada de telepatía permite a un balhannoth identificar imágenes de lugares en los que su presa espera que se satisfagan sus necesidades y sus deseos, como una posada o un templo que ofrezca curación. Luego distorsiona la realidad que le rodea, se oculta y rehace su entorno para que se parezca a dicho lugar. La imitación no es perfecta, pero sí lo bastante buena como para engañar a criaturas codiciosas o desesperadas. Una vez que la presa entra en la trampa, atrapa a los objetivos y los teletransporta a otro sitio para alimentarse de su miedo y su desesperación.\n\nLos constructores de mazmorras y los tiranos de la Infraoscuridad a veces se aventuran en el Párpmo Sombrío para capturar balhannoths y emplearlos como guardianes.\n\nLa guarida de un balhannoth\n\nEn el Páramo Sombrío, los balhannoths construyen sus guaridas cerca de lugares habitados por criaturas a las que dan caza. Normalmente acechan en carreteras y caminos muy transitados y atrapan a la gente que pasa por ellos. Un balhannoth empleado como guardián en la Infraoscuridad podría habitar en cavernas situadas cerca de pasadizos y proteger las entradas y salidas del enclave de su dueño.\n\nACCIONES EN GUARIDA En la posición 20 del orden de iniciativa (perdiendo empates de iniciativa), un balhannoth puede realizar una de las siguientes acciones en guarida; no puede realizar la misma acción dos asaltos seguidos: Deformar terreno. El balhannoth deforma la realidad\n\nque le rodea en una zona de hasta 150 m cuadrados. Después de 10 minutos, el terreno de la zona cambiará de forma para adquirir el aspecto de una ubicación buscada por un humanoide cuyos deseos haya detectado el balhannoth (consulta el apartado \"Efectos regionales\" más adelante). La transformación solo afectará a los materiales inertes y no podrá crear nada con partes móviles o propiedades mágicas. Cualquier objeto creado en la zona se revelará como falso si se inspecciona detalladamente. Los libros tendrán las páginas en blanco, los objetos de oro serán falsificaciones evidentes, etc. La transformación durará hasta que el balhannoth muera o vuelva a realizar esta acción en guarida. Desvanecerse. El balhannoth hace objetivo a una criatura\n\na 150 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 16 o el balhannoth será invisible para esa criatura durante 1 minuto. Este efecto termina si el balhannoth ataca al objetivo. Teletransporte. El balhannoth hace objetivo a una criatura\n\na 150 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 16 o dicho objetivo, junto con cualquier cosa que vista o lleve consigo, se teletransportará a un espacio sin ocupar a elección del balhannoth a 18 m o menos de él.\n\nEfectos regionales\n\nUna región que contenga la guarida de un balhannoth\n\nse deforma por la presencia antinatural de la criatura,\n\nque crea uno o más de los siguientes efectos:\n\nSentir deseos. El balhannoth puede sentir los deseos\n\nmás intensos de cualquier humanoide que esté a 1,5 km\n\no menos de él y descubre si esos deseos implican un\n\nlugar: una ubicación segura para descansar, como un\n\ntemplo, un hogar u otro sitio.\n\nSeñuelo sobrenatural. Las criaturas que estén a 1,5 km\n\no menos de la guarida del balhannoth tendrán la sensación\n\nde estar cerca de aquello que más desean. La sensación\n\naumentará cuanto más se acerquen a la guarida del\n\nbalhannoth.\n\nSi el balhannoth muere, estos efectos finalizarán de\n\ninmediato.\n\n6o",
+    "en": ""
+  },
+  "source": "multiverso"
+}

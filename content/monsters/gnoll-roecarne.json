@@ -1,0 +1,114 @@
+{
+  "id": "monster-gnoll-roecarne",
+  "slug": "gnoll-roecarne",
+  "name": {
+    "es": "Gnoll roecarne",
+    "en": ""
+  },
+  "size": {
+    "es": "Mediano",
+    "en": ""
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": ""
+  },
+  "alignment": {
+    "es": "por lo general caótica malvada",
+    "en": ""
+  },
+  "armorClass": 14,
+  "armorNote": {
+    "es": "cuero tachonado",
+    "en": ""
+  },
+  "hitPoints": "22 (4d8 + 4)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 14,
+    "con": 12,
+    "int": 8,
+    "wis": 10,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Des +4",
+    "en": ""
+  },
+  "senses": {
+    "es": "visión en la oscuridad 18 m, Percepción pasiva lO",
+    "en": ""
+  },
+  "languages": {
+    "es": "gnoll",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": ""
+      },
+      "description": {
+        "es": "El gnoll realiza un ataque de mordisco y dos con su espada corta.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 5 (1d6 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": ""
+      },
+      "description": {
+        "es": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance 1,5 m, un objetivo. Impacto: 4 (1d4 +2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Carrera repentina",
+        "en": ""
+      },
+      "description": {
+        "es": "Hasta el final del turno, la velocidad del gnoll aumenta en 18 m y no provoca ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Rabia",
+        "en": ""
+      },
+      "description": {
+        "es": "Si el gnoll reduce a 0 los puntos de golpe de una criatura con un ataque cuerpo a cuerpo en su turno, se mueve hasta la mitad de su velocidad y realiza un ataque de mordisco.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Los primeros gnolls fueron hienas transformadas mediante magia y corrompidas posteriormente por el señor demoníaco Yeenoghu. Las partidas de guerra de los gnolls, ya estén al servicio de Yeenoghu o se dediquen a garantizar la supervivencia de los suyos, debilitan a sus enemigos con ataques sorpresa y nunca dejan supervivientes.\n\nGnoll roecarne\n\nEstos gnolls rechazan el uso de armas a distancia en favor de hojas cortas que empuñan con gran agilidad y eficiencia. En el fragor de la batalla, corren veloces gruñendo y asestando espadazos mientras arrollan a los rezagados y rematan a los enemigos heridos.",
+    "en": ""
+  },
+  "source": "multiverso"
+}
