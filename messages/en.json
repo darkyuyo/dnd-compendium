@@ -19,6 +19,8 @@
     "feats": "Feats",
     "howToPlay": "How to play",
     "characterCreation": "Character creation",
+    "undeadWarlock": "Undead warlock",
+    "undeadWarlockSheet": "Warlock sheet (interactive)",
     "login": "Log in",
     "register": "Sign up",
     "logout": "Log out",
@@ -40,7 +42,8 @@
     "cta": "Search spells",
     "cta2": "Create a character",
     "howToPlayDesc": "The basics of a session: the table, rolls and combat.",
-    "characterCreationDesc": "Step-by-step character creation with the 2024 rules."
+    "characterCreationDesc": "Step-by-step character creation with the 2024 rules.",
+    "undeadWarlockDesc": "Level 1–20 guide to an undead melee warlock: spells, turns and character sheet."
   },
   "common": {
     "search": "Search…",
@@ -161,7 +164,9 @@
   },
   "guides": {
     "howToPlayTitle": "How to play",
-    "characterCreationTitle": "Character creation"
+    "characterCreationTitle": "Character creation",
+    "undeadWarlockTitle": "Undead melee warlock",
+    "undeadWarlockSheetCta": "Open the interactive character sheet: every level from 1 to 20"
   },
   "login": {
     "title": "Private access",

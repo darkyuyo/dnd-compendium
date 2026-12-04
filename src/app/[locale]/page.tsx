@@ -89,6 +89,12 @@ export default async function HomePage({ params }: Props) {
           icon: "quill",
           description: t("home.characterCreationDesc"),
         },
+        {
+          href: "/undead-warlock",
+          title: t("nav.undeadWarlock"),
+          icon: "sword",
+          description: t("home.undeadWarlockDesc"),
+        },
       ],
     },
   ];
