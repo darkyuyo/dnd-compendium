@@ -203,5 +203,12 @@
     "stealth": "Sigilo",
     "cost": "Precio",
     "weight": "Peso"
+  },
+  "autosave": {
+    "pending": "Cambios sin guardar…",
+    "saving": "Guardando…",
+    "saved": "Guardado automáticamente",
+    "error": "No se pudo guardar",
+    "retry": "Reintentar"
   }
 }

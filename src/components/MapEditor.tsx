@@ -8,6 +8,8 @@ import { MapCanvas, type MapTool } from "@/components/map/MapCanvas";
 import { MapZoomControl } from "@/components/map/MapZoomControl";
 import { useMapBroadcast } from "@/hooks/useMapBroadcast";
 import { useStandalonePlayerLayout } from "@/hooks/useStandalonePlayerLayout";
+import { useAutosave } from "@/hooks/useAutosave";
+import { SaveStatus } from "@/components/SaveStatus";
 import {
   centerViewport,
   zoomViewportAt,
@@ -23,7 +25,6 @@ export function MapEditor({ initial, standalonePlayer = false }: MapEditorProps)
   const [map, setMap] = useState<GameMap>(initial);
   const [tool, setTool] = useState<MapTool>("select");
   const [selectedZoneId, setSelectedZoneId] = useState<string | null>(null);
-  const [saving, setSaving] = useState(false);
   const [uploading, setUploading] = useState(false);
   const [saveMsg, setSaveMsg] = useState("");
   const [containerSize, setContainerSize] = useState({ w: 0, h: 0 });
@@ -38,6 +39,14 @@ export function MapEditor({ initial, standalonePlayer = false }: MapEditorProps)
   };
 
   useStandalonePlayerLayout(standalonePlayer);
+
+  // Every change (fog, zoom, pan, grid, name) is saved on its own.
+  // The player window only mirrors the editor, so it never saves.
+  const { status: saveStatus, saveNow } = useAutosave(map, {
+    url: `/api/maps/${map.id}`,
+    delay: 1200,
+    enabled: !standalonePlayer,
+  });
 
   const onSync = useCallback(
     (payload: {
@@ -140,23 +149,7 @@ export function MapEditor({ initial, standalonePlayer = false }: MapEditorProps)
     );
   }
 
-  async function save(mapToSave = map) {
-    setSaving(true);
-    setSaveMsg("");
-    const res = await fetch(`/api/maps/${mapToSave.id}`, {
-      method: "PUT",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(mapToSave),
-    });
-    setSaving(false);
-    if (!res.ok) return;
-    const data = await res.json();
-    setMap(data.map);
-    setSaveMsg(t("saved"));
-    setTimeout(() => setSaveMsg(""), 2000);
-  }
-
-  async function saveZoom() {
+  function saveZoom() {
     const viewportWithRef: MapViewport = {
       ...viewport,
       refWidth: containerSize.w > 0 ? containerSize.w : viewport.refWidth,
@@ -164,7 +157,6 @@ export function MapEditor({ initial, standalonePlayer = false }: MapEditorProps)
     };
     const nextMap = { ...map, viewport: viewportWithRef };
     setMap(nextMap);
-    await save(nextMap);
     setSaveMsg(t("zoomSaved"));
     setTimeout(() => setSaveMsg(""), 2000);
   }
@@ -337,21 +329,15 @@ export function MapEditor({ initial, standalonePlayer = false }: MapEditorProps)
         <div className="flex flex-wrap items-center gap-2">
           {saveMsg ? (
             <span className="text-sm text-[var(--muted)]">{saveMsg}</span>
-          ) : null}
+          ) : (
+            <SaveStatus status={saveStatus} onRetry={saveNow} />
+          )}
           <button
             type="button"
             onClick={openPlayerWindow}
             className="rounded-lg border border-[var(--border)] px-4 py-2 text-sm font-semibold hover:bg-[var(--surface-2)]"
           >
             {t("openPlayerWindow")}
-          </button>
-          <button
-            type="button"
-            onClick={() => save()}
-            disabled={saving}
-            className="rounded-lg bg-[var(--accent)] px-4 py-2 text-sm font-semibold text-[var(--accent-fg)] disabled:opacity-60"
-          >
-            {saving ? t("saving") : t("save")}
           </button>
         </div>
       </header>

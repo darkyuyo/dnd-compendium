@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { CharacterSpellList } from "@/components/CharacterSpellList";
+import { SaveStatus } from "@/components/SaveStatus";
+import { useAutosave } from "@/hooks/useAutosave";
 import { CompendiumPicker, type CompendiumItem } from "@/components/CompendiumPicker";
 import {
   abilityModifier,
@@ -164,7 +166,6 @@ export function CharacterSheetEditor({
   const router = useRouter();
   const [sheet, setSheet] = useState(() => normalizeCharacterSheet(initial));
   const [tab, setTab] = useState<"combat" | "magic">("combat");
-  const [saving, setSaving] = useState(false);
   const [message, setMessage] = useState("");
   const [picker, setPicker] = useState<PickerState>(null);
 
@@ -172,23 +173,10 @@ export function CharacterSheetEditor({
     setSheet((s) => ({ ...s, [key]: value }));
   };
 
-  async function save() {
-    setSaving(true);
-    setMessage("");
-    const res = await fetch(`/api/characters/${sheet.id}`, {
-      method: "PUT",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(sheet),
-    });
-    setSaving(false);
-    if (!res.ok) {
-      setMessage("No se pudo guardar");
-      return;
-    }
-    const data = await res.json();
-    setSheet(data.character);
-    setMessage("Guardado");
-  }
+  // Changes are saved automatically a moment after you stop typing.
+  const { status: saveStatus, saveNow, cancel: cancelAutosave } = useAutosave(sheet, {
+    url: `/api/characters/${sheet.id}`,
+  });
 
   async function onPhoto(file: File | null) {
     if (!file) return;
@@ -203,12 +191,14 @@ export function CharacterSheetEditor({
       return;
     }
     const data = await res.json();
-    setSheet(data.character);
+    // Take only the new photo so edits made meanwhile are kept.
+    setSheet((s) => ({ ...s, photoUrl: data.photoUrl }));
     setMessage("Foto actualizada");
   }
 
   async function removeCharacter() {
     if (!confirm("¿Borrar este personaje?")) return;
+    cancelAutosave();
     await fetch(`/api/characters/${sheet.id}`, { method: "DELETE" });
     router.push("/characters");
     router.refresh();
@@ -245,15 +235,8 @@ export function CharacterSheetEditor({
             {sheet.name || "Nuevo personaje"}
           </h1>
         </div>
-        <div className="flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={save}
-            disabled={saving}
-            className="rounded-md bg-[var(--accent)] px-3 py-1.5 text-sm font-semibold text-[var(--accent-fg)] disabled:opacity-60"
-          >
-            {saving ? "Guardando…" : "Guardar"}
-          </button>
+        <div className="flex flex-wrap items-center gap-3">
+          <SaveStatus status={saveStatus} onRetry={saveNow} />
           <button
             type="button"
             onClick={removeCharacter}

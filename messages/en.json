@@ -203,5 +203,12 @@
     "stealth": "Stealth",
     "cost": "Cost",
     "weight": "Weight"
+  },
+  "autosave": {
+    "pending": "Unsaved changes…",
+    "saving": "Saving…",
+    "saved": "Saved automatically",
+    "error": "Could not save",
+    "retry": "Retry"
   }
 }
