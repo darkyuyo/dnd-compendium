@@ -1,0 +1,75 @@
+{
+  "id": "subclass-guardian-de-las-hondonadas",
+  "slug": "guardian-de-las-hondonadas",
+  "name": {
+    "es": "Guardián de las Hondonadas",
+    "en": "Hollow Warden"
+  },
+  "classSlug": "explorador",
+  "className": {
+    "es": "Explorador",
+    "en": "Ranger"
+  },
+  "description": {
+    "es": "Recurre al poder de antiguos terrores salvajes.\n\nLas leyendas cuentan que los terrores más antiguos y sanguinarios acechan en lo más profundo de los lugares ancestrales de la tierra. Los guardianes de las hondonadas veneran a estos seres y obtienen poder de ellos, lo que los transforma en guardianes despiadados y monstruosos que rondan costas escarpadas, riscos montañosos y otros lugares oscuros y salvajes.",
+    "en": "Draw on the Might of Ancient Wild Terrors"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del guardián de las hondonadas",
+        "en": "Hollow Warden Spells"
+      },
+      "description": {
+        "es": "Cuando alcances un nivel de explorador indicado en la tabla «Conjuros del guardián de las hondonadas», a partir de entonces siempre tendrás preparado el conjuro que aparece en ella.\n\n• Nivel 3: Castigo furioso\n• Nivel 5: Alterar el propio aspecto\n• Nivel 9: Corcel fantasma\n• Nivel 13: Dominar bestia\n• Nivel 17: Golpe de viento acerado",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Ira de lo salvaje",
+        "en": "Wrath of the Wild"
+      },
+      "description": {
+        "es": "Obtienes poder de los extraños y antiguos horrores de la tierra, lo que hace que te broten excrecencias antinaturales, como astas ensangrentadas o colmillos pútridos, o que tu sombra se alargue o se retuerza a tu alrededor. Como acción adicional, puedes gastar un uso de Enemigo predilecto para transformarte en una forma espantosa y obtener los siguientes beneficios durante 1 minuto o hasta que tengas el estado de incapacitado, mueras o pongas fin a la transformación (no requiere acción).\n\nArmadura ancestral. Obtienes un bonificador de +1 a la CA, ya que tu cuerpo queda envuelto en corteza podrida y cerdas bestiales. Este bonificador aumenta a +2 cuando alcanzas el nivel 11 de explorador.\n\nRepresalia acechante. Justo después de que una criatura que puedas ver a 1,5 m o menos de ti os cause daño a ti o a uno de tus aliados, puedes realizar un ataque de oportunidad contra ella.\n\nAura inquietante. Cuando te transformas y al comienzo de cada uno de tus turnos posteriores, cada criatura que elijas en una emanación de 3 m que se origine en ti hace una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros. Si la falla, tiene el estado de asustado hasta el comienzo de tu siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Poderío hambriento",
+        "en": "Hungering Might"
+      },
+      "description": {
+        "es": "Obtienes un bonificador a las tiradas de salvación de Constitución igual a tu modificador por Sabiduría (mínimo +1).\n\nAdemás, una vez por turno, cuando impactes a una criatura con una tirada de ataque mientras estés transformado gracias a Ira de lo salvaje, recuperas tantos puntos de golpe como 1d10 + tu modificador por Sabiduría, siempre que estés maltrecho al impactar.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Podredumbre y violencia",
+        "en": "Rot and Violence"
+      },
+      "description": {
+        "es": "Tu devoción por los seres salvajes y sobrenaturales te altera aún más. Cuando estés transformado gracias a Ira de lo salvaje, obtienes los siguientes beneficios adicionales.\n\nAura amenazadora. Cuando una criatura falle su tirada de salvación contra tu Aura inquietante, tampoco puede recuperar puntos de golpe ni llevar a cabo reacciones hasta el comienzo de tu siguiente turno.\n\nRaíces estranguladoras. Cuando impactes a una criatura con una tirada de ataque usando un arma, puedes activar la propiedad de maestría Debilitar o Ralentizar además de otra propiedad de maestría distinta que estés usando con esa arma.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Poderío ancestral",
+        "en": "Ancient Might"
+      },
+      "description": {
+        "es": "Quedas completamente imbuido del antiguo y terrible poder de lo salvaje, lo que te otorga los siguientes beneficios.\n\nGolpes ominosos. Cuando impactes con una tirada de ataque a una criatura que tenga el estado de asustado, ese ataque causa daño adicional igual a tu modificador por Sabiduría.\n\nIra persistente. Si tus puntos de golpe se reducen a 0 sin morir en el acto mientras estás transformado gracias a Ira de lo salvaje, puedes rebosar de poder salvaje. En su lugar, tus puntos de golpe pasan a ser el doble de tu nivel de explorador. Una vez que uses este rasgo, no podrás volver a hacerlo hasta que termines un descanso largo. También puedes gastar un espacio de conjuro de nivel 4 o superior (no requiere acción) para recuperar el uso de este rasgo.\n\nAtemporal. Tienes inmunidad al estado de cansancio.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "ravenloft"
+}

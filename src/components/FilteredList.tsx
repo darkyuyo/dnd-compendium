@@ -13,6 +13,8 @@ export type ListItem = {
   subtitle?: string;
   /** Short marker shown in a medallion (spell level, CR…). */
   tag?: string;
+  /** Small label after the title, e.g. "Ravenloft". */
+  badge?: string;
   href: string;
   filterValues?: Record<string, string>;
 };
@@ -124,8 +126,15 @@ export function FilteredList({
                   </span>
                 ) : null}
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate font-semibold text-[var(--foreground)] group-hover:text-[var(--accent)]">
-                    {item.title}
+                  <span className="flex items-center gap-2">
+                    <span className="truncate font-semibold text-[var(--foreground)] group-hover:text-[var(--accent)]">
+                      {item.title}
+                    </span>
+                    {item.badge ? (
+                      <span className="shrink-0 rounded-full border border-[#5b2a6e]/30 bg-[#efe4f3] px-1.5 py-px text-[0.65rem] font-bold uppercase tracking-wide text-[#4a1f5c]">
+                        {item.badge}
+                      </span>
+                    ) : null}
                   </span>
                   {item.subtitle ? (
                     <span className="block truncate text-sm text-[var(--muted)]">

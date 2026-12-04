@@ -1,0 +1,85 @@
+{
+  "id": "monster-enjambre-de-insectos-infestadores",
+  "slug": "enjambre-de-insectos-infestadores",
+  "name": {
+    "es": "Enjambre de insectos infestadores",
+    "en": "Swarm of Infesting Insects"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Enjambre de bestias Diminutas",
+    "en": "Swarm of Tiny Beasts"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "33 (6d8 + 6)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "6 m, trepando 6 m, nadando 6 m",
+    "en": "20 ft., Climb 20 ft., Swim 20 ft."
+  },
+  "abilityScores": {
+    "str": 3,
+    "dex": 14,
+    "con": 12,
+    "int": 1,
+    "wis": 7,
+    "cha": 1
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+    "en": "Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 8",
+    "en": "Blindsight 30 ft.; Passive Perception 8"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Enjambre",
+        "en": "Swarm"
+      },
+      "description": {
+        "es": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para una criatura Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Infestación",
+        "en": "Infestation"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Impacto: 12 (4d4 + 2) de daño de veneno, o 7 (2d4 + 2) de daño de veneno si el enjambre está maltrecho, y el objetivo tiene el estado de envenenado. Si el objetivo sigue envenenado de este modo al cabo de 1 hora, queda sometido al siguiente efecto. Tirada de salvación de Constitución: CD 11. Fallo: tira 1d6. Con un 1-2, el objetivo tiene el estado de cegado; con un 3-4, sus puntos de golpe máximos se reducen en 5 (1d10); con un 5-6, gana 1 nivel de cansancio. El efecto dura hasta que termina el estado de envenenado. Éxito: el estado de envenenado termina.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: costa, bosque, pradera, pantano, urbano. Tesoro: ninguno.\n\nParásitos devoradores de carne. Pocos destinos son más espantosos que caer víctima de los enjambres de insectos parásitos o descarnadores que acechan en lugares embrujados y mazmorras malditas.\n\nLos enjambres de insectos infestadores invaden presas más grandes y se introducen excavando en el cuerpo de otras criaturas, con resultados variados y espantosos.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

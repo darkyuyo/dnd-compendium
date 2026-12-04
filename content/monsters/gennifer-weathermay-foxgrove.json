@@ -1,0 +1,136 @@
+{
+  "id": "monster-gennifer-weathermay-foxgrove",
+  "slug": "gennifer-weathermay-foxgrove",
+  "name": {
+    "es": "Gennifer Weathermay-Foxgrove",
+    "en": "Gennifer Weathermay-Foxgrove"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano, licántropo)",
+    "en": "Humanoid (Human, Lycanthrope)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 14,
+  "hitPoints": "44 (8d8 + 8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 13,
+    "int": 15,
+    "wis": 17,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Conocimiento arcano +4, Investigación +4, Medicina +5, Sigilo +4",
+    "en": "Arcana +4, Investigation +4, Medicine +5, Stealth +4"
+  },
+  "gear": {
+    "es": "Bolsa de componentes, daga",
+    "en": "Component Pouch, Dagger"
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": "Passive Perception 13"
+  },
+  "languages": {
+    "es": "Común, dracónico, infernal",
+    "en": "Common, Draconic, Infernal"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Licantropía reprimida",
+        "en": "Suppressed Lycanthropy"
+      },
+      "description": {
+        "es": "Si cae a 0 puntos de golpe, Gennifer sucumbe a la licantropía. Sus estadísticas se sustituyen por las del perfil de hombre lobo, pero conserva su alineamiento, su personalidad, sus puntuaciones de Inteligencia, Sabiduría y Carisma, sus competencias y los idiomas que conoce. Después revive de inmediato en su forma híbrida con todos sus puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Gennifer realiza dos ataques, con Daga bendita o Fuego fatuo radiante en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga bendita",
+        "en": "Blessed Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +4, alcance 1,5 m o distancia 6/18 m. Impacto: 4 (1d4 + 2) de daño perforante más 9 (2d8) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego fatuo radiante",
+        "en": "Radiant Wisp"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, distancia 18 m. Impacto: 14 (2d10 + 3) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Guarda esotérica (recarga 6)",
+        "en": "Esoteric Ward (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, cada criatura en una emanación de 4,5 m que se origine en Gennifer. Fallo: 18 (4d8) de daño radiante. Si el objetivo es un muerto viviente, tiene el estado de aturdido hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Gennifer lanza uno de los siguientes conjuros, usando Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\n\nA voluntad: Luz, Reparar\n1/día cada uno: Círculo mágico, Localizar animales o plantas, Protección contra veneno",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Ayuda oculta (2/día)",
+        "en": "Occult Aid (2/Day)"
+      },
+      "description": {
+        "es": "Gennifer lanza Palabra de curación, usando la misma aptitud mágica que en Lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Investigadoras aventureras de lo paranormal. Las gemelas Gennifer y Laurie Weathermay-Foxgrove son cazadoras de monstruos que se han labrado una reputación de heroínas en el dominio de Mordent, y su fama se extiende a otros dominios. Hijas de la alcaldesa de Mordentshire, Alice Weathermay, las gemelas suelen encontrarse en su hogar, la Casa del Brezo, o en el de su tío adoptivo, el doctor Rudolph van Richten.\n\nEn su juventud, Gennifer y Laurie canalizaron su curiosidad y su tendencia a meterse en líos en resolver misterios locales. Su tío, el célebre cazador de monstruos George Weathermay, regresó a Mordent con su prometida, Natalia Vhorishkova, poco antes del decimosexto cumpleaños de las gemelas. Las gemelas se dieron cuenta de que Natalia manipulaba a su querido tío y acabaron desenmascarándola como una mujer lobo que usaba a George para perseguir a Rudolph van Richten. Después de que las gemelas salvaran a su tío y al doctor de la mujer lobo, George y Rudolph fomentaron los instintos investigadores de las chicas entrenándolas como cazadoras de monstruos.\n\nDesde entonces, Gennifer y Laurie han ayudado a Rudolph en sus investigaciones y en aventuras por toda la Tierra de las Brumas. Cada vez más, las gemelas emprenden su propio camino y se alían con héroes como Ez d'Avenir y Savra Sunstar para resolver misterios y cazar el mal en distintos dominios.\n\nGennifer aprendió de Rudolph van Richten diversas prácticas medicinales y espirituales, tanto tradicionales como esotéricas. Ha estudiado a fondo la licantropía para ayudarse a sí misma y a su hermana a perseguir a Natalia Vhorishkova, que sigue en libertad. En secreto, Gennifer teme haber sido infectada de licantropía tras su encuentro con Natalia. Aún no ha mostrado signos de la maldición, pero toma un medicamento de su propia invención para evitar transformaciones no deseadas. Gennifer investiga discretamente la licantropía en busca de curas medicinales.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

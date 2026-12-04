@@ -1,0 +1,88 @@
+{
+  "id": "monster-marioneta-carronera",
+  "slug": "marioneta-carronera",
+  "name": {
+    "es": "Marioneta carroñera",
+    "en": "Carrionette"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "17 (5d4 + 5)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "7,5 m",
+    "en": "25 ft."
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 15,
+    "con": 12,
+    "int": 8,
+    "wis": 14,
+    "cha": 14
+  },
+  "skills": {
+    "es": "Sigilo +6",
+    "en": "Stealth +6"
+  },
+  "resistances": {
+    "es": "Psíquico, veneno",
+    "en": "Poison, Psychic"
+  },
+  "immunities": {
+    "es": "Asustado, cansancio, envenenado, hechizado",
+    "en": "Charmed, Exhaustion, Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": "Darkvision 60 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Aguja de plata",
+        "en": "Silver Needle"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Impacto: 1 de daño perforante más 3 (1d6) de daño necrótico. Si el objetivo es un humanoide que no está maldito por una marioneta carroñera, queda sometido al siguiente efecto. Tirada de salvación de Carisma: CD 11. Fallo: el objetivo queda maldito durante 1 minuto. Hasta que termine la maldición, tiene el estado de envenenado y su velocidad se reduce en 3 m.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Intercambio de almas (recarga 5-6)",
+        "en": "Soul Swap (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 11, un humanoide que la marioneta pueda ver a 4,5 m o menos y que esté maldito por su Aguja de plata. Fallo: la marioneta posee el cuerpo del objetivo, y el objetivo posee el cuerpo de la marioneta y tiene el estado de inconsciente durante 1 hora. Mientras posee otro cuerpo, la marioneta y el objetivo conservan sus alineamientos, sus personalidades, sus puntuaciones de Inteligencia, Sabiduría y Carisma y los idiomas que conocen. Por lo demás, adoptan las estadísticas de juego de la otra criatura, aunque el objetivo no puede usar esta acción de Intercambio de almas.\n\nLa posesión se deshace si el objetivo (en el cuerpo de la marioneta) causa daño a la marioneta (en el cuerpo original del objetivo) con su Aguja de plata. Si cualquiera de los dos cuerpos es destruido, tanto la marioneta como el objetivo mueren.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: urbano. Tesoro: utensilios.\n\nJuguete malvado que cobra vida. Cuando las energías malignas infestan el baúl de juguetes de un niño, los juguetes que antes se amaban pueden convertirse en monstruos malditos. Es el caso de la marioneta carroñera, una muñeca o títere animado que usa su siniestra magia para intercambiar su cuerpo con el de una persona viva.\n\nLas marionetas carroñeras pueden esconderse a plena vista entre un revoltijo de juguetes o un baúl de baratijas olvidadas. Una de ellas puede esperar pacientemente durante años a que la recoja una víctima desprevenida (preferiblemente un aventurero, un comerciante o alguien con autonomía y un cuerpo robusto) para salir a rastras de la mochila del saqueador en mitad de la noche y lanzar un espeluznante ataque por sorpresa.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

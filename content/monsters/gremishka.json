@@ -1,0 +1,116 @@
+{
+  "id": "monster-gremishka",
+  "slug": "gremishka",
+  "name": {
+    "es": "Gremishka",
+    "en": "Gremishka"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "31 (7d4 + 14)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 14,
+    "con": 15,
+    "int": 11,
+    "wis": 14,
+    "cha": 4
+  },
+  "resistances": {
+    "es": "(solo en forma de enjambre) Contundente, cortante, perforante",
+    "en": "(Swarm Form Only) Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "(solo en forma de enjambre) Agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+    "en": "(Swarm Form Only) Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 9 m; Percepción pasiva 12",
+    "en": "Darkvision 30 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Entiende el común, pero no puede hablar",
+    "en": "Understands Common but can't speak"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "La gremishka tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Enjambre (solo en forma de enjambre)",
+        "en": "Swarm (Swarm Form Only)"
+      },
+      "description": {
+        "es": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para una criatura Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco (solo en forma individual)",
+        "en": "Bite (Individual Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Impacto: 5 (1d6 + 2) de daño perforante más 7 (2d6) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordiscos del enjambre (solo en forma de enjambre)",
+        "en": "Swarming Bites (Swarm Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Impacto: 12 (3d6 + 2) de daño perforante, o 9 (3d4 + 2) de daño perforante si el enjambre está maltrecho, más 7 (2d6) de daño de fuerza. Si el objetivo está sintonizado con algún objeto mágico, su sintonización con uno de ellos (a elección del DM) termina.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Alergia a la magia (solo en forma individual; 1/día)",
+        "en": "Magic Allergy (Individual Form Only; 1/Day)"
+      },
+      "description": {
+        "es": "Desencadenante: una criatura a 9 m o menos de la gremishka lanza un conjuro. Respuesta: la gremishka recupera 15 puntos de golpe y se convierte en un enjambre Mediano de criaturas Diminutas.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: urbano. Tesoro: arcano.\n\nAsesina de magos que reacciona a la magia. Las gremishkas son creaciones mágicamente inestables de lanzadores de conjuros imprudentes. Estas amenazas tremendamente destructivas disfrutan atormentando a los lanzadores de conjuros y buscan destruir todo lo relacionado con ellos, en especial libros de conjuros, componentes y familiares. Si se expone a la magia, una gremishka solitaria estalla en un enjambre destructivo de gremishkas duplicadas.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "monster-acuchillador-implacable",
+  "slug": "acuchillador-implacable",
+  "name": {
+    "es": "Acuchillador implacable",
+    "en": "Relentless Slasher"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "91 (14d8 + 28)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 18,
+    "con": 14,
+    "int": 14,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Fue +4, Des +7, Con +5, Sab +5",
+    "en": "Str +4, Dex +7, Con +5, Wis +5"
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": "Charmed, Frightened"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 12",
+    "en": "Darkvision 120 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Entiende todos los idiomas, pero no puede hablar",
+    "en": "Understands all but can't speak"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (1/día)",
+        "en": "Legendary Resistance (1/Day)"
+      },
+      "description": {
+        "es": "Si el acuchillador falla una tirada de salvación, puede decidir superarla.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El acuchillador realiza dos ataques de Cuchillo del acuchillador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cuchillo del acuchillador",
+        "en": "Slasher's Knife"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o distancia 9/18 m. Impacto: 9 (2d4 + 4) de daño cortante más 21 (6d6) de daño necrótico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, puede gastar un uso para llevar a cabo una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cuchillo rastreador",
+        "en": "Homing Knife"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, una criatura a 36 m o menos a la que el acuchillador haya impactado con su Cuchillo del acuchillador en las últimas 24 horas. Fallo: 11 (2d6 + 4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe evanescente",
+        "en": "Vanishing Strike"
+      },
+      "description": {
+        "es": "El acuchillador realiza un ataque de Cuchillo del acuchillador y después se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver. No puede volver a llevar a cabo esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: armamento.\n\nAsesinos ligados a un pacto. Los asesinos implacables son maníacos retorcidos por los infernales, surgidos de mortales que hicieron pactos con fuerzas nefastas. Sus poderes varían según sus obsesiones y el origen de su poder.\n\nUn acuchillador implacable persigue a su presa con una obsesión absoluta. Lleva a cabo su sangrienta labor en silencio y después se desvanece entre las sombras y la infamia.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "monster-ser-primigenio",
+  "slug": "ser-primigenio",
+  "name": {
+    "es": "Ser primigenio",
+    "en": "Elder Thing"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "209 (22d10 + 88)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "6 m, volando 27 m (levitar)",
+    "en": "20 ft., Fly 90 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 11,
+    "con": 18,
+    "int": 20,
+    "wis": 17,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Con +9, Int +10",
+    "en": "Con +9, Int +10"
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante, psíquico",
+    "en": "Bludgeoning, Piercing, Psychic, Slashing"
+  },
+  "immunities": {
+    "es": "Relámpago; asustado, hechizado",
+    "en": "Lightning; Charmed, Frightened"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 13",
+    "en": "Truesight 120 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Habla Profunda; telepatía 36 m",
+    "en": "Deep Speech; telepathy 120 ft."
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El ser primigenio tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El ser primigenio realiza dos ataques de Tentáculo sedante y usa Ensarte psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo sedante",
+        "en": "Soothing Tentacle"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Impacto: 14 (2d8 + 5) de daño psíquico, y el objetivo tiene el estado de hechizado hasta el comienzo del siguiente turno del ser primigenio.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Esporas que arrasan la mente (recarga 6)",
+        "en": "Mind-Scouring Spores (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 18, cada criatura en una emanación de 6 m que se origine en el ser primigenio. Fallo: 55 (10d10) de daño psíquico. Durante 1 minuto, siempre que el objetivo lleve a cabo la acción de magia, sufre 10 (3d6) de daño psíquico. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ensarte psíquico",
+        "en": "Psychic Skewer"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 18, una criatura a 18 m o menos. Fallo: 22 (4d10) de daño psíquico. Si el objetivo tiene el estado de hechizado, gana 1 nivel de cansancio y tiene el estado de aturdido mientras siga hechizado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Magia sobrenatural (3/día)",
+        "en": "Eldritch Magic (3/Day)"
+      },
+      "description": {
+        "es": "El ser primigenio lanza Detectar pensamientos, Indetectable, Orden imperiosa o Ráfaga de viento, sin necesidad de componentes y usando Inteligencia como aptitud mágica (CD de salvación de conjuros 18).",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: montaña, Infraoscuridad. Tesoro: arcano.\n\nEntidad inescrutable de otro reino. Los alienígenas conocidos como seres primigenios han colonizado innumerables mundos a lo largo de eones insondables. En ciudades ciclópeas ocultas acumulan secretos del multiverso capaces de destrozar la mente. Sus imperios han decaído con el paso de las eras, desafiados por los yithianos y por sus propias creaciones, los shoggoths (ambos descritos más adelante en este capítulo). Los seres primigenios que quedan custodian los restos de su poder y buscan subyugar a quienes consideran seres inferiores.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

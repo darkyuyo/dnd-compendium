@@ -1,0 +1,164 @@
+{
+  "id": "monster-emisario-engendro-estelar-mayor",
+  "slug": "emisario-engendro-estelar-mayor",
+  "name": {
+    "es": "Emisario engendro estelar mayor",
+    "en": "Greater Star Spawn Emissary"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "304 (21d12 + 168)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "12 m, volando 12 m (levitar)",
+    "en": "40 ft., Fly 40 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 13,
+    "con": 26,
+    "int": 27,
+    "wis": 22,
+    "cha": 25
+  },
+  "savingThrows": {
+    "es": "Con +15, Int +15, Sab +13, Car +14",
+    "en": "Con +15, Int +15, Wis +13, Cha +14"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +22, Percepción +13",
+    "en": "Arcana +22, Perception +13"
+  },
+  "resistances": {
+    "es": "Ácido, fuerza, necrótico, psíquico",
+    "en": "Acid, Force, Necrotic, Psychic"
+  },
+  "immunities": {
+    "es": "Asustado, cansancio, hechizado",
+    "en": "Charmed, Exhaustion, Frightened"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 23",
+    "en": "Truesight 120 ft.; Passive Perception 23"
+  },
+  "languages": {
+    "es": "Todos; telepatía 36 m",
+    "en": "All; telepathy 120 ft."
+  },
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración aberrante",
+        "en": "Aberrant Restoration"
+      },
+      "description": {
+        "es": "Si es destruido, el emisario revive con todos sus puntos de golpe en 1 día en el espacio de un farfullador (gibbering mouther) que estuviera a 90 m o menos de él cuando fue destruido; ese farfullador es destruido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "Si el emisario falla una tirada de salvación, puede decidir superarla.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El emisario realiza dos ataques, con Fauces fustigantes o Nódulo coagulado en cualquier combinación. Puede sustituir un ataque por Bilis sobrenatural, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fauces fustigantes",
+        "en": "Lashing Maw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 4,5 m. Impacto: 33 (4d12 + 7) de daño perforante más 18 (4d8) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Nódulo coagulado",
+        "en": "Coagulated Nodule"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +15, distancia 36 m. Impacto: 44 (8d8 + 8) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bilis sobrenatural (recarga 5-6)",
+        "en": "Unearthly Bile (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 23, cada criatura en una esfera de 9 m de radio centrada en un punto que el emisario pueda ver a 36 m o menos. Fallo: 54 (12d8) de daño de ácido, y aparece un farfullador (gibbering mouther) en un espacio sin ocupar a 9 m o menos del objetivo. Los farfulladores juegan su turno justo después del emisario, con la misma iniciativa, y luchan hasta ser destruidos. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el emisario puede gastar un uso para llevar a cabo una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mutaciones forzadas",
+        "en": "Forced Mutations"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 23, hasta dos criaturas que el emisario pueda ver a 9 m o menos. Fallo: el objetivo tiene el estado de paralizado hasta el final de su siguiente turno. Fallo o éxito: el emisario no puede volver a llevar a cabo esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Latigazo teletransportado",
+        "en": "Teleporting Lash"
+      },
+      "description": {
+        "es": "El emisario se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver y realiza un ataque de Fauces fustigantes.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: cualquiera.\n\nColonizadores alienígenas colosales y cambiaformas. Los emisarios engendro estelar son los dedos de reinos alienígenas, apéndices que inclinan la balanza de la realidad hacia el terror. Precedidos por fenómenos astrológicos ominosos, estos invasores voraces preparan los mundos para sus amos inimaginables. Con sus dos formas maleables, los emisarios socavan la percepción del orden, la confianza y la realidad a escala global, y preparan los mundos para revelaciones que destrozan la cordura y apocalipsis en cascada.\n\nEl emisario menor es la forma menor del emisario, que le permite aparecer como otra criatura: personas, animales u otros seres, cuanto más anodinos mejor. Si se revela y se derrota su forma verdadera, su forma mayor aparece y busca venganza momentos o días después.\n\nEl emisario mayor es una abominación destructiva: una amalgama masiva de carne violenta compuesta por la carne y las voces de todas las formas que el emisario ha imitado. Solo cuando esta forma mayor es destruida queda derrotado el emisario.\n\nGuaridas de los emisarios. La guarida de un emisario adopta rasgos corporales macabros: una atalaya en ruinas puede convertirse en una aguja de carne palpitante, o un pozo de mina abandonado en un laberinto de entrañas musculosas y pegajosas. La región que contiene la guarida queda retorcida por su presencia y genera los siguientes efectos:\n\n• Transformación cósmica. Cuando una criatura de la guarida adopta su forma verdadera, las criaturas que estén en una emanación de 3 m que se origine en ella sufren 10 (3d6) de daño de fuerza.\n• Topografía aterradora. El terreno de la guarida se convierte en una parodia de carne con rasgos inquietantes como venas gruesas, lenguas colgantes y orificios palpitantes. Las criaturas que elija el emisario a 1,5 km o menos de la guarida tienen desventaja en las tiradas de salvación para evitar o poner fin al estado de asustado mientras estén en esa zona.\n\nSi el emisario muere o traslada su guarida a otro lugar, estos efectos terminan de inmediato.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

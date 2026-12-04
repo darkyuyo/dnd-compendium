@@ -1,0 +1,143 @@
+{
+  "id": "monster-azotamentes-vampiro",
+  "slug": "azotamentes-vampiro",
+  "name": {
+    "es": "Azotamentes vampiro",
+    "en": "Vampire Mind Flayer"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "85 (10d8 + 40)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m, trepando 9 m",
+    "en": "30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 18,
+    "con": 18,
+    "int": 5,
+    "wis": 15,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +7, Sab +5, Car +7",
+    "en": "Dex +7, Wis +5, Cha +7"
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +7",
+    "en": "Perception +5, Stealth +7"
+  },
+  "resistances": {
+    "es": "Necrótico, psíquico",
+    "en": "Necrotic, Psychic"
+  },
+  "immunities": {
+    "es": "Veneno; asustado, cansancio, envenenado, hechizado",
+    "en": "Poison; Charmed, Exhaustion, Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 15",
+    "en": "Darkvision 120 ft.; Passive Perception 15"
+  },
+  "languages": {
+    "es": "Entiende el habla profunda, pero no puede hablar",
+    "en": "Understands Deep Speech but can't speak"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "Puede trepar por superficies difíciles, incluso por los techos, sin necesidad de hacer una prueba de característica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hipersensibilidad a la luz solar",
+        "en": "Sunlight Hypersensitivity"
+      },
+      "description": {
+        "es": "Sufre 20 de daño radiante si empieza su turno bajo la luz del sol. Mientras esté bajo la luz del sol, tiene desventaja en las tiradas de ataque y las pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El azotamentes realiza dos ataques de Garra, o uno de Garra y uno de Tentáculos, y usa Estallido mental si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Impacto: 8 (1d8 + 4) de daño cortante más 10 (3d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculos",
+        "en": "Tentacles"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Impacto: 11 (2d6 + 4) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, tiene el estado de agarrado (CD 14 para escapar).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Beber sapiencia",
+        "en": "Drink Sapience"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 15, una criatura a la que el azotamentes esté agarrando. Fallo: 21 (6d6) de daño psíquico, y la criatura gana 1 nivel de cansancio. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño psíquico sufrido, y el azotamentes recupera esa misma cantidad de puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido mental (recarga 5-6)",
+        "en": "Mind Burst (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 15, cada criatura en una emanación de 9 m que se origine en el azotamentes. Fallo: el objetivo tiene el estado de incapacitado y repite la tirada al final de cada uno de sus turnos; el efecto termina si la supera. Al cabo de 1 minuto, la supera automáticamente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: Infraoscuridad, urbano. Tesoro: cualquiera.\n\nBebedores de vida monstruosos. Horribles variedades de vampiros bebedores de sangre extienden su maldad por los Dominios del Terror.\n\nLos azotamentes vampiro proceden del dominio alienígena de Bluetspur (consulta «Otros Dominios del Terror» en el capítulo 2). En su búsqueda de una cura para su cerebro antiguo degenerado, los ilícidos de ese reino intentaron experimentos radicales. El resultado fueron renacuajos de azotamentes infectados de vampirismo. Estos terrores se convirtieron en azotamentes adultos capaces de cosechar sustento psíquico de las mentes inteligentes. Tras alimentarse de energías psiónicas, los azotamentes vampiro regresan a Bluetspur y son reabsorbidos por el cerebro antiguo, liberando las esencias psiónicas robadas en una salmuera de hormonas.\n\nLos azotamentes vampiro son criaturas bestiales que carecen de control sobre sus capacidades psíquicas. En lugar de explosiones mentales concentradas, desatan oleadas de sensaciones nauseabundas que perturban la mente. Usan sus tentáculos, cubiertos de púas crueles, para drenar la energía mental de sus víctimas.\n\nLos azotamentes detestan a los azotamentes vampiro y los consideran abominaciones. Aun así, recurren a sus deformados hermanos en empresas desesperadas, como preservar el cerebro antiguo de Bluetspur.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

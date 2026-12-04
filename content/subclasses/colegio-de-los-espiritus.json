@@ -1,0 +1,64 @@
+{
+  "id": "subclass-colegio-de-los-espiritus",
+  "slug": "colegio-de-los-espiritus",
+  "name": {
+    "es": "Colegio de los Espíritus",
+    "en": "College of Spirits"
+  },
+  "classSlug": "bardo",
+  "className": {
+    "es": "Bardo",
+    "en": "Bard"
+  },
+  "description": {
+    "es": "Invoca a los espíritus del más allá.\n\nLos bardos del Colegio de los Espíritus conjuran espíritus legendarios para cambiar el mundo. Pero estas entidades son caprichosas, y lo que un bardo invoca no siempre está del todo bajo su control.",
+    "en": "Call Forth Spirits from Beyond the Grave"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Canalizador",
+        "en": "Channeler"
+      },
+      "description": {
+        "es": "Aprendes a contactar con los espíritus de ultratumba, lo que permite que su poder y su conocimiento fluyan a través de ti. Obtienes los siguientes beneficios.\n\nSusurros guía. Conoces el truco Guía. Tiene un alcance de 18 m cuando lo lanzas.\n\nCanalizador espiritual. Empleas herramientas que te ayudan a canalizar espíritus. Obtienes un juego (naipes) y tienes competencia con él. Puedes usarlo, o uno de los siguientes objetos, como canalizador mágico para tus conjuros de bardo: canalizador arcano (cristal u orbe), vela o pluma.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Espíritus del más allá",
+        "en": "Spirits from Beyond"
+      },
+      "description": {
+        "es": "Puedes invocar a los espíritus de los muertos para que te fortalezcan a ti y a tus aliados. Cuando lleves a cabo una acción adicional para dar a una criatura un dado de Inspiración bárdica, puedes invocar los poderes de un espíritu aleatorio. Para determinar qué espíritu canalizas, tira el dado de Inspiración bárdica y consulta la tabla «Espíritus del más allá». El espíritu permanece canalizado hasta que lo liberes o hasta que termines un descanso corto o largo.\n\nCanalización controlada. Como acción adicional, puedes gastar un uso de tu Inspiración bárdica y canalizar un espíritu concreto. Si lo haces, elige el espíritu de la tabla en lugar de tirar. El número correspondiente al espíritu elegido debe ser menor o igual que el número más alto de tu dado de Inspiración bárdica; por ejemplo, si tu dado de Inspiración bárdica es un d8, puedes canalizar cualquier espíritu hasta la Sombra (incluida).\n\nLiberar un espíritu. Como acción de magia, puedes liberar uno de tus espíritus canalizados. Elige como objetivo del espíritu a una criatura que puedas ver a 9 m o menos de ti. Entonces, el espíritu surte efecto; si el efecto requiere una tirada de salvación, la CD es igual a tu CD de salvación de conjuros de bardo.\n\nTabla «Espíritus del más allá» (dado de Inspiración bárdica: espíritu y efecto al liberarlo):\n\n• 1 — Amado. El objetivo recupera tantos puntos de golpe como el resultado de una tirada de tu dado de Inspiración bárdica más tu modificador por Carisma.\n• 2 — Tirador certero. El objetivo sufre tanto daño de fuerza como el resultado de una tirada de tu dado de Inspiración bárdica más tu modificador por Carisma.\n• 3 — Vengador. Hasta el final de tu siguiente turno, cualquier criatura que impacte al objetivo con una tirada de ataque cuerpo a cuerpo sufre tanto daño de fuerza como el resultado de una tirada de tu dado de Inspiración bárdica.\n• 4 — Renegado. El objetivo puede llevar a cabo inmediatamente una reacción para teletransportarse hasta 9 m a un espacio sin ocupar que pueda ver.\n• 5 — Adivina. El objetivo tiene ventaja en las pruebas con d20 hasta el comienzo de tu siguiente turno.\n• 6 — Viajero. El objetivo obtiene tantos puntos de golpe temporales como el resultado de una tirada de tu dado de Inspiración bárdica más tu nivel de bardo. Mientras tenga estos puntos de golpe temporales, su velocidad aumenta en 3 m.\n• 7 — Embaucador. El objetivo hace una tirada de salvación de Sabiduría. Si la falla, sufre tanto daño psíquico como el resultado de dos tiradas de tu dado de Inspiración bárdica y tiene el estado de hechizado hasta el comienzo de tu siguiente turno. Si la supera, solo sufre la mitad del daño.\n• 8 — Sombra. El objetivo tiene el estado de invisible hasta el final de su siguiente turno o hasta que haga una tirada de ataque, cause daño o lance un conjuro. Cuando termine la invisibilidad, cada criatura en una emanación de 1,5 m que se origine en el objetivo debe superar una tirada de salvación de Constitución o sufrir tanto daño necrótico como el resultado de dos tiradas de tu dado de Inspiración bárdica.\n• 9 — Pirómano. El objetivo hace una tirada de salvación de Destreza y sufre tanto daño de fuego como el resultado de cuatro tiradas de tu dado de Inspiración bárdica si la falla, o la mitad si la supera.\n• 10 — Cobarde. El objetivo y cada criatura que elijas en una emanación de 9 m que se origine en él deben superar una tirada de salvación de Sabiduría o tendrán el estado de asustado hasta el comienzo de tu siguiente turno. Mientras una criatura esté asustada, su velocidad se reduce a la mitad (redondeando hacia abajo) y solo puede llevar a cabo una acción o una acción adicional, no ambas.\n• 11 — Bruto. Cada criatura que elijas en una emanación de 9 m que se origine en el objetivo hace una tirada de salvación de Fuerza. Si la falla, sufre tanto daño de trueno como el resultado de tres tiradas de tu dado de Inspiración bárdica y tiene el estado de derribado. Si la supera, solo sufre la mitad del daño.\n• 12 — Sacerdote. El objetivo recupera tantos puntos de golpe como el resultado de dos tiradas de tu dado de Inspiración bárdica y termina en él uno de los siguientes estados a tu elección: aturdido, cegado, ensordecido, envenenado, hechizado o paralizado.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Canalización potenciada",
+        "en": "Empowered Channeling"
+      },
+      "description": {
+        "es": "Tu capacidad para canalizar espíritus mejora. Obtienes los siguientes beneficios.\n\nPoder del más allá. Una vez por turno, cuando lances con un espacio de conjuro un conjuro de bardo que cause daño o restablezca puntos de golpe, tira 1d6. Obtienes un bonificador igual al resultado a una de las tiradas de daño del conjuro o al total de puntos de golpe que restablezca.\n\nManifestación espiritual. Siempre tienes preparado el conjuro Espíritus guardianes. Puedes lanzarlo una vez sin espacio de conjuro y recuperas la capacidad de hacerlo así cuando terminas un descanso largo.\n\nSiempre que lances el conjuro, puedes modificarlo para que los espíritus también protejan de las amenazas terrenales. Cuando lo lanzas así, tú y tus aliados que estéis dentro de la emanación del conjuro tenéis cobertura media. Una vez que modifiques el conjuro de este modo, no podrás volver a hacerlo hasta que termines un descanso corto o largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Conexión mística",
+        "en": "Mystical Connection"
+      },
+      "description": {
+        "es": "Dominas a los espíritus que invocas. Siempre que tires en la tabla «Espíritus del más allá», puedes tirar el dado dos veces y elegir cuál de los dos efectos otorgas. Si sacas el mismo número en ambos dados, puedes elegir cualquier efecto de la tabla.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "ravenloft"
+}

@@ -7,6 +7,12 @@ import { PageHeader } from "@/components/ui";
 
 type Props = { params: Promise<{ locale: string }> };
 
+/** "Bestia (dinosaurio)" → "Bestia", "Muerto viviente" stays whole, "Enjambre de bestias…" → "Enjambre". */
+function baseType(type: string): string {
+  const base = type.replace(/\s*\(.*\)\s*$/, "").trim();
+  return /^(enjambre|swarm)/i.test(base) ? base.split(" ")[0] : base || type;
+}
+
 export default async function MonstersPage({ params }: Props) {
   const { locale: localeParam } = await params;
   const locale = localeParam as Locale;
@@ -17,7 +23,7 @@ export default async function MonstersPage({ params }: Props) {
   const types = [
     ...new Map(
       monsters.map((m) => {
-        const typeName = t(m.type, locale).split(" ")[0] || t(m.type, locale);
+        const typeName = baseType(t(m.type, locale));
         return [typeName, typeName];
       }),
     ).entries(),
@@ -29,9 +35,16 @@ export default async function MonstersPage({ params }: Props) {
     subtitle: t(monster.type, locale),
     tag: monster.challengeRating,
     href: `/monsters/${monster.slug}`,
+    badge: monster.source === "ravenloft" ? messages("sources.ravenloftShort") : undefined,
     filterValues: {
-      type: t(monster.type, locale).split(" ")[0] || t(monster.type, locale),
+      source: messages(`sources.${monster.source}`),
+      type: baseType(t(monster.type, locale)),
     },
+  }));
+
+  const sourceOptions = [...new Set(monsters.map((x) => x.source))].map((src) => ({
+    value: messages(`sources.${src}`),
+    label: messages(`sources.${src}`),
   }));
 
   return (
@@ -47,6 +60,11 @@ export default async function MonstersPage({ params }: Props) {
         allLabel={messages("common.all")}
         noResults={messages("common.noResults")}
         filters={[
+          {
+            key: "source",
+            label: messages("sources.label"),
+            options: sourceOptions,
+          },
           {
             key: "type",
             label: messages("common.type"),

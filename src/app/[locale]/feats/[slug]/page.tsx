@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getFeatBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
-import { DetailPage, StatGrid } from "@/components/ui";
+import { DetailPage, SourceBadge, SourceNotice, StatGrid } from "@/components/ui";
 import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -22,8 +22,10 @@ export default async function FeatDetailPage({ params }: Props) {
       backLabel={messages("nav.feats")}
       eyebrow={messages("nav.feats")}
       title={t(feat.name, locale)}
+      badge={<SourceBadge source={feat.source} label={messages("sources.ravenloftShort")} />}
       subtitle={t(feat.category, locale)}
     >
+      <SourceNotice source={feat.source} text={messages("sources.ravenloftNotice")} />
       {feat.prerequisite ? (
         <StatGrid
           items={[

@@ -1,0 +1,126 @@
+{
+  "id": "monster-errante-de-las-brumas",
+  "slug": "errante-de-las-brumas",
+  "name": {
+    "es": "Errante de las Brumas",
+    "en": "Mist Wanderer"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "52 (8d8 + 16)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 14,
+    "int": 12,
+    "wis": 16,
+    "cha": 13
+  },
+  "skills": {
+    "es": "Conocimiento arcano +3, Perspicacia +5, Medicina +5",
+    "en": "Arcana +3, Insight +5, Medicine +5"
+  },
+  "gear": {
+    "es": "Armadura de cuero, canalizador arcano (orbe)",
+    "en": "Arcane Focus (orb), Leather Armor"
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": "Passive Perception 13"
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Maldición mortal",
+        "en": "Death Curse"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 13, cada criatura en una emanación de 1,5 m que se origine en el errante cuando muere. Fallo: el objetivo queda maldito. Mientras esté maldito, tiene los estados de cegado y ensordecido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Caminante de las Brumas",
+        "en": "Mist Walker"
+      },
+      "description": {
+        "es": "El errante puede viajar con seguridad a través de las Brumas para llegar a un dominio concreto cuyo nombre conozca. Aun así, no puede atravesar las fronteras de un dominio cerradas por la voluntad de un señor oscuro.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El errante realiza dos ataques de Estallido radiante. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar Punzada mental, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido radiante",
+        "en": "Radiant Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o distancia 18 m. Impacto: 14 (2d10 + 3) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El errante lanza uno de los siguientes conjuros, usando Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\n\nA voluntad: Luz, Mano de mago\n1/día cada uno: Augurio, Detectar magia, Punzada mental",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Mal de ojo (1/día)",
+        "en": "Evil Eye (1/Day)"
+      },
+      "description": {
+        "es": "El errante lanza Inmovilizar persona, usando la misma aptitud mágica que en Lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: arcano, individual.\n\nViajero entre dominios. Quienes viajan entre los Dominios del Terror desarrollan tradiciones que aceleran sus viajes y los protegen del mal. Los vistani, junto con quienes estudian sus costumbres o los secretos de las Brumas, son los más hábiles de estos exploradores de dominios.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

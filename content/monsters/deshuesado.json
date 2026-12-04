@@ -1,0 +1,110 @@
+{
+  "id": "monster-deshuesado",
+  "slug": "deshuesado",
+  "name": {
+    "es": "Deshuesado",
+    "en": "Boneless"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "22 (4d8 + 4)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 14,
+    "con": 12,
+    "int": 1,
+    "wis": 10,
+    "cha": 1
+  },
+  "skills": {
+    "es": "Sigilo +4",
+    "en": "Stealth +4"
+  },
+  "resistances": {
+    "es": "Contundente",
+    "en": "Bludgeoning"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado",
+    "en": "Poison; Exhaustion, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Entiende el común, pero no puede hablar",
+    "en": "Understands Common but can't speak"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Raptar",
+        "en": "Abduct"
+      },
+      "description": {
+        "es": "El deshuesado no necesita gastar movimiento adicional para desplazar a una criatura a la que esté agarrando.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Compresión",
+        "en": "Compression"
+      },
+      "description": {
+        "es": "El deshuesado puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Asfixiar",
+        "en": "Smother"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Impacto: 7 (2d4 + 2) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tiene el estado de agarrado (CD 12 para escapar). Hasta que termine el agarre, el objetivo tiene los estados de cegado y apresado, se está asfixiando y sufre 7 (2d4 + 2) de daño contundente al comienzo de cada turno del deshuesado. El deshuesado solo puede asfixiar a una criatura a la vez. Mientras agarra a un objetivo, no puede volver a llevar a cabo esta acción.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Carne que se desenrolla (1/día)",
+        "en": "Unraveling Flesh (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 11, cada criatura a 9 m o menos que pueda ver al deshuesado. Fallo: el objetivo tiene el estado de asustado. Fallo o éxito: el deshuesado se mueve hasta su velocidad sin provocar ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: ninguno.\n\nCarne desollada con intenciones asesinas. Los deshuesados son las pieles animadas de humanoides aplastados o despellejados. Surgen de los cadáveres de quienes sufrieron finales brutales, como el desollamiento, el aplastamiento o el canibalismo. Estas pieles llenas de odio pueden buscar venganza, constriñendo y asfixiando a sus víctimas con sus cuerpos elásticos. También es posible que los nigromantes creen deshuesados para que les sirvan como asesinos sigilosos.\n\nLos lanzadores de conjuros viles pueden ordenar a un deshuesado que cuelgue como un estandarte grotesco o que recubra a un esqueleto o a un zombi. Cuando se acercan enemigos, el deshuesado se despega de su entorno o de su aliado muerto viviente para enfrentarse a ellos.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -648,5 +648,263 @@
       }
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "species-dhampir",
+    "slug": "dhampir",
+    "name": {
+      "es": "Dhampir",
+      "en": "Dhampir"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 0,6 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "10,5 m",
+      "en": "35 feet"
+    },
+    "description": {
+      "es": "Los dhampirs son personas vivas que poseen proezas vampíricas, pero están malditas con un hambre macabra. La mayoría ansía sangre, aunque algunos se alimentan de sueños, de energía vital u otras fuentes vitales. Los dhampirs deben decidir si luchan por controlar su hambre o ceden a sus impulsos depredadores.\n\nAlgunos dhampirs descienden de un vampiro poderoso, mientras que otros se transformaron parcialmente tras el mordisco de un vampiro. Los pactos macabros y las influencias nigrománticas también pueden dar lugar a dhampirs.",
+      "en": "Dhampirs are living people who possess vampiric prowess but are cursed with macabre hunger."
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Trepar cual arácnido",
+          "en": "Spider Climb"
+        },
+        "description": {
+          "es": "Tienes una velocidad trepando igual a tu velocidad. Cuando alcances el nivel 3 de personaje, puedes moverte hacia arriba, hacia abajo y a lo largo de superficies verticales y por los techos, dejando las manos libres.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Rastro de no muerte",
+          "en": "Trace of Undeath"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño necrótico.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Mordisco vampírico",
+          "en": "Vampiric Bite"
+        },
+        "description": {
+          "es": "Cuando uses tu ataque sin armas y causes daño, puedes elegir morder con tus colmillos. Causas tanto daño perforante como 1d4 + tu modificador por Constitución en lugar del daño normal de un ataque sin armas.\n\nAdemás, cuando causes este daño a una criatura que no sea un autómata ni un muerto viviente, puedes potenciarte de una de las siguientes formas:\n\n• Drenar. Recuperas tantos puntos de golpe como el daño perforante causado.\n• Fortalecer. Obtienes un bonificador a la siguiente prueba de característica o tirada de ataque que hagas en el siguiente minuto; el bonificador es igual al daño perforante causado.\n\nPuedes potenciarte con este rasgo tantas veces como tu bonificador por competencia y recuperas todos los usos gastados cuando terminas un descanso largo.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "ravenloft"
+  },
+  {
+    "id": "species-sangre-bruja",
+    "slug": "sangre-bruja",
+    "name": {
+      "es": "Sangre bruja",
+      "en": "Hexblood"
+    },
+    "creatureType": {
+      "es": "Feérico",
+      "en": "Fey"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 0,6 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los sangre bruja son individuos imbuidos de magia feérica como resultado de una energía sobrenatural o de una brujería misteriosa. Muchos se transforman en estos seres tras cerrar un trato con una saga poderosa, pero otras fuerzas extrañas también pueden provocar el nacimiento de un sangre bruja. Su extraño poder feérico se manifiesta como una clarividencia inquietante y una magia seductora.",
+      "en": "Hexbloods are individuals infused with fey magic as a result of eldritch energy or mysterious witchcraft."
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Prenda inquietante",
+          "en": "Eerie Token"
+        },
+        "description": {
+          "es": "Como acción adicional, puedes crear una prenda mágica arrancándote sin daño un mechón de pelo, desprendiéndote una uña o mediante algún otro método. Mientras la prenda exista, obtienes los siguientes beneficios:\n\n• Mensaje a distancia. Como acción de magia, puedes enviar un mensaje telepático de 25 palabras o menos a una criatura que sostenga o lleve encima la prenda, siempre que estés a 15 km o menos de ella.\n• Visión remota. Si estás a 15 km o menos de la prenda, puedes llevar a cabo una acción de magia para extender tus sentidos a través de ella durante 1 minuto, hasta que tengas el estado de incapacitado o hasta que pongas fin a este estado (no requiere acción). Durante ese tiempo, puedes ver y oír desde la prenda como si estuvieras donde se encuentra. Cuando este estado termina, la prenda se destruye sin causar daño.\n\nA menos que se destruya antes, la prenda dura hasta que terminas un descanso largo. Una vez que crees una prenda con este rasgo, no podrás volver a hacerlo hasta que termines un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Magia de maleficio",
+          "en": "Hex Magic"
+        },
+        "description": {
+          "es": "Siempre tienes preparados los conjuros Disfrazarse y Maleficio. Puedes lanzar cada uno de ellos una vez sin espacio de conjuro y recuperas la capacidad de lanzarlos así cuando terminas un descanso largo. También puedes lanzarlos usando cualquier espacio de conjuro que tengas del nivel adecuado. Inteligencia, Sabiduría o Carisma es tu aptitud mágica para los conjuros que lances con este rasgo (elige la característica al escoger esta especie).",
+          "en": ""
+        }
+      }
+    ],
+    "source": "ravenloft"
+  },
+  {
+    "id": "species-lupino",
+    "slug": "lupino",
+    "name": {
+      "es": "Lupino",
+      "en": "Lupin"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 0,6 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Con su pelaje erizado y sus hocicos gruñentes, los lupinos proyectan sombras imponentes en las Brumas. Suelen surgir de encuentros con hombres lobo en los que la maldición de la licantropía no llegó a arraigar del todo. A diferencia de los verdaderos hombres lobo, los lupinos no pueden alternar entre la forma de lobo y la humanoide, sino que están atrapados en una transformación híbrida. Esta fisiología lobuna y maldita les otorga una fuerza bestial, unos instintos aguzados y un aullido que infunde pavor.",
+      "en": "With their bristling fur and snarling muzzles, lupins cast imposing shadows in the Mists."
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Abalanzamiento feroz",
+          "en": "Feral Pounce"
+        },
+        "description": {
+          "es": "Tus ataques sin armas causan daño cortante en lugar de contundente. Además, cuando impactes a una criatura con un ataque sin armas como parte de la acción de Atacar en tu turno, puedes usar a la vez las opciones de Daño y de Empujar. Solo puedes usar este beneficio una vez por turno.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Aullido",
+          "en": "Howl"
+        },
+        "description": {
+          "es": "Como acción adicional, lanzas un aullido sobrenatural. Cada criatura que elijas a 4,5 m o menos de ti debe superar una tirada de salvación de Sabiduría (CD 8 + tu modificador por Constitución + tu bonificador por competencia) o tendrá desventaja en las tiradas de ataque y de salvación hasta el comienzo de tu siguiente turno.\n\nPuedes usar este rasgo tantas veces como tu bonificador por competencia y recuperas todos los usos gastados cuando terminas un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Instintos de hombre lobo",
+          "en": "Werewolf Instincts"
+        },
+        "description": {
+          "es": "Tienes competencia en la habilidad Percepción, Sigilo o Supervivencia.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "ravenloft"
+  },
+  {
+    "id": "species-renacido",
+    "slug": "renacido",
+    "name": {
+      "es": "Renacido",
+      "en": "Reborn"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 0,6 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los renacidos son individuos que murieron y, aun así, de forma inexplicable siguen viviendo. Algunos muestran las cicatrices de su final fatal: su carne cenicienta o sus venas sin sangre dejan claro que han escapado de la muerte. Otros son maravillas de la magia o de la ciencia, cosidos a partir de seres distintos o con mentes misteriosas en cuerpos fabricados. Sea cual sea su origen, los renacidos conocen una nueva vida y buscan experiencias y respuestas propias.",
+      "en": "Reborn are individuals who have died yet inexplicably still live."
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Escapado de la muerte",
+          "en": "Escaped Death"
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación contra muerte.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Imperecedero",
+          "en": "Everlasting"
+        },
+        "description": {
+          "es": "No ganas niveles de cansancio por deshidratación, desnutrición ni asfixia. No necesitas dormir y la magia no puede dormirte. Puedes terminar un descanso largo en 4 horas si pasas esas horas en un estado inactivo e inmóvil, durante el cual permaneces consciente.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Conocimiento de una vida pasada",
+          "en": "Knowledge from a Past Life"
+        },
+        "description": {
+          "es": "Obtienes competencia en una habilidad a tu elección.\n\nAdemás, puedes asomarte temporalmente al pasado para que te ayude en el presente. Cuando falles una prueba de característica, puedes tirar 1d6 y sumar el resultado al d20, lo que podría convertir el fallo en un éxito. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos gastados cuando terminas un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia extraña",
+          "en": "Strange Endurance"
+        },
+        "description": {
+          "es": "Tienes resistencia a uno de los siguientes tipos de daño a tu elección: frío, necrótico o veneno.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "ravenloft"
   }
 ]

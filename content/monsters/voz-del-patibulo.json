@@ -1,0 +1,115 @@
+{
+  "id": "monster-voz-del-patibulo",
+  "slug": "voz-del-patibulo",
+  "name": {
+    "es": "Voz del patíbulo",
+    "en": "Gallows Speaker"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "75 (10d12 + 10)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "1,5 m, volando 12 m (levitar)",
+    "en": "5 ft., Fly 40 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 16,
+    "con": 12,
+    "int": 10,
+    "wis": 12,
+    "cha": 19
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante, trueno",
+    "en": "Bludgeoning, Piercing, Slashing, Thunder"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, apresado, asustado, cansancio, derribado, envenenado, hechizado, paralizado, petrificado",
+    "en": "Necrotic, Poison; Charmed, Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained"
+  },
+  "senses": {
+    "es": "Visión verdadera 18 m; Percepción pasiva 11",
+    "en": "Truesight 60 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": "Common plus two other languages"
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de violencia",
+        "en": "Aura of Violence"
+      },
+      "description": {
+        "es": "Al final de cada uno de los turnos de la voz del patíbulo, cada criatura que elija en una emanación de 4,5 m que se origine en ella sufre el siguiente efecto. Tirada de salvación de Sabiduría: CD 15. Fallo: el objetivo lleva a cabo una reacción para hacer una tirada de ataque cuerpo a cuerpo contra una criatura a su alcance. Si no hay ninguna criatura a su alcance, el objetivo sufre 7 (2d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Forma arremolinada",
+        "en": "Whirling Form"
+      },
+      "description": {
+        "es": "La voz del patíbulo puede entrar en el espacio de una criatura y detenerse en él.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La voz del patíbulo realiza dos ataques de Hojas arremolinadas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hojas arremolinadas",
+        "en": "Whirling Blades"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o distancia 18 m. Impacto: 13 (3d6 + 3) de daño cortante más 7 (3d4) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Viento aullante (recarga 5-6)",
+        "en": "Howling Wind (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 15, cada criatura en un cono de 9 m. Fallo: 18 (4d8) de daño de trueno, y el objetivo tiene el estado de asustado durante 1 minuto. Mientras esté asustado de este modo, la criatura tiene el estado de ensordecido, se ve obligada a chillar junto con la voz del patíbulo y no puede lanzar conjuros con componente verbal. El objetivo repite la tirada al final de cada uno de sus turnos y el efecto termina si la supera. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: pradera, planar (Páramo Sombrío), pantano, urbano. Tesoro: armamento.\n\nFantasma de fosa común. Las voces del patíbulo son torbellinos de espíritus inquietos. Surgen de lugares donde ocurrieron tragedias masivas o batallas sangrientas y sin sentido. Una voz del patíbulo se enfurece sin fin con las armas y los gritos de muerte de las almas que componen su ser, y obliga a quienes se acercan a unirse a su sufrimiento y a su violencia incontrolable.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

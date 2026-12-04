@@ -1,0 +1,164 @@
+{
+  "id": "monster-vampiro-nosferatu",
+  "slug": "vampiro-nosferatu",
+  "name": {
+    "es": "Vampiro nosferatu",
+    "en": "Vampire Nosferatu"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "85 (9d8 + 45)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "12 m, trepando 12 m",
+    "en": "40 ft., Climb 40 ft."
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 18,
+    "con": 21,
+    "int": 6,
+    "wis": 17,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +8, Sab +6",
+    "en": "Dex +7, Con +8, Wis +6"
+  },
+  "skills": {
+    "es": "Percepción +6, Sigilo +10",
+    "en": "Perception +6, Stealth +10"
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": "Necrotic"
+  },
+  "immunities": {
+    "es": "Veneno; asustado, cansancio, envenenado, hechizado",
+    "en": "Poison; Charmed, Exhaustion, Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 16",
+    "en": "Darkvision 120 ft.; Passive Perception 16"
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Frenesí sanguinario",
+        "en": "Blood Frenzy"
+      },
+      "description": {
+        "es": "El nosferatu tiene ventaja en las tiradas de ataque contra cualquier criatura a la que le falte algún punto de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El nosferatu recupera 10 puntos de golpe al comienzo de cada uno de sus turnos si tiene al menos 1 punto de golpe. Si sufre daño radiante, este rasgo no funciona en su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "Puede trepar por superficies difíciles, incluso por los techos, sin necesidad de hacer una prueba de característica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hipersensibilidad a la luz solar",
+        "en": "Sunlight Hypersensitivity"
+      },
+      "description": {
+        "es": "Sufre 20 de daño radiante si empieza su turno bajo la luz del sol. Mientras esté bajo la luz del sol, tiene desventaja en las tiradas de ataque y las pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El nosferatu realiza un ataque de Mordisco y dos de Garra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Impacto: 9 (1d8 + 5) de daño perforante más 11 (2d10) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico sufrido, y el nosferatu recupera esa misma cantidad de puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Impacto: 9 (1d8 + 5) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vómito de sangre (recarga 5-6)",
+        "en": "Blood Spew (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 16, cada criatura en un cono de 4,5 m. Fallo: 27 (6d8) de daño necrótico, y la criatura no puede recuperar puntos de golpe durante 1 minuto. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Tajo sediento de sangre",
+        "en": "Bloodthirsty Slash"
+      },
+      "description": {
+        "es": "Desencadenante: una criatura maltrecha que el nosferatu pueda ver a 12 m o menos sufre daño. Respuesta: el nosferatu se mueve hasta su velocidad sin provocar ataques de oportunidad y realiza un ataque de Garra contra la criatura desencadenante.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: Infraoscuridad, urbano. Tesoro: cualquiera.\n\nBebedores de vida monstruosos. Horribles variedades de vampiros bebedores de sangre extienden su maldad por los Dominios del Terror.\n\nLos nosferatu son cazadores salvajes y feroces malditos con una rama primigenia de la maldición del vampirismo. Estos depredadores voraces y sin elegancia acechan en la noche, buscando desesperadamente sangre y las comodidades de la vida que apenas recuerdan.\n\nLos nosferatu se alimentan de cualquier cosa que tenga sangre. Montones de ratas mutiladas, establos convertidos en mataderos y campos cubiertos de ganado masacrado pueden delatar la presencia de un nosferatu. Acechan en lugares olvidados y libres de vivos, como cuevas osarias, ruinas malditas y túmulos profanados.\n\nDurante unos momentos tras alimentarse, los nosferatu recuperan la lucidez suficiente para recordar destellos de sus vidas pasadas. Aun así, incluso en esos momentos siguen siendo intrigantes embusteros.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

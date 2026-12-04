@@ -1,0 +1,113 @@
+{
+  "id": "monster-esqueleto-de-strahd",
+  "slug": "esqueleto-de-strahd",
+  "name": {
+    "es": "Esqueleto de Strahd",
+    "en": "Strahd Skeleton"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "65 (10d8 + 20)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 13,
+    "con": 15,
+    "int": 12,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Fue +5",
+    "en": "Str +5"
+  },
+  "vulnerabilities": {
+    "es": "Contundente",
+    "en": "Bludgeoning"
+  },
+  "immunities": {
+    "es": "Veneno; asustado, cansancio, envenenado",
+    "en": "Poison; Exhaustion, Frightened, Poisoned"
+  },
+  "gear": {
+    "es": "Escudo, espada larga",
+    "en": "Longsword, Shield"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": "Darkvision 60 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Entiende el común, pero no puede hablar",
+    "en": "Understands Common but can't speak"
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Fortaleza de muerto viviente",
+        "en": "Undead Fortitude"
+      },
+      "description": {
+        "es": "Si el daño reduce al esqueleto a 0 puntos de golpe, hace una tirada de salvación de Constitución (CD 5 + el daño sufrido), a menos que el daño sea radiante o proceda de un crítico. Si la supera, el esqueleto queda en su lugar a 1 punto de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El esqueleto realiza dos ataques de Espada larga vampírica. Puede sustituir un ataque por un uso de Golpe con el escudo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga vampírica",
+        "en": "Vampiric Longsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Impacto: 7 (1d8 + 3) de daño cortante más 7 (2d6) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico sufrido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe con el escudo",
+        "en": "Shield Bash"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 13, una criatura a 1,5 m o menos que el esqueleto pueda ver. Fallo: 10 (2d6 + 3) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tiene el estado de derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: planar (Páramo Sombrío), Infraoscuridad, urbano. Tesoro: ninguno.\n\nSoldado esquelético del primer vampiro. A veces, los vampiros convierten en soldados esqueléticos a los sirvientes mortales que no son dignos del don del vampirismo. Conocidos como esqueletos de Strahd, en reconocimiento al señor de Barovia que los creó por primera vez, estos soldados muertos vivientes, silenciosos y competentes, empuñan hojas vampíricas. Los esqueletos de Strahd que afilan sus hojas en sangre suelen llevar sus armas de vuelta a sus señores vampiros. Los relatos no se ponen de acuerdo sobre si los vampiros pueden alimentarse de estas hojas ensangrentadas o si simplemente se deleitan con el sacrificio.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "monster-mi-go",
+  "slug": "mi-go",
+  "name": {
+    "es": "Mi-go",
+    "en": "Mi-Go"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "120 (16d8 + 48)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m, volando 9 m",
+    "en": "30 ft., Fly 30 ft."
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 15,
+    "con": 16,
+    "int": 21,
+    "wis": 15,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Des +6, Int +9, Sab +6",
+    "en": "Dex +6, Int +9, Wis +6"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +9, Percepción +6, Sigilo +6",
+    "en": "Arcana +9, Perception +6, Stealth +6"
+  },
+  "resistances": {
+    "es": "Ácido, relámpago",
+    "en": "Acid, Lightning"
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": "Charmed, Frightened"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 16",
+    "en": "Truesight 120 ft.; Passive Perception 16"
+  },
+  "languages": {
+    "es": "Todos; telepatía 36 m",
+    "en": "All; telepathy 120 ft."
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El mi-go tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cilindro de plata",
+        "en": "Silver Canister"
+      },
+      "description": {
+        "es": "El mi-go tiene un cilindro de plata. Mientras lo sostenga o lo lleve encima, puede usar su acción Extraer cerebro.\n\nEl cilindro tiene CA 15, 40 PG y resistencia a todo el daño. Se rompe si cae a 0 puntos de golpe. Si se rompe, los cerebros que contenga se destruyen. El mi-go puede crear un cilindro nuevo al cabo de 7 días.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El mi-go realiza dos ataques de Pinza. Puede sustituir un ataque por un uso de Rayo aturdidor, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pinza",
+        "en": "Pincer"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Impacto: 23 (4d8 + 5) de daño cortante más 16 (3d10) de daño de ácido. Si el objetivo es una criatura Mediana o más pequeña, tiene el estado de agarrado (CD 15 para escapar) por una de sus dos pinzas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo aturdidor (recarga 4-6)",
+        "en": "Dazing Ray (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 17, una criatura que el mi-go pueda ver a 18 m o menos. Fallo: 22 (4d10) de daño de relámpago más 10 (3d6) de daño de fuerza, y el objetivo tiene el estado de aturdido hasta el final del siguiente turno del mi-go.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Extraer cerebro (requiere el cilindro de plata)",
+        "en": "Extract Brain (Requires Silver Canister)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 17, una criatura agarrada por el mi-go o que tenga el estado de aturdido. Fallo: 77 (14d10) de daño perforante. Éxito: la mitad del daño. Fallo o éxito: si este daño reduce al objetivo a 0 puntos de golpe, el mi-go lo mata, le extrae el cerebro y lo coloca en su cilindro de plata.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El mi-go lanza uno de los siguientes conjuros, sin necesidad de componentes y usando Inteligencia como aptitud mágica (CD de salvación de conjuros 17):\n\n1/día cada uno: Desplazamiento entre planos (solo sobre sí mismo), Modificar recuerdo",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: bosque, colina, montaña, Infraoscuridad. Tesoro: utensilios.\n\nHongo alienígena ladrón de cerebros. Seres extravagantes que unen de forma profana rasgos de insectos alienígenas y hongos de otros mundos, los mi-go dedican sus intelectos insondables a colonizar mundos y controlar a sus habitantes. Trabajan con una precisión extraña y aprenden todo lo posible sobre cómo piensan otras criaturas y qué define su identidad. Con ese fin, extraen los cerebros de las criaturas para investigar y experimentar. En ocasiones intercambian cerebros entre individuos o colocan cerebros robados en cuerpos de criaturas radicalmente distintas, y luego observan los resultados desde lejos.\n\nLa luz no estorba a los mi-go, pero prefieren la oscuridad. Suelen acechar en cavernas apartadas y en cumbres remotas.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

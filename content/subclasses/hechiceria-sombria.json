@@ -1,0 +1,75 @@
+{
+  "id": "subclass-hechiceria-sombria",
+  "slug": "hechiceria-sombria",
+  "name": {
+    "es": "Hechicería sombría",
+    "en": "Shadow Sorcery"
+  },
+  "classSlug": "hechicero",
+  "className": {
+    "es": "Hechicero",
+    "en": "Sorcerer"
+  },
+  "description": {
+    "es": "Doblega la fatalidad y la oscuridad a tu voluntad.\n\nTu magia innata procede de las fuerzas más nebulosas e inescrutables del Páramo Sombrío o de otras regiones de oscuridad sobrenatural. Puede que tu linaje se remonte a una entidad de un lugar así, o quizá te expusiste a la siniestra energía de un dragón de las sombras y te transformó. Tu magia sombría te permite controlar la oscuridad, la no muerte y la desdicha.",
+    "en": "Bend Doom and Darkness to Your Will"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros sombríos",
+        "en": "Shadow Spells"
+      },
+      "description": {
+        "es": "Cuando alcances un nivel de hechicero indicado en la tabla «Conjuros sombríos», a partir de entonces siempre tendrás preparados los conjuros que aparecen en ella.\n\n• Nivel 3: Perdición, Oscuridad, Infligir heridas, Pasar sin rastro\n• Nivel 5: Hambre de Hadar, Indetectable\n• Nivel 7: Invisibilidad mejorada, Asesino fantasmal\n• Nivel 9: Contagio, Creación",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Poder de las sombras",
+        "en": "Power of Shadow"
+      },
+      "description": {
+        "es": "Obtienes los siguientes beneficios.\n\nOjos de la oscuridad. Tienes visión en la oscuridad con un alcance de 36 m y visión ciega con un alcance de 3 m. Además, si un conjuro que lances crea un área de oscuridad, puedes ver con normalidad a través de la oscuridad de ese conjuro.\n\nFortaleza de la tumba. Si fueras a caer a 0 puntos de golpe sin morir en el acto, puedes hacer una tirada de salvación de Carisma (CD 5 + el daño sufrido). Si la superas, tus puntos de golpe pasan a ser tu modificador por Carisma + tu nivel de hechicero. Tras superar esta tirada, no podrás volver a usar este beneficio hasta que termines un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Bestias de mal agüero",
+        "en": "Beasts of Ill Omen"
+      },
+      "description": {
+        "es": "Puedes invocar a una criatura de sombra aulladora para que persiga a tus enemigos. Puedes gastar 3 puntos de hechicería para lanzar Invocar bestia como acción adicional sin gastar un espacio de conjuro, sin preparar el conjuro y sin componentes materiales. La criatura invocada aparece como una bestia hecha de sombra, y los enemigos que estén a 1,5 m o menos de ella tienen desventaja en las tiradas de salvación contra los conjuros que lances.\n\nSiempre que lances el conjuro, puedes modificarlo para que no requiera concentración. Si lo haces, la duración del conjuro pasa a ser de 1 minuto para ese lanzamiento y el conjuro termina antes si vuelves a lanzarlo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Paso sombrío",
+        "en": "Shadow Walk"
+      },
+      "description": {
+        "es": "Mientras estés en luz tenue o en oscuridad, puedes llevar a cabo una acción adicional para teletransportarte hasta 36 m a un espacio sin ocupar que puedas ver y que también esté en luz tenue o en oscuridad.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Forma umbría",
+        "en": "Umbral Form"
+      },
+      "description": {
+        "es": "Cuando uses Hechicería innata, puedes adoptar una forma sombría y obtener los beneficios siguientes mientras tu Hechicería innata esté activa o hasta que pongas fin a la forma (no requiere acción). Una vez que uses este rasgo, no podrás volver a hacerlo hasta que termines un descanso largo, a menos que gastes 6 puntos de hechicería (no requiere acción) para recuperar su uso.\n\nMovimiento incorpóreo. Puedes moverte a través de criaturas y objetos como si fueran terreno difícil, pero sufres 1d10 de daño de fuerza si terminas tu turno dentro de una criatura o un objeto.\n\nResiliencia sombría. Tienes resistencia a todo el daño excepto al de fuerza y al radiante.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "ravenloft"
+}

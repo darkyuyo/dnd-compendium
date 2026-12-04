@@ -1,0 +1,122 @@
+{
+  "id": "monster-inquisidor-del-fuego-mental",
+  "slug": "inquisidor-del-fuego-mental",
+  "name": {
+    "es": "Inquisidor del Fuego Mental",
+    "en": "Inquisitor of the Mind Fire"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "104 (16d8 + 32)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 15,
+    "int": 17,
+    "wis": 16,
+    "cha": 21
+  },
+  "savingThrows": {
+    "es": "Int +6, Sab +6, Car +8",
+    "en": "Int +6, Wis +6, Cha +8"
+  },
+  "skills": {
+    "es": "Perspicacia +6, Percepción +6",
+    "en": "Insight +6, Perception +6"
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": "Charmed, Frightened"
+  },
+  "gear": {
+    "es": "Coraza, arma plateada (espada larga)",
+    "en": "Breastplate, Silvered Weapon (Longsword)"
+  },
+  "senses": {
+    "es": "Visión verdadera 9 m; Percepción pasiva 16",
+    "en": "Truesight 30 ft.; Passive Perception 16"
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": "Common plus two other languages"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El inquisidor realiza tres ataques de Espada larga plateada o usa Fuego mental tres veces. Puede sustituir un ataque o un uso de Fuego mental por un uso de Lanzamiento de conjuros para lanzar Inmovilizar monstruo, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga plateada",
+        "en": "Silvered Longsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Impacto: 14 (2d8 + 5) de daño cortante más 4 (1d8) de daño psíquico, y el objetivo tiene el estado de asustado hasta el comienzo del siguiente turno del inquisidor. Crítico: si el objetivo es una criatura con la forma cambiada, sufre 4 (1d8) de daño cortante adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orden del inquisidor (recarga 5-6)",
+        "en": "Inquisitor's Command (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 16, cada criatura que elija el inquisidor y que pueda ver a 18 m o menos. Fallo: el objetivo tiene el estado de hechizado hasta el comienzo del siguiente turno del inquisidor. En el turno del objetivo hechizado, el inquisidor puede controlar telepáticamente su movimiento y hacer que lleve a cabo la acción de Atacar (el inquisidor elige el objetivo), la acción de Correr o ninguna acción.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego mental",
+        "en": "Mind Fire"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 16, una criatura que el inquisidor pueda ver a 36 m o menos. Fallo: 9 (1d8 + 5) de daño psíquico, y el objetivo tiene el estado de aturdido hasta el comienzo del siguiente turno del inquisidor.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El inquisidor lanza uno de los siguientes conjuros, sin necesidad de componentes y usando Carisma como aptitud mágica (CD de salvación de conjuros 16):\n\nA voluntad: Detectar magia, Detectar pensamientos, Disipar magia, Mano de mago (la mano es invisible), Recado\n1/día cada uno: Inmovilizar monstruo, Modificar recuerdo",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: cualquiera.\n\nCelosos vencedores de las intenciones malignas. «El mal acecha en todas partes. Con nuestras mentes lo desenterraremos, sondearemos sus profundidades y lo aniquilaremos». Con estas palabras, el sacerdote Ulmed, dotado de poderes psíquicos, fundó la Inquisición Ulmista, una orden de inquisidores psiónicos que busca descubrir y extinguir la maldad que acecha en lo más hondo del corazón de las personas. Desde la depravada ciudad de Malitain, en el Plano Material, la inquisición envía a sus miembros por todo el multiverso para frustrar la labor de cultos malévolos, de horrores que desafían la realidad y del mal inherente a los mortales. Existen sectas de la inquisición en los Dominios del Terror, que actúan en cábalas ocultas o infiltradas en otras fes, como la Iglesia de Ezra.\n\nLa Inquisición Ulmista se organiza en tres órdenes que llevan el nombre de los compañeros de Ulmed: la Orden de Cosima, la Orden de Ansel y la Orden de Tristian. Cada orden se especializa en un poder psiónico distinto y luce un símbolo diferente en su escudo de armas. Algunos inquisidores mantienen rivalidades amistosas con sus compañeros de otras órdenes, pero la mayoría deja a un lado sus rencillas (al menos temporalmente) para trabajar juntos contra el mal.\n\nLa Orden de Cosima aprovecha el Fuego Mental, el nombre que dan al fuego del pensamiento que arde en la mente de cada persona. Los inquisidores de esta orden usan sus poderes psíquicos para leer pensamientos, remodelar recuerdos y dominar a los recalcitrantes. Representan a su orden con el símbolo de un ojo en llamas.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

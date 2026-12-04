@@ -1,0 +1,154 @@
+{
+  "id": "monster-monstruo-de-mordenheim",
+  "slug": "monstruo-de-mordenheim",
+  "name": {
+    "es": "Monstruo de Mordenheim",
+    "en": "Mordenheim's Monster"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 18,
+  "hitPoints": "161 (19d8 + 76)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 16,
+    "con": 19,
+    "int": 14,
+    "wis": 10,
+    "cha": 5
+  },
+  "savingThrows": {
+    "es": "Fue +10, Des +7",
+    "en": "Str +10, Dex +7"
+  },
+  "skills": {
+    "es": "Acrobacias +7, Atletismo +14",
+    "en": "Acrobatics +7, Athletics +14"
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Relámpago, veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": "Lightning, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Absorción de relámpagos mayor",
+        "en": "Greater Lightning Absorption"
+      },
+      "description": {
+        "es": "Siempre que el monstruo se vea sometido a daño de relámpago, recupera tantos puntos de golpe como el daño de relámpago causado y su velocidad aumenta en 12 m hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Forma inmutable",
+        "en": "Immutable Form"
+      },
+      "description": {
+        "es": "El monstruo no puede cambiar de forma.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El monstruo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El monstruo realiza dos ataques de Golpe y usa Aplastar o Lanzar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 1,5 m. Impacto: 13 (2d6 + 6) de daño contundente más 7 (2d6) de daño de relámpago. Si el objetivo es una criatura Mediana o más pequeña, tiene el estado de agarrado (CD 18 para escapar) por una de sus dos manos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aplastar",
+        "en": "Crush"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 18, una criatura agarrada por el monstruo. Fallo: 13 (2d6 + 6) de daño contundente más 7 (2d6) de daño de relámpago, y el objetivo tiene el estado de apresado. Mientras esté apresado, el objetivo se está asfixiando.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzar",
+        "en": "Throw"
+      },
+      "description": {
+        "es": "El monstruo lanza a una criatura a la que esté agarrando a un espacio que pueda ver a 9 m o menos de sí mismo y que no esté en el aire. Tirada de salvación de Destreza: CD 18, la criatura lanzada y cada criatura que esté en el espacio de destino. Fallo: 13 (2d6 + 6) de daño contundente, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Salto violento",
+        "en": "Violent Leap"
+      },
+      "description": {
+        "es": "El monstruo gasta 3 m de movimiento para saltar a un espacio a 12 m o menos que contenga una o más criaturas Medianas o más pequeñas. Tirada de salvación de Destreza: CD 18, cada criatura que esté en el espacio de destino del monstruo. Fallo: 14 (4d6) de daño contundente, y el objetivo tiene el estado de derribado. Fallo o éxito: el objetivo se desplaza al espacio sin ocupar más cercano.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: urbano. Tesoro: individual.\n\nObra maestra de carne robada. Las creaciones de la doctora Viktra Mordenheim, señora oscura de Lamordia, desafían la razón y no pueden clasificarse como simples gólems de carne. En su empeño por recrear su obra maestra, el Corazón Irrompible, Mordenheim ha perfeccionado la creación de seres que son mucho más que la suma de sus partes putrefactas. Conocidas como monstruos de Mordenheim, estas colecciones de partes del cuerpo son reanimadas como seres llamativos, poderosos y pensantes, con voluntad propia. Aunque a algunos se los puede convencer de servir a su creadora, otros buscan recuperar algo de las vidas que recuerdan en forma de memorias fragmentadas. Y otros creen que son algo nuevo y superior a lo que fueron, y buscan crear una nueva vida, ya sea por su cuenta o a costa de las comunidades que los rechazan y los temen.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

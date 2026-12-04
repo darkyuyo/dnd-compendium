@@ -1,0 +1,130 @@
+{
+  "id": "monster-descarnado-nocturno",
+  "slug": "descarnado-nocturno",
+  "name": {
+    "es": "Descarnado nocturno",
+    "en": "Nightgaunt"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "136 (16d10 + 48)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "9 m, volando 12 m",
+    "en": "30 ft., Fly 40 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 20,
+    "con": 16,
+    "int": 13,
+    "wis": 16,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Des +8, Sab +6",
+    "en": "Dex +8, Wis +6"
+  },
+  "resistances": {
+    "es": "Psíquico, relámpago, veneno",
+    "en": "Lightning, Poison, Psychic"
+  },
+  "immunities": {
+    "es": "Cansancio, cegado, ensordecido",
+    "en": "Blinded, Deafened, Exhaustion"
+  },
+  "senses": {
+    "es": "Visión ciega 18 m; Percepción pasiva 13",
+    "en": "Blindsight 60 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Entiende el habla profunda, pero no puede hablar",
+    "en": "Understands Deep Speech but can't speak"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Vuelo rasante",
+        "en": "Flyby"
+      },
+      "description": {
+        "es": "El descarnado nocturno no provoca ataques de oportunidad cuando sale volando del alcance de un enemigo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El descarnado nocturno realiza dos ataques, con Garra o Púa en cualquier combinación. Puede sustituir un ataque por un uso de Ascender.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Impacto: 14 (2d8 + 5) de daño cortante más 10 (3d6) de daño de veneno. Si el objetivo es una criatura Mediana o más pequeña, tiene el estado de agarrado (CD 13 para escapar).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Púa",
+        "en": "Barb"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +8, distancia 18 m. Impacto: 21 (6d6) de daño perforante, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ascender",
+        "en": "Ascend"
+      },
+      "description": {
+        "es": "El descarnado nocturno vuela hacia arriba en línea recta, desplazándose hasta su velocidad volando. Si está agarrando a una criatura, ignora el coste de movimiento adicional por llevarla consigo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cosquillas",
+        "en": "Tickle"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 16, una criatura agarrada por el descarnado nocturno. Fallo: el objetivo tiene el estado de incapacitado hasta el comienzo del siguiente turno del descarnado.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: montaña, Infraoscuridad. Tesoro: utensilios, individual.\n\nSembrador de miedo sin rostro del Reino Lejano. Infernales inescrutables parecidos a gárgolas, los descarnados nocturnos surcan cordilleras subterráneas y los cielos de mundos alienígenas. Estos cazadores son famosos por raptar a sus víctimas y dejarlas caer desde alturas increíbles. Quienes han escapado de ellos describen el roce de sus garras afiladas como unas «cosquillas» que hacen gritar a todos los sentidos.\n\nLa cabeza de un descarnado nocturno es un pólipo liso y cornudo. Antes de matar, su cabeza se abre y revela un resplandor de otro mundo en lo más profundo.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

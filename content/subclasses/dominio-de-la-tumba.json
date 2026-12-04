@@ -1,0 +1,75 @@
+{
+  "id": "subclass-dominio-de-la-tumba",
+  "slug": "dominio-de-la-tumba",
+  "name": {
+    "es": "Dominio de la Tumba",
+    "en": "Grave Domain"
+  },
+  "classSlug": "clerigo",
+  "className": {
+    "es": "Clérigo",
+    "en": "Cleric"
+  },
+  "description": {
+    "es": "Encarna las fuerzas divinas de la muerte.\n\nEl Dominio de la Tumba se ocupa del límite entre la vida y la muerte. Para quienes recurren a su poder, la muerte es una parte natural e inevitable del multiverso. Estos clérigos se proponen destruir a los muertos vivientes y guiar a los espíritus.\n\nLa magia de este dominio también permite a estos clérigos mantener la muerte a raya durante un tiempo. Pero se trata de un simple aplazamiento de la muerte, no de su negación, pues la tumba siempre reclama lo que le corresponde.",
+    "en": "Embody Deific Forces of Death"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Dominio de la Tumba",
+        "en": "Grave Domain Spells"
+      },
+      "description": {
+        "es": "Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros listos. Cuando alcances un nivel de clérigo indicado en la tabla «Conjuros del Dominio de la Tumba», a partir de entonces siempre tendrás preparados los conjuros que aparecen en ella.\n\n• Nivel 3: Detectar el bien y el mal, Falsa vida, Dulce descanso, Rayo debilitador, Piedad con los moribundos\n• Nivel 5: Revivir, Toque vampírico\n• Nivel 7: Marchitar, Guarda contra la muerte\n• Nivel 9: Disipar el bien y el mal, Alzar a los muertos",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Círculo de mortalidad",
+        "en": "Circle of Mortality"
+      },
+      "description": {
+        "es": "Puedes manipular el equilibrio entre la vida y la muerte, lo que te otorga los siguientes beneficios.\n\nAtracción de la muerte. Una vez por turno, cuando causes daño a una criatura a la que le falte algún punto de golpe lanzando un conjuro o impactando con una tirada de ataque, esa criatura sufre 1d4 de daño necrótico adicional. Este daño adicional aumenta a 1d6 cuando alcanzas el nivel 11 de clérigo.\n\nRegreso a la vida. Puedes lanzar Piedad con los moribundos como acción adicional.\n\nAdemás, cuando normalmente tirarías uno o más dados para restablecer puntos de golpe a una criatura que tenga 0 puntos de golpe con un conjuro o con Canalizar divinidad, no tires esos dados para la curación; en su lugar, usa el número más alto posible de cada dado. Por ejemplo, en vez de restablecer 2d4 puntos de golpe a una criatura que tenga 0 puntos de golpe con un conjuro, restableces 8.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Camino a la tumba",
+        "en": "Path to the Grave"
+      },
+      "description": {
+        "es": "Como acción adicional, muestras tu símbolo sagrado y gastas un uso de Canalizar divinidad para maldecir a una criatura que puedas ver a 9 m o menos de ti hasta el comienzo de tu siguiente turno. Mientras esté maldita, la criatura tiene desventaja en las tiradas de ataque y de salvación.\n\nCuando tú o un aliado que puedas ver impactéis al objetivo maldito con una tirada de ataque, puedes poner fin a la maldición antes de tiempo (no requiere acción) para que el ataque cause tanto daño necrótico o radiante adicional (a tu elección) como tu nivel de clérigo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Centinela a las puertas de la muerte",
+        "en": "Sentinel at Death's Door"
+      },
+      "description": {
+        "es": "Cuando tú o una criatura maltrecha que puedas ver a 18 m o menos de ti recibáis el impacto de una tirada de ataque, puedes llevar a cabo una reacción para reducir a la mitad el daño de ese ataque (redondeando hacia abajo). Si la tirada de ataque que activa este rasgo era un crítico, se cancelan los efectos que activaría un crítico.\n\nPuedes usar este rasgo tantas veces como tu modificador por Sabiduría (mínimo una vez). Recuperas todos los usos gastados cuando terminas un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Segador divino",
+        "en": "Divine Reaper"
+      },
+      "description": {
+        "es": "Tu profunda conexión con este dominio te convierte en un heraldo consagrado de la muerte, lo que te otorga los siguientes beneficios.\n\nNigromancia potenciada. Cuando lances un conjuro de nivel 5 o inferior de la escuela de nigromancia que tenga como objetivo a una criatura, o cuando lances un conjuro de la tabla «Conjuros del Dominio de la Tumba», puedes gastar un uso de Canalizar divinidad para elegir como objetivo a una segunda criatura que esté dentro del alcance del conjuro. Si el conjuro requiere componentes materiales costosos o que se consumen, debes proporcionarlos para cada objetivo.\n\nGuardián de almas. Cuando un enemigo muera a 18 m o menos de ti, tú o una criatura que puedas ver a 18 m o menos de ti recuperáis tantos puntos de golpe como el doble de tu nivel de clérigo. No puedes usar este rasgo si tienes el estado de incapacitado. Una vez que lo uses, no podrás volver a hacerlo hasta que termines un descanso corto o largo, a menos que gastes un espacio de conjuro de nivel 6 o superior (no requiere acción) para recuperar el uso.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "ravenloft"
+}

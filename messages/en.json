@@ -93,7 +93,13 @@
     "wis": "WIS",
     "cha": "CHA",
     "cr": "CR",
-    "pb": "PB"
+    "pb": "PB",
+    "initiative": "Initiative",
+    "savingThrows": "Saving Throws",
+    "vulnerabilities": "Vulnerabilities",
+    "resistances": "Resistances",
+    "immunities": "Immunities",
+    "gear": "Gear"
   },
   "weapons": {
     "title": "Weapons",
@@ -210,5 +216,14 @@
     "saved": "Saved automatically",
     "error": "Could not save",
     "retry": "Retry"
+  },
+  "sources": {
+    "label": "Source",
+    "phb2024": "Player’s Handbook (2024)",
+    "mm": "Monster Manual",
+    "ravenloft": "Ravenloft: The Horrors Within",
+    "other": "Other",
+    "ravenloftShort": "Ravenloft",
+    "ravenloftNotice": "Content from Ravenloft: The Horrors Within (gothic horror)."
   }
 }

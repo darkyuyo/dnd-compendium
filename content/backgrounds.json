@@ -526,5 +526,137 @@
       "en": "You grew up on the streets surrounded by similarly ill-fated castoffs, a few of them friends and a few of them rivals. You slept where you could and did odd jobs for food. At times, when the hunger became unbearable, you resorted to theft. Still, you never lost your pride and never abandoned hope. Fate is not yet finished with you."
     },
     "source": "phb2024"
+  },
+  {
+    "id": "bg-atormentado",
+    "slug": "atormentado",
+    "name": {
+      "es": "Atormentado",
+      "en": "Haunted One"
+    },
+    "abilityScores": {
+      "es": "Constitución, Sabiduría, Carisma",
+      "en": "Constitution, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Superviviente o un don oscuro a tu elección (ver «Dotes»)",
+      "en": "Survivor or a Dark Gift feat of your choice"
+    },
+    "skillProficiencies": {
+      "es": "Conocimiento arcano y Supervivencia",
+      "en": "Arcana and Survival"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de juego",
+      "en": "Choose one kind of Gaming Set"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) juego (el mismo que arriba), palanca, agua bendita (1 frasco), espejo, aceite (2 frascos), silbato de señales, yesquero, ropas de viaje, 5 antorchas, cantimplora y 14 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Gaming Set (same as above), Crowbar, Holy Water (1 flask), Mirror, Oil (2 flasks), Signal Whistle, Tinderbox, Traveler's Clothes, 5 Torches, Waterskin, and 14 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Te atormentan los sucesos de tu pasado. Ya fuera un único incidente terrible o una acumulación de momentos dolorosos, cargas con el peso inquebrantable de lo que te ocurrió. Has intentado enterrarlo y huir de ello, sin éxito; no se puede matar con una espada ni desterrar con magia. Aun así, sigues adelante.",
+      "en": "You are haunted by the events of your past. Whether it was a lone terrible incident or an accumulation of painful moments, you bear the unshakable weight of what happened to you. You've tried to bury it and run away from it, to no avail; it can't be slain with a sword or banished via magic. Nevertheless, you persist."
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "bg-investigador",
+    "slug": "investigador",
+    "name": {
+      "es": "Investigador",
+      "en": "Investigator"
+    },
+    "abilityScores": {
+      "es": "Inteligencia, Sabiduría, Carisma",
+      "en": "Intelligence, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Ojo avizor o un don oscuro a tu elección (ver «Dotes»)",
+      "en": "Sharp Eye or a Dark Gift feat of your choice"
+    },
+    "skillProficiencies": {
+      "es": "Perspicacia e Investigación",
+      "en": "Insight and Investigation"
+    },
+    "toolProficiencies": {
+      "es": "Útiles para disfrazarse",
+      "en": "Disguise Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles para disfrazarse, grilletes, pala, ropas de viaje, 3 viales y 16 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Disguise Kit, Manacles, Shovel, Traveler's Clothes, 3 Vials, and 16 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Buscas la verdad sin descanso. Quizá presenciaste algo extraordinario o terrible y ahora deseas desentrañar su misterio, o puede que te mueva un sentido universal de la justicia y la honestidad. Ya sean crímenes locales o conspiraciones sobrenaturales los casos en los que te ves envuelto, te impulsa el deseo de revelar lo que otros mantendrían oculto.",
+      "en": "You relentlessly seek the truth. Perhaps you witnessed something remarkable or terrible and now desire to unravel its mystery, or maybe you're motivated by universal justice and honesty. Whether the cases you're embroiled in are local crimes or eldritch conspiracies, you're driven to reveal what others would keep hidden."
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "bg-errante-de-las-brumas",
+    "slug": "errante-de-las-brumas",
+    "name": {
+      "es": "Errante de las Brumas",
+      "en": "Mist Wanderer"
+    },
+    "abilityScores": {
+      "es": "Destreza, Constitución, Sabiduría",
+      "en": "Dexterity, Constitution, Wisdom"
+    },
+    "feat": {
+      "es": "Un don oscuro a tu elección (ver «Dotes»; se recomienda Caminante de las Brumas)",
+      "en": "A Dark Gift feat of your choice (Mist Walker is recommended)"
+    },
+    "skillProficiencies": {
+      "es": "Supervivencia y Sigilo",
+      "en": "Survival and Stealth"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de herramientas de artesano",
+      "en": "Choose one kind of Artisan's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de artesano (las mismas que arriba), lámpara, aceite (5 frascos), saquito, cuerda, yesquero, ropas de viaje y 30 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Artisan's Tools (same as above), Lamp, Oil (5 flasks), Pouch, Rope, Tinderbox, Traveler's Clothes, and 30 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Hubo un tiempo en que conocías tu hogar. Pero un día, las Brumas se alzaron y te arrastraron a un Dominio del Terror. Desde entonces vagas de un dominio a otro, desafiando a las volubles Brumas mientras buscas el camino de vuelta a casa. El tiempo que has pasado en estos reinos malditos te ha cambiado, pero encuentras consuelo en las comunidades de otros errantes que hay por todas las Brumas.",
+      "en": "You once knew your home. But one day, the Mists rose and drew you into a Domain of Dread. Ever since, you have wandered between domains, braving the mercurial Mists as you search for a way home. Your time in these cursed realms has changed you, yet you find solace in communities of fellow wanderers throughout the Mists."
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "bg-medium-espiritista",
+    "slug": "medium-espiritista",
+    "name": {
+      "es": "Médium espiritista",
+      "en": "Spirit Medium"
+    },
+    "abilityScores": {
+      "es": "Constitución, Inteligencia, Sabiduría",
+      "en": "Constitution, Intelligence, Wisdom"
+    },
+    "feat": {
+      "es": "Un don oscuro a tu elección (ver «Dotes»; se recomienda Susurros reunidos)",
+      "en": "A Dark Gift feat of your choice (Gathered Whispers is recommended)"
+    },
+    "skillProficiencies": {
+      "es": "Perspicacia y Religión",
+      "en": "Insight and Religion"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de juego",
+      "en": "Choose one kind of Gaming Set"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) daga, juego (el mismo que arriba), cesta, campana, 8 velas, tinta, pluma, papel (5 hojas), yesquero, ropas de viaje y 32 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Dagger, Gaming Set (same as above), Basket, Bell, 8 Candles, Ink, Ink Pen, Paper (5 sheets), Tinderbox, Traveler's Clothes, and 32 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Gracias a rituales extraños y encuentros fatídicos, has descubierto que tienes una conexión única con los espíritus de los muertos y los condenados. Tu cuerpo es un conducto para esos espíritus, que te otorgan una percepción presciente del más allá. Pero sus intenciones no siempre son inocentes, y sus dones tienen un precio inquietante.",
+      "en": "Through strange rituals and fateful encounters, you've discovered that you bear a unique connection to the spirits of the dead and damned. Your body is a conduit for such spirits, granting you prescient insight from beyond. But these spirits' intentions aren't always innocent, and their gifts come at a haunting cost."
+    },
+    "source": "ravenloft"
   }
 ]

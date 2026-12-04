@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getBackgroundBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
-import { DetailPage, StatGrid } from "@/components/ui";
+import { DetailPage, SourceBadge, SourceNotice, StatGrid } from "@/components/ui";
 import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -22,7 +22,9 @@ export default async function BackgroundDetailPage({ params }: Props) {
       backLabel={messages("nav.backgrounds")}
       eyebrow={messages("nav.backgrounds")}
       title={t(background.name, locale)}
+      badge={<SourceBadge source={background.source} label={messages("sources.ravenloftShort")} />}
     >
+      <SourceNotice source={background.source} text={messages("sources.ravenloftNotice")} />
       <RichText text={t(background.description, locale)} />
       <StatGrid
         items={[

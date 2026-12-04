@@ -1,0 +1,156 @@
+{
+  "id": "monster-coloso-implacable",
+  "slug": "coloso-implacable",
+  "name": {
+    "es": "Coloso implacable",
+    "en": "Relentless Juggernaut"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "168 (16d10 + 80)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 12,
+    "con": 20,
+    "int": 8,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +6, Car +7",
+    "en": "Dex +5, Wis +6, Cha +7"
+  },
+  "immunities": {
+    "es": "Asustado, cansancio, hechizado",
+    "en": "Charmed, Exhaustion, Frightened"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 12",
+    "en": "Darkvision 120 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Entiende todos los idiomas, pero no puede hablar",
+    "en": "Understands all but can't speak"
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Si el coloso falla una tirada de salvación, puede decidir superarla.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El coloso recupera 10 puntos de golpe al comienzo de cada uno de sus turnos. Si sufre daño radiante o daño de un crítico, este rasgo no funciona en su siguiente turno. El coloso solo muere si empieza su turno con 0 puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "El coloso causa el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El coloso realiza dos ataques, con Hoja del verdugo o Piedra aplastante en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja del verdugo",
+        "en": "Executioner's Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Impacto: 19 (3d8 + 6) de daño cortante, y la velocidad del objetivo se reduce en 3 m hasta el final del siguiente turno del coloso.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Piedra aplastante",
+        "en": "Crushing Stone"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +10, distancia 18 m. Impacto: 13 (2d6 + 6) de daño contundente, y el objetivo tiene el estado de incapacitado hasta el comienzo del siguiente turno del coloso.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, puede gastar un uso para llevar a cabo una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Avance implacable",
+        "en": "Implacable Advance"
+      },
+      "description": {
+        "es": "El coloso se mueve hasta la mitad de su velocidad, ignorando el terreno difícil. Cada criatura que esté en su camino queda sometida al siguiente efecto. Tirada de salvación de Fuerza: CD 18. Fallo: 7 (2d6) de daño contundente, y el objetivo tiene el estado de derribado. Fallo o éxito: el coloso no puede volver a llevar a cabo esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja barredora",
+        "en": "Sweeping Blade"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 18, cada criatura en un cono de 4,5 m. Fallo: 11 (1d10 + 6) de daño cortante, y el objetivo es atraído hasta 3 m en línea recta hacia el coloso.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: armamento.\n\nAsesinos ligados a un pacto. Los asesinos implacables son maníacos retorcidos por los infernales, surgidos de mortales que hicieron pactos con fuerzas nefastas. Sus poderes varían según sus obsesiones y el origen de su poder.\n\nLos colosos implacables son brutos enormes que acechan sin descanso a sus objetivos. Empuñan hojas fabricadas especialmente y piedras romas como instrumentos de aniquilación.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

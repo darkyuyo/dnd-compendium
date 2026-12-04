@@ -93,7 +93,13 @@
     "wis": "SAB",
     "cha": "CAR",
     "cr": "VD",
-    "pb": "BC"
+    "pb": "BC",
+    "initiative": "Iniciativa",
+    "savingThrows": "Tiradas de salvación",
+    "vulnerabilities": "Vulnerabilidades",
+    "resistances": "Resistencias",
+    "immunities": "Inmunidades",
+    "gear": "Equipo"
   },
   "weapons": {
     "title": "Armas",
@@ -210,5 +216,14 @@
     "saved": "Guardado automáticamente",
     "error": "No se pudo guardar",
     "retry": "Reintentar"
+  },
+  "sources": {
+    "label": "Fuente",
+    "phb2024": "Manual del Jugador (2024)",
+    "mm": "Manual de Monstruos",
+    "ravenloft": "Ravenloft: The Horrors Within",
+    "other": "Otra",
+    "ravenloftShort": "Ravenloft",
+    "ravenloftNotice": "Contenido de Ravenloft: The Horrors Within (horror gótico). Traducción no oficial al español."
   }
 }

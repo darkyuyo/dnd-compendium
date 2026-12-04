@@ -7,7 +7,7 @@ export const LocalizedStringSchema = z.object({
 
 export type LocalizedString = z.infer<typeof LocalizedStringSchema>;
 
-export const SourceSchema = z.enum(["phb2024", "mm", "other"]);
+export const SourceSchema = z.enum(["phb2024", "mm", "ravenloft", "other"]);
 export type Source = z.infer<typeof SourceSchema>;
 
 export const SpellSchema = z.object({
@@ -49,9 +49,15 @@ export const MonsterSchema = z.object({
   alignment: LocalizedStringSchema,
   armorClass: z.number(),
   hitPoints: z.string(),
+  initiative: z.string().optional(),
   speed: LocalizedStringSchema,
   abilityScores: AbilityScoresSchema,
+  savingThrows: LocalizedStringSchema.optional(),
   skills: LocalizedStringSchema.optional(),
+  vulnerabilities: LocalizedStringSchema.optional(),
+  resistances: LocalizedStringSchema.optional(),
+  immunities: LocalizedStringSchema.optional(),
+  gear: LocalizedStringSchema.optional(),
   senses: LocalizedStringSchema,
   languages: LocalizedStringSchema,
   challengeRating: z.string(),

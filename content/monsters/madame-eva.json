@@ -1,0 +1,136 @@
+{
+  "id": "monster-madame-eva",
+  "slug": "madame-eva",
+  "name": {
+    "es": "Madame Eva",
+    "en": "Madam Eva"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "117 (18d8 + 36)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 11,
+    "con": 14,
+    "int": 17,
+    "wis": 20,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Sab +9, Car +8",
+    "en": "Wis +9, Cha +8"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +7, Perspicacia +9, Percepción +9, Religión +7",
+    "en": "Arcana +7, Insight +9, Perception +9, Religion +7"
+  },
+  "senses": {
+    "es": "Percepción pasiva 19",
+    "en": "Passive Perception 19"
+  },
+  "languages": {
+    "es": "Abisal, común, élfico, infernal",
+    "en": "Abyssal, Common, Elvish, Infernal"
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Madame Eva tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Madame Eva realiza tres ataques, con Daga maldita o Llama radiante en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga maldita",
+        "en": "Cursed Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Impacto: 10 (2d4 + 5) de daño perforante más 21 (6d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Llama radiante",
+        "en": "Radiant Flame"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +9, distancia 18 m. Impacto: 21 (3d10 + 5) de daño radiante, y el objetivo tiene el estado de cegado hasta el comienzo del siguiente turno de Madame Eva.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Visiones apocalípticas (recarga 5-6)",
+        "en": "Apocalyptic Visions (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 17, cada criatura en una esfera de 6 m de radio centrada en un punto que Madame Eva pueda ver a 36 m o menos. Fallo: 24 (7d6) de daño necrótico más 24 (7d6) de daño psíquico, y el objetivo tiene el estado de asustado hasta el comienzo del siguiente turno de Madame Eva. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Madame Eva lanza uno de los siguientes conjuros, usando Sabiduría como aptitud mágica (CD de salvación de conjuros 17):\n\nA voluntad: Luz, Reparar, Taumaturgia\n2/día cada uno: Disipar magia, Levantar maldición\n1/día cada uno: Alzar a los muertos, Escudriñar, Espíritus guardianes (versión de nivel 8), Restablecimiento mayor",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Mal de ojo (2/día)",
+        "en": "Evil Eye (2/Day)"
+      },
+      "description": {
+        "es": "Madame Eva lanza Inmovilizar persona, usando la misma aptitud mágica que en Lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Adivina embustera. La misteriosa adivina Madame Eva se envuelve en una red de mentiras cuidadosamente tejida. Aunque aparenta tener setenta y tantos años, es mucho mayor. Se mantiene apartada de cualquier grupo y guarda los secretos de sus orígenes y de sus planes, que abarcan siglos.\n\nMadame Eva es una figura legendaria en toda la Tierra de las Brumas. Pocos pueden rivalizar con su habilidad para interpretar presagios, leer las cartas de la tarokka o domar espíritus durante las sesiones de espiritismo. Aunque las fortunas que comparte pueden tener dobles sentidos, nunca se equivocan. Es célebre por revelar el mejor momento para entrar en las Brumas y escapar de un dominio o llegar a un destino, por lo que muchos viajeros la buscan a orillas del estanque de Tser, en Barovia, para conocer sus consejos. A menudo insinúa conocer secretos de las Brumas y relatos (y debilidades) de los señores oscuros, y no tiene reparos en revelarlos a cambio de un precio. Madame Eva guarda rencores y normalmente solo comparte sus secretos con quienes antes le hacen un favor. Todo lo que descubra podría llegar pronto a oídos del señor oscuro de Barovia, con quien la unen lazos ancestrales.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

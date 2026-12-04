@@ -1,0 +1,86 @@
+{
+  "id": "monster-acechador-carronero",
+  "slug": "acechador-carronero",
+  "name": {
+    "es": "Acechador carroñero",
+    "en": "Carrion Stalker"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 15,
+  "hitPoints": "55 (10d4 + 30)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, excavando 9 m",
+    "en": "30 ft., Burrow 30 ft."
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 17,
+    "con": 16,
+    "int": 2,
+    "wis": 13,
+    "cha": 6
+  },
+  "senses": {
+    "es": "Sentido de la vibración 18 m; Percepción pasiva 11",
+    "en": "Tremorsense 60 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El acechador carroñero realiza dos ataques de Tentáculo y uno de Aguijón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": "Tentacle"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Impacto: 8 (2d4 + 3) de daño perforante, y el acechador se adhiere al objetivo. Mientras esté adherido, no puede realizar ataques de Tentáculo contra otros objetivos.\n\nEl acechador puede soltarse gastando 1,5 m de movimiento. El objetivo, o una criatura que esté a 1,5 m o menos de él, puede soltar al acechador como acción.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón",
+        "en": "Stinger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5 (con ventaja si el acechador está adherido al objetivo), alcance 1,5 m. Impacto: 7 (2d6) de daño de veneno, y el objetivo queda sometido al siguiente efecto. Tirada de salvación de Constitución: CD 13. Fallo: el objetivo tiene el estado de envenenado. Mientras esté envenenado de este modo, está infestado con una larva de acechador carroñero. Si sigue envenenado de este modo al cabo de 24 horas, el efecto termina cuando la larva se convierte en un acechador carroñero adulto, que revienta el pecho del objetivo y lo mata.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: pantano, Infraoscuridad, urbano. Tesoro: ninguno.\n\nDevorador de cadáveres que revienta entrañas. Los acechadores carroñeros son parásitos que se alimentan de cadáveres e infestan cuerpos con sus crías, parecidas a gusanos. Aunque pueden sobrevivir a base de cadáveres, los atrae el movimiento y tienden emboscadas a cualquiera que los moleste. Estos asquerosos parásitos se adhieren a sus presas y usan sus aguijones para implantar sus larvas en víctimas vivas. Si un acechador no mata y devora a su enemigo, sus larvas crecen rápidamente en el interior de esa criatura. Tras un día de gestación, una larva revienta a su huésped convertida en un acechador adulto, en una erupción tan horripilante como letal.\n\nLos acechadores carroñeros mantienen una relación simbiótica con los carroñeros reptantes. Estos no devoran los cuerpos infestados por acechadores, pero pueden recoger larvas mientras hurgan en la inmundicia y propagarlas, infestando alcantarillas o cementerios. A cambio, los acechadores no atacan a los carroñeros reptantes.\n\nLos campos de batalla, las fosas comunes y lugares similares son hogares naturales para los acechadores carroñeros. Aunque los cadáveres que dejan las plagas o las guerras pueden atraerlos hasta calles o callejones, estos viles parásitos rara vez salen a la superficie a menos que se conviertan en una infestación abrumadora.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

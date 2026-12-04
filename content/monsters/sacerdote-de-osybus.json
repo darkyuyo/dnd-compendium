@@ -1,0 +1,116 @@
+{
+  "id": "monster-sacerdote-de-osybus",
+  "slug": "sacerdote-de-osybus",
+  "name": {
+    "es": "Sacerdote de Osybus",
+    "en": "Priest of Osybus"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "60 (8d8 + 24)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "6 m, trepando 6 m",
+    "en": "20 ft., Climb 20 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 16,
+    "int": 18,
+    "wis": 17,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Int +7, Sab +6, Car +3",
+    "en": "Int +7, Wis +6, Cha +3"
+  },
+  "immunities": {
+    "es": "Asustado",
+    "en": "Frightened"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 13",
+    "en": "Darkvision 120 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": "Common plus two other languages"
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Tatuaje de Osybus",
+        "en": "Tattoo of Osybus"
+      },
+      "description": {
+        "es": "Si el daño reduce al sacerdote a 0 puntos de golpe, recibe un don aleatorio. Tira 1d6 para determinar el don que recibe. El sacerdote revive al comienzo de su siguiente turno con la mitad de sus puntos de golpe, y su tipo de criatura pasa a ser muerto viviente.\n\n• 1: Don pavoroso. Un aura de pavor llena una emanación de 4,5 m que se origina en el sacerdote. Tirada de salvación de Sabiduría: CD 15, cada criatura que no sea un muerto viviente y empiece su turno en la emanación. Fallo: el objetivo tiene el estado de asustado hasta el comienzo de su siguiente turno.\n• 2: Don ectoplásmico. Un ectoplasma pegajoso ralentiza a las criaturas en una emanación de 4,5 m que se origina en el sacerdote. Tirada de salvación de Fuerza: CD 15, cada criatura que empiece su turno en la emanación. Fallo: la velocidad del objetivo se reduce en 3 m hasta el comienzo de su siguiente turno.\n• 3: Don vampírico. Cuando el sacerdote causa daño necrótico a una criatura, obtiene tantos puntos de golpe temporales como el daño causado.\n• 4: Don ardiente. El sacerdote tiene una velocidad volando de 9 m e inmunidad al daño de fuego.\n• 5: Don espectral. El sacerdote tiene resistencia al daño contundente, cortante y perforante, y vulnerabilidad al daño radiante. Además, puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Sufre 5 (1d10) de daño de fuerza si termina su turno dentro de un objeto.\n• 6: Don mortal. Cuando el sacerdote revive con este don, todos los cadáveres de humanoides Pequeños o Medianos que haya en una emanación de 9 m que se origine en él se alzan como esqueletos bajo su control. Además, al final de cada uno de los turnos del sacerdote, cada criatura que no sea un muerto viviente en una emanación de 1,5 m que se origine en él sufre 5 (1d10) de daño necrótico.\n\nEl sacerdote muere y este rasgo no funciona si recibe un don que ya tiene o si su tatuaje de Osybus es destruido. El tatuaje solo se destruye si el sacerdote sufre 15 o más de daño en un único turno mientras tiene 0 puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El sacerdote realiza dos ataques, con Hoja de almas o Saeta necrótica en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja de almas",
+        "en": "Soul Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Impacto: 9 (2d4 + 4) de daño perforante. Si el objetivo es una criatura, tiene el estado de paralizado hasta el comienzo del siguiente turno del sacerdote. Si este daño reduce a 0 puntos de golpe a una criatura Mediana o más pequeña, esta muere y su alma queda atrapada en un tatuaje de alma en el cuerpo del sacerdote. El alma se libera si el sacerdote muere.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Saeta necrótica",
+        "en": "Necrotic Bolt"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, distancia 36 m. Impacto: 30 (4d12 + 4) de daño necrótico, y el objetivo no puede recuperar puntos de golpe hasta el comienzo del siguiente turno del sacerdote.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Tatuaje de alma (recarga 5-6)",
+        "en": "Soul Tattoo (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El sacerdote anima mágicamente un tatuaje de alma de su cuerpo, que se convierte en una sombra en un espacio sin ocupar a 1,5 m o menos de él. La sombra juega su turno justo después del sacerdote, con la misma iniciativa, y lo obedece. La sombra permanece animada hasta que es destruida, se aleja más de 36 m del sacerdote, el sacerdote muere o el sacerdote vuelve a usar esta acción adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: cualquiera.\n\nNigromante maldito por los Poderes Oscuros. Los sacerdotes de Osybus son nigromantes malvados que roban almas para alimentar su magia malévola. Gracias a un pacto inmundo con poderes temibles, estos sacerdotes pueden desafiar a la muerte transformándose en muertos vivientes.\n\nHace siglos, Osybus, una figura misteriosa de ambición y maldad inmensas, fundó la orden de sacerdotes que hoy lleva su nombre. Osybus pretendía usar las almas de otros para alcanzar la inmortalidad. Forjó pactos con cualquier entidad que le prometiera más poder y ahondó en cualquier secreto sobrenatural que pudiera prolongar su vida. Se convirtió en devoto de los Poderes Oscuros y aprovechó su malicia inmortal para impulsar su apoteosis. A medida que crecía su poder, compartió sus secretos con discípulos que deseaban desafiar a la muerte a cambio de su adoración.\n\nOsybus logró su objetivo y se convirtió en un liche de poder casi divino. Recompensó a sus discípulos con una pizca de su poder en forma de tatuajes sombríos. El don de Osybus otorgó a sus sacerdotes la capacidad de robar almas y burlar a la muerte transformándose en horrores muertos vivientes.\n\nLa amenaza que suponían Osybus y sus discípulos hizo saltar las alarmas por todas partes. La Inquisición Ulmista, que por entonces contaba entre sus aliados con el aún mortal conde Strahd von Zarovich, se enfrentó a Osybus en batalla. Temiendo que su maestro acabara consumiendo sus almas, los discípulos de Osybus ayudaron a la inquisición a destruir su forma física. Al perecer, Osybus maldijo a sus antiguos aliados: su inmortalidad acabaría fallándoles, y él se convertiría en uno de los Poderes Oscuros.\n\nPara librarse de esta maldición, los antiguos devotos de Osybus recurrieron a los mismos Poderes Oscuros con los que había comulgado su maestro. Recibieron una misión: proporcionar un noble poderoso que sirviera de recipiente terrenal para que los Poderes Oscuros entraran en el mundo y lo conquistaran. Encontraron un recipiente adecuado en Strahd von Zarovich. Actuando en las sombras y a través de intermediarios, los sacerdotes susurraron odio al conde. Una vez que corrompieron su corazón, le allanaron el camino que lo llevó a caer en el vampirismo.\n\nPero Osybus no había mentido: se convirtió en uno de los Poderes Oscuros. Esos poderes conjuraron una prisión de bruma para contener al recién inmortal Strahd, frustrando así la ambición de los sacerdotes de usar al conde como arma de conquista.\n\nLos sacerdotes de Osybus aún buscan liberar a Strahd de las Brumas, a menudo usando a aventureros como peones. Siguen llevando el nombre de su odiado fundador, pues saben que es su don original lo que les otorga sus horribles poderes.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

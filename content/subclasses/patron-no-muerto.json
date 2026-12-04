@@ -1,0 +1,75 @@
+{
+  "id": "subclass-patron-no-muerto",
+  "slug": "patron-no-muerto",
+  "name": {
+    "es": "Patrón no muerto",
+    "en": "Undead Patron"
+  },
+  "classSlug": "brujo",
+  "className": {
+    "es": "Brujo",
+    "en": "Warlock"
+  },
+  "description": {
+    "es": "Desafía a la muerte a cambio de un poder profano.\n\nHas hecho un pacto con una criatura que desafía el ciclo de la vida y la muerte: un poderoso liche, un vampiro u otra entidad de la no muerte. Al haber sido mortales en otro tiempo, estos antiguos patrones conocen de primera mano los caminos de la ambición y las rutas que atraviesan las puertas de la muerte. Comparten con avidez este conocimiento profano y otros secretos con quienes cumplen su voluntad entre los vivos.",
+    "en": "Defy Death for Profane Power"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Forma del terror",
+        "en": "Form of Dread"
+      },
+      "description": {
+        "es": "Como acción adicional, te transformas en un avatar del espantoso poder de tu patrón y obtienes los beneficios siguientes durante 1 minuto, hasta que tengas el estado de incapacitado o hasta que pongas fin a la forma (no requiere acción). Puedes transformarte tantas veces como tu modificador por Carisma (mínimo una vez) y recuperas todos los usos gastados cuando terminas un descanso largo.\n\nRemedo de vida. Obtienes tantos puntos de golpe temporales como 1d10 + tu nivel de brujo.\n\nForma intrépida. Tienes inmunidad al estado de asustado. Si estás asustado cuando te transformas, el estado termina de inmediato para ti.\n\nAvatar pavoroso. Una vez por turno, cuando impactes a una criatura con una tirada de ataque, puedes obligarla a hacer una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros. Si la falla, el objetivo tiene el estado de asustado hasta el final de tu siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de no muerto",
+        "en": "Undead Spells"
+      },
+      "description": {
+        "es": "La magia de tu patrón garantiza que siempre tengas ciertos conjuros listos; cuando alcances un nivel de brujo indicado en la tabla «Conjuros de no muerto», a partir de entonces siempre tendrás preparados los conjuros que aparecen en ella.\n\n• Nivel 3: Perdición, Sordera/ceguera, Fuerza fantasmal, Rayo nauseabundo\n• Nivel 5: Hablar con los muertos, Invocar muerto viviente\n• Nivel 7: Invisibilidad mejorada, Asesino fantasmal\n• Nivel 9: Caparazón antivida, Nube aniquiladora",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Tocado por la tumba",
+        "en": "Grave Touched"
+      },
+      "description": {
+        "es": "Los poderes de tu patrón tienen un profundo efecto sobre tu cuerpo y tu magia, lo que te otorga los siguientes beneficios.\n\nNecrosis arcana. El daño necrótico de tus ataques, conjuros de brujo y rasgos de brujo ignora la resistencia al daño necrótico. Una vez por turno, cuando lances un conjuro que cause daño, puedes cambiar el tipo de daño de ese conjuro a necrótico.\n\nNecrosis pavorosa. Cuando impactes a una criatura con una tirada de ataque y causes daño necrótico mientras usas tu Forma del terror, puedes tirar un dado de daño adicional al determinar el daño necrótico que sufre el objetivo. Solo puedes usar este beneficio una vez por turno.\n\nResistencia de no muerto. No ganas niveles de cansancio por deshidratación, desnutrición ni asfixia. Además, no necesitas dormir y la magia no puede dormirte.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Cáscara necrótica",
+        "en": "Necrotic Husk"
+      },
+      "description": {
+        "es": "Tu conexión con la no muerte satura tu cuerpo. Obtienes los siguientes beneficios.\n\nResiliencia necrótica. Tienes resistencia al daño necrótico. Mientras usas tu Forma del terror, tienes inmunidad al daño necrótico.\n\nResucitación impía. Si caes a 0 puntos de golpe sin morir en el acto, puedes hacer que tu cuerpo estalle con energía mortal. Cada criatura que elijas en una emanación de 9 m que se origine en ti hace una tirada de salvación de Constitución contra tu CD de salvación de conjuros y sufre tanto daño necrótico como 2d10 + tu modificador por Carisma si la falla, o la mitad si la supera. Después, tus puntos de golpe pasan a ser el doble de tu nivel de brujo y ganas 1 nivel de cansancio.\n\nUna vez que uses este beneficio, no podrás volver a hacerlo hasta que termines un descanso corto o largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Terror superior",
+        "en": "Superior Dread"
+      },
+      "description": {
+        "es": "Tu Forma del terror mejora y te otorga los beneficios siguientes mientras la usas.\n\nResistencia pavorosa. Tienes resistencia al daño contundente, cortante y perforante.\n\nVuelo fantasmal. Tienes una velocidad volando igual a tu velocidad y puedes levitar. Puedes moverte a través de criaturas y objetos como si fueran terreno difícil, pero sufres 1d10 de daño de fuerza si terminas tu turno dentro de una criatura o un objeto.\n\nLanzamiento profano. Siempre que lances un conjuro de brujo de la escuela de conjuración o de nigromancia, lo lanzas sin componentes verbales, somáticos ni materiales, salvo los componentes materiales que sean costosos o se consuman.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "ravenloft"
+}

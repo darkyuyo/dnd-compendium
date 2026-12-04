@@ -1,0 +1,126 @@
+{
+  "id": "monster-jiangshi",
+  "slug": "jiangshi",
+  "name": {
+    "es": "Jiangshi",
+    "en": "Jiangshi"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "119 (14d8 + 56)",
+  "initiative": "−4 (6)",
+  "speed": {
+    "es": "6 m, volando 1,5 m (levitar)",
+    "en": "20 ft., Fly 5 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 3,
+    "con": 18,
+    "int": 17,
+    "wis": 14,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Int +7, Sab +6, Car +5",
+    "en": "Int +7, Wis +6, Cha +5"
+  },
+  "immunities": {
+    "es": "Veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": "Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 16",
+    "en": "Darkvision 120 ft.; Passive Perception 16"
+  },
+  "languages": {
+    "es": "Común y otros tres idiomas",
+    "en": "Common plus three other languages"
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Debilidades del jiangshi",
+        "en": "Jiangshi Weaknesses"
+      },
+      "description": {
+        "es": "El jiangshi tiene estas debilidades:\n\n• Miedo a su propio reflejo. Si el jiangshi ve su reflejo, lleva a cabo de inmediato su reacción, si la tiene disponible, para alejarse todo lo posible del reflejo.\n• Vulnerable a los símbolos sagrados. Mientras el jiangshi lleve puesto o toque un símbolo sagrado, pierde su inmunidad al estado de asustado y falla automáticamente las tiradas de salvación para evitar o poner fin a ese estado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El jiangshi realiza tres ataques de Golpe y usa Consumir energía.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Impacto: 13 (2d8 + 4) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Consumir energía",
+        "en": "Consume Energy"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 16, una criatura que el jiangshi pueda ver a 9 m o menos. Fallo: 18 (4d8) de daño necrótico. Éxito: la mitad del daño. Fallo o éxito: el jiangshi recupera tantos puntos de golpe como el daño necrótico causado, su velocidad volando aumenta a 6 m hasta el final de su siguiente turno y puede llevar a cabo su acción adicional Zancada hambrienta. Un humanoide que caiga a 0 puntos de golpe por este daño se alza al final del turno del jiangshi como un tumulario bajo el control del jiangshi. Si este tumulario mata a un humanoide con su acción Drenar vida, el tumulario se transforma en un jiangshi independiente 5 días después.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Zancada hambrienta (requiere Consumir energía)",
+        "en": "Hungering Stride (Requires Consume Energy)"
+      },
+      "description": {
+        "es": "El jiangshi lleva a cabo la acción de Correr.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El jiangshi se transforma en una bestia, un humanoide o un muerto viviente Mediano o Pequeño, o recupera su forma verdadera. Sus estadísticas de juego, salvo el tamaño, son las mismas en todas las formas. El equipo que lleve puesto o encima no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: reliquias.\n\nCadáver vengativo que absorbe la vitalidad. Cuando un alma queda atrapada en su cadáver, su amargura puede reanimar el cuerpo y crear un jiangshi. Estos muertos vengativos acechan a sus descendientes, siembran el terror y se cobran venganza por los desaires o los ritos funerarios descuidados que condujeron a sus malditas resurrecciones. El rigor mortis afecta notoriamente a las extremidades de los jiangshi, por lo que mantienen los brazos rígidos y caminan con paso tieso. Esto, junto con su vuelo, hace que muchos los llamen vampiros saltarines.\n\nDe día, los jiangshi se ocultan en tumbas o ruinas escondidas para no llamar la atención de los vivos. De noche, salen para drenar la vida de quienes se atreven a vagar en la oscuridad. Un humanoide muerto a manos de un jiangshi se alza como un cadáver hambriento de vida que, si tiene ocasión de saciar su sed, también puede convertirse en jiangshi.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

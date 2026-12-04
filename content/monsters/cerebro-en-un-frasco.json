@@ -1,0 +1,125 @@
+{
+  "id": "monster-cerebro-en-un-frasco",
+  "slug": "cerebro-en-un-frasco",
+  "name": {
+    "es": "Cerebro en un frasco",
+    "en": "Brain in a Jar"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 11,
+  "hitPoints": "55 (10d6 + 20)",
+  "initiative": "−4 (6)",
+  "speed": {
+    "es": "1,5 m, volando 6 m (levitar)",
+    "en": "5 ft., Fly 20 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 3,
+    "con": 15,
+    "int": 19,
+    "wis": 10,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Int +6, Car +4",
+    "en": "Int +6, Cha +4"
+  },
+  "immunities": {
+    "es": "Cansancio, paralizado",
+    "en": "Exhaustion, Paralyzed"
+  },
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 10",
+    "en": "Blindsight 120 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Entiende el común y otros tres idiomas, pero no puede hablar; telepatía 18 m",
+    "en": "Understands Common plus three other languages but can't speak; telepathy 60 ft."
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Detectar inteligencia",
+        "en": "Detect Intelligence"
+      },
+      "description": {
+        "es": "El cerebro percibe mágicamente la ubicación de cualquier criatura a 90 m o menos de él que tenga una puntuación de Inteligencia de 3 o más, independientemente de las barreras que haya entre ellos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El cerebro tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El cerebro realiza dos ataques de Estallido perturbador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido perturbador",
+        "en": "Disrupting Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o distancia 36 m. Impacto: 11 (2d6 + 4) de daño psíquico. El objetivo no puede llevar a cabo reacciones hasta el final de su siguiente turno y tiene desventaja en las tiradas de salvación para mantener la concentración hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Explosión mental (recarga 5-6)",
+        "en": "Mind Blast (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 14, cada criatura en un cono de 18 m. Fallo: 14 (4d6) de daño psíquico, y el objetivo tiene el estado de incapacitado hasta el final del siguiente turno del cerebro. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El cerebro lanza uno de los siguientes conjuros, sin necesidad de componentes y usando Inteligencia como aptitud mágica (CD de salvación de conjuros 14):\n\nA voluntad: Detectar pensamientos, Hechizar persona, Mano de mago\n1/día cada uno: Compulsión, Inmovilizar persona (versión de nivel 3)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: urbano. Tesoro: arcano.\n\nCerebro manipulador y sin cuerpo. Un cerebro en un frasco es la materia gris de alguien que burló a la muerte mediante la magia o cirugías extrañas. Ahora impone su voluntad a quienes lo rodean.\n\nAlgunos cerebros en frascos son el resultado de experimentos extraños, castigos estrafalarios o los métodos de conservación aberrantes de ciertas criaturas y de los mi-go (descritos más adelante en este capítulo). El recipiente de un cerebro en un frasco puede ser un artilugio alienígena, una cristalería ostentosa o un simple bote.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

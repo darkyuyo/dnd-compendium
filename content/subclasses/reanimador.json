@@ -1,0 +1,97 @@
+{
+  "id": "subclass-reanimador",
+  "slug": "reanimador",
+  "name": {
+    "es": "Reanimador",
+    "en": "Reanimator"
+  },
+  "classSlug": "artificiero",
+  "className": {
+    "es": "Artificiero",
+    "en": "Artificer"
+  },
+  "description": {
+    "es": "Reensambla cadáveres y alza a los muertos.\n\nLos reanimadores desafían las leyes de la naturaleza en su búsqueda de experimentos macabros. Estos sombríos artificieros cosen sirvientes con partes de cadáveres distintos, usan magia inmunda para fortalecer a los vivos y transforman el arte de la nigromancia en una ciencia aterradora.\n\nLa clase Artificiero se detalla en Eberron: Forge of the Artificer; no forma parte del Manual del Jugador.",
+    "en": "Reassemble Corpses and Raise the Dead"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de reanimador",
+        "en": "Reanimator Spells"
+      },
+      "description": {
+        "es": "Cuando alcances un nivel de artificiero indicado en la tabla «Conjuros de reanimador», a partir de entonces siempre tendrás preparados los conjuros que aparecen en ella.\n\n• Nivel 3: Falsa vida, Piedad con los moribundos, Rayo de hechicería\n• Nivel 5: Sordera/ceguera, Potenciar característica\n• Nivel 9: Animar a los muertos, Relámpago\n• Nivel 13: Marchitar, Guarda contra la muerte\n• Nivel 17: Caparazón antivida, Alzar a los muertos",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Habilidades del reanimador",
+        "en": "Reanimator's Skill Set"
+      },
+      "description": {
+        "es": "Obtienes los siguientes beneficios.\n\nDescarga vital. Cuando lances Piedad con los moribundos, puedes modificar el conjuro para que envíe una descarga eléctrica a través del objetivo y lo reanime. El objetivo recupera tantos puntos de golpe como tu nivel de artificiero, y cada criatura que elijas en una emanación de 3 m que se origine en el objetivo hace una tirada de salvación de Destreza contra tu CD de salvación de conjuros; si la falla, sufre 2d4 de daño de relámpago y, si la supera, la mitad.\n\nPuedes modificar el conjuro de este modo tantas veces como tu modificador por Inteligencia y recuperas todos los usos gastados cuando terminas un descanso largo. El daño de relámpago de este rasgo aumenta en 1d4 cuando alcanzas los niveles 11 (3d4) y 17 (4d4) de artificiero.\n\nHerramientas del reanimador. Obtienes competencia con las herramientas de alquimista. Si ya tenías esta competencia, obtienes competencia con otro tipo de herramientas de artesano que elijas.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Compañero reanimado",
+        "en": "Reanimated Companion"
+      },
+      "description": {
+        "es": "Usando herramientas de manitas u otro tipo de herramientas de artesano con las que tengas competencia, puedes llevar a cabo una acción de magia para crear un compañero reanimado (ver su perfil más abajo) gracias al poder de la nigromancia y la ciencia. El compañero aparece en un espacio sin ocupar a 1,5 m o menos de ti. Tú decides su aspecto; tus elecciones no afectan a sus estadísticas de juego.\n\nEl compañero es amistoso contigo y con tus aliados y te obedece. Dura hasta que terminas un descanso largo o hasta que llevas a cabo una acción de magia para despedirlo antes, momento en el que se desploma inofensivamente convertido en un montón de vísceras. Si mueres, cae a 0 puntos de golpe y muere de inmediato (lo que activa su rasgo Estallido mortal).\n\nUna vez que creas un compañero, no puedes volver a hacerlo hasta que termines un descanso largo, a menos que gastes un espacio de conjuro para crear uno. Solo puedes tener un compañero a la vez y no puedes crear otro mientras tu compañero esté presente.\n\nEl compañero en combate. En combate, el compañero actúa durante tu turno. Puede moverse y llevar a cabo su reacción por sí mismo, pero la única acción que realiza es Esquivar, a menos que lleves a cabo una acción adicional para ordenarle que haga otra acción. Si tienes el estado de incapacitado, el compañero actúa por su cuenta y no se limita a la acción de Esquivar.\n\nCompañero reanimado\n\n• Muerto viviente Mediano, neutral\n• CA: 10 + tu modificador por Inteligencia\n• PG: 5 + cinco veces tu nivel de artificiero (el compañero tiene tantos dados de golpe [d8] como tu nivel de artificiero)\n• Velocidad: 9 m\n• FUE 11 (+0), DES 10 (+0), CON 16 (+3; salvación +3), INT 4 (−3), SAB 10 (+0), CAR 6 (−2)\n• Resistencias: necrótico, veneno\n• Inmunidades: relámpago; hechizado, cansancio, envenenado\n• Sentidos: visión ciega 18 m; Percepción pasiva 10\n• Idiomas: entiende los idiomas que tú conoces\n• VD: ninguno (PX 0; su bonificador por competencia es igual al tuyo)\n\nEstallido mortal. El compañero explota cuando muere. Tirada de salvación de Destreza: CD igual a tu CD de salvación de conjuros, cada criatura en una emanación de 3 m que se origine en el compañero. Fallo: 2d4 de daño necrótico. Éxito: la mitad del daño.\n\nAbsorción de relámpagos. Siempre que el compañero sufra daño de relámpago, recupera tantos puntos de golpe como el daño de relámpago causado.\n\nZarpazo espantoso (acción). Tirada de ataque cuerpo a cuerpo: bonificador igual a tu modificador de ataque de conjuros, alcance 1,5 m. Impacto: 1d4 + tu modificador por Inteligencia de daño necrótico, y el objetivo no puede realizar ataques de oportunidad hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 5,
+      "name": {
+        "es": "Modificaciones extrañas",
+        "en": "Strange Modifications"
+      },
+      "description": {
+        "es": "Siempre que crees un compañero reanimado, este obtiene una de las siguientes opciones a tu elección; elígela al crearlo.\n\nConducto arcano. Puedes lanzar conjuros como si estuvieras en el espacio del compañero, pero debes usar tus propios sentidos. Una vez por turno, cuando lances un conjuro de artificiero de la escuela de evocación o de nigromancia y causes daño mientras tu compañero esté a 36 m o menos de ti, puedes sumar tu modificador por Inteligencia a una tirada de daño de ese conjuro.\n\nFerocidad. El dado de daño del Zarpazo espantoso del compañero aumenta a 1d6.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Reanimación mejorada",
+        "en": "Improved Reanimation"
+      },
+      "description": {
+        "es": "El daño del Estallido mortal de tu compañero reanimado aumenta a 4d4. El daño necrótico que causa tu compañero ignora la resistencia.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Modificaciones macabras",
+        "en": "Macabre Modifications"
+      },
+      "description": {
+        "es": "Experimentas con tu compañero y lo alteras aún más. Siempre que crees un compañero reanimado, ahora obtiene dos opciones de Modificaciones extrañas en lugar de una. Además, al elegirlas, también puedes escoger entre las siguientes opciones.\n\nHinchado. El compañero pasa a ser Grande. Siempre que impacte a una criatura Grande o más pequeña con su acción Zarpazo espantoso, esa criatura es empujada hasta 3 m en dirección opuesta al compañero. Además, puedes sumar tu modificador por Inteligencia al daño que causa el Estallido mortal del compañero.\n\nDescarnado. La velocidad del compañero aumenta a 13,5 m y obtiene una velocidad trepando igual a su velocidad. Puede trepar por superficies difíciles, incluso por los techos, sin necesidad de hacer una prueba de característica. Además, siempre que una criatura que elijas empiece su turno en una emanación de 3 m que se origine en tu compañero, debe superar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros o tendrá el estado de asustado hasta el comienzo de su siguiente turno.\n\nViscoso. El compañero obtiene una velocidad nadando igual a su velocidad y puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional. Además, siempre que el compañero reciba un impacto de una tirada de ataque de una criatura que esté a 3 m o menos de él, el atacante sufre tanto daño de ácido como tu modificador por Inteligencia.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Reanimación perfeccionada",
+        "en": "Refined Reanimation"
+      },
+      "description": {
+        "es": "Dominas la ciencia de la revivificación, lo que te otorga los siguientes beneficios.\n\nResurrección facilitada. Puedes lanzar Alzar a los muertos una vez sin gastar un espacio de conjuro y sin componentes materiales, siempre que uses herramientas de manitas u otro tipo de herramientas de artesano con las que tengas competencia como canalizador mágico. Una vez que uses este rasgo, no podrás volver a hacerlo hasta que termines un descanso largo.\n\nTransferencia vital. Puedes absorber la magia que anima a tu compañero reanimado para fortalecerte. Cuando tú o tu compañero sufráis daño, puedes llevar a cabo una reacción para obtener tantos puntos de golpe como los puntos de golpe actuales de tu compañero. Después, el compañero cae a 0 puntos de golpe y muere de inmediato (lo que activa su rasgo Estallido mortal).\n\nModificaciones superiores. Siempre que crees un compañero reanimado, ahora obtiene tres opciones de Modificaciones extrañas.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "ravenloft"
+}

@@ -132,6 +132,32 @@ export function Badge({
   );
 }
 
+/** Marks content that doesn't come from the core rulebooks. */
+export function SourceBadge({ source, label }: { source: string; label: string }) {
+  if (source !== "ravenloft") return null;
+  return (
+    <span className="inline-flex items-center gap-1.5 rounded-full border border-[#5b2a6e]/40 bg-[#efe4f3] px-2.5 py-0.5 font-sans text-xs font-bold tracking-wide whitespace-nowrap text-[#4a1f5c]">
+      <svg viewBox="0 0 16 16" aria-hidden className="h-3 w-3">
+        <path
+          d="M8 1.5c-3 0-5 2.2-5 5 0 2 1 3.2 1 4.5V13l1.3-1 1.2 1L8 12l1.5 1 1.2-1 1.3 1v-2c0-1.3 1-2.5 1-4.5 0-2.8-2-5-5-5Zm-2 4.2a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"
+          fill="currentColor"
+        />
+      </svg>
+      {label}
+    </span>
+  );
+}
+
+/** Banner on detail pages for Ravenloft content. */
+export function SourceNotice({ source, text }: { source: string; text: string }) {
+  if (source !== "ravenloft") return null;
+  return (
+    <p className="rounded-lg border border-[#5b2a6e]/25 bg-[#f4ecf7] px-4 py-2.5 text-sm text-[#4a1f5c]">
+      {text}
+    </p>
+  );
+}
+
 export function SectionTitle({ children }: { children: ReactNode }) {
   return <h2 className="section-title">{children}</h2>;
 }

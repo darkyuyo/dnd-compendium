@@ -1,0 +1,146 @@
+{
+  "id": "monster-pesadilla-implacable",
+  "slug": "pesadilla-implacable",
+  "name": {
+    "es": "Pesadilla implacable",
+    "en": "Relentless Nightmare"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "144 (17d8 + 68)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 18,
+    "con": 19,
+    "int": 13,
+    "wis": 16,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +8, Con +8, Car +8",
+    "en": "Dex +8, Con +8, Cha +8"
+  },
+  "immunities": {
+    "es": "Asustado, cansancio, hechizado",
+    "en": "Charmed, Exhaustion, Frightened"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 13",
+    "en": "Darkvision 120 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Entiende todos los idiomas, pero no puede hablar",
+    "en": "Understands all but can't speak"
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (2/día)",
+        "en": "Legendary Resistance (2/Day)"
+      },
+      "description": {
+        "es": "Si la pesadilla falla una tirada de salvación, puede decidir superarla.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Restauración pesadillesca",
+        "en": "Nightmarish Restoration"
+      },
+      "description": {
+        "es": "Si la pesadilla muere, su cuerpo se desvanece en bruma y obtiene un cuerpo nuevo en 1d10 días, reviviendo con todos sus puntos de golpe en el espacio sin ocupar más cercano junto a una criatura inconsciente maldita por su Lanza del acechador. Este rasgo no funciona si no queda ningún objetivo maldito de este modo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La pesadilla realiza dos ataques de Lanza del acechador. Puede sustituir un ataque por un uso de Mirada agotadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza del acechador",
+        "en": "Haunter's Spear"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 3 m o distancia 18 m. Impacto: 14 (2d8 + 5) de daño perforante más 10 (3d6) de daño psíquico. Además, el objetivo queda maldito por la pesadilla si no lo estaba ya. Hasta que termine esta maldición, terminar un descanso largo no reduce el nivel de cansancio del objetivo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada agotadora",
+        "en": "Exhausting Gaze"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 16, una criatura que la pesadilla pueda ver a 18 m o menos. Fallo: 14 (4d6) de daño psíquico, y el objetivo gana 1 nivel de cansancio.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, puede gastar un uso para llevar a cabo una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Paseo onírico",
+        "en": "Dreamwalk"
+      },
+      "description": {
+        "es": "La pesadilla se teletransporta a un espacio sin ocupar a 1,5 m o menos de una criatura que pueda ver y después realiza un ataque de Lanza del acechador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Narcotizar",
+        "en": "Narcotize"
+      },
+      "description": {
+        "es": "La pesadilla elige como objetivo a una criatura que pueda ver a 36 m o menos y que esté maldita por su Lanza del acechador. El objetivo sufre 7 (2d6) de daño psíquico y tiene el estado de inconsciente durante 1 hora, hasta que sufra daño o hasta que una criatura que esté a 1,5 m o menos de él lleve a cabo una acción para despertarlo.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: armamento.\n\nAsesinos ligados a un pacto. Los asesinos implacables son maníacos retorcidos por los infernales, surgidos de mortales que hicieron pactos con fuerzas nefastas. Sus poderes varían según sus obsesiones y el origen de su poder.\n\nUna pesadilla implacable usa magia inmunda para sumir a sus víctimas en un sueño agitado antes de atacarlas. Si es destruida, puede volver a formarse a partir de los sueños de cualquier criatura marcada con su maldición.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

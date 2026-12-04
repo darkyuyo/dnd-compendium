@@ -1,0 +1,113 @@
+{
+  "id": "monster-inquisidor-de-la-espada",
+  "slug": "inquisidor-de-la-espada",
+  "name": {
+    "es": "Inquisidor de la Espada",
+    "en": "Inquisitor of the Sword"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "120 (16d8 + 48)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 14,
+    "con": 17,
+    "int": 15,
+    "wis": 18,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Int +5, Sab +7, Car +6",
+    "en": "Int +5, Wis +7, Cha +6"
+  },
+  "skills": {
+    "es": "Acrobacias +5, Perspicacia +7, Percepción +7",
+    "en": "Acrobatics +5, Insight +7, Perception +7"
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": "Charmed, Frightened"
+  },
+  "gear": {
+    "es": "Coraza, arma plateada (espada larga)",
+    "en": "Breastplate, Silvered Weapon (Longsword)"
+  },
+  "senses": {
+    "es": "Visión verdadera 9 m; Percepción pasiva 17",
+    "en": "Truesight 30 ft.; Passive Perception 17"
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": "Common plus two other languages"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Control metabólico",
+        "en": "Metabolic Control"
+      },
+      "description": {
+        "es": "Al comienzo de cada uno de sus turnos, si el inquisidor tiene al menos 1 punto de golpe, recupera 10 puntos de golpe y puede poner fin a un estado que lo afecte.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El inquisidor realiza tres ataques de Espada larga plateada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga plateada",
+        "en": "Silvered Longsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Impacto: 13 (2d8 + 4) de daño cortante más 4 (1d8) de daño psíquico. Crítico: si el objetivo es una criatura con la forma cambiada, sufre 4 (1d8) de daño cortante adicional. Impacto o fallo: el inquisidor puede teletransportarse hasta 18 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El inquisidor lanza uno de los siguientes conjuros, sin necesidad de componentes y usando Sabiduría como aptitud mágica (CD de salvación de conjuros 15):\n\nA voluntad: Detectar magia, Detectar pensamientos, Disipar magia, Mano de mago (la mano es invisible), Recado\n1/día cada uno: Invisibilidad mejorada, Puerta dimensional, Volar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: cualquiera.\n\nCelosos vencedores de las intenciones malignas. «El mal acecha en todas partes. Con nuestras mentes lo desenterraremos, sondearemos sus profundidades y lo aniquilaremos». Con estas palabras, el sacerdote Ulmed, dotado de poderes psíquicos, fundó la Inquisición Ulmista, una orden de inquisidores psiónicos que busca descubrir y extinguir la maldad que acecha en lo más hondo del corazón de las personas. Desde la depravada ciudad de Malitain, en el Plano Material, la inquisición envía a sus miembros por todo el multiverso para frustrar la labor de cultos malévolos, de horrores que desafían la realidad y del mal inherente a los mortales. Existen sectas de la inquisición en los Dominios del Terror, que actúan en cábalas ocultas o infiltradas en otras fes, como la Iglesia de Ezra.\n\nLa Inquisición Ulmista se organiza en tres órdenes que llevan el nombre de los compañeros de Ulmed: la Orden de Cosima, la Orden de Ansel y la Orden de Tristian. Cada orden se especializa en un poder psiónico distinto y luce un símbolo diferente en su escudo de armas. Algunos inquisidores mantienen rivalidades amistosas con sus compañeros de otras órdenes, pero la mayoría deja a un lado sus rencillas (al menos temporalmente) para trabajar juntos contra el mal.\n\nLos inquisidores de la Orden de Ansel se someten a un ascetismo severo para potenciar sus cuerpos con energía psiónica. Son el brazo armado de la inquisición y los representa una espada.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -1,0 +1,165 @@
+{
+  "id": "monster-loup-garou",
+  "slug": "loup-garou",
+  "name": {
+    "es": "Loup garou",
+    "en": "Loup Garou"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Monstruosidad (licántropo)",
+    "en": "Monstrosity (Lycanthrope)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "187 (22d8 + 88)",
+  "initiative": "+9 (19)",
+  "speed": {
+    "es": "9 m; 12 m (solo en forma híbrida); 15 m (solo en forma de lobo terrible)",
+    "en": "30 ft., 40 ft. (hybrid form only), 50 ft. (dire wolf form only)"
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 18,
+    "con": 21,
+    "int": 14,
+    "wis": 16,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +9, Con +10",
+    "en": "Dex +9, Con +10"
+  },
+  "skills": {
+    "es": "Percepción +8, Sigilo +9",
+    "en": "Perception +8, Stealth +9"
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": "Charmed, Frightened"
+  },
+  "gear": {
+    "es": "Espada larga",
+    "en": "Longsword"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 18",
+    "en": "Darkvision 120 ft.; Passive Perception 18"
+  },
+  "languages": {
+    "es": "Común (no puede hablar en forma de lobo terrible)",
+    "en": "Common (can't speak in dire wolf form)"
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Si el loup garou falla una tirada de salvación, puede decidir superarla.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El loup garou realiza dos ataques, con Espada larga o Desgarrar en cualquier combinación. Puede sustituir un ataque por un ataque de Mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo en forma de lobo terrible o híbrida)",
+        "en": "Bite (Dire Wolf or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 1,5 m. Impacto: 16 (2d8 + 7) de daño perforante más 14 (4d6) de daño necrótico. Si el objetivo es un humanoide, queda sometido al siguiente efecto. Tirada de salvación de Constitución: CD 18. Fallo: el objetivo queda maldito. Si el objetivo maldito cae a 0 puntos de golpe, en su lugar se convierte en un hombre lobo bajo el control del DM y tiene 10 puntos de golpe. La maldición no puede eliminarse hasta que el loup garou muera. Éxito: el objetivo es inmune a la maldición de este loup garou durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga (solo en forma humanoide o híbrida)",
+        "en": "Longsword (Humanoid or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 1,5 m. Impacto: 18 (2d10 + 7) de daño cortante más 3 (1d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar (solo en forma de lobo terrible o híbrida)",
+        "en": "Rend (Dire Wolf or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 1,5 m. Impacto: 16 (2d8 + 7) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, tiene el estado de derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El loup garou se transforma en un híbrido Grande de lobo terrible y humanoide o en un lobo terrible Grande, o recupera su forma humanoide verdadera. Sus estadísticas de juego, salvo el tamaño, son las mismas en todas las formas. El equipo que lleve puesto o encima no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el loup garou puede gastar un uso para llevar a cabo una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Carga destrozadora",
+        "en": "Mauling Charge"
+      },
+      "description": {
+        "es": "El loup garou se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad y realiza un ataque de Espada larga o de Desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco por sorpresa",
+        "en": "Surprise Bite"
+      },
+      "description": {
+        "es": "El loup garou usa Cambiar de forma para adoptar su forma híbrida o de lobo terrible y después realiza un ataque de Mordisco. No puede volver a llevar a cabo esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Hábitat: bosque, pantano, urbano. Tesoro: cualquiera.\n\nLicántropo legendario. Los loup garou son licántropos poderosos capaces de transformarse en enormes lobos terribles. Buscan activamente propagar la maldición de la licantropía y crean manadas de hombres lobo serviles que pueden reducir comunidades a ruinas y asolar regiones enteras. La cepa de licantropía que propaga un loup garou es más difícil de curar que las variedades habituales. Solo matar al loup garou puede liberar a sus víctimas de su aflicción.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "monster-laurie-weathermay-foxgrove",
+  "slug": "laurie-weathermay-foxgrove",
+  "name": {
+    "es": "Laurie Weathermay-Foxgrove",
+    "en": "Laurie Weathermay-Foxgrove"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 16,
+  "hitPoints": "65 (10d8 + 20)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 13,
+    "con": 15,
+    "int": 10,
+    "wis": 14,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Atletismo +5, Investigación +2, Percepción +4",
+    "en": "Athletics +5, Investigation +2, Perception +4"
+  },
+  "gear": {
+    "es": "Cota de malla, Gasa (espada larga +1)",
+    "en": "Chain Mail, Gossamer (+1 Longsword)"
+  },
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": "Passive Perception 14"
+  },
+  "languages": {
+    "es": "Común, élfico",
+    "en": "Common, Elvish"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Laurie realiza dos ataques, con Gasa o Ballesta ligera en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Gasa",
+        "en": "Gossamer"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Impacto: 8 (1d8 + 4) de daño cortante más 3 (1d6) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta ligera",
+        "en": "Light Crossbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +3, distancia 24/96 m. Impacto: 10 (2d8 + 1) de daño cortante más 3 (1d6) de daño radiante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Desviar golpe",
+        "en": "Deflect Blow"
+      },
+      "description": {
+        "es": "Desencadenante: una tirada de ataque impacta a Laurie o a una criatura que pueda ver a 1,5 m o menos. Respuesta: el daño del ataque desencadenante se reduce en 5 (1d10).",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Investigadoras aventureras de lo paranormal. Las gemelas Gennifer y Laurie Weathermay-Foxgrove son cazadoras de monstruos que se han labrado una reputación de heroínas en el dominio de Mordent, y su fama se extiende a otros dominios. Hijas de la alcaldesa de Mordentshire, Alice Weathermay, las gemelas suelen encontrarse en su hogar, la Casa del Brezo, o en el de su tío adoptivo, el doctor Rudolph van Richten.\n\nEn su juventud, Gennifer y Laurie canalizaron su curiosidad y su tendencia a meterse en líos en resolver misterios locales. Su tío, el célebre cazador de monstruos George Weathermay, regresó a Mordent con su prometida, Natalia Vhorishkova, poco antes del decimosexto cumpleaños de las gemelas. Las gemelas se dieron cuenta de que Natalia manipulaba a su querido tío y acabaron desenmascarándola como una mujer lobo que usaba a George para perseguir a Rudolph van Richten. Después de que las gemelas salvaran a su tío y al doctor de la mujer lobo, George y Rudolph fomentaron los instintos investigadores de las chicas entrenándolas como cazadoras de monstruos.\n\nDesde entonces, Gennifer y Laurie han ayudado a Rudolph en sus investigaciones y en aventuras por toda la Tierra de las Brumas. Cada vez más, las gemelas emprenden su propio camino y se alían con héroes como Ez d'Avenir y Savra Sunstar para resolver misterios y cazar el mal en distintos dominios.\n\nLaurie aprendió las artes del combate de su tío George y se entrenó en técnicas para combatir a los muertos inquietos. Rara vez viaja sin sus compañeros caninos, Joan y Tirran, los cachorros ya crecidos de los sabuesos de su tío. También empuña la espada mágica de su tío, Gasa, que según la leyenda familiar contiene el alma de un heroico antepasado Weathermay. Laurie sospecha que Gennifer le oculta algo, pero no quiere entrometerse en los secretos de su hermana.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

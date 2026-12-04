@@ -1,0 +1,105 @@
+{
+  "id": "monster-gug",
+  "slug": "gug",
+  "name": {
+    "es": "Gug",
+    "en": "Gug"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "250 (20d12 + 120)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 15,
+    "con": 23,
+    "int": 7,
+    "wis": 16,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Fue +10, Con +10",
+    "en": "Str +10, Con +10"
+  },
+  "skills": {
+    "es": "Percepción +7, Sigilo +10",
+    "en": "Perception +7, Stealth +10"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 17",
+    "en": "Darkvision 120 ft.; Passive Perception 17"
+  },
+  "languages": {
+    "es": "Entiende el habla profunda, pero no puede hablar",
+    "en": "Understands Deep Speech but can't speak"
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Tácticas de manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El gug tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 1,5 m o menos de esa criatura y no tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gug realiza dos ataques de Garra y usa Masticar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Impacto: 22 (3d10 + 6) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, tiene el estado de agarrado (CD 16 para escapar) por una de sus dos garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Masticar",
+        "en": "Chew"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 18, hasta dos criaturas Medianas o más pequeñas agarradas por el gug. Fallo: el gug se mete al objetivo en la boca y lo mastica. Una criatura masticada deja de estar agarrada, pero tiene el estado de apresado. Mientras esté apresado de este modo, el objetivo tiene cobertura media contra los ataques y otros efectos que no procedan del gug, y sufre 10 (3d6) de daño perforante al comienzo de cada turno del gug. Un gug puede tener un máximo de cuatro criaturas en la boca a la vez.\n\nUna criatura que esté en la boca del gug puede llevar a cabo una acción para hacer una prueba de Fuerza (Atletismo) CD 16. Si la supera, deja de estar apresada y se mueve a un espacio sin ocupar a 1,5 m o menos del gug. Si el gug muere, el objetivo deja de estar apresado y puede escapar usando 1,5 m de movimiento, saliendo con el estado de derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: Infraoscuridad. Tesoro: armamento.\n\nGlotón aberrante que acecha en las cavernas. Los gugs son horrores subterráneos gigantescos cuyas cabezas están partidas por fauces verticales llenas de dientes. Son depredadores sigilosos que prefieren las presas humanoides. Los gugs temen y odian a los necrófagos, quizá porque compiten por dominar las necrópolis ocultas y las profundidades osarias de la Infraoscuridad, o por motivos relacionados con una maldición que los obliga a vivir bajo tierra.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

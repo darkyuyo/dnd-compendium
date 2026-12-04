@@ -1,0 +1,115 @@
+{
+  "id": "monster-coagulo-de-zombis",
+  "slug": "coagulo-de-zombis",
+  "name": {
+    "es": "Coágulo de zombis",
+    "en": "Zombie Clot"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "104 (11d12 + 33)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 10,
+    "con": 16,
+    "int": 3,
+    "wis": 8,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Con +6",
+    "en": "Con +6"
+  },
+  "immunities": {
+    "es": "Veneno; aturdido, cansancio, derribado, envenenado, hechizado, paralizado, petrificado",
+    "en": "Poison; Charmed, Exhaustion, Paralyzed, Petrified, Poisoned, Prone, Stunned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
+    "en": "Darkvision 60 ft.; Passive Perception 9"
+  },
+  "languages": {
+    "es": "Entiende el común y otro idioma, pero no puede hablar",
+    "en": "Understands Common plus one other language but can't speak"
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Hedor mortal",
+        "en": "Deathly Stench"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 14, cualquier criatura que empiece su turno en una emanación de 3 m que se origine en el zombi. Fallo: 9 (2d8) de daño de veneno, y el objetivo tiene el estado de envenenado hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fortaleza de muerto viviente",
+        "en": "Undead Fortitude"
+      },
+      "description": {
+        "es": "Si el daño reduce al zombi a 0 puntos de golpe, hace una tirada de salvación de Constitución (CD 5 + el daño sufrido), a menos que el daño sea radiante o proceda de un crítico. Si la supera, el zombi queda en su lugar a 1 punto de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El zombi realiza dos ataques de Golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Impacto: 15 (3d6 + 5) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tumba de carne (recarga 5-6)",
+        "en": "Flesh Entomb (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 16, una criatura que el zombi pueda ver a 9 m o menos. Fallo: 16 (3d10) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, queda sepultado en un montón de carne muerta. Mientras esté sepultado, tiene el estado de apresado, tiene cobertura completa contra ataques y otros efectos del exterior de la carne muerta y sufre 10 (3d6) de daño necrótico al comienzo de cada uno de sus turnos.\n\nEl objetivo puede ser liberado si se destruye la carne muerta (CA 10; 25 PG; inmunidad al daño necrótico, psíquico y de veneno).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: planar (Páramo Sombrío), Infraoscuridad, urbano. Tesoro: ninguno.\n\nCadáveres reanimados implacables. Los zombis de Ravenloft adoptan muchas formas monstruosas. Estos horrores muertos vivientes ensucian y acosan a cualquier ser vivo que se cruce en su camino.\n\nCuando una multitud de zombis se enreda de forma inextricable o varios enjambres de miembros de zombi se fusionan, el resultado es un coágulo de zombis: una masa pútrida de carne podrida con una voluntad única.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

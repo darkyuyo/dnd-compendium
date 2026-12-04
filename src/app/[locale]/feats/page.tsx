@@ -25,7 +25,16 @@ export default async function FeatsPage({ params }: Props) {
     title: t(feat.name, locale),
     subtitle: t(feat.category, locale),
     href: `/feats/${feat.slug}`,
-    filterValues: { category: t(feat.category, locale) },
+    badge: feat.source === "ravenloft" ? messages("sources.ravenloftShort") : undefined,
+    filterValues: {
+      category: t(feat.category, locale),
+      source: messages(`sources.${feat.source}`),
+    },
+  }));
+
+  const sourceOptions = [...new Set(feats.map((x) => x.source))].map((src) => ({
+    value: messages(`sources.${src}`),
+    label: messages(`sources.${src}`),
   }));
 
   return (
@@ -41,6 +50,11 @@ export default async function FeatsPage({ params }: Props) {
         allLabel={messages("common.all")}
         noResults={messages("common.noResults")}
         filters={[
+          {
+            key: "source",
+            label: messages("sources.label"),
+            options: sourceOptions,
+          },
           {
             key: "category",
             label: messages("common.category"),

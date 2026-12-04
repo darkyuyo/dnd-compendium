@@ -1,0 +1,81 @@
+{
+  "id": "monster-enjambre-de-miembros-de-zombi",
+  "slug": "enjambre-de-miembros-de-zombi",
+  "name": {
+    "es": "Enjambre de miembros de zombi",
+    "en": "Swarm of Zombie Limbs"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Enjambre de muertos vivientes Diminutos",
+    "en": "Swarm of Tiny Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "26 (4d8 + 8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 14,
+    "con": 14,
+    "int": 1,
+    "wis": 5,
+    "cha": 3
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, apresado, asustado, aturdido, cansancio, derribado, envenenado, hechizado, paralizado, petrificado",
+    "en": "Necrotic, Poison; Charmed, Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Stunned"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 7",
+    "en": "Blindsight 30 ft.; Passive Perception 7"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Enjambre",
+        "en": "Swarm"
+      },
+      "description": {
+        "es": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para un trozo Diminuto de carne. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Carne podrida",
+        "en": "Rotten Flesh"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Impacto: 9 (2d6 + 2) de daño necrótico, o 5 (1d6 + 2) de daño necrótico si el enjambre está maltrecho, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: planar (Páramo Sombrío), Infraoscuridad, urbano. Tesoro: ninguno.\n\nCadáveres reanimados implacables. Los zombis de Ravenloft adoptan muchas formas monstruosas. Estos horrores muertos vivientes ensucian y acosan a cualquier ser vivo que se cruce en su camino.\n\nA veces, desmembrar a un zombi no basta para acabar con su rabia imperecedera. Los enjambres de miembros de zombi se reaniman a partir de los restos de carne que desprenden los zombis y se abalanzan sobre los desdichados cazadores de monstruos que creían, equivocadamente, haber terminado su trabajo.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

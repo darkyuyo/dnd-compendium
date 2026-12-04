@@ -1,0 +1,126 @@
+{
+  "id": "monster-planta-ladrona-de-cuerpos",
+  "slug": "planta-ladrona-de-cuerpos",
+  "name": {
+    "es": "Planta ladrona de cuerpos",
+    "en": "Bodytaker Plant"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "138 (12d12 + 60)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "3 m, trepando 3 m, nadando 3 m",
+    "en": "10 ft., Climb 10 ft., Swim 10 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 8,
+    "con": 20,
+    "int": 14,
+    "wis": 14,
+    "cha": 18
+  },
+  "vulnerabilities": {
+    "es": "Veneno",
+    "en": "Poison"
+  },
+  "immunities": {
+    "es": "Asustado, cansancio, cegado, derribado, hechizado",
+    "en": "Blinded, Charmed, Exhaustion, Frightened, Prone"
+  },
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 12",
+    "en": "Blindsight 120 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Telepatía 36 m",
+    "en": "Telepathy 120 ft."
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Vínculo con las vainas",
+        "en": "Podling Link"
+      },
+      "description": {
+        "es": "La planta puede ver a través de cualquiera de sus vainas que esté a 15 km o menos de ella y comunicarse telepáticamente con ellas. Cuando la planta muere, sus vainas también mueren.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rejuvenecimiento",
+        "en": "Rejuvenation"
+      },
+      "description": {
+        "es": "Si la planta muere, revive con todos sus puntos de golpe en 1d10 días. Este rasgo no funciona si la planta cae a 0 puntos de golpe por daño de veneno o si se esparce sal sobre sus restos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La planta realiza tres ataques de Enredadera. Puede sustituir uno de ellos por un uso de Vaina atrapadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Enredadera",
+        "en": "Vine"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 6 m. Impacto: 17 (3d8 + 4) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, tiene el estado de agarrado (CD 14 para escapar) por una de sus cuatro enredaderas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vaina atrapadora",
+        "en": "Entrapping Pod"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 15, una criatura Grande o más pequeña a la que la planta esté agarrando. Fallo: el objetivo es arrastrado al espacio de la planta, deja de estar agarrado y queda atrapado en la vaina de la planta. Mientras esté atrapado, tiene los estados de cegado y paralizado, y tiene cobertura completa contra ataques y otros efectos del exterior de la vaina. Al cabo de 2d4 horas, el objetivo atrapado muere y, si era un humanoide, de la vaina surge una vaina ladrona de cuerpos que se le parece.\n\nUna criatura que esté fuera de la vaina y a 1,5 m o menos de la planta puede llevar a cabo una acción para hacer una prueba de Fuerza (Atletismo) CD 14. Si la supera, el objetivo sale de la vaina, cae en un espacio a 1,5 m o menos de la planta y tiene el estado de derribado. Si la planta muere, el objetivo atrapado deja de estar cegado y paralizado y puede escapar de la vaina usando 1,5 m de movimiento, saliendo derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Transferir daño",
+        "en": "Transfer Harm"
+      },
+      "description": {
+        "es": "Desencadenante: una tirada de ataque impacta a la planta mientras una vaina está a 1,5 m o menos de ella. Respuesta: la planta reduce a la mitad el daño que sufre por ese ataque, y la vaina sufre la otra mitad.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: bosque, pradera, colina, pantano. Tesoro: cualquiera.\n\nFlora alienígena ladrona de cuerpos. Las plantas ladronas de cuerpos son organismos inteligentes originarios de un planeta del Plano Material arruinado hace mucho tiempo. Para sobrevivir a su mundo condenado, estas plantas enigmáticas esparcieron sus semillas por las estrellas. En raras ocasiones, sus semillas, semejantes a meteoritos, caen en mundos fértiles y echan raíces. De ellas surge una nueva planta que busca crecer y propagarse hasta que su especie domine el mundo entero. Como ayudantes, la planta crea inquietantes duplicados vegetales de los habitantes del mundo, llamados vainas ladronas de cuerpos. Las vainas sirven a la voluntad de la planta, se infiltran en la sociedad y sustituyen a los individuos a los que se parecen. En última instancia, buscan aislar a los habitantes para convertirlos en abono para la planta que las creó o en materia prima para más vainas.\n\nUna planta ladrona de cuerpos usa sus poderosas enredaderas para capturar víctimas o aceptar a los cautivos que le traen sus vainas sirvientes. La planta arrastra a sus presas a una vaina adherida donde el cautivo se disuelve a lo largo de varias horas. Una vez completado el proceso, de ella surge un duplicado del cautivo convertido en una vaina servil. No queda nada de la criatura original, aunque su equipo no compostable puede recuperarse tras matar a la planta.\n\nLas vainas son extensiones de la voluntad de la planta, que no tiene reparos en sacrificarlas o usarlas como escudos en combate. Aunque estas plantas pueden comunicarse telepáticamente, la mayoría solo lo hace en casos desesperados y prefiere hablar a través de sus vainas, a veces a través de varias a la vez.\n\nSantuario de la planta ladrona de cuerpos (1d4). La planta crece en…\n\n• 1 — Un edificio convertido en invernadero.\n• 2 — Una caldera o un cenote ocultos.\n• 3 — Un círculo de piedras erguidas cubierto de maleza.\n• 4 — El santuario de una catedral en ruinas.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

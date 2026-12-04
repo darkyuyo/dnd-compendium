@@ -1,0 +1,85 @@
+{
+  "id": "monster-vaina-ladrona-de-cuerpos",
+  "slug": "vaina-ladrona-de-cuerpos",
+  "name": {
+    "es": "Vaina ladrona de cuerpos",
+    "en": "Bodytaker Podling"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "26 (4d8 + 8)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 11,
+    "con": 14,
+    "int": 10,
+    "wis": 10,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Engaño +4",
+    "en": "Deception +4"
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": "Charmed, Frightened"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 10",
+    "en": "Blindsight 30 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Habla Profunda y otro idioma",
+    "en": "Deep Speech plus one other language"
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Apariencia de vida",
+        "en": "Semblance of Life"
+      },
+      "description": {
+        "es": "La vaina es una copia física de una criatura digerida por una planta ladrona de cuerpos. Tiene ventaja en las pruebas de Carisma (Engaño) que haga para hacerse pasar por la criatura digerida. La vaina se deshace en una papilla cuando muere.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Impacto: 6 (1d6 + 3) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: bosque, pradera, colina, pantano. Tesoro: cualquiera.\n\nFlora alienígena ladrona de cuerpos. Las plantas ladronas de cuerpos son organismos inteligentes originarios de un planeta del Plano Material arruinado hace mucho tiempo. Para sobrevivir a su mundo condenado, estas plantas enigmáticas esparcieron sus semillas por las estrellas. En raras ocasiones, sus semillas, semejantes a meteoritos, caen en mundos fértiles y echan raíces. De ellas surge una nueva planta que busca crecer y propagarse hasta que su especie domine el mundo entero. Como ayudantes, la planta crea inquietantes duplicados vegetales de los habitantes del mundo, llamados vainas ladronas de cuerpos. Las vainas sirven a la voluntad de la planta, se infiltran en la sociedad y sustituyen a los individuos a los que se parecen. En última instancia, buscan aislar a los habitantes para convertirlos en abono para la planta que las creó o en materia prima para más vainas.\n\nUna vaina ladrona de cuerpos es una réplica casi perfecta de una criatura consumida por una planta ladrona de cuerpos. Posee el aspecto y los recuerdos del ser al que duplica, pero es completamente leal a la planta que la creó. En esencia, una vaina no es una criatura independiente, sino un apéndice prescindible de la planta.\n\nLas vainas suelen mostrar comportamientos que delatan su verdadera naturaleza. Lo más habitual es que no capten los matices de las interacciones sociales: algunas hablan con una cadencia rígida y entrecortada o se refieren a sí mismas en tercera persona. Los amigos íntimos y familiares de los sustituidos pueden darse cuenta de que su ser querido ha cambiado, pero pocos imaginan la causa. Una vaina puede evitar sospechas alegando que está enferma o desviar las dudas insistiendo en que son los demás quienes se comportan de forma extraña. Si se la confronta con pruebas de su naturaleza vegetal, o se la sorprende cuidando de una planta ladrona de cuerpos, se lanza al combate y lucha hasta la muerte.\n\nComportamientos de las vainas (1d6). La vaina tiene la extraña costumbre de…\n\n• 1 — Beber agua de abrevaderos sucios.\n• 2 — Comer un único tipo de alimento en todas las comidas.\n• 3 — Tomar el sol de forma excesiva y descarada.\n• 4 — Ir descalza para sentir la tierra.\n• 5 — Detenerse a escuchar sonidos que nadie más oye.\n• 6 — Susurrar a las flores y a las plantas de interior.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

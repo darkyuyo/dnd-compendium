@@ -1,0 +1,113 @@
+{
+  "id": "monster-inquisidor-del-tomo",
+  "slug": "inquisidor-del-tomo",
+  "name": {
+    "es": "Inquisidor del Tomo",
+    "en": "Inquisitor of the Tome"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "88 (16d8 + 16)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 12,
+    "con": 12,
+    "int": 19,
+    "wis": 16,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Int +7, Sab +6, Car +5",
+    "en": "Int +7, Wis +6, Cha +5"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +10, Historia +7, Naturaleza +7, Religión +10",
+    "en": "Arcana +10, History +7, Nature +7, Religion +10"
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": "Charmed, Frightened"
+  },
+  "gear": {
+    "es": "Espada larga",
+    "en": "Longsword"
+  },
+  "senses": {
+    "es": "Visión verdadera 9 m; Percepción pasiva 13",
+    "en": "Truesight 30 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": "Common plus two other languages"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El inquisidor realiza tres ataques de Hoja de fuerza. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar Esfera resiliente de Otiluke o Telequinesis, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja de fuerza",
+        "en": "Force Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o distancia 36 m. Impacto: 22 (4d8 + 4) de daño de fuerza. Si el objetivo es una criatura Grande o más pequeña, es empujado hasta 3 m en línea recta alejándose del inquisidor.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El inquisidor lanza uno de los siguientes conjuros, sin necesidad de componentes y usando Inteligencia como aptitud mágica (CD de salvación de conjuros 15):\n\nA voluntad: Armadura de mago (incluida en la CA), Detectar magia, Disipar magia, Mano de mago (la mano es invisible), Recado\n1/día cada uno: Esfera resiliente de Otiluke, Telequinesis",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Implosión (recarga 4-6)",
+        "en": "Implode (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, cada criatura en una esfera de 6 m de radio centrada en un punto que el inquisidor pueda ver a 36 m o menos. Fallo: 27 (6d8) de daño de fuerza, y el objetivo tiene el estado de derribado y es atraído hasta 6 m en línea recta hacia el centro de la esfera. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: cualquiera.\n\nCelosos vencedores de las intenciones malignas. «El mal acecha en todas partes. Con nuestras mentes lo desenterraremos, sondearemos sus profundidades y lo aniquilaremos». Con estas palabras, el sacerdote Ulmed, dotado de poderes psíquicos, fundó la Inquisición Ulmista, una orden de inquisidores psiónicos que busca descubrir y extinguir la maldad que acecha en lo más hondo del corazón de las personas. Desde la depravada ciudad de Malitain, en el Plano Material, la inquisición envía a sus miembros por todo el multiverso para frustrar la labor de cultos malévolos, de horrores que desafían la realidad y del mal inherente a los mortales. Existen sectas de la inquisición en los Dominios del Terror, que actúan en cábalas ocultas o infiltradas en otras fes, como la Iglesia de Ezra.\n\nLa Inquisición Ulmista se organiza en tres órdenes que llevan el nombre de los compañeros de Ulmed: la Orden de Cosima, la Orden de Ansel y la Orden de Tristian. Cada orden se especializa en un poder psiónico distinto y luce un símbolo diferente en su escudo de armas. Algunos inquisidores mantienen rivalidades amistosas con sus compañeros de otras órdenes, pero la mayoría deja a un lado sus rencillas (al menos temporalmente) para trabajar juntos contra el mal.\n\nLa Orden de Tristian aprovecha los poderes que proceden del estudio y la observación cuidadosos, más que de la magia innata o de los músculos entrenados. Sus miembros usan la fuerza telequinética para alterar el entorno, atrapar a sus enemigos y destruir a los malhechores. Como eruditos de la inquisición, se representan con un tomo.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

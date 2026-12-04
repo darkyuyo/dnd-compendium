@@ -1,0 +1,95 @@
+{
+  "id": "monster-enjambre-de-insectos-voraces",
+  "slug": "enjambre-de-insectos-voraces",
+  "name": {
+    "es": "Enjambre de insectos voraces",
+    "en": "Swarm of Ravenous Insects"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Enjambre de bestias Diminutas",
+    "en": "Swarm of Tiny Beasts"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "39 (6d8 + 12)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, excavando 9 m, trepando 9 m",
+    "en": "30 ft., Burrow 30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 3,
+    "dex": 15,
+    "con": 14,
+    "int": 1,
+    "wis": 12,
+    "cha": 1
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+    "en": "Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned"
+  },
+  "senses": {
+    "es": "Sentido de la vibración 18 m; Percepción pasiva 11",
+    "en": "Tremorsense 60 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Descarnar",
+        "en": "Skeletonize"
+      },
+      "description": {
+        "es": "Si el enjambre empieza su turno en el mismo espacio que un cadáver Grande o más pequeño, el cadáver es destruido y solo quedan lo que llevaba puesto o encima.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Enjambre",
+        "en": "Swarm"
+      },
+      "description": {
+        "es": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para una criatura Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordiscos voraces",
+        "en": "Ravenous Bites"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Impacto: 20 (4d8 + 2) de daño perforante, u 11 (2d8 + 2) de daño perforante si el enjambre está maltrecho, y el objetivo tiene el estado de envenenado durante 1 minuto mientras los insectos se introducen excavando en su interior. El estado termina antes si un conjuro o efecto restablece puntos de golpe al objetivo. Mientras esté envenenado, el objetivo sufre 4 (1d8) de daño perforante al comienzo de cada uno de sus turnos. Una criatura que caiga a 0 puntos de golpe por este daño muere.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: costa, bosque, pradera, pantano, urbano. Tesoro: ninguno.\n\nParásitos devoradores de carne. Pocos destinos son más espantosos que caer víctima de los enjambres de insectos parásitos o descarnadores que acechan en lugares embrujados y mazmorras malditas.\n\nLos enjambres de insectos voraces abruman rápidamente a criaturas más grandes. Quienes mueren a manos de estos enjambres son devorados con rapidez y por completo.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "monster-figura-de-cera",
+  "slug": "figura-de-cera",
+  "name": {
+    "es": "Figura de cera",
+    "en": "Waxwork"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "52 (7d8 + 21)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 13,
+    "con": 16,
+    "int": 1,
+    "wis": 10,
+    "cha": 1
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; asustado, aturdido, cansancio, cegado, ensordecido, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": "Poison, Psychic; Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned, Stunned, Unconscious"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 10",
+    "en": "Blindsight 30 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Entiende el común, pero no puede hablar",
+    "en": "Understands Common but can't speak"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Fundible",
+        "en": "Meltable"
+      },
+      "description": {
+        "es": "Si la figura de cera sufre daño de fuego, hasta el final de su siguiente turno su velocidad se reduce en 6 m y tiene desventaja en las tiradas de salvación.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La figura de cera realiza dos ataques de Cuchillo de escultor.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cuchillo de escultor",
+        "en": "Sculpting Knife"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Impacto: 10 (2d6 + 3) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de cera",
+        "en": "Wax Lob"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, distancia 6/18 m. Impacto: 8 (2d4 + 3) de daño contundente, y la velocidad del objetivo se reduce en 3 m hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "La figura de cera se transforma en un humanoide de su tamaño o recupera su forma verdadera. Sus estadísticas de juego son las mismas en todas las formas. El equipo que lleve puesto o encima no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: urbano. Tesoro: utensilios.\n\nSustituto asesino de cera. Esculturas humanoides realistas que cobran vida, las figuras de cera buscan matar y sustituir a aquellos a quienes se parecen. Normalmente creen que son los seres vivos originales y no sus duplicados. Cualquier figura de cera a la que se confronte con pruebas de su verdadera naturaleza monta en cólera hasta que ella o su doble son destruidos.\n\nEn raras ocasiones, una figura de cera puede vivir como si fuera una persona. Estos individuos suelen ser insensibles y vanidosos. Algunos buscan crear más figuras de cera para sustituir a más personas.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "monster-horror-de-las-brumas",
+  "slug": "horror-de-las-brumas",
+  "name": {
+    "es": "Horror de las Brumas",
+    "en": "Mist Horror"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "45 (7d10 + 7)",
+  "initiative": "+2 (17)",
+  "speed": {
+    "es": "7,5 m, volando 7,5 m (levitar)",
+    "en": "25 ft., Fly 25 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 15,
+    "con": 12,
+    "int": 6,
+    "wis": 13,
+    "cha": 16
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Veneno; agarrado, apresado, asustado, cansancio, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": "Poison; Charmed, Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+  },
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 11",
+    "en": "Blindsight 120 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma aérea",
+        "en": "Air Form"
+      },
+      "description": {
+        "es": "El horror de las Brumas puede entrar en el espacio de un enemigo y detenerse en él. Puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Uno con las Brumas",
+        "en": "One with the Mists"
+      },
+      "description": {
+        "es": "Mientras esté en niebla o bruma, el horror de las Brumas tiene el estado de invisible. Tiene el estado de incapacitado mientras esté fuera de un área de niebla o bruma.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El horror de las Brumas realiza dos ataques de Desgarrar la mente. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar Orden imperiosa, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar la mente",
+        "en": "Mind Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Impacto: 8 (1d10 + 3) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El horror de las Brumas lanza uno de los siguientes conjuros, sin necesidad de componentes y usando Carisma como aptitud mágica (CD de salvación de conjuros 13):\n\nA voluntad: Nube de niebla\n1/día: Orden imperiosa",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Infundir pavor (recarga 4-6)",
+        "en": "Instill Dread (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 13, cada criatura en el espacio del horror de las Brumas. Fallo: el objetivo tiene el estado de asustado hasta el comienzo del siguiente turno del horror de las Brumas.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: ninguno.\n\nAcechador informe de las Brumas. Las Brumas que separan los Dominios del Terror distan mucho de ser seguras o de estar vacías. Los horrores de las Brumas son nubes de vapor animadas, apenas perceptibles en el interior de las Brumas. En presencia de criaturas, estos terrores vaporosos adoptan la forma de los mayores miedos de quienes los contemplan. Esas apariencias son subjetivas, y cada observador ve al horror de la forma que más le aterra. Un horror de las Brumas que sale de las Brumas pierde rápidamente su cohesión y se desmorona convertido en un vapor inofensivo.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

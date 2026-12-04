@@ -1,0 +1,165 @@
+{
+  "id": "monster-emisario-engendro-estelar-menor",
+  "slug": "emisario-engendro-estelar-menor",
+  "name": {
+    "es": "Emisario engendro estelar menor",
+    "en": "Lesser Star Spawn Emissary"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "241 (21d8 + 147)",
+  "initiative": "+10 (20)",
+  "speed": {
+    "es": "12 m, volando 12 m (levitar)",
+    "en": "40 ft., Fly 40 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 18,
+    "con": 24,
+    "int": 25,
+    "wis": 20,
+    "cha": 23
+  },
+  "savingThrows": {
+    "es": "Int +13, Sab +11, Car +12",
+    "en": "Int +13, Wis +11, Cha +12"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +19, Engaño +18, Percepción +11",
+    "en": "Arcana +19, Deception +18, Perception +11"
+  },
+  "resistances": {
+    "es": "Ácido, fuerza, necrótico, psíquico",
+    "en": "Acid, Force, Necrotic, Psychic"
+  },
+  "immunities": {
+    "es": "Asustado, cansancio, hechizado",
+    "en": "Charmed, Exhaustion, Frightened"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 21",
+    "en": "Truesight 120 ft.; Passive Perception 21"
+  },
+  "languages": {
+    "es": "Todos; telepatía 36 m",
+    "en": "All; telepathy 120 ft."
+  },
+  "challengeRating": "19",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "Si el emisario falla una tirada de salvación, puede decidir superarla.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El emisario realiza tres ataques, con Fauces fustigantes o Invertir la carne en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fauces fustigantes",
+        "en": "Lashing Maw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 4,5 m. Impacto: 16 (2d10 + 5) de daño perforante más 13 (3d8) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Invertir la carne",
+        "en": "Invert Flesh"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 21, una criatura que el emisario pueda ver a 36 m o menos. Fallo: 29 (4d10 + 7) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El emisario se transforma en una criatura Pequeña o Mediana, o recupera su forma verdadera. Sus estadísticas de juego, salvo el tamaño, son las mismas en todas las formas. El equipo que lleve puesto o encima no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el emisario puede gastar un uso para llevar a cabo una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Latigazo teletransportado",
+        "en": "Teleporting Lash"
+      },
+      "description": {
+        "es": "El emisario se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver y realiza un ataque de Fauces fustigantes.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Retorcer",
+        "en": "Twist"
+      },
+      "description": {
+        "es": "El emisario usa Invertir la carne.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Deformar el cuerpo",
+        "en": "Warp Body"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 21, una criatura que el emisario pueda ver a 9 m o menos. Fallo: 27 (6d8) de daño de fuerza, y el objetivo tiene el estado de aturdido hasta el comienzo de su siguiente turno. Fallo o éxito: el emisario no puede volver a llevar a cabo esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: cualquiera.\n\nColonizadores alienígenas colosales y cambiaformas. Los emisarios engendro estelar son los dedos de reinos alienígenas, apéndices que inclinan la balanza de la realidad hacia el terror. Precedidos por fenómenos astrológicos ominosos, estos invasores voraces preparan los mundos para sus amos inimaginables. Con sus dos formas maleables, los emisarios socavan la percepción del orden, la confianza y la realidad a escala global, y preparan los mundos para revelaciones que destrozan la cordura y apocalipsis en cascada.\n\nEl emisario menor es la forma menor del emisario, que le permite aparecer como otra criatura: personas, animales u otros seres, cuanto más anodinos mejor. Si se revela y se derrota su forma verdadera, su forma mayor aparece y busca venganza momentos o días después.\n\nEl emisario mayor es una abominación destructiva: una amalgama masiva de carne violenta compuesta por la carne y las voces de todas las formas que el emisario ha imitado. Solo cuando esta forma mayor es destruida queda derrotado el emisario.\n\nGuaridas de los emisarios. La guarida de un emisario adopta rasgos corporales macabros: una atalaya en ruinas puede convertirse en una aguja de carne palpitante, o un pozo de mina abandonado en un laberinto de entrañas musculosas y pegajosas. La región que contiene la guarida queda retorcida por su presencia y genera los siguientes efectos:\n\n• Transformación cósmica. Cuando una criatura de la guarida adopta su forma verdadera, las criaturas que estén en una emanación de 3 m que se origine en ella sufren 10 (3d6) de daño de fuerza.\n• Topografía aterradora. El terreno de la guarida se convierte en una parodia de carne con rasgos inquietantes como venas gruesas, lenguas colgantes y orificios palpitantes. Las criaturas que elija el emisario a 1,5 km o menos de la guarida tienen desventaja en las tiradas de salvación para evitar o poner fin al estado de asustado mientras estén en esa zona.\n\nSi el emisario muere o traslada su guarida a otro lugar, estos efectos terminan de inmediato.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -19,6 +19,13 @@ export default async function SubclassesPage({ params }: Props) {
     title: t(sc.name, locale),
     subtitle: t(sc.className, locale),
     href: `/subclasses/${sc.slug}`,
+    filterValues: { source: messages(`sources.${sc.source}`) },
+    badge: sc.source === "ravenloft" ? messages("sources.ravenloftShort") : undefined,
+  }));
+
+  const sourceOptions = [...new Set(subclasses.map((x) => x.source))].map((src) => ({
+    value: messages(`sources.${src}`),
+    label: messages(`sources.${src}`),
   }));
 
   return (
@@ -33,6 +40,13 @@ export default async function SubclassesPage({ params }: Props) {
         searchPlaceholder={messages("common.search")}
         allLabel={messages("common.all")}
         noResults={messages("common.noResults")}
+        filters={sourceOptions.length > 1 ? [
+          {
+            key: "source",
+            label: messages("sources.label"),
+            options: sourceOptions,
+          },
+        ] : []}
       />
     </div>
   );

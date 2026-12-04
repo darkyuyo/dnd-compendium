@@ -1,0 +1,140 @@
+{
+  "id": "monster-shoggoth",
+  "slug": "shoggoth",
+  "name": {
+    "es": "Shoggoth",
+    "en": "Shoggoth"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "172 (15d12 + 75)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m, trepando 9 m, nadando 9 m",
+    "en": "30 ft., Climb 30 ft., Swim 30 ft."
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 16,
+    "con": 21,
+    "int": 20,
+    "wis": 17,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +9",
+    "en": "Dex +7, Con +9"
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Frío; agarrado, apresado, derribado",
+    "en": "Cold; Grappled, Prone, Restrained"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 13",
+    "en": "Darkvision 120 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Habla Profunda; telepatía 18 m",
+    "en": "Deep Speech; telepathy 60 ft."
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El shoggoth puede respirar aire y agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Imitación",
+        "en": "Mimicry"
+      },
+      "description": {
+        "es": "El shoggoth puede imitar voces y sonidos de animales. Una criatura que oiga la imitación solo puede saber que lo es si supera una prueba de Sabiduría (Perspicacia) CD 13.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vulnerable al encantamiento",
+        "en": "Susceptible to Charm"
+      },
+      "description": {
+        "es": "El shoggoth tiene desventaja en las tiradas de salvación para evitar o poner fin al estado de hechizado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El shoggoth realiza tres ataques de Seudópodo. Puede sustituir un ataque por un uso de Estallido de succión, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Seudópodo",
+        "en": "Pseudopod"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 4,5 m. Impacto: 15 (2d8 + 6) de daño contundente más 11 (2d10) de daño de trueno, y la criatura tiene el estado de agarrado (CD 16 para escapar) por uno de sus cuatro seudópodos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido de succión (recarga 4-6)",
+        "en": "Suction Burst (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 18, una criatura agarrada por el shoggoth. Fallo: 22 (4d10) de daño de trueno, y el objetivo es repelido por el shoggoth: deja de estar agarrado, es empujado hasta 9 m en línea recta alejándose del shoggoth y tiene los estados de ensordecido y aturdido hasta el final de su siguiente turno. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Carrera gélida",
+        "en": "Cold Sprint"
+      },
+      "description": {
+        "es": "Desencadenante: el shoggoth se ve sometido a daño de frío. Respuesta: el shoggoth se mueve hasta su velocidad y puede realizar un ataque de Seudópodo con ventaja.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: ártico, costa, pantano, Infraoscuridad. Tesoro: ninguno.\n\nDepredador amorfo y descomunal. Los shoggoths son horrores masivos y ondulantes que poseen intelectos antiguos y crueles. Creados por los seres primigenios (descritos en este capítulo), los primeros shoggoths construyeron ciudades ciclópeas y realizaron trabajos peligrosos en eras olvidadas. Con el tiempo, los shoggoths se hicieron más fuertes y derrocaron a sus creadores. Desde entonces acechan en las ruinas de sus antiguas ciudades y en lugares ocultos de todo el multiverso. Suelen engendrar en parajes remotos y helados, donde el frío abrasador vigoriza sus cuerpos.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

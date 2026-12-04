@@ -1,0 +1,130 @@
+{
+  "id": "monster-horror-indescriptible",
+  "slug": "horror-indescriptible",
+  "name": {
+    "es": "Horror indescriptible",
+    "en": "Unspeakable Horror"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "126 (12d12 + 48)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 13,
+    "con": 19,
+    "int": 3,
+    "wis": 14,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Con +7, Sab +5",
+    "en": "Con +7, Wis +5"
+  },
+  "resistances": {
+    "es": "Ácido, frío, necrótico, veneno",
+    "en": "Acid, Cold, Necrotic, Poison"
+  },
+  "immunities": {
+    "es": "Agarrado, apresado, asustado, derribado",
+    "en": "Frightened, Grappled, Prone, Restrained"
+  },
+  "senses": {
+    "es": "Visión verdadera 18 m; Percepción pasiva 12",
+    "en": "Truesight 60 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma incomprensible",
+        "en": "Incomprehensible Form"
+      },
+      "description": {
+        "es": "Las tiradas de ataque contra el horror tienen desventaja. Este rasgo queda anulado mientras el horror tenga el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El horror recupera 10 puntos de golpe al comienzo de cada uno de sus turnos si tiene al menos 1 punto de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aura aterradora",
+        "en": "Terrifying Aura"
+      },
+      "description": {
+        "es": "El horror irradia un aura en una emanación de 4,5 m mientras no tenga el estado de incapacitado. Tirada de salvación de Sabiduría: CD 15, cualquier enemigo que empiece su turno en el aura. Fallo: el objetivo tiene el estado de asustado hasta el comienzo de su siguiente turno. Mientras esté asustado de este modo, tiene el estado de paralizado. Éxito: el objetivo es inmune al aura de este horror durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El horror realiza tres ataques de Asalto fantasmagórico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Asalto fantasmagórico",
+        "en": "Phantasmic Assault"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +8, alcance 1,5 m o distancia 18 m. Impacto: 14 (4d6) de daño de frío, necrótico, de veneno o psíquico (a elección del horror).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Deformar la mente",
+        "en": "Warp Mind"
+      },
+      "description": {
+        "es": "Desencadenante: una criatura que el horror pueda ver a 36 m o menos de él lleva a cabo la acción de Estudiar o hace una tirada de salvación de Constitución para mantener la concentración. Respuesta (tirada de salvación de Sabiduría): CD 15, la criatura desencadenante. Fallo: 7 (2d6) de daño psíquico, y el objetivo tiene el estado de aturdido hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: cualquiera. Tesoro: ninguno.\n\nMonstruo aterrador de las Brumas. Los horrores indescriptibles son un anatema para el resto de la vida del multiverso. Sus formas cambian constantemente de maneras que desafían y trastornan la realidad. Quienes contemplan a estos seres comprenden al instante su absoluta y espantosa anomalía. Esas revelaciones suelen ser lo último que presencian los testigos antes de ser disueltos por fuerzas discordantes y destructivas.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

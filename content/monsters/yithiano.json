@@ -1,0 +1,136 @@
+{
+  "id": "monster-yithiano",
+  "slug": "yithiano",
+  "name": {
+    "es": "Yithiano",
+    "en": "Yithian"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "180 (19d10 + 76)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 10,
+    "con": 18,
+    "int": 21,
+    "wis": 18,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Con +9, Int +10",
+    "en": "Con +9, Int +10"
+  },
+  "immunities": {
+    "es": "Psíquico; asustado, envenenado, hechizado",
+    "en": "Psychic; Charmed, Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión verdadera 18 m; Percepción pasiva 14",
+    "en": "Truesight 60 ft.; Passive Perception 14"
+  },
+  "languages": {
+    "es": "Habla Profunda; telepatía 36 m",
+    "en": "Deep Speech; telepathy 120 ft."
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El yithiano tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mente blindada",
+        "en": "Shielded Mind"
+      },
+      "description": {
+        "es": "Los pensamientos del yithiano no pueden leerse por ningún medio, y otras criaturas solo pueden comunicarse telepáticamente con él si se lo permite.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El yithiano realiza tres ataques de Pinza. Puede sustituir un ataque por un uso de Sorber.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pinza",
+        "en": "Pincer"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Impacto: 18 (4d6 + 4) de daño perforante, y la criatura tiene el estado de agarrado (CD 14 para escapar).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sorber",
+        "en": "Sup"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 18, una criatura a 3 m o menos que tenga el estado de agarrado, incapacitado o apresado. Fallo: 15 (3d6 + 5) de daño psíquico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño sufrido, y el yithiano recupera esa misma cantidad de puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Intercambio mental (recarga 6)",
+        "en": "Mind Swap (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 18, un humanoide que el yithiano pueda ver a 1,5 m o menos. Fallo: el yithiano posee al objetivo; el yithiano desaparece y el objetivo tiene el estado de incapacitado y pierde el control de su cuerpo. Ahora el yithiano controla el cuerpo; el objetivo no es consciente de sus acciones. El yithiano no puede ser objetivo de ningún ataque, conjuro ni otro efecto. Sus estadísticas de juego siguen siendo las mismas, salvo que usa la velocidad y los modificadores de Fuerza, Destreza y Constitución del objetivo poseído. Sabe todo lo que sabía el objetivo.\n\nLa posesión dura hasta que el cuerpo cae a 0 puntos de golpe o hasta que el yithiano lo abandona como acción adicional. Cuando termina la posesión, el yithiano regresa a su cuerpo, que aparece a 1,5 m o menos del objetivo. El objetivo queda aturdido durante 1 minuto por recuerdos alienígenas y es inmune al Intercambio mental de este yithiano durante 24 horas. Éxito: el objetivo es inmune al Intercambio mental durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Magia sobrenatural (2/día)",
+        "en": "Eldritch Magic (2/Day)"
+      },
+      "description": {
+        "es": "El yithiano lanza Asesino fantasmal, Clarividencia, Modificar recuerdo o Transporte vegetal, sin necesidad de componentes y usando Inteligencia como aptitud mágica (CD de salvación de conjuros 18).",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: desierto, Infraoscuridad, urbano. Tesoro: arcano.\n\nIntercambiador de cuerpos alienígena y fúngico. Los yithianos son eruditos que viajan por el cosmos, con cuerpos cónicos característicos y cuatro extremidades que terminan en pinzas, estructuras sensoriales y órganos de comunicación parecidos a flautas. Buscan secretos para añadirlos a sus vastas bibliotecas e investigan intercambiando su mente con la de los habitantes de otros mundos, a veces de forma indefinida. Cuando un yithiano intercambia su mente con la de una criatura, atrapa la mente de su víctima en el cuerpo del yithiano, que se teletransporta a su insondable mundo natal alienígena.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

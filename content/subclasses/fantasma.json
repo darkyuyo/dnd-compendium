@@ -1,0 +1,86 @@
+{
+  "id": "subclass-fantasma",
+  "slug": "fantasma",
+  "name": {
+    "es": "Fantasma",
+    "en": "Phantom"
+  },
+  "classSlug": "picaro",
+  "className": {
+    "es": "Pícaro",
+    "en": "Rogue"
+  },
+  "description": {
+    "es": "Abraza la muerte y empuña un poder fantasmal.\n\nAlgunos pícaros recorren el velo entre la vida y la muerte, conduciendo a sus adversarios a la tumba y deslizándose por el mundo tan indetectables como un espíritu. En esa búsqueda, un pícaro puede descubrir una conexión mística con la propia muerte. Quien la descubre queda inmerso en energía negativa, impregna sus golpes de energía mortal y roba conocimiento a las almas de los difuntos. Los gremios de ladrones valoran a los pícaros de este tipo como espías y recopiladores de información muy eficaces.",
+    "en": "Embrace Death and Wield Ghostly Power"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Lamentos de ultratumba",
+        "en": "Wails from the Grave"
+      },
+      "description": {
+        "es": "Justo después de causar daño de Ataque furtivo a una criatura en tu turno, puedes elegir como objetivo a una segunda criatura que puedas ver a 9 m o menos de la primera. Tira la mitad de los dados de daño de Ataque furtivo que te correspondan por nivel (redondeando hacia arriba); la segunda criatura sufre tanto daño necrótico como el total de la tirada, mientras los lamentos de los muertos resuenan a su alrededor.\n\nPuedes usar este rasgo tantas veces como tu modificador por Destreza (mínimo una vez) y recuperas todos los usos gastados cuando terminas un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Susurros de los muertos",
+        "en": "Whispers of the Dead"
+      },
+      "description": {
+        "es": "Siempre que termines un descanso corto o largo, puedes elegir una competencia con una habilidad o herramienta de la que carezcas y obtenerla, ya que una presencia fantasmal comparte su conocimiento contigo. Pierdes esta competencia cuando vuelves a usar este beneficio para elegir una competencia distinta.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Recuerdos de los difuntos",
+        "en": "Tokens of the Departed"
+      },
+      "description": {
+        "es": "Los espíritus de los muertos se sienten atraídos por ti, y los ecos de sus vidas pasadas se manifiestan mágicamente como extrañas baratijas con un poder resonante.\n\nObtienes dos baratijas de alma. Una baratija de alma es un objeto Diminuto (el DM determina su forma o te pide que tires en la tabla «Baratijas» del Manual del Jugador para generarla). Si te alejas más de 9 m de una baratija, esta se teletransporta inmediatamente a ti y aparece en algún lugar sobre tu persona.\n\nUsar las baratijas de alma. Puedes usar las baratijas de alma de las siguientes formas:\n\n• Toque de difuntos. Cuando causes daño de Ataque furtivo en tu turno, puedes destruir una baratija de alma y usar de inmediato Lamentos de ultratumba sin gastar un uso de ese rasgo.\n• Esencia vital. Mientras tengas al menos una baratija de alma, tienes ventaja en las tiradas de salvación contra muerte y en las tiradas de salvación de Constitución.\n• Consulta espiritual. Puedes llevar a cabo una acción de magia para destruir una baratija de alma y lanzar de inmediato el conjuro Augurio, sin necesidad de componentes y usando Constitución como modificador de lanzamiento de conjuros. Si conoces a la criatura con la que está asociada la baratija, puedes hacer una pregunta a su espíritu en lugar de lanzar el conjuro. En ese caso, el espíritu se te aparece y responde de la forma más concisa posible en un idioma que conociera en vida.\n\nObtener más baratijas de alma. Cuando muera una criatura que puedas ver a 9 m o menos de ti, puedes llevar a cabo una reacción para obtener otra baratija de alma, reclamando un fragmento del espíritu que se marcha. La nueva baratija aparece en algún lugar sobre tu persona.\n\nPuedes tener un máximo de dos baratijas de alma a la vez. Si intentas obtener una baratija estando en tu máximo, una de las que ya tienes se destruye de inmediato y es sustituida por la nueva. El número máximo de baratijas aumenta cuando alcanzas los niveles 13 (tres baratijas) y 17 (cuatro baratijas) de pícaro.\n\nSiempre que termines un descanso largo con menos de dos baratijas de alma, obtienes baratijas hasta tener dos.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Voz de la muerte",
+        "en": "Voice of Death"
+      },
+      "description": {
+        "es": "Puedes lanzar Hablar con los muertos una vez sin espacio de conjuro, sin necesidad de componentes y usando Destreza como modificador de lanzamiento de conjuros. Recuperas la capacidad de lanzarlo así cuando terminas un descanso corto o largo.\n\nCuando lances el conjuro, puedes elegir como objetivo una de tus baratijas de alma de Recuerdos de los difuntos en lugar de un cadáver, lo que permite responder al espíritu de la criatura asociada a la baratija.",
+        "en": ""
+      }
+    },
+    {
+      "level": 13,
+      "name": {
+        "es": "Paseo fantasmal",
+        "en": "Ghost Walk"
+      },
+      "description": {
+        "es": "Como acción adicional, adoptas una forma espectral y obtienes los beneficios siguientes durante 10 minutos o hasta que les pongas fin (no requiere acción). Una vez que uses este rasgo, no podrás volver a hacerlo hasta que termines un descanso largo, a menos que destruyas una de tus baratijas de alma de Recuerdos de los difuntos (no requiere acción) para recuperar su uso.\n\nVuelo. Obtienes una velocidad volando de 3 m y puedes levitar.\n\nForma difusa. Las tiradas de ataque contra ti tienen desventaja.\n\nMovimiento incorpóreo. Puedes moverte a través de criaturas y objetos como si fueran terreno difícil, pero sufres 1d10 de daño de fuerza si terminas tu turno dentro de una criatura o un objeto.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Amigo de la muerte",
+        "en": "Death's Friend"
+      },
+      "description": {
+        "es": "Tu vínculo con la muerte se ha vuelto tan estrecho que obtienes los siguientes beneficios.\n\nLamento de la muerte. Cuando uses Lamentos de ultratumba, puedes causar el daño necrótico del rasgo tanto a la primera criatura como a la segunda.\n\nAtracción de la muerte. Cuando tires iniciativa, obtienes una baratija de alma para Recuerdos de los difuntos si no te queda ninguna.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "ravenloft"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "monster-cabeza-de-la-muerte",
+  "slug": "cabeza-de-la-muerte",
+  "name": {
+    "es": "Cabeza de la muerte",
+    "en": "Death's Head"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "17 (5d4 + 5)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "1,5 m, volando 9 m (levitar)",
+    "en": "5 ft., Fly 30 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 13,
+    "con": 12,
+    "int": 5,
+    "wis": 14,
+    "cha": 3
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": "Necrotic"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado",
+    "en": "Poison; Exhaustion, Poisoned"
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": "Passive Perception 12"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Vuelo rasante",
+        "en": "Flyby"
+      },
+      "description": {
+        "es": "La cabeza de la muerte no provoca ataques de oportunidad cuando sale volando del alcance de un enemigo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Impacto: 3 (1d4 + 1) de daño perforante más 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: bosque, pantano, urbano. Tesoro: ninguno.\n\nCabezas voladoras muertas vivientes. Las cabezas de la muerte son cabezas voladoras sin cuerpo, reanimadas mediante magia perversa. Estas cabezas llenas de odio varían en aspecto y estado de descomposición, y algunas poseen poderes sobrenaturales relacionados con los seres que fueron en vida.\n\nRasgos de las cabezas de la muerte (tira dos veces 1d10 o elige). La cabeza es la de… / con…\n\n• 1 — Un oso / Ojos inyectados en sangre\n• 2 — Un cadáver quemado / Babas carmesíes\n• 3 — Una saga / Ojos adicionales\n• 4 — Un humanoide / Pintura facial\n• 5 — Una medusa / Una máscara de hierro\n• 6 — Un azotamentes / Una lengua larguísima\n• 7 — Un nótico / Cabello largo\n• 8 — Un tiburón / Dientes afilados\n• 9 — Un lobo / Dientes de madera\n• 10 — Un alce / Hueso al descubierto\n\nEl tipo más común de cabeza de la muerte surge de una persona o un animal, quizá víctima de una ejecución injusta o de un terror cazador de cabezas como un dullahan (descrito más adelante en este capítulo). Volando y mordiendo, una cabeza de la muerte acosa a sus víctimas hasta que es destruida.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

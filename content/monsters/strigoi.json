@@ -1,0 +1,124 @@
+{
+  "id": "monster-strigoi",
+  "slug": "strigoi",
+  "name": {
+    "es": "Strigoi",
+    "en": "Strigoi"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "52 (7d8 + 21)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, volando 12 m",
+    "en": "30 ft., Fly 40 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 14,
+    "con": 16,
+    "int": 11,
+    "wis": 17,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Fue +5, Des +4",
+    "en": "Str +5, Dex +4"
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +4",
+    "en": "Perception +5, Stealth +4"
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": "Necrotic"
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": "Charmed, Frightened"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": "Darkvision 60 ft.; Passive Perception 15"
+  },
+  "languages": {
+    "es": "Común",
+    "en": "Common"
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Telepatía con estirges",
+        "en": "Stirge Telepathy"
+      },
+      "description": {
+        "es": "El strigoi puede controlar mágicamente a las estirges que estén a 36 m o menos de él mediante una telepatía especial.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El strigoi realiza dos ataques de Garra y uno de Probóscide.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Impacto: 10 (2d6 + 3) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Probóscide",
+        "en": "Proboscis"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Impacto: 5 (1d4 + 3) de daño perforante más 7 (2d6) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico sufrido, y el strigoi recupera esa misma cantidad de puntos de golpe. Una criatura que caiga a 0 puntos de golpe por este ataque muere y no deja tras de sí más que su piel y su equipo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Enjambre protector (recarga 6)",
+        "en": "Protective Swarm (Recharge 6)"
+      },
+      "description": {
+        "es": "El strigoi invoca un enjambre de mosquitos sedientos de sangre en una emanación de 3 m que se origina en él, que dura 1 minuto o hasta que termine la concentración del strigoi en él. Siempre que el enjambre entre en el espacio de una criatura o una criatura entre en el enjambre o termine allí su turno, esa criatura queda sometida al siguiente efecto (una criatura solo hace esta tirada una vez por turno, y los strigoi y las estirges no se ven afectados). Tirada de salvación de Constitución: CD 13. Fallo: 3 (1d6) de daño necrótico, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: desierto, bosque, pradera, colina, montaña, pantano, Infraoscuridad, urbano. Tesoro: ninguno.\n\nChupasangre mutado por la magia. Los strigoi son seres parecidos a los vampiros que recuerdan a terrores mitad humanoides y mitad estirges. De noche, estos depredadores sedientos de sangre buscan humanoides de los que alimentarse, drenan a sus víctimas y dejan tras de sí cadáveres sin sangre. Las estirges y los mosquitos siguen a estos monstruos repulsivos en sus cacerías.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -19,6 +19,13 @@ export default async function BackgroundsPage({ params }: Props) {
     title: t(b.name, locale),
     subtitle: t(b.feat, locale),
     href: `/backgrounds/${b.slug}`,
+    filterValues: { source: messages(`sources.${b.source}`) },
+    badge: b.source === "ravenloft" ? messages("sources.ravenloftShort") : undefined,
+  }));
+
+  const sourceOptions = [...new Set(backgrounds.map((x) => x.source))].map((src) => ({
+    value: messages(`sources.${src}`),
+    label: messages(`sources.${src}`),
   }));
 
   return (
@@ -33,6 +40,13 @@ export default async function BackgroundsPage({ params }: Props) {
         searchPlaceholder={messages("common.search")}
         allLabel={messages("common.all")}
         noResults={messages("common.noResults")}
+        filters={sourceOptions.length > 1 ? [
+          {
+            key: "source",
+            label: messages("sources.label"),
+            options: sourceOptions,
+          },
+        ] : []}
       />
     </div>
   );

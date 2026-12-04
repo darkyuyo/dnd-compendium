@@ -1,0 +1,115 @@
+{
+  "id": "monster-zombi-propagador-de-plaga",
+  "slug": "zombi-propagador-de-plaga",
+  "name": {
+    "es": "Zombi propagador de plaga",
+    "en": "Zombie Plague Spreader"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 10,
+  "hitPoints": "78 (12d8 + 24)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 10,
+    "con": 15,
+    "int": 3,
+    "wis": 5,
+    "cha": 5
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": "Necrotic"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado, hechizado",
+    "en": "Poison; Charmed, Exhaustion, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 7",
+    "en": "Darkvision 60 ft.; Passive Perception 7"
+  },
+  "languages": {
+    "es": "Entiende el común y otro idioma, pero no puede hablar",
+    "en": "Understands Common plus one other language but can't speak"
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Fortaleza de muerto viviente",
+        "en": "Undead Fortitude"
+      },
+      "description": {
+        "es": "Si el daño reduce al zombi a 0 puntos de golpe, hace una tirada de salvación de Constitución (CD 5 + el daño sufrido), a menos que el daño sea radiante o proceda de un crítico. Si la supera, el zombi queda en su lugar a 1 punto de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aura vírica",
+        "en": "Viral Aura"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 12, cualquier criatura que empiece su turno en una emanación de 3 m que se origine en el zombi. Fallo: el objetivo tiene el estado de envenenado hasta el comienzo de su siguiente turno. Mientras esté envenenado, no puede recuperar puntos de golpe. Éxito: la criatura es inmune al Aura vírica de este zombi durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El zombi realiza dos ataques de Golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Impacto: 6 (1d6 + 3) de daño contundente más 9 (2d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Miasma virulento (1/día)",
+        "en": "Virulent Miasma (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 12, cada criatura en una emanación de 9 m que se origine en el zombi. Fallo: 14 (4d6) de daño de veneno. Éxito: la mitad del daño. Fallo o éxito: si este daño reduce al objetivo a 0 puntos de golpe, muere y se alza 1 minuto después como un zombi.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: planar (Páramo Sombrío), Infraoscuridad, urbano. Tesoro: ninguno.\n\nCadáveres reanimados implacables. Los zombis de Ravenloft adoptan muchas formas monstruosas. Estos horrores muertos vivientes ensucian y acosan a cualquier ser vivo que se cruce en su camino.\n\nLos nigromantes que desean sembrar el mayor caos tóxico posible suelen crear zombis propagadores de plaga para que hagan el trabajo sucio por ellos.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

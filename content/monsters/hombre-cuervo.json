@@ -1,0 +1,126 @@
+{
+  "id": "monster-hombre-cuervo",
+  "slug": "hombre-cuervo",
+  "name": {
+    "es": "Hombre cuervo",
+    "en": "Wereraven"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Monstruosidad (licántropo)",
+    "en": "Monstrosity (Lycanthrope)"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 12,
+  "hitPoints": "54 (12d8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, volando 15 m (solo en forma de cuervo o híbrida)",
+    "en": "30 ft., Fly 50 ft. (raven or hybrid form only)"
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 15,
+    "con": 11,
+    "int": 13,
+    "wis": 15,
+    "cha": 14
+  },
+  "skills": {
+    "es": "Perspicacia +4, Percepción +6",
+    "en": "Insight +4, Perception +6"
+  },
+  "gear": {
+    "es": "Arco corto",
+    "en": "Shortbow"
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": "Passive Perception 16"
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Imitación",
+        "en": "Mimicry"
+      },
+      "description": {
+        "es": "El hombre cuervo puede imitar voces y sonidos de animales. Una criatura que oiga la imitación solo puede saber que lo es si supera una prueba de Sabiduría (Perspicacia) CD 12.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hombre cuervo realiza dos ataques, con Arañazo o Arco corto en cualquier combinación. Puede sustituir un ataque por un ataque de Pico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pico (solo en forma de cuervo o híbrida)",
+        "en": "Beak (Raven or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Impacto: 11 (2d8 + 2) de daño perforante. Si el objetivo es un humanoide, queda sometido al siguiente efecto. Tirada de salvación de Constitución: CD 10. Fallo: el objetivo queda maldito. Si el objetivo maldito cae a 0 puntos de golpe, en su lugar se convierte en un hombre cuervo bajo el control del DM y tiene 10 puntos de golpe. Éxito: el objetivo es inmune a la maldición de este hombre cuervo durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arañazo",
+        "en": "Scratch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Impacto: 7 (2d4 + 2) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco corto (solo en forma humanoide o híbrida)",
+        "en": "Shortbow (Humanoid or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, distancia 24/96 m. Impacto: 9 (2d6 + 2) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El hombre cuervo se transforma en un híbrido Mediano de cuervo y humanoide o en un cuervo Pequeño, o recupera su forma humanoide verdadera. Sus estadísticas de juego, salvo el tamaño, son las mismas en todas las formas. El equipo que lleve puesto o encima no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: bosque, urbano. Tesoro: individual.\n\nCambiaformas ominoso. Los hombres cuervo son licántropos reservados y cautelosos que buscan integrarse en la sociedad y combatir el mal con sutileza. Para evitar las garras de las fuerzas malvadas que se les oponen y proteger a sus seres queridos, ocultan su identidad y rara vez revelan sus formas híbridas. Aun así, persisten los cuentos populares sobre figuras inquietantes con alas de cuervo que aparecen antes de los desastres, comparten profecías misteriosas y ayudan a víctimas desdichadas. En cierto modo, esas historias son ciertas, pues el mal persigue a los hombres cuervo allá donde van.\n\nComo el mal suele viajar en manada, los hombres cuervo se agrupan para combatir esas amenazas. Se reúnen en nidos de difícil acceso dentro de los asentamientos urbanos o justo a las afueras, como lo alto de campanarios, faros o árboles antiguos. Los grupos de hombres cuervo suelen estar poco organizados, ya que sus miembros comprenden la importancia del anonimato.\n\nLos Guardianes de la Pluma (descritos en el capítulo 3) son un ejemplo de sociedad secreta de hombres cuervo que se oponen al mal.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

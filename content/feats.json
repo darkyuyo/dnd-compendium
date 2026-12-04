@@ -1533,5 +1533,228 @@
       "en": ""
     },
     "source": "phb2024"
+  },
+  {
+    "id": "feat-ojo-avizor",
+    "slug": "ojo-avizor",
+    "name": {
+      "es": "Ojo avizor",
+      "en": "Sharp Eye"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Cuando lleves a cabo la acción de Buscar o de Estudiar, puedes darte ventaja en cualquier prueba de característica que hagas como parte de esa acción. Puedes usar este rasgo tantas veces como tu bonificador por competencia y recuperas todos los usos gastados cuando terminas un descanso largo. Si la prueba falla, el uso de este rasgo no se gasta.",
+      "en": ""
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "feat-superviviente",
+    "slug": "superviviente",
+    "name": {
+      "es": "Superviviente",
+      "en": "Survivor"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nHipervigilancia. Siempre que tires iniciativa, puedes repetir la tirada del d20 si sacas un 9 o menos. Debes usar el nuevo resultado.\n\nTemple. Cuando falles una tirada de salvación para evitar o poner fin al estado de hechizado o de asustado, puedes llevar a cabo una reacción para sumar un bonificador a la tirada, lo que podría hacer que la superes. El bonificador es igual a tu bonificador por competencia.\n\nUna vez que lleves a cabo esta reacción, no podrás volver a hacerlo hasta que termines un descanso largo.",
+      "en": ""
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "feat-anatomia-aberrante",
+    "slug": "anatomia-aberrante",
+    "name": {
+      "es": "Anatomía aberrante",
+      "en": "Aberrant Anatomy"
+    },
+    "category": {
+      "es": "Don oscuro",
+      "en": "Dark Gift"
+    },
+    "prerequisite": {
+      "es": "Campaña de Ravenloft",
+      "en": "Ravenloft Campaign"
+    },
+    "description": {
+      "es": "Los Poderes Oscuros influyen en muchos de los que luchan atrapados en sus garras, y tientan tanto a inocentes como a ambiciosos con promesas susurradas. Estos pactos siniestros llegan en sueños o en visiones misteriosas. Sus términos siempre son claros y sus precios, terribles. Con el permiso del DM, siempre que fueras a obtener una dote de la categoría Origen, puedes obtener en su lugar una dote de don oscuro.\n\nLa exposición a horrores alienígenas como los del Reino Lejano ha deformado tu cuerpo de manera sobrenatural. Obtienes los siguientes rasgos.\n\nSin aliento. Puedes contener la respiración durante 1 hora.\n\nPercepción extrasensorial. Tienes competencia en la habilidad Percepción si no la tenías. También obtienes pericia en esa habilidad.\n\nAdemás, tienes visión ciega con un alcance de 4,5 m.\n\nCarne retorcida. Justo después de hacer una prueba con d20 y sacar un 1 en el d20, la influencia aberrante que infecta tu cuerpo estalla y se apodera de tu carne. Haz una tirada de salvación de Constitución (CD 13 + tu bonificador por competencia). Si la fallas, tienes el estado de aturdido hasta el final de tu siguiente turno.",
+      "en": ""
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "feat-alma-resonante",
+    "slug": "alma-resonante",
+    "name": {
+      "es": "Alma resonante",
+      "en": "Echoing Soul"
+    },
+    "category": {
+      "es": "Don oscuro",
+      "en": "Dark Gift"
+    },
+    "prerequisite": {
+      "es": "Campaña de Ravenloft",
+      "en": "Ravenloft Campaign"
+    },
+    "description": {
+      "es": "Los Poderes Oscuros influyen en muchos de los que luchan atrapados en sus garras, y tientan tanto a inocentes como a ambiciosos con promesas susurradas. Estos pactos siniestros llegan en sueños o en visiones misteriosas. Sus términos siempre son claros y sus precios, terribles. Con el permiso del DM, siempre que fueras a obtener una dote de la categoría Origen, puedes obtener en su lugar una dote de don oscuro.\n\nExperimentas ecos de una vida pasada o alternativa. Obtienes los siguientes rasgos.\n\nDestreza canalizada. Tienes competencia en dos habilidades a tu elección.\n\nAdemás, elige una habilidad en la que tengas competencia. Obtienes pericia en ella. Siempre que termines un descanso largo, puedes cambiar la habilidad elegida para este beneficio.\n\nLenguas innatas. Conoces un idioma adicional a tu elección de las tablas de idiomas del Manual del Jugador.\n\nEcos intrusivos. Justo después de hacer una prueba con d20 y sacar un 1 en el d20, los recuerdos y las sensaciones de la otra vida de tu alma amenazan con dominarte. Haz una tirada de salvación de Constitución (CD 13 + tu bonificador por competencia). Si la fallas, tienes el estado de incapacitado hasta el final de tu siguiente turno. Mientras estés incapacitado de este modo, tu velocidad se reduce a la mitad.",
+      "en": ""
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "feat-susurros-reunidos",
+    "slug": "susurros-reunidos",
+    "name": {
+      "es": "Susurros reunidos",
+      "en": "Gathered Whispers"
+    },
+    "category": {
+      "es": "Don oscuro",
+      "en": "Dark Gift"
+    },
+    "prerequisite": {
+      "es": "Campaña de Ravenloft",
+      "en": "Ravenloft Campaign"
+    },
+    "description": {
+      "es": "Los Poderes Oscuros influyen en muchos de los que luchan atrapados en sus garras, y tientan tanto a inocentes como a ambiciosos con promesas susurradas. Estos pactos siniestros llegan en sueños o en visiones misteriosas. Sus términos siempre son claros y sus precios, terribles. Con el permiso del DM, siempre que fueras a obtener una dote de la categoría Origen, puedes obtener en su lugar una dote de don oscuro.\n\nTe atormenta una cacofonía de espíritus susurrantes que solo tú puedes oír. Obtienes los siguientes rasgos.\n\nSusurros espirituales. Aprendes el conjuro Mensaje y puedes lanzarlo sin componentes materiales. Además, siempre tienes preparado el conjuro Augurio. Puedes lanzarlo sin espacio de conjuro ni componentes, y debes terminar un descanso largo antes de poder volver a lanzarlo así. También puedes lanzarlo usando cualquier espacio de conjuro que tengas.\n\nInteligencia, Sabiduría o Carisma es tu aptitud mágica para este beneficio (elígela al escoger esta dote).\n\nAlarido sobrenatural. Cuando recibas el impacto de una tirada de ataque, puedes llevar a cabo una reacción para canalizar a tus espíritus en un alarido protector de otro mundo. Puedes sumar tu bonificador por competencia a tu CA contra ese ataque, lo que podría hacer que falle. Puedes usar este beneficio tantas veces como tu bonificador por competencia y recuperas todos los usos gastados cuando terminas un descanso largo.\n\nVoces del más allá. Justo después de hacer una prueba con d20 y sacar un 1 en el d20, las voces que te atormentan alcanzan un volumen espantoso. Haz una tirada de salvación de Sabiduría (CD 13 + tu bonificador por competencia). Si la fallas, tienes el estado de ensordecido hasta el final de tu siguiente turno. Mientras estés ensordecido, tienes desventaja en las pruebas de característica y en las tiradas de ataque.",
+      "en": ""
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "feat-sombra-viviente",
+    "slug": "sombra-viviente",
+    "name": {
+      "es": "Sombra viviente",
+      "en": "Living Shadow"
+    },
+    "category": {
+      "es": "Don oscuro",
+      "en": "Dark Gift"
+    },
+    "prerequisite": {
+      "es": "Campaña de Ravenloft",
+      "en": "Ravenloft Campaign"
+    },
+    "description": {
+      "es": "Los Poderes Oscuros influyen en muchos de los que luchan atrapados en sus garras, y tientan tanto a inocentes como a ambiciosos con promesas susurradas. Estos pactos siniestros llegan en sueños o en visiones misteriosas. Sus términos siempre son claros y sus precios, terribles. Con el permiso del DM, siempre que fueras a obtener una dote de la categoría Origen, puedes obtener en su lugar una dote de don oscuro.\n\nLa sombra que proyectas está animada y siempre presente; a veces incluso actúa según su propia voluntad. Obtienes los siguientes rasgos.\n\nSombra aferradora. Aprendes el conjuro Mano de mago y puedes lanzarlo sin componentes. Inteligencia, Sabiduría o Carisma es tu aptitud mágica para este conjuro (elígela al escoger esta dote).\n\nGolpe alargado. Cuando hagas una tirada de ataque cuerpo a cuerpo como parte de la acción de Atacar o de Magia en tu turno, puedes aumentar tu alcance para ese ataque en 3 m, ya que tu sombra se estira para ayudarte. Puedes usar este rasgo tantas veces como tu bonificador por competencia y recuperas todos los usos gastados cuando terminas un descanso largo.\n\nVoluntad ominosa. Justo después de hacer una prueba con d20 y sacar un 1 en el d20, tu sombra intenta imponer su voluntad. Haz una tirada de salvación de Sabiduría (CD 13 + tu bonificador por competencia). Si la fallas, tienes el estado de incapacitado hasta el comienzo de tu siguiente turno, momento en el que debes tirar en la tabla «Voluntad de la sombra» para determinar qué haces durante ese turno.\n\nTabla «Voluntad de la sombra» (1d8):\n\n• 1 — No llevas a cabo ninguna acción ni acción adicional, y usas todo tu movimiento para desplazarte. Tira 1d4 para la dirección: 1, norte; 2, este; 3, sur; 4, oeste.\n• 2-6 — No te mueves ni llevas a cabo una acción adicional, y realizas la acción de Atacar para hacer un ataque cuerpo a cuerpo contra una criatura aleatoria a tu alcance. Si no hay ninguna a tu alcance, no llevas a cabo ninguna acción.\n• 7-8 — Tienes el estado de derribado y tu turno termina.",
+      "en": ""
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "feat-caminante-de-las-brumas",
+    "slug": "caminante-de-las-brumas",
+    "name": {
+      "es": "Caminante de las Brumas",
+      "en": "Mist Walker"
+    },
+    "category": {
+      "es": "Don oscuro",
+      "en": "Dark Gift"
+    },
+    "prerequisite": {
+      "es": "Campaña de Ravenloft",
+      "en": "Ravenloft Campaign"
+    },
+    "description": {
+      "es": "Los Poderes Oscuros influyen en muchos de los que luchan atrapados en sus garras, y tientan tanto a inocentes como a ambiciosos con promesas susurradas. Estos pactos siniestros llegan en sueños o en visiones misteriosas. Sus términos siempre son claros y sus precios, terribles. Con el permiso del DM, siempre que fueras a obtener una dote de la categoría Origen, puedes obtener en su lugar una dote de don oscuro.\n\nSabes cómo escabullirte de las garras de las Brumas, pero esta libertad tiene un precio: si permaneces demasiado tiempo en una zona, las Brumas te encuentran y te drenan la fuerza vital. Obtienes los siguientes rasgos.\n\nViajero de dominios. Cuando entres en las Brumas con la intención de llegar a un dominio concreto, se te considera en posesión de un talismán de las Brumas vinculado a ese dominio. Para usar este rasgo, debes saber el nombre del dominio que has elegido como destino, pero no necesitas haber visitado antes esa tierra. Este rasgo no te permite atravesar las fronteras de un dominio cerradas por la voluntad de un señor oscuro.\n\nPaso brumoso. Cuando sufras daño o falles una tirada de salvación para evitar o poner fin al estado de agarrado o de apresado, puedes llevar a cabo una reacción y teletransportarte hasta 4,5 m a un espacio sin ocupar que puedas ver. Puedes usar este rasgo tantas veces como tu bonificador por competencia y recuperas todos los usos gastados cuando terminas un descanso largo.\n\nRaíces envenenadas. Cuando terminas un descanso largo, el mundo que te rodea en un radio de 15 km se convierte en un sumidero que absorbe tu vitalidad. Siempre que termines un descanso corto en esa zona, haz una tirada de salvación de Constitución (CD 13 + tu bonificador por competencia). Si la fallas, no obtienes ningún beneficio por terminar ese descanso.",
+      "en": ""
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "feat-segunda-piel",
+    "slug": "segunda-piel",
+    "name": {
+      "es": "Segunda piel",
+      "en": "Second Skin"
+    },
+    "category": {
+      "es": "Don oscuro",
+      "en": "Dark Gift"
+    },
+    "prerequisite": {
+      "es": "Campaña de Ravenloft",
+      "en": "Ravenloft Campaign"
+    },
+    "description": {
+      "es": "Los Poderes Oscuros influyen en muchos de los que luchan atrapados en sus garras, y tientan tanto a inocentes como a ambiciosos con promesas susurradas. Estos pactos siniestros llegan en sueños o en visiones misteriosas. Sus términos siempre son claros y sus precios, terribles. Con el permiso del DM, siempre que fueras a obtener una dote de la categoría Origen, puedes obtener en su lugar una dote de don oscuro.\n\nHay otro lado de ti que la mayoría de la gente nunca ve: una bestia, un vengador aterrador o una pesadilla andante. Obtienes los siguientes rasgos.\n\nForma alternativa. Siempre tienes preparado el conjuro Alterar el propio aspecto. Puedes lanzarlo sin espacio de conjuro ni componentes, y debes terminar un descanso largo antes de poder volver a lanzarlo así. También puedes lanzarlo usando los espacios de conjuro que tengas del nivel adecuado. Inteligencia, Sabiduría o Carisma es tu aptitud mágica para este conjuro (elígela al escoger esta dote).\n\nCuando lances Alterar el propio aspecto sin espacio de conjuro gracias a este rasgo, no requiere concentración.\n\nCambio involuntario. Ciertas circunstancias pueden desencadenar tu transformación de forma involuntaria. Al escoger esta dote, tira en la tabla «Catalizador del cambio» para determinar qué la desencadena.\n\nTras experimentar el catalizador, al comienzo de tu siguiente turno haz una tirada de salvación de Carisma (CD 13 + tu bonificador por competencia). Si la fallas, usas de inmediato Forma alternativa para lanzar Alterar el propio aspecto sin espacio de conjuro. Si ya has gastado el uso de ese rasgo, en su lugar tienes el estado de aturdido hasta el comienzo de tu siguiente turno.\n\nTabla «Catalizador del cambio» (1d6):\n\n• 1 — Ver una fase concreta de la luna\n• 2 — Oler el aroma de un tipo concreto de flor\n• 3 — Oír el tañido de las campanas de un templo\n• 4 — Oír una melodía concreta\n• 5 — Tocar plata pura con la piel desnuda\n• 6 — Ver a alguien que se parece a una persona concreta",
+      "en": ""
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "feat-ser-simbiotico",
+    "slug": "ser-simbiotico",
+    "name": {
+      "es": "Ser simbiótico",
+      "en": "Symbiotic Being"
+    },
+    "category": {
+      "es": "Don oscuro",
+      "en": "Dark Gift"
+    },
+    "prerequisite": {
+      "es": "Campaña de Ravenloft",
+      "en": "Ravenloft Campaign"
+    },
+    "description": {
+      "es": "Los Poderes Oscuros influyen en muchos de los que luchan atrapados en sus garras, y tientan tanto a inocentes como a ambiciosos con promesas susurradas. Estos pactos siniestros llegan en sueños o en visiones misteriosas. Sus términos siempre son claros y sus precios, terribles. Con el permiso del DM, siempre que fueras a obtener una dote de la categoría Origen, puedes obtener en su lugar una dote de don oscuro.\n\nUn segundo ser habita en tu cuerpo, te ofrece conocimiento y ayuda mientras persigue sus propios fines. Obtienes los siguientes rasgos.\n\nExistencia entrelazada. El simbionte no puede ser elegido como objetivo. Si mueres, tu simbionte también muere. Si vuelves a la vida, tu simbionte también revive.\n\nSegunda mente. Obtienes competencia en una de las siguientes habilidades: Conocimiento arcano, Engaño, Historia, Intimidación, Perspicacia, Investigación, Naturaleza, Religión, Percepción o Persuasión. También conoces un idioma adicional a tu elección de las tablas de idiomas del Manual del Jugador.\n\nSimbiosis sostenida. Cuando falles una tirada de salvación, puedes llevar a cabo una reacción y gastar uno de tus dados de golpe. Tira el dado y suma el resultado a la tirada de salvación, lo que podría convertir el fallo en un éxito. Puedes usar este rasgo tantas veces como tu bonificador por competencia y recuperas todos los usos gastados cuando terminas un descanso largo.\n\nAgenda simbiótica. Justo después de hacer una prueba con d20 y sacar un 1 en el d20, tu simbionte intenta tomar el control. Haz una tirada de salvación de Carisma (CD 13 + tu bonificador por competencia). Si la fallas, tienes el estado de hechizado durante 1d12 horas. Mientras estés hechizado, debes intentar seguir las órdenes del simbionte y favorecer sus objetivos, según determine el DM. Siempre que sufras daño, puedes repetir la tirada de salvación y poner fin al efecto si la superas.\n\nA discreción del DM, puede que tengas que hacer esta tirada de salvación siempre que actúes en contra de los intereses del simbionte.",
+      "en": ""
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "feat-toque-de-la-muerte",
+    "slug": "toque-de-la-muerte",
+    "name": {
+      "es": "Toque de la muerte",
+      "en": "Touch of Death"
+    },
+    "category": {
+      "es": "Don oscuro",
+      "en": "Dark Gift"
+    },
+    "prerequisite": {
+      "es": "Campaña de Ravenloft",
+      "en": "Ravenloft Campaign"
+    },
+    "description": {
+      "es": "Los Poderes Oscuros influyen en muchos de los que luchan atrapados en sus garras, y tientan tanto a inocentes como a ambiciosos con promesas susurradas. Estos pactos siniestros llegan en sueños o en visiones misteriosas. Sus términos siempre son claros y sus precios, terribles. Con el permiso del DM, siempre que fueras a obtener una dote de la categoría Origen, puedes obtener en su lugar una dote de don oscuro.\n\nUn poder mortal reside en tu interior y estalla a la menor provocación. Obtienes los siguientes rasgos.\n\nToque mortal. Aprendes el conjuro Toque helado y puedes lanzarlo sin componentes. El daño necrótico que causes con este conjuro ignora la resistencia. Inteligencia, Sabiduría o Carisma es tu aptitud mágica para este conjuro (elígela al escoger esta dote).\n\nAtracción de la tumba. Tienes desventaja en las tiradas de salvación contra muerte.",
+      "en": ""
+    },
+    "source": "ravenloft"
+  },
+  {
+    "id": "feat-observadores",
+    "slug": "observadores",
+    "name": {
+      "es": "Observadores",
+      "en": "Watchers"
+    },
+    "category": {
+      "es": "Don oscuro",
+      "en": "Dark Gift"
+    },
+    "prerequisite": {
+      "es": "Campaña de Ravenloft",
+      "en": "Ravenloft Campaign"
+    },
+    "description": {
+      "es": "Los Poderes Oscuros influyen en muchos de los que luchan atrapados en sus garras, y tientan tanto a inocentes como a ambiciosos con promesas susurradas. Estos pactos siniestros llegan en sueños o en visiones misteriosas. Sus términos siempre son claros y sus precios, terribles. Con el permiso del DM, siempre que fueras a obtener una dote de la categoría Origen, puedes obtener en su lugar una dote de don oscuro.\n\nAlgo antinatural te vigila siempre, adoptando la forma de alimañas que corretean y otras criaturas inquietantes. Obtienes los siguientes rasgos.\n\nOjos prestados. Siempre tienes preparados los conjuros Sentidos de la bestia y Hablar con los animales. Puedes lanzar cada uno de ellos sin espacio de conjuro, y debes terminar un descanso largo antes de poder volver a lanzarlo así. También puedes lanzarlos usando los espacios de conjuro que tengas del nivel adecuado.\n\nSospecha aguzada. Siempre que lleves a cabo la acción de Buscar, puedes tirar 1d4 y sumar el resultado a cualquier prueba de característica que hagas como parte de esa acción.\n\nObservadores incesantes. Tienes desventaja en las tiradas de salvación contra el conjuro Escudriñar.\n\nAdemás, justo después de hacer una prueba con d20 y sacar un 1 en el d20, la paranoia amenaza con dominarte. Haz una tirada de salvación de Sabiduría (CD 13 + tu bonificador por competencia). Si la fallas, tienes desventaja en las pruebas con d20 durante 1 minuto. Puedes repetir la tirada al final de cada uno de tus turnos y poner fin al efecto si la superas.",
+      "en": ""
+    },
+    "source": "ravenloft"
   }
 ]

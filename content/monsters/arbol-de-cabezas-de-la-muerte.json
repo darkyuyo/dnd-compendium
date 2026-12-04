@@ -1,0 +1,126 @@
+{
+  "id": "monster-arbol-de-cabezas-de-la-muerte",
+  "slug": "arbol-de-cabezas-de-la-muerte",
+  "name": {
+    "es": "Árbol de cabezas de la muerte",
+    "en": "Death's Head Tree"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "95 (10d12 + 30)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "6 m",
+    "en": "20 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 8,
+    "con": 16,
+    "int": 5,
+    "wis": 10,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Fue +6",
+    "en": "Str +6"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado",
+    "en": "Poison; Exhaustion, Poisoned"
+  },
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 10",
+    "en": "Blindsight 120 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Ramas colgantes",
+        "en": "Overhanging Branches"
+      },
+      "description": {
+        "es": "Los aliados del árbol pueden terminar voluntariamente su movimiento en el espacio del árbol. Los aliados que estén en el espacio del árbol tienen cobertura media.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rebrote impío",
+        "en": "Unholy Regrowth"
+      },
+      "description": {
+        "es": "Si el árbol muere, en 365 días vuelven a crecer 2d6 árboles de cabezas de la muerte en torno al mismo lugar, a menos que lo mate una criatura bajo los efectos del conjuro Bendición usando un arma que cause daño cortante.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El árbol realiza dos ataques de Golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Impacto: 15 (2d10 + 4) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cabeza explosiva",
+        "en": "Exploding Head"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, cada criatura en una esfera de 3 m de radio centrada en un punto que el árbol pueda ver a 36 m o menos. Fallo: 10 (3d6) de daño necrótico, y la criatura tiene el estado de envenenado hasta el comienzo del siguiente turno del árbol. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Frutos de cabeza",
+        "en": "Head Fruits"
+      },
+      "description": {
+        "es": "Cada aliado muerto viviente que esté en el espacio del árbol puede llevar a cabo de inmediato una reacción para obtener 5 puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "description": {
+    "es": "Hábitat: bosque, pantano, urbano. Tesoro: ninguno.\n\nCabezas voladoras muertas vivientes. Las cabezas de la muerte son cabezas voladoras sin cuerpo, reanimadas mediante magia perversa. Estas cabezas llenas de odio varían en aspecto y estado de descomposición, y algunas poseen poderes sobrenaturales relacionados con los seres que fueron en vida.\n\nRasgos de las cabezas de la muerte (tira dos veces 1d10 o elige). La cabeza es la de… / con…\n\n• 1 — Un oso / Ojos inyectados en sangre\n• 2 — Un cadáver quemado / Babas carmesíes\n• 3 — Una saga / Ojos adicionales\n• 4 — Un humanoide / Pintura facial\n• 5 — Una medusa / Una máscara de hierro\n• 6 — Un azotamentes / Una lengua larguísima\n• 7 — Un nótico / Cabello largo\n• 8 — Un tiburón / Dientes afilados\n• 9 — Un lobo / Dientes de madera\n• 10 — Un alce / Hueso al descubierto\n\nLos árboles de cabezas de la muerte son plantas blasfemas en las que crecen cabezas de la muerte como frutos inmundos. Brotan en tierras malditas y sus raíces serpentean a través de fosas comunes, campos de batalla o lugares donde ocurrieron tragedias terribles.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

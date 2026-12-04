@@ -1,0 +1,150 @@
+{
+  "id": "monster-ez-davenir",
+  "slug": "ez-davenir",
+  "name": {
+    "es": "Ez d'Avenir",
+    "en": "Ez d'Avenir"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Caótico bueno",
+    "en": "Chaotic Good"
+  },
+  "armorClass": 14,
+  "hitPoints": "120 (16d8 + 48)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 19,
+    "con": 16,
+    "int": 18,
+    "wis": 11,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +7, Sab +3",
+    "en": "Dex +7, Wis +3"
+  },
+  "skills": {
+    "es": "Acrobacias +7, Engaño +6, Percepción +3, Sigilo +7, Supervivencia +3",
+    "en": "Acrobatics +7, Deception +6, Perception +3, Stealth +7, Survival +3"
+  },
+  "gear": {
+    "es": "Ballesta ligera, estoque",
+    "en": "Light Crossbow, Rapier"
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": "Passive Perception 13"
+  },
+  "languages": {
+    "es": "Común, élfico",
+    "en": "Common, Elvish"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Ez realiza tres ataques, con Hoja de cazadora o Saeta ígnea en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja de cazadora",
+        "en": "Hunter's Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Impacto: 8 (1d8 + 4) de daño perforante más 11 (2d10) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Saeta ígnea",
+        "en": "Fiery Bolt"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, distancia 36 m. Impacto: 19 (3d10 + 3) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Ez lanza uno de los siguientes conjuros, sin necesidad de componentes materiales y usando Inteligencia como aptitud mágica (CD de salvación de conjuros 15):\n\nA voluntad: Luz, Mano de mago\n1/día cada uno: Círculo mágico, Disipar el bien y el mal, Relámpago",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Reforzar aliados",
+        "en": "Bolster Allies"
+      },
+      "description": {
+        "es": "Ez elige hasta seis aliados a 18 m o menos. Cada objetivo que pueda oírla obtiene, a elección de Ez, (A) ventaja en la siguiente tirada de ataque que haga antes del final de su siguiente turno o (B) resistencia al daño de ácido, necrótico y de veneno hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Maldición del ojo que todo lo ve (1/día)",
+        "en": "Curse of the All-Seeing Eye (1/Day)"
+      },
+      "description": {
+        "es": "Ez elige un tipo de daño. Tirada de salvación de Sabiduría: CD 15, un objetivo a 9 m o menos que Ez pueda ver. Fallo: el objetivo queda maldito. Hasta que termine la maldición, el objetivo tiene vulnerabilidad al tipo de daño elegido. La maldición termina antes si Ez vuelve a usar esta acción.\n\nSi el objetivo cae a 0 puntos de golpe antes de que termine la maldición, Ez puede llevar a cabo una acción adicional en un turno posterior para maldecir a una nueva criatura.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arenga inspiradora",
+        "en": "Inspiring Rally"
+      },
+      "description": {
+        "es": "Ez elige hasta seis aliados a 18 m o menos. Cada objetivo que pueda oírla puede llevar a cabo una reacción para moverse hasta su velocidad sin provocar ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Escudo (3/día)",
+        "en": "Shield (3/Day)"
+      },
+      "description": {
+        "es": "Ez lanza Escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que en Lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "description": {
+    "es": "Cazadora de monstruos errante. Ez d'Avenir conoció a los monstruos por primera vez en el seno de su manipuladora familia, los Radanavich, que se hacían pasar por vistani para aprovecharse de los viajeros. Entre sus viles fechorías, la familia Radanavich secuestró a Erasmus van Richten, hijo de Rudolph van Richten (descrito más adelante en este capítulo), y lo vendió para que muriera a manos del barón vampiro Metus. Durante el breve tiempo que Ez conoció a Erasmus, el joven le habló con cariño de una familia muy distinta a la que ella conocía. Cuando el padre de Erasmus dio con la familia de Ez y llevó a su madre ante la justicia, Ez no detuvo al decidido doctor.\n\nEn los años siguientes, Ez se unió a una auténtica banda vistani y adoptó el apellido d'Avenir. Viajó lejos, pero nunca encontró el sentido de pertenencia que Erasmus le había descrito. Buscó a Rudolph van Richten y, tras una presentación recelosa, llegó a estudiar con el doctor. Durante ese tiempo volvió a conectar con Erasmus, ahora un fantasma. Aprendió lecciones inestimables de los van Richten, pero con el tiempo dejó su hogar para perseguir su propio destino.\n\nLa habilidad de Ez para matar monstruos y su valentía ante los peligros sobrenaturales le han valido la reputación de heroína popular y de errante de las Brumas notable. Aunque sus aventuras le han costado caro (ha perdido recompensas valiosas, compañeros queridos y la pierna de la rodilla para abajo), Ez trabaja sin descanso para erradicar el mal y proteger a los inocentes. Armada con la sabiduría de su mentor, el ánimo de su amigo difunto y la esperanza forjada en lo más hondo de su corazón, aspira a crear algún día un lugar lo bastante seguro como para llamarlo hogar.\n\nTanto si caza monstruos como si investiga misterios, Ez lleva consigo la música vistani allá donde va. Posee un repertorio considerable de canciones de toda la Tierra de las Brumas, que interpreta con gusto para quien viaje a su lado.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

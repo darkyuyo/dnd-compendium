@@ -61,6 +61,13 @@ export async function StatBlock({ monster, locale }: Props) {
         <p>
           <strong className="text-[var(--stat-label)]">{m("armorClass")}</strong>{" "}
           {monster.armorClass}
+          {monster.initiative ? (
+            <>
+              <span className="mx-2 text-[var(--stat-muted)]">·</span>
+              <strong className="text-[var(--stat-label)]">{m("initiative")}</strong>{" "}
+              {monster.initiative}
+            </>
+          ) : null}
         </p>
         <p>
           <strong className="text-[var(--stat-label)]">{m("hitPoints")}</strong>{" "}
@@ -88,12 +95,23 @@ export async function StatBlock({ monster, locale }: Props) {
       <div className="rule-taper mx-5" />
 
       <div className="space-y-1 px-5 py-3 text-[0.95rem]">
-        {monster.skills ? (
-          <p>
-            <strong className="text-[var(--stat-label)]">{m("skills")}</strong>{" "}
-            {t(monster.skills, locale)}
-          </p>
-        ) : null}
+        {(
+          [
+            ["savingThrows", monster.savingThrows],
+            ["skills", monster.skills],
+            ["vulnerabilities", monster.vulnerabilities],
+            ["resistances", monster.resistances],
+            ["immunities", monster.immunities],
+            ["gear", monster.gear],
+          ] as const
+        ).map(([key, value]) =>
+          value ? (
+            <p key={key}>
+              <strong className="text-[var(--stat-label)]">{m(key)}</strong>{" "}
+              {t(value, locale)}
+            </p>
+          ) : null,
+        )}
         <p>
           <strong className="text-[var(--stat-label)]">{m("senses")}</strong>{" "}
           {t(monster.senses, locale)}
