@@ -28,12 +28,12 @@ export default async function SpeciesDetailPage({ params }: Props) {
           {t(species.creatureType, locale)} · {t(species.size, locale)} ·{" "}
           {t(species.speed, locale)}
         </p>
-        <p className="mt-4 leading-relaxed">{t(species.description, locale)}</p>
+        <p className="mt-4 leading-relaxed whitespace-pre-line">{t(species.description, locale)}</p>
         <ul className="mt-6 space-y-4">
           {species.traits.map((trait, i) => (
             <li key={i} className="border-t border-[var(--border)] pt-3">
               <p className="font-semibold">{t(trait.name, locale)}</p>
-              <p className="mt-1 text-sm">{t(trait.description, locale)}</p>
+              <p className="mt-1 text-sm whitespace-pre-line">{t(trait.description, locale)}</p>
             </li>
           ))}
         </ul>

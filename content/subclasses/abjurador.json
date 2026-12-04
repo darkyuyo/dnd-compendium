@@ -18,33 +18,33 @@
     {
       "level": 3,
       "name": {
-        "es": "Experto en Abjuración",
+        "es": "Experto en abjuración",
         "en": ""
       },
       "description": {
-        "es": "Elige dos conjuros de mago de la escuela de abjuración de",
+        "es": "Elige dos conjuros de mago de la escuela de abjuración de nivel 2 o inferior y añádelos a tu libro de conjuros sin coste.\n\nAdemás, siempre que consigas un nuevo nivel de espacios de conjuro de esta clase, puedes añadir un conjuro de mago de la escuela de abjuración a tu libro de conjuros sin coste. El conjuro elegido debe ser de un nivel para el que tengas espacios de conjuro.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Salvaguarda Arcana",
+        "es": "Salvaguarda arcana",
         "en": ""
       },
       "description": {
-        "es": "Puedes tejer una protección mágica a tu alrededor. Cuando lances un conjuro de abjuración con un espacio de conjuro, puedes usar simultáneamente una hebra mágica del conjuro para crear sobre ti una salvaguarda que durará hasta que finalices un descanso largo. Esta salvaguarda tiene una cantidad de puntos de golpe máximos igual al doble de tu nivel de mago más tu modificador por Inteligencia. Cada vez que fueras a recibir daño, la salvaguarda lo hará en tu lugar. Si tienes alguna resistencia o vulnerabilidad, aplícalas antes de reducir los puntos de golpe de la salvaguarda. Si el daño reduce a O los puntos de golpe de la salvaguarda, recibirás el daño restante. La salvaguarda no podrá absorber daño mientras tenga O puntos de golpe, pero su magia permanecerá. Siempre que lances un conjuro de abjuración con un espacio de conjuro, la salvaguarda recuperará una cantidad de puntos de golpe igual al doble del nivel del espacio de conjuro. Como alternativa, puedes gastar un espacio de conjuro como acción adicional para que la salvaguarda recupere una cantidad de puntos de golpe igual al doble del nivel del espacio de conjuro gastado. Una vez creada la salvaguarda, deberás finalizar un descanso largo para poder formarla de nuevo.",
+        "es": "Puedes tejer una protección mágica a tu alrededor. Cuando lances un conjuro de abjuración con un espacio de conjuro, puedes usar simultáneamente una hebra mágica del conjuro para crear sobre ti una salvaguarda que durará hasta que finalices un descanso largo. Esta salvaguarda tiene una cantidad de puntos de golpe máximos igual al doble de tu nivel de mago más tu modificador por Inteligencia. Cada vez que fueras a recibir daño, la salvaguarda lo hará en tu lugar. Si tienes alguna resistencia o vulnerabilidad, aplícalas antes de reducir los puntos de golpe de la salvaguarda. Si el daño reduce a 0 los puntos de golpe de la salvaguarda, recibirás el daño restante. La salvaguarda no podrá absorber daño mientras tenga O puntos de golpe, pero su magia permanecerá.\n\nSiempre que lances un conjuro de abjuración con un espacio de conjuro, la salvaguarda recuperará una cantidad de puntos de golpe igual al doble del nivel del espacio de conjuro. Como alternativa, puedes gastar un espacio de conjuro como acción adicional para que la salvaguarda recupere una cantidad de puntos de golpe igual al doble del nivel del espacio de conjuro gastado.\n\nUna vez creada la salvaguarda, deberás finalizar un descanso largo para poder formarla de nuevo.",
         "en": ""
       }
     },
     {
       "level": 6,
       "name": {
-        "es": "Salvaguarda Proyectada",
+        "es": "Salvaguarda proyectada",
         "en": ""
       },
       "description": {
-        "es": "Cuando una criatura que puedas ver a 9 m o menos de ti reciba daño, puedes utilizar una reacción para hacer que tu salvaguarda arcana absorba dicho daño. Si ese daño reduce a O los puntos de golpe de la salvaguarda, la criatura protegida recibirá el daño restante. Si esa criatura tiene alguna resistencia o vulnerabilidad, aplícalas antes de reducir los puntos de golpe de la salvaguarda.",
+        "es": "Cuando una criatura que puedas ver a 9 m o menos de ti reciba daño, puedes utilizar una reacción para hacer que tu salvaguarda arcana absorba dicho daño. Si ese daño reduce a 0 los puntos de golpe de la salvaguarda, la criatura protegida recibirá el daño restante. Si esa criatura tiene alguna resistencia o vulnerabilidad, aplícalas antes de reducir los puntos de golpe de la salvaguarda.",
         "en": ""
       }
     },
@@ -55,14 +55,14 @@
         "en": ""
       },
       "description": {
-        "es": "Siempre tienes los conjuros contrahechizo y disipar magia preparados. Además, puedes lanzar disipar magia como acción adicional y sumar tu bonificador por competencia a su prueba de característica. Cuando lanzas cualquiera de esos conjuros con un espacio de conjuro, el espacio no se gasta si el conjuro no consigue neutralizar otro.",
+        "es": "Siempre tienes los conjuros contrahechizo y disipar magia preparados. Además, puedes lanzar disipar magia como acción adicional y sumar tu bonificador por competencia a su prueba de característica.\n\nCuando lanzas cualquiera de esos conjuros con un espacio de conjuro, el espacio no se gasta si el conjuro no consigue neutralizar otro.",
         "en": ""
       }
     },
     {
       "level": 14,
       "name": {
-        "es": "Resistenciaa Conjuros",
+        "es": "Resistencia a conjuros",
         "en": ""
       },
       "description": {

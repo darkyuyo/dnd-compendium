@@ -25,7 +25,7 @@ export default async function ClassDetailPage({ params }: Props) {
         <h1 className="font-display text-3xl font-bold text-[var(--accent)]">
           {t(charClass.name, locale)}
         </h1>
-        <p className="mt-3 leading-relaxed">{t(charClass.description, locale)}</p>
+        <p className="mt-3 leading-relaxed whitespace-pre-line">{t(charClass.description, locale)}</p>
         <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
           <div>
             <dt className="font-semibold text-[var(--accent)]">
@@ -63,6 +63,22 @@ export default async function ClassDetailPage({ params }: Props) {
             </dt>
             <dd>{t(charClass.skills, locale)}</dd>
           </div>
+          {charClass.tools ? (
+            <div className="sm:col-span-2">
+              <dt className="font-semibold text-[var(--accent)]">
+                {messages("classes.tools")}
+              </dt>
+              <dd>{t(charClass.tools, locale)}</dd>
+            </div>
+          ) : null}
+          {charClass.startingEquipment ? (
+            <div className="sm:col-span-2">
+              <dt className="font-semibold text-[var(--accent)]">
+                {messages("classes.startingEquipment")}
+              </dt>
+              <dd className="whitespace-pre-line">{t(charClass.startingEquipment, locale)}</dd>
+            </div>
+          ) : null}
         </dl>
 
         {subclasses.length > 0 ? (
@@ -94,7 +110,7 @@ export default async function ClassDetailPage({ params }: Props) {
               <p className="font-semibold">
                 {messages("common.level")} {feature.level}: {t(feature.name, locale)}
               </p>
-              <p className="mt-1 text-sm leading-relaxed">
+              <p className="mt-1 text-sm leading-relaxed whitespace-pre-line">
                 {t(feature.description, locale)}
               </p>
             </li>

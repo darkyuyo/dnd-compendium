@@ -24,7 +24,7 @@ export default async function BackgroundDetailPage({ params }: Props) {
         <h1 className="font-display text-3xl font-bold text-[var(--accent)]">
           {t(background.name, locale)}
         </h1>
-        <p className="mt-4 leading-relaxed">{t(background.description, locale)}</p>
+        <p className="mt-4 leading-relaxed whitespace-pre-line">{t(background.description, locale)}</p>
         <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
           <div>
             <dt className="font-semibold text-[var(--accent)]">Ability Scores</dt>

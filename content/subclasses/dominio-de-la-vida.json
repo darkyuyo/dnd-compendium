@@ -11,25 +11,25 @@
     "en": "Cleric"
   },
   "description": {
-    "es": "Alivia las penas del mundo. El dominio de la vida se centra en la energía positiva que ayuda a sustentar la vida en el multiverso. Los clérigos que acceden a este dominio son maestros de la curación y emplean la fuerza vital para sanar el sufrimiento. La existencia en sí depende de la energía positiva asociada a este dominio, así que los clérigos de casi cualquier tradición religiosa podrían optar por él. Este dominio se asocia, en especial, con las deidades de la agricultura, la curación o la resistencia y los dioses del hogar y la comunidad. Las órdenes religiosas dedicadas a la sanación también recurren a la magia de este dominio.",
+    "es": "Alivia las penas del mundo. El dominio de la vida se centra en la energía positiva que ayuda a sustentar la vida en el multiverso. Los clérigos que acceden a este dominio son maestros de la curación y emplean la fuerza vital para sanar el sufrimiento.\n\nLa existencia en sí depende de la energía positiva asociada a este dominio, así que los clérigos de casi cualquier tradición religiosa podrían optar por él. Este dominio se asocia, en especial, con las deidades de la agricultura, la curación o la resistencia y los dioses del hogar y la comunidad. Las órdenes religiosas dedicadas a la sanación también recurren a la magia de este dominio.",
     "en": ""
   },
   "features": [
     {
       "level": 3,
       "name": {
-        "es": "Conjuros del Dominio de la Vida",
+        "es": "Conjuros del dominio de la vida",
         "en": ""
       },
       "description": {
-        "es": "Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio de la vida”, a partir de entonces siempre tendrás preparados los conjuros que se indican. SUBCLASE DEL DOMINIO DE LA LUZ CONJUROS DEL DOMINIO DE LA VIDA Nivel de clérigo Conjuros preparados 3 Auxilio, bendición, curar heridas, restablecimiento menor 5 Palabra de curación en masa, revivir 7 Aura de vida, guarda contra la muerte 9 Curar heridas en masa, restablecimiento mayor",
+        "es": "Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio de la vida”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de clérigo Conjuros preparados 3 Auxilio, bendición, curar heridas, restablecimiento menor 5 Palabra de curación en masa, revivir 7 Aura de vida, guarda contra la muerte 9 Curar heridas en masa, restablecimiento mayor",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Discípulo de la Vida",
+        "es": "Discípulo de la vida",
         "en": ""
       },
       "description": {
@@ -40,7 +40,7 @@
     {
       "level": 3,
       "name": {
-        "es": "Preservar Vida",
+        "es": "Preservar vida",
         "en": ""
       },
       "description": {
@@ -51,11 +51,22 @@
     {
       "level": 6,
       "name": {
-        "es": "Sanador Bendito",
+        "es": "Sanador bendito",
         "en": ""
       },
       "description": {
-        "es": "Los conjuros de curación que lances sobre otros también te sanan a ti. Inmediatamente después de usar un espacio de conjuro para lanzar un conjuro que haga recuperar puntos de golpe a una o varias criaturas que no seas tú, recuperarás una cantidad de puntos de golpe igual a 2 más el nivel del espacio de conjuro. NiIvEL 17: SANACIÓN SUPREMA En vez de tirar uno o más dados para hacer que una criatura recupere puntos de golpe con un conjuro o con Canalizar divinidad, no tirarás estos dados para la curación, sino que utilizarás el número más alto de cada dado. Por ejemplo, en lugar de hacer que una criatura recupere 2d6 puntos de golpe, harás que recupere 12.",
+        "es": "Los conjuros de curación que lances sobre otros también te sanan a ti. Inmediatamente después de usar un espacio de conjuro para lanzar un conjuro que haga recuperar puntos de golpe a una o varias criaturas que no seas tú, recuperarás una cantidad de puntos de golpe igual a 2 más el nivel del espacio de conjuro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Sanación suprema",
+        "en": ""
+      },
+      "description": {
+        "es": "En vez de tirar uno o más dados para hacer que una criatura recupere puntos de golpe con un conjuro o con Canalizar divinidad, no tirarás estos dados para la curación, sino que utilizarás el número más alto de cada dado. Por ejemplo, en lugar de hacer que una criatura recupere 2d6 puntos de golpe, harás que recupere 12.",
         "en": ""
       }
     }

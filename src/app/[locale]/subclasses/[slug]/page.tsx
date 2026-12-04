@@ -36,7 +36,7 @@ export default async function SubclassDetailPage({ params }: Props) {
             {t(subclass.className, locale)}
           </Link>
         </p>
-        <p className="mt-4 leading-relaxed">{t(subclass.description, locale)}</p>
+        <p className="mt-4 leading-relaxed whitespace-pre-line">{t(subclass.description, locale)}</p>
 
         <h2 className="mt-8 font-display text-xl font-bold text-[var(--accent)]">
           {messages("subclasses.features")}
@@ -47,7 +47,7 @@ export default async function SubclassDetailPage({ params }: Props) {
               <p className="font-semibold">
                 {messages("common.level")} {feature.level}: {t(feature.name, locale)}
               </p>
-              <p className="mt-1 text-sm leading-relaxed">
+              <p className="mt-1 text-sm leading-relaxed whitespace-pre-line">
                 {t(feature.description, locale)}
               </p>
             </li>

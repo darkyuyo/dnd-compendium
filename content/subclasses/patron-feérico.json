@@ -18,40 +18,51 @@
     {
       "level": 3,
       "name": {
-        "es": "Conjuros del Señor Feérico",
+        "es": "Conjuros del señor feérico",
         "en": ""
       },
       "description": {
-        "es": "La magia de tu patrón garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de brujo especificado en la tabla “Conjuros del señor feérico”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL SEÑOR FEÉRICO Nivel de brujo -Conjuros 3 Calmar emociones, dormir,fuego feérico, fuerza fantasmal, paso brumoso 5 Crecimiento vegetal, desplazamiento 7 Dominar bestia, invisibilidad mejorada 9 Apariencia, dominar persona",
+        "es": "La magia de tu patrón garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de brujo especificado en la tabla “Conjuros del señor feérico”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de brujo -Conjuros 3 Calmar emociones, dorfm uegoiferéri, co, fuerza fantasmal, paso brumoso 5 Crecimiento vegetal, desplazamiento 7 Dominar bestia, invisibilidad mejorada 9 Apariencia, dominar persona",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Pasos Feéricos",
+        "es": "Pasos feéricos",
         "en": ""
       },
       "description": {
-        "es": "Tu patrón te otorga la capacidad de desplazarte entre los límites de los planos. Puedes lanzar paso brumoso sin gastar un espacio de conjuro una cantidad de veces igual a tu modificador por Carisma (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo. Además, siempre que lances el conjuro, puedes elegir uno de los siguientes efectos adicionales. Paso burlón. Las criaturas a 1,5 m o menos del espacio que hayas abandonado deberán superar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros o tendrán desventaja en las tiradas de ataque contra criaturas que no seas tú hasta el principio de tu siguiente turno. Paso refrescante. Inmediatamente después de teletransportarte, tú o una criatura que puedas ver a 3 m o menos de ti obtenéis 1d10 puntos de golpe temporales.",
+        "es": "Tu patrón te otorga la capacidad de desplazarte entre los límites de los planos. Puedes lanzar paso brumoso sin gastar un espacio de conjuro una cantidad de veces igual a tu modificador por Carisma (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo.\n\nAdemás, siempre que lances el conjuro, puedes elegir uno de los siguientes efectos adicionales.\n\nPaso burlón. Las criaturas a 1,5 m o menos del espacio que hayas abandonado deberán superar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros o tendrán desventaja en las tiradas de ataque contra criaturas que no seas tú hasta el principio de tu siguiente turno.\n\nPaso refrescante. Inmediatamente después de teletransportarte, tú o una criatura que puedas ver a 3 m o menos de ti obtenéis 1d10 puntos de golpe temporales.",
         "en": ""
       }
     },
     {
       "level": 6,
       "name": {
-        "es": "Escape Brumoso",
+        "es": "Escape brumoso",
         "en": ""
       },
       "description": {
-        "es": "Puedes lanzar paso brumoso como reacción en respuesta a recibir daño. Además, ahora cuentas con los siguientes efectos entre tus opciones de Pasos feéricos. Paso aterrador. Las criaturas a 1,5 m o menos del espacio que hayas abandonado o del espacio en el que aparezcas (a tu elección) deberán superar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros o sufrirán 2d10 de daño psíquico. Paso desvanecedor. Tienes el estado de invisible hasta el principio de tu siguiente turno o hasta justo después de que hagas una tirada de ataque, causes daño o lances un conjuro. NrveL 10: DEFENSAS SEDUCTORAS Tu patrón te enseña a proteger tu mente y cuerpo. Eres inmune al estado de hechizado. Además, inmediatamente después de que una criatura que puedas ver te acierte con una tirada de ataque, puedes usar una reacción para reducir a la mitad el daño que recibes (redondeando hacia abajo) y obligar al atacante a hacer una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros. Si la falla, sufrirá una cantidad de daño psíquico igual al daño que tú recibas. Cuando uses esta reacción, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes un espacio de conjuro de Magia del pacto (no requiere acción) para restablecer su uso.",
+        "es": "Puedes lanzar paso brumoso como reacción en respuesta a recibir daño.\n\nAdemás, ahora cuentas con los siguientes efectos entre tus opciones de Pasos feéricos.\n\nPaso aterrador. Las criaturas a 1,5 m o menos del espacio que hayas abandonadoo del espacio en el que aparezcas (a tu elección) deberán superar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros o sufrirán 2d10 de daño psíquico.\n\nPaso desvanecedor. Tienes el estado de invisible hasta el principio de tu siguiente turno o hasta justo después de que hagas una tirada de ataque, causes daño o lances un conjuro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Defensas seductoras",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu patrón te enseña a proteger tu mente y cuerpo. Eres inmune al estado de hechizado.\n\nAdemás, inmediatamente después de que una criatura que puedas ver te acierte con una tirada de ataque, puedes usar una reacción para reducir a la mitad el daño que recibes (redondeando hacia abajo) y obligar al atacante a hacer una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros. Si la falla, sufrirá una cantidad de daño psíquico igual al daño que tú recibas. Cuando uses esta reacción, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes un espacio de conjuro de Magia del pacto (no requiere acción) para restablecer su uso.",
         "en": ""
       }
     },
     {
       "level": 14,
       "name": {
-        "es": "Magia Embrujadora",
+        "es": "Magia embrujadora",
         "en": ""
       },
       "description": {

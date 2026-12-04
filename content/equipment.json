@@ -1,44 +1,120 @@
 [
   {
-    "id": "eq-mochila",
-    "slug": "mochila",
+    "id": "equipment-abrojos",
+    "slug": "abrojos",
     "name": {
-      "es": "Mochila",
-      "en": "Backpack"
-    },
-    "category": {
-      "es": "Equipo de aventurero",
-      "en": "Adventuring Gear"
-    },
-    "cost": "2 po",
-    "weight": "2,5 kg",
-    "description": {
-      "es": "Una mochila soporta hasta 15 kg en un volumen de 30 l. También puede servir de alforja.",
-      "en": "A backpack holds up to 15 kg in a volume of 30 liters. It can also serve as a saddlebag."
-    },
-    "source": "phb2024"
-  },
-  {
-    "id": "eq-cuerda-de-canamo",
-    "slug": "cuerda-de-canamo",
-    "name": {
-      "es": "Cuerda de cáñamo",
-      "en": "Hempen Rope"
+      "es": "Abrojos",
+      "en": "Caltrops"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
     "cost": "1 po",
-    "weight": "2,5 kg",
+    "weight": "1 kg",
     "description": {
-      "es": "Como acción de utilizar, puedes hacer un nudo con una cuerda si superas una prueba de Destreza (Juego de manos) con CD 10. Para romper la cuerda, se debe superar una prueba de Fuerza (Atletismo) con CD 20. Puedes atar a una criatura no voluntaria con la cuerda solo si tiene el estado de agarrada, apresada o incapacitada.",
-      "en": "As a Utilize action, you can tie a knot with rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. Breaking the rope requires a DC 20 Strength (Athletics) check."
+      "es": "Como acción de utilizar, puedes esparcir los abrojos de tu bolsa para cubrir una zona cuadrada de 1,5 m de lado a 1,5 m o menos de ti. Las criaturas que entren en esta zona por primera vez en un turno deberán superar una tirada de salvación de Destreza con CD 15 o sufrirán 1 de daño perforante y su velocidad se reducirá a 0 hasta el principio de su siguiente turno. Se tarda 10 minutos en recuperar los abrojos.",
+      "en": ""
     },
     "source": "phb2024"
   },
   {
-    "id": "eq-antorcha",
+    "id": "equipment-aceite",
+    "slug": "aceite",
+    "name": {
+      "es": "Aceite",
+      "en": "Oil"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 pp",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "Puedes empapar de aceite a una criatura, un objeto o un espacio o utilizarlo como combustible, como se detalla a continuación.\n\nEmpapar a una criatura o un objeto. Cuando lleves a cabo la acción de atacar, puedes sustituir uno de tus ataques por lanzar un frasco de aceite. Haz objetivo a una criatura u objeto a 6 m o menos de ti. El objetivo deberá superar una tirada de salvación de Destreza (CD 8 más tu modificador por Destreza y tu bonificador por competencia) o quedará cubierto de aceite. Si el objetivo sufre daño de fuego antes de que el aceite se seque (tras 1 minuto), recibirá 5 de daño de fuego adicional debido a que el aceite arderá.\n\nEmpapar un espacio. Puedes llevar a cabo la acción de utilizar para verter un frasco de aceite sobre un suelo plano para cubrir una zona cuadrada de 1,5 m de lado a 1,5 m o menos de ti. Si se prende, el aceite arderá durante 2 asaltos desde que se prendió (o 12 segundos) hasta el final de ese turno y hará 5 de daño de fuego a cualquier criatura que entre en la zona o termine su turno en ella. Una criatura solo puede sufrir este daño una vez por turno.\n\nCombustible. El aceite sirve de combustible para lámparas y linternas. Un frasco de aceite prendido arde durante 6 horas en una lámpara o linterna. Esa duración no tiene que ser consecutiva; puedes apagar el aceite ardiendo (como acción de utilizar) y volver a encenderlo hasta que haya ardido durante un total de 6 horas.",
+      "en": "You can douse a creature, object, or space with oil or use it as fuel. Oil fuels lamps and lanterns."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-acido",
+    "slug": "acido",
+    "name": {
+      "es": "Ácido",
+      "en": "Acid"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "25 po",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "Cuando lleves a cabo la acción de atacar, puedes sustituir uno de tus ataques por lanzar un vial de ácido. Haz objetivo a una criatura u objeto que puedas ver a 6 m o menos de ti. El objetivo deberá superar una tirada de salvación de Destreza (CD 8 más tu modificador por Destreza y tu bonificador por competencia) o sufrirá 2d6 de daño de ácido.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-agua-bendita",
+    "slug": "agua-bendita",
+    "name": {
+      "es": "Agua bendita",
+      "en": "Holy Water"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "25 po",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "Cuando lleves a cabo la acción de atacar, puedes sustituir uno de tus ataques por lanzar un frasco de agua bendita. Haz objetivo a una criatura que puedas ver a 6 m o menos de ti. El objetivo deberá superar una tirada de salvación de Destreza (CD 8 más tu modificador por Destreza y tu bonificador por competencia) o sufrirá 2d8 de daño radiante si es un infernal o un muerto viviente.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-aljaba",
+    "slug": "aljaba",
+    "name": {
+      "es": "Aljaba",
+      "en": "Quiver"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "En una aljaba caben hasta 20 flechas.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-antitoxina",
+    "slug": "antitoxina",
+    "name": {
+      "es": "Antitoxina",
+      "en": "Antitoxin"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "50 po",
+    "weight": "—",
+    "description": {
+      "es": "Como acción adicional, puedes beber un vial de antitoxina para obtener ventaja en las tiradas de salvación para evitar o poner fin al estado de envenenado durante 1 hora.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-antorcha",
     "slug": "antorcha",
     "name": {
       "es": "Antorcha",
@@ -57,29 +133,580 @@
     "source": "phb2024"
   },
   {
-    "id": "eq-kit-de-sanador",
-    "slug": "kit-de-sanador",
+    "id": "equipment-ariete-portatil",
+    "slug": "ariete-portatil",
     "name": {
-      "es": "Kit de sanador",
-      "en": "Healer's Kit"
+      "es": "Ariete portátil",
+      "en": "Portable Ram"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "4 po",
+    "weight": "17,5 kg",
+    "description": {
+      "es": "Puedes usar un ariete portátil para derribar puertas. Cuando lo hagas, obtendrás un bonificador de +4 a la prueba de Fuerza. Si otro personaje te ayuda a usar el ariete, tendrás ventaja en esta prueba.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-barril",
+    "slug": "barril",
+    "name": {
+      "es": "Barril",
+      "en": "Barrel"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "2 po",
+    "weight": "35 kg",
+    "description": {
+      "es": "En un barril caben 160 l de líquido o un volumen de 120 l de mercancías secas.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-bolas-de-metal",
+    "slug": "bolas-de-metal",
+    "name": {
+      "es": "Bolas de metal",
+      "en": "Ball Bearings"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "1 kg",
+    "description": {
+      "es": "Como acción de utilizar, puedes verter las bolas de metal de su bolsa. Se esparcirán para cubrir una zona cuadrada y plana de 3 m de lado a 3 m o menos de ti. Las criaturas que entren en esta zona por primera vez en un turno deberán superar una tirada de salvación de Destreza con CD 10 o tendrán el estado de derribadas. Se tarda 10 minutos en recuperar las bolas de metal.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-bolsa",
+    "slug": "bolsa",
+    "name": {
+      "es": "Bolsa",
+      "en": "Pouch"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 pp",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "Una bolsa soporta hasta 3 kg en un volumen de 6 l.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-botella-de-cristal",
+    "slug": "botella-de-cristal",
+    "name": {
+      "es": "Botella de cristal",
+      "en": "Glass Bottle"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "2 po",
+    "weight": "1 kg",
+    "description": {
+      "es": "En una botella de cristal caben hasta 0,75 l de líquido.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-cadenas",
+    "slug": "cadenas",
+    "name": {
+      "es": "Cadena",
+      "en": "Chain"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
     "cost": "5 po",
-    "weight": "1,5 kg",
+    "weight": "5 kg",
     "description": {
-      "es": "Los útiles de sanador tienen diez usos. Como acción de utilizar, puedes gastar uno de ellos para estabilizar a una criatura inconsciente que tenga 0 puntos de golpe sin necesidad de hacer una prueba de Sabiduría (Medicina).",
-      "en": "A healer's kit has ten uses. As a Utilize action, you can expend one use to stabilize an unconscious creature that has 0 hit points without needing a Wisdom (Medicine) check."
+      "es": "Como acción de utilizar, puedes atar con una cadena a una criatura no voluntaria a 1,5 m o menos de ti que tenga el estado de agarrada, apresada o incapacitada si superas una prueba de Fuerza (Atletismo) con CD 13. Si la criatura tiene las piernas atadas, tendrá el estado de apresada hasta que se libere. Para liberarse de la cadena, deberá superar una prueba de Destreza (Acrobacias) con CD 18 como acción. Romper la cadena requiere superar una prueba de Fuerza (Atletismo) con CD 20 como acción.",
+      "en": "As a Utilize action, you can bind a non-willing creature within 1.5 meters that is grappled, restrained, or incapacitated if you succeed on a DC 13 Strength (Athletics) check."
     },
     "source": "phb2024"
   },
   {
-    "id": "eq-linterna",
+    "id": "equipment-campana",
+    "slug": "campana",
+    "name": {
+      "es": "Campana",
+      "en": "Bell"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "—",
+    "description": {
+      "es": "Al tañer una campana como acción de utilizar, producirá un sonido audible a 18 m de distancia.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-canalizador-arcano",
+    "slug": "canalizador-arcano",
+    "name": {
+      "es": "Canalizador arcano",
+      "en": "Arcane Focus"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "Variable",
+    "weight": "Variable",
+    "description": {
+      "es": "Un canalizador arcano puede ser uno de los objetos de la tabla “Canalizadores arcanos” y está ornamentado o tallado para canalizar la magia arcana. Los brujos, hechiceros o magos pueden utilizar estos objetos como canalizadores mágicos.\n\nCanalizadores arcanos (peso, precio):\n• Bastón (también un bastón como arma): 2 kg, 5 po\n• Cristal: 0,5 kg, 10 po\n• Orbe: 1,5 kg, 20 po\n• Vara: 1 kg, 10 po\n• Varita: 0,5 kg, 10 po",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-canalizador-druidico",
+    "slug": "canalizador-druidico",
+    "name": {
+      "es": "Canalizador druídico",
+      "en": "Druidic Focus"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "Variable",
+    "weight": "Variable",
+    "description": {
+      "es": "Un canalizador druídico puede ser uno de los objetos de la tabla “Canalizadores druídicos” y está tallado, atado con un lazo o pintado para canalizar la magia primigenia. Los druidas o exploradores pueden utilizar estos objetos como canalizadores mágicos.\n\nCanalizadores druídicos (peso, precio):\n• Bastón de madera (también un bastón como arma): 2 kg, 5 po\n• Rama de muérdago: —, 1 po\n• Varita de tejo: 0,5 kg, 10 po",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-cantimplora",
+    "slug": "cantimplora",
+    "name": {
+      "es": "Cantimplora",
+      "en": "Waterskin"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "2 pp",
+    "weight": "2,5 kg",
+    "description": {
+      "es": "En una cantimplora caben hasta 2 l de líquido. Si no bebes suficiente agua, te arriesgas a sufrir deshidratación (consulta el glosario de reglas).",
+      "en": "A waterskin holds up to 2 liters of liquid. If you do not drink enough water, you risk dehydration."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-catalejo",
+    "slug": "catalejo",
+    "name": {
+      "es": "Catalejo",
+      "en": "Spyglass"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1000 po",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "Los objetos que se observan a través de un catalejo se ven al doble de su tamaño real.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-cerradura",
+    "slug": "cerradura",
+    "name": {
+      "es": "Cerradura",
+      "en": "Lock"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "10 po",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "Una cerradura viene con una llave. Sin la llave, una criatura puede usar herramientas de ladrón para forzar la cerradura si supera una prueba de Destreza (Juego de manos) con CD 15.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-cesta",
+    "slug": "cesta",
+    "name": {
+      "es": "Cesta",
+      "en": "Basket"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "4 pp",
+    "weight": "1 kg",
+    "description": {
+      "es": "Una cesta soporta hasta 20 kg en un volumen de 60 l.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-cofre",
+    "slug": "cofre",
+    "name": {
+      "es": "Cofre",
+      "en": "Chest"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 po",
+    "weight": "12,5 kg",
+    "description": {
+      "es": "En un cofre cabe un volumen de hasta 360 l de contenido.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-cordel",
+    "slug": "cordel",
+    "name": {
+      "es": "Cordel",
+      "en": "String"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 pp",
+    "weight": "—",
+    "description": {
+      "es": "El cordel mide 3 m de longitud. Puedes atar un nudo con él como acción de utilizar.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-cubo",
+    "slug": "cubo",
+    "name": {
+      "es": "Cubo",
+      "en": "Bucket"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 pc",
+    "weight": "1 kg",
+    "description": {
+      "es": "En un cubo cabe un volumen de 15 l de contenido.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-cuerda-de-canamo",
+    "slug": "cuerda-de-canamo",
+    "name": {
+      "es": "Cuerda",
+      "en": "Rope"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "2,5 kg",
+    "description": {
+      "es": "Como acción de utilizar, puedes hacer un nudo con una cuerda si superas una prueba de Destreza (Juego de manos) con CD 10. Para romper la cuerda, se debe superar una prueba de Fuerza (Atletismo) con CD 20.\n\nPuedes atar a una criatura no voluntaria con la cuerda solo si tiene el estado de agarrada, apresada o incapacitada. Si la criatura tiene las piernas atadas, tendrá el estado de apresada hasta que se libere. Para liberarse de la cuerda, deberá superar una prueba de Destreza (Acrobacias) con CD 15 como acción.",
+      "en": "As a Utilize action, you can tie a knot with rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. Breaking the rope requires a DC 20 Strength (Athletics) check."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-disfraz",
+    "slug": "disfraz",
+    "name": {
+      "es": "Disfraz",
+      "en": "Costume"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 po",
+    "weight": "2 kg",
+    "description": {
+      "es": "Mientras lleves puesto un disfraz, tienes ventaja en cualquier prueba de característica que hagas para hacerte pasar por la persona o tipo de persona que representa.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-escalera",
+    "slug": "escalera",
+    "name": {
+      "es": "Escalera",
+      "en": "Ladder"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 pp",
+    "weight": "12,5 kg",
+    "description": {
+      "es": "Una escalera mide 3 m de altura. Debes trepar para subir o bajar por ella.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-espejo-de-acero",
+    "slug": "espejo-de-acero",
+    "name": {
+      "es": "Espejo",
+      "en": "Mirror"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 po",
+    "weight": "250 g",
+    "description": {
+      "es": "Un espejito de acero portátil resulta útil para arreglarse, pero también para mirar por las esquinas y reflejar la luz a modo de señal.",
+      "en": "A steel hand mirror is useful for grooming and for peering around corners or reflecting light as a signal."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-esposas",
+    "slug": "esposas",
+    "name": {
+      "es": "Esposas",
+      "en": "Manacles"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "2 po",
+    "weight": "3 kg",
+    "description": {
+      "es": "Como acción de utilizar, puedes esposar a una criatura Pequeña o Mediana no voluntaria que esté a 1,5 m o menos de ti que tenga el estado de agarrada, apresada o incapacitada si superas una prueba de Destreza (Juego de manos) con CD 13. Mientras esté esposada, la criatura tendrá desventaja en las tiradas de ataque y estará apresada si las esposas están sujetas a una cadena o garfio fijados en el sitio. Para liberarse de las esposas, deberá superar una prueba de Destreza (Juego de manos) con CD 20 como acción. Para romperlas, deberá superar una prueba de Fuerza (Atletismo) con CD 25 como acción.\n\nCada juego de esposas viene con una llave. Sin la llave, una criatura puede usar herramientas de ladrón para forzar la cerradura de las esposas si supera una prueba de Destreza (Juego de manos) con CD 15.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-estuche-para-mapas-o-pergaminos",
+    "slug": "estuche-para-mapas-o-pergaminos",
+    "name": {
+      "es": "Estuche para mapas o pergaminos",
+      "en": "Map or Scroll Case"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "En un estuche para mapas o pergaminos caben hasta 10 hojas de papel o 5 hojas de pergamino.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-estuche-para-virotes-de-ballesta",
+    "slug": "estuche-para-virotes-de-ballesta",
+    "name": {
+      "es": "Estuche para virotes de ballesta",
+      "en": "Crossbow Bolt Case"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "En un estuche para virotes de ballesta caben hasta 20 virotes.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-frasco",
+    "slug": "frasco",
+    "name": {
+      "es": "Frasco",
+      "en": "Flask"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "2 pc",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "En un frasco caben hasta 0,5 l de líquido.",
+      "en": "A flask holds up to 0.5 liters of liquid."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-fuego-de-alquimista",
+    "slug": "fuego-de-alquimista",
+    "name": {
+      "es": "Fuego de alquimista",
+      "en": "Alchemist's Fire"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "50 po",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "Cuando lleves a cabo la acción de atacar, puedes sustituir uno de tus ataques por lanzar un frasco de fuego de alquimista. Haz objetivo a una criatura u objeto que puedas ver a 6 m o menos de ti. El objetivo deberá superar una tirada de salvación de Destreza (CD 8 más tu modificador por Destreza y tu bonificador por competencia) o sufrirá 1d4 de daño de fuego y comenzará a arder (consulta el glosario de reglas).",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-garfio-de-escalada",
+    "slug": "garfio-de-escalada",
+    "name": {
+      "es": "Garfio de escalada",
+      "en": "Grappling Hook"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "2 po",
+    "weight": "2 kg",
+    "description": {
+      "es": "Como acción de utilizar, puedes lanzar un garfio de escalada a una barandilla, cornisa u otro saliente a 15 m o menos de ti, y el garfio se enganchará si superas una prueba de Destreza (Acrobacias) con CD 13. Si el garfio tiene una cuerda atada, podrás escalar.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-jarro",
+    "slug": "jarro",
+    "name": {
+      "es": "Jarro",
+      "en": "Jug"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "2 pc",
+    "weight": "2 kg",
+    "description": {
+      "es": "En un jarro caben hasta 4 l de líquido.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-lampara",
+    "slug": "lampara",
+    "name": {
+      "es": "Lámpara",
+      "en": "Lamp"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 pp",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "Una lámpara quema aceite como combustible para emitir luz brillante en un radio de 4,5 m y luz tenue 9 m más allá.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-libro",
+    "slug": "libro",
+    "name": {
+      "es": "Libro",
+      "en": "Book"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "25 po",
+    "weight": "2,5 kg",
+    "description": {
+      "es": "Un libro contiene ficción o no ficción. Si consultas un libro veraz de no ficción para saber algo sobre su materia, ganarás un bonificador de +5 a las pruebas de Inteligencia (Conocimiento arcano, Historia, Naturaleza o Religión) que hagas sobre esa materia.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-linterna-de-ojo-de-buey",
+    "slug": "linterna-de-ojo-de-buey",
+    "name": {
+      "es": "Linterna de ojo de buey",
+      "en": "Bullseye Lantern"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "10 po",
+    "weight": "1 kg",
+    "description": {
+      "es": "Una linterna de ojo de buey quema aceite como combustible para emitir luz brillante en un cono de 18 m y luz tenue 18 m más allá.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-linterna",
     "slug": "linterna",
     "name": {
-      "es": "Linterna",
+      "es": "Linterna sorda",
       "en": "Hooded Lantern"
     },
     "category": {
@@ -95,83 +722,121 @@
     "source": "phb2024"
   },
   {
-    "id": "eq-raciones",
-    "slug": "raciones",
+    "id": "equipment-lupa",
+    "slug": "lupa",
     "name": {
-      "es": "Raciones",
-      "en": "Rations"
+      "es": "Lupa",
+      "en": "Magnifying Glass"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "100 po",
+    "weight": "—",
+    "description": {
+      "es": "Una lupa te da ventaja en las pruebas de característica que hagas para tasar o inspeccionar un objeto muy detallado. Para encender un fuego con una lupa, se necesita una luz tan brillante como la del sol para enfocar, yesca para prender y unos 5 minutos para se encienda el fuego.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-manta",
+    "slug": "manta",
+    "name": {
+      "es": "Manta",
+      "en": "Blanket"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
     "cost": "5 pp",
-    "weight": "1 kg",
+    "weight": "1,5 kg",
     "description": {
-      "es": "Las raciones se componen de alimentos propicios para viajar, como cecina, fruta deshidratada, galletas y frutos secos.",
-      "en": "Rations consist of travel-friendly food such as jerky, dried fruit, hardtack, and nuts."
+      "es": "Mientras te envuelvas en una manta, tendrás ventaja en las tiradas de salvación contra el frío extremo (consulta la Guía del Dungeon Master).",
+      "en": ""
     },
     "source": "phb2024"
   },
   {
-    "id": "eq-saco-de-dormir",
-    "slug": "saco-de-dormir",
+    "id": "equipment-mapa",
+    "slug": "mapa",
     "name": {
-      "es": "Saco de dormir",
-      "en": "Bedroll"
+      "es": "Mapa",
+      "en": "Map"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
     "cost": "1 po",
-    "weight": "2,5 kg",
+    "weight": "—",
     "description": {
-      "es": "En un petate puede dormir una criatura Pequeña o Mediana. Mientras estés en un petate, superarás automáticamente las tiradas de salvación contra el frío extremo.",
-      "en": "A bedroll fits one Small or Medium creature. While in a bedroll, you automatically succeed on saving throws against extreme cold."
+      "es": "Si consultas un mapa preciso, recibes un bonificador de +5 a las pruebas de Sabiduría (Supervivencia) que hagas para orientarte en el lugar representado en él.",
+      "en": ""
     },
     "source": "phb2024"
   },
   {
-    "id": "eq-tienda",
-    "slug": "tienda",
+    "id": "equipment-mochila",
+    "slug": "mochila",
     "name": {
-      "es": "Tienda",
-      "en": "Tent"
+      "es": "Mochila",
+      "en": "Backpack"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
     "cost": "2 po",
-    "weight": "6 kg",
+    "weight": "2,5 kg",
     "description": {
-      "es": "En una tienda pueden dormir hasta dos criaturas Pequeñas o Medianas.",
-      "en": "A tent sleeps up to two Small or Medium creatures."
+      "es": "Una mochila soporta hasta 15 kg en un volumen de 30 l. También puede servir de alforja.",
+      "en": "A backpack holds up to 15 kg in a volume of 30 liters. It can also serve as a saddlebag."
     },
     "source": "phb2024"
   },
   {
-    "id": "eq-yesca",
-    "slug": "yesca",
+    "id": "equipment-municion",
+    "slug": "municion",
     "name": {
-      "es": "Yesca",
-      "en": "Tinderbox"
+      "es": "Munición",
+      "en": "Ammunition"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
-    "cost": "5 pp",
-    "weight": "0,5 kg",
+    "cost": "Variable",
+    "weight": "Variable",
     "description": {
-      "es": "Un yesquero es un pequeño recipiente que contiene un yesquero, una mecha y una mecha encendida. Con él puedes encender una antorcha, lámpara, linterna o vela.",
-      "en": "A tinderbox is a small container holding tinder, a flint, and an ignited wick. With it you can light a torch, lamp, lantern, or candle."
+      "es": "Las armas que tienen la propiedad de munición requieren munición. La descripción del arma especifica el tipo de munición que utiliza. La tabla “Munición” indica los diferentes tipos y la cantidad que obtienes cuando los compras. También incluye el objeto que se usa normalmente para almacenar cada tipo, que debe comprarse por separado.\n\nMunición (cantidad, recipiente, peso, precio):\n• Balas de arma de fuego: 10, bolsa, 1 kg, 3 po\n• Dardos: 50, bolsa, 0,5 kg, 1 po\n• Flechas: 20, aljaba, 0,5 kg, 1 po\n• Proyectiles de honda: 20, bolsa, 0,75 kg, 4 pc\n• Virotes: 20, estuche, 0,75 kg, 1 po",
+      "en": ""
     },
     "source": "phb2024"
   },
   {
-    "id": "eq-pala",
+    "id": "equipment-olla-de-hierro",
+    "slug": "olla-de-hierro",
+    "name": {
+      "es": "Olla de hierro",
+      "en": "Iron Pot"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "2 po",
+    "weight": "5 kg",
+    "description": {
+      "es": "En una olla de hierro caben hasta 4 l.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-pala",
     "slug": "pala",
     "name": {
       "es": "Pala",
@@ -190,7 +855,7 @@
     "source": "phb2024"
   },
   {
-    "id": "eq-palanqueta",
+    "id": "equipment-palanqueta",
     "slug": "palanqueta",
     "name": {
       "es": "Palanqueta",
@@ -209,83 +874,178 @@
     "source": "phb2024"
   },
   {
-    "id": "eq-cadenas",
-    "slug": "cadenas",
+    "id": "equipment-papel",
+    "slug": "papel",
     "name": {
-      "es": "Cadenas",
-      "en": "Chain"
-    },
-    "category": {
-      "es": "Equipo de aventurero",
-      "en": "Adventuring Gear"
-    },
-    "cost": "5 po",
-    "weight": "5 kg",
-    "description": {
-      "es": "Como acción de utilizar, puedes atar con una cadena a una criatura no voluntaria a 1,5 m o menos de ti que tenga el estado de agarrada, apresada o incapacitada si superas una prueba de Fuerza (Atletismo) con CD 13.",
-      "en": "As a Utilize action, you can bind a non-willing creature within 1.5 meters that is grappled, restrained, or incapacitated if you succeed on a DC 13 Strength (Athletics) check."
-    },
-    "source": "phb2024"
-  },
-  {
-    "id": "eq-espejo-de-acero",
-    "slug": "espejo-de-acero",
-    "name": {
-      "es": "Espejo de acero",
-      "en": "Steel Mirror"
-    },
-    "category": {
-      "es": "Equipo de aventurero",
-      "en": "Adventuring Gear"
-    },
-    "cost": "5 po",
-    "weight": "0,5 kg",
-    "description": {
-      "es": "Un espejito de acero portátil resulta útil para arreglarse, pero también para mirar por las esquinas y reflejar la luz a modo de señal.",
-      "en": "A steel hand mirror is useful for grooming and for peering around corners or reflecting light as a signal."
-    },
-    "source": "phb2024"
-  },
-  {
-    "id": "eq-frasco",
-    "slug": "frasco",
-    "name": {
-      "es": "Frasco",
-      "en": "Flask"
+      "es": "Papel",
+      "en": "Paper"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
     "cost": "2 pp",
-    "weight": "0,5 kg",
+    "weight": "—",
     "description": {
-      "es": "En un frasco caben hasta 0,5 l de líquido.",
-      "en": "A flask holds up to 0.5 liters of liquid."
+      "es": "En una hoja de papel caben unas 250 palabras escritas a mano.",
+      "en": ""
     },
     "source": "phb2024"
   },
   {
-    "id": "eq-aceite",
-    "slug": "aceite",
+    "id": "equipment-paquete-de-artista",
+    "slug": "paquete-de-artista",
     "name": {
-      "es": "Aceite",
-      "en": "Oil"
+      "es": "Paquete de artista",
+      "en": "Entertainer's Pack"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
-    "cost": "1 pp",
-    "weight": "0,5 kg",
+    "cost": "40 po",
+    "weight": "29,25 kg",
     "description": {
-      "es": "Puedes empapar de aceite a una criatura, un objeto o un espacio o utilizarlo como combustible. El aceite sirve de combustible para lámparas y linternas.",
-      "en": "You can douse a creature, object, or space with oil or use it as fuel. Oil fuels lamps and lanterns."
+      "es": "Un paquete de artista contiene los siguientes objetos: campana, cantimplora, 3 disfraces, espejo, 8 frascos de aceite, linterna de ojo de buey, mochila, petate, raciones para 9 días y yesquero.",
+      "en": ""
     },
     "source": "phb2024"
   },
   {
-    "id": "eq-pergamino",
+    "id": "equipment-paquete-de-diplomatico",
+    "slug": "paquete-de-diplomatico",
+    "name": {
+      "es": "Paquete de diplomático",
+      "en": "Diplomat's Pack"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "39 po",
+    "weight": "19,5 kg",
+    "description": {
+      "es": "Un paquete de diplomático contiene los siguientes objetos: cofre, 2 estuches para mapas o pergaminos, 4 frascos de aceite, 5 hojas de papel, 5 hojas de pergamino, lámpara, perfume, 5 plumas, ropas de calidad, tinta y yesquero.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-paquete-de-erudito",
+    "slug": "paquete-de-erudito",
+    "name": {
+      "es": "Paquete de erudito",
+      "en": "Scholar's Pack"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "40 po",
+    "weight": "11 kg",
+    "description": {
+      "es": "Un paquete de erudito contiene los siguientes objetos: 10 frascos de aceite, 10 hojas de pergamino, lámpara, libro, mochila, pluma, tinta y yesquero.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-paquete-de-explorador",
+    "slug": "paquete-de-explorador",
+    "name": {
+      "es": "Paquete de explorador",
+      "en": "Explorer's Pack"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "10 po",
+    "weight": "27,5 kg",
+    "description": {
+      "es": "Un paquete de explorador contiene los siguientes objetos: 10 antorchas, cantimplora, cuerda, 2 frascos de aceite, mochila, petate, raciones para 10 días y yesquero.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-paquete-de-explorador-de-mazmorras",
+    "slug": "paquete-de-explorador-de-mazmorras",
+    "name": {
+      "es": "Paquete de explorador de mazmorras",
+      "en": "Dungeoneer's Pack"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "12 po",
+    "weight": "27,5 kg",
+    "description": {
+      "es": "Un paquete de explorador de mazmorras contiene los siguientes objetos: abrojos, 10 antorchas, cantimplora, cuerda, 2 frascos de aceite, mochila, palanqueta, raciones para 10 días y yesquero.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-paquete-de-ladron",
+    "slug": "paquete-de-ladron",
+    "name": {
+      "es": "Paquete de ladrón",
+      "en": "Burglar's Pack"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "16 po",
+    "weight": "21 kg",
+    "description": {
+      "es": "Un paquete de ladrón contiene los siguientes objetos: bolas de metal, campana, cantimplora, cuerda, 7 frascos de aceite, linterna sorda, mochila, palanqueta, raciones para 5 días, 10 velas y yesquero.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-paquete-de-sacerdote",
+    "slug": "paquete-de-sacerdote",
+    "name": {
+      "es": "Paquete de sacerdote",
+      "en": "Priest's Pack"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "33 po",
+    "weight": "14,5 kg",
+    "description": {
+      "es": "Un paquete de sacerdote contiene los siguientes objetos: agua bendita, lámpara, manta, mochila, raciones para 7 días, túnica y yesquero.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-perfume",
+    "slug": "perfume",
+    "name": {
+      "es": "Perfume",
+      "en": "Perfume"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 po",
+    "weight": "—",
+    "description": {
+      "es": "El perfume viene en un vial de 120 ml. Después de ponerte el perfume, durante 1 hora tendrás ventaja en las pruebas de Carisma (Persuasión) que hagas para influir en un humanoide indiferente situado a 1,5 m o menos de ti.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-pergamino",
     "slug": "pergamino",
     "name": {
       "es": "Pergamino",
@@ -296,7 +1056,7 @@
       "en": "Adventuring Gear"
     },
     "cost": "1 pp",
-    "weight": "250 g",
+    "weight": "—",
     "description": {
       "es": "En una hoja de pergamino caben unas 250 palabras escritas a mano.",
       "en": "One sheet of parchment holds about 250 handwritten words."
@@ -304,26 +1064,45 @@
     "source": "phb2024"
   },
   {
-    "id": "eq-tinta",
-    "slug": "tinta",
+    "id": "equipment-pergamino-de-conjuro",
+    "slug": "pergamino-de-conjuro",
     "name": {
-      "es": "Tinta",
-      "en": "Ink"
+      "es": "Pergamino de conjuro",
+      "en": "Spell Scroll"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
-    "cost": "10 po",
-    "weight": "0,5 kg",
+    "cost": "30 po (truco) o 50 po (nivel 1)",
+    "weight": "—",
     "description": {
-      "es": "La tinta viene en un frasco de 30 ml que basta para escribir unas 500 páginas.",
-      "en": "Ink comes in a 30 ml bottle sufficient to write about 500 pages."
+      "es": "Un pergamino de conjuro (truco) o un pergamino de conjuro (nivel 1) es un objeto mágico que contiene las palabras de un truco o de un conjuro de nivel 1, respectivamente, según lo determine el creador del pergamino. Si el conjuro está en la lista de conjuros de tu clase, puedes leer el pergamino y lanzar el conjuro con su tiempo de lanzamiento normal y sin necesidad de componentes materiales.\n\nSi el conjuro requiere una tirada de salvación o una tirada de ataque, la CD de salvación de conjuros será 13 y el bonificador de ataque será de +5. El pergamino se desintegra cuando se completa el lanzamiento.",
+      "en": ""
     },
     "source": "phb2024"
   },
   {
-    "id": "eq-pluma",
+    "id": "equipment-saco-de-dormir",
+    "slug": "saco-de-dormir",
+    "name": {
+      "es": "Petate",
+      "en": "Bedroll"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "3,5 kg",
+    "description": {
+      "es": "En un petate puede dormir una criatura Pequeña o Mediana. Mientras estés en un petate, superarás automáticamente las tiradas de salvación contra el frío extremo (consulta la Guía del Dungeon Master).",
+      "en": "A bedroll fits one Small or Medium creature. While in a bedroll, you automatically succeed on saving throws against extreme cold."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-pluma",
     "slug": "pluma",
     "name": {
       "es": "Pluma",
@@ -334,6 +1113,7 @@
       "en": "Adventuring Gear"
     },
     "cost": "2 pc",
+    "weight": "—",
     "description": {
       "es": "Una pluma sirve para escribir o dibujar con tinta.",
       "en": "An ink pen is used to write or draw with ink."
@@ -341,40 +1121,420 @@
     "source": "phb2024"
   },
   {
-    "id": "eq-odres",
-    "slug": "odres",
+    "id": "equipment-pocion-de-curacion",
+    "slug": "pocion-de-curacion",
     "name": {
-      "es": "Odres",
-      "en": "Waterskin"
+      "es": "Poción de curación",
+      "en": "Potion of Healing"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
-    "cost": "2 pp",
-    "weight": "0,5 kg",
+    "cost": "50 po",
+    "weight": "250 g",
     "description": {
-      "es": "En un odre caben hasta 4 l de líquido.",
-      "en": "A waterskin holds up to 4 liters of liquid."
+      "es": "Esta poción es un objeto mágico. Como acción adicional, puedes beberla o administrarla a otra criatura que se encuentre a 1,5 m o menos de ti. La criatura que beba el fluido mágico de color rojo de este vial recuperará 2d4 + 2 puntos de golpe.",
+      "en": ""
     },
     "source": "phb2024"
   },
   {
-    "id": "eq-cantimplora",
-    "slug": "cantimplora",
+    "id": "equipment-polipasto",
+    "slug": "polipasto",
     "name": {
-      "es": "Cantimplora",
-      "en": "Waterskin"
+      "es": "Polipasto",
+      "en": "Block and Tackle"
     },
     "category": {
       "es": "Equipo de aventurero",
       "en": "Adventuring Gear"
     },
-    "cost": "2 pp",
-    "weight": "0,5 kg (llena)",
+    "cost": "1 po",
+    "weight": "2,5 kg",
     "description": {
-      "es": "En una cantimplora caben hasta 2 l de líquido. Si no bebes suficiente agua, te arriesgas a sufrir deshidratación.",
-      "en": "A waterskin holds up to 2 liters of liquid. If you do not drink enough water, you risk dehydration."
+      "es": "Un polipasto te permite levantar hasta cuatro veces el peso que normalmente puedes levantar.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-puntas-de-hierro",
+    "slug": "puntas-de-hierro",
+    "name": {
+      "es": "Puntas de hierro",
+      "en": "Iron Spikes"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "2,5 kg",
+    "description": {
+      "es": "Las puntas de hierro vienen en lotes de diez. Como acción de utilizar, puedes usar un objeto romo, como un martillo. ligero, para clavar una punta en una superficie de madera, tierra u otra materia similar. Puedes hacerlo para atrancar una puerta o para después atar una cuerda o cadena a la punta.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-raciones",
+    "slug": "raciones",
+    "name": {
+      "es": "Raciones",
+      "en": "Rations"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 pp",
+    "weight": "1 kg",
+    "description": {
+      "es": "Las raciones se componen de alimentos propicios para viajar, como cecina, fruta deshidratada, galletas y frutos secos. Consulta “Desnutrición” en el glosario de reglas para saber los riesgos que implica no comer.",
+      "en": "Rations consist of travel-friendly food such as jerky, dried fruit, hardtack, and nuts."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-red",
+    "slug": "red",
+    "name": {
+      "es": "Red",
+      "en": "Net"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "1,5 kg",
+    "description": {
+      "es": "Cuando lleves a cabo la acción de atacar, puedes sustituir uno de tus ataques por lanzar una red. Haz objetivo a una criatura que puedas ver a 4,5 m o menos de ti. El objetivo deberá superar una tirada de salvación de Destreza (CD 8 más tu modificador por Destreza y tu bonificador por competencia) o tendrá el estado de apresado hasta que se libere. El objetivo la superará automáticamente si es Enorme o más grande.\n\nPara liberarse, el objetivo o una criatura que esté a 1,5 m o menos de él deberá usar una acción para hacer una prueba de Fuerza (Atletismo) con CD 10; si la supera, la criatura apresada se liberará. Si se destruye la red (CA 10, 5 pg; inmunidad al daño contundente, psíquico y de veneno), también se libera al objetivo y se pone fin al efecto.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-ropas-de-calidad",
+    "slug": "ropas-de-calidad",
+    "name": {
+      "es": "Ropas de calidad",
+      "en": "Fine Clothes"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "15 po",
+    "weight": "3 kg",
+    "description": {
+      "es": "Las ropas de calidad están confeccionadas con telas caras y ornamentadas con detalles elaborados por manos expertas. Algunos eventos y lugares admiten solo a gente que lleve esta indumentaria.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-ropas-de-viaje",
+    "slug": "ropas-de-viaje",
+    "name": {
+      "es": "Ropas de viaje",
+      "en": "Traveler's Clothes"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "2 po",
+    "weight": "2 kg",
+    "description": {
+      "es": "Las ropas de viaje son prendas resistentes y diseñadas para viajar por diversos entornos.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-saco",
+    "slug": "saco",
+    "name": {
+      "es": "Saco",
+      "en": "Sack"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 pc",
+    "weight": "250 g",
+    "description": {
+      "es": "Un saco soporta hasta 15 kg en un volumen de 30 l.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-saquito-de-componentes",
+    "slug": "saquito-de-componentes",
+    "name": {
+      "es": "Saquito de componentes",
+      "en": "Component Pouch"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "25 po",
+    "weight": "1 kg",
+    "description": {
+      "es": "Un saquito de componentes es una bolsa hermética y llena de compartimentos que contienen todos los componentes materiales gratuitos para tus conjuros.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-silbato-de-supervivencia",
+    "slug": "silbato-de-supervivencia",
+    "name": {
+      "es": "Silbato de supervivencia",
+      "en": "Signal Whistle"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 pc",
+    "weight": "—",
+    "description": {
+      "es": "Cuando se sopla como acción de utilizar, un silbato de supervivencia produce un sonido que se puede oír a 180 m de distancia.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-simbolo-sagrado",
+    "slug": "simbolo-sagrado",
+    "name": {
+      "es": "Símbolo sagrado",
+      "en": "Holy Symbol"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "Variable",
+    "weight": "Variable",
+    "description": {
+      "es": "Un símbolo sagrado puede ser uno de los objetos de la tabla “Símbolos sagrados” y está ornamentado o pintado para canalizar la magia divina. Los clérigos o paladines pueden utilizar un símbolo sagrado como canalizador mágico.\n\nLa tabla indica si un símbolo sagrado se debe sostener, llevar puesto o mostrar en tela (como un tabardo o un estandarte) o en un escudo.\n\nSímbolos sagrados (peso, precio):\n• Amuleto (puesto o sostenido): 0,5 kg, 5 po\n• Emblema (en tela o en escudo): —, 5 po\n• Relicario (sostenido): 1 kg, 5 po",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-tienda",
+    "slug": "tienda",
+    "name": {
+      "es": "Tienda",
+      "en": "Tent"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "2 po",
+    "weight": "10 kg",
+    "description": {
+      "es": "En una tienda pueden dormir hasta dos criaturas Pequeñas o Medianas.",
+      "en": "A tent sleeps up to two Small or Medium creatures."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-tinta",
+    "slug": "tinta",
+    "name": {
+      "es": "Tinta",
+      "en": "Ink"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "10 po",
+    "weight": "—",
+    "description": {
+      "es": "La tinta viene en un frasco de 30 ml que basta para escribir unas 500 páginas.",
+      "en": "Ink comes in a 30 ml bottle sufficient to write about 500 pages."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-trampa-para-cazar",
+    "slug": "trampa-para-cazar",
+    "name": {
+      "es": "Trampa para cazar",
+      "en": "Hunting Trap"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 po",
+    "weight": "12,5 kg",
+    "description": {
+      "es": "Como acción de utilizar, puedes poner una trampa para cazar, que consiste en una anilla dentada de acero que se cierra cuando una criatura pisa una placa de presión situada en su centro. La trampa se fija mediante una pesada cadena a cualquier objeto inmóvil, como un árbol o una estaca clavada en el suelo. Si una criatura pisa la placa, deberá superar una tirada de salvación de Destreza con CD 13 o sufrirá 1d4 de daño perforante y su velocidad se reducirá a 0 hasta el principio de su siguiente turno. A partir de ese momento y hasta que la criatura se libere de la trampa, su movimiento se verá limitado por la longitud de la cadena (normalmente 90 cm). Una criatura puede emplear su acción para hacer una prueba de Fuerza (Atletismo) con CD 13 para liberarse a sí misma o a otra criatura que esté a su alcance si la supera. Cada prueba fallida causa 1 de daño perforante a la criatura atrapada.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-tunica",
+    "slug": "tunica",
+    "name": {
+      "es": "Túnica",
+      "en": "Robe"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "2 kg",
+    "description": {
+      "es": "Una túnica tiene un significado vocacional y ceremonial. Algunos eventos y lugares admiten solo a gente que vista una túnica con determinados colores o símbolos.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-utiles-de-escalada",
+    "slug": "utiles-de-escalada",
+    "name": {
+      "es": "Útiles de escalada",
+      "en": "Climber's Kit"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "25 po",
+    "weight": "6 kg",
+    "description": {
+      "es": "Los útiles de escalada incluyen arnés, guantes, pitones y puntas para las botas. Como acción de utilizar, puedes emplear los útiles de escalada para anclarte; cuando lo hagas, no podrás caer más de 7,5 m desde el punto de anclaje ni podrás alejarte más de 7,5 m de ahí si no quitas la sujeción como acción adicional.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-kit-de-sanador",
+    "slug": "kit-de-sanador",
+    "name": {
+      "es": "Útiles de sanador",
+      "en": "Healer's Kit"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 po",
+    "weight": "1,5 kg",
+    "description": {
+      "es": "Los útiles de sanador tienen diez usos. Como acción de utilizar, puedes gastar uno de ellos para estabilizar a una criatura inconsciente que tenga O puntos de golpe sin necesidad de hacer una prueba de Sabiduría (Medicina).",
+      "en": "A healer's kit has ten uses. As a Utilize action, you can expend one use to stabilize an unconscious creature that has 0 hit points without needing a Wisdom (Medicine) check."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-vara",
+    "slug": "vara",
+    "name": {
+      "es": "Vara",
+      "en": "Pole"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 pc",
+    "weight": "3,5 kg",
+    "description": {
+      "es": "Una vara mide 3 m de longitud. Puedes usarla para tocar algo que esté a hasta 3 m de distancia. Si tienes que hacer una prueba de Fuerza (Atletismo) como parte de un salto de altura o longitud, puedes impulsarte con la vara, lo que te dará ventaja en la prueba.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-vela",
+    "slug": "vela",
+    "name": {
+      "es": "Vela",
+      "en": "Candle"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 pc",
+    "weight": "—",
+    "description": {
+      "es": "Durante 1 hora, una vela encendida emite luz brillante en un radio de 1,5 m y luz tenue 1,5 m más allá.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-veneno-basico",
+    "slug": "veneno-basico",
+    "name": {
+      "es": "Veneno básico",
+      "en": "Basic Poison"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "100 po",
+    "weight": "—",
+    "description": {
+      "es": "Como acción adicional, puedes usar un vial de veneno básico para impregnar un arma o hasta tres unidades de munición. Las criaturas que sufran daño cortante o perforante por el arma o munición envenenadas recibirán 1d4 de daño de veneno adicional. Una vez aplicado, el veneno mantiene su efectividad durante 1 minuto o hasta que inflija su daño, lo que ocurra primero.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-vial",
+    "slug": "vial",
+    "name": {
+      "es": "Vial",
+      "en": "Vial"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "1 po",
+    "weight": "—",
+    "description": {
+      "es": "En un vial caben 120 ml de líquido.",
+      "en": ""
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "equipment-yesca",
+    "slug": "yesca",
+    "name": {
+      "es": "Yesquero",
+      "en": "Tinderbox"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "5 pp",
+    "weight": "0,5 kg",
+    "description": {
+      "es": "Un yesquero es un pequeño recipiente que contiene un pedernal, un chispero y yescas (normalmente, tela seca untada en aceite) y se utiliza para encender un fuego. Se necesita una acción adicional para prender con él una antorcha, lámpara, linterna o vela (o cualquier otra cosa con combustible expuesto). Encender cualquier otro tipo de fuego lleva 1 minuto.",
+      "en": "A tinderbox is a small container holding tinder, a flint, and an ignited wick. With it you can light a torch, lamp, lantern, or candle."
     },
     "source": "phb2024"
   }

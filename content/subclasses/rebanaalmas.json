@@ -18,22 +18,55 @@
     {
       "level": 3,
       "name": {
-        "es": "Cuchillas Psíquicas",
+        "es": "Cuchillas psíquicas",
         "en": ""
       },
       "description": {
-        "es": "Puedes hacer que tu poder se manifieste en forma de resplandecientes cuchillas de energía psíquica. Siempre que uses la acción de atacar o hagas un ataque de oportunidad, podrás hacer que aparezca una cuchilla psíquica en tu mano libre y realizar el ataque con esa arma. La cuchilla mágica tiene los siguientes atributos: Categoría de arma: cuerpo a cuerpo sencilla. Daño al acertar: 1d6 de daño psíquico más el modificador por característica usado para la tirada de ataque. Propiedades: arrojadiza (alcance 18/36 m), sutil. Maestría: molestar (puedes usar esta propiedad y no contará para el total de propiedades que puedes usar con Maestría con armas). La cuchilla se desvanecerá inmediatamente después de acertar o fallar contra su objetivo y no dejará ninguna marca aunque le inflija daño. Tras atacar con la cuchilla en tu turno, puedes realizar un ataque cuerpo a cuerpo o a distancia con una segunda cuchilla psíquica como acción adicional en el mismo turno si tu otra mano está libre para crearla. El dado de daño de este ataque extra es 1d4, en vez de 1d6.",
+        "es": "Puedes hacer que tu poder se manifieste en forma de resplandecientes cuchillas de energía psíquica. Siempre que uses la acción de atacar o hagas un ataque de oportunidad, podrás hacer que aparezca una cuchilla psíquica en tu mano libre y realizar el ataque con esa arma. La cuchilla mágica tiene los siguientes atributos: Categoría de arma: cuerpo a cuerpo sencilla. Daño al acertar: 1d6 de daño psíquico más el modificador por característica usado para la tirada de ataque. Propiedades: arrojadiza (alcance 18/36 m), sutil. Maestría: molestar (puedes usar esta propiedad y no contará para el total de propiedades que puedes usar con Maestría con armas). La cuchilla se desvanecerá inmediatamente después de acertar o fallar contra su objetivo y no dejará ninguna marca aunque le inflija daño.\n\nTras atacar con la cuchilla en tu turno, puedes realizar un ataque cuerpo a cuerpo o a distancia con una segunda cuchilla psíquica como acción adicional en el mismo turno si tu otra mano está libre para crearla. El dado de daño de este ataque extra es 1d4, en vez de 1d6.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Poder Psiónico",
+        "es": "Poder psiónico",
         "en": ""
       },
       "description": {
-        "es": "Albergas una fuente de energía psiónica en tu interior. Esta se representa mediante dados de energía psiónica, que alimentan ciertos poderes que tienes por esta subclase. La tabla “Dados de energía del rebanaalmas” muestra la cantidad de dados que tienes cuando alcanzas ciertos niveles de pícaro y el tamaño del dado. DADOS DE ENERGÍA DEL REBANAALMAS Nivel de pícaro Tamaño del dado Cantidad 3 d6 4 5 d8 6 9 de 8 1 d10 3 1 di0 10 17 d12 12",
+        "es": "Albergas una fuente de energía psiónica en tu interior. Esta se representa mediante dados de energía psiónica, que alimentan ciertos poderes que tienes por esta subclase. La tabla “Dados de energía del rebanaalmas” muestra la cantidad de dados que tienes cuando alcanzas ciertos niveles de pícaro y el tamaño del dado. Nivel de pícaro Tamaño del dado Cantidad Cualquier rasgo de esta subclase que emplee dados de energía psiónica utiliza solamente los dados de esta subclase. Algunos de tus poderes gastan un dado de energía psiónica, tal y como se especifica en la correspondiente descripción, por lo que no podrás usar un poder que requiera emplear un dado de energía psiónica si ya los has gastado todos.\n\nRecuperas uno de tus dados de energía psiónica tras finalizar un descanso corto y todos tras finalizar un descanso largo.\n\nDon psirreforzado. Si fallas una prueba de característica usando una habilidad o una herramienta en la que seas competente, podrás tirar un dado de energía psiónica y sumar el resultado a la prueba, lo que puede convertir un fallo en un éxito. El dado se gasta solo si la tirada tiene éxito.\n\nSusurros psíquicos. Puedes establecer comunicación telepática con otras criaturas. Como acción de magia, elige una o más criaturas que puedas ver, hasta una cantidad igual a tu bonificador por competencia, y luego tira un dado de energía psiónica. Durante un número de horas igual al resultado, las criaturas elegidas podrán hablar contigo telepáticamente y tú podrás hablar telepáticamente con ellas. Para enviar o recibir un mensaje (no requiere acción), la criatura en cuestión y tú debéis estar a 1,5 km o menos de distancia. Una criatura puede finalizar el enlace telepático en cualquier momento (no requiere acción).\n\nLa primera vez que utilices este poder tras cada descanso largo, no gastarás el dado de energía psiónica. El resto de veces que uses el poder, gastarás el dado.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Cuchillas del alma",
+        "en": ""
+      },
+      "description": {
+        "es": "Ahora puedes usar los siguientes poderes con tus cuchillas psíquicas.\n\nGolpes teledirigidos. Si realizas una tirada de ataque con tu cuchilla psíquica y fallas, podrás tirar un dado de energía psiónica y sumar el número obtenidoa la tirada de ataque. Si eso hace que el ataque acierte, gastarás el dado.\n\nTeletransporte psíquico. Como acción adicional, manifiestas una cuchilla psíquica, gastas un dado de energía psiónica y lo tiras, y lanzas la cuchilla a un espacio sin ocupar que puedas ver a hasta una cantidad de metros igual a 3 veces el resultado. Luego te teletransportarás a ese espacio y la cuchilla desparecerá.",
+        "en": ""
+      }
+    },
+    {
+      "level": 13,
+      "name": {
+        "es": "Velo psíquico",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes tejer un velo de interferencias psíquicas para enmascararte. Como acción de magia, obtienes el estado de invisible durante 1 hora o hasta que disipes el efecto (no requiere acción). Esta invisibilidad terminará inmediatamente si infliges daño a una criatura o si obligas a una criatura a realizar una tirada de salvación.\n\nCuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes un dado de energía psiónica (no requiere acción) para restablecer su uso.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Desgarro mental",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes pegar un tajo a la mente de una criatura con tus cuchillas psíquicas. Cuando uses tus cuchillas psíquicas para infligir daño de Ataque furtivo a una criatura, podrás obligar a ese objetivo a realizar una tirada de salvación de Sabiduría (CD 8 más tu modificador por Destreza y tu bonificador por competencia). Si la falla, el objetivo tendrá el estado de aturdido durante 1 minuto. El objetivo aturdido repetirá la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.\n\nCuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes tres dados de energía psiónica (no requiere acción) para restablecer su uso.",
         "en": ""
       }
     }

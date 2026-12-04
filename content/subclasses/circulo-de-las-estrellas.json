@@ -18,22 +18,55 @@
     {
       "level": 3,
       "name": {
-        "es": "Forma Estelar",
+        "es": "Forma estelar",
         "en": ""
       },
       "description": {
-        "es": "Como acción adicional, puedes gastar un uso de tu rasgo Forma salvaje para adoptar una forma estelar en lugar de transformarte en una bestia. Mientras estés en tu forma estelar, sigues teniendo el mismo perfil, pero tu cuerpo se vuelve luminoso: tus articulaciones resplandecen como estrellas y están conectadas por líneas brillantes, como en un mapa estelar. Esta forma emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. La forma dura 10 minutos y termina antes de tiempo si la cancelas (no requiere acción), si tienes el estado de incapacitado, si mueres o si vuelves a usar este rasgo. Siempre que adoptes tu forma estelar, elige cuál de las siguientes constelaciones brillará en tu cuerpo; en función de tu elección, gozarás de ciertos beneficios mientras dure la forma: Arquero. En tu cuerpo aparece una constelación con forma de arquero. Cuando activas esta forma y como acción adicional en tus turnos siguientes mientras dure, puedes realizar un ataque de conjuro a distancia con el que lanzas una flecha luminosa a una criatura a 18 m o menos de ti. Si acierta, el ataque causará una cantidad de daño radiante igual a 148 más tu modificador por Sabiduría. Cáliz. En tu cuerpo aparece una constelación con forma de cáliz de vida. Siempre que gastes un espacio de conjuro para lanzar un conjuro que haga recuperar puntos de golpe a una criatura, tú u otra criatura a 9 m o menos de ti podréis recuperar una cantidad de puntos de golpe igual a 148 más tu modificador por Sabiduría. Dragón. En tu cuerpo aparece una constelación con forma de un sabio dragón. Cuando hagas una prueba de Inteligencia o Sabiduría o una tirada de salvación de Constitución para mantener la concentración, podrás sustituir un resultado de 9 o menos en el d20 por un 10.",
+        "es": "Como acción adicional, puedes gastar un uso de tu rasgo Forma salvaje para adoptar una forma estelar en lugar de transformarte en una bestia.\n\nMientras estés en tu forma estelar, sigues teniendo el mismo perfil, pero tu cuerpo se vuelve luminoso: tus articulaciones resplandecen como estrellas y están conectadas por líneas brillantes, como en un mapa estelar. Esta forma emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. La forma dura 10 minutos y termina antes de tiempo si la cancelas (no requiere acción), si tienes el estado de incapacitado, si mueres o si vuelves a usar este rasgo.\n\nSiempre que adoptes tu forma estelar, elige cuál de las siguientes constelaciones brillará en tu cuerpo; en función de tu elección, gozarás de ciertos beneficios mientras dure la forma:\n\nArquero. En tu cuerpo aparece una constelación con forma de arquero. Cuando activas esta forma y como acción adicional en tus turnos siguientes mientras dure, puedes realizar un ataque de conjuro a distancia con el que lanzas una flecha luminosa a una criatura a 18 m o menos de ti. Si acierta, el ataque causará una cantidad de daño radiante igual a 1d8 más tu modificador por Sabiduría.\n\nCáliz. En tu cuerpo aparece una constelación con forma de cáliz de vida. Siempre que gastes un espacio de conjuro para lanzar un conjuro que haga recuperar puntos de golpe a una criatura, tú u otra criatura a 9 m o menos de ti podréis recuperar una cantidad de puntos de golpe igual a 1d8 más tu modificador por Sabiduría.\n\nDragón. En tu cuerpo aparece una constelación con forma de un sabio dragón. Cuando hagas una prueba de Inteligencia o Sabiduría o una tirada de salvación de Constitución para mantener la concentración, podrás sustituir un resultado de 9 o menos en el d20 por un 10.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Mapa Estelar",
+        "es": "Mapa estelar",
         "en": ""
       },
       "description": {
-        "es": "Has creado un mapa estelar como parte de tus estudios del firmamento. Es un objeto Diminuto y puedes utilizarlo como canalizador mágico para tus conjuros de druida. Escoge su forma de entre las opciones de la tabla “Mapa estelar” o tira un dado para decidirlo. Mientras sostienes el mapa, tienes los conjuros guía y saeta guía preparados, y puedes lanzar saeta guía sin gastar un espacio de conjuro. Puedes lanzarlo de esa forma una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo. Si pierdes el mapa, puedes realizar una ceremonia de 1 hora para crear un sustituto mágicamente. Esta ceremonia se puede llevar a cabo durante un descanso corto o largo y destruye el mapa anterior.",
+        "es": "Has creado un mapa estelar como parte de tus estudios del firmamento. Es un objeto Diminuto y puedes utilizarlo como canalizador mágico para tus conjuros de druida. Escoge su forma de entre las opciones de la tabla “Mapa estelar” o tira un dado para decidirlo.\n\nMientras sostienes el mapa, tienes los conjuros guía y saeta guía preparados, y puedes lanzar saeta guía sin gastar un espacio de conjuro. Puedes lanzarlo de esa forma una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo.\n\nSi pierdes el mapa, puedes realizar una ceremonia de 1 hora para crear un sustituto mágicamente. Esta ceremonia se puede llevar a cabo durante un descanso corto o largo y destruye el mapa anterior.\n\n1d6 Forma del mapa 1 Un pergamino donde están representadas las constelaciones 2 Unatablilla de piedra perforada con pequeños agujeros 3 Lapiel de un oso lechuza en la que hay símbolos estelares grabados 4 Un conjunto de mapas encuadernados con una cubierta de ébano 5 Un cristal decorado con patrones de estrellas 6 Un disco de cristal con grabados de constelaciones",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Presagio cósmico",
+        "en": ""
+      },
+      "description": {
+        "es": "Tras finalizar un descanso largo, puedes consultar tu mapa estelar para tener un presagio y tirar un dado. Hasta que finalices tu próximo descanso largo, dispondrás de una reacción especial que dependerá de si sacaste un número par o impar en la tirada:\n\nDesdicha (impar). Cuando una criatura que puedas ver a 9 mo menos de ti vaya a hacer una prueba con d20, puedes llevar a cabo una reacción para tirar 1d6 y restar el resultado al total.\n\nFortuna (par). Cuando una criatura que puedas ver a 9 m o menos de ti vaya a hacer una prueba con d20, puedes llevar a cabo una reacción para tirar 1d6 y sumar el resultado al total. Puedes usar esta reacción una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Constelaciones centelleantes",
+        "en": ""
+      },
+      "description": {
+        "es": "Las constelaciones de tu rasgo Forma estelar mejoran. El 1d8 del arquero y el cáliz se convierte en 2d8 y, mientras el dragón está activo, tienes una velocidad volando de 6 m y puedes levitar.\n\nAdemás, al principio de cada uno de tus turnos, mientras estés en tu forma estelar, podrás cambiar la constelación que brilla en tu cuerpo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Colmado de luz estelar",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras estés en tu forma estelar, te vuelves parcialmente incorpóreo, lo que te da resistencia al daño contundente, cortante y perforante.",
         "en": ""
       }
     }

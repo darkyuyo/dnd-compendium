@@ -110,6 +110,8 @@ export const ClassSchema = z.object({
   armor: LocalizedStringSchema,
   weapons: LocalizedStringSchema,
   skills: LocalizedStringSchema,
+  tools: LocalizedStringSchema.optional(),
+  startingEquipment: LocalizedStringSchema.optional(),
   description: LocalizedStringSchema,
   features: z.array(ClassFeatureSchema).default([]),
   source: SourceSchema,

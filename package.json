@@ -12,6 +12,9 @@
     "parse:all": "tsx scripts/parse-all-from-raw.ts",
     "reparse:phb-core": "tsx scripts/reparse-phb-core.ts",
     "reparse:species-subclasses": "tsx scripts/reparse-phb-species-subclasses.ts",
+    "reparse:spells": "tsx scripts/reparse-phb-spells.ts",
+    "reparse:classes": "tsx scripts/reparse-phb-classes.ts",
+    "reparse:gear": "tsx scripts/reparse-phb-gear.ts",
     "fill:i18n": "tsx scripts/fill-missing-translations.ts",
     "content:validate": "tsx scripts/curate-from-raw.ts validate-all"
   },

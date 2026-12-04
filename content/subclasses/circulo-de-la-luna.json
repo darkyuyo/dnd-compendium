@@ -11,51 +11,62 @@
     "en": "Druid"
   },
   "description": {
-    "es": "Adopta formas de animales para proteger la naturaleza. Los druidas del círculo de la luna utilizan la magia lunar para transformarse. Su orden se reúne bajo la luz de la luna para intercambiar noticias y realizar ritos. Los druidas de este círculo son tan mutables como la propia luna y podrían acechar bajo la forma de grandes felinos una noche, sobrevolar las copas de los árboles como águilas al día siguiente y luego abrirse paso por el sotobosque convertidos en osos para expulsar a un monstruo invasor. La naturaleza salvaje recorre las venas de estos druidas.",
+    "es": "Adopta formas de animales para proteger la naturaleza. Los druidas del círculo de la luna utilizan la magia lunar para transformarse. Su orden se reúne bajo la luz de la luna para intercambiar noticias y realizar ritos.\n\nLos druidas de este círculo son tan mutables como la propia luna y podrían acechar bajo la forma de grandes felinos una noche, sobrevolar las copas de los árboles como águilas al día siguiente y luego abrirse paso por el sotobosque convertidos en osos para expulsar a un monstruo invasor. La naturaleza salvaje recorre las venas de estos druidas.",
     "en": ""
   },
   "features": [
     {
       "level": 3,
       "name": {
-        "es": "Conjuros del Círculo",
+        "es": "Conjuros del círculo",
         "en": ""
       },
       "description": {
-        "es": "DE LA LUNA Cuando alcances un nivel de druida especificado en la tabla “Conjuros del círculo de la luna”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Además, puedes lanzar los conjuros de este rasgo mientras utilizas tu Forma salvaje. CONJUROS DEL CÍRCULO DE LA LUNA Nivel de druida Conjuros preparados 3 Curar heridas, rayo de luna, voluta estelar > Conjurar animales 7 Fuente de luz lunar 9 Curar heridas en masa",
+        "es": "Cuando alcances un nivel de druida especificado en la tabla “Conjuros del círculo de la luna”, a partir de entonces siempre tendrás preparados los conjuros que se indican.\n\nAdemás, puedes lanzar los conjuros de este rasgo mientras utilizas tu Forma salvaje. Nivel de druida Conjuros preparados 3 Curar heridas, rayo de luna, voluta estelar > Conjurar animales 7 Fuente de luz lunar 9 Curar heridas en masa",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Formas del Círculo",
+        "es": "Formas del círculo",
         "en": ""
       },
       "description": {
-        "es": "Puedes canalizar la magia lunar cuando usas tu Forma salvaje, lo que te proporciona los siguientes beneficios: Valor de desafío. El valor de desafío máximo de la forma es igual a tu nivel de druida dividido entre 3 (redondeando hacia abajo). Clase de armadura. Hasta que abandones la forma, tu CA será igual a 13 más tu modificador por Sabiduría si ese total es superior a la CA de la bestia. Puntos de golpe temporales. Obtienes una cantidad de puntos de golpe temporales igual al triple de tu nivel de druida.",
+        "es": "Puedes canalizar la magia lunar cuando usas tu Forma salvaje, lo que te proporciona los siguientes beneficios:\n\nValor de desafío. El valor de desafío máximo de la forma es igual a tu nivel de druida dividido entre 3 (redondeando hacia abajo).\n\nClase de armadura. Hasta que abandones la forma, tu CA será igual a 13 más tu modificador por Sabiduría si ese total es superior a la CA de la bestia.\n\nPuntos de golpe temporales. Obtienes una cantidad de puntos de golpe temporales igual al triple de tu nivel de druida.",
         "en": ""
       }
     },
     {
       "level": 6,
       "name": {
-        "es": "Formas del Círculo Mejoradas",
+        "es": "Formas del círculo mejoradas",
         "en": ""
       },
       "description": {
-        "es": "Mientras utilices tu Forma salvaje, obtienes los siguientes beneficios. Resplandor lunar. Todos los ataques que hagas mientras utilices tu Forma salvaje pueden causar su tipo de daño normal o daño radiante. Tomas esta decisión cada vez que aciertes con esos ataques. Aguante aumentado. Puedes sumar tu modificador por Sabiduría a tus tiradas de salvación de Constitución.",
+        "es": "Mientras utilices tu Forma salvaje, obtienes los siguientes beneficios.\n\nResplandor lunar. Todos los ataques que hagas mientras utilices tu Forma salvaje pueden causar su tipo de daño normal o daño radiante. Tomas esta decisión cada vez que aciertes con esos ataques.\n\nAguante aumentado. Puedes sumar tu modificador por Sabiduría a tus tiradas de salvación de Constitución.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Paso de la luz lunar",
+        "en": ""
+      },
+      "description": {
+        "es": "Te transportas mágicamente y reapareces en medio de un destello de luz lunar. Como acción adicional, te teletransportas hasta 9 m a un espacio sin ocupar que puedas ver y tienes ventaja en la siguiente tirada de ataque que hagas antes de que finalice este turno.\n\nPuedes usar este rasgo una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo. También puedes recuperar usos gastando un espacio de conjuro de nivel 2 o superior por cada uso que quieras recuperar (no requiere acción).",
         "en": ""
       }
     },
     {
       "level": 14,
       "name": {
-        "es": "Forma Lunar",
+        "es": "Forma lunar",
         "en": ""
       },
       "description": {
-        "es": "El poder de la luna te envuelve y te otorga los siguientes beneficios. Luz lunar compartida. Siempre que emplees tu Paso de la luz lunar, podrás teletransportar también a una criatura voluntaria. Esa criatura deberá encontrarse a 3'm o menos de ti y la teletransportarás a un espacio sin ocupar que puedas ver a 3 m o menos de tu espacio de destino. SUBCLASE DEL CÍRCULO DE LA LUNA ec| 3 SUBCLASE DEL",
+        "es": "El poder de la luna te envuelve y te otorga los siguientes beneficios.\n\nLuz lunar compartida. Siempre que emplees tu Paso de la luz lunar, podrás teletransportar también a una criatura voluntaria. Esa criatura deberá encontrarse a 3'm o menos de ti y la teletransportarás a un espacio sin ocupar que puedas ver a 3 m o menos de tu espacio de destino. ec| Resplandor lunar mejorado. Una vez por turno, puedes causar 2d10 de daño radiante adicional a un objetivo al que aciertes con un ataque mientras utilizas tu Forma salvaje.",
         "en": ""
       }
     }

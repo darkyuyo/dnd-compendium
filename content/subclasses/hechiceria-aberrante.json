@@ -11,36 +11,36 @@
     "en": "Sorcerer"
   },
   "description": {
-    "es": "Emplea un poder psiónico antinatural. Una influencia alienígena ha atrapado tu mente entre sus zarcillos, otorgándote poder psiónico. Ahora puedes tocar otras mentes con ese poder y alterar el mundo que te rodea. ¿Conseguirás que este poder brille como una baliza de esperanza que marque el camino a los demás? ¿O sembrarás el terror entre quienes sientan la puñalada de tu mente? Quizá un viento psíquico del Plano Astral te insufló energía psiónica o sufriste una exposición a la influencia distorsionadora del Reino Lejano. Otra opción es que te implantaran un renacuajo de azotamentes, pero la ceremorfosis nunca llegó a completarse y ahora su poder psiónico es tuyo. Sea cual sea el origen de este poder, tu mente arde con él.",
+    "es": "Emplea un poder psiónico antinatural. Una influencia alienígena ha atrapado tu mente entre sus zarcillos, otorgándote poder psiónico. Ahora puedes tocar otras mentes con ese poder y alterar el mundo que te rodea. ¿Conseguirás que este poder brille como una baliza de esperanza que marque el camino a los demás? ¿O sembrarás el terror entre quienes sientan la puñalada de tu mente?\n\nQuizá un viento psíquico del Plano Astral te insufló energía psiónica o sufriste una exposición a la influencia distorsionadora del Reino Lejano. Otra opción es que te implantaran un renacuajo de azotamentes, pero la ceremorfosis nunca llegó a completarse y ahora su poder psiónico es tuyo. Sea cual sea el origen de este poder, tu mente arde con él.",
     "en": ""
   },
   "features": [
     {
       "level": 3,
       "name": {
-        "es": "Conjuros Psiónicos",
+        "es": "Conjuros psiónicos",
         "en": ""
       },
       "description": {
-        "es": "Cuando alcances un nivel de hechicero especificado en la tabla “Conjuros psiónicos”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS PSIÓNICOS Nivel de hechicero Conjuros E Brazos de Hadar, calmar emociones, detectar pensamientos, fragmento mental, susurros discordantes 5 Hambre de Hadar, recado Y Invocar aberración, tentáculos negros de Evard 9 Enlace telepático de Rary, telequinesis",
+        "es": "Cuando alcances un nivel de hechicero especificado en la tabla “Conjuros psiónicos”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de hechicero Conjuros E Brazos de Hadar, calmar emociones, detectar pensamientos, fragmento mental, susurros discordantes 5 Hambre de Hadar, recado Y Invocar aberración, tentáculos negros de Evard 9 Enlace telepático de Rary, telequinesis",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Habla Telepática",
+        "es": "Habla telepática",
         "en": ""
       },
       "description": {
-        "es": "Puedes establecer una conexión telepática con la mente de otra criatura. Como acción adicional, elige una criatura que puedas ver a 9 m o menos de ti. La criatura elegida y tú podréis comunicaros telepáticamente mientras estéis a una distancia máxima igual a 1,5 km x tu modificador por Carisma (mínimo de 1,5 km). Para entenderos, debéis emplear mentalmente un idioma que ambos conozcáis. La conexión telepática dura un número de minutos igual a tu nivel de hechicero. Terminará antes de tiempo si usas esta capacidad para establecer una conexión con otra criatura.",
+        "es": "Puedes establecer una conexión telepática con la mente de otra criatura. Como acción adicional, elige una criatura que puedas ver a 9 m o menos de ti. La criatura elegida y tú podréis comunicaros telepáticamente mientras estéis a una distancia máxima igual a 1,5 km x tu modificador por Carisma (mínimo de 1,5 km). Para entenderos, debéis emplear mentalmente un idioma que ambos conozcáis.\n\nLa conexión telepática dura un número de minutos igual a tu nivel de hechicero. Terminará antes de tiempo si usas esta capacidad para establecer una conexión con otra criatura.",
         "en": ""
       }
     },
     {
       "level": 6,
       "name": {
-        "es": "Defensas Psíquicas",
+        "es": "Defensas psíquicas",
         "en": ""
       },
       "description": {
@@ -51,7 +51,7 @@
     {
       "level": 6,
       "name": {
-        "es": "Hechicería Psiónica",
+        "es": "Hechicería psiónica",
         "en": ""
       },
       "description": {
@@ -62,22 +62,22 @@
     {
       "level": 14,
       "name": {
-        "es": "Revelación en Carne",
+        "es": "Revelación en carne",
         "en": ""
       },
       "description": {
-        "es": "Puedes desatar la aberrante verdad que se esconde en tu interior. Como acción adicional, puedes gastar 1 o más puntos de hechicería para alterar mágicamente tu cuerpo durante 10 minutos. Por cada punto de hechicería que gastes, obtienes uno de los siguientes beneficios, a tu elección, y sus efectos duran hasta que la alteración finalice. Adaptación acuática. Obtienes una velocidad nadando igual al doble de tu velocidad y puedes respirar bajo el agua. Te crecen branquias en el cuello o se te despliegan tras las orejas, y te salen membranas entre los dedos o te brotan cilios que se retuercen. Movimiento anélido. Tu cuerpo, junto con cualquier equipo que vistas o lleves contigo, se vuelve baboso y maleable. Puedes colarte por cualquier espacio hasta de 2,5 cm de ancho y puedes gastar 1,5 m de movimiento para escapar de limitaciones no mágicas o del estado de agarrado. Ver lo invisible. Puedes ver a cualquier criatura invisible que esté a 18 m o menos de ti que no esté tras una cobertura completa. Además, tus ojos se vuelven negros o se convierten en zarcillos sensoriales serpenteantes. Vuelo brillante. Obtienes una velocidad volando igual a tu velocidad y puedes levitar. Cuando vuelas, tu piel resplandece recubierta de mucosa o luz espectral.",
+        "es": "Puedes desatar la aberrante verdad que se esconde en tu interior. Como acción adicional, puedes gastar 1 o más puntos de hechicería para alterar mágicamente tu cuerpo durante 10 minutos. Por cada punto de hechicería que gastes, obtienes uno de los siguientes beneficios, a tu elección, y sus efectos duran hasta que la alteración finalice.\n\nAdaptación acuática. Obtienes una velocidad nadando igual al doble de tu velocidad y puedes respirar bajo el agua. Te crecen branquias en el cuello o se te despliegan tras las orejas, y te salen membranas entre los dedos o te brotan cilios que se retuercen.\n\nMovimiento anélido. Tu cuerpo, junto con cualquier equipo que vistas o lleves contigo, se vuelve baboso y maleable. Puedes colarte por cualquier espacio hasta de 2,5 cm de anchoy puedes gastar 1,5 m de movimiento para escapar de limitaciones no mágicas o del estado de agarrado.\n\nVer lo invisible. Puedes ver a cualquier criatura invisible que esté a 18 m o menos de ti que no esté tras una cobertura completa. Además, tus ojos se vuelven negros o se convierten en zarcillos sensoriales serpenteantes.\n\nVuelo brillante. Obtienes una velocidad volando igual a tu velocidad y puedes levitar. Cuando vuelas, tu piel resplandece recubierta de mucosa o luz espectral.",
         "en": ""
       }
     },
     {
       "level": 18,
       "name": {
-        "es": "Implosión Deformadora",
+        "es": "Implosión deformadora",
         "en": ""
       },
       "description": {
-        "es": "Puedes desencadenar una anomalía que distorsiona el espacio. Como acción de magia, te teletransportas a un espacio sin ocupar que puedas ver a 36 m o menos de ti. Inmediatamente después de que desaparezcas, cada criatura que esté a 9 m o menos del espacio que hayas abandonado deberá realizar una tirada de salvación de Fuerza contra tu CD de salvación de conjuros. Si la falla, recibirá 3d10 de daño de fuerza y será arrastrada directamente al espacio que hayas abandonado, acabando en un espacio sin ocupar lo más cercano posible a tu espacio anterior. Si la supera, solo sufrirá la mitad de ese daño. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes 5 puntos de hechicería (no requiere acción) para restablecer su uso.",
+        "es": "Puedes desencadenar una anomalía que distorsiona el espacio. Como acción de magia, te teletransportas a un espacio sin ocupar que puedas ver a 36 m o menos de ti. Inmediatamente después de que desaparezcas, cada criatura que esté a 9 m o menos del espacio que hayas abandonado deberá realizar una tirada de salvación de Fuerza contra tu CD de salvación de conjuros. Si la falla, recibirá 3d10 de daño de fuerza y será arrastrada directamente al espacio que hayas abandonado, acabando en un espacio sin ocupar lo más cercano posible a tu espacio anterior. Si la supera, solo sufrirá la mitad de ese daño.\n\nCuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes 5 puntos de hechicería (no requiere acción) para restablecer su uso.",
         "en": ""
       }
     }

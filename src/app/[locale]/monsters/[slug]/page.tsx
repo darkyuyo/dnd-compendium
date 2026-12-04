@@ -27,7 +27,7 @@ export default async function MonsterDetailPage({ params }: Props) {
       </Link>
       <StatBlock monster={monster} locale={locale} />
       {monster.description ? (
-        <p className="text-[var(--muted)]">{t(monster.description, locale)}</p>
+        <p className="text-[var(--muted)] whitespace-pre-line">{t(monster.description, locale)}</p>
       ) : null}
     </div>
   );

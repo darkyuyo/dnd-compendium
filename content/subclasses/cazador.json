@@ -18,18 +18,18 @@
     {
       "level": 3,
       "name": {
-        "es": "El Cazador y la Presa",
+        "es": "El cazador y la presa",
         "en": ""
       },
       "description": {
-        "es": "Obtienes una de las siguientes opciones de este rasgo, a tu elección. Tras finalizar un descanso corto o largo, puedes cambiar la opción elegida por la otra. Azote de colosos. Tu tenacidad puede agotar incluso a los enemigos más resistentes. Cuando aciertes a una criatura con un arma, esta inflige 1d8 de daño adicional si el objetivo no tiene todos sus puntos de golpe. Solo puedes infligir este daño adicional una vez por turno. Destructor de hordas. Una vez en cada uno de tus turnos, cuando hagas un ataque con un arma, puedes realizar otro con la misma arma contra una criatura distinta que se encuentre a 1,5 m o menos del objetivo original si no la has atacado este turno y está dentro del alcance del arma.",
+        "es": "Obtienes una de las siguientes opciones de este rasgo, a tu elección. Tras finalizar un descanso corto o largo, puedes cambiar la opción elegida por la otra.\n\nAzote de colosos. Tu tenacidad puede agotar incluso a los enemigos más resistentes. Cuando aciertes a una criatura con un arma, esta inflige 1d8 de daño adicional si el objetivo no tiene todos sus puntos de golpe. Solo puedes infligir este daño adicional una vez por turno.\n\nDestructor de hordas. Una vez en cada uno de tus turnos, cuando hagas un ataque con un arma, puedes realizar otro con la misma arma contra una criatura distinta que se encuentre a 1,5 m o menos del objetivo original si no la has atacado este turno y está dentro del alcance del arma.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Sabiduría del Cazador",
+        "es": "Sabiduría del cazador",
         "en": ""
       },
       "description": {
@@ -40,18 +40,29 @@
     {
       "level": 7,
       "name": {
-        "es": "Tácticas Defensivas",
+        "es": "Tácticas defensivas",
         "en": ""
       },
       "description": {
-        "es": "Obtienes una de las siguientes opciones de este rasgo, a tu elección. Tras finalizar un descanso corto o largo, puedes cambiar la opción elegida por la otra. Defensa contra ataques múltiples. Cuando una criatura te acierte con una tirada de ataque, esa criatura tendrá desventaja en todas las demás tiradas de ataque contra ti este turno. Escapar de la horda. Los ataques de oportunidad tienen desventaja contra ti. NriveEL 11: EL CAZADOR EXPERTO Y LA PRESA Una vez por turno, cuando inflijas daño a una criatura que tenga tu marca del cazador, también puedes hacer el daño adicional del conjuro a una criatura distinta que puedas ver a 9 m o menos de la primera criatura.",
+        "es": "Obtienes una de las siguientes opciones de este rasgo, a tu elección. Tras finalizar un descanso corto o largo, puedes cambiar la opción elegida por la otra.\n\nDefensa contra ataques múltiples. Cuando una criatura te acierte con una tirada de ataque, esa criatura tendrá desventaja en todas las demás tiradas de ataque contra ti este turno.\n\nEscapar de la horda. Los ataques de oportunidad tienen desventaja contra ti.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "El cazador experto y la presa",
+        "en": ""
+      },
+      "description": {
+        "es": "Una vez por turno, cuando inflijas daño a una criatura que tenga tu marca del cazador, también puedes hacer el daño adicional del conjuro a una criatura distinta que puedas ver a 9 m o menos de la primera criatura.",
         "en": ""
       }
     },
     {
       "level": 15,
       "name": {
-        "es": "Defensa de Cazador Experto",
+        "es": "Defensa de cazador experto",
         "en": ""
       },
       "description": {

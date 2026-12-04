@@ -31,7 +31,7 @@ export default async function FeatDetailPage({ params }: Props) {
             <strong>{feats("prerequisite")}:</strong> {t(feat.prerequisite, locale)}
           </p>
         ) : null}
-        <p className="mt-4 leading-relaxed">{t(feat.description, locale)}</p>
+        <p className="mt-4 leading-relaxed whitespace-pre-line">{t(feat.description, locale)}</p>
       </article>
     </div>
   );

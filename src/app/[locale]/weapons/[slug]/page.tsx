@@ -59,7 +59,7 @@ export default async function WeaponDetailPage({ params }: Props) {
           </p>
         ) : null}
         {weapon.description ? (
-          <p className="mt-4 leading-relaxed">{t(weapon.description, locale)}</p>
+          <p className="mt-4 leading-relaxed whitespace-pre-line">{t(weapon.description, locale)}</p>
         ) : null}
       </article>
     </div>

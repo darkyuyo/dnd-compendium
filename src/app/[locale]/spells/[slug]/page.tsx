@@ -62,7 +62,7 @@ export default async function SpellDetailPage({ params }: Props) {
           </div>
         </dl>
 
-        <div className="mt-6 border-t border-[var(--border)] pt-4 leading-relaxed">
+        <div className="mt-6 border-t border-[var(--border)] pt-4 leading-relaxed whitespace-pre-line">
           {t(spell.description, locale)}
         </div>
 

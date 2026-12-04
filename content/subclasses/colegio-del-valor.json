@@ -18,44 +18,44 @@
     {
       "level": 3,
       "name": {
-        "es": "Entrenamiento Marcial",
+        "es": "Entrenamiento marcial",
         "en": ""
       },
       "description": {
-        "es": "Ganas competencia con armas marciales y entrenamiento con armaduras medias y escudos. Además, puedes utilizar un arma sencilla o marcial como canalizador mágico para lanzar tus conjuros de bardo.",
+        "es": "Ganas competencia con armas marciales y entrenamiento con armaduras medias y escudos.\n\nAdemás, puedes utilizar un arma sencilla o marcial como canalizador mágico para lanzar tus conjuros de bardo.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Inspiración en Combate",
+        "es": "Inspiración en combate",
         "en": ""
       },
       "description": {
-        "es": "Puedes emplear tu ingenio para cambiar las tornas de la batalla. Una criatura que tenga uno de tus dados de Inspiración bárdica podrá usarlo para lograr uno de los siguientes efectos. Defensa. Cuando una tirada de ataque acierte a la criatura, esta podrá usar su reacción para tirar el dado de Inspiración bárdica y sumar el resultado a su CA contra ese ataque, lo que podría hacer que falle. Ofensiva. Inmediatamente después de que la criatura acierte a un objetivo con una tirada de ataque, podrá tirar el dado de Inspiración bárdica y sumar el resultado al daño del ataque contra el objetivo.",
+        "es": "Puedes emplear tu ingenio para cambiar las tornas de la batalla. Una criatura que tenga uno de tus dados de Inspiración bárdica podrá usarlo para lograr uno de los siguientes efectos.\n\nDefensa. Cuando una tirada de ataque acierte a la criatura, esta podrá usar su reacción para tirar el dado de Inspiración bárdica y sumar el resultado a su CA contra ese ataque, lo que podría hacer que falle.\n\nOfensiva. Inmediatamente después de que la criatura acierte a un objetivo con una tirada de ataque, podrá tirar el dado de Inspiración bárdica y sumar el resultado al daño del ataque contra el objetivo.",
         "en": ""
       }
     },
     {
       "level": 6,
       "name": {
-        "es": "Ataque Adicional",
+        "es": "Ataque adicional",
         "en": ""
       },
       "description": {
-        "es": "Cuando lleves a cabo la acción de atacar en tu turno, podrás hacer dos ataques en lugar de uno. Además, podrás lanzar uno de tus trucos que tenga un tiempo de lanzamiento de una acción en vez de realizar uno de esos ataques.",
+        "es": "Cuando lleves a cabo la acción de atacar en tu turno, podrás hacer dos ataques en lugar de uno.\n\nAdemás, podrás lanzar uno de tus trucos que tenga un tiempo de lanzamiento de una acción en vez de realizar uno de esos ataques.",
         "en": ""
       }
     },
     {
       "level": 14,
       "name": {
-        "es": "Magia de Batalla",
+        "es": "Magia de batalla",
         "en": ""
       },
       "description": {
-        "es": "Tras lanzar un conjuro que tenga un tiempo de lanzamiento de una acción, podrás hacer un ataque con un arma como acción adicional. SUBCLASE DEL COLEGIO DEL VALOR",
+        "es": "Tras lanzar un conjuro que tenga un tiempo de lanzamiento de una acción, podrás hacer un ataque con un arma como acción adicional.",
         "en": ""
       }
     }

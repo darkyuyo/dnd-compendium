@@ -18,29 +18,29 @@
     {
       "level": 3,
       "name": {
-        "es": "Conjuros del Celestial",
+        "es": "Conjuros del celestial",
         "en": ""
       },
       "description": {
-        "es": "La magia de tu patrón garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de brujo especificado en la tabla “Conjuros del celestial”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL CELESTIAL Nivel de brujo Conjuros 3 Auxilio, curar heridas, llama sagrada, luz, restablecimiento menor, saeta guía 5 Luz del día, revivir Guardián de la fe, muro de fuego e) Invocar celestial, restablecimiento mayor",
+        "es": "La magia de tu patrón garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de brujo especificado en la tabla “Conjuros del celestial”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de brujo Conjuros 3 Auxilio, curar heridas, llama sagrada, luz, restablecimiento menor, saeta guía 5 Luz del día, revivir Guardián de la fe, muro de fuego e) Invocar celestial, restablecimiento mayor",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Luz Sanadora",
+        "es": "Luz sanadora",
         "en": ""
       },
       "description": {
-        "es": "Obtienes la facultad de canalizar energía celestial para curar heridas. Tienes una reserva de d6 para alimentar esta sanación. La cantidad de dados de tu reserva es de 1 más tu nivel de brujo. Como acción adicional, puedes gastar dados de tu reserva para curarte a ti mismo o a una criatura que puedas ver a 18 m o menos de ti. La cantidad máxima de dados que puedes usar a la vez es igual a tu modificador por Carisma (un dado como mínimo). Tira los dados que gastes y restablece una cantidad de puntos de golpe igual al resultado total de la tirada. Tu reserva recupera todos los dados gastados tras finalizar un descanso largo.",
+        "es": "Obtienes la facultad de canalizar energía celestial para curar heridas. Tienes una reserva de d6 para alimentar esta sanación. La cantidad de dados de tu reserva es de 1 más tu nivel de brujo.\n\nComo acción adicional, puedes gastar dados de tu reserva para curarte a ti mismo o a una criatura que puedas ver a 18 m o menos de ti. La cantidad máxima de dados que puedes usar a la vez es igual a tu modificador por Carisma (un dado como mínimo). Tira los dados que gastes y restablece una cantidad de puntos de golpe igual al resultado total de la tirada. Tu reserva recupera todos los dados gastados tras finalizar un descanso largo.",
         "en": ""
       }
     },
     {
       "level": 6,
       "name": {
-        "es": "Alma Radiante",
+        "es": "Alma radiante",
         "en": ""
       },
       "description": {
@@ -51,11 +51,22 @@
     {
       "level": 10,
       "name": {
-        "es": "Resiliencia Celestial",
+        "es": "Resiliencia celestial",
         "en": ""
       },
       "description": {
-        "es": "Obtienes puntos de golpe temporales siempre que uses el rasgo Astucia mágica o finalices un descanso corto | o largo. La cantidad obtenida es igual a tu nivel de brujo | más tu modificador por Carisma. Además, eliges hasta cinco criaturas que puedas ver cuando obtengas los puntos. Cada una de ellas obtiene una cantidad de puntos de golpe temporales igual a la mitad de tu nivel de brujo más tu modificador por Carisma.",
+        "es": "Obtienes puntos de golpe temporales siempre que uses el rasgo Astucia mágica o finalices un descanso corto o largo. La cantidad obtenida es igual a tu nivel de brujo más tu modificador por Carisma. Además, eliges hasta cinco criaturas que puedas ver cuando obtengas los puntos. Cada una de ellas obtiene una cantidad de puntos de golpe temporales igual a la mitad de tu nivel de brujo más tu modificador por Carisma.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Venganza ardiente",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando tú o un aliado a 18 m o menos de ti vayáis a hacer una tirada de salvación contra muerte, puedes emitir energía radiante para salvar a esa criatura. La criatura recupera una cantidad de puntos de golpe igual a la mitad de sus puntos de golpe máximos y puede poner fin a su estado de derribada. Todas las criaturas de tu elección que se encuentren a 9 m o menos de la criatura sufren una cantidad de daño radiante igual a 2d8 más tu modificador por Carisma y tienen el estado de cegadas hasta el final del turno actual.\n\nCuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo.",
         "en": ""
       }
     }

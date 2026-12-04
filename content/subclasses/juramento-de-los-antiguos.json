@@ -11,29 +11,62 @@
     "en": "Paladin"
   },
   "description": {
-    "es": "Preserva la vida y la luz en el mundo. El juramento de los antiguos es tan arcaico como los primeros elfos. Los paladines que pronuncian este juramento valoran la luz y aman las cosas bellas y revitalizantes del mundo más que cualquier principio de honor, valentía y justicia. A menudo adornan su armadura y sus prendas con imágenes que representan seres capaces de crecer, como hojas, astas o flores, para así reflejar su compromiso con el cuidado de la vida y la luz. Estos paladines comparten los siguientes principios: + Prende la luz de la esperanza. + Cobija la vida. + Deléitate con el arte y la risa.",
+    "es": "Preserva la vida y la luz en el mundo. El juramento de los antiguos es tan arcaico como los primeros elfos. Los paladines que pronuncian este juramento valoran la luz y aman las cosas bellas y revitalizantes del mundo más que cualquier principio de honor, valentía y justicia. A menudo adornan su armadura y sus prendas con imágenes que representan seres capaces de crecer, como hojas, astas o flores, para así reflejar su compromiso con el cuidado de la vida y la luz.\n\nEstos paladines comparten los siguientes principios:\n\n• Prende la luz de la esperanza.\n\n• Cobija la vida.\n\n• Deléitate con el arte y la risa.",
     "en": ""
   },
   "features": [
     {
       "level": 3,
       "name": {
-        "es": "Conjuros del Juramento",
+        "es": "Conjuros del juramento",
         "en": ""
       },
       "description": {
-        "es": "DE LOS ANTIGUOS La magia de tu juramento garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de paladín especificado en la tabla “Conjuros del juramento de los antiguos”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL JURAMENTO DE LOS ANTIGUOS Nivel de paladín Conjuros 3 Golpe apresador, hablar con los animales 5 Paso brumoso, rayo de luna 9 Crecimiento vegetal, protección contra energía 13 Piel pétrea, tormenta de hielo 17 Comunión con la naturaleza, paso arbóreo",
+        "es": "La magia de tu juramento garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de paladín especificado en la tabla “Conjuros del juramento de los antiguos”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de paladín Conjuros 3 Golpe apresador, hablar con los animales 5 Paso brumoso, rayo de luna 9 Crecimiento vegetal, protección contra energía 13 Piel pétrea, tormenta de hielo 17 Comunión con la naturaleza, paso arbóreo",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Ira de la Naturaleza",
+        "es": "Ira de la naturaleza",
         "en": ""
       },
       "description": {
         "es": "Como acción de magia, puedes gastar uno de los usos de Canalizar divinidad para invocar enredaderas espectrales alrededor de las criaturas cercanas. Todas las criaturas de tu elección que puedas ver a 4,5 m o menos de ti deberán superar una tirada de salvación de Fuerza o tendrán el estado de apresadas durante 1 minuto. Una criatura apresada repetirá la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Aura de salvaguarda",
+        "en": ""
+      },
+      "description": {
+        "es": "La magia ancestral recae sobre ti con tanta fuerza que SUBCLASE DEL forma una protección sobrenatural con energía de más allá del Plano Material. Tus aliados y tú tenéis resistencia JURAMENTO DE al daño necrótico, psíquico y radiante mientras estéis LOS ANTIGUOS dentro de tu Aura de protección.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Centinela imperecedero",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando tus puntos de golpe se reducen a 0 pero no mueres inmediatamente, puedes quedarte con 1 punto de golpe y recuperas una cantidad de ellos igual a tres veces tu nivel de paladín. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo.\n\nAdemás, no podrás envejecer por medios mágicos y dejarás de hacerlo de forma visible.",
+        "en": ""
+      }
+    },
+    {
+      "level": 20,
+      "name": {
+        "es": "Campeón ancestral",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción adicional, puedes imbuir tu Aura de protección de un poder primordial, lo que otorga los beneficios indicados a continuación durante 1 minuto o hasta que les pongas fin (no requiere acción). Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo. También puedes restablecer su uso gastando un espacio de conjuro de nivel 5 (no requiere acción).\n\nConjuros veloces. Siempre que lances un conjuro que tenga un tiempo de lanzamiento de una acción, puedes lanzarlo usando una acción adicional en su lugar.\n\nMermar la oposición. Los enemigos dentro del aura tendrán desventaja en las tiradas de salvación contra tus conjuros y opciones de Canalizar divinidad.\n\nRegeneración. Al principio de cada uno de tus turnos, recuperas 10 puntos de golpe.",
         "en": ""
       }
     }

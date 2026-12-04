@@ -18,55 +18,55 @@
     {
       "level": 3,
       "name": {
-        "es": "Conjuros del Círculo del Mar",
+        "es": "Conjuros del círculo del mar",
         "en": ""
       },
       "description": {
-        "es": "Cuando alcances un nivel de druida especificado en la tabla “Conjuros del círculo del mar”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL CÍRCULO DEL MAR Nivel de druida Conjuros preparados 3 Hacer añicos, nube de oscurecimiento, ola atronadora, ráfaga de viento, rayo de escarcha 5 Relámpago, respirar bajo el agua 7 Controlar agua, tormenta de hielo 9 Conjurar elemental, inmovilizar monstruo",
+        "es": "Cuando alcances un nivel de druida especificado en la tabla “Conjuros del círculo del mar”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de druida Conjuros preparados 3 Hacer añicos, nube de oscurecimiento, ola atronadora, ráfaga de viento, rayo de escarcha 5 Relámpago, respirar bajo el agua 7 Controlar agua, tormenta de hielo 9 Conjurar elemental, inmovilizar monstruo",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Ira de los Mares",
+        "es": "Ira de los mares",
         "en": ""
       },
       "description": {
-        "es": "Como acción adicional, puedes gastar un uso de tu rasgo Forma salvaje para generar una emanación de 1,5 m que adopta la forma de la espuma de mar y te rodea durante 10 minutos. Terminará antes de tiempo si la disipas (no requiere acción), si la generas de nuevo o si tienes el estado de incapacitado. Cuando generas la emanación y como acción adicional en tus siguientes turnos, puedes elegir a otra criatura que puedas ver en la emanación. El objetivo deberá superar una tirada de salvación de Constitución contra tu CD de salvación de conjuros o sufrirá daño de frío y, si la criatura es Grande o más pequeña, será empujada hasta 4,5 m respecto a ti. Para determinar este daño, tira una cantidad de d6 igual a tu modificador por Sabiduría (un dado como mínimo).",
+        "es": "Como acción adicional, puedes gastar un uso de tu rasgo Forma salvaje para generar una emanación de 1,5 m que adopta la forma de la espuma de mar y te rodea durante 10 minutos. Terminará antes de tiempo si la disipas (no requiere acción), si la generas de nuevo o si tienes el estado de incapacitado.\n\nCuando generas la emanación y como acción adicional en tus siguientes turnos, puedes elegir a otra criatura que puedas ver en la emanación. El objetivo deberá superar una tirada de salvación de Constitución contra tu CD de salvación de conjuros o sufrirá daño de frío y, si la criatura es Grande o más pequeña, será empujada hasta 4,5 m respecto a ti. Para determinar este daño, tira una cantidad de d6 igual a tu modificador por Sabiduría (un dado como mínimo).",
         "en": ""
       }
     },
     {
       "level": 6,
       "name": {
-        "es": "Afinidad Acuática",
+        "es": "Afinidad acuática",
         "en": ""
       },
       "description": {
-        "es": "El tamaño de la emanación creada con tu Ira de los mares aumenta a 3 m. Además, obtienes una velocidad nadando igual a tu velocidad.",
+        "es": "El tamaño de la emanación creada con tu Ira de los mares Además, obtienes una velocidad nadando igual a tu velocidad.",
         "en": ""
       }
     },
     {
       "level": 10,
       "name": {
-        "es": "Nacido de la Tempestad",
+        "es": "Nacido de la tempestad",
         "en": ""
       },
       "description": {
-        "es": "Tu rasgo Ira de los mares otorga dos beneficios más mientras está activo, como se detalla a continuación. Resistencia. Tienes resistencia al daño de frío, relámpago y trueno. Vuelo. Obtienes una velocidad volando igual a tu velocidad.",
+        "es": "Tu rasgo Ira de los mares otorga dos beneficios más mientras está activo, como se detalla a continuación.\n\nResistencia. Tienes resistencia al daño de frío, relámpago y trueno.\n\nVuelo. Obtienes una velocidad volando igual a tu velocidad.",
         "en": ""
       }
     },
     {
       "level": 14,
       "name": {
-        "es": "Obsequio Oceánico",
+        "es": "Obsequio oceánico",
         "en": ""
       },
       "description": {
-        "es": "En vez de generar la emanación del rasgo Ira de los mares alrededor de ti, puedes generarla alrededor de una criatura voluntaria que esté a 18 m o menos de ti. Esa criatura obtiene todos los beneficios de la emanación y utiliza tu CD de salvación de conjuros y modificador por Sabiduría para ella. Además, puedes generar la emanación alrededor de ti y de la otra criatura si gastas dos usos de Forma salvaje en vez de uno al manifestarla. SUBCLASE DEL CÍRCULO DEL MAR",
+        "es": "En vez de generar la emanación del rasgo Ira de los mares alrededor de ti, puedes generarla alrededor de una criatura voluntaria que esté a 18 m o menos de ti. Esa criatura obtiene todos los beneficios de la emanacióny utiliza tu CD de salvación de conjuros y modificador por Sabiduría para ella.\n\nAdemás, puedes generar la emanación alrededor de ti y de la otra criatura si gastas dos usos de Forma salvaje en vez de uno al manifestarla.",
         "en": ""
       }
     }

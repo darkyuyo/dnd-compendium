@@ -18,7 +18,7 @@
     {
       "level": 3,
       "name": {
-        "es": "Instrumentos de Misericordia",
+        "es": "Instrumentos de misericordia",
         "en": ""
       },
       "description": {
@@ -29,7 +29,7 @@
     {
       "level": 3,
       "name": {
-        "es": "Mano de Aflicción",
+        "es": "Mano de aflicción",
         "en": ""
       },
       "description": {
@@ -40,44 +40,44 @@
     {
       "level": 3,
       "name": {
-        "es": "Mano de Curación",
+        "es": "Mano de curación",
         "en": ""
       },
       "description": {
-        "es": "Como acción de magia, puedes gastar 1 punto de concentración para tocar a una criatura y hacer que recupere una cantidad de puntos de golpe igual al resultado de una tirada de tu dado de Artes marciales más tu modificador por Sabiduría. Cuando uses Ráfaga de golpes, puedes sustituir uno de los ataques sin armas por un uso de este rasgo sin gastar un punto de concentración para curar.",
+        "es": "Como acción de magia, puedes gastar 1 punto de concentración para tocar a una criatura y hacer que recupere una cantidad de puntos de golpe igual al resultado de una tirada de tu dado de Artes marciales más tu modificador por Sabiduría.\n\nCuando uses Ráfaga de golpes, puedes sustituir uno de los ataques sin armas por un uso de este rasgo sin gastar un punto de concentración para curar.",
         "en": ""
       }
     },
     {
       "level": 6,
       "name": {
-        "es": "Toque de Galeno",
+        "es": "Toque de galeno",
         "en": ""
       },
       "description": {
-        "es": "Tu Mano de aflicción y Mano de curación mejoran, como se detalla a continuación: Mano de aflicción. Cuando uses Mano de aflicción en una criatura, también podrás infligirle el estado de envenenada hasta el final de tu siguiente turno. Mano de curación. Cuando uses Mano de curación, también podrás poner fin a uno de los siguientes estados en la criatura a la que cures: aturdida, cegada, ensordecida, envenenada o paralizada.",
+        "es": "Tu Mano de aflicción y Mano de curación mejoran, como se detalla a continuación:\n\nMano de aflicción. Cuando uses Mano de aflicción en una criatura, también podrás infligirle el estado de envenenada hasta el final de tu siguiente turno.\n\nMano de curación. Cuando uses Mano de curación, también podrás poner fin a uno de los siguientes estados en la criatura a la que cures: aturdida, cegada, ensordecida, envenenada o paralizada.",
         "en": ""
       }
     },
     {
       "level": 11,
       "name": {
-        "es": "Ráfaga de Curación y Aflicción",
+        "es": "Ráfaga de curación y aflicción",
         "en": ""
       },
       "description": {
-        "es": "Cuando uses Ráfaga de golpes, puedes sustituir cada uno de los ataques sin armas por un uso de Mano de curación sin gastar puntos de concentración para curar. Además, cuando hagas un ataque sin armas con Ráfaga de golpes y causes daño, podrás usar Mano de aflicción en ese ataque sin gastar un punto de concentración. Solo puedes usar Mano de aflicción una vez por turno. Puedes utilizar estos beneficios una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez). Recuperas todos los usos tras finalizar un descanso largo.",
+        "es": "Cuando uses Ráfaga de golpes, puedes sustituir cada uno de los ataques sin armas por un uso de Mano de curación sin gastar puntos de concentración para curar.\n\nAdemás, cuando hagas un ataque sin armas con Ráfaga de golpes y causes daño, podrás usar Mano de aflicción en ese ataque sin gastar un punto de concentración. Solo puedes usar Mano de aflicción una vez por turno.\n\nPuedes utilizar estos beneficios una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez). Recuperas todos los usos tras finalizar un descanso largo.",
         "en": ""
       }
     },
     {
       "level": 17,
       "name": {
-        "es": "Mano de Misericordia Suprema",
+        "es": "Mano de misericordia suprema",
         "en": ""
       },
       "description": {
-        "es": "Tu dominio de la energía vital te abre las puertas de la misericordia suprema. Como acción de magia, puedes tocar el cadáver de una criatura que haya muerto en las últimas 24 horas y gastar 5 puntos de concentración. La criatura volverá a la vida con una cantidad de puntos de golpe igual a 4d10 más tu modificador por Sabiduría. Si la criatura murió mientras tenía alguno de los siguientes estados, revivirá sin ellos: aturdida, cegada, ensordecida, envenenada y paralizada. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo.",
+        "es": "Tu dominio de la energía vital te abre las puertas de la misericordia suprema. Como acción de magia, puedes tocar el cadáver de una criatura que haya muerto en las últimas 24 horas y gastar 5 puntos de concentración. La criatura volverá a la vida con una cantidad de puntos de golpe igual a 4d10 más tu modificador por Sabiduría. Si la criatura murió mientras tenía alguno de los siguientes estados, revivirá sin ellos: aturdida, cegada, ensordecida, envenenada y paralizada.\n\nCuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo.",
         "en": ""
       }
     }

@@ -22,14 +22,14 @@
         "en": ""
       },
       "description": {
-        "es": "Se te da muy bien emboscar objetivos, lo que te otorga los siguientes beneficios. Golpes sorprendentes. Durante el primer asalto de cada combate, tienes ventaja en las tiradas de ataque contra cualquier criatura que aún no haya jugado un turno. Si tu Ataque furtivo acierta a cualquier objetivo durante ese asalto, el objetivo recibirá un daño adicional del tipo del arma igual a tu nivel de pícaro. Iniciativa. Tienes ventaja en las tiradas de iniciativa.",
+        "es": "Se te da muy bien emboscar objetivos, lo que te otorga los siguientes beneficios.\n\nGolpes sorprendentes. Durante el primer asalto de cada combate, tienes ventaja en las tiradas de ataque contra cualquier criatura que aún no haya jugado un turno. Si tu Ataque furtivo acierta a cualquier objetivo durante ese asalto, el objetivo recibirá un daño adicional del tipo del arma igual a tu nivel de pícaro.\n\nIniciativa. Tienes ventaja en las tiradas de iniciativa.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Herramientas de Asesino",
+        "es": "Herramientas de asesino",
         "en": ""
       },
       "description": {
@@ -40,18 +40,18 @@
     {
       "level": 9,
       "name": {
-        "es": "Pericia en Infiltrarse",
+        "es": "Pericia en infiltrarse",
         "en": ""
       },
       "description": {
-        "es": "Eres experto en las siguientes técnicas que te ayudan en tus infiltraciones. Imitación magistral. Puedes imitar a la perfección el habla de otra persona, su caligrafía o ambas si pasas al menos 1 hora estudiándolas. Puntería ambulante. Tu velocidad no se reduce a O cuando usas Puntería certera.",
+        "es": "Eres experto en las siguientes técnicas que te ayudan en tus infiltraciones.\n\nImitación magistral. Puedes imitar a la perfección el habla de otra persona, su caligrafía o ambas si pasas al menos 1 hora estudiándolas.\n\nPuntería ambulante. Tu velocidad no se reduce a 0 cuando usas Puntería certera.",
         "en": ""
       }
     },
     {
       "level": 13,
       "name": {
-        "es": "Envenenar Armas",
+        "es": "Envenenar armas",
         "en": ""
       },
       "description": {
@@ -62,7 +62,7 @@
     {
       "level": 17,
       "name": {
-        "es": "Golpe Mortal",
+        "es": "Golpe mortal",
         "en": ""
       },
       "description": {

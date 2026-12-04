@@ -7,26 +7,26 @@
       "en": "Aasimar"
     },
     "creatureType": {
-      "es": "humanoide",
+      "es": "Humanoide",
       "en": "Humanoid"
     },
     "size": {
-      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño",
-      "en": "Small"
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 60 cm y 1,2 m de altura), elegido al seleccionar la especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
     },
     "speed": {
       "es": "9 m",
       "en": "30 feet"
     },
     "description": {
-      "es": "Los aasimars son mortales cuyas almas albergan una chispa de los Planos Superiores. Tanto si descienden de un ser angelical como si están imbuidos de poder celestial, pueden encender esa chispa para traer la luz, la curación y la furia divina. Los aasimars pueden surgir entre cualquier población de mortales. Se parecen a sus padres, pero viven hasta 160 años y tienen rasgos que insinúan su herencia celestial, como pecas metálicas, ojos brillantes, un halo o el color de piel de un ángel (plateada, verde opalescente o roja cobriza). Al principio, estos rasgos son sutiles, pero se van haciendo evidentes cuando los aasimars aprenden a revelar toda su naturaleza celestial.",
+      "es": "Los aasimars son mortales cuyas almas albergan una chispa de los Planos Superiores. Tanto si descienden de un ser angelical como si están imbuidos de poder celestial, pueden encender esa chispa para traer la luz, la curación y la furia divina.\n\nLos aasimars pueden surgir entre cualquier población de mortales. Se parecen a sus padres, pero viven hasta 160 años y tienen rasgos que insinúan su herencia celestial, como pecas metálicas, ojos brillantes, un halo o el color de piel de un ángel (plateada, verde opalescente o roja cobriza). Al principio, estos rasgos son sutiles, pero se van haciendo evidentes cuando los aasimars aprenden a revelar toda su naturaleza celestial.",
       "en": ""
     },
     "traits": [
       {
         "name": {
           "es": "Manos curativas",
-          "en": ""
+          "en": "Healing Hands"
         },
         "description": {
           "es": "Como acción de magia, tocas a una criatura y tiras una cantidad de d4 igual a tu bonificador por competencia. La criatura recupera una cantidad de puntos de golpe igual al resultado total de la tirada. Cuando uses este atributo, no podrás volver a hacerlo hasta que finalices un descanso largo.",
@@ -36,60 +36,40 @@
       {
         "name": {
           "es": "Portador de luz",
-          "en": ""
+          "en": "Light Bearer"
         },
         "description": {
-          "es": "Conoces el truco luz. El Carisma es tu aptitud mágica para lanzarlo. Resistencia celestial. Tienes resistencia al daño necrótico y al radiante. Visión en la oscuridad. Tienes visión en la oscuridad hasta 18 m.",
+          "es": "Conoces el truco luz. El Carisma es tu aptitud mágica para lanzarlo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia celestial",
+          "en": "Celestial Resistance"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño necrótico y al radiante.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad hasta 18 m.",
           "en": ""
         }
       },
       {
         "name": {
           "es": "Revelación celestial",
-          "en": ""
+          "en": "Celestial Revelation"
         },
         "description": {
-          "es": "Cuando alcanzas el nivel 3 de personaje, puedes transformarte como acción adicional y usar una de las opciones que aparecen a continuación (elige la opción cada vez que te transformes). La trans- formación dura 1 minuto o hasta que le pongas fin (no requiere acción). Cuando te transformes, no podrás volver a hacerlo hasta que finalices un descanso largo. Una vez en cada uno de tus turnos hasta que finalice la transformación, puedes infligir daño adicional a un objetivo cuando le hagas daño con un ataque o un conjuro. El daño adicional es igual a tu bonificador por competencia y el tipo es necrótico para Mortaja necrótica o radiante para",
-          "en": ""
-        }
-      },
-      {
-        "name": {
-          "es": "Alas celestiales y Fulgor interior",
-          "en": ""
-        },
-        "description": {
-          "es": "Estas son las opciones de transformación:",
-          "en": ""
-        }
-      },
-      {
-        "name": {
-          "es": "Alas celestiales",
-          "en": ""
-        },
-        "description": {
-          "es": "Dos alas espectrales brotan temporal- mente de tu espalda. Hasta que la transformación termine, tienes una velocidad volando igual a tu velocidad.",
-          "en": ""
-        }
-      },
-      {
-        "name": {
-          "es": "Fulgor interior",
-          "en": ""
-        },
-        "description": {
-          "es": "De tus ojos y tu boca surge temporalmente una luz abrasadora. Durante este tiempo, emites luz brillante en un radio de 3 m y luz tenue 3 m más allá y, al final de cada uno de tus turnos, cada criatura a 3 m o menos de ti recibirá una cantidad de daño radiante igual a tu bonificador por competencia.",
-          "en": ""
-        }
-      },
-      {
-        "name": {
-          "es": "Mortaja necrótica",
-          "en": ""
-        },
-        "description": {
-          "es": "Tus ojos se vuelven brevemente pozos de oscuridad y unas alas que no te permiten volar brotan temporalmente de tu espalda. Las criaturas que no sean tus aliados y estén a 3 m o menos de ti deberán superar una tirada de salvación de Carisma (CD 8 más tu modificador por Carisma y tu bonificador por competencia) o tendrán el estado de asustadas hasta el final de tu siguiente turno.",
+          "es": "Cuando alcanzas el nivel 3 de personaje, puedes transformarte como acción adicional y usar una de las opciones que aparecen a continuación (elige la opción cada vez que te transformes). La transformación dura 1 minuto o hasta que le pongas fin (no requiere acción). Cuando te transformes, no podrás volver a hacerlo hasta que finalices un descanso largo.\n\nUna vez en cada uno de tus turnos hasta que finalice la transformación, puedes infligir daño adicional a un objetivo cuando le hagas daño con un ataque o un conjuro. El daño adicional es igual a tu bonificador por competencia y el tipo es necrótico para Mortaja necrótica o radiante para Alas celestiales y Fulgor interior.\n\nEstas son las opciones de transformación:\n\nAlas celestiales. Dos alas espectrales brotan temporalmente de tu espalda. Hasta que la transformación termine, tienes una velocidad volando igual a tu velocidad.\n\nFulgor interior. De tus ojos y tu boca surge temporalmente una luz abrasadora. Durante este tiempo, emites luz brillante en un radio de 3 m y luz tenue 3 m más allá y, al final de cada uno de tus turnos, cada criatura a 3 m o menos de ti recibirá una cantidad de daño radiante igual a tu bonificador por competencia.\n\nMortaja necrótica. Tus ojos se vuelven brevemente pozos de oscuridad y unas alas que no te permiten volar brotan temporalmente de tu espalda. Las criaturas que no sean tus aliados y estén a 3 m o menos de ti deberán superar una tirada de salvación de Carisma (CD 8 más tu modificador por Carisma y tu bonificador por competencia) o tendrán el estado de asustadas hasta el final de tu siguiente turno.",
           "en": ""
         }
       }
@@ -104,22 +84,73 @@
       "en": "Dragonborn"
     },
     "creatureType": {
-      "es": "humanoide",
+      "es": "Humanoide",
       "en": "Humanoid"
     },
     "size": {
       "es": "Mediano (entre 1,5 y 2,1 m de altura)",
-      "en": "Medium"
+      "en": "Medium (about 5–7 feet tall)"
     },
     "speed": {
       "es": "9 m",
       "en": "30 feet"
     },
     "description": {
-      "es": "Los antepasados de los dracónidos eclosionaron de los huevos de los dragones cromáticos y metálicos. Una historia cuenta que los dioses dragones Bahamut y Tiamat habían bendecido estos huevos, ya que querían poblar el multiverso con criaturas hechas a su imagen y semejanza. Otro relato afirma que los dragones crearon a los primeros dracónidos sin las bendiciones de los dioses. Sea cual sea su origen, esta especie se ha asentado en el Plano Material. Los dracónidos tienen el aspecto de dragones bípedos sin alas: tienen la piel cubierta de escamas, unos ojos brillantes, una densa osamenta y cuernos en la cabeza. Además, sus diversos colores y otros rasgos recuerdan alos de sus antepasados dracónicos.",
+      "es": "Los antepasados de los dracónidos eclosionaron de los huevos de los dragones cromáticos y metálicos. Una historia cuenta que los dioses dragones Bahamut y Tiamat habían bendecido estos huevos, ya que querían poblar el multiverso con criaturas hechas a su imagen y semejanza. Otro relato afirma que los dragones crearon a los primeros dracónidos sin las bendiciones de los dioses. Sea cual sea su origen, esta especie se ha asentado en el Plano Material.\n\nLos dracónidos tienen el aspecto de dragones bípedos sin alas: tienen la piel cubierta de escamas, unos ojos brillantes, una densa osamenta y cuernos en la cabeza. Además, sus diversos colores y otros rasgos recuerdan a los de sus antepasados dracónicos.",
       "en": ""
     },
-    "traits": [],
+    "traits": [
+      {
+        "name": {
+          "es": "Linaje dracónico",
+          "en": "Draconic Ancestry"
+        },
+        "description": {
+          "es": "Tu linaje proviene de un progenitor dragón. Elige el tipo de dragón en la tabla “Ancestros dracónicos”. Tu elección afectará a tus atributos Ataque de aliento y Resistencia al daño además de a tu aspecto.\n\nAncestros dracónicos (dragón: tipo de daño):\n\n• Azul: relámpago\n• Blanco: frío\n• Bronce: relámpago\n• Cobre: ácido\n• Negro: ácido\n• Oro: fuego\n• Oropel: fuego\n• Plata: frío\n• Rojo: fuego\n• Verde: veneno",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Ataque de aliento",
+          "en": "Breath Weapon"
+        },
+        "description": {
+          "es": "Cuando lleves a cabo la acción de atacar en tu turno, puedes sustituir uno de tus ataques por una exhalación de energía mágica en un cono de 4,5 m o en una línea de 9 m de largo y 1,5 m de ancho (elige la forma cada vez). Todas las criaturas situadas en esa zona deberán hacer una tirada de salvación de Destreza (CD 8 más tu modificador por Constitución y tu bonificador por competencia). Si la fallan, sufrirán 1d10 de daño del tipo determinado por tu atributo Linaje dracónico. Si la superan, recibirán la mitad de ese daño. El daño aumenta en 1d10 cuando alcanzas los niveles 5 (2d10), 11 (3d10) y 17 (4d10) de personaje.\n\nPuedes utilizar este ataque de aliento una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia al daño",
+          "en": "Damage Resistance"
+        },
+        "description": {
+          "es": "Tienes resistencia al tipo de daño determinado por tu atributo Linaje dracónico.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad hasta 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Vuelo dracónico",
+          "en": "Draconic Flight"
+        },
+        "description": {
+          "es": "Cuando alcanzas el nivel 5 de personaje, puedes canalizar la magia dracónica para volar de forma temporal. Como acción adicional, haces que en la espalda te broten unas alas espectrales que duran 10 minutos o hasta que las repliegues (no requiere acción) o tengas el estado de incapacitado. Durante ese tiempo, tendrás una velocidad volando igual a tu velocidad. Tus alas parecen hechas de la misma energía que tu ataque de aliento. Cuando uses este atributo, no podrás volver a hacerlo hasta que finalices un descanso largo.",
+          "en": ""
+        }
+      }
+    ],
     "source": "phb2024"
   },
   {
@@ -130,22 +161,73 @@
       "en": "Elf"
     },
     "creatureType": {
-      "es": "humanoide",
+      "es": "Humanoide",
       "en": "Humanoid"
     },
     "size": {
-      "es": "Mediano",
-      "en": "Medium"
+      "es": "Mediano (entre 1,5 y 1,8 m de altura)",
+      "en": "Medium (about 5–6 feet tall)"
     },
     "speed": {
       "es": "9 m",
       "en": "30 feet"
     },
     "description": {
-      "es": "Los primeros elfos, creados por el dios Corellon, podían cambiar de forma a su antojo. Perdieron esta capacidad cuando la deidad los maldijo por conspirar con la diosa Lolth, que trató de usurpar el poder de Corellon, pero fracasó. Cuando Lolth fue desterrada al Abismo, la mayoría de elfos le dieron la espalda y obtuvieron el perdón de Corellon, pero aquello que el dios les había arrebatado se perdió para siempre. Al no poder cambiar ya de forma a voluntad, los elfos se retiraron a los Parajes Feéricos, donde su pesar se agravó por la influencia del plano. Con el tiempo, la curiosidad condujo a muchos a explorar otros planos de existencia, incluidos los mundos del Plano Material. Los elfos tienen orejas puntiagudas y carecen de vello facial y corporal. Viven unos 750 años y no duermen",
+      "es": "Los primeros elfos, creados por el dios Corellon, podían cambiar de forma a su antojo. Perdieron esta capacidad cuando la deidad los maldijo por conspirar con la diosa Lolth, que trató de usurpar el poder de Corellon, pero fracasó. Cuando Lolth fue desterrada al Abismo, la mayoría de elfos le dieron la espalda y obtuvieron el perdón de Corellon, pero aquello que el dios les había arrebatado se perdió para siempre.\n\nAl no poder cambiar ya de forma a voluntad, los elfos se retiraron a los Parajes Feéricos, donde su pesar se agravó por la influencia del plano. Con el tiempo, la curiosidad condujo a muchos a explorar otros planos de existencia, incluidos los mundos del Plano Material.\n\nLos elfos tienen orejas puntiagudas y carecen de vello facial y corporal. Viven unos 750 años y no duermen, sino que entran en trance cuando necesitan descansar. En ese estado, siguen siendo conscientes de lo que les rodea mientras se sumergen en recuerdos y meditaciones.\n\nEl entorno transforma sutilmente a los elfos si lo habitan durante un milenio o más y les otorga determinados tipos de magia. Los altos elfos, los drows y los elfos de los bosques son ejemplos de elfos que se han transformado por este motivo.\n\nAltos elfos. Los altos elfos se han imbuido de la magia de los cruces entre los Parajes Feéricos y el Plano Material. En algunos mundos, los altos elfos se hacen llamar de otra forma. Por ejemplo, en los Reinos Olvidados se llaman elfos solares o lunares; en el escenario de Dragonlance, silvanesti y qualinesti, y en Eberron, aereni.\n\nDrows. Los drows suelen vivir en la Infraoscuridad, que ha influido en ellos. Hay drows o incluso sociedades de ellos que evitan la Infraoscuridad por completo, pero están impregnados de su magia. En el escenario de Eberron, por ejemplo, los drows habitan en las junglas y las ruinas ciclópeas del continente de Xen'drik.\n\nElfos de los bosques. Los elfos de los bosques llevan la magia de los bosques primigenios en su interior. Se les conoce por otros muchos nombres, como elfos salvajes, elfos verdes y elfos silvanos. Los grugach son elfos de los bosques solitarios del escenario de Greyhawk, mientras que los kalanesti y tairnadal son los elfos de los bosques de Dragonlance y Eberron, respectivamente.",
       "en": ""
     },
-    "traits": [],
+    "traits": [
+      {
+        "name": {
+          "es": "Linaje élfico",
+          "en": "Elven Lineage"
+        },
+        "description": {
+          "es": "Formas parte de un linaje que te otorga capacidades sobrenaturales. Elige un linaje de la tabla “Linajes élficos”. Obtienes el beneficio de nivel 1 de ese linaje.\n\nCuando alcanzas los niveles 3 y 5 de personaje, aprendes un conjuro de nivel superior, como se muestra en la tabla. Siempre tienes ese conjuro preparado. Puedes lanzarlo una vez sin gastar un espacio de conjuro y recuperas la capacidad de hacerlo de esta forma tras finalizar un descanso largo. También puedes lanzar el conjuro usando cualquier espacio de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para los conjuros que lances con este atributo (elige la característica al seleccionar el linaje).\n\n• Alto elfo. Nivel 1: conoces el truco prestidigitación. Tras finalizar un descanso largo, puedes sustituir ese truco por otro truco diferente de la lista de conjuros de mago. Nivel 3: detectar magia. Nivel 5: paso brumoso.\n\n• Drow. Nivel 1: el alcance de tu visión en la oscuridad aumenta a 36 m. También conoces el truco luces danzantes. Nivel 3: fuego feérico. Nivel 5: oscuridad.\n\n• Elfo de los bosques. Nivel 1: tu velocidad aumenta a 10,5 m. También conoces el truco saber druídico. Nivel 3: zancada prodigiosa. Nivel 5: pasar sin rastro.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje feérico",
+          "en": "Fey Ancestry"
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de hechizado.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Sentidos agudos",
+          "en": "Keen Senses"
+        },
+        "description": {
+          "es": "Tienes competencia en la habilidad de Percepción, Perspicacia o Supervivencia.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Trance",
+          "en": "Trance"
+        },
+        "description": {
+          "es": "No necesitas dormir y la magia no puede dormirte. Puedes finalizar un descanso largo en 4 horas si las pasas en una meditación similar a un trance, tiempo durante el cual conservas la consciencia.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad hasta 18 m.",
+          "en": ""
+        }
+      }
+    ],
     "source": "phb2024"
   },
   {
@@ -156,22 +238,63 @@
       "en": "Dwarf"
     },
     "creatureType": {
-      "es": "humanoide",
+      "es": "Humanoide",
       "en": "Humanoid"
     },
     "size": {
-      "es": "Mediano",
-      "en": "Medium"
+      "es": "Mediano (entre 1,2 y 1,5 m de altura)",
+      "en": "Medium (about 4–5 feet tall)"
     },
     "speed": {
       "es": "9 m",
       "en": "30 feet"
     },
     "description": {
-      "es": "Los enanos emergieron de la tierra en los primeros tiempos de la mano de una deidad de la forja que recibía diversos nombres en los distintos mundos, como Moradin o Reorx, entre otros, y que otorgó a los enanos una afinidad por la piedra, el metal y la vida en el subsuelo. La deidad también los hizo firmes como las montañas, con una esperanza de vida de unos 350 años. Los enanos originales, achaparrados y normalmente barbudos, labraban sus ciudades y bastiones en las laderas de las montañasy bajo tierra. Sus leyendas más antiguas hablan de conflictos con los monstruos de las cumbres y la Infraoscuridad, que podían ser desde gigantes descomunales hasta horrores subterráneos. Inspirados en estas historias, los enanos de cualquier cultura suelen cantar sus valerosas hazañas, en especial",
+      "es": "Los enanos emergieron de la tierra en los primeros tiempos de la mano de una deidad de la forja que recibía diversos nombres en los distintos mundos, como Moradin o Reorx, entre otros, y que otorgó a los enanos una afinidad por la piedra, el metal y la vida en el subsuelo. La deidad también los hizo firmes como las montañas, con una esperanza de vida de unos 350 años.\n\nLos enanos originales, achaparrados y normalmente barbudos, labraban sus ciudades y bastiones en las laderas de las montañas y bajo tierra. Sus leyendas más antiguas hablan de conflictos con los monstruos de las cumbres y la Infraoscuridad, que podían ser desde gigantes descomunales hasta horrores subterráneos. Inspirados en estas historias, los enanos de cualquier cultura suelen cantar sus valerosas hazañas, en especial las que tratan de cómo los más pequeños derrotaban a los poderosos.\n\nEn algunos mundos del multiverso, los primeros asentamientos de enanos se construyeron en colinas o montañas, y las familias cuyos antepasados vivían en estos lugares se hacen llamar enanos de las colinas o enanos de las montañas, respectivamente. Los escenarios de Greyhawk y Dragonlance cuentan con este tipo de comunidades.",
       "en": ""
     },
-    "traits": [],
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad hasta 36 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia enana",
+          "en": "Dwarven Resilience"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño de veneno. También tienes ventaja en las tiradas de salvación para evitar o poner fin al estado de envenenado.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Aguante enano",
+          "en": "Dwarven Toughness"
+        },
+        "description": {
+          "es": "Tus puntos de golpe máximos se incrementan en 1 y aumentarán en 1 más cada vez que subas un nivel.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Afinidad con la piedra",
+          "en": "Stonecunning"
+        },
+        "description": {
+          "es": "Como acción adicional, ganas la capacidad de sentir vibraciones con un alcance de 18 m durante 10 minutos. Debes encontrarte sobre una superficie de piedra o en contacto con una superficie de piedra para usar esta capacidad. La piedra puede ser natural o labrada.\n\nPuedes usar esta acción adicional una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      }
+    ],
     "source": "phb2024"
   },
   {
@@ -182,69 +305,49 @@
       "en": "Gnome"
     },
     "creatureType": {
-      "es": "humanoide",
+      "es": "Humanoide",
       "en": "Humanoid"
     },
     "size": {
       "es": "Pequeño (entre 90 cm y 1,2 m de altura)",
-      "en": "Small"
+      "en": "Small (about 3–4 feet tall)"
     },
     "speed": {
       "es": "9 m",
       "en": "30 feet"
     },
     "description": {
-      "es": "Los gnomos son un pueblo mágico creado por los dioses de la inventiva, las ilusiones y la vida en el subsuelo. Los otros pueblos rara vez veían a los primeros gnomos debido a su naturaleza reservada y su propensión a vivir en bosques y madrigueras. Lo que les faltaba en tamaño, lo compensaban con su astucia, ya que confundían a los depredadores con trampas y túneles laberínticos. También aprendieron magia de dioses como Garl Oro Reluciente, Baervan Viajero Indómito y Baravar Capa de Sombras, que los visitaban disfrazados. Esa magia acabó originando los linajes de los gnomos de las rocas y los gnomos de los bosques. Los gnomos son seres pequeños de grandes ojos y orejas puntiagudas que viven unos 425 años. A muchos gnomos les gusta la sensación de tener un techo sobre la cabeza, incluso aunque ese supuesto techo no sea más que un simple gorro.",
+      "es": "Los gnomos son un pueblo mágico creado por los dioses de la inventiva, las ilusiones y la vida en el subsuelo. Los otros pueblos rara vez veían a los primeros gnomos debido a su naturaleza reservada y su propensión a vivir en bosques y madrigueras. Lo que les faltaba en tamaño, lo compensaban con su astucia, ya que confundían a los depredadores con trampas y túneles laberínticos. También aprendieron magia de dioses como Garl Oro Reluciente, Baervan Viajero Indómito y Baravar Capa de Sombras, que los visitaban disfrazados. Esa magia acabó originando los linajes de los gnomos de las rocas y los gnomos de los bosques.\n\nLos gnomos son seres pequeños de grandes ojos y orejas puntiagudas que viven unos 425 años. A muchos gnomos les gusta la sensación de tener un techo sobre la cabeza, incluso aunque ese supuesto techo no sea más que un simple gorro.",
       "en": ""
     },
     "traits": [
       {
         "name": {
-          "es": "Astucia gnoma",
-          "en": ""
-        },
-        "description": {
-          "es": "Tienes ventaja en las tiradas de salvación de Inteligencia,",
-          "en": ""
-        }
-      },
-      {
-        "name": {
-          "es": "Sabiduría y Carisma",
-          "en": ""
-        },
-        "description": {
-          "es": "Linaje gnomo. Formas parte de un linaje que te otorga capacidades sobrenaturales. Escoge una de las siguientes opciones; elijas la que elijas, la Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para los conjuros que lances con este atributo (elige la característica al seleccionar el linaje):",
-          "en": ""
-        }
-      },
-      {
-        "name": {
-          "es": "Gnomo de las rocas",
-          "en": ""
-        },
-        "description": {
-          "es": "Conoces los trucos prestidigitación y reparar. Además, puedes pasar 10 minutos lanzando prestidigitación para crear un dispositivo mecánico Diminuto (CA 5, 1 pg), como un juguete, un encendedor o una caja de música. Cuando crees el dispositivo, determinarás su función eligiendo un efecto de prestidigitación. El dispositivo producirá ese efecto cada vez que otra criatura o tú empleéis una acción adicional para activarlo con un toque. Si el efecto elegido tiene varias opciones, escoges una de ellas para el dispositivo cuando lo crees. Por ejemplo, si eliges el efecto de encender o apagar del conjuro, determinas si el dispositivo enciende o apaga los fuegos: el dispositivo no hace ambas cosas. Puedes tener tres de estos dispositivos activos al mismo tiempo y se desarman 8 horas después de crearlos o cuando los desmontes con un toque como acción de utilizar.",
-          "en": ""
-        }
-      },
-      {
-        "name": {
-          "es": "Gnomo de los bosques",
-          "en": ""
-        },
-        "description": {
-          "es": "Conoces el truco ilusión menor. Además, siempre tienes el conjuro hablar con los animales preparado. Puedes lanzarlo sin gastar un espacio de conjuro una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo. También puedes usar cualquier espacio de conjuro que tengas para lanzarlo.",
-          "en": ""
-        }
-      },
-      {
-        "name": {
           "es": "Visión en la oscuridad",
-          "en": ""
+          "en": "Darkvision"
         },
         "description": {
           "es": "Tienes visión en la oscuridad hasta 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Astucia gnoma",
+          "en": "Gnomish Cunning"
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carisma.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje gnomo",
+          "en": "Gnomish Lineage"
+        },
+        "description": {
+          "es": "Formas parte de un linaje que te otorga capacidades sobrenaturales. Escoge una de las siguientes opciones; elijas la que elijas, la Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para los conjuros que lances con este atributo (elige la característica al seleccionar el linaje):\n\nGnomo de las rocas. Conoces los trucos prestidigitación y reparar. Además, puedes pasar 10 minutos lanzando prestidigitación para crear un dispositivo mecánico Diminuto (CA 5, 1 pg), como un juguete, un encendedor o una caja de música. Cuando crees el dispositivo, determinarás su función eligiendo un efecto de prestidigitación. El dispositivo producirá ese efecto cada vez que otra criatura o tú empleéis una acción adicional para activarlo con un toque. Si el efecto elegido tiene varias opciones, escoges una de ellas para el dispositivo cuando lo crees. Por ejemplo, si eliges el efecto de encender o apagar del conjuro, determinas si el dispositivo enciende o apaga los fuegos: el dispositivo no hace ambas cosas. Puedes tener tres de estos dispositivos activos al mismo tiempo y se desarman 8 horas después de crearlos o cuando los desmontes con un toque como acción de utilizar.\n\nGnomo de los bosques. Conoces el truco ilusión menor. Además, siempre tienes el conjuro hablar con los animales preparado. Puedes lanzarlo sin gastar un espacio de conjuro una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo. También puedes usar cualquier espacio de conjuro que tengas para lanzarlo.",
           "en": ""
         }
       }
@@ -259,39 +362,49 @@
       "en": "Goliath"
     },
     "creatureType": {
-      "es": "humanoide",
+      "es": "Humanoide",
       "en": "Humanoid"
     },
     "size": {
       "es": "Mediano (entre 2,1 y 2,4 m de altura)",
-      "en": "Medium"
+      "en": "Medium (about 7–8 feet tall)"
     },
     "speed": {
       "es": "10,5 m",
-      "en": "10,5 m"
+      "en": "35 feet"
     },
     "description": {
-      "es": "Los goliats son descendientes lejanos de los gigantes y sobrepasan en altura a la mayoría de especies. Todos los goliats disfrutan de los favores de los primeros gigantes, lo que se manifiesta a modo de diversos beneficios sobrenaturales, como la capacidad de crecer de forma súbita y alcanzar temporalmente la altura de sus parientes gigantescos. Los goliats tienen características físicas que evocan a sus antepasados. Por ejemplo, algunos goliats se parecen a los gigantes de piedra, mientras que otros tienen semejanza con los gigantes de fuego. Independientemente de sus parentescos, los goliats se han forjado su propio camino en el multiverso, sin la carga de los conflictos internos que han asolado a los gigantes durante siglos, y aspiran a encumbrarse por encima de sus antepasados.",
+      "es": "Los goliats son descendientes lejanos de los gigantes y sobrepasan en altura a la mayoría de especies. Todos los goliats disfrutan de los favores de los primeros gigantes, lo que se manifiesta a modo de diversos beneficios sobrenaturales, como la capacidad de crecer de forma súbita y alcanzar temporalmente la altura de sus parientes gigantescos.\n\nLos goliats tienen características físicas que evocan a sus antepasados. Por ejemplo, algunos goliats se parecen a los gigantes de piedra, mientras que otros tienen semejanza con los gigantes de fuego. Independientemente de sus parentescos, los goliats se han forjado su propio camino en el multiverso, sin la carga de los conflictos internos que han asolado a los gigantes durante siglos, y aspiran a encumbrarse por encima de sus antepasados.",
       "en": ""
     },
     "traits": [
       {
         "name": {
-          "es": "Constitución poderosa",
-          "en": ""
+          "es": "Linaje gigante",
+          "en": "Giant Ancestry"
         },
         "description": {
-          "es": "Tienes ventaja en cualquier prueba de característica que hagas para poner fin al estado de agarrado. Además, al determinar tu capacidad de carga, cuentas como si tuvieras un tamaño una categoría superior.",
+          "es": "Desciendes de los gigantes. Elige uno de los siguientes beneficios sobrenaturales que te concede tu linaje; podrás usar el beneficio elegido una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo:\n\nAbrasión del fuego (gigante de fuego). Cuando aciertes a un objetivo con una tirada de ataque y le causes daño, también puedes causarle 1d10 de daño de fuego.\n\nCaída de las colinas (gigante de las colinas). Cuando aciertes a una criatura Grande o más pequeña con una tirada de ataque y le causes daño, también puedes infligirle el estado de derribada.\n\nExcursión de las nubes (gigante de las nubes). Como acción adicional, te teletransportas mágicamente hasta 9 m a un espacio sin ocupar que puedas ver.\n\nFrío de la escarcha (gigante de escarcha). Cuando aciertes a un objetivo con una tirada de ataque y le causes daño, también puedes causarle 1d6 de daño de frío y reducir su velocidad en 3 m hasta el principio de tu siguiente turno.\n\nResistencia de la piedra (gigante de piedra). Cuando recibas daño, puedes usar una reacción para tirar 1d12. Suma tu modificador por Constitución al resultado y reduce el daño en ese total.\n\nTrueno de la tormenta (gigante de las tormentas). Cuando una criatura que esté a 18 m o menos de ti te cause daño, puedes usar una reacción para infligirle 1d8 de daño de trueno.",
           "en": ""
         }
       },
       {
         "name": {
           "es": "Forma grande",
-          "en": ""
+          "en": "Large Form"
         },
         "description": {
-          "es": "A partir del nivel 5 de personaje, puedes cambiar de tamaño a Grande como acción adicional si estás en un lugar lo bastante espacioso. Esta transformación dura 10 minutos o hasta que le pongas fin (no requiere acción). Durante ese tiempo, tendrás ventaja en las pruebas",
+          "es": "A partir del nivel 5 de personaje, puedes cambiar de tamaño a Grande como acción adicional si estás en un lugar lo bastante espacioso. Esta transformación dura 10 minutos o hasta que le pongas fin (no requiere acción). Durante ese tiempo, tendrás ventaja en las pruebas de Fuerza y tu velocidad aumentará en 3 m. Cuando uses este atributo, no podrás volver a hacerlo hasta que finalices un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Constitución poderosa",
+          "en": "Powerful Build"
+        },
+        "description": {
+          "es": "Tienes ventaja en cualquier prueba de característica que hagas para poner fin al estado de agarrado. Además, al determinar tu capacidad de carga, cuentas como si tuvieras un tamaño una categoría superior.",
           "en": ""
         }
       }
@@ -306,36 +419,26 @@
       "en": "Human"
     },
     "creatureType": {
-      "es": "humanoide",
+      "es": "Humanoide",
       "en": "Humanoid"
     },
     "size": {
-      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño",
-      "en": "Small"
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 60 cm y 1,2 m de altura), elegido al seleccionar la especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
     },
     "speed": {
       "es": "9 m",
       "en": "30 feet"
     },
     "description": {
-      "es": "Los humanos, que están repartidos por todo el multiverso, son tan variados como numerosos y tratan de lograr todo lo posible en el tiempo que viven. Su ambición e ingenio son encomiables, respetados y temidos en muchos mundos. Los humanos presentan aspectos tan diversos como entre la población de la Tierra y tienen muchos dioses. Los eruditos debaten el origen de la humanidad, pero se dice que una de las primeras concentraciones humanas conocidas tuvo lugar en Sigil, la ciudad toroidal situada en el centro del multiverso y el lugar en el que nació la lengua común. Desde ahí, los humanos podrían haberse dispersado por todos los rincones del multiverso y llevado consigo el cosmopolitismo de la Ciudad de las Puertas.",
+      "es": "Los humanos, que están repartidos por todo el multiverso, son tan variados como numerosos y tratan de lograr todo lo posible en el tiempo que viven. Su ambición e ingenio son encomiables, respetados y temidos en muchos mundos.\n\nLos humanos presentan aspectos tan diversos como entre la población de la Tierra y tienen muchos dioses. Los eruditos debaten el origen de la humanidad, pero se dice que una de las primeras concentraciones humanas conocidas tuvo lugar en Sigil, la ciudad toroidal situada en el centro del multiverso y el lugar en el que nació la lengua común. Desde ahí, los humanos podrían haberse dispersado por todos los rincones del multiverso y llevado consigo el cosmopolitismo de la Ciudad de las Puertas.",
       "en": ""
     },
     "traits": [
       {
         "name": {
-          "es": "Diestro",
-          "en": ""
-        },
-        "description": {
-          "es": "Ganas competencia en una habilidad de tu elección.",
-          "en": ""
-        }
-      },
-      {
-        "name": {
           "es": "Ingenioso",
-          "en": ""
+          "en": "Resourceful"
         },
         "description": {
           "es": "Obtienes inspiración heroica tras finalizar un descanso largo.",
@@ -344,11 +447,21 @@
       },
       {
         "name": {
-          "es": "Versátil",
-          "en": ""
+          "es": "Diestro",
+          "en": "Skillful"
         },
         "description": {
-          "es": "Obtienes una dote de origen de tu elección (consulta el capítulo 5).",
+          "es": "Ganas competencia en una habilidad de tu elección.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Versátil",
+          "en": "Versatile"
+        },
+        "description": {
+          "es": "Obtienes una dote de origen de tu elección (consulta el capítulo 5). Se recomienda Habilidoso.",
           "en": ""
         }
       }
@@ -363,22 +476,63 @@
       "en": "Halfling"
     },
     "creatureType": {
-      "es": "humanoide",
+      "es": "Humanoide",
       "en": "Humanoid"
     },
     "size": {
-      "es": "Mediano",
-      "en": "Medium"
+      "es": "Pequeño (entre 60 y 90 cm de altura)",
+      "en": "Small (about 2–3 feet tall)"
     },
     "speed": {
       "es": "9 m",
       "en": "30 feet"
     },
     "description": {
-      "es": "Los medianos, valorados y guiados por los dioses que aprecian la vida, el hogar y la tranquilidad, se sienten atraídos por lugares bucólicos en los que la familia y la comunidad ayuden a hilvanar sus vidas. No obstante, muchos medianos tienen un espíritu valiente y aventurero que les lleva a emprender viajes de descubrimiento para explorar el mundo que los rodea y entablar nuevas amistades por el camino. Su tamaño, que es similar al de un niño humano, les ayuda a pasar desapercibidos entre la gente y colarse por espacios estrechos. Todo aquel que ha pasado algún tiempo con los medianos, en especial con aventureros medianos, probablemente haya presenciado la famosa “suerte de los medianos” en acción. Cuando un mediano se encuentra en peligro mortal, una fuerza invisible parece inter",
+      "es": "Los medianos, valorados y guiados por los dioses que aprecian la vida, el hogar y la tranquilidad, se sienten atraídos por lugares bucólicos en los que la familia y la comunidad ayuden a hilvanar sus vidas. No obstante, muchos medianos tienen un espíritu valiente y aventurero que les lleva a emprender viajes de descubrimiento para explorar el mundo que los rodea y entablar nuevas amistades por el camino. Su tamaño, que es similar al de un niño humano, les ayuda a pasar desapercibidos entre la gente y colarse por espacios estrechos.\n\nTodo aquel que ha pasado algún tiempo con los medianos, en especial con aventureros medianos, probablemente haya presenciado la famosa “suerte de los medianos” en acción. Cuando un mediano se encuentra en peligro mortal, una fuerza invisible parece intervenir a su favor. Muchos medianos creen en la buena fortuna y atribuyen este don inusual a uno o varios de sus benévolos dioses, como Yondalla, Brandobaris y Charmalaine. Este mismo don puede ser la causa de su prolongada esperanza de vida (unos 150 años).\n\nHay muchos tipos de comunidades de medianos. Por cada comarca aislada en alguna parte inmaculada del mundo, existe una organización criminal como el clan Boromar del escenario de Eberron o una banda territorial de medianos como las del escenario de Dark Sun.\n\nLos medianos que prefieren vivir en el subsuelo se hacen llamar medianos fortecor o fornidos. Los medianos nómadas, así como aquellos que viven entre humanos y otros pueblos altos, a veces se denominan medianos piesligeros o grandullones.",
       "en": ""
     },
-    "traits": [],
+    "traits": [
+      {
+        "name": {
+          "es": "Valiente",
+          "en": "Brave"
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación que hagas para evitar o poner fin al estado de asustado.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Agilidad de mediano",
+          "en": "Halfling Nimbleness"
+        },
+        "description": {
+          "es": "Puedes moverte a través del espacio ocupado por cualquier criatura de tamaño superior al tuyo, pero no puedes detenerte en el mismo espacio.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Fortuna",
+          "en": "Luck"
+        },
+        "description": {
+          "es": "Cuando saques un 1 en una prueba con d20, podrás repetir la tirada y deberás utilizar el nuevo resultado.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Sigiloso por naturaleza",
+          "en": "Naturally Stealthy"
+        },
+        "description": {
+          "es": "Puedes llevar a cabo la acción de esconderte incluso tras una criatura cuyo tamaño sea, al menos, una categoría superior al tuyo.",
+          "en": ""
+        }
+      }
+    ],
     "source": "phb2024"
   },
   {
@@ -389,49 +543,49 @@
       "en": "Orc"
     },
     "creatureType": {
-      "es": "humanoide",
+      "es": "Humanoide",
       "en": "Humanoid"
     },
     "size": {
       "es": "Mediano (entre 1,8 y 2,1 m de altura)",
-      "en": "Medium"
+      "en": "Medium (about 6–7 feet tall)"
     },
     "speed": {
       "es": "9 m",
       "en": "30 feet"
     },
     "description": {
-      "es": "Los orcos deben su creación a Gruumsh, un dios poderoso que vagaba por los amplios espacios abiertos del Plano Material. Gruumsh concedió dones a sus hijos para ayudarles a recorrer grandes llanuras, extensas cavernas y mares turbulentos para enfrentarse a los monstruos que en ellos acechaban. Incluso aunque se consagren a otros dioses, los orcos conservan los dones de Gruumsh: la resistencia, la determinación y la capacidad de ver en la oscuridad. . Por lo general, los orcos son altos y fornidos. Su piel es de color gris y tienen orejas muy puntiagudas y unos colmillos inferiores prominentes. A los orcos jóvenes de algunos mundos se les habla de los grandes viajes y penurias de sus antepasados. Muchos de estos orcos, inspirados por esos relatos, se preguntan cuándo los convocará Gruumsh para igualar las hazañas heroicas de antaño y demostrar que son merecedores de su favor. Otros orcos, sin embargo, prefieren dejar atrás esas historias y labrar su propio camino. “=>EN Yo >as 7",
+      "es": "Los orcos deben su creación a Gruumsh, un dios poderoso que vagaba por los amplios espacios abiertos del Plano Material. Gruumsh concedió dones a sus hijos para ayudarles a recorrer grandes llanuras, extensas cavernas y mares turbulentos para enfrentarse a los monstruos que en ellos acechaban. Incluso aunque se consagren a otros dioses, los orcos conservan los dones de Gruumsh: la resistencia, la determinación y la capacidad de ver en la oscuridad.\n\nPor lo general, los orcos son altos y fornidos. Su piel es de color gris y tienen orejas muy puntiagudas y unos colmillos inferiores prominentes. A los orcos jóvenes de algunos mundos se les habla de los grandes viajes y penurias de sus antepasados. Muchos de estos orcos, inspirados por esos relatos, se preguntan cuándo los convocará Gruumsh para igualar las hazañas heroicas de antaño y demostrar que son merecedores de su favor. Otros orcos, sin embargo, prefieren dejar atrás esas historias y labrar su propio camino.",
       "en": ""
     },
     "traits": [
       {
         "name": {
-          "es": "Aguante incansable",
-          "en": ""
-        },
-        "description": {
-          "es": "Cuando tus puntos de golpe se reducen a O pero no mueres inmediatamente, puedes recuperar 1 punto de golpe. Cuando uses este atributo, no podrás volver a hacerlo hasta que finalices un descanso largo.",
-          "en": ""
-        }
-      },
-      {
-        "name": {
           "es": "Descarga de adrenalina",
-          "en": ""
+          "en": "Adrenaline Rush"
         },
         "description": {
-          "es": "Puedes llevar a cabo la acción de correr como acción adicional. Cuando lo hagas, obtendrás una cantidad de puntos de golpe temporales igual a tu bonificador por competencia. Puedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso corto o largo.",
+          "es": "Puedes llevar a cabo la acción de correr como acción adicional. Cuando lo hagas, obtendrás una cantidad de puntos de golpe temporales igual a tu bonificador por competencia.\n\nPuedes usar este atributo una cantidad de veces igual a tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso corto o largo.",
           "en": ""
         }
       },
       {
         "name": {
           "es": "Visión en la oscuridad",
-          "en": ""
+          "en": "Darkvision"
         },
         "description": {
           "es": "Tienes visión en la oscuridad hasta 36 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Aguante incansable",
+          "en": "Relentless Endurance"
+        },
+        "description": {
+          "es": "Cuando tus puntos de golpe se reducen a 0 pero no mueres inmediatamente, puedes recuperar 1 punto de golpe. Cuando uses este atributo, no podrás volver a hacerlo hasta que finalices un descanso largo.",
           "en": ""
         }
       }
@@ -446,22 +600,53 @@
       "en": "Tiefling"
     },
     "creatureType": {
-      "es": "humanoide",
+      "es": "Humanoide",
       "en": "Humanoid"
     },
     "size": {
-      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño",
-      "en": "Small"
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 90 cm y 1,2 m de altura), elegido al seleccionar la especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 3–4 feet tall), chosen when you select this species"
     },
     "speed": {
       "es": "9 m",
       "en": "30 feet"
     },
     "description": {
-      "es": "CTÓNICO TIEFLING ABISAL TIEFLING INFERNAL “TIEFLING Los tieflings pueden nacer en los Planos Inferiores o tener antepasados infernales procedentes de allí. Un tiefling (pronunciado TII-flin) guarda un vínculo de sangre con un diablo, demonio u algún otro infernal. Esta conexión con los Planos Inferiores es el legado infernal del tiefling y conlleva una promesa de poder aunque no influya en la moralidad del tiefling. Los tieflings escogen si aceptar o lamentar su legado infernal. Los tres legados se describen a continuación. ABISAL La entropía del Abismo, el caos de Pandemónium y la desesperación de Carceri atraen a los tieflings del legado abisal. Los cuernos, el pelaje, los colmillos y un aroma peculiar son los rasgos físicos habituales de estos tieflings, por cuyas venas corre la sangre de demonios. CTÓNICO Los tieflings del legado ctónico no solo sienten la llamada de Carceri, sino también la codicia de Gehenna y la melancolía de Hades. Algunos de estos tieflings tienen aspecto cadavérico. Otros poseen la belleza sobrenatural de una súcubo o comparten rasgos físicos con una saga de la noche, un yugoloth o algún otro antepasado infernal neutral malvado. INFERNAL El legado inferna",
+      "es": "Los tieflings pueden nacer en los Planos Inferiores o tener antepasados infernales procedentes de allí. Un tiefling (pronunciado TII-flin) guarda un vínculo de sangre con un diablo, demonio u algún otro infernal. Esta conexión con los Planos Inferiores es el legado infernal del tiefling y conlleva una promesa de poder aunque no influya en la moralidad del tiefling.\n\nLos tieflings escogen si aceptar o lamentar su legado infernal. Los tres legados se describen a continuación.\n\nAbisal. La entropía del Abismo, el caos de Pandemónium y la desesperación de Carceri atraen a los tieflings del legado abisal. Los cuernos, el pelaje, los colmillos y un aroma peculiar son los rasgos físicos habituales de estos tieflings, por cuyas venas corre la sangre de demonios.\n\nCtónico. Los tieflings del legado ctónico no solo sienten la llamada de Carceri, sino también la codicia de Gehenna y la melancolía de Hades. Algunos de estos tieflings tienen aspecto cadavérico. Otros poseen la belleza sobrenatural de una súcubo o comparten rasgos físicos con una saga de la noche, un yugoloth o algún otro antepasado infernal neutral malvado.\n\nInfernal. El legado infernal no solo vincula a los tieflings con Gehenna, sino también con los Nueve Infiernos y los violentos campos de batalla de Aqueronte. Los cuernos, las púas, las colas, los ojos dorados y un ligero olor a azufre o humo son los rasgos físicos habituales de estos tieflings, la mayoría de los cuales tenían diablos como antepasados.",
       "en": ""
     },
-    "traits": [],
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad hasta 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Legado infernal",
+          "en": "Fiendish Legacy"
+        },
+        "description": {
+          "es": "Eres el destinatario de un legado que te otorga capacidades sobrenaturales. Elige un legado de la tabla “Legados infernales”. Obtienes el beneficio de nivel 1 del legado elegido.\n\nCuando alcanzas los niveles 3 y 5 de personaje, aprendes un conjuro de nivel superior, como se muestra en la tabla. Siempre tienes ese conjuro preparado. Puedes lanzarlo una vez sin gastar un espacio de conjuro y recuperas la capacidad de hacerlo de esta forma tras finalizar un descanso largo. También puedes lanzar el conjuro usando cualquier espacio de conjuro que tengas del nivel apropiado.\n\nLa Inteligencia, la Sabiduría o el Carisma es tu aptitud mágica para los conjuros que lances con este atributo (elige la característica al seleccionar el legado).\n\n• Abisal. Nivel 1: tienes resistencia al daño de veneno. También conoces el truco rociada venenosa. Nivel 3: rayo nauseabundo. Nivel 5: inmovilizar persona.\n\n• Ctónico. Nivel 1: tienes resistencia al daño necrótico. También conoces el truco toque helado. Nivel 3: falsa vida. Nivel 5: rayo debilitador.\n\n• Infernal. Nivel 1: tienes resistencia al daño de fuego. También conoces el truco descarga de fuego. Nivel 3: reprensión infernal. Nivel 5: oscuridad.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Presencia sobrenatural",
+          "en": "Otherworldly Presence"
+        },
+        "description": {
+          "es": "Conoces el truco taumaturgia. Cuando lo lances con este atributo, el conjuro utiliza la misma aptitud mágica que la de tu atributo Legado infernal.",
+          "en": ""
+        }
+      }
+    ],
     "source": "phb2024"
   }
 ]

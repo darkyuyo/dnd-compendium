@@ -11,25 +11,25 @@
     "en": "Cleric"
   },
   "description": {
-    "es": "Inspira valory castiga a los enemigos. La guerra se manifiesta de muchas formas. Puede convertir alas personas corrientes en héroes o puede ser desesperada y terrorífica, con actos de crueldad y cobardía capaces de eclipsar los ejemplos de excelencia y coraje. Los clérigos que utilizan la magia del dominio de la guerra destacan en el combate e inspiran a los demás a pelear en buena lid o brindar actos de violencia como si fueran oraciones. Los dioses del dominio de la guerra observan a los combatientes y los recompensan por sus hazañas. Entre ellos se incluyen los defensores del honor y la caballerosidad, así como los dioses de la destrucción y el saqueo. Otros dioses de la guerra adoptan una postura más neutral, por lo que promueven la guerra en todas sus manifestaciones y apoyan a los combatientes en cualquier circunstancia.",
+    "es": "Inspira valoyr castiga a los enemigos. La guerra se manifiesta de muchas formas. Puede convertir alas personas corrientes en héroes o puede ser desesperada y terrorífica, con actos de crueldad y cobardía capaces de eclipsar los ejemplos de excelencia y coraje. Los clérigos que utilizan la magia del dominio de la guerra destacan en el combate e inspiran a los demás a pelear en buena lid o brindar actos de violencia como si fueran oraciones.\n\nLos dioses del dominio de la guerra observan a los combatientes y los recompensan por sus hazañas. Entre ellos se incluyen los defensores del honor y la caballerosidad, así como los dioses de la destrucción y el saqueo. Otros dioses de la guerra adoptan una postura más neutral, por lo que promueven la guerra en todas sus manifestaciones y apoyan a los combatientes en cualquier circunstancia.",
     "en": ""
   },
   "features": [
     {
       "level": 3,
       "name": {
-        "es": "Conjuros del Dominio",
+        "es": "Conjuros del dominio",
         "en": ""
       },
       "description": {
-        "es": "DE LA GUERRA Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio de la guerra”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL DOMINIO DE LA GUERRA Nivel de clérigo Conjuros preparados 3 Arma espiritual, arma mágica, escudo de fe, saeta guía 5 Espíritus guardianes, manto del cruzado 7 Escudo de fuego, libertad del movimiento 9 Golpe de viento acerado, inmovilizar monstruo",
+        "es": "Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio de la guerra”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de clérigo Conjuros preparados 3 Arma espiritual, arma mágica, escudo defe, saeta guía 5 Espíritus guardianes, manto del cruzado 7 Escudo de fuego, libertad del movimiento 9 Golpe de viento acerado, inmovilizar monstruo",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Golpe Guiado",
+        "es": "Golpe guiado",
         "en": ""
       },
       "description": {
@@ -40,11 +40,33 @@
     {
       "level": 3,
       "name": {
-        "es": "Sacerdote Guerrero",
+        "es": "Sacerdote guerrero",
         "en": ""
       },
       "description": {
         "es": "Como acción adicional, puedes realizar un ataque con un arma o un ataque sin armas. Puedes utilizar esta acción adicional una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez). Recuperas todos los usos tras finalizar un descanso corto o largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Bendición del dios de la guerra",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes gastar un uso de Canalizar divinidad para lanzar arma espiritual o escudo de fe en vez de gastar un espacio de conjuro. Cuando lances cualquiera de esos conjuros de esta forma, no requerirá concentración. En su lugar, el conjuro durará 1 minuto, pero terminará antes de tiempo si lanzas el conjuro de nuevo, si tienes el estado incapacitado o si mueres.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Avatar de la batalla",
+        "en": ""
+      },
+      "description": {
+        "es": "Ganas resistencia al daño contundente, cortante y perforante.",
         "en": ""
       }
     }

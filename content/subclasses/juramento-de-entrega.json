@@ -11,29 +11,62 @@
     "en": "Paladin"
   },
   "description": {
-    "es": "Defiende los ideales de la justicia y el orden. El juramento de entrega vincula al paladín con los ideales de la justicia y el orden. Estos paladines encarnan el ideal del caballero de brillante armadura, se exigen a sí mismos los más altos estándares de conducta y algunos de ellos, para bien o para mal, esperan lo mismo del resto del mundo. Muchos de los que pronuncian este juramento veneran a dioses de la ley y la bondad, y emplean los mandamientos de estas deidades como vara de medir de su propia devoción. Otros conciben a los ángeles como el ideal al que aspirar eincorporan imágenes de alas angelicales en sus yelmos o blasones. Estos paladines comparten los siguientes principios: + Que tus palabras sean siempre promesas. + Protege a los débiles y nunca temas actuar. + Que tus actos honorables sirvan de ejemplo.",
+    "es": "Defiende los ideales de la justicia y el orden. El juramento de entrega vincula al paladín con los ideales de la justicia y el orden. Estos paladines encarnan el ideal del caballero de brillante armadura, se exigen a sí mismos los más altos estándares de conducta y algunos de ellos, para bien o para mal, esperan lo mismo del resto del mundo.\n\nMuchos de los que pronuncian este juramento veneran a dioses de la ley y la bondad, y emplean los mandamientos de estas deidades como vara de medir de su propia devoción. Otros conciben a los ángeles como el ideal al que aspirar eincorporan imágenes de alas angelicales en sus yelmos o blasones.\n\nEstos paladines comparten los siguientes principios:\n\n• Que tus palabras sean siempre promesas.\n\n• Protege a los débiles y nunca temas actuar.\n\n• Que tus actos honorables sirvan de ejemplo.",
     "en": ""
   },
   "features": [
     {
       "level": 3,
       "name": {
-        "es": "Arma Sagrada",
+        "es": "Arma sagrada",
         "en": ""
       },
       "description": {
-        "es": "Cuando realizas la acción de atacar, puedes gastar uno de los usos de Canalizar divinidad para imbuir de energía positiva un arma cuerpo a cuerpo que sostengas. Durante 10 minutos o hasta que vuelvas a usar este rasgo, sumas tu modificador por Carisma a las tiradas de ataque que hagas con esa arma (mínimo de +1), y cada vez que aciertes con ella, haces que inflija su tipo de daño normal o daño radiante. El arma también emite luz brillante en un radio de 6 m y luz tenue 6 m más allá. Puedes poner fin a este efecto antes (no requiere acción). El efecto también terminará si no llevas el arma contigo.",
+        "es": "Cuando realizas la acción de atacar, puedes gastar uno de los usos de Canalizar divinidad para imbuir de energía positiva un arma cuerpo a cuerpo que sostengas. Durante 10 minutos o hasta que vuelvas a usar este rasgo, sumas tu modificador por Carisma a las tiradas de ataque que hagas con esa arma (mínimo de +1), y cada vez que aciertes con ella, haces que inflija su tipo de daño normal o daño radiante.\n\nEl arma también emite luz brillante en un radio de 6 m y luz tenue 6 m más allá.\n\nPuedes poner fin a este efecto antes (no requiere acción). El efecto también terminará si no llevas el arma contigo.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Conjuros del",
+        "es": "Conjuros del juramento de entrega",
         "en": ""
       },
       "description": {
-        "es": "JURAMENTO DE ENTREGA La magia de tujuramento garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de paladín especificado en la tabla “Conjuros del juramento de entrega”, a partir de entonces siempre tendrás preparados los conjuros que se indican. SUBCLASE DEL JURAMENTO DE ENTREGA SUBCLASE DEL",
+        "es": "La magia de tujuramento garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de paladín especificado en la tabla “Conjuros del juramento de entrega”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de paladín Conjuros 3 Escudo de fe, protección contra el bien y el mal 5 Auxilio, zona de la verdad 9 Disipar magia, señal de esperanza 13 Guardián de la fe, libertad de movimiento 17 Comunión, golpe flamígero",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Aura de entrega",
+        "en": ""
+      },
+      "description": {
+        "es": "Tus aliados y tú tenéis inmunidad al estado de hechizados mientras estéis dentro de tu Aura de protección. Si un aliado hechizado entra en el aura, ese estado no tendrá efecto en él mientras esté dentro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Castigo protector",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu castigo mágico ahora irradia energía protectora. Siempre que lances castigo divino, tus aliados y tú tenéis cobertura media mientras estéis dentro de tu Aura de protección. El aura tiene este beneficio hasta el principio de tu siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 20,
+      "name": {
+        "es": "Halo sagrado",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción adicional, puedes imbuir de poder divino tu Aura de protección, lo que otorga los beneficios indicados a continuación durante 10 minutos o hasta que les pongas fin (no requiere acción). Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo. También puedes restablecer su uso gastando un espacio de conjuro de nivel 5 (no requiere acción).\n\nDaño radiante. Siempre que un enemigo comience su turno dentro del aura, esa criatura recibirá una cantidad de daño radiante igual a tu modificador por Carisma más tu bonificador por competencia.\n\nLuz solar. El aura está llena de luz brillante del sol.\n\nProtección sagrada. Tienes ventaja en las tiradas de salvación que te obliguen a hacer infernales o muertos vivientes.",
         "en": ""
       }
     }

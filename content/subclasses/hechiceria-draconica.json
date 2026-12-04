@@ -11,51 +11,62 @@
     "en": "Sorcerer"
   },
   "description": {
-    "es": "Exhala la magia de los dragones. Tu magia innata proviene de un regalo dracónico. Tal vez un dragón anciano a punto de morir te transfiriera parte de su poder mágico a ti o a un antepasado tuyo. Puede que hayas absorbido magia de un lugar impregnado con poder dracónico, manipulado un tesoro de un dragón impregnado de su poder o quizá uno de tus antecesores fuera un dragón. ,",
+    "es": "Exhala la magia de los dragones. Tu magia innata proviene de un regalo dracónico. Tal vez un dragón anciano a punto de morir te transfiriera parte de su poder mágico a ti o a un antepasado tuyo. Puede que hayas absorbido magia de un lugar impregnado con poder dracónico, manipulado un tesoro de un dragón impregnado de su poder o quizá uno de tus antecesores fuera un dragón.",
     "en": ""
   },
   "features": [
     {
       "level": 3,
       "name": {
-        "es": "Conjuros Dracónicos",
+        "es": "Conjuros dracónicos",
         "en": ""
       },
       "description": {
-        "es": "Cuando alcances un nivel de hechicero especificado en la tabla “Conjuros dracónicos”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DRACÓNICOS Nivel de hechicero Conjuros 2 Aliento de dragón, alterar el propio aspecto, orbe cromático, orden imperiosa 5 Terror, volar 7 Hechizar monstruo, ojo arcano 9 Conocer las leyendas, invocar dragón",
+        "es": "Cuando alcances un nivel de hechicero especificado en la tabla “Conjuros dracónicos”, a partir de entonces siempre tendrás preparados los conjuros que se indican., Nivel de hechicero Conjuros 2 Aliento de dragón, alterar el propio aspecto, orbe cromático, orden imperiosa 5 Terror, volar 7 Hechizar monstruo, ojo arcano 9 Conocer las leyendas, invocar dragón",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Resistencia Dracónica",
+        "es": "Resistencia dracónica",
         "en": ""
       },
       "description": {
-        "es": "La magia de tu cuerpo manifiesta tu don dracónico de forma física. Tus puntos de golpe máximos aumentan en 3 y en 1 más por cada nivel de hechicero que subas en el futuro. Además, partes de tu cuerpo se cubren de escamas similares a las de los dragones. Mientras no lleves armadura, tu clase de armadura base será igual a 10 más tus modificadores por Destreza y Carisma.",
+        "es": "La magia de tu cuerpo manifiesta tu don dracónico de forma física. Tus puntos de golpe máximos aumentan en 3 y en 1 más por cada nivel de hechicero que subas en el futuro.\n\nAdemás, partes de tu cuerpo se cubren de escamas similares a las de los dragones. Mientras no lleves armadura, tu clase de armadura base será igual a 10 más tus modificadores por Destreza y Carisma.",
         "en": ""
       }
     },
     {
       "level": 6,
       "name": {
-        "es": "Afinidad Elemental",
+        "es": "Afinidad elemental",
         "en": ""
       },
       "description": {
-        "es": "Tu magia dracónica tiene afinidad con un tipo de daño asociado a los dragones. Elige uno de estos tipos: ácido, frío, fuego, relámpago o veneno. Tienes resistencia a ese tipo de daño. Además, cuando lances un conjuro que inflija daño de ese tipo, puedes sumar tu modificador por Carisma a una tirada de daño del conjuro.",
+        "es": "Tu magia dracónica tiene afinidad con un tipo de daño asociado a los dragones. Elige uno de estos tipos: ácido, frío, fuego, relámpago o veneno.\n\nTienes resistencia a ese tipo de daño. Además, cuando lances un conjuro que inflija daño de ese tipo, puedes sumar tu modificador por Carisma a una tirada de daño del conjuro.",
         "en": ""
       }
     },
     {
       "level": 14,
       "name": {
-        "es": "Alas de Dragón",
+        "es": "Alas de dragón",
         "en": ""
       },
       "description": {
-        "es": "Como acción adicional, puedes hacer que te crezcan alas dracónicas de la espalda. Las alas permanecen 1 hora O hasta que las hagas desaparecer (no requiere acción). Mientras dure el efecto, tienes una velocidad volando de 18 m. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes 3 puntos de hechicería (no requiere acción) para restablecer su uso. NiIvEL 18: COMPAÑERO DRAGÓN Puedes lanzar invocar dragón sin ningún componente material. También puedes lanzarlo una vez sin gastar un espacio de conjuro y recuperas la capacidad de hacerlo de esta forma tras finalizar un descanso largo. Cuando empieces a lanzar el conjuro, puedes modificarlo para que no requiera concentración. Si lo haces, la duración del conjuro es de 1 minuto para ese lanzamiento.",
+        "es": "Como acción adicional, puedes hacer que te crezcan alas dracónicas de la espalda. Las alas permanecen 1 hora O hasta que las hagas desaparecer (no requiere acción). Mientras dure el efecto, tienes una velocidad volando de 18 m.\n\nCuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes 3 puntos de hechicería (no requiere acción) para restablecer su uso.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Compañero dragón",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes lanzar invocar dragón sin ningún componente material. También puedes lanzarlo una vez sin gastar un espacio de conjuro y recuperas la capacidad de hacerlo de esta forma tras finalizar un descanso largo.\n\nCuando empieces a lanzar el conjuro, puedes modificarlo para que no requiera concentración. Si lo haces, la duración del conjuro es de 1 minuto para ese lanzamiento.",
         "en": ""
       }
     }

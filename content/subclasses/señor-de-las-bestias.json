@@ -18,44 +18,44 @@
     {
       "level": 3,
       "name": {
-        "es": "Compañero Primigenio",
+        "es": "Compañero primigenio",
         "en": ""
       },
       "description": {
-        "es": "Invocas mágicamente a una bestia primigenia que extrae fuerza de tu vínculo con la naturaleza. Elige un perfil para ella: bestia de los mares, bestia de tierra firme o bestia del cielo. También eliges el tipo de animal que es, siempre y cuando sea coherente con su perfil. Sea cual sea el tipo que elijas, la bestia tiene marcas primigenias que indican su origen místico. La bestia es amistosa contigo y tus aliados, obedece tus órdenes y desaparecerá si mueres. La bestia en combate. En combate, la bestia actúa durante tu turno. Se puede mover y usar su reacción por cuenta propia, pero la única acción que hace es la de esquivar, a menos que utilices una acción adicional para ordenarle que realice una acción que aparezca en su perfil u otra distinta. También puedes sacrificar uno de tus ataques cuando realices la acción de atacar para ordenar a la bestia que use la acción de golpe de bestia. Si tienes el estado de incapacitado, la bestia actúa por su cuenta y no está limitada a hacer la acción de esquivar. Devolver la bestia a la vida o sustituirla. Si la bestia ha muerto en la última hora, puedes usar una acción de magia para tocarla y gastar un espacio de conjuro. La bestia volverá a la vida después de 1 minuto con todos sus puntos de golpe recuperados. Tras finalizar un descanso largo, puedes invocar a una bestia primigenia diferente, que aparece en un espacio sin ocupar a 1,5 m de ti y eliges su perfil y aspecto. Si ya tienes una bestia por este rasgo, se desvanecerá cuando aparezca la nueva.",
+        "es": "Invocas mágicamente a una bestia primigenia que extrae fuerza de tu vínculo con la naturaleza. Elige un perfil para ella: bestia de los mares, bestia de tierra firme o bestia del cielo. También eliges el tipo de animal que es, siempre y cuando sea coherente con su perfil. Sea cual sea el tipo que elijas, la bestia tiene marcas primigenias que indican su origen místico.\n\nLa bestia es amistosa contigo y tus aliados, obedece tus órdenes y desaparecerá si mueres.\n\nLa bestia en combate. En combate, la bestia actúa durante tu turno. Se puede mover y usar su reacción por cuenta propia, pero la única acción que hace es la de esquivar, a menos que utilices una acción adicional para ordenarle que realice una acción que aparezca en su perfil u otra distinta. También puedes sacrificar uno de tus ataques cuando realices la acción de atacar para ordenar a la bestia que use la acción de golpe de bestia. Si tienes el estado de incapacitado, la bestia actúa por su cuenta y no está limitada a hacer la acción de esquivar.\n\nDevolver la bestia a la vida o sustituirla. Si la bestia ha muerto en la última hora, puedes usar una acción de magia para tocarla y gastar un espacio de conjuro. La bestia volverá a la vida después de 1 minuto con todos sus puntos de golpe recuperados.\n\nTras finalizar un descanso largo, puedes invocar a una bestia primigenia diferente, que aparece en un espacio sin ocupar a 1,5 m de ti y eliges su perfil y aspecto. Si ya tienes una bestia por este rasgo, se desvanecerá cuando aparezca la nueva.",
         "en": ""
       }
     },
     {
       "level": 7,
       "name": {
-        "es": "Entrenamiento Excepcional",
+        "es": "Entrenamiento excepcional",
         "en": ""
       },
       "description": {
-        "es": "Cuando utilices una acción adicional para ordenarle a la bestia primigenia que lleve acabo una acción, también puedes decirle que realice las acciones de ayudar, correr, destrabarse o esquivar empleando su acción adicional. Además, siempre que acierte con una tirada de ataque y cause daño, eliges si hace daño de fuerza o su tipo de daño normal.",
+        "es": "Cuando utilices una acción adicional para ordenarle a la bestia primigenia que lleve acabo una acción, también puedes decirle que realice las acciones de ayudar, correr, destrabarse o esquivar empleando su acción adicional.\n\nAdemás, siempre que acierte con una tirada de ataque y cause daño, eliges si hace daño de fuerza o su tipo de daño normal.",
         "en": ""
       }
     },
     {
       "level": 11,
       "name": {
-        "es": "Furia Bestial",
+        "es": "Furia bestial",
         "en": ""
       },
       "description": {
-        "es": "Cuando le ordenas a la bestia primigenia que realice la acción de golpe de bestia, podrá usarla dos veces. Además, la primera vez cada turno que acierte a una criatura bajo el efecto de tu conjuro marca del cazador, la bestia inflige un daño de fuerza adicional igual al daño adicional de ese conjuro.",
+        "es": "Cuando le ordenasa la bestia primigenia que realice la acción de golpe de bestia, podrá usarla dos veces.\n\nAdemás, la primera vez cada turno que acierte a una criatura bajo el efecto de tu conjuro marca del cazador, la bestia inflige un daño de fuerza adicional igual al daño adicional de ese conjuro.",
         "en": ""
       }
     },
     {
       "level": 15,
       "name": {
-        "es": "Compartir Conjuros",
+        "es": "Compartir conjuros",
         "en": ""
       },
       "description": {
-        "es": "Cuando lances un conjuro que te haga objetivo, puedes hacer que también afecte a tu bestia primigenia si se encuentra a 9 m o menos de ti. Y",
+        "es": "Cuando lances un conjuro que te haga objetivo, puedes hacer que también afecte a tu bestia primigenia si se encuentra a 9 m o menos de ti. Bestia Mediana, neutral CA: 13 más tu modificador por Sabiduría PG: 5 más cinco veces tu nivel de explorador (la bestia tiene una cantidad de dados de golpe [d8] igual a tu nivel de explorador)\n\nSentidos: visión en la oscuridad 27 m, Percepción pasiva 12 Idiomas: entiende los idiomas que conozcas VD: ninguno (0 PX; BC igual a tu bonificador por competencia)\n\nAnfibia. La bestia puede respirar tanto dentro como fuera del agua.\n\nVínculo primigenio. Suma tu bonificador por competencia a cualquier prueba de característica o tirada de salvación que realice la bestia.\n\nGolpe de bestia. Tirada de ataque cuerpo a cuerpo: bonificador igual a tu modificador de ataque de conjuros, alcance 1,5 m.\n\nAcierto: 1d6 + 2 más tu modificador por Sabiduría de daño contundente o perforante (a tu elección cuando invocas a la bestia) y el objetivo tendrá el estado de agarrado (CD para escapar igual a tu CD de salvación de conjuros).\n\nBestia Mediana, neutral CA: 13 más tu modificador por Sabiduría PG: 5 más cinco veces tu nivel de explorador (la bestia tiene una cantidad de dados de golpe [d8] igual a tu nivel de explorador) Sentidos: visión en la oscuridad 18 m, Percepción pasiva 12 Idiomas: entiende los idiomas que conozcas ' VD: ninguno (0 PX; BC igual a tu bonificador por competencia)\n\nVínculo primigenio. Suma tu bonificador por competencia a cualquier prueba de característica o tirada de salvación que realice la bestia.\n\nGolpe de bestia. Tirada de ataque cuerpo a cuerpo: bonificador igual a tu modificador de ataque de conjuros, alcance 1,5 m. Acierto: 1d8 + 2 más tu modificador por Sabiduría de daño contundente, cortante o perforante (a tu elección cuando invocas a la bestia).\n\nSi la bestia recorrió al menos 6 m en línea recta hacia el objetivo antes de acertarle, este recibe 1d6 de daño adicional del mismo tipo y, si es una criatura Grande o más pequeña, tendrá el estado de derribada. Bestia Pequeña, neutral CA: 13 más tu modificador por Sabiduría PG: 4 más cuatro veces tu nivel de explorador (la bestia tiene una cantidad de dados de golpe [d6] igual a tu nivel de explorador) Sentidos: visión en la oscuridad 18 m, Percepción pasiva 12 Idiomas: entiende los idiomas que conozcas VD: ninguno (0 PX; BC igual a tu bonificador por competencia)\n\nPasar volando. La bestia no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.\n\nVínculo primigenio. Suma tu bonificador por competencia a cualquier prueba de característica o tirada de salvación que realice la bestia.\n\nGolpe de bestia. Tirada de ataque cuerpo a cuerpo: bonificador igual a tu modificador de ataque de conjuros, alcance 1,5 m. Acierto: 1d4 + 3 más tu modificador por Sabiduría de daño cortante.",
         "en": ""
       }
     }

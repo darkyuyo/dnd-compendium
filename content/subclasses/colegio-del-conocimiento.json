@@ -18,7 +18,7 @@
     {
       "level": 3,
       "name": {
-        "es": "Competencias Adicionales",
+        "es": "Competencias adicionales",
         "en": ""
       },
       "description": {
@@ -29,7 +29,7 @@
     {
       "level": 3,
       "name": {
-        "es": "Palabras Cortantes",
+        "es": "Palabras cortantes",
         "en": ""
       },
       "description": {
@@ -40,22 +40,22 @@
     {
       "level": 6,
       "name": {
-        "es": "Descubrimientos Mágicos",
+        "es": "Descubrimientos mágicos",
         "en": ""
       },
       "description": {
-        "es": "Aprendes dos conjuros de tu elección. Estos conjuros pueden proceder de las listas de conjuros de clérigo, druida o mago, o de cualquier combinación de estas (consulta la lista de conjuros en la sección de la clase). Los conjuros que elijas deben ser trucos o conjuros para los que tengas espacios de conjuro, como se muestra en la tabla “Rasgos de bardo”. Siempre tienes preparados los conjuros elegidos y, cada vez que subas un nivel de bardo, podrás reemplazar uno de los conjuros por otro conjuro que cumpla estos requisitos.",
+        "es": "Aprendes dos conjuros de tu elección. Estos conjuros pueden proceder de las listas de conjuros de clérigo, druida o mago, o de cualquier combinación de estas (consulta la lista de conjuros en la sección de la clase). Los conjuros que elijas deben ser trucos o conjuros para los que tengas espacios de conjuro, como se muestra en la tabla “Rasgos de bardo”.\n\nSiempre tienes preparados los conjuros elegidos y, cada vez que subas un nivel de bardo, podrás reemplazar uno de los conjuros por otro conjuro que cumpla estos requisitos.",
         "en": ""
       }
     },
     {
       "level": 14,
       "name": {
-        "es": "Habilidad Sin Parangón",
+        "es": "Habilidad sin parangón",
         "en": ""
       },
       "description": {
-        "es": "Cuando hagas una prueba de característica o una tirada de ataque y falles, podrás gastar un uso de Inspiración bárdica; tira el dado de Inspiración bárdica y suma el resultado al d20, lo que podría convertir un fallo en un éxito. Si fallas la tirada, la Inspiración bárdica no se gasta. a UBCLASE DE! COLEGIO DEL",
+        "es": "Cuando hagas una prueba de característica o una tirada de ataque y falles, podrás gastar un uso de Inspiración bárdica; tira el dado de Inspiración bárdica y suma el resultado al d20, lo que podría convertir un fallo en un éxito. Si fallas la tirada, la Inspiración bárdica no se gasta.",
         "en": ""
       }
     }

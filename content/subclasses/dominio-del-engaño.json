@@ -11,14 +11,14 @@
     "en": "Cleric"
   },
   "description": {
-    "es": "Comete travesuras y desafía a las autoridades. El dominio del engaño ofrece la magia de los embustes, las ilusiones y el sigilo. Los clérigos que emplean esta magia son una fuerza que perturba el mundo pinchando a los orgullosos, mofándose de los tiranos, liberando a los cautivos y desdeñando tradiciones vacías. Prefieren el subterfugio y las bromas a la confrontación directa. Los dioses del engaño son seres revoltosos e instigadores que presentan un desafío constante al orden aceptado tanto por dioses como por mortales. Encarnan las fuerzas del cambio y la revuelta social y son patrones de ladrones, canallas, apostadores, rebeldes y libertadores. Las órdenes religiosas que operan en secreto, sobre todo las que pretenden minar los gobiernos o las jerarquías de carácter opresivo, también se valen del poder del dominio del engaño.",
+    "es": "Comete travesuras y desafía a las autoridades. El dominio del engaño ofrece la magia de los embustes, las ilusiones y el sigilo. Los clérigos que emplean esta magia son una fuerza que perturba el mundo pinchando a los orgullosos, mofándose de los tiranos, liberando a los cautivos y desdeñando tradiciones vacías. Prefieren el subterfugio y las bromas a la confrontación directa.\n\nLos dioses del engaño son seres revoltosos e instigadores que presentan un desafío constante al orden aceptado tanto por dioses como por mortales. Encarnan las fuerzas del cambio y la revuelta social y son patrones de ladrones, canallas, apostadores, rebeldes y libertadores. Las órdenes religiosas que operan en secreto, sobre todo las que pretenden minar los gobiernos o las jerarquías de carácter opresivo, también se valen del poder del dominio del engaño.",
     "en": ""
   },
   "features": [
     {
       "level": 3,
       "name": {
-        "es": "Bendición del Embaucador",
+        "es": "Bendición del embaucador",
         "en": ""
       },
       "description": {
@@ -29,29 +29,29 @@
     {
       "level": 3,
       "name": {
-        "es": "Conjuros del Dominio",
+        "es": "Conjuros del dominio del engaño",
         "en": ""
       },
       "description": {
-        "es": "DEL ENGAÑO Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio del engaño”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL DOMINIO DEL ENGAÑO Nivel de clérigo Conjuros preparados 3 Disfrazarse, hechizar persona, invisibilidad, pasar sin rastro 5 Indetectable, patrón hipnótico y Confusión, puerta dimensional 9 Alterar los recuerdos, dominar persona",
+        "es": "Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio del engaño”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de clérigo Conjuros preparados 3 Disfrazarse, hechizar persona, invisibilidad, pasar sin rastro 5 Indetectable, patrón hipnótico y Confusión, puerta dimensional 9 Alterar los recuerdos, dominar persona",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Invocar Duplicidad",
+        "es": "Invocar duplicidad",
         "en": ""
       },
       "description": {
-        "es": "Como acción adicional, puedes gastar un uso de Canalizar divinidad para crear un duplicado ilusorio perfecto de ti en un espacio sin ocupar que puedas ver a 9 m o menos de ti. La ilusión no es tangible ni ocupa el espacio en el que se encuentra. Dura 1 minuto, pero termina antes de tiempo si la disipas (no requiere acción) o si tienes el estado de incapacitado. La ilusión está animada e imita tus expresiones y gestos. Mientras persista, obtienes los siguientes beneficios: Distraer. Cuando tanto tu ilusión como tú estéis a 1,5 m o menos de una criatura que pueda ver la ilusión, tendrás ventaja en las tiradas de ataque contra esa criatura, ya que la ilusión distrae al objetivo. Lanzar conjuros. Puedes lanzar conjuros como si estuvieras en el espacio de la ilusión, pero debes utilizar tus propios sentidos. Mover. Como acción adicional, puedes mover la ilusión hasta 9 m a un espacio sin ocupar que puedas ver a 36 m o menos de ti.",
+        "es": "Como acción adicional, puedes gastar un uso de Canalizar divinidad para crear un duplicado ilusorio perfecto de ti en un espacio sin ocupar que puedas ver a 9 m o menos de ti. La ilusión no es tangible ni ocupa el espacio en el que se encuentra. Dura 1 minuto, pero termina antes de tiempo si la disipas (no requiere acción) o si tienes el estado de incapacitado. La ilusión está animada e imita tus expresiones y gestos. Mientras persista, obtienes los siguientes beneficios:\n\nDistraer. Cuando tanto tu ilusión como tú estéis a 1,5 m o menos de una criatura que pueda ver la ilusión, tendrás ventaja en las tiradas de ataque contra esa criatura, ya que la ilusión distrae al objetivo.\n\nLanzar conjuros. Puedes lanzar conjuros como si estuvieras en el espacio de la ilusión, pero debes utilizar tus propios sentidos.\n\nMover. Como acción adicional, puedes mover la ilusión hasta 9 m a un espacio sin ocupar que puedas ver a 36 m o menos de ti.",
         "en": ""
       }
     },
     {
       "level": 6,
       "name": {
-        "es": "Transposición del Embaucador",
+        "es": "Transposición del embaucador",
         "en": ""
       },
       "description": {
@@ -62,11 +62,11 @@
     {
       "level": 17,
       "name": {
-        "es": "Duplicidad Mejorada",
+        "es": "Duplicidad mejorada",
         "en": ""
       },
       "description": {
-        "es": "La ilusión de Invocar duplicidad se vuelve más poderosa de las siguientes formas: Distracción compartida. Cuando tus aliados y tú hagáis tiradas de ataque contra una criatura que se encuentre a 1,5 m o menos de la ilusión, esas tiradas de ataque tendrán ventaja. Hlusión sanadora. Cuando la ilusión desaparezca, tú o una criatura de tu elección a 1,5 m o menos de ella recuperaréis una cantidad de puntos de golpe igual a tu nivel de clérigo. SUBCLASE DEL DOMINIO DEL ENGAÑO",
+        "es": "La ilusión de Invocar duplicidad se vuelve más poderosa de las siguientes formas:\n\nDistracción compartida. Cuando tus aliados y tú hagáis tiradas de ataque contra una criatura que se encuentre a 1,5 m o menos de la ilusión, esas tiradas de ataque tendrán ventaja.\n\nHlusión sanadora. Cuando la ilusión desaparezca, tú o una criatura de tu elección a 1,5 m o menos de ella recuperaréis una cantidad de puntos de golpe igual a tu nivel de clérigo.",
         "en": ""
       }
     }

@@ -18,22 +18,55 @@
     {
       "level": 3,
       "name": {
-        "es": "Bendición del Oscuro",
+        "es": "Bendición del oscuro",
         "en": ""
       },
       "description": {
-        "es": "Cuando reduzcas a O los puntos de golpe de un enemigo, obtienes una cantidad de puntos de golpe temporales igual a tu modificador por Carisma más tu nivel de brujo (mínimo de 1 punto de golpe temporal). También obtienes este beneficio si otra criatura reduce a O los puntos de golpe de un enemigo a 3 m o menos de ti.",
+        "es": "Cuando reduzcas a 0 los puntos de golpe de un enemigo, obtienes una cantidad de puntos de golpe temporales igual a tu modificador por Carisma más tu nivel de brujo (mínimo de 1 punto de golpe temporal). También obtienes este beneficio si otra criatura reduce a 0 los puntos de golpe de un enemigo a 3 m o menos de ti.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Conjuros del Infernal",
+        "es": "Conjuros del infernal",
         "en": ""
       },
       "description": {
-        "es": "La magia de tu patrón garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de brujo especificado en la tabla “Conjuros del infernal”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL INFERNAL Nivel de brujo Conjuros 3 Manos ardientes, orden imperiosa, rayo abrasador, sugestión 5 Bola de fuego, nube apestosa 7 Escudo de fuego, muro de fuego ) Geas, plaga de insectos SUBCLASE DEL",
+        "es": "La magia de tu patrón garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de brujo especificado en la tabla “Conjuros del infernal”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de brujo Conjuros 3 Manos ardientes, orden imperiosa, rayo abrasador, sugestión 5 Bola de fuego, nube apestosa 7 Escudo de fuego, muro de fuego ) Geas, plaga de insectos",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "La suerte del oscuro",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes invocar a tu patrón infernal para alterar el destino a tu favor. Cuando hagas una prueba de característica o una tirada de salvación, puedes utilizar este rasgo para sumar 1d10 a tu tirada. Puedes hacerlo después de ver el resultado de la tirada, pero antes de que ocurran sus efectos.\n\nPuedes usar este rasgo una cantidad de veces igual a tu modificador por Carisma (mínimo una vez), pero no más de una vez por tirada. Recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Resistencia infernal",
+        "en": ""
+      },
+      "description": {
+        "es": "Tras finalizar un descanso corto o largo, elige un tipo de daño que no sea el de fuerza. Tienes resistencia a ese tipo de daño hasta que elijas uno distinto con este rasgo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Arrastrar por el infierno",
+        "en": ""
+      },
+      "description": {
+        "es": "Una vez por turno, cuando aciertas a una criatura con una tirada de ataque, puedes intentar teletransportar instantáneamente al objetivo a los Planos Inferiores. El objetivo deberá superar una tirada de salvación de Carisma contra tu CD de salvación de conjuros o desaparecerá y se precipitará a través de un paisaje de pesadilla. Si el objetivo no es un infernal, sufrirá 8d10 de daño psíquico y tendrá el estado de incapacitado hasta el final de tu siguiente turno, momento en el que volverá al espacio que ocupaba anteriormente o al espacio sin ocupar más cercano.\n\nCuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes un espacio de conjuro de Magia del pacto (no requiere acción)",
         "en": ""
       }
     }

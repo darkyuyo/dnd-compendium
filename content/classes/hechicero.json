@@ -8,59 +8,63 @@
   "hitDie": "d6",
   "primaryAbility": {
     "es": "Carisma",
-    "en": ""
+    "en": "Charisma"
   },
   "savingThrows": {
     "es": "Constitución y Carisma",
-    "en": ""
+    "en": "Constitution and Charisma"
   },
   "armor": {
-    "es": "—",
-    "en": ""
+    "es": "Ninguna",
+    "en": "None"
   },
   "weapons": {
-    "es": "—",
-    "en": ""
+    "es": "Armas sencillas",
+    "en": "Simple weapons"
   },
   "skills": {
-    "es": "—",
-    "en": ""
+    "es": "Elige dos: Conocimiento arcano, Engaño, Intimidación, Perspicacia, Persuasión o Religión",
+    "en": "Choose 2: Arcana, Deception, Insight, Intimidation, Persuasion, or Religion"
+  },
+  "startingEquipment": {
+    "es": "Elige A o B: (A) lanza, 2 dagas, canalizador arcano (cristal), paquete de explorador de mazmorras y 28 po, o (B) 50 po",
+    "en": "Choose A or B: (A) Spear, 2 Daggers, Arcane Focus (crystal), Dungeoneer's Pack, and 28 GP; or (B) 50 GP"
   },
   "description": {
-    "es": "L OS HECHICEROS EMPLEAN UNA MAGIA INNATA",
+    "es": "Los hechiceros emplean una magia innata que está grabada en su ser. Algunos ni siquiera pueden explicar la procedencia de sus poderes, mientras que otros buscan su origen en extraños sucesos de su historia familiar o personal. La bendición de un dragón o una dríade durante el nacimiento o la descarga de un relámpago en un cielo despejado son acontecimientos que pueden otorgar la chispa de la hechicería. También lo son el regalo de una deidad, la exposición a la extraña magia de otro plano de existencia o un vistazo a los mecanismos que gobiernan la realidad. Sea cual sea el origen, el resultado es una marca indeleble en el hechicero, una magia que se agita en su interior y puede transmitirse de generación en generación.\n\nLos hechiceros no aprenden magia, sino que esa energía pura e inquieta forma parte de ellos. El arte fundamental de un hechicero consiste en aprender a controlary canalizar su magia innata, lo que le permitirá descubrir formas nuevas y asombrosas de desatar su poder. A medida que dominan su magia congénita, los hechiceros se sintonizan aún más con su origen y desarrollan poderes únicos que así lo reflejan.\n\nLos hechiceros no abundan. En algunas líneas de sangre nace un único hechicero por cada generación, aunque los talentos de la hechicería se manifiestan casi siempre por casualidad. Las personas que albergan poderes mágicos descubren pronto que es difícil acallar esta energía: la magia de un hechicero anhela que le den uso.",
     "en": ""
   },
   "features": [
     {
       "level": 1,
       "name": {
-        "es": "Lanzamiento de Conjuros",
+        "es": "Lanzamiento de conjuros",
         "en": ""
       },
       "description": {
-        "es": "Recurres a tu magia innata, lo que te permite lanzar conjuros. Consulta el capítulo 7 para ver las reglas sobre el lanzamiento de conjuros. La información presentada a continuación detalla cómo usar esas reglas con los conjuros de hechicero, que encontrarás más adelante en la lista de conjuros de hechicero de la descripción de la clase. Trucos. Conoces cuatro trucos de hechicero de tu elección. Se recomiendan agarre electrizante, estallido mágico, luz y prestidigitación. Cada vez que subas un nivel de hechicero, puedes sustituir uno de tus trucos de este rasgo por otro truco de hechicero de tu elección. Cuando alcanzas los niveles 4 y 10 de hechicero, aprendes otro truco de hechicero de tu elección, como se muestra en la columna “Trucos” de la tabla “Rasgos de hechicero”. Espacios de conjuro. La tabla “Rasgos de hechicero” muestra cuántos espacios de conjuro tienes para lanzar tus conjuros de nivel 1 y superiores. Recuperas todos los espacios utilizados tras finalizar un descanso largo. Conjuros preparados de nivel 1 y superiores. Preparas una serie de conjuros de nivel 1 y superiores, que son los que podrás lanzar con este rasgo. Para empezar, elige dos conjuros de hechicero de nivel 1. Se recomiendan detectar magia y manos ardientes. El número de conjuros de tu lista aumenta conforme subes de nivel de hechicero, como se muestra en la columna “Conjuros preparados” de la tabla “Rasgos de hechicero”. Cuando ese número aumente, elige conjuros de hechicero adicionales hasta que el número de conjuros de tu lista coincida con el número de la tabla “Rasgos de hechicero”. Estos conjuros deben ser de un nivel para el que tengas espacios de conjuro. Por ejemplo, si eres un hechicero de nivel 3, podrías preparar cualquier combinación de seis conjuros de hechicero de nivel1o 2.",
-        "en": ""
-      }
-    },
-    {
-      "level": 2,
-      "name": {
-        "es": "Fuente",
-        "en": ""
-      },
-      "description": {
-        "es": "DE MAGIA Aptitud mágica. El Carisma es tu aptitud mágica en lo Puedes acceder a una abundante fuente de magia que nace jue respecta a tu: j i z z z e q C de d E ps ae Esa de tu interior. Esta fuente se representa mediante unaaraeaaar a E a ZE E uz A serie de puntos de hechicería, que te permiten crear una arcano como can: , APA gran variedad de efectos mágicos. Leica Posees 2 puntos de hechicería, pero obtendrás más conforme subas de nivel en esta clase, como se muestra en la columna “Puntos de hechicería” de la tabla “Rasgos de hechicero”. No puedes tener más puntos de hechicería que la cantidad indicada en la tabla para tu nivel. Recuperas todos los puntos de hechicería gastados tras finalizar un descanso largo. Puedes usar este rasgo dos veces y recuperas todos los usos tras finalizar un descanso largo.",
+        "es": "Recurres a tu magia innata, lo que te permite lanzar el lanzamiento de conjuros. La información presentada a continuación detalla cómo usar esas reglas con los conjuros de hechicero, que encontrarás más adelante en la lista de conjuros de hechicero de la descripción de la clase.\n\nTrucos. Conoces cuatro trucos de hechicero de tu elección. Se recomiendan agarre electrizante, estallido mágico, luz y prestidigitación. Cada vez que subas un nivel de hechicero, puedes sustituir uno de tus trucos de este rasgo por otro truco de hechicero de tu elección.\n\nCuando alcanzas los niveles 4 y 10 de hechicero, aprendes otro truco de hechicero de tu elección, como se muestra en la columna “Trucos” de la tabla “Rasgos de hechicero”.\n\nEspacios de conjuro. La tabla “Rasgos de hechicero” muestra cuántos espacios de conjuro tienes para lanzar tus conjuros de nivel 1 y superiores. Recuperas todos los espacios utilizados tras finalizar un descanso largo.\n\nConjuros preparados de nivel 1 y superiores. Preparas una serie de conjuros de nivel 1 y superiores, que son los que podrás lanzar con este rasgo. Para empezar, elige dos conjuros de hechicero de nivel 1. Se recomiendan detectar magia y manos ardientes.\n\nEl número de conjuros de tu lista aumenta conforme subes de nivel de hechicero, como se muestra en la columna “Conjuros preparados” de la tabla “Rasgos de hechicero”. Cuando ese número aumente, elige conjuros de hechicero adicionales hasta que el número de conjuros de tu lista coincida con el número de la tabla “Rasgos de hechicero”. Estos conjuros deben ser de un nivel para el que tengas espacios de conjuro. Por ejemplo, si eres un hechicero de nivel 3, podrías preparar cualquier combinación de seis conjuros de hechicero de nivel1o 2. Nivel Bonificador por Puntos de 1 competencia Rasgos de clase hechicería conjuros, Hechicería 12: 14 característica característica característica Si otro rasgo de hechicero te proporciona conjuros que siempre tienes preparados, esos conjuros no cuentan para el total que puedes preparar con este rasgo, pero sí que cuentan como conjuros de hechicero para ti.\n\nCambiar los conjuros preparados. Cada vez que subas un nivel de hechicero, puedes sustituir un conjuro de tu lista por otro conjuro de hechicero para el que tengas espacios Aptitud mágica. El Carisma es tu aptitud mágica en lo Leica",
         "en": ""
       }
     },
     {
       "level": 1,
       "name": {
-        "es": "Hechicería Innata",
+        "es": "Hechicería innata",
         "en": ""
       },
       "description": {
-        "es": "Un suceso de tu pasado dejó una marca indeleble en ti, llenándote de magia latente. Como acción adicional, puedes desatar esa magia durante 1 minuto, durante el cual obtienes los siguientes beneficios: 124.) CAPÍTULO 3 | CLASES DE PERSONAJE Puedes emplear tus puntos de hechicería en las opciones presentadas a continuación y en otros rasgos que usan dichos puntos, como el de metamagia. Convertir espacios de conjuro en puntos de hechicería. Puedes gastar un espacio de conjuro para obtener tantos puntos de hechicería como el nivel del espacio (no requiere acción). Crear espacios de conjuro. Como acción adicional, puedes transformar puntos de hechicería que no hayas gastado aún en un espacio de conjuro. La tabla “Crear espacios de conjuro” indica el coste de crear un espacio de conjuro de un nivel determinado y el nivel mínimo de hechicero que debes tener para crear un espacio. Puedes crear espacios de conjuro de nivel 5 como máximo. Cualquier espacio creado mediante este rasgo se desvanece tras finalizar un descanso largo. CREAR ESPACIOS DE CONJURO Nivel del espacio Coste en puntos Nivel mínimo de conjuro de hechicería de hechicero 1 2 Z 2 3 3 5 5 E 4 6 yl a 7 9:",
+        "es": "Un suceso de tu pasado dejó una marca indeleble en ti, llenándote de magia latente. Como acción adicional, puedes desatar esa magia durante 1 minuto, durante el cual obtienes los siguientes beneficios: Trucos Conjuros —Espacios de conjuro por cada 4 preparados nivel de conjuro— AA ll == + La CD de salvación de tus conjuros de hechicero aumenta en 1.\n\n• Tienes ventaja en las tiradas de ataque de los conjuros de hechicero que lances. Puedes usar este rasgo dos veces y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 2,
+      "name": {
+        "es": "Fuente de magia",
+        "en": ""
+      },
+      "description": {
+        "es": "mdeedmiaeagnitae que nace gran Posees 2 puntos de hechicería, pero obtendrás más conforme subas de nivel en esta clase, como se muestra en la columna “Puntos de hechicería” de la tabla “Rasgos de hechicero”. No puedes tener más puntos de hechicería que la cantidad indicada en la tabla para tu nivel. Recuperas todos los puntos de hechicería gastados tras finalizar un descanso largo.\n\nPuedes emplear tus puntos de hechicería en las opciones presentadas a continuación y en otros rasgos que usan dichos puntos, como el de metamagia.\n\nConvertir espacios de conjuro en puntos de hechicería. Puedes gastar un espacio de conjuro para obtener tantos puntos de hechicería como el nivel del espacio (no requiere acción).\n\nCrear espacios de conjuro. Como acción adicional, puedes transformar puntos de hechicería que no hayas gastado aún en un espacio de conjuro. La tabla “Crear espacios de conjuro” indica el coste de crear un espacio de conjuro de un nivel determinadoy el nivel mínimo de hechicero que debes tener para crear un espacio. Puedes crear espacios de conjuro de nivel 5 como máximo.\n\nCualquier espacio creado mediante este rasgo se desvanece tras finalizar un descanso largo. Nivel del espacio Coste en puntos Nivel mínimo de conjuro de hechicería de hechicero",
         "en": ""
       }
     },
@@ -71,14 +75,14 @@
         "en": ""
       },
       "description": {
-        "es": "Como la magia fluye desde tu interior, puedes alterar tus conjuros y adaptarlos a conveniencia. Consigues dos de las opciones de metamagia de tu elección del apartado “Opciones de metamagia” que aparece más adelante en la descripción de esta clase. Usarás las opciones elegidas para modificar temporalmente los conjuros que lances. Para usar una, deberás gastar la cantidad de puntos de hechicería que cueste. Solo puedes usar una opción de metamagia en un conjuro cuando lo lanzas, a menos que se especifique otra cosa en las opciones. Cada vez que subas un nivel de hechicero, puedes sustituir una de las opciones de metamagia por otra que no conozcas. Obtienes dos opciones más en el nivel 10 de hechicero y otras dos más en el nivel 17.",
+        "es": "Como la magia fluye desde tu interior, puedes alterar tus conjuros y adaptarlos a conveniencia. Consigues dos de las opciones de metamagia de tu elección del apartado\n\nla descripción de esta clase. Usarás las opciones elegidas para modificar temporalmente los conjuros que lances. Para usar una, deberás gastar la cantidad de puntos de hechicería que cueste.\n\nSolo puedes usar una opción de metamagia en un conjuro cuando lo lanzas, a menos que se especifique otra cosa en las opciones.\n\nCada vez que subas un nivel de hechicero, puedes sustituir una de las opciones de metamagia por otra que no conozcas. Obtienes dos opciones más en el nivel 10 de hechicero y otras dos más en el nivel 17.\n\nLas siguientes opciones están disponibles para el rasgo de metamagia y se presentan en orden alfabético.\n\nConjuro acelerado\n\nCoste: 2 puntos de hechicería Cuando lanzas un conjuro con un tiempo de lanzamiento de una acción, puedes gastar 2 puntos de hechicería para hacer que el tiempo de lanzamiento sea de una acción adicional a efectos de este lanzamiento. No puedes modificar un conjuro de esta forma si ya has lanzado un conjuro de nivel 1 o superior en el turno actual ni lanzar un conjuro de nivel 1 o superior este turno tras modificar un conjuro de esta forma.\n\nConjuro buscador\n\nCoste: 1 punto de hechicería Si realizas una tirada de ataque para un conjuroy fallas, puedes gastar 1 punto de hechicería para volver a tirar el d20, pero tendrás que usar el nuevo resultado.\n\nPuedes usar Conjuro buscador aunque ya hayas empleado una opción diferente de metamagia durante el lanzamiento del conjuro.\n\nConjuro cuidadoso\n\nCoste: 1 punto de hechicería Cuando lanzas un conjuro que obliga a otras criaturas a realizar una tirada de salvación, puedes proteger a algunas de esas criaturas de la fuerza completa del conjuro. Para ello, gasta 1 punto de hechicería y escoge hasta una cantidad de criaturas igual tu modificador por Carisma (mínimo una criatura). Las criaturas elegidas tienen éxito automáticamente en sus tiradas de salvación contra el conjuro y no reciben daño alguno si normalmente recibirían la mitad de daño del mismo al superar una tirada de salvación.\n\nConjuro distante\n\nCoste: 1 punto de hechicería Cuando lanzas un conjuro que tenga como mínimo un alcance de 1,5 m, puedes gastar 1 punto de hechicería para duplicar el alcance del conjuro. Como alternativa, cuando lanzas un conjuro que tenga un alcance de toque, puedes gastar 1 punto de hechicería para hacer que su alcance sea de 9 m.\n\nConjuro extendido\n\nCoste: 1 punto de hechicería Cuando lanzas un conjuro que tenga una duración de al menos 1 minuto, puedes gastar 1 punto de hechicería para duplicar su duración, hasta un máximo de 24 horas.\n\nSi el conjuro afectado requiere concentración, tienes ventaja en cualquier tirada de salvación que hagas para mantener la concentración.\n\nConjuro gemelo\n\nCoste: 1 punto de hechicería Cuando lances un conjuro, como hechizar persona, que puede lanzarse mediante un espacio de conjuro de niveles superiores para hacer objetivo a criaturas adicionales, puedes gastar 1 punto de hechicería para aumentar el nivel efectivo del conjuro en 1.\n\nConjuro intensificado\n\nCoste: 2 puntos de hechicería Cuando lanzas un conjuro que obliga como mínimo a una criatura a hacer una tirada de salvación, puedes gastar 2 puntos de hechicería para que uno de los objetivos del conjuro tenga desventaja en las tiradas de salvación que realice contra el conjuro.\n\nConjuro potenciado\n\nCoste: 1 punto de hechicería Cuando tiras el daño de un conjuro, puedes gastar 1 punto de hechicería para repetir la tirada de, como mucho, tantos dados de daño como tu modificador por Carisma (mínimo de un dado) y deberás usar los nuevos resultados.\n\nPuedes usar Conjuro potenciado aunque ya hayas empleado una opción diferente de metamagia durante el lanzamiento del conjuro.\n\nConjuro sutil\n\nCoste: 1 punto de hechicería Cuando lanzas un conjuro, puedes gastar 1 punto de hechicería para hacerlo sin componentes verbales, somáticos ni materiales, salvo por componentes materiales que se consuman como parte del conjuro o que tengan un coste especificado en él.\n\nConjuro transmutado\n\nCoste: 1 punto de hechicería Cuando lances un conjuro que inflija un tipo de daño de la siguiente lista, puedes gastar 1 punto de hechicería para cambiar ese tipo de daño a uno de los otros tipos indicados: ácido, frío, fuego, relámpago, trueno y veneno.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Subclase de Hechicero",
+        "es": "Subclase de hechicero",
         "en": ""
       },
       "description": {
@@ -89,18 +93,18 @@
     {
       "level": 4,
       "name": {
-        "es": "Mejora de Característica",
+        "es": "Mejora de característica",
         "en": ""
       },
       "description": {
-        "es": "Obtienes la dote Mejora de característica (consulta el",
+        "es": "Obtienes la dote Mejora de característica (consulta el las condiciones. Vuelves a obtener este rasgo en los niveles 8, 12 y 16 de hechicero.",
         "en": ""
       }
     },
     {
       "level": 5,
       "name": {
-        "es": "Recuperación Mágica",
+        "es": "Recuperación mágica",
         "en": ""
       },
       "description": {
@@ -111,242 +115,33 @@
     {
       "level": 7,
       "name": {
-        "es": "Encarnación Mágica",
+        "es": "Encarnación mágica",
         "en": ""
       },
       "description": {
-        "es": "Si no te quedan usos del rasgo Hechicería innata, puedes usarlo si gastas 2 puntos de hechicería cuando empleas la acción adicional para activarlo. Además, mientras tengas activo el rasgo Hechicería innata, puedes usar hasta dos de tus opciones de metamagia en cada conjuro que lances.",
+        "es": "Si no te quedan usos del rasgo Hechicería innata, puedes usarlo si gastas 2 puntos de hechicería cuando empleas la acción adicional para activarlo.\n\nAdemás, mientras tengas activo el rasgo Hechicería innata, puedes usar hasta dos de tus opciones de metamagia en cada conjuro que lances.",
         "en": ""
       }
     },
     {
       "level": 19,
       "name": {
-        "es": "Don Épico",
+        "es": "Don épico",
         "en": ""
       },
       "description": {
-        "es": "Obtienes una dote de don épico (consulta el capítulo 5) u otra dote de tu elección para la que cumplas las condiciones. Se recomienda Don del viaje dimensional.",
+        "es": "u otra dote de tu elección para la que cumplas las condiciones. Se recomienda Don del viaje dimensional.",
         "en": ""
       }
     },
     {
       "level": 20,
       "name": {
-        "es": "Apoteosis Arcana",
+        "es": "Apoteosis arcana",
         "en": ""
       },
       "description": {
-        "es": "Mientras tengas activo el rasgo Hechicería innata, puedes usar una opción de metamagia en cada uno de tus turnos sin gastar puntos de hechicería. OPCIONES DE METAMAGIA Las siguientes opciones están disponibles para el rasgo de metamagia y se presentan en orden alfabético. CONJURO ACELERADO Coste: 2 puntos de hechicería Cuando lanzas un conjuro con un tiempo de lanzamiento de una acción, puedes gastar 2 puntos de hechicería para hacer que el tiempo de lanzamiento sea de una acción adicional a efectos de este lanzamiento. No puedes modificar un conjuro de esta forma si ya has lanzado un conjuro de nivel 1 o superior en el turno actual ni lanzar un conjuro de nivel 1 o superior este turno tras modificar un conjuro de esta forma. CONJURO BUSCADOR Coste: 1 punto de hechicería Si realizas una tirada de ataque para un conjuro y fallas, puedes gastar 1 punto de hechicería para volver a tirar el d20, pero tendrás que usar el nuevo resultado. Puedes usar Conjuro buscador aunque ya hayas empleado una opción diferente de metamagia durante el lanzamiento del conjuro. CONJURO CUIDADOSO Coste: 1 punto de hechicería Cuando lanzas un conjuro que obliga a otras criaturas a realizar una tirada de salvación, puedes proteger a algunas de esas criaturas de la fuerza completa del conjuro. Para ello, gasta 1 punto de hechicería y escoge hasta una cantidad de criaturas igual tu modificador por Carisma (mínimo una criatura). Las criaturas elegidas tienen éxito automáticamente en sus tiradas de salvación contra el conjuro y no reciben daño alguno si normalmente recibirían la mitad de daño del mismo al superar una tirada de salvación. CONJURO DISTANTE Coste: 1 punto de hechicería Cuando lanzas un conjuro que tenga como mínimo un alcance de 1,5 m, puedes gastar 1 punto de hechicería para duplicar el alcance del conjuro. Como alternativa, cuando lanzas un conjuro que tenga un alcance de toque, puedes gastar 1 punto de hechicería para hacer que su alcance sea de 9 m.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Conjuros Psiónicos",
-        "en": ""
-      },
-      "description": {
-        "es": "Cuando alcances un nivel de hechicero especificado en la tabla “Conjuros psiónicos”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS PSIÓNICOS Nivel de hechicero Conjuros E Brazos de Hadar, calmar emociones, detectar pensamientos, fragmento mental, susurros discordantes 5 Hambre de Hadar, recado Y Invocar aberración, tentáculos negros de Evard 9 Enlace telepático de Rary, telequinesis",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Habla Telepática",
-        "en": ""
-      },
-      "description": {
-        "es": "Puedes establecer una conexión telepática con la mente de otra criatura. Como acción adicional, elige una criatura que puedas ver a 9 m o menos de ti. La criatura elegida y tú podréis comunicaros telepáticamente mientras estéis a una distancia máxima igual a 1,5 km x tu modificador por Carisma (mínimo de 1,5 km). Para entenderos, debéis emplear mentalmente un idioma que ambos conozcáis. La conexión telepática dura un número de minutos igual a tu nivel de hechicero. Terminará antes de tiempo si usas esta capacidad para establecer una conexión con otra criatura.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Defensas Psíquicas",
-        "en": ""
-      },
-      "description": {
-        "es": "Tienes resistencia al daño psíquico y ventaja en las tiradas de salvación para evitar o poner fin a los estados de asustado o hechizado.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Hechicería Psiónica",
-        "en": ""
-      },
-      "description": {
-        "es": "Cuando lanzas cualquier conjuro de nivel 1 o superior de tu rasgo Conjuros psiónicos, puedes hacerlo gastando un espacio de conjuro de la forma normal o gastando una cantidad de puntos de hechicería igual al nivel del conjuro. Si lanzas el conjuro usando puntos de hechicería, no requerirá componentes verbales ni somáticos, ni tampoco componentes materiales, a menos que se consuman como parte del conjuro o que tengan un coste especificado en él.",
-        "en": ""
-      }
-    },
-    {
-      "level": 14,
-      "name": {
-        "es": "Revelación en Carne",
-        "en": ""
-      },
-      "description": {
-        "es": "Puedes desatar la aberrante verdad que se esconde en tu interior. Como acción adicional, puedes gastar 1 o más puntos de hechicería para alterar mágicamente tu cuerpo durante 10 minutos. Por cada punto de hechicería que gastes, obtienes uno de los siguientes beneficios, a tu elección, y sus efectos duran hasta que la alteración finalice. Adaptación acuática. Obtienes una velocidad nadando igual al doble de tu velocidad y puedes respirar bajo el agua. Te crecen branquias en el cuello o se te despliegan tras las orejas, y te salen membranas entre los dedos o te brotan cilios que se retuercen. Movimiento anélido. Tu cuerpo, junto con cualquier equipo que vistas o lleves contigo, se vuelve baboso y maleable. Puedes colarte por cualquier espacio hasta de 2,5 cm de ancho y puedes gastar 1,5 m de movimiento para escapar de limitaciones no mágicas o del estado de agarrado. Ver lo invisible. Puedes ver a cualquier criatura invisible que esté a 18 m o menos de ti que no esté tras una cobertura completa. Además, tus ojos se vuelven negros o se convierten en zarcillos sensoriales serpenteantes. Vuelo brillante. Obtienes una velocidad volando igual a tu velocidad y puedes levitar. Cuando vuelas, tu piel resplandece recubierta de mucosa o luz espectral.",
-        "en": ""
-      }
-    },
-    {
-      "level": 18,
-      "name": {
-        "es": "Implosión Deformadora",
-        "en": ""
-      },
-      "description": {
-        "es": "Puedes desencadenar una anomalía que distorsiona el espacio. Como acción de magia, te teletransportas a un espacio sin ocupar que puedas ver a 36 m o menos de ti. Inmediatamente después de que desaparezcas, cada criatura que esté a 9 m o menos del espacio que hayas abandonado deberá realizar una tirada de salvación de Fuerza contra tu CD de salvación de conjuros. Si la falla, recibirá 3d10 de daño de fuerza y será arrastrada directamente al espacio que hayas abandonado, acabando en un espacio sin ocupar lo más cercano posible a tu espacio anterior. Si la supera, solo sufrirá la mitad de ese daño. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes 5 puntos de hechicería (no requiere acción) para restablecer su uso.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Mareas del Caos",
-        "en": ""
-      },
-      "description": {
-        "es": "Puedes manipular el propio caos para otorgarte ventaja en una prueba con d20 antes de que tires el dado. Una vez que lo hagas, deberás lanzar un conjuro de hechicero con un espacio de conjuro o finalizar un descanso largo para poder usar este rasgo de nuevo. Si lanzas un conjuro de hechicero usando un espacio de conjuro antes de finalizar un descanso largo, tira automáticamente en la tabla “Sobrecarga de magia salvaje”.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Sobrecarga de Magia Salvaje",
-        "en": ""
-      },
-      "description": {
-        "es": "Tu lanzamiento de conjuros puede desencadenar sobrecargas de magia descontrolada. Una vez por turno, puedes tirar 1420 nada más lanzar un conjuro de hechicero con un espacio de conjuro. Si sacas un 20, tira en la tabla “Sobrecarga de magia salvaje” para crear un efecto mágico. Si el efecto mágico es un conjuro, este será demasiado salvaje para verse afectado por tu metamagia.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Doblegar la Suerte",
-        "en": ""
-      },
-      "description": {
-        "es": "Tienes la capacidad de retorcer el destino con tu magia salvaje. Inmediatamente después de que otra criatura que puedas ver tire para una prueba con d20, puedes usar una reacción y gastar 1 punto de hechicería para tirar 1d4 y aplicar el resultado como bonificador o penalizador (tú eliges) a ese d20. NiIvEL 14: CAOS CONTROLADO Adgquieres un ápice de control sobre las sobrecargas de tu magia salvaje. Siempre que tires en la tabla “Sobrecarga de magia salvaje”, puedes lanzar dos veces y usar el resultado que quieras.",
-        "en": ""
-      }
-    },
-    {
-      "level": 18,
-      "name": {
-        "es": "Sobrecarga Domada",
-        "en": ""
-      },
-      "description": {
-        "es": "Inmediatamente después de lanzar un conjuro de hechicero con un espacio de conjuro, puedes crear un efecto de tu elección de la tabla “Sobrecarga de magia salvaje” en lugar de tirar en la tabla. Puedes elegir cualquier efecto de la tabla excepto la última fila, y si el efecto elegido implica una tirada, debes hacerla. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo. SOBRECARGA DE MAGIA SALVAJE 1d100 01-04 05-08 09-12 13-16 17-20 21-24 25-28 29-32 33-36 Efecto Tira en esta tabla al principio de cada uno de tus turnos durante el próximo minuto, ignorando este resultado en esas tiradas. Una criatura amistosa contigo aparecerá en un espacio sin ocupar aleatorio a 18 m o menos de ti. La criatura está bajo el control de tu DM y desaparecerá 1 minuto después. Tira 1d4 para determinar la criatura: si el resultado es 1, aparecerá un modron duodron; si es 2, aparecerá un flumph, si es 3, aparecerá un modron monodron; si es 4, aparecerá un unicornio. Consulta el Manual de monstruos para conocer el perfil de la criatura. Durante el próximo minuto, recuperas 5 puntos de golpe al principio de cada uno la de tus turnos. Las criaturas tienen desventaja en las tiradas de salvación contra el siguiente conjuro que lances durante el próximo minuto y que implique hacer tiradas de salvación. 1] Sufres un efecto que dura 1 minuto salvo que la descripción indique algo diferente. Tira 143 para determinar el efecto: si el resultado es 1, te rodea una débil música etérea que solo tú y las criaturas a 1,5 m o menos de ti podéis oír; si es 2, tu tamaño aumenta en una categoría; si es 3, te crece una larga barba de plumas que permanece hasta que estornudas, momento en el cual las plumas salen despedidas de tu rostro y se desvanecen; si es 4, deberás gritar siempre que hables; si es 5, unas mariposas ilusorias revolotean a 3 m o menos de ti; b si es 6, te aparece un ojo en la frente, lo que te dará ventaja en pruebas de Sabiduría (Percepción); si es 7, te saldrán burbujas rosas flotando de la boca al hablar; si es 8, tu piel se volverá de un brillante color azul durante 24 horas o hasta que se le ponga fin al efecto con un conjuro levantar maldición. Durante el próximo minuto, todos tus conjuros con un tiempo de lanzamiento de una acción poseen un tiempo de lanzamiento de una acción adicional. Te teletransportas al Plano Astral hasta el final de tu siguiente turno. A continuación, vuelves al espacio que ocupabas antes o al más cercano sin ocupar",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Conjuros Dracónicos",
-        "en": ""
-      },
-      "description": {
-        "es": "Cuando alcances un nivel de hechicero especificado en la tabla “Conjuros dracónicos”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DRACÓNICOS Nivel de hechicero Conjuros 2 Aliento de dragón, alterar el propio aspecto, orbe cromático, orden imperiosa 5 Terror, volar 7 Hechizar monstruo, ojo arcano 9 Conocer las leyendas, invocar dragón",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Resistencia Dracónica",
-        "en": ""
-      },
-      "description": {
-        "es": "La magia de tu cuerpo manifiesta tu don dracónico de forma física. Tus puntos de golpe máximos aumentan en 3 y en 1 más por cada nivel de hechicero que subas en el futuro. Además, partes de tu cuerpo se cubren de escamas similares a las de los dragones. Mientras no lleves armadura, tu clase de armadura base será igual a 10 más tus modificadores por Destreza y Carisma.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Afinidad Elemental",
-        "en": ""
-      },
-      "description": {
-        "es": "Tu magia dracónica tiene afinidad con un tipo de daño asociado a los dragones. Elige uno de estos tipos: ácido, frío, fuego, relámpago o veneno. Tienes resistencia a ese tipo de daño. Además, cuando lances un conjuro que inflija daño de ese tipo, puedes sumar tu modificador por Carisma a una tirada de daño del conjuro.",
-        "en": ""
-      }
-    },
-    {
-      "level": 14,
-      "name": {
-        "es": "Alas de Dragón",
-        "en": ""
-      },
-      "description": {
-        "es": "Como acción adicional, puedes hacer que te crezcan alas dracónicas de la espalda. Las alas permanecen 1 hora O hasta que las hagas desaparecer (no requiere acción). Mientras dure el efecto, tienes una velocidad volando de 18 m. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes 3 puntos de hechicería (no requiere acción) para restablecer su uso. NiIvEL 18: COMPAÑERO DRAGÓN Puedes lanzar invocar dragón sin ningún componente material. También puedes lanzarlo una vez sin gastar un espacio de conjuro y recuperas la capacidad de hacerlo de esta forma tras finalizar un descanso largo. Cuando empieces a lanzar el conjuro, puedes modificarlo para que no requiera concentración. Si lo haces, la duración del conjuro es de 1 minuto para ese lanzamiento. HECHICERÍA MECÁNICA Canaliza las fuerzas cósmicas del orden. La fuerza cósmica del orden te ha imbuido de magia. Ese poder surge de Mechanus o de un reino similar, un plano de existencia modelado enteramente por la eficacia de la mecánica de un reloj. O tú o alguien de tu linaje habéis debido enredaros en las maquinaciones de los modrons, los organizados seres que habitan Mechanus. Incluso es posible que un antepasado tuyo participase en la Gran Marcha Modron. Sea cual sea su origen en tu caso, el poder del orden puede parecerle extraño a otros, pero, para ti, forma parte de un inmensoy glorioso sistema.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Conjuros Mecánicos",
-        "en": ""
-      },
-      "description": {
-        "es": "Cuando alcances un nivel de hechicero especificado en la tabla “Conjuros mecánicos”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS MECÁNICOS Nivel de hechicero Conjuros 3 Alarma, auxilio, protección contra el bien y el mal, restablecimiento menor 5 Disipar magia, protección contra energía 7 Invocar autómata, libertad de movimiento 9 Muro de fuerza, restablecimiento mayor Además, consulta la tabla “Manifestaciones del orden” y elige o determina al azar el modo en que quieres que se manifieste tu conexión con el orden mientras lanzas cualquiera de tus conjuros de hechicero. MANIFESTACIONES DEL ORDEN 1d6 Manifestación 1 Unos engranajes espectrales levitan tras de ti. 2 Las manecillas de un reloj giran en tus ojos. 3 Tupiel resplandece con un brillo metálico. 4 Objetos geométricos y ecuaciones flotantes recubren tu cuerpo. 5 Tucanalizador mágico adopta temporalmente la forma de un mecanismo de relojería Diminuto. 6 Tanto tú como aquellos afectados por tu magia podéis escuchar el tictac de los engranajes o el timbre de un reloj.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Restablecer Equilibrio",
-        "en": ""
-      },
-      "description": {
-        "es": "Tu conexión con el plano del orden absoluto te permite ecualizar momentos caóticos. Cuando una criatura que puedas ver a 18 m o menos de ti esté a punto de tirar un d20 con ventaja o desventaja, puedes usar una reacción para impedir que la tirada tenga ventaja y desventaja. Puedes usar este rasgo una cantidad de veces igual a tu modificador por Carisma (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Bastión de la Ley",
-        "en": ""
-      },
-      "description": {
-        "es": "Puedes acceder a la gran ecuación de la existencia para imbuir a una criatura de un escudo resplandeciente de orden. Como acción de magia, puedes gastar de la 5 puntos de hechicería para crear una protección mágica a tu alrededor o alrededor de otra criatura que puedas ver a 9 m o menos de ti. Esta protección está representada por un número de d8 igual a la cantidad de puntos de hechicería gastados para crearla. Si la criatura protegida recibe daño, puede gastar varios de esos dados, tirarlos y restar el resultado al daño recibido. La protección durará hasta que finalices un descanso largo o hasta que vuelvas a usar este rasgo.",
-        "en": ""
-      }
-    },
-    {
-      "level": 14,
-      "name": {
-        "es": "Trance de Orden",
-        "en": ""
-      },
-      "description": {
-        "es": "Obtienes la capacidad de alinear tu consciencia con los infinitos cálculos de Mechanus. Como acción adicional, puedes entrar en este estado durante 1 minuto. Mientras dure, las tiradas de ataque contra ti no podrán tener ventaja y siempre que realices una prueba con d20, podrás sustituir un resultado de 9 o menos en el 420 por un 10. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes 5 puntos de hechicería (no requiere acción) para restablecer su uso.",
-        "en": ""
-      }
-    },
-    {
-      "level": 18,
-      "name": {
-        "es": "Cabalgata Mecánica",
-        "en": ""
-      },
-      "description": {
-        "es": "Invocas espíritus del orden temporalmente para acabar con el desorden que te rodea. Como acción de magia, invocas los espíritus en un cubo de 9 m de lado que se origina en ti. Los espíritus tienen aspecto de modrons o de otros autómatas de tu elección. Los espíritus son intangibles e invulnerables y crean los efectos indicados a continuación dentro del cubo antesde desvanecerse. Cuando uses esta acción, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes 7 puntos de hechicería (no requiere acción) para restablecer su uso. Curar. Los espíritus permiten recuperar hasta 100 puntos de golpe, repartidos como tú elijas entre una cantidad de criaturas de tu elección que estén en el cubo. Reparar. Todos los objetos dañados que estén por completo en el cubo se reparan al instante. Disipar. Se acaban todos los conjuros de nivel 6 o inferior sobre criaturas u objetos de tu elección que estén en el cubo. ASuBcLAse DE HECHICERÍA MECÁNICA",
+        "es": "Mientras tengas activo el rasgo Hechicería innata, puedes usar una opción de metamagia en cada uno de tus turnos sin gastar puntos de hechicería.",
         "en": ""
       }
     }

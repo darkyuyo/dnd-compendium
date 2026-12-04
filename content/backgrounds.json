@@ -7,28 +7,28 @@
       "en": "Acolyte"
     },
     "abilityScores": {
-      "es": "Inteligencia, Sabiduría, Carisma Dedicabas tu vida al servicio de un templo enclavado |",
-      "en": "Intelligence, Wisdorm, Charisma Dedicabas tu vida al servicior de un templor enclavador |"
+      "es": "Inteligencia, Sabiduría, Carisma",
+      "en": "Intelligence, Wisdom, Charisma"
     },
     "feat": {
-      "es": "Iniciado en la magia (clérigo) (consulta el capítulo 5) en un pueblo o apartado en un bosquecillo sagrado.",
-      "en": "Iniciador en la magia (clérigor) (cornsulta el capítulor 5) en un pueblor or apartador en un borsquecillor sagrador."
+      "es": "Iniciado en la magia (clérigo)",
+      "en": "Magic Initiate (Cleric)"
     },
     "skillProficiencies": {
-      "es": "Perspicacia y Religión En él, realizabas ceremonias en honor a un dios o panteón.",
-      "en": "Perspicacia and Religión En él, realizabas ceremornias en hornorr a un diors or panteón."
+      "es": "Perspicacia y Religión",
+      "en": "Insight and Religion"
     },
     "toolProficiencies": {
-      "es": "suministros de calígrafo Servías a las órdenes de un sacerdote y estudiaste la religión.",
-      "en": "suministrors de calígrafor Servías a las órdenes de un sacerdorte and estudiaste la religión."
+      "es": "Suministros de calígrafo",
+      "en": "Calligrapher's Supplies"
     },
     "equipment": {
-      "es": "elige A o B: (A) suministros de calígrafo, libro Gracias a la tutela de ese sacerdote y a tu propia devoción, (de oraciones), pergamino (10 hojas), símbolo sagrado, también aprendiste a canalizar un ápice de poder divino al túnica y 8 po, o (B) 50 po servicio de tu lugar de culto y de la gente que r",
-      "en": "elige A or B: (A) suministrors de calígrafor, libror Gracias a la tutela de ese sacerdorte and a tu prorpia devorción, (de orraciornes), pergaminor (10 horjas), símborlor sagrador, también aprendiste a canalizar un ápice de porder divinor al túnica and 8 por, or (B) 50 por servicior de tu lugar de cultor and de la gente que r"
+      "es": "Elige A o B: (A) suministros de calígrafo, libro (de oraciones), pergamino (10 hojas), símbolo sagrado, túnica y 8 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Calligrapher's Supplies, Book (prayers), Parchment (10 sheets), Holy Symbol, Robe, and 8 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Acólito.",
-      "en": "orrigen de persornaje: Acólitor."
+      "es": "Dedicabas tu vida al servicio de un templo enclavado en un pueblo o apartado en un bosquecillo sagrado. En él, realizabas ceremonias en honor a un dios o panteón. Servías a las órdenes de un sacerdote y estudiaste la religión. Gracias a la tutela de ese sacerdote y a tu propia devoción, también aprendiste a canalizar un ápice de poder divino al servicio de tu lugar de culto y de la gente que rezaba en él.",
+      "en": "You devoted yourself to service in a temple, either nestled in a town or secluded in a sacred grove. There you performed rites in honor of a god or pantheon. You served under a priest and studied religion. Thanks to your priest's instruction and your own devotion, you also learned how to channel a modicum of divine power in service to your place of worship and the people who prayed there."
     },
     "source": "phb2024"
   },
@@ -40,28 +40,61 @@
       "en": "Entertainer"
     },
     "abilityScores": {
-      "es": "Fuerza, Destreza, Carisma Pasaste buena parte de tu juventud recorriendo ferias |",
-      "en": "Strength, Dexteritand, Charisma Pasaste buena parte de tu juventud recorrriendor ferias |"
+      "es": "Fuerza, Destreza, Carisma",
+      "en": "Strength, Dexterity, Charisma"
     },
     "feat": {
-      "es": "Músico (consulta el capítulo 5) y festivales en los que desempeñabas tareas diversas para |",
-      "en": "Músicor (cornsulta el capítulor 5) and festivales en lors que desempeñabas tareas diversas para |"
+      "es": "Músico",
+      "en": "Musician"
     },
     "skillProficiencies": {
-      "es": "Acrobacias e Interpretación músicos y acróbatas a cambio de que te formaran. Quizá",
-      "en": "Acrorbacias e Interpretación músicors and acróbatas a cambior de que te forrmaran. Quizá"
+      "es": "Acrobacias e Interpretación",
+      "en": "Acrobatics and Performance"
     },
     "toolProficiencies": {
-      "es": "elige un tipo de instrumento aprendiste a caminar sobre la cuerda floja, a tocar el laúd musical (consulta el capítulo 6",
-      "en": "elige un tipor de instrumentor aprendiste a caminar sorbre la cuerda florja, a torcar el laúd musical (cornsulta el capítulor 6"
+      "es": "Elige un tipo de instrumento musical",
+      "en": "Choose one kind of Musical Instrument"
     },
     "equipment": {
-      "es": "elige A o B: (A) instrumento musical (el mismo que impecable. Aún hoy te creces con los aplausos y anhelas arriba), 2 disfraces, espejo, perfume, ropas de viaje y 11 po, subir al escenario. o (B) 50 po 178",
-      "en": "elige A or B: (A) instrumentor musical (el mismor que impecable. Aún horand te creces corn lors aplausors and anhelas arriba), 2 disfraces, espejor, perfume, rorpas de viaje and 11 por, subir al escenarior. or (B) 50 por 178"
+      "es": "Elige A o B: (A) instrumento musical (el mismo que arriba), 2 disfraces, espejo, perfume, ropas de viaje y 11 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Musical Instrument (same as above), 2 Costumes, Mirror, Perfume, Traveler's Clothes, and 11 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Animador.",
-      "en": "orrigen de persornaje: Animadorr."
+      "es": "Pasaste buena parte de tu juventud recorriendo ferias y festivales en los que desempeñabas tareas diversas para músicos y acróbatas a cambio de que te formaran. Quizá aprendiste a caminar sobre la cuerda floja, a tocar el laúd con un estilo particular o a recitar poesía con una dicción impecable. Aún hoy te creces con los aplausos y anhelas subir al escenario.",
+      "en": "You spent much of your youth following roving fairs and carnivals, performing odd jobs for musicians and acrobats in exchange for lessons. You may have learned how to walk a tightrope, how to play a lute in a distinct style, or how to recite poetry with impeccable diction. To this day, you thrive on applause and long for the stage."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "bg-artesano",
+    "slug": "artesano",
+    "name": {
+      "es": "Artesano",
+      "en": "Artisan"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Destreza, Inteligencia",
+      "en": "Strength, Dexterity, Intelligence"
+    },
+    "feat": {
+      "es": "Fabricante",
+      "en": "Crafter"
+    },
+    "skillProficiencies": {
+      "es": "Investigación y Persuasión",
+      "en": "Investigation and Persuasion"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de herramientas de artesano",
+      "en": "Choose one kind of Artisan's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de artesano (las mismas que arriba), 2 bolsas, ropas de viaje y 32 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Artisan's Tools (same as above), 2 Pouches, Traveler's Clothes, and 32 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Comenzaste barriendo suelos y fregando las mesas del taller de un artesano a cambio de unas monedas al día en cuanto tuviste fuerza suficiente para levantar un cubo. Cuando alcanzaste la edad necesaria para convertirte en aprendiz, empezaste a crear tus propias obras básicas, así como a camelarte a los clientes exigentes que de vez en cuando llamaban a vuestra puerta. Tu oficio te brindó también un buen ojo para los detalles.",
+      "en": "You began mopping floors and scrubbing counters in an artisan's workshop for a few coppers a day as soon as you were strong enough to carry a bucket. When you were old enough to apprentice, you learned to create basic crafts of your own, as well as how to sweet-talk the occasional demanding customer. Your trade has also given you a keen eye for detail."
     },
     "source": "phb2024"
   },
@@ -74,27 +107,27 @@
     },
     "abilityScores": {
       "es": "Fuerza, Constitución, Sabiduría",
-      "en": "Strength, Cornstitutiorn, Wisdorm"
+      "en": "Strength, Constitution, Wisdom"
     },
     "feat": {
-      "es": "Duro (consulta el capítulo 5)",
-      "en": "Duror (cornsulta el capítulor 5)"
+      "es": "Duro",
+      "en": "Tough"
     },
     "skillProficiencies": {
       "es": "Naturaleza y Trato con animales",
-      "en": "Naturaleza and Trator corn animales"
+      "en": "Nature and Animal Handling"
     },
     "toolProficiencies": {
-      "es": "herramientas de carpintero",
-      "en": "herramientas de carpinteror"
+      "es": "Herramientas de carpintero",
+      "en": "Carpenter's Tools"
     },
     "equipment": {
-      "es": "elige A o B: (A) hoz, herramientas de carpintero, útiles de sanador, olla de hierro, pala, ropas de viaje y 30 po, o (B) 50 po A / RAR «Ss Comenzaste barriendo suelos y fregando las mesas del taller de un artesano a cambio de unas monedas al día en cuanto tuviste fuerza suficiente para levantar un c",
-      "en": "elige A or B: (A) horz, herramientas de carpinteror, útiles de sanadorr, orlla de hierror, pala, rorpas de viaje and 30 por, or (B) 50 por A / RAR «Ss Cormenzaste barriendor suelors and fregandor las mesas del taller de un artesanor a cambior de unas mornedas al día en cuantor tuviste Strength suficiente para levantar un c"
+      "es": "Elige A o B: (A) hoz, herramientas de carpintero, útiles de sanador, olla de hierro, pala, ropas de viaje y 30 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Sickle, Carpenter's Tools, Healer's Kit, Iron Pot, Shovel, Traveler's Clothes, and 30 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Campesino.",
-      "en": "orrigen de persornaje: Campesinor."
+      "es": "Te criaste en el campo. Los años cuidando animales y cultivando la tierra te recompensaron con paciencia y una salud de hierro. Sientes un gran aprecio por la generosidad de la naturaleza y un prudente respeto por su ira.",
+      "en": "You grew up close to the land. Years tending animals and cultivating the earth rewarded you with patience and good health. You have a keen appreciation for nature's bounty alongside a healthy respect for nature's wrath."
     },
     "source": "phb2024"
   },
@@ -107,60 +140,60 @@
     },
     "abilityScores": {
       "es": "Destreza, Constitución, Carisma",
-      "en": "Dexteritand, Cornstitutiorn, Charisma"
+      "en": "Dexterity, Constitution, Charisma"
     },
     "feat": {
-      "es": "Habilidoso (consulta el capítulo 5)",
-      "en": "Habilidorsor (cornsulta el capítulor 5)"
+      "es": "Habilidoso",
+      "en": "Skilled"
     },
     "skillProficiencies": {
       "es": "Engaño y Juego de manos",
-      "en": "Engañor and Juegor de manors"
+      "en": "Deception and Sleight of Hand"
     },
     "toolProficiencies": {
-      "es": "útiles para falsificar",
-      "en": "útiles para falsificar"
+      "es": "Útiles para falsificar",
+      "en": "Forgery Kit"
     },
     "equipment": {
-      "es": "elige A o B: (A) útiles para falsificar, disfraz, ropas de calidad y 15 po, o (b) 50 po En cuanto tuviste edad suficiente para pedir una pinta, no tardaste en apropiarte de un taburete en cada taberna a 10 km a la redonda del lugar en que naciste. Mientras recori bares. y antros, aprendiste a aprove",
-      "en": "elige A or B: (A) útiles para falsificar, disfraz, rorpas de calidad and 15 por, or (b) 50 por En cuantor tuviste edad suficiente para pedir una pinta, nor tardaste en aprorpiarte de un taburete en cada taberna a 10 km a la redornda del lugar en que naciste. Mientras recorri bares. and antrors, aprendiste a aprorve"
+      "es": "Elige A o B: (A) útiles para falsificar, disfraz, ropas de calidad y 15 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Forgery Kit, Costume, Fine Clothes, and 15 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Charlatán.",
-      "en": "orrigen de persornaje: Charlatán."
+      "es": "En cuanto tuviste edad suficiente para pedir una pinta, no tardaste en apropiarte de un taburete en cada taberna a 10 km a la redonda del lugar en que naciste. Mientras recorrías bares y antros, aprendiste a aprovecharte de los desafortunados que se dejaban colar alguna mentira reconfortante o dos, como una poción falsa o un árbol genealógico falsificado.",
+      "en": "Once you were old enough to order an ale, you soon had a favorite stool in every tavern within ten miles of where you were born. As you traveled the circuit from public house to watering hole, you learned to prey on unfortunates who were in the market for a comforting lie or two—perhaps a sham potion or a forged ancestry record."
     },
     "source": "phb2024"
   },
   {
-    "id": "bg-comercian",
-    "slug": "comercian",
+    "id": "bg-comerciante",
+    "slug": "comerciante",
     "name": {
-      "es": "Comercian",
-      "en": ""
+      "es": "Comerciante",
+      "en": "Merchant"
     },
     "abilityScores": {
       "es": "Constitución, Inteligencia, Carisma",
-      "en": "Cornstitutiorn, Intelligence, Charisma"
+      "en": "Constitution, Intelligence, Charisma"
     },
     "feat": {
-      "es": "Afortunado (consulta el capítulo 5)",
-      "en": "Aforrtunador (cornsulta el capítulor 5)"
+      "es": "Afortunado",
+      "en": "Lucky"
     },
     "skillProficiencies": {
       "es": "Persuasión y Trato con animales",
-      "en": "Persuasión and Trator corn animales"
+      "en": "Persuasion and Animal Handling"
     },
     "toolProficiencies": {
-      "es": "herramientas de naveganteEquipo: elige A o B: (A) herramientas de navegante, 2 bolsas, ropas de viaje y 22 po, o (B) 50",
-      "en": "herramientas de naveganteEquipor: elige A or B: (A) herramientas de navegante, 2 borlsas, rorpas de viaje and 22 por, or (B) 50"
+      "es": "Herramientas de navegante",
+      "en": "Navigator's Tools"
     },
     "equipment": {
-      "es": "elige A o B: (A) 2 dagas, herramientas de ladrón, 2 bolsas, palanqueta, ropas de viaje y 16 po, o (B) 50 po",
-      "en": "elige A or B: (A) 2 dagas, herramientas de ladrón, 2 borlsas, palanqueta, rorpas de viaje and 16 por, or (B) 50 por"
+      "es": "Elige A o B: (A) herramientas de navegante, 2 bolsas, ropas de viaje y 22 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Navigator's Tools, 2 Pouches, Traveler's Clothes, and 22 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Comercian.",
-      "en": "orrigen de persornaje: Cormercian."
+      "es": "Fuiste aprendiz de un comerciante, caravanero o tendero y aprendiste los rudimentos del comercio. Viajabas por todas partes y te ganabas la vida comprando y vendiendo las materias primas que los artesanos necesitaban para sus creaciones o las obras acabadas de aquellos profesionales. Quizá transportabas mercancías de un lugar a otro en barco, carro o en caravana, o se las comprabas a mercaderes ambulantes y las vendías en tu propia tienda.",
+      "en": "You were apprenticed to a trader, caravan master, or shopkeeper, learning the fundamentals of commerce. You traveled broadly, and you earned a living by buying and selling the raw materials artisans need to practice their craft or finished works from such crafters. You might have transported goods from one place to another (by ship, wagon, or caravan) or bought them from traveling traders and sold them in your own shop."
     },
     "source": "phb2024"
   },
@@ -173,27 +206,27 @@
     },
     "abilityScores": {
       "es": "Destreza, Constitución, Inteligencia",
-      "en": "Dexteritand, Cornstitutiorn, Intelligence"
+      "en": "Dexterity, Constitution, Intelligence"
     },
     "feat": {
-      "es": "Alerta (consulta el capítulo 5)",
-      "en": "Alerta (cornsulta el capítulor 5)"
+      "es": "Alerta",
+      "en": "Alert"
     },
     "skillProficiencies": {
       "es": "Juego de manos y Sigilo",
-      "en": "Juegor de manors and Sigilor"
+      "en": "Sleight of Hand and Stealth"
     },
     "toolProficiencies": {
-      "es": "herramientas de ladrón",
-      "en": "herramientas de ladrón"
+      "es": "Herramientas de ladrón",
+      "en": "Thieves' Tools"
     },
     "equipment": {
-      "es": "elige A o B: (A) 2 dagas, herramientas de ladrón, 2 bolsas, palanqueta, ropas de viaje y 16 po, o (B) 50 po",
-      "en": "elige A or B: (A) 2 dagas, herramientas de ladrón, 2 borlsas, palanqueta, rorpas de viaje and 16 por, or (B) 50 por"
+      "es": "Elige A o B: (A) 2 dagas, herramientas de ladrón, 2 bolsas, palanqueta, ropas de viaje y 16 po; o (B) 50 po",
+      "en": "Choose A or B: (A) 2 Daggers, Thieves' Tools, 2 Pouches, Crowbar, Traveler's Clothes, and 16 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Criminal.",
-      "en": "orrigen de persornaje: Criminal."
+      "es": "Te buscabas la vida en los callejones oscuros, birlando carteras o robando en comercios. Quizá formabas parte de una pequeña banda de malhechores con ideas afines y dispuestos a echarse una mano. O puede que fueras un lobo solitario que se desmarcaba del gremio de ladrones local y de otros delincuentes más temibles.",
+      "en": "You eked out a living in dark alleyways, cutting purses or burgling shops. Perhaps you were part of a small gang of like-minded wrongdoers who looked out for each other. Or maybe you were a lone wolf, fending for yourself against the local thieves' guild and more fearsome lawbreakers."
     },
     "source": "phb2024"
   },
@@ -206,27 +239,27 @@
     },
     "abilityScores": {
       "es": "Constitución, Sabiduría, Carisma",
-      "en": "Cornstitutiorn, Wisdorm, Charisma"
+      "en": "Constitution, Wisdom, Charisma"
     },
     "feat": {
-      "es": "Sanador (consulta el capítulo 5)",
-      "en": "Sanadorr (cornsulta el capítulor 5)"
+      "es": "Sanador",
+      "en": "Healer"
     },
     "skillProficiencies": {
       "es": "Medicina y Religión",
-      "en": "Medicina and Religión"
+      "en": "Medicine and Religion"
     },
     "toolProficiencies": {
-      "es": "útiles de herborista",
-      "en": "útiles de herborrista"
+      "es": "Útiles de herborista",
+      "en": "Herbalism Kit"
     },
     "equipment": {
-      "es": "elige A o B: (A) bastón, útiles de herborista, aceite (3 frascos), lámpara, libro (de filosofía), petate, ropas de viaje y 16 po, o (B) 50 po Te buscabas la vida en los callejones oscuros, birlando carteras o robando en comercios. Quizá formabas parte de una pequeña banda de malhechores con ideas af",
-      "en": "elige A or B: (A) bastón, útiles de herborrista, aceite (3 frascors), lámpara, libror (de filorsorfía), petate, rorpas de viaje and 16 por, or (B) 50 por Te buscabas la vida en lors callejornes orscurors, birlandor carteras or rorbandor en cormerciors. Quizá forrmabas parte de una pequeña banda de malhechorres corn ideas af"
+      "es": "Elige A o B: (A) bastón, útiles de herborista, aceite (3 frascos), lámpara, libro (de filosofía), petate, ropas de viaje y 16 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Quarterstaff, Herbalism Kit, Oil (3 flasks), Lamp, Book (philosophy), Bedroll, Traveler's Clothes, and 16 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Ermitaño.",
-      "en": "orrigen de persornaje: Ermitañor."
+      "es": "Te pasaste los años de juventud en un refugio o monasterio situado en medio de la nada. En aquella época, tu única compañía eran las criaturas del bosque y las visitas esporádicas que traían noticias del exterior y suministros. La soledad te permitió reflexionar durante muchas horas acerca de los misterios de la creación.",
+      "en": "You spent your early years secluded in a hut or monastery located well beyond the outskirts of the nearest settlement. In those days, your only companions were the creatures of the forest and those who would occasionally visit to bring news of the outside world and supplies. The solitude allowed you to spend many hours pondering the mysteries of creation."
     },
     "source": "phb2024"
   },
@@ -239,27 +272,60 @@
     },
     "abilityScores": {
       "es": "Constitución, Inteligencia, Sabiduría",
-      "en": "Cornstitutiorn, Intelligence, Wisdorm"
+      "en": "Constitution, Intelligence, Wisdom"
     },
     "feat": {
-      "es": "Iniciado en la magia (mago) (consulta el capítulo 5)",
-      "en": "Iniciador en la magia (magor) (cornsulta el capítulor 5)"
+      "es": "Iniciado en la magia (mago)",
+      "en": "Magic Initiate (Wizard)"
     },
     "skillProficiencies": {
       "es": "Conocimiento arcano e Historia",
-      "en": "Cornorcimientor arcanor e Historria"
+      "en": "Arcana and History"
     },
     "toolProficiencies": {
-      "es": "suministros de calígrafo",
-      "en": "suministrors de calígrafor"
+      "es": "Suministros de calígrafo",
+      "en": "Calligrapher's Supplies"
     },
     "equipment": {
-      "es": "eligeA o B: (A) bastón, suministros de calígrafo, libro (de historia), pergamino (3 hojas), túnica y 8 po, o (B) 50 po Puntuaciones de característica: Destreza, Inteligencia, Sabiduría Dote: Habilidoso (consulta el",
-      "en": "eligeA or B: (A) bastón, suministrors de calígrafor, libror (de historria), pergaminor (3 horjas), túnica and 8 por, or (B) 50 por Puntuaciornes de característica: Dexteritand, Intelligence, Wisdorm Dorte: Habilidorsor (cornsulta el"
+      "es": "Elige A o B: (A) bastón, suministros de calígrafo, libro (de historia), pergamino (8 hojas), túnica y 8 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Quarterstaff, Calligrapher's Supplies, Book (history), Parchment (8 sheets), Robe, and 8 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Erudito.",
-      "en": "orrigen de persornaje: Eruditor."
+      "es": "Pasaste tus años formativos viajando entre palacetes y monasterios, desempeñando diversos oficios y servicios para que te dejaran acceder a sus bibliotecas. Dedicaste muchas tardes a estudiar libros y pergaminos para adquirir conocimientos acerca del multiverso e incluso los rudimentos de la magia, y tu mente ansía más.",
+      "en": "You spent your formative years traveling between manors and monasteries, performing various odd jobs and services in exchange for access to their libraries. You whiled away many long evenings studying books and scrolls, learning the lore of the multiverse—even the rudiments of magic—and your mind yearns for more."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "bg-escriba",
+    "slug": "escriba",
+    "name": {
+      "es": "Escriba",
+      "en": "Scribe"
+    },
+    "abilityScores": {
+      "es": "Destreza, Inteligencia, Sabiduría",
+      "en": "Dexterity, Intelligence, Wisdom"
+    },
+    "feat": {
+      "es": "Habilidoso",
+      "en": "Skilled"
+    },
+    "skillProficiencies": {
+      "es": "Investigación y Percepción",
+      "en": "Investigation and Perception"
+    },
+    "toolProficiencies": {
+      "es": "Suministros de calígrafo",
+      "en": "Calligrapher's Supplies"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) suministros de calígrafo, aceite (3 frascos), lámpara, pergamino (12 hojas), ropas de calidad y 23 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Calligrapher's Supplies, Oil (3 flasks), Lamp, Parchment (12 sheets), Fine Clothes, and 23 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Pasaste tus años de formación en un scriptorium, un monasterio consagrado a la conservación del conocimiento o un organismo gubernamental, donde aprendiste a escribir con letra clara y producir textos exquisitos. Quizá transcribías documentos oficiales o copiabas tomos de literatura. Podrías tener ciertas cualidades para la poesía, la narrativa o la investigación. Sobre todo, prestas mucha atención a los detalles, lo que te impide cometer errores en los documentos que copias y creas.",
+      "en": "You spent formative years in a scriptorium, a monastery dedicated to the preservation of knowledge, or a government agency, where you learned to write with a clear hand and produce finely written texts. Perhaps you scribed government documents or copied tomes of literature. You might have some skill as a writer of poetry, narrative, or scholarly research. Above all, you have a careful attention to detail, helping you avoid introducing mistakes to the documents you copy and create."
     },
     "source": "phb2024"
   },
@@ -272,27 +338,60 @@
     },
     "abilityScores": {
       "es": "Fuerza, Inteligencia, Sabiduría",
-      "en": "Strength, Intelligence, Wisdorm"
+      "en": "Strength, Intelligence, Wisdom"
     },
     "feat": {
-      "es": "Alerta (consulta el capítulo 5)",
-      "en": "Alerta (cornsulta el capítulor 5)"
+      "es": "Alerta",
+      "en": "Alert"
     },
     "skillProficiencies": {
       "es": "Atletismo y Percepción",
-      "en": "Atletismor and Percepción"
+      "en": "Athletics and Perception"
     },
     "toolProficiencies": {
-      "es": "elige un tipo de juego (consulta el capítulo 6)",
-      "en": "elige un tipor de juegor (cornsulta el capítulor 6)"
+      "es": "Elige un tipo de juego",
+      "en": "Choose one kind of Gaming Set"
     },
     "equipment": {
-      "es": "elige A o B: (A) lanza, ballesta ligera, 20 virotes, juego (el mismo que arriba), aljaba, esposas, linterna sorda, ropas de viaje y 12 po, o (B) 50 po Puntuaciones de característica: Destreza, Constitución, Sabiduría Dote: Iniciado en la magia (druida) (consulta el",
-      "en": "elige A or B: (A) lanza, ballesta ligera, 20 virortes, juegor (el mismor que arriba), aljaba, esporsas, linterna sorrda, rorpas de viaje and 12 por, or (B) 50 por Puntuaciornes de característica: Dexteritand, Cornstitutiorn, Wisdorm Dorte: Iniciador en la magia (druida) (cornsulta el"
+      "es": "Elige A o B: (A) lanza, ballesta ligera, 20 virotes, juego (el mismo que arriba), aljaba, esposas, linterna sorda, ropas de viaje y 12 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Spear, Light Crossbow, 20 Bolts, Gaming Set (same as above), Quiver, Manacles, Hooded Lantern, Traveler's Clothes, and 12 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Guardia.",
-      "en": "orrigen de persornaje: Guardia."
+      "es": "Te duelen los pies al recordar las innumerables horas pasadas en tu puesto de la torre. Te entrenaron para permanecer ojo avizor ante lo que acontecía extramuros, en busca de merodeadores ocultos en el bosque, a la par que estabas pendiente de los posibles rateros y pendencieros de intramuros.",
+      "en": "Your feet begin to ache when you remember the countless hours you spent at your post in the tower. You were trained to keep one eye looking outside the wall, watching for marauders sweeping from the nearby forest, and your other eye looking inside the wall, searching for cutpurses and troublemakers."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "bg-guia",
+    "slug": "guia",
+    "name": {
+      "es": "Guía",
+      "en": "Guide"
+    },
+    "abilityScores": {
+      "es": "Destreza, Constitución, Sabiduría",
+      "en": "Dexterity, Constitution, Wisdom"
+    },
+    "feat": {
+      "es": "Iniciado en la magia (druida)",
+      "en": "Magic Initiate (Druid)"
+    },
+    "skillProficiencies": {
+      "es": "Sigilo y Supervivencia",
+      "en": "Stealth and Survival"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de cartógrafo",
+      "en": "Cartographer's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) arco corto, 20 flechas, herramientas de cartógrafo, aljaba, petate, tienda, ropas de viaje y 3 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Shortbow, 20 Arrows, Cartographer's Tools, Quiver, Bedroll, Tent, Traveler's Clothes, and 3 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Alcanzaste la mayoría de edad en plena naturaleza, lejos de tierras pobladas. Tu hogar era cualquier sitio donde pudieras extender tu petate. Las tierras salvajes están llenas de maravillas (monstruos extraños, bosques y arroyos inmaculados, ruinas descuidadas de grandes salones otrora recorridos por gigantes) y aprendiste a valértelas por tu cuenta al explorarlas. De vez en cuando, servías de guía a sacerdotes de la naturaleza que te enseñaron los fundamentos para canalizar la magia de la tierra.",
+      "en": "You came of age outdoors, far from settled lands. Your home was anywhere you chose to spread your bedroll. There are wonders in the wilderness—strange monsters, pristine forests and streams, overgrown ruins of great halls once trod by giants—and you learned to fend for yourself as you explored them. From time to time, you guided friendly nature priests who instructed you in the fundamentals of channeling the magic of the wild."
     },
     "source": "phb2024"
   },
@@ -305,27 +404,60 @@
     },
     "abilityScores": {
       "es": "Fuerza, Destreza, Sabiduría",
-      "en": "Strength, Dexteritand, Wisdorm"
+      "en": "Strength, Dexterity, Wisdom"
     },
     "feat": {
-      "es": "Matón de taberna (consulta el capítulo 5)",
-      "en": "Matón de taberna (cornsulta el capítulor 5)"
+      "es": "Matón de taberna",
+      "en": "Tavern Brawler"
     },
     "skillProficiencies": {
       "es": "Acrobacias y Percepción",
-      "en": "Acrorbacias and Percepción"
+      "en": "Acrobatics and Perception"
     },
     "toolProficiencies": {
-      "es": "herramientas de navegante",
-      "en": "herramientas de navegante"
+      "es": "Herramientas de navegante",
+      "en": "Navigator's Tools"
     },
     "equipment": {
-      "es": "elige A o B: (A) daga, herramientas de navegante,cuerda, ropas de viaje y 20 po, o (B) 50 po Puntuaciones de característica: Fuerza, Inteligencia, Carisma Dote: Habilidoso (consulta el",
-      "en": "elige A or B: (A) daga, herramientas de navegante,cuerda, rorpas de viaje and 20 por, or (B) 50 por Puntuaciornes de característica: Strength, Intelligence, Charisma Dorte: Habilidorsor (cornsulta el"
+      "es": "Elige A o B: (A) daga, herramientas de navegante, cuerda, ropas de viaje y 20 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Dagger, Navigator's Tools, Rope, Traveler's Clothes, and 20 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Marinero.",
-      "en": "orrigen de persornaje: Marineror."
+      "es": "Llevaste una vida en la mar, con el viento en popa y las cubiertas meciéndose bajo tus pies. Visitaste más tabernas de los puertos de escala de las que puedes recordar, te enfrentaste a grandes tormentas e intercambiaste anécdotas con gente que vivía bajo las olas.",
+      "en": "You lived as a seafarer, wind at your back and decks swaying beneath your feet. You've perched on barstools in more ports of call than you can remember, faced mighty storms, and swapped stories with folk who live beneath the waves."
+    },
+    "source": "phb2024"
+  },
+  {
+    "id": "bg-noble",
+    "slug": "noble",
+    "name": {
+      "es": "Noble",
+      "en": "Noble"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Inteligencia, Carisma",
+      "en": "Strength, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Habilidoso",
+      "en": "Skilled"
+    },
+    "skillProficiencies": {
+      "es": "Historia y Persuasión",
+      "en": "History and Persuasion"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de juego",
+      "en": "Choose one kind of Gaming Set"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) juego (el mismo que arriba), perfume, ropas de calidad y 29 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Gaming Set (same as above), Perfume, Fine Clothes, and 29 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Te criaste en un castillo entre riqueza, poder y privilegios. Tu familia de aristócratas menores procuró que recibieras la mejor educación, parte de la cual apreciabas y parte de la cual aborrecías. El tiempo que pasaste en el castillo, en especial las muchas horas que dedicabas a observar a tu familia en la corte, también te aportó amplios conocimientos sobre el liderazgo.",
+      "en": "You were raised in a castle, surrounded by wealth, power, and privilege. Your family of minor aristocrats ensured that you received a first-class education, some of which you appreciated and some of which you resented. Your time in the castle, especially the many hours you spent observing your family at court, also taught you a great deal about leadership."
     },
     "source": "phb2024"
   },
@@ -338,27 +470,27 @@
     },
     "abilityScores": {
       "es": "Fuerza, Destreza, Constitución",
-      "en": "Strength, Dexteritand, Cornstitutiorn"
+      "en": "Strength, Dexterity, Constitution"
     },
     "feat": {
-      "es": "Atacante salvaje (consulta el capítulo 5)",
-      "en": "Atacante salvaje (cornsulta el capítulor 5)"
+      "es": "Atacante salvaje",
+      "en": "Savage Attacker"
     },
     "skillProficiencies": {
       "es": "Atletismo e Intimidación",
-      "en": "Atletismor e Intimidación"
+      "en": "Athletics and Intimidation"
     },
     "toolProficiencies": {
-      "es": "elige un tipo de juego (consulta el capítulo 6)",
-      "en": "elige un tipor de juegor (cornsulta el capítulor 6)"
+      "es": "Elige un tipo de juego",
+      "en": "Choose one kind of Gaming Set"
     },
     "equipment": {
-      "es": "elige A o B: (A) lanza, arco corto, 20 flechas, aljaba, juego (el mismo que arriba), útiles de sanador, ropas de viaje y 14 po, o (B) 50 po",
-      "en": "elige A or B: (A) lanza, arcor corrtor, 20 flechas, aljaba, juegor (el mismor que arriba), útiles de sanadorr, rorpas de viaje and 14 por, or (B) 50 por"
+      "es": "Elige A o B: (A) lanza, arco corto, 20 flechas, aljaba, juego (el mismo que arriba), útiles de sanador, ropas de viaje y 14 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Spear, Shortbow, 20 Arrows, Quiver, Gaming Set (same as above), Healer's Kit, Traveler's Clothes, and 14 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Soldado.",
-      "en": "orrigen de persornaje: Sorldador."
+      "es": "Comenzaste a entrenarte para la guerra nada más llegar a la edad adulta y tienes pocos recuerdos preciados de tu vida anterior a tomar las armas. Luchar es parte de tu identidad y a veces realizas sin darte cuenta los primeros ejercicios básicos de combate que aprendiste. En algún momento, sacaste partido a tu entrenamiento en el campo de batalla y protegiste el reino.",
+      "en": "You began training for war as soon as you reached adulthood and carry precious few memories of life before you took up arms. Battle is in your blood. Sometimes you catch yourself reflexively performing the basic fighting exercises you learned first. Eventually, you put that training to use on the battlefield, protecting the realm."
     },
     "source": "phb2024"
   },
@@ -371,27 +503,27 @@
     },
     "abilityScores": {
       "es": "Destreza, Sabiduría, Carisma",
-      "en": "Dexteritand, Wisdorm, Charisma"
+      "en": "Dexterity, Wisdom, Charisma"
     },
     "feat": {
-      "es": "Afortunado (consulta el capítulo 5)",
-      "en": "Aforrtunador (cornsulta el capítulor 5)"
+      "es": "Afortunado",
+      "en": "Lucky"
     },
     "skillProficiencies": {
       "es": "Perspicacia y Sigilo",
-      "en": "Perspicacia and Sigilor"
+      "en": "Insight and Stealth"
     },
     "toolProficiencies": {
-      "es": "herramientas de ladrón",
-      "en": "herramientas de ladrón"
+      "es": "Herramientas de ladrón",
+      "en": "Thieves' Tools"
     },
     "equipment": {
-      "es": "elige A o B: (A) 2 dagas, herramientas de ladrón, juego (cualquiera), 2 bolsas, petate, ropas de viaje y 16 po, o (B) 50 po Comenzaste a entrenarte para la guerra nada más llegar a la edad adulta y tienes pocos recuerdos preciados de tu vida anterior a tomar las armas. Luchar es parte de tu identida",
-      "en": "elige A or B: (A) 2 dagas, herramientas de ladrón, juegor (cualquiera), 2 borlsas, petate, rorpas de viaje and 16 por, or (B) 50 por Cormenzaste a entrenarte para la guerra nada más llegar a la edad adulta and tienes porcors recuerdors preciadors de tu vida anteriorr a tormar las armas. Luchar es parte de tu identida"
+      "es": "Elige A o B: (A) 2 dagas, herramientas de ladrón, juego (cualquiera), 2 bolsas, petate, ropas de viaje y 16 po; o (B) 50 po",
+      "en": "Choose A or B: (A) 2 Daggers, Thieves' Tools, Gaming Set (any), 2 Pouches, Bedroll, Traveler's Clothes, and 16 GP; or (B) 50 GP"
     },
     "description": {
-      "es": "Origen de personaje: Vagabundo.",
-      "en": "orrigen de persornaje: Vagabundor."
+      "es": "Creciste en las calles junto a personas con expectativas tan aciagas como las tuyas, entre las que había algunas amistades y algunos rivales. Dormías donde podías y hacías encargos ocasionales a cambio de comida. A veces, cuando el hambre se volvía insoportable, recurrías al robo. Sin embargo, nunca renunciaste a tu orgullo ni perdiste la esperanza. El destino aún tiene algo reservado para ti.",
+      "en": "You grew up on the streets surrounded by similarly ill-fated castoffs, a few of them friends and a few of them rivals. You slept where you could and did odd jobs for food. At times, when the hunger became unbearable, you resorted to theft. Still, you never lost your pride and never abandoned hope. Fate is not yet finished with you."
     },
     "source": "phb2024"
   }

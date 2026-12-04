@@ -18,40 +18,40 @@
     {
       "level": 3,
       "name": {
-        "es": "Conjuros de Acechador",
+        "es": "Conjuros de acechador",
         "en": ""
       },
       "description": {
-        "es": "EN LA PENUMBRA Cuando alcances un nivel de explorador especificado en la tabla “Conjuros de acechador en la penumbra”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DE ACECHADOR EN LA PENUMBRA Nivel de explorador Conjuros 3 Disfrazarse 5 Truco de la cuerda E Terror 13 Invisibilidad mejorada 1 Apariencia",
+        "es": "Cuando alcances un nivel de explorador especificado en la tabla “Conjuros de acechador en la penumbra”, a partir de entonces siempre tendrás preparados los conjuros que se indican. Nivel de explorador Conjuros 3 Disfrazarse 5 Truco de la cuerda E Terror 13 Invisibilidad mejorada 1 Apariencia",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Emboscador Pavoroso",
+        "es": "Emboscador pavoroso",
         "en": ""
       },
       "description": {
-        "es": "Dominas el arte de tender emboscadas temibles, lo que te otorga los siguientes beneficios. Bonificador de iniciativa. Cuando tires iniciativa, puedes sumar tu modificador por Sabiduría a la tirada. Golpe pavoroso. Cuando ataques a una criatura con un armay aciertes, puedes infligirle 2d6 de daño psíquico adicional. Puedes usar este beneficio solo una vez por turno, puedes usarlo una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo. Salto emboscador. Al comienzo de tu primer turno de cada combate, tu velocidad aumenta en 3 m hasta el final de ese turno.",
+        "es": "Dominas el arte de tender emboscadas temibles, lo que te otorga los siguientes beneficios.\n\nBonificador de iniciativa. Cuando tires iniciativa, puedes sumar tu modificador por Sabiduría a la tirada.\n\nGolpe pavoroso. Cuando ataques a una criatura con un armay aciertes, puedes infligirle 2d6 de daño psíquico adicional. Puedes usar este beneficio solo una vez por turno, puedes usarlo una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo.\n\nSalto emboscador. Al comienzo de tu primer turno de cada combate, tu velocidad aumenta en 3 m hasta el final de ese turno.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Visión en la Umbra",
+        "es": "Visión en la umbra",
         "en": ""
       },
       "description": {
-        "es": "Obtienes visión en la oscuridad hasta 18 m. Si ya posees visión en la oscuridad cuando obtienes este rasgo, su alcance aumenta en 18 m. Además, eres muy hábil evitando a criaturas que dependan de la visión en la oscuridad. Mientras estés en una oscuridad total, tendrás el estado de invisible frente a cualquier criatura que dependa de visión en la oscuridad para verte en esas tinieblas.",
+        "es": "Obtienes visión en la oscuridad hasta 18 m. Si ya posees visión en la oscuridad cuando obtienes este rasgo, su alcance aumenta en 18 m.\n\nAdemás, eres muy hábil evitando a criaturas que dependan de la visión en la oscuridad. Mientras estés en una oscuridad total, tendrás el estado de invisible frente a cualquier criatura que dependa de visión en la oscuridad para verte en esas tinieblas.",
         "en": ""
       }
     },
     {
       "level": 7,
       "name": {
-        "es": "Mente de Hierro",
+        "es": "Mente de hierro",
         "en": ""
       },
       "description": {
@@ -62,11 +62,22 @@
     {
       "level": 11,
       "name": {
-        "es": "Oleada del Acechador",
+        "es": "Oleada del acechador",
         "en": ""
       },
       "description": {
-        "es": "El daño psíquico de tu golpe pavoroso pasa a ser 2d8. Además, cuando utilizas el efecto de golpe pavoroso del rasgo Emboscador pavoroso, puedes provocar uno de los siguientes efectos adicionales. Ataque súbito. Puedes realizar otro ataque con la misma arma contra una criatura distinta que se encuentre a 1,5 m o menos del objetivo original y que esté dentro del alcance del arma. Terror masivo. El objetivo y todas las criaturas a 3 m o menos de él deberán hacer una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros. Si una criatura la falla, tendrá el estado de asustada hasta el principio de tu siguiente turno. NIveEL 15: ESQUIVA DE LAS SOMBRAS Cuando una criatura haga una tirada de ataque contra ti, puedes usar una reacción para darle desventaja en la tirada. Tanto si el ataque acierta como si no, luego podrás teletransportarte hasta 9 m a un espacio sin ocupar que puedas ver.",
+        "es": "El daño psíquico de tu golpe pavoroso pasa a ser 2d8. Además, cuando utilizas el efecto de golpe pavoroso del rasgo Emboscador pavoroso, puedes provocar uno de los siguientes efectos adicionales.\n\nAtaque súbito. Puedes realizar otro ataque con la misma arma contra una criatura distinta que se encuentre a 1,5 m o menos del objetivo original y que esté dentro del alcance del arma.\n\nTerror masivo. El objetivo y todas las criaturas a 3 m o menos de él deberán hacer una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros. Si una criatura la falla, tendrá el estado de asustada hasta el principio de tu siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Esquiva de las sombras",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando una criatura haga una tirada de ataque contra ti, puedes usar una reacción para darle desventaja en la tirada. Tanto si el ataque acierta como si no, luego podrás teletransportarte hasta 9 m a un espacio sin ocupar que puedas ver.",
         "en": ""
       }
     }

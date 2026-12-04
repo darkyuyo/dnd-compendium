@@ -11,7 +11,7 @@
     "en": "Rogue"
   },
   "description": {
-    "es": "Busca tesoros como los aventureros clásicos. Mezcla de ladrón, cazatesoros y explorador, representas el paradigma del aventurero. Además de mejorar tu agilidad y sigilo, también aprendes habilidades útiles para explorar ruinas y sacarles el máximo provecho a los objetos mágicos que encuentras en ellas.",
+    "es": "Busca tesoros como los aventureros clásicos. DE LADRÓN Mezcla de ladrón, cazatesoros y explorador, representas el paradigma del aventurero. Además de mejorar tu agilidad y sigilo, también aprendes habilidades útiles para explorar ruinas y sacarles el máximo provecho a los objetos mágicos que encuentras en ellas.",
     "en": ""
   },
   "features": [
@@ -22,47 +22,47 @@
         "en": ""
       },
       "description": {
-        "es": "Te has entrenado para llegar a lugares especialmente difíciles de alcanzar, lo que te otorga los siguientes beneficios. Escalador. Obtienes una velocidad trepando igual a tu velocidad. Saltador. Puedes determinar tu distancia de salto empleando tu Destreza en lugar de tu Fuerza.",
+        "es": "Te has entrenado para llegar a lugares especialmente difíciles de alcanzar, lo que te otorga los siguientes beneficios.\n\nEscalador. Obtienes una velocidad trepando igual a tu velocidad.\n\nSaltador. Puedes determinar tu distancia de salto empleando tu Destreza en lugar de tu Fuerza.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Manos Rápidas",
+        "es": "Manos rápidas",
         "en": ""
       },
       "description": {
-        "es": "Como acción adicional, puedes hacer una de las siguientes Cosas: Juego de manos. Haz una prueba de Destreza (Juego de manos) para robarle a alguien o usar herramientas de ladrón para forzar una cerradura o desarmar una trampa. Usar un objeto. Emplea la acción de utilizar o la acción de magia para usar un objeto mágico que necesite una acción.",
+        "es": "Como acción adicional, puedes hacer una de las siguientes Cosas:\n\nJuego de manos. Haz una prueba de Destreza (Juego de manos) para robarle a alguien o usar herramientas de ladrón para forzar una cerradura o desarmar una trampa.\n\nUsar un objeto. Emplea la acción de utilizar o la acción de magia para usar un objeto mágico que necesite una acción.",
         "en": ""
       }
     },
     {
       "level": 9,
       "name": {
-        "es": "Sigilo Supremo",
+        "es": "Sigilo supremo",
         "en": ""
       },
       "description": {
-        "es": "Obtienes la siguiente opción de Golpe astuto. Ataque sigiloso (coste: 1d6). Si tienes el estado de invisible por una acción de esconderse, este ataque no pone fin a ese estado si terminas el turno tras una cobertura tres cuartos o cobertura completa.",
+        "es": "Obtienes la siguiente opción de Golpe astuto.\n\nAtaque sigiloso (coste: 1d6). Si tienes el estado de invisible por una acción de esconderse, este ataque no pone fin a ese estado si terminas el turno tras una cobertura tres cuartos o cobertura completa.",
         "en": ""
       }
     },
     {
       "level": 13,
       "name": {
-        "es": "Usar Objetos Mágicos",
+        "es": "Usar objetos mágicos",
         "en": ""
       },
       "description": {
-        "es": "Has aprendido a sacarles el máximo provecho a los objetos mágicos, lo que te otorga los siguientes beneficios. Cargas. Siempre que uses una propiedad de objeto mágico que gaste cargas, tira 1d6. Si sacas un 6, usa la propiedad sin gastar cargas. Pergaminos. Puedes usar cualquier pergamino de conjuro empleando la Inteligencia como aptitud mágica para el conjuro. Si el conjuro es de nivel 1 o un truco, puedes lanzarlo de forma fiable. Si el pergamiho contiene un conjuro de mayor nivel, primero deberás superar una prueba de Inteligencia (Conocimiento arcano) con CD 10 más el nivel conjuro. Si la superas, podrás lanzar el conjuro desde el pergamino. Si la fallas, el pergamino se desintegrará. Sintonización. Puedes sintonizarte con hasta cuatro objetos mágicos a la vez.",
+        "es": "Has aprendido a sacarles el máximo provecho a los objetos mágicos, lo que te otorga los siguientes beneficios.\n\nCargas. Siempre que uses una propiedad de objeto mágico que gaste cargas, tira 1d6. Si sacas un 6, usa la propiedad sin gastar cargas.\n\nPergaminos. Puedes usar cualquier pergamino de conjuro empleando la Inteligencia como aptitud mágica para el conjuro. Si el conjuro es de nivel 1 o un truco, puedes lanzarlo de forma fiable. Si el pergamiho contiene un conjuro de mayor nivel, primero deberás superar una prueba de Inteligencia (Conocimiento arcano) con CD 10 más el nivel conjuro. Si la superas, podrás lanzar el conjuro desde el pergamino. Si la fallas, el pergamino se desintegrará.\n\nSintonización. Puedes sintonizarte con hasta cuatro objetos mágicos a la vez.",
         "en": ""
       }
     },
     {
       "level": 17,
       "name": {
-        "es": "Reflejos de Ladrón",
+        "es": "Reflejos de ladrón",
         "en": ""
       },
       "description": {

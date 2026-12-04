@@ -18,18 +18,18 @@
     {
       "level": 3,
       "name": {
-        "es": "Furia de Lo Salvaje",
+        "es": "Furia de lo salvaje",
         "en": ""
       },
       "description": {
-        "es": "Tu furia se sirve del poder primigenio de los animales. Cuando te enfurezcas, obtendrás una de las siguientes opciones, a tu elección. Águila. Cuando te enfurezcas, podrás llevar a cabo las acciones de destrabarse y correr como parte de esa acción adicional. Mientras estés enfurecido, puedes usar una acción adicional para llevar a cabo ambas acciones. Lobo. Mientras estés enfurecido, tus aliados tendrán ventaja en las tiradas de ataque contra cualquiera de tus enemigos que se encuentre a 1,5 m o menos de ti. Oso. Mientras estés enfurecido, tendrás resistencia a todos los tipos de daño salvo de fuerza, necrótico, psíquico y radiante.",
+        "es": "Tu furia se sirve del poder primigenio de los animales. Cuando te enfurezcas, obtendrás una de las siguientes opciones, a tu elección.\n\nÁguila. Cuando te enfurezcas, podrás llevar a cabo las acciones de destrabarse y correr como parte de esa acción adicional. Mientras estés enfurecido, puedes usar una acción adicional para llevar a cabo ambas acciones.\n\nLobo. Mientras estés enfurecido, tus aliados tendrán ventaja en las tiradas de ataque contra cualquiera de tus enemigos que se encuentre a 1,5 m o menos de ti.\n\nOso. Mientras estés enfurecido, tendrás resistencia a todos los tipos de daño salvo de fuerza, necrótico, psíquico y radiante.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Portavoz de los Animales",
+        "es": "Portavoz de los animales",
         "en": ""
       },
       "description": {
@@ -40,22 +40,33 @@
     {
       "level": 6,
       "name": {
-        "es": "Aspecto de Lo Salvaje",
+        "es": "Aspecto de lo salvaje",
         "en": ""
       },
       "description": {
-        "es": "Obtienes una de las siguientes opciones, a tu elección. Tras finalizar un descanso largo, puedes cambiar de opción. Búho. Tienes visión en la oscuridad hasta 18 m. Si ya posees visión en la oscuridad, su alcance aumenta en 18 m. Pantera. Tienes una velocidad trepando igual a tu velocidad. Salmón. Tienes una velocidad nadando igual a tu velocidad.",
+        "es": "Obtienes una de las siguientes opciones, a tu elección. Tras finalizar un descanso largo, puedes cambiar de opción.\n\nBúho. Tienes visión en la oscuridad hasta 18 m. Si ya posees visión en la oscuridad, su alcance aumenta en 18 m.\n\nPantera. Tienes una velocidad trepando igual a tu velocidad.\n\nSalmón. Tienes una velocidad nadando igual a tu velocidad.",
         "en": ""
       }
     },
     {
       "level": 10,
       "name": {
-        "es": "Hablante de la Naturaleza",
+        "es": "Hablante de la naturaleza",
         "en": ""
       },
       "description": {
-        "es": "Puedes lanzar el conjuro comunión con la naturaleza, pero solo como ritual. La Sabiduría es tu aptitud mágica para lanzarlo. NIveEL 14: PODER DE LO SALVAJE Cuando te enfurezcas, obtendrás una de las siguientes opciones, a tu elección. Carnero. Mientras estés enfurecido, podrás hacer que una criatura Grande o más pequeña sufra el estado de derribada si la aciertas con un ataque cuerpo a cuerpo. Halcón. Mientras estés enfurecido, tendrás una velocidad volando igual a tu velocidad si no llevas ninguna armadura. León. Mientras estés enfurecido, cualquier enemigo que esté a 1,5 m o menos de ti tendrá desventaja en las tiradas de ataque contra otros objetivos que no seáis tú u otro bárbaro que tenga esta opción activa.",
+        "es": "Puedes lanzar el conjuro comunión con la naturaleza, pero solo como ritual. La Sabiduría es tu aptitud mágica para lanzarlo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Poder de lo salvaje",
+        "en": ""
+      },
+      "description": {
+        "es": "Cuando te enfurezcas, obtendrás una de las siguientes opciones, a tu elección.\n\nCarnero. Mientras estés enfurecido, podrás hacer que una criatura Grande o más pequeña sufra el estado de derribada si la aciertas con un ataque cuerpo a cuerpo.\n\nHalcón. Mientras estés enfurecido, tendrás una velocidad volando igual a tu velocidad si no llevas ninguna armadura.\n\nLeón. Mientras estés enfurecido, cualquier enemigo que esté a 1,5 m o menos de ti tendrá desventaja en las tiradas de ataque contra otros objetivos que no seáis tú u otro bárbaro que tenga esta opción activa.",
         "en": ""
       }
     }

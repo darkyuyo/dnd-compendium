@@ -8,29 +8,44 @@
   "hitDie": "d12",
   "primaryAbility": {
     "es": "Fuerza",
-    "en": ""
+    "en": "Strength"
   },
   "savingThrows": {
     "es": "Fuerza y Constitución",
-    "en": ""
+    "en": "Strength and Constitution"
   },
   "armor": {
-    "es": "—",
-    "en": ""
+    "es": "Armaduras ligeras y medias y escudos",
+    "en": "Light and Medium armor and Shields"
   },
   "weapons": {
-    "es": "—",
-    "en": ""
+    "es": "Armas sencillas y marciales",
+    "en": "Simple and Martial weapons"
   },
   "skills": {
-    "es": "—",
-    "en": ""
+    "es": "Elige dos: Atletismo, Intimidación, Naturaleza, Percepción, Supervivencia o Trato con animales",
+    "en": "Choose 2: Animal Handling, Athletics, Intimidation, Nature, Perception, or Survival"
+  },
+  "startingEquipment": {
+    "es": "Elige A o B: (A) hacha a dos manos, 4 hachas de mano, paquete de explorador y 15 po, o (B) 75 po",
+    "en": "Choose A or B: (A) Greataxe, 4 Handaxes, Explorer's Pack, and 15 GP; or (B) 75 GP"
   },
   "description": {
-    "es": "L OS BÁRBAROS SON PODEROSOS COMBATIENTES",
+    "es": "Los bárbaros son poderosos combatientes que se alimentan de las fuerzas primigenias del multiverso y las manifiestan a modo de furia. No se trata de una simple emoción, ni mucho menos un enfado: esta furia refleja la ferocidad de un depredador, la violencia de una tormenta y la agitación de un mar.\n\nAlgunos bárbaros conciben su furia como si fuera un espíritu feroz o un antepasado al que veneran. Otros la ven como una conexión con el dolor y la angustia del mundo, como una maraña impersonal de magia salvaje o como la expresión de su yo más profundo. Para todos los bárbaros, la furia es un poder que no solo aviva su arrojo en el combate, sino que también afila sus asombrosos reflejos y agudiza sus sentidos.\n\nLos bárbaros normalmente actúan de protectores y líderes de sus comunidades, por lo que no dudan en lanzarse al peligro para evitar que sean sus protegidos quienes pasen por ello. El valor frente a la adversidad los convierte en excelentes aventureros.",
     "en": ""
   },
   "features": [
+    {
+      "level": 1,
+      "name": {
+        "es": "Defensa sin armadura",
+        "en": ""
+      },
+      "description": {
+        "es": "Mientras no lleves armadura alguna, tu clase de armadura base será igual a 10 más tus modificadores por Destreza y Constitución. Obtienes este beneficio aunque lleves un escudo.",
+        "en": ""
+      }
+    },
     {
       "level": 1,
       "name": {
@@ -38,25 +53,25 @@
         "en": ""
       },
       "description": {
-        "es": "Puedes imbuirte de un poder primigenio llamado furia, que te otorga una fuerza y resistencia extraordinarias. Puedes dejarte llevar por ella como acción adicional si no llevas puesta una armadura pesada. Puedes dejarte llevar por la furia tantas veces como se indica para tu nivel de bárbaro en la columna “N.? de furias” de la tabla “Rasgos de bárbaro”. Recuperas uno de los usos gastados tras finalizar un descanso corto y todos tras finalizar un descanso largo. Mientras estés enfurecido, usa las siguientes reglas. Resistencia al daño. Tienes resistencia al daño contundente, cortante y perforante. Daño por furia. Cuando llevas a cabo un ataque que use la Fuerza (ya sea con un arma o un ataque sin armas) y causas daño al objetivo, obtienes un bonificador al daño que aumenta conforme subes de nivel de bárbaro, como se muestra en la columna “Daño por furia” de la tabla “Rasgos de bárbaro”. Ventaja en Fuerza. Tienes ventaja en las pruebas de Fuerza y en las tiradas de salvación de Fuerza. Sin concentración ni conjuros. No puedes mantener la concentración ni lanzar conjuros. Duración. La furia dura hasta el final de tu siguiente turno y termina antes si te pones una armadura pesada o recibes el estado de incapacitado. Si la furia sigue activa en tu siguiente turno, puedes prolongarla otro asalto de una de las siguientes formas: + Haces una tirada de ataque contra un enemigo. - Obligas a un enemigo a hacer una tirada de salvación. + Empleas una acción adicional para prolongar tu furia. Cada vez que prolongues la furia, durará hasta el final de tu siguiente turno. Puedes mantener una furia hasta 10 minutos.",
+        "es": "Puedes imbuirte de un poder primigenio llamado furia, que te otorga una fuerza y resistencia extraordinarias. Puedes dejarte llevar por ella como acción adicional si no llevas puesta una armadura pesada.\n\nPuedes dejarte llevar por la furia tantas veces como se indica para tu nivel de bárbaro en la columna “N.º de furias” de la tabla “Rasgos de bárbaro”. Recuperas uno de los usos gastados tras finalizar un descanso corto y todos tras finalizar un descanso largo.\n\nMientras estés enfurecido, usa las siguientes reglas.\n\nResistencia al daño. Tienes resistencia al daño contundente, cortante y perforante.\n\nDaño por furia. Cuando llevas a cabo un ataque que use la Fuerza (ya sea con un arma o un ataque sin armas) y causas daño al objetivo, obtienes un bonificador al daño que aumenta conforme subes de nivel de bárbaro, como se muestra en la columna “Daño por furia” de la tabla “Rasgos de bárbaro”.\n\nVentaja en Fuerza. Tienes ventaja en las pruebas de Fuerza y en las tiradas de salvación de Fuerza.\n\nSin concentración ni conjuros. No puedes mantener la concentración ni lanzar conjuros.\n\nDuración. La furia dura hasta el final de tu siguiente turno y termina antes si te pones una armadura pesada o recibes el estado de incapacitado. Si la furia sigue activa en tu siguiente turno, puedes prolongarla otro asalto de una de las siguientes formas:\n\n• Haces una tirada de ataque contra un enemigo.\n\n• Obligas a un enemigo a hacer una tirada de salvación.\n\n• Empleas una acción adicional para prolongar tu furia. Cada vez que prolongues la furia, durará hasta el final de tu siguiente turno. Puedes mantener una furia hasta 10 minutos.",
         "en": ""
       }
     },
     {
       "level": 1,
       "name": {
-        "es": "Maestría con Armas",
+        "es": "Maestría con armas",
         "en": ""
       },
       "description": {
-        "es": "Tu entrenamiento con armas te permite utilizar las propiedades de maestría con dos tipos de armas cuerpo a cuerpo sencillas o marciales de tu elección, como las hachas a dos manos y las hachas de mano. Tras finalizar un descanso largo, puedes llevar a cabo ejercicios con armas y cambiar una de dichas elecciones. Cuando alcances ciertos niveles de bárbaro, adquirirás la capacidad de usar las propiedades de maestría con más tipos de armas, como se muestra en la columna “Maestría con armas” de la tabla “Rasgos de bárbaro”. ¿E CAPÍTULO 3 | CLASES DE PERSONAJE BI RASGOS DE BÁRBARO Bonificador por N. de Daño por Maestría Nivel competencia Rasgos de clase furias furia con armas 1 +2 Defensa sin armadura, Furia, Maestría con armas 2 +2 7) 2 +2 Ataque temerario, Sentir el peligro 2 +2 s) +2 Conocimiento primigenio, Subclase de bárbaro 3 +2 2 4 +2 Mejora de característica 5) +2 3 5 +3 Ataque adicional, Movimiento rápido 3 +2 3 6 +3 Rasgo de subclase 4 +2 3 1) +3 Instinto salvaje, Salto instintivo 4 +2 3 3 +3 Mejora de característica 4 +2 3 9 +4 Golpe brutal 4 +3 3 10 +4 Rasgo de subclase 4 +3 4 “ +4 Furia implacable 4 +3 4 12 +4 Mejora de característica 5 +3 4 13 +5 Golpe brutal mejorado 5 +3 4 14 +5 Rasgo de subclase 5 +3 4 15 +5 Furia persistente 5 +3 4 16 +5 Mejora de característica 5 +4 4 17 +6 Golpe brutal mejorado 6 +4 4 18 +6 Poderío indómito 6 +4 4 9) +6 Don épico 6 +4 4 20 +6 Campeón primordial 6 +4 4",
+        "es": "Tu entrenamiento con armas te permite utilizar las propiedades de maestría con dos tipos de armas cuerpo a cuerpo sencillas o marciales de tu elección, como las hachas a dos manos y las hachas de mano. Tras finalizar un descanso largo, puedes llevar a cabo ejercicios con armas y cambiar una de dichas elecciones.\n\nCuando alcances ciertos niveles de bárbaro, adquirirás la capacidad de usar las propiedades de maestría con más tipos de armas, como se muestra en la columna “Maestría con armas” de la tabla “Rasgos de bárbaro”.",
         "en": ""
       }
     },
     {
       "level": 2,
       "name": {
-        "es": "Ataque Temerario",
+        "es": "Ataque temerario",
         "en": ""
       },
       "description": {
@@ -67,7 +82,7 @@
     {
       "level": 2,
       "name": {
-        "es": "Sentir el Peligro",
+        "es": "Sentir el peligro",
         "en": ""
       },
       "description": {
@@ -78,18 +93,18 @@
     {
       "level": 3,
       "name": {
-        "es": "Conocimiento Primigenio",
+        "es": "Conocimiento primigenio",
         "en": ""
       },
       "description": {
-        "es": "Ganas competencia en otra habilidad de tu elección de la lista de habilidades disponibles para los bárbaros en el nivel 1. Además, mientras estés enfurecido, puedes canalizar el poder primigenio cuando intentes determinadas tareas. Siempre que hagas una prueba de característica con una de las siguientes habilidades, podrás hacerla como una prueba de Fuerza incluso si normalmente utiliza otra característica: Acrobacias, Intimidación, Percepción, Sigilo o Supervivencia. Cuando utilizas esta capacidad, tu Fuerza representa el poder primigenio que fluye por ti y agudiza tu agilidad, porte y sentidos.",
+        "es": "Ganas competencia en otra habilidad de tu elección de la lista de habilidades disponibles para los bárbaros en el nivel 1.\n\nAdemás, mientras estés enfurecido, puedes canalizar el poder primigenio cuando intentes determinadas tareas. Siempre que hagas una prueba de característica con una de las siguientes habilidades, podrás hacerla como una prueba de Fuerza incluso si normalmente utiliza otra característica: Acrobacias, Intimidación, Percepción, Sigilo o Supervivencia. Cuando utilizas esta capacidad, tu Fuerza representa el poder primigenio que fluye por ti y agudiza tu agilidad, porte y sentidos.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Subclase de Bárbaro",
+        "es": "Subclase de bárbaro",
         "en": ""
       },
       "description": {
@@ -100,18 +115,18 @@
     {
       "level": 4,
       "name": {
-        "es": "Mejora de Característica",
+        "es": "Mejora de característica",
         "en": ""
       },
       "description": {
-        "es": "Obtienes la dote Mejora de característica (consulta el",
+        "es": "Obtienes la dote Mejora de característica (consulta el las condiciones. Vuelves a obtener este rasgo en los niveles de bárbaro 8, 12 y 16.",
         "en": ""
       }
     },
     {
       "level": 5,
       "name": {
-        "es": "Ataque Adicional",
+        "es": "Ataque adicional",
         "en": ""
       },
       "description": {
@@ -122,7 +137,7 @@
     {
       "level": 5,
       "name": {
-        "es": "Movimiento Rápido",
+        "es": "Movimiento rápido",
         "en": ""
       },
       "description": {
@@ -133,7 +148,7 @@
     {
       "level": 7,
       "name": {
-        "es": "Instinto Salvaje",
+        "es": "Instinto salvaje",
         "en": ""
       },
       "description": {
@@ -144,7 +159,7 @@
     {
       "level": 7,
       "name": {
-        "es": "Salto Instintivo",
+        "es": "Salto instintivo",
         "en": ""
       },
       "description": {
@@ -155,51 +170,62 @@
     {
       "level": 9,
       "name": {
-        "es": "Golpe Brutal",
+        "es": "Golpe brutal",
         "en": ""
       },
       "description": {
-        "es": "Si utilizas Ataque temerario, puedes renunciar a cualquier ventaja en una tirada de ataque de tu elección basada en la Fuerza en tu turno. La tirada de ataque elegida no debe tener desventaja. Si la tirada de ataque elegida acierta, el objetivo sufre 1d10 de daño adicional del mismo tipo que inflija el arma o el ataque sin armas y puedes causar un efecto de Golpe brutal de tu elección. Tienes las siguientes opciones de efectos. Golpe enérgico. El objetivo es empujado 4,5 m respecto a ti en línea recta. Luego puedes moverte hasta la mitad de tu velocidad directamente hacia el objetivo sin provocar ataques de oportunidad. Golpe ralentizador. La velocidad del objetivo se reduce en 4,5 m hasta el principio de tu siguiente turno. Un objetivo solo puede sufrir un golpe ralentizador cada vez: el más reciente.",
+        "es": "Si utilizas Ataque temerario, puedes renunciar a cualquier ventaja en una tirada de ataque de tu elección basada en la Fuerza en tu turno. La tirada de ataque elegida no debe tener desventaja. Si la tirada de ataque elegida acierta, el objetivo sufre 1d10 de daño adicional del mismo tipo que inflija el arma o el ataque sin armas y puedes causar un efecto de Golpe brutal de tu elección. Tienes las siguientes opciones de efectos.\n\nGolpe enérgico. El objetivo es empujado 4,5 m respecto a ti en línea recta. Luego puedes moverte hasta la mitad de tu velocidad directamente hacia el objetivo sin provocar ataques de oportunidad.\n\nGolpe ralentizador. La velocidad del objetivo se reduce en 4,5 m hasta el principio de tu siguiente turno. Un objetivo solo puede sufrir un golpe ralentizador cada vez: el más reciente.",
         "en": ""
       }
     },
     {
       "level": 11,
       "name": {
-        "es": "Furia Implacable",
+        "es": "Furia implacable",
         "en": ""
       },
       "description": {
-        "es": "Tu furia te permite seguir luchando incluso tras sufrir heridas graves. Si tus puntos de golpe se reducen a O mientras estas enfurecido, pero no mueres inmediatamente, puedes hacer una tirada de salvación de Constitución con CD 10. Si la superas, tus puntos de golpe pasarán a ser una cantidad igual al doble de tu nivel de bárbaro. Siempre que uses este rasgo después de la primera vez, la CD aumenta en 5. Tras finalizar un descanso corto o largo, la CD vuelve a ser 10.",
+        "es": "Tu furia te permite seguir luchando incluso tras sufrir heridas graves. Si tus puntos de golpe se reducen a 0 mientras estas enfurecido, pero no mueres inmediatamente, puedes hacer una tirada de salvación de Constitución con CD 10. Si la superas, tus puntos de golpe pasarán a ser una cantidad igual al doble de tu nivel de bárbaro.\n\nSiempre que uses este rasgo después de la primera vez, la CD aumenta en 5. Tras finalizar un descanso corto o largo, la CD vuelve a ser 10.",
         "en": ""
       }
     },
     {
       "level": 13,
       "name": {
-        "es": "Golpe Brutal Mejorado",
+        "es": "Golpe brutal mejorado",
         "en": ""
       },
       "description": {
-        "es": "Has perfeccionado tus formas de atacar con fiereza. Entre las opciones de Golpe brutal se encuentran ahora los siguientes efectos: Golpe abrumador. El objetivo tiene desventaja en la siguiente tirada de salvación que haga y no puede llevar a cabo ataques de oportunidad hasta el principio de tu siguiente turno. Golpe desgarrador. Antes del principio de tu siguiente turno, la próxima tirada de ataque realizada por otra criatura contra el objetivo obtiene un bonificador de +5. Una tirada de ataque puede obtener solo un bonificador de un golpe desgarrador.",
+        "es": "Has perfeccionado tus formas de atacar con fiereza. Entre las opciones de Golpe brutal se encuentran ahora los siguientes efectos:\n\nGolpe abrumador. El objetivo tiene desventaja en la siguiente tirada de salvación que haga y no puede llevar a cabo ataques de oportunidad hasta el principio de tu siguiente turno.\n\nGolpe desgarrador. Antes del principio de tu siguiente turno, la próxima tirada de ataque realizada por otra criatura contra el objetivo obtiene un bonificador de +5. Una tirada de ataque puede obtener solo un bonificador de un golpe desgarrador.",
         "en": ""
       }
     },
     {
       "level": 15,
       "name": {
-        "es": "Furia Persistente",
+        "es": "Furia persistente",
         "en": ""
       },
       "description": {
-        "es": "Cuando tires iniciativa, puedes recuperar todos los usos gastados de la furia. Tras recuperar los usos de la furia de esta manera, no podrás volver a hacerlo hasta que finalices un descanso largo. Además, tu furia es tan intensa que ahora dura 10 minutos sin necesidad de hacer nada para prolongarla de un asalto a otro. Tu furia termina antes si recibes el estado de inconsciente (no solo el de incapacitado) o te pones una armadura pesada. NIveEL 17: GOLPE BRUTAL MEJORADO El daño adicional de tu Golpe brutal aumenta a 2d10. Además, puedes utilizar dos efectos diferentes de Golpe brutal siempre que uses tu rasgo Golpe brutal.",
+        "es": "Cuando tires iniciativa, puedes recuperar todos los usos gastados de la furia. Tras recuperar los usos de la furia de esta manera, no podrás volver a hacerlo hasta que finalices un descanso largo.\n\nAdemás, tu furia es tan intensa que ahora dura 10 minutos sin necesidad de hacer nada para prolongarla de un asalto a otro. Tu furia termina antes si recibes el estado de inconsciente (no solo el de incapacitado) o te pones una armadura pesada.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Golpe brutal mejorado",
+        "en": ""
+      },
+      "description": {
+        "es": "El daño adicional de tu Golpe brutal aumenta a 2d10. Además, puedes utilizar dos efectos diferentes de Golpe brutal siempre que uses tu rasgo Golpe brutal.",
         "en": ""
       }
     },
     {
       "level": 18,
       "name": {
-        "es": "Poderío Indómito",
+        "es": "Poderío indómito",
         "en": ""
       },
       "description": {
@@ -210,187 +236,22 @@
     {
       "level": 19,
       "name": {
-        "es": "Don Épico",
+        "es": "Don épico",
         "en": ""
       },
       "description": {
-        "es": "Obtienes una dote de don épico (consulta el capítulo 5) u otra dote de tu elección para la que cumplas las condiciones. Se recomienda Don del ataque imparable.",
+        "es": "u otra dote de tu elección para la que cumplas las condiciones. Se recomienda Don del ataque imparable.",
         "en": ""
       }
     },
     {
       "level": 20,
       "name": {
-        "es": "Campeón Primordial",
+        "es": "Campeón primordial",
         "en": ""
       },
       "description": {
         "es": "Encarnas un poder primigenio. Tus puntuaciones de Fuerza y Constitución aumentan en 4, hasta un máximo de 25.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Vitalidad del Árbol",
-        "en": ""
-      },
-      "description": {
-        "es": "Tu furia se nutre de la fuerza vital del Árbol del Mundo. Obtienes los siguientes beneficios: Oleada de vitalidad. Cuando te enfurezcas, obtendrás una cantidad de puntos de golpe temporales igual a tu nivel de bárbaro. Fuerza revitalizante. Al principio de cada uno de tus turnos mientras estés enfurecido, puedes elegir a otra criatura a 3 m 0 menos de ti para que obtenga puntos de golpe temporales. Para determinarlos, tira una cantidad de d6 igual a tu bonificación de daño por furia y suma los resultados. Si algunos de estos puntos de golpe temporales permanecen cuando dejes de estar enfurecido, se desvanecerán.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Ramas del Árbol",
-        "en": ""
-      },
-      "description": {
-        "es": "Cuando una criatura que puedas ver comience su turno a 9 mo menos de ti mientras estás enfurecido, podrás llevar a cabo una reacción para invocar unas ramas espectrales del Árbol del Mundo a su alrededor. El objetivo deberá superar una tirada de salvación de Fuerza (CD 8 más tu modificador por Fuerza y tu bonificador por competencia) o se teletransportará a un espacio sin ocupar que puedas ver a 1,5 m de ti o al espacio sin ocupar más cercano que puedas ver. Después de que el objetivo se teletransporte, puedes reducir su velocidad a O hasta el final del turno actual. NiveEL 10: RAÍCES APALEADORAS Durante tu turno, tu alcance es 3 m superior con cualquier arma cuerpo a cuerpo que tenga la propiedad de pesada o versátil, ya que los zarcillos del Árbol del Mundo se prolongan desde tu cuerpo. Cuando aciertes con un arma así en tu turno, podrás activar la propiedad de maestría de derribar o empujar, además de otra propiedad de maestría diferente que utilices con ese arma.",
-        "en": ""
-      }
-    },
-    {
-      "level": 14,
-      "name": {
-        "es": "Viajar Por el Árbol",
-        "en": ""
-      },
-      "description": {
-        "es": "Cuando te enfureces y como acción adicional mientras estés enfurecido, puedes teletransportarte hasta 18 m a un espacio sin ocupar que puedas ver. Asimismo, una vez por furia, puedes aumentar el alcance del teletransporte a 45 m. Si lo haces, también puedes transportar hasta seis criaturas voluntarias que estén a 3 mo menos de ti. Cada criatura se teletransportará a un espacio sin ocupar de tu elección a 3 m o menos de tu espacio de destino. SENDA DEL BERSERKER Canaliza la furia en una violencia indómita. Los bárbaros que recorren la senda del berserker ponen su furia principalmente al servicio de la violencia. Su senda se asienta en una rabia sin cortapisas y estos bárbaros se embriagan del caos del combate mientras dejan que su furia se apodere de ellos y los fortalezca.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Frenesí",
-        "en": ""
-      },
-      "description": {
-        "es": "Si utilizas Ataque temerario mientras estás enfurecido, causarás daño adicional al primer objetivo al que aciertes en tu turno con un ataque basado en la Fuerza. Para determinar el daño adicional, tira una cantidad de d6 igual a tu bonificación de daño por furia y suma los resultados. El daño será del mismo tipo que el del arma o ataque sin armas utilizado para el ataque.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Furia Irracional",
-        "en": ""
-      },
-      "description": {
-        "es": "Tienes inmunidad a los estados de asustado y hechizado mientras estés enfurecido. Si estás asustado o hechizado cuando te dejes llevar por la furia, el estado terminará para ti. NrIveEL 10: REPRESALIA Cuando recibas daño de una criatura que esté a 1,5 m o menos de ti, puedes llevar a cabo una reacción para hacer un ataque cuerpo a cuerpo contra esa criatura usando un arma o un ataque sin armas.",
-        "en": ""
-      }
-    },
-    {
-      "level": 14,
-      "name": {
-        "es": "Presencia Intimidante",
-        "en": ""
-      },
-      "description": {
-        "es": "Como acción adicional, puedes sembrar el terror en los demás con tu mera presencia amenazadora y tu poder primigenio. Cuando lo hagas, todas las criaturas de tu elección situadas en una emanación de 9 m originada en ti deberá hacer una tirada de salvación de Sabiduría (CD 8 más tu modificador por Fuerza y tu bonificador por competencia). Si la fallan, tendrán el estado de asustadas durante 1 minuto. Al final de cada uno de sus turnos, las criaturas asustadas repiten la tirada de salvación y, si tienen éxito, se librarán del efecto. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo, a menos que gastes un uso de tu furia (no requiere acción) para restablecer su USO.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Furia de Lo Salvaje",
-        "en": ""
-      },
-      "description": {
-        "es": "Tu furia se sirve del poder primigenio de los animales. Cuando te enfurezcas, obtendrás una de las siguientes opciones, a tu elección. Águila. Cuando te enfurezcas, podrás llevar a cabo las acciones de destrabarse y correr como parte de esa acción adicional. Mientras estés enfurecido, puedes usar una acción adicional para llevar a cabo ambas acciones. Lobo. Mientras estés enfurecido, tus aliados tendrán ventaja en las tiradas de ataque contra cualquiera de tus enemigos que se encuentre a 1,5 m o menos de ti. Oso. Mientras estés enfurecido, tendrás resistencia a todos los tipos de daño salvo de fuerza, necrótico, psíquico y radiante.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Portavoz de los Animales",
-        "en": ""
-      },
-      "description": {
-        "es": "Puedes lanzar los conjuros hablar con los animales y sentidos de la bestia, pero solo como rituales. La Sabiduría es tu aptitud mágica para lanzarlos.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Aspecto de Lo Salvaje",
-        "en": ""
-      },
-      "description": {
-        "es": "Obtienes una de las siguientes opciones, a tu elección. Tras finalizar un descanso largo, puedes cambiar de opción. Búho. Tienes visión en la oscuridad hasta 18 m. Si ya posees visión en la oscuridad, su alcance aumenta en 18 m. Pantera. Tienes una velocidad trepando igual a tu velocidad. Salmón. Tienes una velocidad nadando igual a tu velocidad.",
-        "en": ""
-      }
-    },
-    {
-      "level": 10,
-      "name": {
-        "es": "Hablante de la Naturaleza",
-        "en": ""
-      },
-      "description": {
-        "es": "Puedes lanzar el conjuro comunión con la naturaleza, pero solo como ritual. La Sabiduría es tu aptitud mágica para lanzarlo. NIveEL 14: PODER DE LO SALVAJE Cuando te enfurezcas, obtendrás una de las siguientes opciones, a tu elección. Carnero. Mientras estés enfurecido, podrás hacer que una criatura Grande o más pequeña sufra el estado de derribada si la aciertas con un ataque cuerpo a cuerpo. Halcón. Mientras estés enfurecido, tendrás una velocidad volando igual a tu velocidad si no llevas ninguna armadura. León. Mientras estés enfurecido, cualquier enemigo que esté a 1,5 m o menos de ti tendrá desventaja en las tiradas de ataque contra otros objetivos que no seáis tú u otro bárbaro que tenga esta opción activa. SENDA DEL FANÁTICO Expresa tu furia en una eufórica unión con una divinidad. Los bárbaros que siguen la senda del fanático reciben beneficios de un dios o panteón. Estos bárbaros experimentan su furia como un episodio eufórico de unión divina que les imbuye de poder. Habitualmente, se alían con sacerdotes y otros seguidores de su dios o panteón.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Furia Divina",
-        "en": ""
-      },
-      "description": {
-        "es": "Puedes canalizar el poder divino hacia tus ataques. En cada uno de tus turnos mientras estés enfurecido, la primera criatura a la que aciertes con un arma o un ataque sin armas sufrirá una cantidad de daño adicional igual a 1d6 más la mitad de tu nivel de bárbaro (redondeando hacia abajo). El daño adicional es necrótico o radiante, que eliges cada vez que lo causas.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Guerrero de los Dioses",
-        "en": ""
-      },
-      "description": {
-        "es": "Una entidad divina ayuda a garantizar que continúes la batalla. Cuentas con una reserva de cuatro d12 que puedes gastar para curarte. Como acción adicional, puedes gastar dados de la reserva, tirarlos y recuperar una cantidad de puntos de golpe igual al resultado total de la tirada. Tu reserva recupera todos los dados gastados tras finalizar un descanso largo. El número máximo de dados de la reserva aumenta en uno cuando alcanzas los niveles 6 (5 dados), 12 (6 dados) y 17 (7 dados) de bárbaro.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Foco Fanático",
-        "en": ""
-      },
-      "description": {
-        "es": "Una vez por furia, si fallas una tirada de salvación, podrás repetirla con un bonificador igual a tu bonificación de daño por furia y deberás utilizar el nuevo resultado.",
-        "en": ""
-      }
-    },
-    {
-      "level": 10,
-      "name": {
-        "es": "Presencia Ferviente",
-        "en": ""
-      },
-      "description": {
-        "es": "Como acción adicional, profieres un grito de guerra imbuido de energía divina. Hasta diez criaturas de tu elección que estén a 18 m o menos de ti obtendrán ventaja en las tiradas de ataque y tiradas de salvación hasta el principio de tu siguiente turno. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo,'a menos que gastes un uso de tu furia (no requiere acción) para restablecer su uso.",
-        "en": ""
-      }
-    },
-    {
-      "level": 14,
-      "name": {
-        "es": "Furia de los Dioses",
-        "en": ""
-      },
-      "description": {
-        "es": "Cuando te enfureces, puedes adoptar la forma de un guerrero divino. Esta forma dura 1 minuto o hasta que tus puntos de golpe se reduzcan a 0. Cuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo. Mientras tengas esta forma, obtendrás los siguientes beneficios: Resistencia. Tienes resistencia al daño necrótico, psíquico y radiante. Revitalización. Cuando los puntos de golpe de una criatura que esté a 9 m o menos de ti fueran a reducirse a O, puedes llevar a cabo una reacción para gastar un uso de tu furia y hacer que los puntos de golpe del objetivo cambien a una cantidad igual a tu nivel de bárbaro. Vuelo. Tienes una velocidad volando igual a tu velocidad y puedes levitar.",
         "en": ""
       }
     }

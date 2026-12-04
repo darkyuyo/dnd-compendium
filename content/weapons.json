@@ -48,15 +48,15 @@
     "properties": [
       {
         "es": "Arrojadiza (alcance 6/18)",
-        "en": "Thrown (range 6/18)"
+        "en": "Thrown (range 20/60)"
       },
       {
         "es": "ligera",
-        "en": "light"
+        "en": "Light"
       },
       {
         "es": "sutil",
-        "en": "finesse"
+        "en": "Finesse"
       }
     ],
     "weight": "0,5 kg",
@@ -86,7 +86,7 @@
     "properties": [
       {
         "es": "Ligera",
-        "en": "light"
+        "en": "Light"
       }
     ],
     "weight": "1 kg",
@@ -116,7 +116,7 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       }
     ],
     "weight": "5 kg",
@@ -146,11 +146,11 @@
     "properties": [
       {
         "es": "Arrojadiza (alcance 6/18)",
-        "en": "Thrown (range 6/18)"
+        "en": "Thrown (range 20/60)"
       },
       {
         "es": "ligera",
-        "en": "light"
+        "en": "Light"
       }
     ],
     "weight": "1 kg",
@@ -180,7 +180,7 @@
     "properties": [
       {
         "es": "Ligera",
-        "en": "light"
+        "en": "Light"
       }
     ],
     "weight": "1 kg",
@@ -210,7 +210,7 @@
     "properties": [
       {
         "es": "Arrojadiza (alcance 9/36)",
-        "en": "Thrown (range 9/36)"
+        "en": "Thrown (range 30/120)"
       }
     ],
     "weight": "1 kg",
@@ -240,7 +240,7 @@
     "properties": [
       {
         "es": "Arrojadiza (alcance 6/18)",
-        "en": "Thrown (range 6/18)"
+        "en": "Thrown (range 20/60)"
       },
       {
         "es": "versátil (1d8)",
@@ -274,11 +274,11 @@
     "properties": [
       {
         "es": "Arrojadiza (alcance 6/18)",
-        "en": "Thrown (range 6/18)"
+        "en": "Thrown (range 20/60)"
       },
       {
         "es": "ligera",
-        "en": "light"
+        "en": "Light"
       }
     ],
     "weight": "1 kg",
@@ -333,11 +333,11 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
         "es": "munición (alcance 24/96; flecha)",
-        "en": "ammunition (range 24/96; flecha)"
+        "en": "Ammunition (range 80/320; Arrow)"
       }
     ],
     "weight": "1 kg",
@@ -367,15 +367,15 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
         "es": "munición (alcance 24/96; virote)",
-        "en": "ammunition (range 24/96; virote)"
+        "en": "Ammunition (range 80/320; Bolt)"
       },
       {
         "es": "recarga",
-        "en": "loading"
+        "en": "Loading"
       }
     ],
     "weight": "2,5 kg",
@@ -404,12 +404,12 @@
     },
     "properties": [
       {
-        "es": "Arrojadizo (alcance 6/18)",
-        "en": "Thrown (range 6/18)"
+        "es": "Arrojadiza (alcance 6/18)",
+        "en": "Thrown (range 20/60)"
       },
       {
         "es": "sutil",
-        "en": "finesse"
+        "en": "Finesse"
       }
     ],
     "weight": "125 g",
@@ -439,7 +439,7 @@
     "properties": [
       {
         "es": "Munición (alcance 9/36; proyectil)",
-        "en": "ammunition (range 9/36; proyectil)"
+        "en": "Ammunition (range 30/120; Bullet, Sling)"
       }
     ],
     "cost": "1 pp",
@@ -454,7 +454,7 @@
     "slug": "alabarda",
     "name": {
       "es": "Alabarda",
-      "en": "Glaive"
+      "en": "Halberd"
     },
     "category": {
       "es": "Marcial cuerpo a cuerpo",
@@ -468,15 +468,15 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
         "es": "gran alcance",
-        "en": "reach"
+        "en": "Reach"
       },
       {
         "es": "pesada",
-        "en": "heavy"
+        "en": "Heavy"
       }
     ],
     "weight": "3 kg",
@@ -506,11 +506,11 @@
     "properties": [
       {
         "es": "Ligera",
-        "en": "light"
+        "en": "Light"
       },
       {
         "es": "sutil",
-        "en": "finesse"
+        "en": "Finesse"
       }
     ],
     "weight": "1,5 kg",
@@ -540,11 +540,11 @@
     "properties": [
       {
         "es": "Ligera",
-        "en": "light"
+        "en": "Light"
       },
       {
         "es": "sutil",
-        "en": "finesse"
+        "en": "Finesse"
       }
     ],
     "weight": "1 kg",
@@ -604,11 +604,11 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
-        "es": "pesado",
-        "en": "heavy"
+        "es": "pesada",
+        "en": "Heavy"
       }
     ],
     "weight": "3 kg",
@@ -638,7 +638,7 @@
     "properties": [
       {
         "es": "Sutil",
-        "en": "finesse"
+        "en": "Finesse"
       }
     ],
     "weight": "1 kg",
@@ -654,7 +654,7 @@
     "slug": "guja",
     "name": {
       "es": "Guja",
-      "en": "Halberd"
+      "en": "Glaive"
     },
     "category": {
       "es": "Marcial cuerpo a cuerpo",
@@ -668,15 +668,15 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
         "es": "gran alcance",
-        "en": "reach"
+        "en": "Reach"
       },
       {
         "es": "pesada",
-        "en": "heavy"
+        "en": "Heavy"
       }
     ],
     "weight": "3 kg",
@@ -706,11 +706,11 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
         "es": "pesada",
-        "en": "heavy"
+        "en": "Heavy"
       }
     ],
     "weight": "3,5 kg",
@@ -756,13 +756,13 @@
     "slug": "lanza-de-caballeria",
     "name": {
       "es": "Lanza de caballería",
-      "en": "Pike"
+      "en": "Lance"
     },
     "category": {
       "es": "Marcial cuerpo a cuerpo",
       "en": "Martial Melee"
     },
-    "damage": "1d12",
+    "damage": "1d10",
     "damageType": {
       "es": "Perforante",
       "en": "Piercing"
@@ -770,15 +770,15 @@
     "properties": [
       {
         "es": "A dos manos (salvo montado)",
-        "en": "Two-handed (unless mounted)"
+        "en": "Two-Handed (unless mounted)"
       },
       {
         "es": "gran alcance",
-        "en": "reach"
+        "en": "Reach"
       },
       {
         "es": "pesada",
-        "en": "heavy"
+        "en": "Heavy"
       }
     ],
     "weight": "3 kg",
@@ -808,11 +808,11 @@
     "properties": [
       {
         "es": "Gran alcance",
-        "en": "reach"
+        "en": "Reach"
       },
       {
         "es": "sutil",
-        "en": "finesse"
+        "en": "Finesse"
       }
     ],
     "weight": "1,5 kg",
@@ -927,11 +927,11 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
         "es": "pesada",
-        "en": "heavy"
+        "en": "Heavy"
       }
     ],
     "weight": "5 kg",
@@ -961,15 +961,15 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
         "es": "gran alcance",
-        "en": "reach"
+        "en": "Reach"
       },
       {
         "es": "pesada",
-        "en": "heavy"
+        "en": "Heavy"
       }
     ],
     "weight": "9 kg",
@@ -1028,8 +1028,8 @@
     },
     "properties": [
       {
-        "es": "Arrojadizo (alcance 6/18)",
-        "en": "Thrown (range 6/18)"
+        "es": "Arrojadiza (alcance 6/18)",
+        "en": "Thrown (range 20/60)"
       },
       {
         "es": "versátil (1d10)",
@@ -1063,15 +1063,15 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
         "es": "munición (alcance 45/180; flecha)",
-        "en": "ammunition (range 45/180; flecha)"
+        "en": "Ammunition (range 150/600; Arrow)"
       },
       {
-        "es": "pesado",
-        "en": "heavy"
+        "es": "pesada",
+        "en": "Heavy"
       }
     ],
     "weight": "1 kg",
@@ -1101,15 +1101,15 @@
     "properties": [
       {
         "es": "Ligera",
-        "en": "light"
+        "en": "Light"
       },
       {
         "es": "munición (alcance 9/36; virote)",
-        "en": "ammunition (range 9/36; virote)"
+        "en": "Ammunition (range 30/120; Bolt)"
       },
       {
         "es": "recarga",
-        "en": "loading"
+        "en": "Loading"
       }
     ],
     "weight": "1,5 kg",
@@ -1139,19 +1139,19 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
         "es": "munición (alcance 30/120; virote)",
-        "en": "ammunition (range 30/120; virote)"
+        "en": "Ammunition (range 100/400; Bolt)"
       },
       {
         "es": "pesada",
-        "en": "heavy"
+        "en": "Heavy"
       },
       {
         "es": "recarga",
-        "en": "loading"
+        "en": "Loading"
       }
     ],
     "weight": "9 kg",
@@ -1180,16 +1180,12 @@
     },
     "properties": [
       {
-        "es": "Munición (alcance 7",
-        "en": "ammunition (range 7"
-      },
-      {
-        "es": "5/30; dardo)",
-        "en": "5/30; dardo)"
+        "es": "Munición (alcance 7,5/30; dardo)",
+        "en": "Ammunition (range 25/100; Needle)"
       },
       {
         "es": "recarga",
-        "en": "loading"
+        "en": "Loading"
       }
     ],
     "weight": "0,5 kg",
@@ -1219,15 +1215,15 @@
     "properties": [
       {
         "es": "A dos manos",
-        "en": "Two-handed"
+        "en": "Two-Handed"
       },
       {
         "es": "munición (alcance 12/36; bala)",
-        "en": "ammunition (range 12/36; bala)"
+        "en": "Ammunition (range 40/120; Bullet, Firearm)"
       },
       {
         "es": "recarga",
-        "en": "loading"
+        "en": "Loading"
       }
     ],
     "weight": "5 kg",
@@ -1257,11 +1253,11 @@
     "properties": [
       {
         "es": "Munición (alcance 9/27; bala)",
-        "en": "ammunition (range 9/27; bala)"
+        "en": "Ammunition (range 30/90; Bullet, Firearm)"
       },
       {
         "es": "recarga",
-        "en": "loading"
+        "en": "Loading"
       }
     ],
     "weight": "1,5 kg",

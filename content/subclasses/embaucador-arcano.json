@@ -11,25 +11,25 @@
     "en": "Rogue"
   },
   "description": {
-    "es": "Mejora tu sigilo mediante conjuros arcanos. unos pícaros usan conjuros para complementar bien pulidas habilidades para el sigilo y su agilidad, aprendiendo trucos mágicos que los ayuden en sus metidos. Muchos embaucadores arcanos emplean sus entos como carteristas o ladrones, pero también como omistas.",
+    "es": "Mejora tu sigilo mediante conjuros arcanos.\n\nunos pícaros usan conjuros para complementar bien pulidas habilidades para el sigilo y su agilidad, aprendiendo trucos mágicos que los ayuden en sus metidos. Muchos embaucadores arcanos emplean sus entos como carteristas o ladrones, pero también como omistas.",
     "en": ""
   },
   "features": [
     {
       "level": 3,
       "name": {
-        "es": "Lanzamiento de Conjuros",
+        "es": "Lanzamiento de conjuros",
         "en": ""
       },
       "description": {
-        "es": "Has aprendido a lanzar conjuros. Consulta el capítulo 7 para ver las reglas sobre el lanzamiento de conjuros. La información presentada a continuación detalla cómo usar esas reglas como embaucador arcano. Trucos. Conoces tres trucos: mano de mago y otros dos de tu elección de la lista de conjuros de mago (consulta esa clase para ver la lista). Se recomiendan fragmento mental e ilusión menor. Cada vez que subas un nivel de pícaro, puedes sustituir uno de tus trucos, excepto mano de mago, por otro truco de mago de tu elección. Cuando alcanzas el nivel 10 de pícaro, aprendes otro truco de mago de tu elección. Espacios de conjuro. La tabla “Lanzamiento de conjuros del embaucador arcano” muestra cuántos espacios de conjuro tienes para lanzar tus conjuros de nivel 1 y superiores. Recuperas todos los espacios utilizados tras finalizar un descanso largo. Conjuros preparados de nivel 1 y superiores. Preparas una serie de conjuros de nivel 1 y superiores, que son los que podrás lanzar con este rasgo. Para empezar, elige tres conjuros de mago de nivel 1. Se recomiendan disfrazarse, hechizar persona y nube de oscurecimiento. El número de conjuros de tu lista aumenta conforme subes de nivel de pícaro, como se muestra en la columna “Conjuros preparados” de la tabla “Lanzamiento de conjuros del embaucador arcano”. Cuando ese número aumente, elige conjuros de mago adicionales hasta que el número de conjuros de tu lista coincida con el número de la tabla “Lanzamiento de conjuros del embaucador arcano”. Estos conjuros deben ser de un nivel para el que tengas espacios de conjuro. Por ejemplo, si eres un pícaro de nivel 7, podrías preparar cualquier combinación de cinco conjuros de mago de nivel 1o 2.",
+        "es": "para ver las reglas sobre el lanzamiento de conjuros. La información presentada a continuación detalla cómo usar esas reglas como embaucador arcano.\n\nTrucos. Conoces tres trucos: mano de mago y otros dos de tu elección de la lista de conjuros de mago (consulta esa clase para ver la lista). Se recomiendan fragmento mental e ilusión menor.\n\nCada vez que subas un nivel de pícaro, puedes sustituir uno de tus trucos, excepto mano de mago, por otro truco de mago de tu elección.\n\nCuando alcanzas el nivel 10 de pícaro, aprendes otro truco de mago de tu elección.\n\nEspacios de conjuro. La tabla “Lanzamiento de conjuros del embaucador arcano” muestra cuántos espacios de conjuro tienes para lanzar tus conjuros de nivel 1 y superiores. Recuperas todos los espacios utilizados tras finalizar un descanso largo.\n\nConjuros preparados de nivel 1 y superiores. Preparas una serie de conjuros de nivel 1 y superiores, que son los que podrás lanzar con este rasgo. Para empezar, elige tres conjuros de mago de nivel 1. Se recomiendan disfrazarse, hechizar persona y nube de oscurecimiento.\n\nEl número de conjuros de tu lista aumenta conforme subes de nivel de pícaro, como se muestra en la columna “Conjuros preparados” de la tabla “Lanzamiento de conjuros del embaucador arcano”. Cuando ese número aumente, elige conjuros de mago adicionales hasta que el número de conjuros de tu lista coincida con el número de la tabla “Lanzamiento de conjuros del embaucador arcano”. Estos conjuros deben ser de un nivel para el que tengas espacios de conjuro. Por ejemplo, si eres un pícaro de nivel 7, podrías preparar cualquier combinación de cinco conjuros de mago de nivel 1o 2. NiAvel de ConjA uros —Espacios de conjuro por cada pícaro preparados eii le sanqjuuero— Cambiar los conjuros preparados. Cada vez que subas un nivel de pícaro, puedes sustituir un conjuro de tu lista por otro conjuro de mago para el que tengas espacios de conjuro.\n\nAptitud mágica. La Inteligencia es tu aptitud mágica en lo que respecta a tus conjuros de mago.\n\nCanalizador mágico. Puedes utilizar un canalizador arcano como canalizador mágico para tus conjuros de mago.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Destreza con Mano de Mago",
+        "es": "Destreza con mano de mago",
         "en": ""
       },
       "description": {
@@ -40,7 +40,7 @@
     {
       "level": 9,
       "name": {
-        "es": "Emboscada Mágica",
+        "es": "Emboscada mágica",
         "en": ""
       },
       "description": {
@@ -51,7 +51,7 @@
     {
       "level": 13,
       "name": {
-        "es": "Embaucador Versátil",
+        "es": "Embaucador versátil",
         "en": ""
       },
       "description": {
@@ -62,11 +62,11 @@
     {
       "level": 17,
       "name": {
-        "es": "Labrón de Conjuros",
+        "es": "Ladrón de conjuros",
         "en": ""
       },
       "description": {
-        "es": "Obtienes la capacidad de robar mágicamente el conocimiento de otro lanzador para usar un conjuro. Inmediatamente después de que una criatura lance un conjuro que te haga objetivo o cuya área de efecto te incluya, puedes usar una reacción para obligar a la criatura a hacer una tirada de salvación de Inteligencia. La CD es tu CD de salvación de conjuros. Si la falla, anularás los efectos del conjuro sobre ti y robarás el conocimiento de cómo lanzarlo si es al menos de nivel 1 y de un nivel que puedas lanzar (no tiene por qué ser un conjuro de mago). Durante las siguientes 8 horas, tendrás el conjuro preparado. Además, la criatura no podrá lanzarlo hasta que las 8 horas hayan pasado. Una vez robes un conjuro empleando este rasgo, no podrás volver a utilizar el rasgo hasta que finalices un descanso largo.",
+        "es": "Obtienes la capacidad de robar mágicamente el conocimiento de otro lanzador para usar un conjuro.\n\nInmediatamente después de que una criatura lance un conjuro que te haga objetivo o cuya área de efecto te incluya, puedes usar una reacción para obligar a la criatura a hacer una tirada de salvación de Inteligencia. La CD es tu CD de salvación de conjuros. Si la falla, anularás los efectos del conjuro sobre ti y robarás el conocimiento de cómo lanzarlo si es al menos de nivel 1 y de un nivel que puedas lanzar (no tiene por qué ser un conjuro de mago). Durante las siguientes 8 horas, tendrás el conjuro preparado. Además, la criatura no podrá lanzarlo hasta que las 8 horas hayan pasado.\n\nUna vez robes un conjuro empleando este rasgo, no podrás volver a utilizar el rasgo hasta que finalices un descanso largo.",
         "en": ""
       }
     }

@@ -42,7 +42,7 @@ export default async function EquipmentDetailPage({ params }: Props) {
             ) : null}
           </dl>
         )}
-        <p className="mt-4 leading-relaxed">{t(item.description, locale)}</p>
+        <p className="mt-4 leading-relaxed whitespace-pre-line">{t(item.description, locale)}</p>
       </article>
     </div>
   );

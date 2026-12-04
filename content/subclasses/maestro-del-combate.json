@@ -18,7 +18,7 @@
     {
       "level": 3,
       "name": {
-        "es": "Estudioso de la Guerra",
+        "es": "Estudioso de la guerra",
         "en": ""
       },
       "description": {
@@ -29,11 +29,55 @@
     {
       "level": 3,
       "name": {
-        "es": "Supremacía en Combate",
+        "es": "Supremacía en combate",
         "en": ""
       },
       "description": {
-        "es": "Tu experiencia en el campo de batalla ha pulido tus técnicas de combate. Aprendes maniobras que emplean unos dados especiales llamados dados de supremacía. Maniobras. Aprendes tres maniobras de tu elección del apartado “Opciones de maniobras”, que aparece más adelante en la descripción de esta subclase. Muchas maniobras mejoran los ataques de alguna forma. Solo puedes emplear una maniobra por ataque.",
+        "es": "Tu experiencia en el campo de batalla ha pulido tus técnicas de combate. Aprendes maniobras que emplean unos dados especiales llamados dados de supremacía.\n\nManiobras. Aprendes tres maniobras de tu elección del apartado “Opciones de maniobras”, que aparece más adelante en la descripción de esta subclase. Muchas maniobras mejoran los ataques de alguna forma. Solo puedes emplear una maniobra por ataque.\n\nAprendes dos maniobras adicionales de tu elección cuando alcanzas los niveles 7, 10 y 15 de guerrero. Cada vez que aprendes nuevas maniobras, puedes sustituir una maniobra que conozcas por otra.\n\nDados de supremacía. Posees cuatro dados de supremacía, todos ellos d8. Cada vez que empleas uno de ellos, se gasta. Recuperas todos los dados de supremacía gastados tras finalizar un descanso corto o largo.\n\nObtienes un dado de supremacía más cuando alcanzas los niveles 7 (cinco dados en total) y 15 (seis dados en total) de guerrero.\n\nTiradas de salvación. Si una maniobra requiere una tirada de salvación, la CD será igual a 8 más tu modificador por Fuerza o Destreza (a tu elección) y tu bonificador por competencia.\n\nLas maniobras se presentan en orden alfabético.\n\nArremetida. Como acción adicional, puedes gastar un dado de supremacía y llevar a cabo la acción de correr.\n\nSi te mueves al menos 1,5 m en línea recta justo antes de acertar con un ataque cuerpo a cuerpo como parte de la acción de atacar en este turno, podrás sumar el dado de supremacía a la tirada de daño del ataque.\n\nAtaque amenazador. Cuando aciertes a una criatura con una tirada de ataque, puedes gastar un dado de supremacía para intentar asustar al objetivo. Suma el dado de supremacía a la tirada de daño del ataque. El objetivo deberá superar una tirada de salvación de Sabiduría o tendrá el estado de asustado hasta el final de tu siguiente turno.\n\nAtaque de barrido. Cuando aciertes a una criatura con una tirada de ataque cuerpo a cuerpo usando un arma o un ataque sin armas, puedes gastar un dado de supremacía para intentar dañar a otra criatura. Elige otra criatura a 1,5 m o menos del objetivo original y que esté a tu alcance. Si la tirada de ataque original hubiera acertado a la segunda criatura, esta sufrirá una cantidad de daño igual al resultado que saques en el dado de supremacía. El daño es del mismo tipo que inflija el ataque original.\n\nAtaque preciso. Cuando falles con una tirada de ataque, puedes gastar un dado de supremacía, tirarlo y sumar el resultado a la tirada de ataque, lo que podría hacer que el ataque acierte.\n\nAtaque provocador. Cuando aciertes a una criatura con una tirada de ataque, puedes gastar un dado de supremacía para intentar provocar al objetivo para que te ataque. Suma el dado de supremacía a la tirada de daño del ataque. El objetivo deberá superar una tirada de salvación de Sabiduría o tendrá desventaja en sus tiradas de ataque contra cualquier objetivo que no seas tú hasta el final de tu siguiente turno.\n\nAtaque y derribo. Cuando aciertes a una criatura con una tirada de ataque usando un arma o un ataque sin armas, puedes gastar un dado de supremacía y sumarlo a la tirada de daño del ataque. Si el objetivo es Grande o más pequeño, deberá superar una tirada de salvación de Fuerza o tendrá el estado de derribado.\n\nAtaque y desarme. Cuando aciertes a una criatura con una tirada de ataque, puedes gastar un dado de supremacía para intentar desarmar al objetivo. Suma el dado de supremacía a la tirada de daño del ataque. El objetivo deberá superar una tirada de salvación de Fuerza o soltará un objeto de tu elección que esté sujetando, que caerá en su espacio.\n\nAtaque y distracción. Cuando aciertes a una criatura con una tirada de ataque, puedes gastar un dado de supremacía para distraer al objetivo. Suma el dado de supremacía a la tirada de daño del ataque. La siguiente tirada de ataque contra el objetivo que realice un atacante que no seas tú tendrá ventaja si el ataque se lleva a cabo antes del principio de tu siguiente turno.\n\nAtaque y empujón. Cuando aciertes a una criatura con una tirada de ataque usando un arma o un ataque sin armas, puedes gastar un dado de supremacía para intentar hacer retroceder al objetivo. Suma el dado de supremacía ala tirada de daño del ataque. Si el objetivo es Grande o más pequeño, deberá superar una tirada de salvación de Fuerza o será empujado hasta 4,5 m respecto a ti.\n\nAtaque y maniobra. Cuando aciertes a una criatura con una tirada de ataque, puedes gastar un dado de supremacía para que uno de tus compañeros maniobre para cambiar de posición. Suma el dado de supremacía a la tirada de daño del ataque y elige a una criatura voluntaria que pueda verte u oírte. La criatura podrá usar su reacción para moverse hasta la mitad de su velocidad sin provocar un ataque de oportunidad por parte del objetivo de tu ataque.\n\nCambio de posición ventajoso. Si en tu turno estás a 1,5 m o menos de una criatura, puedes gastar un dado de supremacía y cambiar tu posición por la de ella, siempre que gastes al menos 1,5 m de movimiento y que esa criatura acceda voluntariamente y no tenga el estado de incapacitada. Este movimiento no provoca ataques de oportunidad.\n\nTira el dado de supremacía. Hasta el principio de tu siguiente turno, tú o la otra criatura (a tu elección) obtenéis un bonificador a la CA igual al resultado.\n\nContraataque. Cuando una criatura falle una tirada de ataque cuerpo a cuerpo contra ti, puedes llevar a cabo una reacción y gastar un dado de supremacía para realizar una tirada de ataque cuerpo a cuerpo con un arma o con un ataque sin armas contra esa criatura. Si aciertas, suma el dado de supremacía al daño del ataque.\n\nEmboscada. Cuando hagas una prueba de Destreza (Sigilo) o una tirada de iniciativa, puedes gastar un dado de supremacía y sumarlo a la tirada, salvo que tengas el estado de incapacitado.\n\nEvaluación táctica. Cuando hagas una prueba de Inteligencia (Historia o Investigación) o de Sabiduría (Perspicacia), puedes gastar un dado de supremacía y sumarlo a la prueba de característica.\n\nFinta. Como acción adicional, puedes gastar un dado de supremacía para realizar una finta eligiendo a una criatura a 1,5 m o menos de ti como objetivo. Tendrás ventaja en tu siguiente tirada de ataque contra ese objetivo ese turno. Si el ataque acierta, suma el dado de supremacía a la tirada de daño del ataque.\n\nJuego de pies evasivo. Como acción adicional, puedes gastar un dado de supremacía y llevar a cabo la acción de destrabarse. También tiras el dado y sumas el resultado a tu CA hasta el principio de tu siguiente turno.\n\nOrden de ataque. Cuando lleves a cabo la acción de atacar en tu turno, puedes renunciar a uno de tus ataques para ordenar a uno de tus compañeros que ataque. Cuando lo hagas, elige una criatura voluntaria que puedas ver u oír y gasta un dado de supremacía. Esa criatura podrá usar su reacción de inmediato para realizar un ataque con un arma o un ataque sin armas y sumar el dado de supremacía a la tirada de daño del ataque si acierta.\n\nParada. Cuando otra criatura te dañe con una tirada de ataque cuerpo a cuerpo, puedes llevar a cabo una reacción y gastar un dado de supremacía para reducir el daño en una cantidad igual al resultado del dado de supremacía más tu modificador por Fuerza o Destreza (a tu elección).\n\nPresencia imponente. Cuando hagas una prueba de Carisma (Interpretación, Intimidación o Persuasión), puedes gastar un dado de supremacía y sumarlo a la tirada.\n\nReagrupar. Como acción adicional, puedes gastar un dado de supremacía para reforzar la determinación de un compañero. Elige a un aliado que esté a 9 m o menos de ti que pueda verte u oírte. La criatura obtendrá una cantidad de puntos de golpe temporales igual al resultado del dado de supremacía más la mitad de tu nivel de guerrero (redondeando hacia abajo).",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Conoce a tu enemigo",
+        "en": ""
+      },
+      "description": {
+        "es": "Como acción adicional, puedes distinguir determinadas fortalezas y debilidades de una criatura que puedas ver a 9 mo menos de ti. Sabrás si la criatura tiene alguna inmunidad, resistencia o vulnerabilidad y, de ser así, sabrás cuáles son.\n\nCuando uses este rasgo, no podrás volver a hacerlo hasta que finalices un descanso largo. También puedes recuperar un uso del rasgo gastando un dado de supremacía (no requiere acción).",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Supremacía en combate mejorada",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu dado de supremacía se convierte en un d10.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Incansable",
+        "en": ""
+      },
+      "description": {
+        "es": "Una vez por turno, cuando utilices una maniobra, puedes tirar 1d8 y utilizar el resultado en vez de gastar un dado de supremacía.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Supremacía en combate definitiva",
+        "en": ""
+      },
+      "description": {
+        "es": "Tu dado de supremacía se convierte en un d12.",
         "en": ""
       }
     }

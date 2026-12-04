@@ -55,7 +55,7 @@ export default async function ArmorDetailPage({ params }: Props) {
             </div>
           ) : null}
         </dl>
-        <p className="mt-4 leading-relaxed">{t(item.description, locale)}</p>
+        <p className="mt-4 leading-relaxed whitespace-pre-line">{t(item.description, locale)}</p>
       </article>
     </div>
   );

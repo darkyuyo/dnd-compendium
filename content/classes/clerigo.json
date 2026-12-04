@@ -7,67 +7,71 @@
   },
   "hitDie": "d8",
   "primaryAbility": {
-    "es": "Competencias en",
-    "en": ""
+    "es": "Sabiduría",
+    "en": "Wisdom"
   },
   "savingThrows": {
     "es": "Sabiduría y Carisma",
-    "en": ""
+    "en": "Wisdom and Charisma"
   },
   "armor": {
-    "es": "—",
-    "en": ""
+    "es": "Armaduras ligeras y medias y escudos",
+    "en": "Light and Medium armor and Shields"
   },
   "weapons": {
-    "es": "—",
-    "en": ""
+    "es": "Armas sencillas",
+    "en": "Simple weapons"
   },
   "skills": {
-    "es": "—",
-    "en": ""
+    "es": "Elige dos: Historia, Medicina, Perspicacia, Persuasión o Religión",
+    "en": "Choose 2: History, Insight, Medicine, Persuasion, or Religion"
+  },
+  "startingEquipment": {
+    "es": "Elige A o B: (A) camisa de malla, escudo, maza, paquete de sacerdote, símbolo sagrado y 7 po, o (B) 110 po",
+    "en": "Choose A or B: (A) Chain Shirt, Shield, Mace, Holy Symbol, Priest's Pack, and 7 GP; or (B) 110 GP"
   },
   "description": {
-    "es": "L OS CLÉRIGOS EXTRAEN PODER DE LOS REINOS",
+    "es": "Los clérigos extraen poder de los reinos de los dioses y lo emplean para obrar milagros.\n\nLos clérigos cuentan con la bendición de una deidad, un panteón u otra entidad inmortal y pueden acceder a la magia divina de los Planos Exteriores (donde habitan los dioses) y canalizarla para fortalecer a los demás y enfrentarse a sus enemigos.\n\nComo su poder es un don divino, los clérigos suelen asociarse con templos consagrados a la deidad o a la fuerza inmortal que les ha concedido su magia. Emplear la magia divina no depende de un entrenamiento específico, pero los clérigos pueden memorizar oraciones y ritos que les ayudana utilizar el poder de los Planos Exteriores.\n\nNo todos los miembros de los templos o santuarios son clérigos. Algunos sacerdotes prefieren una vida sencilla al servicio del templo y manifiestan su devoción a través de la oracióny los rituales, en vez de la magia. Muchos mortales afirman hablar en nombre de los dioses, pero pocos se sirven del poder de las deidades de la forma en que lo hacen los clérigos.",
     "en": ""
   },
   "features": [
     {
       "level": 1,
       "name": {
-        "es": "Lanzamiento de Conjuros",
+        "es": "Lanzamiento de conjuros",
         "en": ""
       },
       "description": {
-        "es": "Has aprendido a lanzar conjuros gracias a la oración y la meditación. Consulta el capítulo 7 para ver las reglas sobre el lanzamiento de conjuros. La información presentada a continuación detalla cómo usar esas reglas con los conjuros de clérigo, que encontrarás más adelante en la lista de conjuros de clérigo de la descripción de la clase. Trucos. Conoces tres trucos de tu elección escogidos de entre los de la lista de conjuros de clérigo. Se recomiendan guía, llama sagrada y taumaturgia. Cada vez que subas un nivel de clérigo, puedes sustituir uno de tus trucos por otro truco de tu elección de la lista de conjuros de clérigo. Cuando alcances los niveles 4 y 10 de clérigo, aprenderás otro truco de tu elección de la lista de conjuros de clérigo, como se muestra en la columna “Trucos” de la tabla “Rasgos de clérigo”. Espacios de conjuro. La tabla “Rasgos de clérigo” muestra cuántos espacios de conjuro tienes para lanzar tus conjuros de nivel 1 y superiores. Recuperas todos los espacios utilizados tras finalizar un descanso largo. Conjuros preparados de nivel 1 y superiores. Preparas una serie de conjuros de nivel 1 y superiores, que son los que podrás lanzar con este rasgo. Para empezar, elige cuatro conjuros de nivel 1 de la lista de conjuros de clérigo. Se recomiendan bendición, curar heridas, escudo de fe y saeta guía. El número de conjuros de tu lista aumenta conforme subes de nivel de clérigo, como se muestra en la columna “Conjuros preparados” de la tabla “Rasgos de clérigo”. Cuando ese número aumente, elige conjuros adicionales de la lista de conjuros de clérigo hasta que el número de conjuros de tu lista coincida con el número de la tabla. Estos conjuros deben ser de un nivel para el que tengas espacios de conjuro. Por ejemplo, si eres una clériga de",
+        "es": "Has aprendido a lanzar conjuros gracias a la oración y la el lanzamiento de conjuros. La información presentada a continuación detalla cómo usar esas reglas con los conjuros de clérigo, que encontrarás más adelante en la",
         "en": ""
       }
     },
     {
       "level": 1,
       "name": {
-        "es": "Orden Divina",
+        "es": "Orden divina",
         "en": ""
       },
       "description": {
-        "es": "Te has consagrado a una de las siguientes funciones sacras, a tu elección. Protector. Te has entrenado para el combate y ganas competencia con armas marciales y entrenamiento con armaduras pesadas. Taumaturgo. Conoces un truco adicional de la lista de conjuros de clérigo. Además, tu conexión mística con lo divino te proporciona un bonificador a tus pruebas de Inteligencia (Conocimiento arcano y Religión). El bonificador es igual a tu modificador por Sabiduría (mínimo de +1).",
+        "es": "Te has consagrado a una de las siguientes funciones sacras, a tu elección.\n\nProtector. Te has entrenado para el combate y ganas competencia con armas marciales y entrenamiento con armaduras pesadas.\n\nTaumaturgo. Conoces un truco adicional de la lista de conjuros de clérigo. Además, tu conexión mística con lo divino te proporciona un bonificador a tus pruebas de Inteligencia (Conocimiento arcano y Religión). El bonificador es igual a tu modificador por Sabiduría (mínimo de +1).",
         "en": ""
       }
     },
     {
       "level": 2,
       "name": {
-        "es": "Canalizar Divinidad",
+        "es": "Canalizar divinidad",
         "en": ""
       },
       "description": {
-        "es": "Puedes canalizar energía divina directamente de los Planos Exteriores para alimentar varios efectos mágicos. Empiezas con dos de estos efectos: Chispa divina y Expulsar muertos vivientes, que se describen a continuación. Cada vez que utilices el rasgo Canalizar divinidad de esta clase, elige qué efecto de esta clase creas. En niveles superiores de clérigo recibes opciones adicionales. Puedes usar el rasgo Canalizar divinidad dos veces. Recuperas uno de los usos gastados tras finalizar un descanso corto y todos tras finalizar un descanso largo. Obtienes usos adicionales cuando alcanzas ciertos niveles de clérigo, como se muestra en la columna “Canalizar divinidad” de la tabla “Rasgos de clérigo”.",
+        "es": "Puedes canalizar energía divina directamente de los Planos Exteriores para alimentar varios efectos mágicos. Empiezas con dos de estos efectos: Chispa divina y Expulsar muertos vivientes, que se describen a continuación. Cada vez que utilices el rasgo Canalizar divinidad de esta clase, elige qué efecto de esta clase creas. En niveles superiores de clérigo recibes opciones adicionales.\n\nPuedes usar el rasgo Canalizar divinidad dos veces. Recuperas uno de los usos gastados tras finalizar un descanso corto y todos tras finalizar un descanso largo. Obtienes usos adicionales cuando alcanzas ciertos niveles de clérigo, como se muestra en la columna “Canalizar divinidad” de la tabla “Rasgos de clérigo”.\n\nConjuros —Espacios de conjuro por cada nivel de conjuro Si un efecto de Canalizar divinidad requiere una tirada de salvación, la CD será igual a la CD de salvación de conjuros del rasgo Lanzamiento de conjuros de esta clase.\n\nChispa divina. Como acción de magia, diriges tu símbolo sagrado hacia otra criatura que puedas ver a 9 m o menos de ti y concentras energía divina en ella. Tira 1d8 y suma tu modificador por Sabiduría. Puedes hacer que la criatura recupere una cantidad de puntos de golpe igual al resultado u obligar a la criatura a hacer una tirada de salvación de Constitución. Si la falla, sufrirá una cantidad de daño necrótico o radiante (a tu elección) igual a ese resultado. Si la supera, sufrirá la mitad de daño (redondeando hacia abajo).\n\nExpulsar muertos vivientes. Como acción de magia, muestras tu símbolo sagrado y rechazas a los muertos vivientes. Cada muerto viviente de tu elección a 9 m o menos de ti deberá hacer una tirada de salvación de Sabiduría. Si la falla, tendrá los estados de asustado e incapacitado durante 1 minuto. Durante ese tiempo, tratará de alejarse de ti todo lo que pueda en sus turnos. Este efecto termina antes de tiempo si la criatura sufre daño, si tienes el estado de incapacitado o si mueres.",
         "en": ""
       }
     },
     {
       "level": 3,
       "name": {
-        "es": "Subclase de Clérigo",
+        "es": "Subclase de clérigo",
         "en": ""
       },
       "description": {
@@ -78,18 +82,18 @@
     {
       "level": 4,
       "name": {
-        "es": "Mejora de Característica",
+        "es": "Mejora de característica",
         "en": ""
       },
       "description": {
-        "es": "Obtienes la dote Mejora de característica (consulta el",
+        "es": "Obtienes la dote Mejora de característica (consulta el las condiciones. Vuelves a obtener este rasgo en los niveles 8, 12 y 16 de clérigo.",
         "en": ""
       }
     },
     {
       "level": 5,
       "name": {
-        "es": "Abrasar Muertos Vivientes",
+        "es": "Abrasar muertos vivientes",
         "en": ""
       },
       "description": {
@@ -100,253 +104,55 @@
     {
       "level": 7,
       "name": {
-        "es": "Golpes Benditos",
+        "es": "Golpes benditos",
         "en": ""
       },
       "description": {
-        "es": "Te imbuyes de poder divino en la batalla. Obtienes una de las siguientes opciones, a tu elección (si obtienes cualquiera de ellas por una subclase de clérigo de un libro antiguo, utiliza solo la opción que escojas para este rasgo). Golpe divino. Una vez en cada uno de tus turnos, cuando aciertes a una criatura con una tirada de ataque usando un arma, podrás hacer que el objetivo sufra 1d8 de daño necrótico o radiante adicional (a tu elección). Lanzamiento potente. Sumas tu modificador por Sabiduría al daño que causas con cualquier truco de clérigo. NrvEL 10: INTERCESIÓN DIVINA Puedes recurrir a tu deidad o panteón para que intervenga en tu nombre. Como acción de magia, elige cualquier conjuro de clérigo de nivel 5 o inferior que no requiera una reacción para lanzarlo. Como parte de la misma acción, lanzas ese conjuro sin gastar un espacio de conjuro o sin necesidad de componentes materiales. No podrás volver a utilizar este rasgo hasta que finalices un descanso largo.",
+        "es": "Te imbuyes de poder divino en la batalla. Obtienes una de las siguientes opciones, a tu elección (si obtienes cualquiera de ellas por una subclase de clérigo de un libro antiguo, utiliza solo la opción que escojas para este rasgo).\n\nGolpe divino. Una vez en cada uno de tus turnos, cuando aciertes a una criatura con una tirada de ataque usando un arma, podrás hacer que el objetivo sufra 1d8 de daño necrótico o radiante adicional (a tu elección).\n\nLanzamiento potente. Sumas tu modificador por Sabiduría al daño que causas con cualquier truco de clérigo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Intercesión divina",
+        "en": ""
+      },
+      "description": {
+        "es": "Puedes recurrir a tu deidad o panteón para que intervenga en tu nombre. Como acción de magia, elige cualquier conjuro de clérigo de nivel 5 o inferior que no requiera una reacción para lanzarlo. Como parte de la misma acción, lanzas ese conjuro sin gastar un espacio de conjuro o sin necesidad de componentes materiales. No podrás volver a utilizar este rasgo hasta que finalices un descanso largo.",
         "en": ""
       }
     },
     {
       "level": 14,
       "name": {
-        "es": "Golpes Benditos Mejorados",
+        "es": "Golpes benditos mejorados",
         "en": ""
       },
       "description": {
-        "es": "La opción elegida para Golpes benditos se vuelve más poderosa. Golpe divino. El daño adicional de tu Golpe divino aumenta a 2d8. Lanzamiento potente. Cuando lances un truco de clérigo y causes daño a una criatura con él, podrás transmitir vitalidad a tio a otra criatura que esté a 18 m o menos de ti; se concederá una cantidad de puntos de golpe temporales igual al doble de tu modificador por Sabiduría.",
+        "es": "La opción elegida para Golpes benditos se vuelve más poderosa.\n\nGolpe divino. El daño adicional de tu Golpe divino aumenta a 2d8.\n\nLanzamiento potente. Cuando lances un truco de clérigo y causes daño a una criatura con él, podrás transmitir vitalidad a tio a otra criatura que esté a 18 m o menos de ti; se concederá una cantidad de puntos de golpe temporales igual al doble de tu modificador por Sabiduría.",
         "en": ""
       }
     },
     {
       "level": 19,
       "name": {
-        "es": "Don Épico",
+        "es": "Don épico",
         "en": ""
       },
       "description": {
-        "es": "Obtienes una dote de don épico (consulta el capítulo 5) u otra dote de tu elección para la que cumplas las condiciones. Se recomienda Don del destino.",
+        "es": "u otra dote de tu elección para la que cumplas las condiciones. Se recomienda Don del destino.",
         "en": ""
       }
     },
     {
       "level": 20,
       "name": {
-        "es": "Intercesión Divina Mayor",
+        "es": "Intercesión divina mayor",
         "en": ""
       },
       "description": {
-        "es": "Puedes solicitar una intercesión divina todavía más poderosa. Cuando uses tu rasgo Intercesión divina, puedes elegir deseo al seleccionar un conjuro. Si lo haces, no podrás volver a usar Intercesión divina hasta que finalices 2d4 descansos largos. LISTA DE CONJUROS DE CLÉRIGO Esta sección presenta la lista de conjuros de clérigo. Los conjuros se organizan por su nivel y por orden alfabético y se indica la escuela mágica de cada uno de ellos. En la columna “Especial”, C significa que el conjuro requiere concentración, R significa que es un ritual y M significa que requiere un componente material específico. Trucos (CONJUROS DE CLÉRIGO DE NIVEL O) Conjuro Escuela Especial Guía Adivinación E Llama sagrada Evocación = Luz Evocación = | Palabra de resplandor Evocación = | Piedad con los moribundos Nigromancia a | Reparar Transmutación - Resistencia Abjuración E | Tañido por los muertos Nigromancia = Taumaturgia Transmutación = CONJUROS DE CLÉRIGO DE NIVEL 1 Conjuro Escuela Especial Bendición Encantamiento C,M Crear o destruir agua Transmutación = Curar heridas Abjuración = Detectar el bien y el mal Adivinación E | Detectar magia Adivinación CUR | Detectar venenos y enfermedades Adivinación CR Escudo de fe Abjuración c Infligir heridas Nigromancia = | Orden imperiosa Encantamiento — Palabra de curación Abjuración = Perdición Encantamiento c Protección contra el bien y el mal Abjuración C, M Purificar comida y bebida Transmutación R Saeta guía Evocación = Santuario Abjuración =",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Conjuros del Dominio",
-        "en": ""
-      },
-      "description": {
-        "es": "DE LA GUERRA Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio de la guerra”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL DOMINIO DE LA GUERRA Nivel de clérigo Conjuros preparados 3 Arma espiritual, arma mágica, escudo de fe, saeta guía 5 Espíritus guardianes, manto del cruzado 7 Escudo de fuego, libertad del movimiento 9 Golpe de viento acerado, inmovilizar monstruo",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Golpe Guiado",
-        "en": ""
-      },
-      "description": {
-        "es": "Cuando tú o una criatura a 9 m o menos de ti falléis una tirada de ataque, podrás gastar un uso de Canalizar divinidad y conceder un bonificador de +10 a la tirada, lo que podría hacer que acierte. Cuando utilices este rasgo para mejorar la tirada de ataque de otra criatura, deberás llevar a cabo una reacción para ello.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Sacerdote Guerrero",
-        "en": ""
-      },
-      "description": {
-        "es": "Como acción adicional, puedes realizar un ataque con un arma o un ataque sin armas. Puedes utilizar esta acción adicional una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez). Recuperas todos los usos tras finalizar un descanso corto o largo.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Bendición del Dios de la Guerra",
-        "en": ""
-      },
-      "description": {
-        "es": "Puedes gastar un uso de Canalizar divinidad para lanzar arma espiritual o escudo de fe en vez de gastar un espacio de conjuro. Cuando lances cualquiera de esos conjuros de esta forma, no requerirá concentración. En su lugar, el conjuro durará 1 minuto, pero terminará antes de tiempo si lanzas el conjuro de nuevo, si tienes el estado incapacitado o si mueres.",
-        "en": ""
-      }
-    },
-    {
-      "level": 17,
-      "name": {
-        "es": "Avatar de la Batalla",
-        "en": ""
-      },
-      "description": {
-        "es": "Ganas resistencia al daño contundente, cortante y perforante. DOMINIO DE LA LUZ Trae la luz para repeler la oscuridad. El dominio de la luz se sirve del poder divino para producir fuegos abrasadores y revelaciones. Los clérigos que emplean este poder son almas iluminadas e imbuidas del brillo y el poder de la visión perceptiva de sus deidades, y asumen la misión de ahuyentar la mentira y traer la luz ala oscuridad.” El dominio de la luz se asocia con los dioses de la verdad, la vigilancia, la belleza, la perspicacia y la renovación. A algunos de estos dioses se les representa como el propio sol o como aurigas que guían al sol a través del cielo. Otros son centinelas que deshacen los engaños, mientras que algunos son deidades de la belleza y la creatividad que enseñan que el arte es un medio para perfeccionar el alma.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Conjuros del Dominio de la Luz",
-        "en": ""
-      },
-      "description": {
-        "es": "Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio de la luz”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL DOMINIO DE LA LUZ Nivel de clérigo Conjuros preparados 3 Fuego feérico, manos ardientes, rayo abrasador, ver invisibilidad 5 Bola de fuego, luz del día 7 Muro defuego, ojo arcano 9 Escudriñar, golpe flamígero",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Fulgor Protector",
-        "en": ""
-      },
-      "description": {
-        "es": "Cuando una criatura que puedas ver a 9 m o menos de ti haga una tirada de ataque, puedes llevar a cabo una reacción para imponer desventaja a su tirada de ataque haciendo que una luz resplandezca ante ella antes de que acierte o falle. Puedes utilizar este rasgo una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez). Recuperas todos los usos tras finalizar un descanso largo.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Resplandor del Amanecer",
-        "en": ""
-      },
-      "description": {
-        "es": "Como acción de magia, muestras tu símbolo sagrado y gastas un uso de Canalizar divinidad para emitir un destello luminoso en una emanación de 9 m originada en ti. Cualquier oscuridad mágica, como la que crea el conjuro oscuridad, se disipa en esa zona. Asimismo, todas las criaturas de tu elección situadas en esa zona deberán hacer una tirada de salvación de Constitución; sufrirán una cantidad de daño radiante igual a 2d10 más tu nivel de clérigo si la fallan o la mitad del daño si la superan.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Fulgor Protector Mejorado",
-        "en": ""
-      },
-      "description": {
-        "es": "Recuperas todos los usos de tu Fulgor protector tras finalizar un descanso corto o largo. Además, cuando uses tu Fulgor protector, puedes conceder al objetivo del ataque al que reaccionas una cantidad de puntos de golpe temporales igual a 246 más tu modificador por Sabiduría.",
-        "en": ""
-      }
-    },
-    {
-      "level": 17,
-      "name": {
-        "es": "Halo de Luz",
-        "en": ""
-      },
-      "description": {
-        "es": "Como acción de magia, puedes emitir un aura de luz solar que dura 1 minuto o hasta que la disipes (no requiere acción). Emitirás luz brillante en un radio de 18 m y luz tenue 9 m más allá. Los enemigos situados en la zona de luz brillante tendrán desventaja en las tiradas de salvación contra tu rasgo Resplandor del amanecer o contra cualquier conjuro que cause daño de fuego o radiante. Puedes usar este rasgo una cantidad de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos tras finalizar un descanso largo. DOMINIO DE LA VIDA Alivia las penas del mundo. El dominio de la vida se centra en la energía positiva que ayuda a sustentar la vida en el multiverso. Los clérigos que acceden a este dominio son maestros de la curación y emplean la fuerza vital para sanar el sufrimiento. La existencia en sí depende de la energía positiva asociada a este dominio, así que los clérigos de casi cualquier tradición religiosa podrían optar por él. Este dominio se asocia, en especial, con las deidades de la agricultura, la curación o la resistencia y los dioses del hogar y la comunidad. Las órdenes religiosas dedicadas a la sanación también recurren a la magia de este dominio.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Conjuros del Dominio de la Vida",
-        "en": ""
-      },
-      "description": {
-        "es": "Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio de la vida”, a partir de entonces siempre tendrás preparados los conjuros que se indican.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Discípulo de la Vida",
-        "en": ""
-      },
-      "description": {
-        "es": "Cuando uses un espacio de conjuro para lanzar un conjuro que haga recuperar puntos de golpe a una criatura, esa criatura recuperará puntos de golpe adicionales en el turno en que lances el conjuro. La cantidad de puntos de golpe adicionales es igual a 2 más el nivel del espacio de conjuro.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Preservar Vida",
-        "en": ""
-      },
-      "description": {
-        "es": "Como acción de magia, muestras tu símbolo sagrado y gastas un uso de Canalizar divinidad para generar una energía curativa capaz de restaurar una cantidad de puntos de golpe igual a cinco veces tu nivel de clérigo. Elige criaturas maltrechas a 9 m o menos de ti (lo que puede incluirte a ti) y divide estos puntos de golpe entre ellas. Este rasgo no puede hacer que una criatura pase a tener más de la mitad de sus puntos de golpe máximos.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Sanador Bendito",
-        "en": ""
-      },
-      "description": {
-        "es": "Los conjuros de curación que lances sobre otros también te sanan a ti. Inmediatamente después de usar un espacio de conjuro para lanzar un conjuro que haga recuperar puntos de golpe a una o varias criaturas que no seas tú, recuperarás una cantidad de puntos de golpe igual a 2 más el nivel del espacio de conjuro. NiIvEL 17: SANACIÓN SUPREMA En vez de tirar uno o más dados para hacer que una criatura recupere puntos de golpe con un conjuro o con Canalizar divinidad, no tirarás estos dados para la curación, sino que utilizarás el número más alto de cada dado. Por ejemplo, en lugar de hacer que una criatura recupere 2d6 puntos de golpe, harás que recupere 12. DOMINIO DEL ENGAÑO Comete travesuras y desafía a las autoridades. El dominio del engaño ofrece la magia de los embustes, las ilusiones y el sigilo. Los clérigos que emplean esta magia son una fuerza que perturba el mundo pinchando a los orgullosos, mofándose de los tiranos, liberando a los cautivos y desdeñando tradiciones vacías. Prefieren el subterfugio y las bromas a la confrontación directa. Los dioses del engaño son seres revoltosos e instigadores que presentan un desafío constante al orden aceptado tanto por dioses como por mortales. Encarnan las fuerzas del cambio y la revuelta social y son patrones de ladrones, canallas, apostadores, rebeldes y libertadores. Las órdenes religiosas que operan en secreto, sobre todo las que pretenden minar los gobiernos o las jerarquías de carácter opresivo, también se valen del poder del dominio del engaño.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Bendición del Embaucador",
-        "en": ""
-      },
-      "description": {
-        "es": "Como acción de magia, puedes escogerte a ti o a una criatura voluntaria a 9 m o menos de ti para que tenga ventaja en las pruebas de Destreza (Sigilo). Esta bendición dura hasta que finalices un descanso largo o hasta que vuelvas a usar este rasgo.",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Conjuros del Dominio",
-        "en": ""
-      },
-      "description": {
-        "es": "DEL ENGAÑO Tu conexión con este dominio divino garantiza que siempre tengas ciertos conjuros preparados. Cuando alcances un nivel de clérigo especificado en la tabla “Conjuros del dominio del engaño”, a partir de entonces siempre tendrás preparados los conjuros que se indican. CONJUROS DEL DOMINIO DEL ENGAÑO Nivel de clérigo Conjuros preparados 3 Disfrazarse, hechizar persona, invisibilidad, pasar sin rastro 5 Indetectable, patrón hipnótico y Confusión, puerta dimensional 9 Alterar los recuerdos, dominar persona",
-        "en": ""
-      }
-    },
-    {
-      "level": 3,
-      "name": {
-        "es": "Invocar Duplicidad",
-        "en": ""
-      },
-      "description": {
-        "es": "Como acción adicional, puedes gastar un uso de Canalizar divinidad para crear un duplicado ilusorio perfecto de ti en un espacio sin ocupar que puedas ver a 9 m o menos de ti. La ilusión no es tangible ni ocupa el espacio en el que se encuentra. Dura 1 minuto, pero termina antes de tiempo si la disipas (no requiere acción) o si tienes el estado de incapacitado. La ilusión está animada e imita tus expresiones y gestos. Mientras persista, obtienes los siguientes beneficios: Distraer. Cuando tanto tu ilusión como tú estéis a 1,5 m o menos de una criatura que pueda ver la ilusión, tendrás ventaja en las tiradas de ataque contra esa criatura, ya que la ilusión distrae al objetivo. Lanzar conjuros. Puedes lanzar conjuros como si estuvieras en el espacio de la ilusión, pero debes utilizar tus propios sentidos. Mover. Como acción adicional, puedes mover la ilusión hasta 9 m a un espacio sin ocupar que puedas ver a 36 m o menos de ti.",
-        "en": ""
-      }
-    },
-    {
-      "level": 6,
-      "name": {
-        "es": "Transposición del Embaucador",
-        "en": ""
-      },
-      "description": {
-        "es": "Siempre que utilices una acción adicional para crear o mover la ilusión de Invocar duplicidad, podrás teletransportarte y cambiarle el lugar a la ilusión.",
-        "en": ""
-      }
-    },
-    {
-      "level": 17,
-      "name": {
-        "es": "Duplicidad Mejorada",
-        "en": ""
-      },
-      "description": {
-        "es": "La ilusión de Invocar duplicidad se vuelve más poderosa de las siguientes formas: Distracción compartida. Cuando tus aliados y tú hagáis tiradas de ataque contra una criatura que se encuentre a 1,5 m o menos de la ilusión, esas tiradas de ataque tendrán ventaja. Hlusión sanadora. Cuando la ilusión desaparezca, tú o una criatura de tu elección a 1,5 m o menos de ella recuperaréis una cantidad de puntos de golpe igual a tu nivel de clérigo.",
+        "es": "Puedes solicitar una intercesión divina todavía más poderosa. Cuando uses tu rasgo Intercesión divina, puedes elegir deseo al seleccionar un conjuro. Si lo haces, no podrás volver a usar Intercesión divina hasta que finalices 2d4 descansos largos.",
         "en": ""
       }
     }
