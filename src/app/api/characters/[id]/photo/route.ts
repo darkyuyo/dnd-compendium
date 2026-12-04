@@ -1,10 +1,20 @@
 import { NextResponse } from "next/server";
 import { getSessionUser } from "@/lib/session";
-import { getCharacter, isProductionDbConfigured, saveCharacter } from "@/lib/db";
+import { getCharacter, saveCharacter } from "@/lib/db";
+import {
+  BUCKETS,
+  isSupabaseConfigured,
+  objectPath,
+  pathFromPublicUrl,
+  removeObjects,
+  uploadObject,
+} from "@/lib/supabase";
 import { promises as fs } from "fs";
 import path from "path";
 
 type Ctx = { params: Promise<{ id: string }> };
+
+const MAX_BYTES = 2 * 1024 * 1024;
 
 export async function POST(request: Request, ctx: Ctx) {
   const user = await getSessionUser();
@@ -28,20 +38,22 @@ export async function POST(request: Request, ctx: Ctx) {
       { status: 400 },
     );
   }
-  if (file.size > 2 * 1024 * 1024) {
+  if (file.size > MAX_BYTES) {
     return NextResponse.json({ error: "Máximo 2 MB" }, { status: 400 });
   }
 
   const buffer = Buffer.from(await file.arrayBuffer());
 
-  // On Vercel / Postgres: store as data URL inside the character JSON
-  // (no writable public/ folder on serverless)
-  if (process.env.VERCEL || isProductionDbConfigured()) {
-    const base64 = buffer.toString("base64");
-    const photoUrl = `data:${file.type};base64,${base64}`;
-    character.photoUrl = photoUrl;
+  // Production: Supabase Storage; the sheet keeps only the public URL.
+  if (isSupabaseConfigured()) {
+    const previous = pathFromPublicUrl(BUCKETS.characters, character.photoUrl);
+    const objPath = objectPath(user.id, id, file.type);
+    character.photoUrl = await uploadObject(BUCKETS.characters, objPath, buffer, file.type);
     const saved = await saveCharacter(character);
-    return NextResponse.json({ character: saved, photoUrl });
+    if (previous && previous !== objPath) {
+      await removeObjects(BUCKETS.characters, [previous]).catch(() => undefined);
+    }
+    return NextResponse.json({ character: saved, photoUrl: saved.photoUrl });
   }
 
   const ext =

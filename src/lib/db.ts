@@ -1,9 +1,9 @@
-import { neon, type NeonQueryFunction } from "@neondatabase/serverless";
 import { promises as fs } from "fs";
 import path from "path";
 import { randomUUID } from "crypto";
 import type { CharacterSheet } from "@/lib/characterTypes";
 import type { GameMap } from "@/lib/mapTypes";
+import { isSupabaseConfigured, supabase } from "@/lib/supabase";
 
 export type UserRecord = {
   id: string;
@@ -13,53 +13,35 @@ export type UserRecord = {
   createdAt: string;
 };
 
-function usePostgres(): boolean {
-  return Boolean(process.env.DATABASE_URL);
+/** Supabase in production; JSON files under data/ for local development. */
+function hasRemoteDb(): boolean {
+  return isSupabaseConfigured();
 }
 
-let sqlClient: NeonQueryFunction<false, false> | null = null;
-let schemaReady = false;
+type UserRow = {
+  id: string;
+  email: string;
+  name: string;
+  password_hash: string;
+  created_at: string;
+};
 
-function sql() {
-  if (!sqlClient) {
-    const url = process.env.DATABASE_URL;
-    if (!url) throw new Error("DATABASE_URL is not set");
-    sqlClient = neon(url);
-  }
-  return sqlClient;
+const USER_COLUMNS = "id, email, name, password_hash, created_at";
+
+function toUser(row: UserRow | null): UserRecord | null {
+  if (!row) return null;
+  return {
+    id: row.id,
+    email: row.email,
+    name: row.name,
+    passwordHash: row.password_hash,
+    createdAt: new Date(row.created_at).toISOString(),
+  };
 }
 
-async function ensurePgSchema() {
-  if (schemaReady) return;
-  const db = sql();
-  await db`
-    CREATE TABLE IF NOT EXISTS users (
-      id TEXT PRIMARY KEY,
-      email TEXT UNIQUE NOT NULL,
-      name TEXT NOT NULL,
-      password_hash TEXT NOT NULL,
-      created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-    )
-  `;
-  await db`
-    CREATE TABLE IF NOT EXISTS characters (
-      id TEXT PRIMARY KEY,
-      user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-      data JSONB NOT NULL,
-      updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-    )
-  `;
-  await db`CREATE INDEX IF NOT EXISTS characters_user_id_idx ON characters(user_id)`;
-  await db`
-    CREATE TABLE IF NOT EXISTS maps (
-      id TEXT PRIMARY KEY,
-      user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-      data JSONB NOT NULL,
-      updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-    )
-  `;
-  await db`CREATE INDEX IF NOT EXISTS maps_user_id_idx ON maps(user_id)`;
-  schemaReady = true;
+function check<T>(result: { data: T; error: { message: string } | null }): T {
+  if (result.error) throw new Error(result.error.message);
+  return result.data;
 }
 
 // ─── File fallback (local only) ───────────────────────────
@@ -101,21 +83,15 @@ function mapPath(userId: string, mapId: string) {
 // ─── Users ────────────────────────────────────────────────
 
 export async function findUserByEmail(email: string): Promise<UserRecord | null> {
-  if (usePostgres()) {
-    await ensurePgSchema();
-    const rows = await sql()`
-      SELECT id, email, name, password_hash AS "passwordHash", created_at AS "createdAt"
-      FROM users WHERE lower(email) = ${email.toLowerCase()} LIMIT 1
-    `;
-    const row = rows[0] as UserRecord | undefined;
-    if (!row) return null;
-    return {
-      ...row,
-      createdAt:
-        typeof row.createdAt === "string"
-          ? row.createdAt
-          : new Date(row.createdAt as unknown as string).toISOString(),
-    };
+  if (hasRemoteDb()) {
+    const row = check(
+      await supabase()
+        .from("users")
+        .select(USER_COLUMNS)
+        .eq("email", email.trim().toLowerCase())
+        .maybeSingle<UserRow>(),
+    );
+    return toUser(row);
   }
 
   const users = await readUsersFile();
@@ -123,21 +99,11 @@ export async function findUserByEmail(email: string): Promise<UserRecord | null>
 }
 
 export async function findUserById(id: string): Promise<UserRecord | null> {
-  if (usePostgres()) {
-    await ensurePgSchema();
-    const rows = await sql()`
-      SELECT id, email, name, password_hash AS "passwordHash", created_at AS "createdAt"
-      FROM users WHERE id = ${id} LIMIT 1
-    `;
-    const row = rows[0] as UserRecord | undefined;
-    if (!row) return null;
-    return {
-      ...row,
-      createdAt:
-        typeof row.createdAt === "string"
-          ? row.createdAt
-          : new Date(row.createdAt as unknown as string).toISOString(),
-    };
+  if (hasRemoteDb()) {
+    const row = check(
+      await supabase().from("users").select(USER_COLUMNS).eq("id", id).maybeSingle<UserRow>(),
+    );
+    return toUser(row);
   }
 
   const users = await readUsersFile();
@@ -157,17 +123,19 @@ export async function createUser(input: {
     createdAt: new Date().toISOString(),
   };
 
-  if (usePostgres()) {
-    await ensurePgSchema();
-    try {
-      await sql()`
-        INSERT INTO users (id, email, name, password_hash, created_at)
-        VALUES (${user.id}, ${user.email}, ${user.name}, ${user.passwordHash}, ${user.createdAt})
-      `;
-    } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
-      if (/unique|duplicate/i.test(message)) throw new Error("EMAIL_TAKEN");
-      throw err;
+  if (hasRemoteDb()) {
+    const { error } = await supabase().from("users").insert({
+      id: user.id,
+      email: user.email,
+      name: user.name,
+      password_hash: user.passwordHash,
+      created_at: user.createdAt,
+    });
+    if (error) {
+      if (error.code === "23505" || /unique|duplicate/i.test(error.message)) {
+        throw new Error("EMAIL_TAKEN");
+      }
+      throw new Error(error.message);
     }
     return user;
   }
@@ -184,14 +152,15 @@ export async function createUser(input: {
 // ─── Characters ───────────────────────────────────────────
 
 export async function listCharacters(userId: string): Promise<CharacterSheet[]> {
-  if (usePostgres()) {
-    await ensurePgSchema();
-    const rows = await sql()`
-      SELECT data FROM characters
-      WHERE user_id = ${userId}
-      ORDER BY updated_at DESC
-    `;
-    return rows.map((r) => r.data as CharacterSheet);
+  if (hasRemoteDb()) {
+    const rows = check(
+      await supabase()
+        .from("characters")
+        .select("data")
+        .eq("user_id", userId)
+        .order("updated_at", { ascending: false }),
+    );
+    return (rows ?? []).map((r) => r.data as CharacterSheet);
   }
 
   const dir = path.join(CHARACTERS_DIR, userId);
@@ -212,14 +181,16 @@ export async function getCharacter(
   userId: string,
   characterId: string,
 ): Promise<CharacterSheet | null> {
-  if (usePostgres()) {
-    await ensurePgSchema();
-    const rows = await sql()`
-      SELECT data FROM characters
-      WHERE id = ${characterId} AND user_id = ${userId}
-      LIMIT 1
-    `;
-    return (rows[0]?.data as CharacterSheet) ?? null;
+  if (hasRemoteDb()) {
+    const row = check(
+      await supabase()
+        .from("characters")
+        .select("data")
+        .eq("id", characterId)
+        .eq("user_id", userId)
+        .maybeSingle(),
+    );
+    return (row?.data as CharacterSheet) ?? null;
   }
 
   try {
@@ -233,15 +204,15 @@ export async function getCharacter(
 export async function saveCharacter(sheet: CharacterSheet): Promise<CharacterSheet> {
   const next = { ...sheet, updatedAt: new Date().toISOString() };
 
-  if (usePostgres()) {
-    await ensurePgSchema();
-    await sql()`
-      INSERT INTO characters (id, user_id, data, updated_at)
-      VALUES (${next.id}, ${next.userId}, ${JSON.stringify(next)}, ${next.updatedAt})
-      ON CONFLICT (id) DO UPDATE SET
-        data = EXCLUDED.data,
-        updated_at = EXCLUDED.updated_at
-    `;
+  if (hasRemoteDb()) {
+    check(
+      await supabase().from("characters").upsert({
+        id: next.id,
+        user_id: next.userId,
+        data: next,
+        updated_at: next.updatedAt,
+      }),
+    );
     return next;
   }
 
@@ -256,11 +227,14 @@ export async function saveCharacter(sheet: CharacterSheet): Promise<CharacterShe
 }
 
 export async function deleteCharacter(userId: string, characterId: string) {
-  if (usePostgres()) {
-    await ensurePgSchema();
-    await sql()`
-      DELETE FROM characters WHERE id = ${characterId} AND user_id = ${userId}
-    `;
+  if (hasRemoteDb()) {
+    check(
+      await supabase()
+        .from("characters")
+        .delete()
+        .eq("id", characterId)
+        .eq("user_id", userId),
+    );
     return;
   }
 
@@ -272,20 +246,21 @@ export async function deleteCharacter(userId: string, characterId: string) {
 }
 
 export function isProductionDbConfigured(): boolean {
-  return usePostgres();
+  return hasRemoteDb();
 }
 
 // ─── Maps ─────────────────────────────────────────────────
 
 export async function listMaps(userId: string): Promise<GameMap[]> {
-  if (usePostgres()) {
-    await ensurePgSchema();
-    const rows = await sql()`
-      SELECT data FROM maps
-      WHERE user_id = ${userId}
-      ORDER BY updated_at DESC
-    `;
-    return rows.map((r) => r.data as GameMap);
+  if (hasRemoteDb()) {
+    const rows = check(
+      await supabase()
+        .from("maps")
+        .select("data")
+        .eq("user_id", userId)
+        .order("updated_at", { ascending: false }),
+    );
+    return (rows ?? []).map((r) => r.data as GameMap);
   }
 
   const dir = path.join(MAPS_DIR, userId);
@@ -306,14 +281,16 @@ export async function getMap(
   userId: string,
   mapId: string,
 ): Promise<GameMap | null> {
-  if (usePostgres()) {
-    await ensurePgSchema();
-    const rows = await sql()`
-      SELECT data FROM maps
-      WHERE id = ${mapId} AND user_id = ${userId}
-      LIMIT 1
-    `;
-    return (rows[0]?.data as GameMap) ?? null;
+  if (hasRemoteDb()) {
+    const row = check(
+      await supabase()
+        .from("maps")
+        .select("data")
+        .eq("id", mapId)
+        .eq("user_id", userId)
+        .maybeSingle(),
+    );
+    return (row?.data as GameMap) ?? null;
   }
 
   try {
@@ -327,15 +304,15 @@ export async function getMap(
 export async function saveMap(map: GameMap): Promise<GameMap> {
   const next = { ...map, updatedAt: new Date().toISOString() };
 
-  if (usePostgres()) {
-    await ensurePgSchema();
-    await sql()`
-      INSERT INTO maps (id, user_id, data, updated_at)
-      VALUES (${next.id}, ${next.userId}, ${JSON.stringify(next)}, ${next.updatedAt})
-      ON CONFLICT (id) DO UPDATE SET
-        data = EXCLUDED.data,
-        updated_at = EXCLUDED.updated_at
-    `;
+  if (hasRemoteDb()) {
+    check(
+      await supabase().from("maps").upsert({
+        id: next.id,
+        user_id: next.userId,
+        data: next,
+        updated_at: next.updatedAt,
+      }),
+    );
     return next;
   }
 
@@ -350,11 +327,8 @@ export async function saveMap(map: GameMap): Promise<GameMap> {
 }
 
 export async function deleteMap(userId: string, mapId: string) {
-  if (usePostgres()) {
-    await ensurePgSchema();
-    await sql()`
-      DELETE FROM maps WHERE id = ${mapId} AND user_id = ${userId}
-    `;
+  if (hasRemoteDb()) {
+    check(await supabase().from("maps").delete().eq("id", mapId).eq("user_id", userId));
     return;
   }
 

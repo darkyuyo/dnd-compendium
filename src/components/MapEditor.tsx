@@ -171,16 +171,46 @@ export function MapEditor({ initial, standalonePlayer = false }: MapEditorProps)
 
   async function uploadImage(file: File) {
     setUploading(true);
-    const form = new FormData();
-    form.append("image", file);
-    const res = await fetch(`/api/maps/${map.id}/image`, {
-      method: "POST",
-      body: form,
-    });
-    setUploading(false);
-    if (!res.ok) return;
-    const data = await res.json();
-    setMap(data.map);
+    try {
+      const endpoint = `/api/maps/${map.id}/image`;
+      // Step 1: ask the server how to upload (direct to storage or multipart).
+      const start = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ contentType: file.type, size: file.size }),
+      });
+      if (!start.ok) return;
+      const plan = (await start.json()) as
+        | { mode: "direct"; uploadUrl: string; path: string }
+        | { mode: "multipart" };
+
+      let res: Response;
+      if (plan.mode === "direct") {
+        // Step 2: send the file straight to Supabase Storage…
+        const put = await fetch(plan.uploadUrl, {
+          method: "PUT",
+          headers: { "Content-Type": file.type, "x-upsert": "true" },
+          body: file,
+        });
+        if (!put.ok) return;
+        // …then tell the server to attach it to the map.
+        res = await fetch(endpoint, {
+          method: "PATCH",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ path: plan.path }),
+        });
+      } else {
+        const form = new FormData();
+        form.append("image", file);
+        res = await fetch(endpoint, { method: "POST", body: form });
+      }
+      if (!res.ok) return;
+      const data = await res.json();
+      // Keep unsaved fog/viewport edits; take only the new image.
+      setMap((m) => ({ ...m, imageUrl: data.map.imageUrl }));
+    } finally {
+      setUploading(false);
+    }
   }
 
   function deleteSelectedZone() {

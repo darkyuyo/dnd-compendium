@@ -16,13 +16,15 @@
     "reparse:classes": "tsx scripts/reparse-phb-classes.ts",
     "reparse:gear": "tsx scripts/reparse-phb-gear.ts",
     "fill:i18n": "tsx scripts/fill-missing-translations.ts",
-    "content:validate": "tsx scripts/curate-from-raw.ts validate-all"
+    "content:validate": "tsx scripts/curate-from-raw.ts validate-all",
+    "migrate:supabase": "tsx scripts/migrate-to-supabase.ts"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",
     "@mdx-js/react": "^3.1.1",
     "@neondatabase/serverless": "^1.1.0",
     "@next/mdx": "^16.2.10",
+    "@supabase/supabase-js": "^2.120.0",
     "@types/mdx": "^2.0.14",
     "bcryptjs": "^3.0.3",
     "gray-matter": "^4.0.3",

@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getSessionUser } from "@/lib/session";
+import { BUCKETS, isSupabaseConfigured, removeFolder } from "@/lib/supabase";
 import { deleteMap, getMap, saveMap } from "@/lib/db";
 import type { GameMap } from "@/lib/mapTypes";
 
@@ -34,6 +35,8 @@ export async function PUT(request: Request, ctx: Ctx) {
     id: existing.id,
     userId: user.id,
     createdAt: existing.createdAt,
+    // Images are set only by the upload route; never trust the client copy.
+    imageUrl: existing.imageUrl,
   };
   const saved = await saveMap(next);
   return NextResponse.json({ map: saved });
@@ -50,5 +53,8 @@ export async function DELETE(_request: Request, ctx: Ctx) {
     return NextResponse.json({ error: "No encontrado" }, { status: 404 });
   }
   await deleteMap(user.id, id);
+  if (isSupabaseConfigured()) {
+    await removeFolder(BUCKETS.maps, `${user.id}/${id}`).catch(() => undefined);
+  }
   return NextResponse.json({ ok: true });
 }

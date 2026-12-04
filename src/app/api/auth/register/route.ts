@@ -9,7 +9,7 @@ export async function POST(request: Request) {
       return NextResponse.json(
         {
           error:
-            "Falta DATABASE_URL en Vercel. Crea una base Neon gratis y añádela en Project → Settings → Environment Variables.",
+            "Faltan SUPABASE_URL y SUPABASE_SERVICE_ROLE_KEY en Vercel (Project → Settings → Environment Variables).",
         },
         { status: 503 },
       );
@@ -54,7 +54,7 @@ export async function POST(request: Request) {
     }
     console.error("[register]", err);
     return NextResponse.json(
-      { error: "No se pudo crear la cuenta. Revisa DATABASE_URL / logs de Vercel." },
+      { error: "No se pudo crear la cuenta. Revisa Supabase / logs de Vercel." },
       { status: 500 },
     );
   }
