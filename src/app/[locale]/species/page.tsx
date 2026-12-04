@@ -3,6 +3,7 @@ import { getSpecies } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
 import { FilteredList } from "@/components/FilteredList";
+import { PageHeader } from "@/components/ui";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -22,12 +23,11 @@ export default async function SpeciesPage({ params }: Props) {
 
   return (
     <div className="space-y-6">
-      <header>
-        <h1 className="font-display text-3xl font-bold text-[var(--accent)]">
-          {messages("species.title")}
-        </h1>
-        <p className="mt-2 text-[var(--muted)]">{messages("species.subtitle")}</p>
-      </header>
+      <PageHeader
+        eyebrow={messages("nav.compendium")}
+        title={messages("species.title")}
+        subtitle={messages("species.subtitle")}
+      />
       <FilteredList
         items={items}
         searchPlaceholder={messages("common.search")}

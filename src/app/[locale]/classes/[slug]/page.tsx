@@ -4,6 +4,8 @@ import { Link } from "@/i18n/navigation";
 import { getClassBySlug, getSubclassesByClassSlug } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
+import { DetailPage, FeatureList, SectionTitle, StatGrid } from "@/components/ui";
+import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -17,106 +19,87 @@ export default async function ClassDetailPage({ params }: Props) {
   const messages = await getTranslations();
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
-      <Link href="/classes" className="text-sm text-[var(--muted)] hover:text-[var(--accent)]">
-        ← {messages("common.back")}
-      </Link>
-      <article className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6">
-        <h1 className="font-display text-3xl font-bold text-[var(--accent)]">
-          {t(charClass.name, locale)}
-        </h1>
-        <p className="mt-3 leading-relaxed whitespace-pre-line">{t(charClass.description, locale)}</p>
-        <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
-          <div>
-            <dt className="font-semibold text-[var(--accent)]">
-              {messages("classes.hitDie")}
-            </dt>
-            <dd>{charClass.hitDie}</dd>
-          </div>
-          <div>
-            <dt className="font-semibold text-[var(--accent)]">
-              {messages("classes.primaryAbility")}
-            </dt>
-            <dd>{t(charClass.primaryAbility, locale)}</dd>
-          </div>
-          <div>
-            <dt className="font-semibold text-[var(--accent)]">
-              {messages("classes.savingThrows")}
-            </dt>
-            <dd>{t(charClass.savingThrows, locale)}</dd>
-          </div>
-          <div>
-            <dt className="font-semibold text-[var(--accent)]">
-              {messages("classes.armor")}
-            </dt>
-            <dd>{t(charClass.armor, locale)}</dd>
-          </div>
-          <div className="sm:col-span-2">
-            <dt className="font-semibold text-[var(--accent)]">
-              {messages("classes.weapons")}
-            </dt>
-            <dd>{t(charClass.weapons, locale)}</dd>
-          </div>
-          <div className="sm:col-span-2">
-            <dt className="font-semibold text-[var(--accent)]">
-              {messages("classes.skills")}
-            </dt>
-            <dd>{t(charClass.skills, locale)}</dd>
-          </div>
-          {charClass.tools ? (
-            <div className="sm:col-span-2">
-              <dt className="font-semibold text-[var(--accent)]">
-                {messages("classes.tools")}
-              </dt>
-              <dd>{t(charClass.tools, locale)}</dd>
-            </div>
-          ) : null}
-          {charClass.startingEquipment ? (
-            <div className="sm:col-span-2">
-              <dt className="font-semibold text-[var(--accent)]">
-                {messages("classes.startingEquipment")}
-              </dt>
-              <dd className="whitespace-pre-line">{t(charClass.startingEquipment, locale)}</dd>
-            </div>
-          ) : null}
-        </dl>
+    <DetailPage
+      backHref="/classes"
+      backLabel={messages("nav.classes")}
+      eyebrow={messages("nav.classes")}
+      title={t(charClass.name, locale)}
+      subtitle={`${messages("classes.hitDie")} ${charClass.hitDie} · ${t(charClass.primaryAbility, locale)}`}
+    >
+      <RichText text={t(charClass.description, locale)} />
 
-        {subclasses.length > 0 ? (
-          <div className="mt-6">
-            <h2 className="font-display text-xl font-bold text-[var(--accent)]">
-              {messages("subclasses.title")}
-            </h2>
-            <ul className="mt-3 flex flex-wrap gap-2">
-              {subclasses.map((sc) => (
-                <li key={sc.slug}>
-                  <Link
-                    href={`/subclasses/${sc.slug}`}
-                    className="rounded-md border border-[var(--border)] px-3 py-1.5 text-sm hover:bg-[var(--surface-2)]"
-                  >
-                    {t(sc.name, locale)}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ) : null}
+      <section className="space-y-3">
+        <SectionTitle>{messages("classes.coreTraits")}</SectionTitle>
+        <StatGrid
+          items={[
+            { label: messages("classes.hitDie"), value: charClass.hitDie },
+            {
+              label: messages("classes.primaryAbility"),
+              value: t(charClass.primaryAbility, locale),
+            },
+            {
+              label: messages("classes.savingThrows"),
+              value: t(charClass.savingThrows, locale),
+            },
+            { label: messages("classes.armor"), value: t(charClass.armor, locale) },
+            {
+              label: messages("classes.weapons"),
+              value: t(charClass.weapons, locale),
+              wide: true,
+            },
+            {
+              label: messages("classes.skills"),
+              value: t(charClass.skills, locale),
+              wide: true,
+            },
+            {
+              label: messages("classes.tools"),
+              value: charClass.tools ? t(charClass.tools, locale) : "",
+              wide: true,
+            },
+            {
+              label: messages("classes.startingEquipment"),
+              value: charClass.startingEquipment
+                ? t(charClass.startingEquipment, locale)
+                : "",
+              wide: true,
+            },
+          ]}
+        />
+      </section>
 
-        <h2 className="mt-8 font-display text-xl font-bold text-[var(--accent)]">
-          {messages("classes.features")}
-        </h2>
-        <ul className="mt-3 space-y-4">
-          {charClass.features.map((feature, i) => (
-            <li key={i} className="border-t border-[var(--border)] pt-3">
-              <p className="font-semibold">
-                {messages("common.level")} {feature.level}: {t(feature.name, locale)}
-              </p>
-              <p className="mt-1 text-sm leading-relaxed whitespace-pre-line">
-                {t(feature.description, locale)}
-              </p>
-            </li>
-          ))}
-        </ul>
-      </article>
-    </div>
+      {subclasses.length > 0 ? (
+        <section className="space-y-3">
+          <SectionTitle>{messages("subclasses.title")}</SectionTitle>
+          <ul className="grid gap-2 sm:grid-cols-2">
+            {subclasses.map((sc) => (
+              <li key={sc.slug}>
+                <Link
+                  href={`/subclasses/${sc.slug}`}
+                  className="group flex items-center justify-between rounded-lg border border-[var(--border)] bg-[var(--surface-2)]/40 px-4 py-2.5 font-semibold transition hover:border-[var(--accent)] hover:bg-[var(--accent-soft)] hover:text-[var(--accent)]"
+                >
+                  {t(sc.name, locale)}
+                  <span aria-hidden className="text-[var(--muted)] transition group-hover:translate-x-0.5 group-hover:text-[var(--accent)]">
+                    →
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      <section className="space-y-4">
+        <SectionTitle>{messages("classes.features")}</SectionTitle>
+        <FeatureList
+          levelLabel={messages("common.level")}
+          features={charClass.features.map((f) => ({
+            level: f.level,
+            name: t(f.name, locale),
+            description: t(f.description, locale),
+          }))}
+        />
+      </section>
+    </DetailPage>
   );
 }

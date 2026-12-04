@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { SearchBar } from "@/components/SearchBar";
 import { FilterChips } from "@/components/FilterChips";
@@ -10,6 +11,8 @@ export type ListItem = {
   slug: string;
   title: string;
   subtitle?: string;
+  /** Short marker shown in a medallion (spell level, CR…). */
+  tag?: string;
   href: string;
   filterValues?: Record<string, string>;
 };
@@ -29,6 +32,10 @@ type Props = {
   locale?: Locale;
 };
 
+/** Lowercase and strip accents so "acido" finds "Ácido". */
+const fold = (s: string) =>
+  s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
 export function FilteredList({
   items,
   searchPlaceholder,
@@ -36,15 +43,20 @@ export function FilteredList({
   noResults,
   filters = [],
 }: Props) {
+  const t = useTranslations("common");
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<Record<string, string>>(() =>
     Object.fromEntries(filters.map((f) => [f.key, "all"])),
   );
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = fold(query.trim());
     return items.filter((item) => {
-      if (q && !item.title.toLowerCase().includes(q) && !(item.subtitle || "").toLowerCase().includes(q)) {
+      if (
+        q &&
+        !fold(item.title).includes(q) &&
+        !fold(item.subtitle || "").includes(q)
+      ) {
         return false;
       }
       for (const f of filters) {
@@ -57,41 +69,76 @@ export function FilteredList({
     });
   }, [items, query, selected, filters]);
 
+  const activeFilters =
+    query.trim() !== "" || Object.values(selected).some((v) => v !== "all");
+
+  const reset = () => {
+    setQuery("");
+    setSelected(Object.fromEntries(filters.map((f) => [f.key, "all"])));
+  };
+
   return (
-    <div className="space-y-4">
-      <SearchBar
-        value={query}
-        onChange={setQuery}
-        placeholder={searchPlaceholder}
-      />
-      {filters.map((f) => (
-        <FilterChips
-          key={f.key}
-          label={f.label}
-          options={f.options}
-          value={selected[f.key] ?? "all"}
-          allLabel={allLabel}
-          onChange={(value) =>
-            setSelected((prev) => ({ ...prev, [f.key]: value }))
-          }
-        />
-      ))}
+    <div className="space-y-5">
+      <div className="card space-y-4 p-4 sm:p-5">
+        <SearchBar value={query} onChange={setQuery} placeholder={searchPlaceholder} />
+        {filters.map((f) => (
+          <FilterChips
+            key={f.key}
+            label={f.label}
+            options={f.options}
+            value={selected[f.key] ?? "all"}
+            allLabel={allLabel}
+            onChange={(value) =>
+              setSelected((prev) => ({ ...prev, [f.key]: value }))
+            }
+          />
+        ))}
+      </div>
+
+      <div className="flex items-center justify-between px-1 text-sm text-[var(--muted)]">
+        <span aria-live="polite">{t("results", { count: filtered.length })}</span>
+        {activeFilters ? (
+          <button
+            type="button"
+            onClick={reset}
+            className="font-semibold text-[var(--accent)] hover:underline"
+          >
+            {t("clear")}
+          </button>
+        ) : null}
+      </div>
+
       {filtered.length === 0 ? (
-        <p className="text-[var(--muted)]">{noResults}</p>
+        <p className="card px-5 py-10 text-center text-[var(--muted)]">{noResults}</p>
       ) : (
-        <ul className="divide-y divide-[var(--border)] overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface)]">
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((item) => (
-            <li key={item.slug}>
+            <li key={item.slug} className="min-w-0">
               <Link
                 href={item.href}
-                className="flex flex-col gap-0.5 px-4 py-3 transition hover:bg-[var(--surface-2)] sm:flex-row sm:items-center sm:justify-between"
+                className="group flex h-full items-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 shadow-[var(--shadow-card)] transition hover:-translate-y-0.5 hover:border-[var(--accent)]/50 hover:shadow-[var(--shadow-lift)]"
               >
-                <span className="font-semibold">{item.title}</span>
-                {item.subtitle ? (
-                  <span className="text-sm text-[var(--muted)]">
-                    {item.subtitle}
+                {item.tag ? (
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[var(--gold)]/50 bg-[var(--gold-soft)] font-display text-sm font-bold text-[var(--accent-strong)]">
+                    {item.tag}
                   </span>
                 ) : null}
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate font-semibold text-[var(--foreground)] group-hover:text-[var(--accent)]">
+                    {item.title}
+                  </span>
+                  {item.subtitle ? (
+                    <span className="block truncate text-sm text-[var(--muted)]">
+                      {item.subtitle}
+                    </span>
+                  ) : null}
+                </span>
+                <span
+                  aria-hidden
+                  className="text-[var(--border-strong)] transition group-hover:translate-x-0.5 group-hover:text-[var(--accent)]"
+                >
+                  →
+                </span>
               </Link>
             </li>
           ))}

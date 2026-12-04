@@ -16,12 +16,12 @@ type Props = {
 export async function StatBlock({ monster, locale }: Props) {
   const m = await getTranslations("monsters");
   const scores = [
-    ["STR", monster.abilityScores.str],
-    ["DEX", monster.abilityScores.dex],
-    ["CON", monster.abilityScores.con],
-    ["INT", monster.abilityScores.int],
-    ["WIS", monster.abilityScores.wis],
-    ["CHA", monster.abilityScores.cha],
+    [m("str"), monster.abilityScores.str],
+    [m("dex"), monster.abilityScores.dex],
+    [m("con"), monster.abilityScores.con],
+    [m("int"), monster.abilityScores.int],
+    [m("wis"), monster.abilityScores.wis],
+    [m("cha"), monster.abilityScores.cha],
   ] as const;
 
   const sections: {
@@ -45,18 +45,19 @@ export async function StatBlock({ monster, locale }: Props) {
   ];
 
   return (
-    <article className="stat-block overflow-hidden rounded-xl border border-[var(--stat-border)] bg-[var(--stat-bg)] text-[var(--stat-fg)] shadow-lg">
-      <header className="border-b-4 border-[var(--stat-rule)] px-5 py-4">
+    <article className="stat-block overflow-hidden rounded-xl border border-[var(--stat-border)] border-t-4 border-b-4 border-t-[var(--gold)] border-b-[var(--gold)] bg-[var(--stat-bg)] text-[var(--stat-fg)] shadow-[var(--shadow-lift)]">
+      <header className="px-5 pt-5 pb-3">
         <h1 className="font-display text-3xl font-bold text-[var(--stat-name)]">
           {t(monster.name, locale)}
         </h1>
-        <p className="italic text-[var(--stat-muted)]">
+        <p className="font-serif text-lg italic text-[var(--stat-muted)]">
           {t(monster.size, locale)} {t(monster.type, locale)},{" "}
           {t(monster.alignment, locale)}
         </p>
       </header>
+      <div className="rule-taper mx-5" />
 
-      <div className="space-y-1 border-b border-[var(--stat-rule)] px-5 py-3 text-sm">
+      <div className="space-y-1 px-5 py-3 text-[0.95rem]">
         <p>
           <strong className="text-[var(--stat-label)]">{m("armorClass")}</strong>{" "}
           {monster.armorClass}
@@ -70,10 +71,11 @@ export async function StatBlock({ monster, locale }: Props) {
           {t(monster.speed, locale)}
         </p>
       </div>
+      <div className="rule-taper mx-5" />
 
-      <div className="grid grid-cols-3 gap-2 border-b border-[var(--stat-rule)] px-3 py-3 sm:grid-cols-6">
+      <div className="mx-5 grid grid-cols-3 gap-2 py-3 sm:grid-cols-6">
         {scores.map(([label, score]) => (
-          <div key={label} className="text-center">
+          <div key={label} className="rounded-md border border-[var(--stat-border)] bg-white/50 py-1.5 text-center">
             <div className="text-xs font-bold text-[var(--stat-label)]">
               {label}
             </div>
@@ -83,8 +85,9 @@ export async function StatBlock({ monster, locale }: Props) {
           </div>
         ))}
       </div>
+      <div className="rule-taper mx-5" />
 
-      <div className="space-y-1 border-b border-[var(--stat-rule)] px-5 py-3 text-sm">
+      <div className="space-y-1 px-5 py-3 text-[0.95rem]">
         {monster.skills ? (
           <p>
             <strong className="text-[var(--stat-label)]">{m("skills")}</strong>{" "}
@@ -100,25 +103,26 @@ export async function StatBlock({ monster, locale }: Props) {
           {t(monster.languages, locale)}
         </p>
         <p>
-          <strong className="text-[var(--stat-label)]">CR</strong>{" "}
+          <strong className="text-[var(--stat-label)]">{m("cr")}</strong>{" "}
           {monster.challengeRating}
           {monster.proficiencyBonus
-            ? ` (PB ${monster.proficiencyBonus})`
+            ? ` (${m("pb")} ${monster.proficiencyBonus})`
             : ""}
         </p>
       </div>
 
+      <div className="rule-taper mx-5" />
       <div className="space-y-4 px-5 py-4">
         {sections.map((section) =>
           section.items.length > 0 ? (
             <section key={section.key}>
-              <h2 className="mb-2 border-b border-[var(--stat-rule)] font-display text-lg font-bold text-[var(--stat-name)]">
+              <h2 className="mb-2 border-b border-[var(--stat-rule)] pb-0.5 font-display text-lg font-bold text-[var(--stat-name)]">
                 {section.title}
               </h2>
-              <ul className="space-y-3 text-sm">
+              <ul className="space-y-2.5 font-serif text-[1.02rem] leading-relaxed">
                 {section.items.map((item, i) => (
                   <li key={`${section.key}-${i}`}>
-                    <strong>{t(item.name, locale)}.</strong>{" "}
+                    <strong className="italic text-[var(--stat-name)]">{t(item.name, locale)}.</strong>{" "}
                     {t(item.description, locale)}
                   </li>
                 ))}

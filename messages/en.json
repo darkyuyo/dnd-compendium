@@ -11,7 +11,7 @@
     "spells": "Spells",
     "weapons": "Weapons",
     "armor": "Armor",
-    "equipment": "Equipment",
+    "equipment": "Adventuring gear",
     "classes": "Classes",
     "subclasses": "Subclasses",
     "species": "Species",
@@ -21,12 +21,26 @@
     "characterCreation": "Character creation",
     "login": "Log in",
     "register": "Sign up",
-    "logout": "Log out"
+    "logout": "Log out",
+    "compendium": "Compendium",
+    "gear": "Gear",
+    "guides": "Guides",
+    "menu": "Menu"
   },
   "home": {
     "title": "Table Compendium",
     "subtitle": "Quick reference for rules, creatures, and character options for your campaign.",
-    "sections": "Sections"
+    "sections": "Sections",
+    "eyebrow": "Dungeons & Dragons · 2024 rules",
+    "groupTools": "At the table",
+    "groupCompendium": "Compendium",
+    "groupGear": "Gear",
+    "groupGuides": "Guides",
+    "entries": "{count, plural, one {# entry} other {# entries}}",
+    "cta": "Search spells",
+    "cta2": "Create a character",
+    "howToPlayDesc": "The basics of a session: the table, rolls and combat.",
+    "characterCreationDesc": "Step-by-step character creation with the 2024 rules."
   },
   "common": {
     "search": "Search…",
@@ -42,11 +56,21 @@
     "source": "Source",
     "back": "Back",
     "details": "View entry",
-    "cantrip": "Cantrip"
+    "cantrip": "Cantrip",
+    "results": "{count, plural, one {# result} other {# results}}",
+    "clear": "Clear",
+    "browse": "Browse"
   },
   "spells": {
     "title": "Spells",
-    "subtitle": "Search and filter every spell in the compendium."
+    "subtitle": "Search and filter every spell in the compendium.",
+    "castingTime": "Casting time",
+    "range": "Range",
+    "components": "Components",
+    "duration": "Duration",
+    "classes": "Classes",
+    "ritual": "Ritual",
+    "concentration": "Concentration"
   },
   "monsters": {
     "title": "Monsters",
@@ -61,7 +85,15 @@
     "actions": "Actions",
     "bonusActions": "Bonus Actions",
     "reactions": "Reactions",
-    "legendaryActions": "Legendary Actions"
+    "legendaryActions": "Legendary Actions",
+    "str": "STR",
+    "dex": "DEX",
+    "con": "CON",
+    "int": "INT",
+    "wis": "WIS",
+    "cha": "CHA",
+    "cr": "CR",
+    "pb": "PB"
   },
   "weapons": {
     "title": "Weapons",
@@ -89,7 +121,8 @@
     "skills": "Skills",
     "tools": "Tools",
     "startingEquipment": "Starting equipment",
-    "features": "Class Features"
+    "features": "Class Features",
+    "coreTraits": "Core traits"
   },
   "subclasses": {
     "title": "Subclasses",
@@ -99,16 +132,26 @@
   },
   "species": {
     "title": "Species",
-    "subtitle": "Species and racial traits."
+    "subtitle": "Species and racial traits.",
+    "creatureType": "Creature type",
+    "size": "Size",
+    "speed": "Speed",
+    "traits": "Traits"
   },
   "backgrounds": {
     "title": "Backgrounds",
-    "subtitle": "Character backgrounds and origins."
+    "subtitle": "Character backgrounds and origins.",
+    "abilityScores": "Ability scores",
+    "feat": "Feat",
+    "skills": "Skill proficiencies",
+    "tools": "Tool proficiency",
+    "equipment": "Equipment"
   },
   "feats": {
     "title": "Feats",
     "subtitle": "Origin, general, and fighting style feats.",
-    "prerequisite": "Prerequisite"
+    "prerequisite": "Prerequisite",
+    "category": "Category"
   },
   "guides": {
     "howToPlayTitle": "How to play",
@@ -151,5 +194,14 @@
     "noImageYet": "Upload a map image to get started.",
     "mapName": "Map name",
     "gridHint": "Adjust zoom until a grid square is 2.5 cm on screen, then save zoom."
+  },
+  "armor": {
+    "title": "Armor",
+    "subtitle": "Armor and shields from the Player’s Handbook.",
+    "armorClass": "Armor Class",
+    "strength": "Strength",
+    "stealth": "Stealth",
+    "cost": "Cost",
+    "weight": "Weight"
   }
 }

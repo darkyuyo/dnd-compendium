@@ -3,6 +3,7 @@ import { getClasses } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
 import { FilteredList } from "@/components/FilteredList";
+import { PageHeader } from "@/components/ui";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -17,17 +18,17 @@ export default async function ClassesPage({ params }: Props) {
     slug: c.slug,
     title: t(c.name, locale),
     subtitle: `${messages("classes.hitDie")} ${c.hitDie} · ${t(c.primaryAbility, locale)}`,
+    tag: c.hitDie.replace(/^1/, ""),
     href: `/classes/${c.slug}`,
   }));
 
   return (
     <div className="space-y-6">
-      <header>
-        <h1 className="font-display text-3xl font-bold text-[var(--accent)]">
-          {messages("classes.title")}
-        </h1>
-        <p className="mt-2 text-[var(--muted)]">{messages("classes.subtitle")}</p>
-      </header>
+      <PageHeader
+        eyebrow={messages("nav.compendium")}
+        title={messages("classes.title")}
+        subtitle={messages("classes.subtitle")}
+      />
       <FilteredList
         items={items}
         searchPlaceholder={messages("common.search")}

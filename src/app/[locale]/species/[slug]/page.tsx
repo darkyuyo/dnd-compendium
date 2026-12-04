@@ -1,9 +1,10 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
 import { getSpeciesBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
+import { DetailPage, FeatureList, SectionTitle, StatGrid } from "@/components/ui";
+import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -13,31 +14,36 @@ export default async function SpeciesDetailPage({ params }: Props) {
   setRequestLocale(locale);
   const species = await getSpeciesBySlug(slug);
   if (!species) notFound();
-  const messages = await getTranslations("common");
+  const messages = await getTranslations();
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
-      <Link href="/species" className="text-sm text-[var(--muted)] hover:text-[var(--accent)]">
-        ← {messages("back")}
-      </Link>
-      <article className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6">
-        <h1 className="font-display text-3xl font-bold text-[var(--accent)]">
-          {t(species.name, locale)}
-        </h1>
-        <p className="mt-1 text-[var(--muted)]">
-          {t(species.creatureType, locale)} · {t(species.size, locale)} ·{" "}
-          {t(species.speed, locale)}
-        </p>
-        <p className="mt-4 leading-relaxed whitespace-pre-line">{t(species.description, locale)}</p>
-        <ul className="mt-6 space-y-4">
-          {species.traits.map((trait, i) => (
-            <li key={i} className="border-t border-[var(--border)] pt-3">
-              <p className="font-semibold">{t(trait.name, locale)}</p>
-              <p className="mt-1 text-sm whitespace-pre-line">{t(trait.description, locale)}</p>
-            </li>
-          ))}
-        </ul>
-      </article>
-    </div>
+    <DetailPage
+      backHref="/species"
+      backLabel={messages("nav.species")}
+      eyebrow={messages("nav.species")}
+      title={t(species.name, locale)}
+    >
+      <StatGrid
+        items={[
+          { label: messages("species.creatureType"), value: t(species.creatureType, locale) },
+          { label: messages("species.size"), value: t(species.size, locale) },
+          { label: messages("species.speed"), value: t(species.speed, locale), wide: true },
+        ]}
+      />
+
+      <RichText text={t(species.description, locale)} />
+
+      {species.traits.length > 0 ? (
+        <section className="space-y-4">
+          <SectionTitle>{messages("species.traits")}</SectionTitle>
+          <FeatureList
+            features={species.traits.map((trait) => ({
+              name: t(trait.name, locale),
+              description: t(trait.description, locale),
+            }))}
+          />
+        </section>
+      ) : null}
+    </DetailPage>
   );
 }

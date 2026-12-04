@@ -3,6 +3,7 @@ import { getSpells } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
 import { FilteredList } from "@/components/FilteredList";
+import { PageHeader } from "@/components/ui";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -27,6 +28,7 @@ export default async function SpellsPage({ params }: Props) {
       spell.level === 0
         ? `${messages("common.cantrip")} · ${t(spell.school, locale)}`
         : `${messages("common.level")} ${spell.level} · ${t(spell.school, locale)}`,
+    tag: spell.level === 0 ? "✦" : String(spell.level),
     href: `/spells/${spell.slug}`,
     filterValues: {
       level: String(spell.level),
@@ -36,12 +38,11 @@ export default async function SpellsPage({ params }: Props) {
 
   return (
     <div className="space-y-6">
-      <header>
-        <h1 className="font-display text-3xl font-bold text-[var(--accent)]">
-          {messages("spells.title")}
-        </h1>
-        <p className="mt-2 text-[var(--muted)]">{messages("spells.subtitle")}</p>
-      </header>
+      <PageHeader
+        eyebrow={messages("nav.compendium")}
+        title={messages("spells.title")}
+        subtitle={messages("spells.subtitle")}
+      />
       <FilteredList
         items={items}
         searchPlaceholder={messages("common.search")}

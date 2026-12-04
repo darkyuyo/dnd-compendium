@@ -4,6 +4,8 @@ import { Link } from "@/i18n/navigation";
 import { getSubclassBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
+import { DetailPage, FeatureList, SectionTitle } from "@/components/ui";
+import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -16,44 +18,36 @@ export default async function SubclassDetailPage({ params }: Props) {
   const messages = await getTranslations();
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
-      <Link
-        href="/subclasses"
-        className="text-sm text-[var(--muted)] hover:text-[var(--accent)]"
-      >
-        ← {messages("common.back")}
-      </Link>
-      <article className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6">
-        <h1 className="font-display text-3xl font-bold text-[var(--accent)]">
-          {t(subclass.name, locale)}
-        </h1>
-        <p className="mt-1 text-[var(--muted)]">
+    <DetailPage
+      backHref="/subclasses"
+      backLabel={messages("nav.subclasses")}
+      eyebrow={messages("nav.subclasses")}
+      title={t(subclass.name, locale)}
+      subtitle={
+        <>
           {messages("subclasses.class")}:{" "}
           <Link
             href={`/classes/${subclass.classSlug}`}
-            className="text-[var(--accent)] hover:underline"
+            className="not-italic font-semibold text-[var(--accent)] underline-offset-2 hover:underline"
           >
             {t(subclass.className, locale)}
           </Link>
-        </p>
-        <p className="mt-4 leading-relaxed whitespace-pre-line">{t(subclass.description, locale)}</p>
+        </>
+      }
+    >
+      <RichText text={t(subclass.description, locale)} />
 
-        <h2 className="mt-8 font-display text-xl font-bold text-[var(--accent)]">
-          {messages("subclasses.features")}
-        </h2>
-        <ul className="mt-3 space-y-4">
-          {subclass.features.map((feature, i) => (
-            <li key={i} className="border-t border-[var(--border)] pt-3">
-              <p className="font-semibold">
-                {messages("common.level")} {feature.level}: {t(feature.name, locale)}
-              </p>
-              <p className="mt-1 text-sm leading-relaxed whitespace-pre-line">
-                {t(feature.description, locale)}
-              </p>
-            </li>
-          ))}
-        </ul>
-      </article>
-    </div>
+      <section className="space-y-4">
+        <SectionTitle>{messages("subclasses.features")}</SectionTitle>
+        <FeatureList
+          levelLabel={messages("common.level")}
+          features={subclass.features.map((f) => ({
+            level: f.level,
+            name: t(f.name, locale),
+            description: t(f.description, locale),
+          }))}
+        />
+      </section>
+    </DetailPage>
   );
 }

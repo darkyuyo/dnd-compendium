@@ -11,7 +11,7 @@
     "spells": "Conjuros",
     "weapons": "Armas",
     "armor": "Armaduras",
-    "equipment": "Equipo",
+    "equipment": "Equipo de aventurero",
     "classes": "Clases",
     "subclasses": "Subclases",
     "species": "Especies",
@@ -21,12 +21,26 @@
     "characterCreation": "Crear personaje",
     "login": "Entrar",
     "register": "Registro",
-    "logout": "Salir"
+    "logout": "Salir",
+    "compendium": "Compendio",
+    "gear": "Equipo",
+    "guides": "Guías",
+    "menu": "Menú"
   },
   "home": {
     "title": "Compendio de la mesa",
     "subtitle": "Referencia rápida de reglas, criaturas y opciones de personaje para vuestra campaña.",
-    "sections": "Secciones"
+    "sections": "Secciones",
+    "eyebrow": "Dungeons & Dragons · Reglas 2024",
+    "groupTools": "Para la mesa",
+    "groupCompendium": "Compendio",
+    "groupGear": "Equipo",
+    "groupGuides": "Guías",
+    "entries": "{count, plural, one {# entrada} other {# entradas}}",
+    "cta": "Buscar conjuros",
+    "cta2": "Crear personaje",
+    "howToPlayDesc": "Lo básico de una partida: la mesa, las tiradas y el combate.",
+    "characterCreationDesc": "Paso a paso para crear tu personaje con las reglas de 2024."
   },
   "common": {
     "search": "Buscar…",
@@ -42,11 +56,21 @@
     "source": "Fuente",
     "back": "Volver",
     "details": "Ver ficha",
-    "cantrip": "Truco"
+    "cantrip": "Truco",
+    "results": "{count, plural, one {# resultado} other {# resultados}}",
+    "clear": "Limpiar",
+    "browse": "Explorar"
   },
   "spells": {
     "title": "Conjuros",
-    "subtitle": "Busca y filtra todos los conjuros del compendio."
+    "subtitle": "Busca y filtra todos los conjuros del compendio.",
+    "castingTime": "Tiempo de lanzamiento",
+    "range": "Alcance",
+    "components": "Componentes",
+    "duration": "Duración",
+    "classes": "Clases",
+    "ritual": "Ritual",
+    "concentration": "Concentración"
   },
   "monsters": {
     "title": "Monstruos",
@@ -61,7 +85,15 @@
     "actions": "Acciones",
     "bonusActions": "Acciones adicionales",
     "reactions": "Reacciones",
-    "legendaryActions": "Acciones legendarias"
+    "legendaryActions": "Acciones legendarias",
+    "str": "FUE",
+    "dex": "DES",
+    "con": "CON",
+    "int": "INT",
+    "wis": "SAB",
+    "cha": "CAR",
+    "cr": "VD",
+    "pb": "BC"
   },
   "weapons": {
     "title": "Armas",
@@ -89,7 +121,8 @@
     "skills": "Habilidades",
     "tools": "Herramientas",
     "startingEquipment": "Equipo inicial",
-    "features": "Rasgos de clase"
+    "features": "Rasgos de clase",
+    "coreTraits": "Rasgos básicos"
   },
   "subclasses": {
     "title": "Subclases",
@@ -99,16 +132,26 @@
   },
   "species": {
     "title": "Especies",
-    "subtitle": "Especies y rasgos raciales."
+    "subtitle": "Especies y rasgos raciales.",
+    "creatureType": "Tipo de criatura",
+    "size": "Tamaño",
+    "speed": "Velocidad",
+    "traits": "Rasgos"
   },
   "backgrounds": {
     "title": "Orígenes",
-    "subtitle": "Trasfondos y orígenes de personaje."
+    "subtitle": "Trasfondos y orígenes de personaje.",
+    "abilityScores": "Puntuaciones de característica",
+    "feat": "Dote",
+    "skills": "Competencias en habilidades",
+    "tools": "Competencia con herramientas",
+    "equipment": "Equipo"
   },
   "feats": {
     "title": "Dotes",
     "subtitle": "Dotes de origen, generales y de estilo de lucha.",
-    "prerequisite": "Requisito"
+    "prerequisite": "Requisito",
+    "category": "Categoría"
   },
   "guides": {
     "howToPlayTitle": "Cómo jugar",
@@ -151,5 +194,14 @@
     "noImageYet": "Sube una imagen de mapa para empezar.",
     "mapName": "Nombre del mapa",
     "gridHint": "Calibra el zoom hasta que un cuadro de la rejilla mida 2,5 cm en pantalla, luego guarda el zoom."
+  },
+  "armor": {
+    "title": "Armaduras",
+    "subtitle": "Armaduras y escudos del Manual del Jugador.",
+    "armorClass": "Clase de armadura",
+    "strength": "Fuerza",
+    "stealth": "Sigilo",
+    "cost": "Precio",
+    "weight": "Peso"
   }
 }

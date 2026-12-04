@@ -1,0 +1,168 @@
+import type { ReactNode } from "react";
+import { Link } from "@/i18n/navigation";
+import { RichText } from "@/components/RichText";
+
+/** Title block at the top of list pages. */
+export function PageHeader({
+  eyebrow,
+  title,
+  subtitle,
+}: {
+  eyebrow?: string;
+  title: string;
+  subtitle?: string;
+}) {
+  return (
+    <header className="space-y-2">
+      {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
+      <h1 className="font-display text-3xl font-bold text-[var(--accent)] sm:text-4xl">
+        {title}
+      </h1>
+      {subtitle ? (
+        <p className="max-w-2xl text-[var(--muted)]">{subtitle}</p>
+      ) : null}
+      <div className="rule-taper mt-3 w-40" />
+    </header>
+  );
+}
+
+export function BackLink({ href, label }: { href: string; label: string }) {
+  return (
+    <Link
+      href={href}
+      className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--muted)] transition hover:text-[var(--accent)]"
+    >
+      <span aria-hidden className="transition group-hover:-translate-x-0.5">
+        ←
+      </span>
+      {label}
+    </Link>
+  );
+}
+
+/** Shell for every compendium detail page: back link + parchment card. */
+export function DetailPage({
+  backHref,
+  backLabel,
+  eyebrow,
+  title,
+  subtitle,
+  badge,
+  children,
+}: {
+  backHref: string;
+  backLabel: string;
+  eyebrow?: ReactNode;
+  title: string;
+  subtitle?: ReactNode;
+  badge?: ReactNode;
+  children: ReactNode;
+}) {
+  return (
+    <div className="mx-auto max-w-3xl space-y-5">
+      <BackLink href={backHref} label={backLabel} />
+      <article className="card overflow-hidden">
+        <header className="relative border-b border-[var(--border)] bg-gradient-to-b from-[var(--surface-2)]/70 to-transparent px-6 pb-5 pt-6 sm:px-8">
+          {eyebrow ? <p className="eyebrow mb-1">{eyebrow}</p> : null}
+          <h1 className="font-display text-3xl font-bold leading-tight text-[var(--accent)] sm:text-4xl">
+            {title}
+            {badge ? <span className="ml-3 align-middle">{badge}</span> : null}
+          </h1>
+          {subtitle ? (
+            <p className="mt-1.5 font-serif text-lg italic text-[var(--muted)]">
+              {subtitle}
+            </p>
+          ) : null}
+          <div className="rule-taper mt-4 w-full" />
+        </header>
+        <div className="space-y-6 px-6 py-6 sm:px-8">{children}</div>
+      </article>
+    </div>
+  );
+}
+
+export type StatItem = {
+  label: string;
+  value: ReactNode;
+  wide?: boolean;
+};
+
+/** Grid of small labelled stat tiles. Items with empty values are skipped. */
+export function StatGrid({ items }: { items: StatItem[] }) {
+  const shown = items.filter(
+    (i) => i.value !== undefined && i.value !== null && i.value !== "",
+  );
+  if (shown.length === 0) return null;
+  return (
+    <dl className="grid gap-px overflow-hidden rounded-lg border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2">
+      {shown.map((item) => (
+        <div
+          key={item.label}
+          className={`bg-[var(--surface)] px-4 py-3 ${item.wide ? "sm:col-span-2" : ""}`}
+        >
+          <dt className="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-[var(--accent)]">
+            {item.label}
+          </dt>
+          <dd className="mt-0.5 whitespace-pre-line text-[0.95rem]">{item.value}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+export function Badge({
+  children,
+  tone = "neutral",
+}: {
+  children: ReactNode;
+  tone?: "neutral" | "accent" | "gold" | "warning";
+}) {
+  const tones = {
+    neutral: "border-[var(--border)] bg-[var(--surface-2)] text-[var(--muted)]",
+    accent: "border-[var(--accent)]/25 bg-[var(--accent-soft)] text-[var(--accent)]",
+    gold: "border-[var(--gold)]/40 bg-[var(--gold-soft)] text-[#7a5717]",
+    warning: "border-amber-300 bg-amber-50 text-amber-800",
+  };
+  return (
+    <span
+      className={`inline-flex items-center rounded-full border px-2.5 py-0.5 font-sans text-xs font-semibold tracking-wide whitespace-nowrap ${tones[tone]}`}
+    >
+      {children}
+    </span>
+  );
+}
+
+export function SectionTitle({ children }: { children: ReactNode }) {
+  return <h2 className="section-title">{children}</h2>;
+}
+
+/** Level-ordered feature list used by classes, subclasses and species. */
+export function FeatureList({
+  features,
+  levelLabel,
+}: {
+  features: { level?: number; name: string; description: string }[];
+  levelLabel?: string;
+}) {
+  return (
+    <ol className="space-y-5">
+      {features.map((f, i) => (
+        <li key={i} className="relative pl-5">
+          <span
+            aria-hidden
+            className="absolute left-0 top-2 h-2 w-2 rotate-45 bg-[var(--gold)]"
+          />
+          <h3 className="flex flex-wrap items-baseline gap-x-2 gap-y-1 font-display text-lg font-bold text-[var(--foreground)]">
+            {f.level !== undefined && levelLabel ? (
+              <Badge tone="accent">
+                {levelLabel} {f.level}
+              </Badge>
+            ) : null}
+            <span>{f.name}</span>
+          </h3>
+          <RichText text={f.description} compact className="mt-1.5" />
+        </li>
+      ))}
+    </ol>
+  );
+}

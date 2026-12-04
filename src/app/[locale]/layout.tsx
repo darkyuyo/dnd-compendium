@@ -1,8 +1,29 @@
 import { notFound } from "next/navigation";
+import { Cinzel, Crimson_Pro, Source_Sans_3 } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
-import { getMessages, setRequestLocale } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { SiteHeader } from "@/components/SiteHeader";
+
+const title = Cinzel({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+  variable: "--font-title",
+  display: "swap",
+});
+
+const ui = Source_Sans_3({
+  subsets: ["latin"],
+  variable: "--font-ui",
+  display: "swap",
+});
+
+const read = Crimson_Pro({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  variable: "--font-read",
+  display: "swap",
+});
 
 type Props = {
   children: React.ReactNode;
@@ -21,13 +42,24 @@ export default async function LocaleLayout({ children, params }: Props) {
 
   setRequestLocale(locale);
   const messages = await getMessages();
+  const meta = await getTranslations("meta");
 
   return (
-    <html lang={locale}>
-      <body className="min-h-screen">
+    <html
+      lang={locale}
+      className={`${title.variable} ${ui.variable} ${read.variable}`}
+    >
+      <body className="flex min-h-screen flex-col">
         <NextIntlClientProvider messages={messages}>
           <SiteHeader />
-          <main className="mx-auto max-w-6xl px-4 py-8">{children}</main>
+          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:py-10">
+            {children}
+          </main>
+          <footer className="border-t border-[var(--border)] py-6 text-center text-xs text-[var(--muted)]">
+            <span className="font-display tracking-wider">{meta("title")}</span>
+            <span className="mx-2 text-[var(--gold)]">◆</span>
+            {meta("description")}
+          </footer>
         </NextIntlClientProvider>
       </body>
     </html>

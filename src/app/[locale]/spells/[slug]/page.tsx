@@ -1,11 +1,25 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { getSpellBySlug } from "@/lib/content";
+import { getClasses, getSpellBySlug } from "@/lib/content";
 import { t, isMissingTranslation } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
+import { Badge, DetailPage, StatGrid } from "@/components/ui";
+import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
+
+// Spell class lists use English ids; class pages use Spanish slugs.
+const CLASS_SLUG: Record<string, string> = {
+  bard: "bardo",
+  sorcerer: "hechicero",
+  wizard: "mago",
+  cleric: "clerigo",
+  druid: "druida",
+  ranger: "explorador",
+  paladin: "paladin",
+  warlock: "brujo",
+};
 
 export default async function SpellDetailPage({ params }: Props) {
   const { locale: localeParam, slug } = await params;
@@ -15,61 +29,66 @@ export default async function SpellDetailPage({ params }: Props) {
   if (!spell) notFound();
 
   const messages = await getTranslations();
+  const classes = await getClasses();
   const missing = isMissingTranslation(spell.description, locale);
+  const concentration = /concentra/i.test(spell.duration.es);
+  const ritual = /ritual/i.test(spell.castingTime.es);
+
+  const levelText =
+    spell.level === 0
+      ? `${messages("common.cantrip")} · ${t(spell.school, locale)}`
+      : `${messages("common.level")} ${spell.level} · ${t(spell.school, locale)}`;
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
-      <Link
-        href="/spells"
-        className="text-sm text-[var(--muted)] hover:text-[var(--accent)]"
-      >
-        ← {messages("common.back")}
-      </Link>
-
-      <article className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-sm">
-        <h1 className="font-display text-3xl font-bold text-[var(--accent)]">
-          {t(spell.name, locale)}
-          {missing ? (
-            <span className="ml-2 text-sm font-sans font-medium uppercase text-amber-700">
-              ({messages("common.missingTranslation")})
-            </span>
+    <DetailPage
+      backHref="/spells"
+      backLabel={messages("nav.spells")}
+      eyebrow={messages("nav.spells")}
+      title={t(spell.name, locale)}
+      subtitle={levelText}
+      badge={
+        missing ? (
+          <Badge tone="warning">{messages("common.missingTranslation")}</Badge>
+        ) : null
+      }
+    >
+      {concentration || ritual ? (
+        <div className="flex flex-wrap gap-2">
+          {concentration ? (
+            <Badge tone="gold">{messages("spells.concentration")}</Badge>
           ) : null}
-        </h1>
-        <p className="mt-1 italic text-[var(--muted)]">
-          {spell.level === 0
-            ? `${messages("common.cantrip")} · ${t(spell.school, locale)}`
-            : `${messages("common.level")} ${spell.level} · ${t(spell.school, locale)}`}
-        </p>
-
-        <dl className="mt-4 grid gap-2 text-sm sm:grid-cols-2">
-          <div>
-            <dt className="font-semibold text-[var(--accent)]">
-              Casting / Lanzamiento
-            </dt>
-            <dd>{t(spell.castingTime, locale)}</dd>
-          </div>
-          <div>
-            <dt className="font-semibold text-[var(--accent)]">Range / Alcance</dt>
-            <dd>{t(spell.range, locale)}</dd>
-          </div>
-          <div>
-            <dt className="font-semibold text-[var(--accent)]">Components</dt>
-            <dd>{spell.components}</dd>
-          </div>
-          <div>
-            <dt className="font-semibold text-[var(--accent)]">Duration</dt>
-            <dd>{t(spell.duration, locale)}</dd>
-          </div>
-        </dl>
-
-        <div className="mt-6 border-t border-[var(--border)] pt-4 leading-relaxed whitespace-pre-line">
-          {t(spell.description, locale)}
+          {ritual ? <Badge tone="gold">{messages("spells.ritual")}</Badge> : null}
         </div>
+      ) : null}
 
-        <p className="mt-4 text-xs text-[var(--muted)]">
-          {messages("common.source")}: {spell.source} · {spell.classes.join(", ")}
-        </p>
-      </article>
-    </div>
+      <StatGrid
+        items={[
+          { label: messages("spells.castingTime"), value: t(spell.castingTime, locale) },
+          { label: messages("spells.range"), value: t(spell.range, locale) },
+          { label: messages("spells.components"), value: spell.components },
+          { label: messages("spells.duration"), value: t(spell.duration, locale) },
+        ]}
+      />
+
+      <RichText text={t(spell.description, locale)} />
+
+      <footer className="flex flex-wrap items-center gap-2 border-t border-[var(--border)] pt-4 text-sm text-[var(--muted)]">
+        <span className="font-semibold">{messages("spells.classes")}:</span>
+        {spell.classes.map((id) => {
+          const cls = classes.find((c) => c.slug === CLASS_SLUG[id]);
+          return cls ? (
+            <Link
+              key={id}
+              href={`/classes/${cls.slug}`}
+              className="rounded-full border border-[var(--border)] px-2.5 py-0.5 text-xs font-semibold text-[var(--foreground)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
+            >
+              {t(cls.name, locale)}
+            </Link>
+          ) : (
+            <Badge key={id}>{id}</Badge>
+          );
+        })}
+      </footer>
+    </DetailPage>
   );
 }
