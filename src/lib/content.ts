@@ -168,7 +168,7 @@ export async function getArmorBySlug(slug: string): Promise<Armor | undefined> {
 }
 
 export async function getGuideMarkdown(
-  guide: "how-to-play" | "character-creation" | "undead-warlock" | "light-cleric" | "zealot-barbarian",
+  guide: "how-to-play" | "character-creation" | "undead-warlock" | "light-cleric" | "zealot-barbarian" | "fiend-warlock",
   locale: "es" | "en",
 ): Promise<string> {
   const filePath = path.join(

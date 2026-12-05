@@ -22,6 +22,7 @@
     "undeadWarlock": "Brujo no muerto",
     "lightCleric": "Morgoth, clérigo de la luz",
     "zealotBarbarian": "Dave, bárbaro fanático",
+    "fiendWarlock": "Sylphiette, bruja infernal",
     "login": "Entrar",
     "register": "Registro",
     "logout": "Salir",
@@ -46,7 +47,8 @@
     "characterCreationDesc": "Paso a paso para crear tu personaje con las reglas de 2024.",
     "undeadWarlockDesc": "Guía de nivel 1 a 20 de un brujo no muerto cuerpo a cuerpo: conjuros, turnos y hoja.",
     "lightClericDesc": "Guía de nivel 1 a 20 de Morgoth, clérigo tiefling de Selûne: conjuros, turnos y hoja.",
-    "zealotBarbarianDesc": "Guía de nivel 1 a 20 de Dave, goliat bárbaro de la senda del fanático: revisión de la ficha, turnos y hoja."
+    "zealotBarbarianDesc": "Guía de nivel 1 a 20 de Dave, goliat bárbaro de la senda del fanático: revisión de la ficha, turnos y hoja.",
+    "fiendWarlockDesc": "Guía de nivel 1 a 20 de Sylphiette, elfa drow bruja del patrón infernal con pacto del filo: revisión de la ficha, conjuros, turnos y hoja."
   },
   "common": {
     "search": "Buscar…",
@@ -172,8 +174,10 @@
     "undeadWarlockSheetCta": "Abrir la hoja de personaje interactiva: todos los niveles del 1 al 20",
     "lightClericTitle": "Morgoth, clérigo de la luz",
     "zealotBarbarianTitle": "Dave, bárbaro fanático",
+    "fiendWarlockTitle": "Sylphiette, bruja infernal",
     "lightClericSheetCta": "Abrir la hoja de personaje interactiva de Morgoth: todos los niveles del 1 al 20",
-    "zealotBarbarianSheetCta": "Abrir la hoja de personaje interactiva de Dave: todos los niveles del 1 al 20"
+    "zealotBarbarianSheetCta": "Abrir la hoja de personaje interactiva de Dave: todos los niveles del 1 al 20",
+    "fiendWarlockSheetCta": "Abrir la hoja de personaje interactiva de Sylphiette: todos los niveles del 1 al 20"
   },
   "login": {
     "title": "Acceso privado",

@@ -107,6 +107,12 @@ export default async function HomePage({ params }: Props) {
           icon: "claw",
           description: t("home.zealotBarbarianDesc"),
         },
+        {
+          href: "/fiend-warlock",
+          title: t("nav.fiendWarlock"),
+          icon: "spark",
+          description: t("home.fiendWarlockDesc"),
+        },
       ],
     },
   ];

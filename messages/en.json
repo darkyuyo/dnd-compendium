@@ -22,6 +22,7 @@
     "undeadWarlock": "Undead warlock",
     "lightCleric": "Morgoth, light cleric",
     "zealotBarbarian": "Dave, zealot barbarian",
+    "fiendWarlock": "Sylphiette, fiend warlock",
     "login": "Log in",
     "register": "Sign up",
     "logout": "Log out",
@@ -46,7 +47,8 @@
     "characterCreationDesc": "Step-by-step character creation with the 2024 rules.",
     "undeadWarlockDesc": "Level 1–20 guide to an undead melee warlock: spells, turns and character sheet.",
     "lightClericDesc": "Level 1–20 guide to Morgoth, tiefling cleric of Selûne: spells, turns and sheet.",
-    "zealotBarbarianDesc": "Level 1–20 guide to Dave, goliath barbarian of the Path of the Zealot: sheet review, turns and sheet."
+    "zealotBarbarianDesc": "Level 1–20 guide to Dave, goliath barbarian of the Path of the Zealot: sheet review, turns and sheet.",
+    "fiendWarlockDesc": "Level 1–20 guide to Sylphiette, drow warlock of the Fiend with Pact of the Blade: sheet review, spells, turns and sheet."
   },
   "common": {
     "search": "Search…",
@@ -172,8 +174,10 @@
     "undeadWarlockSheetCta": "Open the interactive character sheet: every level from 1 to 20",
     "lightClericTitle": "Morgoth, light cleric",
     "zealotBarbarianTitle": "Dave, zealot barbarian",
+    "fiendWarlockTitle": "Sylphiette, fiend warlock",
     "lightClericSheetCta": "Open Morgoth's interactive character sheet: every level from 1 to 20",
-    "zealotBarbarianSheetCta": "Open Dave's interactive character sheet: every level from 1 to 20"
+    "zealotBarbarianSheetCta": "Open Dave's interactive character sheet: every level from 1 to 20",
+    "fiendWarlockSheetCta": "Open Sylphiette's interactive character sheet: every level from 1 to 20"
   },
   "login": {
     "title": "Private access",

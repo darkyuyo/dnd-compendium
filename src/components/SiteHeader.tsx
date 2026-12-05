@@ -21,7 +21,8 @@ type NavKey =
   | "characterCreation"
   | "undeadWarlock"
   | "lightCleric"
-  | "zealotBarbarian";
+  | "zealotBarbarian"
+  | "fiendWarlock";
 
 type NavLink = { href: string; key: NavKey };
 type NavGroup = { key: "compendium" | "gear" | "guides"; links: NavLink[] };
@@ -58,6 +59,7 @@ const nav: NavEntry[] = [
       { href: "/undead-warlock", key: "undeadWarlock" },
       { href: "/light-cleric", key: "lightCleric" },
       { href: "/zealot-barbarian", key: "zealotBarbarian" },
+      { href: "/fiend-warlock", key: "fiendWarlock" },
     ],
   },
 ];
