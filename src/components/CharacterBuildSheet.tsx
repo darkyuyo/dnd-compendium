@@ -3,37 +3,12 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
-import {
-  ABILITIES,
-  ABILITY_ABBR,
-  ABILITY_NAMES,
-  FEATURES,
-  GEAR,
-  INVOCATIONS,
-  LEVEL_TIPS,
-  SAVE_PROFICIENCIES,
-  SKILLS,
-  SPELL_PICKS,
-  getAttacks,
-  getStats,
-  isActive,
-  signed,
-  type FeatureSource,
-  type SpellGroup,
-} from "@/lib/undead-warlock-build";
-
-export type SheetSpell = {
-  name: string;
-  level: number;
-  school: string;
-  castingTime: string;
-  range: string;
-  components: string;
-  duration: string;
-  description: string;
-};
+import { ABILITIES, ABILITY_ABBR, ABILITY_NAMES, SKILLS, isActive, signed } from "@/lib/builds/common";
+import { getBuild } from "@/lib/builds";
+import type { SheetSpell } from "@/lib/builds/spells";
 
 type Props = {
+  buildId: string;
   locale: Locale;
   spells: Record<string, SheetSpell>;
   initialLevel: number;
@@ -41,12 +16,10 @@ type Props = {
 
 const UI = {
   es: {
-    title: "Hoja interactiva: brujo no muerto",
-    subtitle: "Renacido · Brujo (Patrón no muerto) · Trasfondo Atormentado · Pacto del filo",
     level: "Nivel",
     prev: "Nivel anterior",
     next: "Nivel siguiente",
-    news: "Qué gana en este nivel",
+    news: "Qué gana en el nivel",
     creation: "Creación del personaje",
     tip: "Consejo para este nivel",
     abilities: "Características",
@@ -59,40 +32,18 @@ const UI = {
     prof: "Competencia",
     passive: "Percepción pasiva",
     hitDice: "Dados de golpe",
-    magic: "Magia del pacto",
+    magic: "Magia",
     dc: "CD de conjuros",
     spellAtk: "Ataque de conjuro",
-    slots: "Espacios",
-    slotOf: "de nivel",
-    form: "Forma del terror",
-    uses: "usos",
-    attacks: "Ataques",
+    slots: "Espacios de conjuro",
+    slotLevel: "Nv.",
+    attacks: "Ataques y trucos de daño",
     attack: "Ataque",
     hit: "Impacto / CD",
     damage: "Daño",
-    avg: "Daño medio por turno",
-    avgNormal: "Turno normal",
-    avgNova: "Con Castigo arcano",
-    avgNote: "Media si aciertan todos los ataques, con Maleficio activo",
     skills: "Habilidades",
-    proficient: "competente",
     spells: "Conjuros",
-    groups: {
-      cantrip: "Trucos",
-      prepared: "Conjuros preparados",
-      patron: "Conjuros del patrón (siempre preparados)",
-      arcanum: "Arcanum místico (1/descanso largo)",
-      feature: "Por rasgo de clase",
-    } as Record<SpellGroup, string>,
-    invocations: "Invocaciones",
     features: "Rasgos y dotes",
-    sources: {
-      species: "Especie: Renacido",
-      background: "Trasfondo",
-      class: "Brujo",
-      subclass: "Patrón no muerto",
-      feat: "Dotes",
-    } as Record<FeatureSource, string>,
     gear: "Equipo",
     new: "Nuevo",
     removed: "Sustituido",
@@ -104,27 +55,26 @@ const UI = {
     duration: "Duración",
     open: "Ver en el compendio",
     why: "Por qué",
+    notInCompendium: "Este conjuro aún no está en el compendio.",
     profUp: "El bonificador por competencia sube a",
     hpUp: "PG máximos",
     slotsNow: "Espacios de conjuro",
-    attacksNow: "Ataques por acción de Atacar",
-    newInv: "Invocación nueva",
-    lostInv: "Deja de usar",
+    newOption: "Nueva",
+    lostOption: "Deja de usar",
     newSpell: "Conjuro nuevo",
     lostSpell: "Cambia",
     newFeature: "Rasgo nuevo",
     newGear: "Equipo nuevo",
     abilityUp: "Sube",
+    acUp: "CA",
     guide: "Leer la guía completa",
     concentration: "Concentración",
   },
   en: {
-    title: "Interactive sheet: undead warlock",
-    subtitle: "Reborn · Warlock (Undead Patron) · Haunted One background · Pact of the Blade",
     level: "Level",
     prev: "Previous level",
     next: "Next level",
-    news: "What you gain at this level",
+    news: "What you gain at level",
     creation: "Character creation",
     tip: "Tip for this level",
     abilities: "Abilities",
@@ -137,40 +87,18 @@ const UI = {
     prof: "Proficiency",
     passive: "Passive Perception",
     hitDice: "Hit Dice",
-    magic: "Pact Magic",
+    magic: "Magic",
     dc: "Spell save DC",
     spellAtk: "Spell attack",
-    slots: "Slots",
-    slotOf: "level",
-    form: "Form of Dread",
-    uses: "uses",
-    attacks: "Attacks",
+    slots: "Spell slots",
+    slotLevel: "Lv.",
+    attacks: "Attacks and damaging cantrips",
     attack: "Attack",
     hit: "Hit / DC",
     damage: "Damage",
-    avg: "Average damage per turn",
-    avgNormal: "Normal turn",
-    avgNova: "With Eldritch Smite",
-    avgNote: "Average if every attack hits, with Hex active",
     skills: "Skills",
-    proficient: "proficient",
     spells: "Spells",
-    groups: {
-      cantrip: "Cantrips",
-      prepared: "Prepared spells",
-      patron: "Patron spells (always prepared)",
-      arcanum: "Mystic Arcanum (1/long rest)",
-      feature: "From a class feature",
-    } as Record<SpellGroup, string>,
-    invocations: "Invocations",
     features: "Features and feats",
-    sources: {
-      species: "Species: Reborn",
-      background: "Background",
-      class: "Warlock",
-      subclass: "Undead Patron",
-      feat: "Feats",
-    } as Record<FeatureSource, string>,
     gear: "Equipment",
     new: "New",
     removed: "Replaced",
@@ -182,28 +110,25 @@ const UI = {
     duration: "Duration",
     open: "Open in the compendium",
     why: "Why",
+    notInCompendium: "This spell isn't in the compendium yet.",
     profUp: "Proficiency bonus rises to",
     hpUp: "Max HP",
     slotsNow: "Spell slots",
-    attacksNow: "Attacks per Attack action",
-    newInv: "New invocation",
-    lostInv: "Stops using",
+    newOption: "New",
+    lostOption: "Stops using",
     newSpell: "New spell",
     lostSpell: "Swaps out",
     newFeature: "New feature",
     newGear: "New equipment",
     abilityUp: "Increases",
+    acUp: "AC",
     guide: "Read the full guide",
     concentration: "Concentration",
   },
 } as const;
 
-const GROUP_ORDER: SpellGroup[] = ["cantrip", "prepared", "patron", "arcanum", "feature"];
-const SOURCE_ORDER: FeatureSource[] = ["class", "subclass", "species", "background", "feat"];
-
-function clampLevel(n: number) {
-  return Math.min(20, Math.max(1, Math.round(n) || 1));
-}
+const clampLevel = (n: number) => Math.min(20, Math.max(1, Math.round(n) || 1));
+const slotsText = (slots: { level: number; count: number }[]) => slots.map((s) => s.count).join("/");
 
 function NewBadge({ label }: { label: string }) {
   return (
@@ -234,10 +159,10 @@ function Section({ title, children }: { title: string; children: React.ReactNode
   );
 }
 
-export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
+export function CharacterBuildSheet({ buildId, locale, spells, initialLevel }: Props) {
+  const build = getBuild(buildId);
   const t = UI[locale];
   const [level, setLevel] = useState(clampLevel(initialLevel));
-
   const changeLevel = useCallback((n: number) => setLevel(clampLevel(n)), []);
 
   useEffect(() => {
@@ -246,15 +171,20 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
     window.history.replaceState(null, "", url);
   }, [level]);
 
-  const s = useMemo(() => getStats(level), [level]);
-  const prev = useMemo(() => (level > 1 ? getStats(level - 1) : null), [level]);
-  const attacks = useMemo(() => getAttacks(s), [s]);
+  const s = useMemo(() => build.getStats(level), [build, level]);
+  const prev = useMemo(() => (level > 1 ? build.getStats(level - 1) : null), [build, level]);
 
-  const activeFeatures = FEATURES.filter((f) => isActive(f, level));
-  const activeInvocations = INVOCATIONS.filter((i) => isActive(i, level));
-  const activeSpells = SPELL_PICKS.filter((p) => isActive(p, level));
-  const activeGear = GEAR.filter((g) => isActive(g, level));
+  const spellName = useCallback(
+    (id: string) => spells[id]?.name ?? build.spellPicks.find((p) => p.id === id)?.name?.[locale] ?? id,
+    [spells, build, locale],
+  );
 
+  const activeFeatures = build.features.filter((f) => isActive(f, level));
+  const activeOptions = build.options?.items.filter((i) => isActive(i, level)) ?? [];
+  const activeSpells = build.spellPicks.filter((p) => isActive(p, level));
+  const activeGear = build.gear.filter((g) => isActive(g, level));
+  const attacks = build.getAttacks(s);
+  const damage = build.damage(s);
   const isNew = (item: { from: number }) => item.from === level;
 
   const news = useMemo(() => {
@@ -262,35 +192,35 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
     if (!prev) return items;
     if (s.pb !== prev.pb) items.push(`${t.profUp} ${signed(s.pb)}`);
     items.push(`${t.hpUp}: ${prev.hp} → ${s.hp} (+${s.hp - prev.hp})`);
+    if (s.ac !== prev.ac) items.push(`${t.acUp}: ${prev.ac} → ${s.ac}`);
     for (const a of ABILITIES) {
       if (s.scores[a] !== prev.scores[a]) {
         items.push(`${t.abilityUp} ${ABILITY_NAMES[a][locale]}: ${prev.scores[a]} → ${s.scores[a]}`);
       }
     }
-    if (s.slotCount !== prev.slotCount || s.slotLevel !== prev.slotLevel) {
-      items.push(`${t.slotsNow}: ${s.slotCount} ${t.slotOf} ${s.slotLevel}`);
+    if (slotsText(s.slots) !== slotsText(prev.slots)) {
+      items.push(`${t.slotsNow}: ${s.slots.map((x) => `${x.count}× ${t.slotLevel} ${x.level}`).join(", ")}`);
     }
-    if (s.attacks !== prev.attacks) items.push(`${t.attacksNow}: ${s.attacks}`);
-    for (const f of FEATURES) if (f.from === level) items.push(`${t.newFeature}: ${f.name[locale]}`);
-    for (const i of INVOCATIONS) {
-      if (i.from === level) items.push(`${t.newInv}: ${i.name[locale]}`);
-      if (i.to === level) items.push(`${t.lostInv}: ${i.name[locale]}`);
+    for (const f of build.features) if (f.from === level) items.push(`${t.newFeature}: ${f.name[locale]}`);
+    for (const o of build.options?.items ?? []) {
+      if (o.from === level) items.push(`${t.newOption} (${build.options!.title[locale]}): ${o.name[locale]}`);
+      if (o.to === level) items.push(`${t.lostOption}: ${o.name[locale]}`);
     }
-    for (const p of SPELL_PICKS) {
-      const name = spells[p.id]?.name ?? p.id;
-      if (p.from === level) items.push(`${t.newSpell} (${t.groups[p.group]}): ${name}`);
-      if (p.to === level) items.push(`${t.lostSpell}: ${name}`);
+    for (const p of build.spellPicks) {
+      const group = build.spellGroups.find((g) => g.key === p.group)?.label[locale] ?? "";
+      if (p.from === level) items.push(`${t.newSpell} (${group}): ${spellName(p.id)}`);
+      if (p.to === level) items.push(`${t.lostSpell}: ${spellName(p.id)}`);
     }
-    for (const g of GEAR) if (g.from === level) items.push(`${t.newGear}: ${g.name[locale]}`);
+    for (const g of build.gear) if (g.from === level) items.push(`${t.newGear}: ${g.name[locale]}`);
     return items;
-  }, [level, prev, s, spells, t, locale]);
+  }, [build, level, prev, s, t, locale, spellName]);
 
   return (
     <div className="space-y-5">
       {/* Header + level picker */}
       <div className="card p-4 sm:p-6">
-        <p className="eyebrow">{t.subtitle}</p>
-        <h1 className="font-display mt-1 text-3xl font-bold text-[var(--accent-strong)]">{t.title}</h1>
+        <p className="eyebrow">{build.subtitle[locale]}</p>
+        <h1 className="font-display mt-1 text-3xl font-bold text-[var(--accent-strong)]">{build.title[locale]}</h1>
         <div className="mt-4 flex items-center gap-3">
           <button
             type="button"
@@ -349,37 +279,27 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
         <h2 className="font-display text-lg font-bold text-[var(--accent-strong)]">
           {level === 1 ? t.creation : `${t.news} ${level}`}
         </h2>
-        {level === 1 ? (
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
-            {activeFeatures.map((f) => (
-              <li key={f.id}>{f.name[locale]}</li>
-            ))}
-            {activeInvocations.map((i) => (
-              <li key={i.id}>{i.name[locale]}</li>
-            ))}
-            {activeSpells.map((p) => (
-              <li key={p.id}>{spells[p.id]?.name ?? p.id}</li>
-            ))}
-          </ul>
-        ) : (
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
-            {news.map((n, i) => (
-              <li key={i}>{n}</li>
-            ))}
-          </ul>
-        )}
+        <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
+          {level === 1
+            ? [
+                ...activeFeatures.map((f) => f.name[locale]),
+                ...activeOptions.map((o) => o.name[locale]),
+                ...activeSpells.map((p) => spellName(p.id)),
+              ].map((n, i) => <li key={i}>{n}</li>)
+            : news.map((n, i) => <li key={i}>{n}</li>)}
+        </ul>
         <p className="mt-3 text-sm">
-          <strong className="text-[var(--accent-strong)]">{t.tip}:</strong> {LEVEL_TIPS[level - 1][locale]}
+          <strong className="text-[var(--accent-strong)]">{t.tip}:</strong> {build.tips[level - 1]?.[locale]}
         </p>
       </div>
 
       <div className="grid gap-5 lg:grid-cols-[1fr_1.4fr]">
-        {/* Abilities */}
+        {/* Abilities + skills */}
         <Section title={t.abilities}>
           <div className="grid grid-cols-3 gap-2">
             {ABILITIES.map((a) => {
               const changed = prev && prev.scores[a] !== s.scores[a];
-              const save = s.mods[a] + (SAVE_PROFICIENCIES.includes(a) ? s.pb : 0);
+              const proficient = build.saveProficiencies.includes(a);
               return (
                 <div
                   key={a}
@@ -391,8 +311,8 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
                   <div className="text-xs font-bold text-[var(--stat-label)]">{ABILITY_ABBR[a][locale]}</div>
                   <div className="font-display text-2xl font-bold">{signed(s.mods[a])}</div>
                   <div className="text-sm text-[var(--muted)]">{s.scores[a]}</div>
-                  <div className={`mt-1 text-[0.7rem] ${SAVE_PROFICIENCIES.includes(a) ? "font-bold text-[var(--accent)]" : "text-[var(--muted)]"}`}>
-                    {t.save} {signed(save)}
+                  <div className={`mt-1 text-[0.7rem] ${proficient ? "font-bold text-[var(--accent)]" : "text-[var(--muted)]"}`}>
+                    {t.save} {signed(s.mods[a] + (proficient ? s.pb : 0))}
                   </div>
                 </div>
               );
@@ -401,15 +321,16 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
           <h3 className="font-display mt-5 mb-2 font-bold text-[var(--accent-strong)]">{t.skills}</h3>
           <ul className="grid grid-cols-1 gap-x-4 text-sm sm:grid-cols-2">
             {SKILLS.map((sk) => {
-              const bonus = s.mods[sk.ability] + (sk.proficient ? s.pb : 0);
+              const proficient = build.skillProficiencies.includes(sk.key);
               return (
                 <li key={sk.key} className="flex justify-between border-b border-dotted border-[var(--border)] py-0.5">
-                  <span className={sk.proficient ? "font-semibold" : ""}>
-                    {sk.proficient ? "● " : "○ "}
-                    {sk.name[locale]}{" "}
-                    <span className="text-xs text-[var(--muted)]">({ABILITY_ABBR[sk.ability][locale]})</span>
+                  <span className={proficient ? "font-semibold" : ""}>
+                    {proficient ? "● " : "○ "}
+                    {sk.name[locale]} <span className="text-xs text-[var(--muted)]">({ABILITY_ABBR[sk.ability][locale]})</span>
                   </span>
-                  <span className={sk.proficient ? "font-bold text-[var(--accent)]" : ""}>{signed(bonus)}</span>
+                  <span className={proficient ? "font-bold text-[var(--accent)]" : ""}>
+                    {signed(s.mods[sk.ability] + (proficient ? s.pb : 0))}
+                  </span>
                 </li>
               );
             })}
@@ -417,7 +338,6 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
         </Section>
 
         <div className="space-y-5">
-          {/* Combat */}
           <Section title={t.combat}>
             <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
               <Tile label={t.ac} value={s.ac} />
@@ -426,29 +346,43 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
               <Tile label={t.speed} value={s.speed[locale]} />
               <Tile label={t.prof} value={signed(s.pb)} />
               <Tile label={t.passive} value={s.passivePerception} />
-              <Tile label={t.hitDice} value={`${level}d8`} />
-              <Tile
-                label={t.form}
-                value={s.formUses ? `${s.formUses}` : "—"}
-                sub={s.formUses ? `${t.uses} · 1d10+${level}` : undefined}
-              />
+              <Tile label={t.hitDice} value={`${level}d${build.hitDie}`} />
+              {build.resources(s).map((r) => (
+                <Tile key={r.label.en} label={r.label[locale]} value={r.value} sub={r.sub?.[locale]} />
+              ))}
             </div>
             <p className="mt-2 text-xs text-[var(--muted)]">
               {t.ac}: {s.acNote[locale]}
             </p>
           </Section>
 
-          {/* Magic */}
           <Section title={t.magic}>
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-2 gap-2">
               <Tile label={t.dc} value={s.spellDc} />
               <Tile label={t.spellAtk} value={signed(s.spellAttack)} />
-              <Tile label={t.slots} value={`${s.slotCount}`} sub={`${t.slotOf} ${s.slotLevel}`} />
             </div>
-            <div className="mt-3 flex items-center gap-1.5" aria-hidden>
-              {Array.from({ length: s.slotCount }, (_, i) => (
-                <span key={i} className="h-4 w-4 rotate-45 border-2 border-[var(--accent)] bg-[var(--accent-soft)]" />
-              ))}
+            <h3 className="mt-4 mb-2 text-xs font-semibold uppercase tracking-wide text-[var(--stat-label)]">{t.slots}</h3>
+            <div className="flex flex-wrap gap-3">
+              {s.slots.map((slot) => {
+                const before = prev?.slots.find((x) => x.level === slot.level)?.count ?? 0;
+                return (
+                  <div
+                    key={slot.level}
+                    className={`rounded-md border px-2 py-1 text-center ${
+                      before !== slot.count ? "border-[var(--accent)] bg-[var(--accent-soft)]" : "border-[var(--border)]"
+                    }`}
+                  >
+                    <div className="text-[0.7rem] font-bold text-[var(--stat-label)]">
+                      {t.slotLevel} {slot.level}
+                    </div>
+                    <div className="mt-1 flex gap-1" aria-label={`${slot.count}`}>
+                      {Array.from({ length: slot.count }, (_, i) => (
+                        <span key={i} className="h-3 w-3 rotate-45 border-2 border-[var(--accent)] bg-[var(--surface)]" />
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </Section>
         </div>
@@ -470,9 +404,7 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
                 <tr key={a.name.en} className="border-b border-[var(--border)] align-top">
                   <td className="py-2 pr-3 font-semibold">
                     {a.name[locale]}
-                    {a.notes[locale] ? (
-                      <div className="text-xs font-normal text-[var(--muted)]">{a.notes[locale]}</div>
-                    ) : null}
+                    {a.notes[locale] ? <div className="text-xs font-normal text-[var(--muted)]">{a.notes[locale]}</div> : null}
                   </td>
                   <td className="py-2 pr-3 whitespace-nowrap">{a.hit[locale]}</td>
                   <td className="py-2 pr-3">{a.damage[locale]}</td>
@@ -481,23 +413,24 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
             </tbody>
           </table>
         </div>
-        <div className="mt-4 grid grid-cols-2 gap-2 sm:max-w-md">
-          <Tile label={t.avgNormal} value={`≈ ${s.avgTurn}`} />
-          <Tile label={t.avgNova} value={s.smiteDice ? `≈ ${s.avgNova}` : "—"} />
+        <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
+          {damage.items.map((d) => (
+            <Tile key={d.label.en} label={d.label[locale]} value={d.value === null ? "—" : `≈ ${d.value}`} />
+          ))}
         </div>
-        <p className="mt-2 text-xs text-[var(--muted)]">{t.avgNote}.</p>
+        <p className="mt-2 text-xs text-[var(--muted)]">{damage.note[locale]}.</p>
       </Section>
 
       {/* Spells */}
       <Section title={t.spells}>
         <div className="space-y-5">
-          {GROUP_ORDER.map((group) => {
-            const picks = activeSpells.filter((p) => p.group === group);
+          {build.spellGroups.map((group) => {
+            const picks = activeSpells.filter((p) => p.group === group.key);
             if (!picks.length) return null;
             return (
-              <div key={group}>
+              <div key={group.key}>
                 <h3 className="font-display mb-2 font-bold text-[var(--accent-strong)]">
-                  {t.groups[group]} <span className="text-sm text-[var(--muted)]">({picks.length})</span>
+                  {group.label[locale]} <span className="text-sm text-[var(--muted)]">({picks.length})</span>
                 </h3>
                 <div className="space-y-1.5">
                   {picks.map((p) => {
@@ -511,7 +444,7 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
                       >
                         <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-3 py-2">
                           <span>
-                            <span className="font-semibold">{sp?.name ?? p.id}</span>
+                            <span className="font-semibold">{spellName(p.id)}</span>
                             <span className="ml-2 text-xs text-[var(--muted)]">
                               {sp ? (sp.level === 0 ? t.cantripShort : `${t.lvl} ${sp.level}`) : ""}
                               {sp?.castingTime ? ` · ${sp.castingTime}` : ""}
@@ -545,14 +478,14 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
                                   <dd className="inline">{sp.duration}</dd>
                                 </div>
                               </dl>
-                              <p className="whitespace-pre-line font-serif leading-relaxed">
-                                {sp.description}
-                              </p>
+                              <p className="whitespace-pre-line font-serif leading-relaxed">{sp.description}</p>
+                              <Link href={`/spells/${p.id}`} className="inline-block text-xs font-semibold text-[var(--accent)] underline">
+                                {t.open} →
+                              </Link>
                             </>
-                          ) : null}
-                          <Link href={`/spells/${p.id}`} className="inline-block text-xs font-semibold text-[var(--accent)] underline">
-                            {t.open} →
-                          </Link>
+                          ) : (
+                            <p className="text-xs text-[var(--muted)]">{t.notInCompendium}</p>
+                          )}
                         </div>
                       </details>
                     );
@@ -564,38 +497,42 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
         </div>
       </Section>
 
-      {/* Invocations */}
-      <Section title={`${t.invocations} (${activeInvocations.length})`}>
-        <ul className="space-y-2">
-          {activeInvocations.map((i) => (
-            <li
-              key={i.id}
-              className={`rounded-lg border px-3 py-2 text-sm ${
-                isNew(i) ? "border-[var(--accent)] bg-[var(--accent-soft)]" : "border-[var(--border)]"
-              }`}
-            >
-              <span className="font-semibold">{i.name[locale]}</span>
-              {isNew(i) ? <NewBadge label={t.new} /> : null}
-              <p className="mt-0.5 text-[var(--muted)]">{i.desc(s)[locale]}</p>
-            </li>
-          ))}
-        </ul>
-        {INVOCATIONS.filter((i) => i.to === level).map((i) => (
-          <p key={i.id} className="mt-2 text-xs text-[var(--muted)] line-through">
-            {i.name[locale]} ({t.removed})
-          </p>
-        ))}
-      </Section>
+      {/* Class options (e.g. invocations) */}
+      {build.options ? (
+        <Section title={`${build.options.title[locale]} (${activeOptions.length})`}>
+          <ul className="space-y-2">
+            {activeOptions.map((o) => (
+              <li
+                key={o.id}
+                className={`rounded-lg border px-3 py-2 text-sm ${
+                  isNew(o) ? "border-[var(--accent)] bg-[var(--accent-soft)]" : "border-[var(--border)]"
+                }`}
+              >
+                <span className="font-semibold">{o.name[locale]}</span>
+                {isNew(o) ? <NewBadge label={t.new} /> : null}
+                <p className="mt-0.5 text-[var(--muted)]">{o.desc(s)[locale]}</p>
+              </li>
+            ))}
+          </ul>
+          {build.options.items
+            .filter((o) => o.to === level)
+            .map((o) => (
+              <p key={o.id} className="mt-2 text-xs text-[var(--muted)] line-through">
+                {o.name[locale]} ({t.removed})
+              </p>
+            ))}
+        </Section>
+      ) : null}
 
       {/* Features */}
       <Section title={t.features}>
         <div className="space-y-4">
-          {SOURCE_ORDER.map((src) => {
-            const feats = activeFeatures.filter((f) => f.source === src);
+          {build.featureSources.map((src) => {
+            const feats = activeFeatures.filter((f) => f.source === src.key);
             if (!feats.length) return null;
             return (
-              <div key={src}>
-                <h3 className="font-display mb-2 font-bold text-[var(--accent-strong)]">{t.sources[src]}</h3>
+              <div key={src.key}>
+                <h3 className="font-display mb-2 font-bold text-[var(--accent-strong)]">{src.label[locale]}</h3>
                 <ul className="space-y-2">
                   {feats.map((f) => (
                     <li
@@ -619,7 +556,6 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
         </div>
       </Section>
 
-      {/* Gear */}
       <Section title={t.gear}>
         <ul className="list-disc space-y-1 pl-5 text-sm">
           {activeGear.map((g) => (
@@ -632,7 +568,7 @@ export function UndeadWarlockSheet({ locale, spells, initialLevel }: Props) {
       </Section>
 
       <p className="text-center">
-        <Link href="/undead-warlock" className="font-semibold text-[var(--accent)] underline">
+        <Link href={build.guideHref} className="font-semibold text-[var(--accent)] underline">
           {t.guide} →
         </Link>
       </p>

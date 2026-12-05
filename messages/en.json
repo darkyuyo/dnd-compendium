@@ -20,6 +20,7 @@
     "howToPlay": "How to play",
     "characterCreation": "Character creation",
     "undeadWarlock": "Undead warlock",
+    "lightCleric": "Morgoth, light cleric",
     "login": "Log in",
     "register": "Sign up",
     "logout": "Log out",
@@ -42,7 +43,8 @@
     "cta2": "Create a character",
     "howToPlayDesc": "The basics of a session: the table, rolls and combat.",
     "characterCreationDesc": "Step-by-step character creation with the 2024 rules.",
-    "undeadWarlockDesc": "Level 1–20 guide to an undead melee warlock: spells, turns and character sheet."
+    "undeadWarlockDesc": "Level 1–20 guide to an undead melee warlock: spells, turns and character sheet.",
+    "lightClericDesc": "Level 1–20 guide to Morgoth, tiefling cleric of Selûne: spells, turns and sheet."
   },
   "common": {
     "search": "Search…",
@@ -165,7 +167,9 @@
     "howToPlayTitle": "How to play",
     "characterCreationTitle": "Character creation",
     "undeadWarlockTitle": "Undead melee warlock",
-    "undeadWarlockSheetCta": "Open the interactive character sheet: every level from 1 to 20"
+    "undeadWarlockSheetCta": "Open the interactive character sheet: every level from 1 to 20",
+    "lightClericTitle": "Morgoth, light cleric",
+    "lightClericSheetCta": "Open Morgoth's interactive character sheet: every level from 1 to 20"
   },
   "login": {
     "title": "Private access",

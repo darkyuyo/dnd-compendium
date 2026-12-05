@@ -20,6 +20,7 @@
     "howToPlay": "Cómo jugar",
     "characterCreation": "Crear personaje",
     "undeadWarlock": "Brujo no muerto",
+    "lightCleric": "Morgoth, clérigo de la luz",
     "login": "Entrar",
     "register": "Registro",
     "logout": "Salir",
@@ -42,7 +43,8 @@
     "cta2": "Crear personaje",
     "howToPlayDesc": "Lo básico de una partida: la mesa, las tiradas y el combate.",
     "characterCreationDesc": "Paso a paso para crear tu personaje con las reglas de 2024.",
-    "undeadWarlockDesc": "Guía de nivel 1 a 20 de un brujo no muerto cuerpo a cuerpo: conjuros, turnos y hoja."
+    "undeadWarlockDesc": "Guía de nivel 1 a 20 de un brujo no muerto cuerpo a cuerpo: conjuros, turnos y hoja.",
+    "lightClericDesc": "Guía de nivel 1 a 20 de Morgoth, clérigo tiefling de Selûne: conjuros, turnos y hoja."
   },
   "common": {
     "search": "Buscar…",
@@ -165,7 +167,9 @@
     "howToPlayTitle": "Cómo jugar",
     "characterCreationTitle": "Crear personaje",
     "undeadWarlockTitle": "Brujo no muerto cuerpo a cuerpo",
-    "undeadWarlockSheetCta": "Abrir la hoja de personaje interactiva: todos los niveles del 1 al 20"
+    "undeadWarlockSheetCta": "Abrir la hoja de personaje interactiva: todos los niveles del 1 al 20",
+    "lightClericTitle": "Morgoth, clérigo de la luz",
+    "lightClericSheetCta": "Abrir la hoja de personaje interactiva de Morgoth: todos los niveles del 1 al 20"
   },
   "login": {
     "title": "Acceso privado",

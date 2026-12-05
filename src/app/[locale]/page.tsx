@@ -95,6 +95,12 @@ export default async function HomePage({ params }: Props) {
           icon: "sword",
           description: t("home.undeadWarlockDesc"),
         },
+        {
+          href: "/light-cleric",
+          title: t("nav.lightCleric"),
+          icon: "star",
+          description: t("home.lightClericDesc"),
+        },
       ],
     },
   ];

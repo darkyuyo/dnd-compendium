@@ -2,69 +2,23 @@
 // Pact of the Blade, Undead Patron). Everything the interactive sheet shows is
 // derived from these tables, so the guide and the sheet stay in step.
 
-export type Loc = { es: string; en: string };
-const L = (es: string, en: string): Loc => ({ es, en });
+import {
+  L,
+  asBuild,
+  modsOf,
+  pbFor,
+  signed,
+  type Ability,
+  type Attack,
+  type BaseStats,
+  type Feature,
+  type Gear,
+  type Loc,
+  type Option,
+  type SpellPick,
+} from "./common";
 
-export const ABILITIES = ["str", "dex", "con", "int", "wis", "cha"] as const;
-export type Ability = (typeof ABILITIES)[number];
-
-export const ABILITY_NAMES: Record<Ability, Loc> = {
-  str: L("Fuerza", "Strength"),
-  dex: L("Destreza", "Dexterity"),
-  con: L("Constitución", "Constitution"),
-  int: L("Inteligencia", "Intelligence"),
-  wis: L("Sabiduría", "Wisdom"),
-  cha: L("Carisma", "Charisma"),
-};
-
-export const ABILITY_ABBR: Record<Ability, Loc> = {
-  str: L("FUE", "STR"),
-  dex: L("DES", "DEX"),
-  con: L("CON", "CON"),
-  int: L("INT", "INT"),
-  wis: L("SAB", "WIS"),
-  cha: L("CAR", "CHA"),
-};
-
-export const SAVE_PROFICIENCIES: Ability[] = ["wis", "cha"];
-
-export const SKILLS: { key: string; name: Loc; ability: Ability; proficient: boolean }[] = [
-  { key: "acrobatics", name: L("Acrobacias", "Acrobatics"), ability: "dex", proficient: false },
-  { key: "arcana", name: L("Conocimiento arcano", "Arcana"), ability: "int", proficient: true },
-  { key: "athletics", name: L("Atletismo", "Athletics"), ability: "str", proficient: false },
-  { key: "deception", name: L("Engaño", "Deception"), ability: "cha", proficient: true },
-  { key: "history", name: L("Historia", "History"), ability: "int", proficient: false },
-  { key: "insight", name: L("Perspicacia", "Insight"), ability: "wis", proficient: false },
-  { key: "intimidation", name: L("Intimidación", "Intimidation"), ability: "cha", proficient: true },
-  { key: "investigation", name: L("Investigación", "Investigation"), ability: "int", proficient: false },
-  { key: "medicine", name: L("Medicina", "Medicine"), ability: "wis", proficient: false },
-  { key: "nature", name: L("Naturaleza", "Nature"), ability: "int", proficient: false },
-  { key: "perception", name: L("Percepción", "Perception"), ability: "wis", proficient: true },
-  { key: "performance", name: L("Interpretación", "Performance"), ability: "cha", proficient: false },
-  { key: "persuasion", name: L("Persuasión", "Persuasion"), ability: "cha", proficient: false },
-  { key: "religion", name: L("Religión", "Religion"), ability: "int", proficient: false },
-  { key: "sleight", name: L("Juego de manos", "Sleight of Hand"), ability: "dex", proficient: false },
-  { key: "stealth", name: L("Sigilo", "Stealth"), ability: "dex", proficient: false },
-  { key: "survival", name: L("Supervivencia", "Survival"), ability: "wis", proficient: true },
-  { key: "animal", name: L("Trato con animales", "Animal Handling"), ability: "wis", proficient: false },
-];
-
-export const modOf = (score: number) => Math.floor((score - 10) / 2);
-export const signed = (n: number) => (n >= 0 ? `+${n}` : `${n}`);
-
-export type Stats = {
-  level: number;
-  pb: number;
-  scores: Record<Ability, number>;
-  mods: Record<Ability, number>;
-  hp: number;
-  ac: number;
-  acNote: Loc;
-  initiative: number;
-  speed: Loc;
-  passivePerception: number;
-  spellDc: number;
-  spellAttack: number;
+export type Stats = BaseStats & {
   slotCount: number;
   slotLevel: number;
   preparedCount: number;
@@ -84,7 +38,7 @@ const INVOCATIONS_KNOWN = [1, 3, 3, 3, 5, 5, 6, 6, 7, 7, 7, 8, 8, 8, 9, 9, 9, 10
 const PREPARED = [2, 3, 4, 5, 6, 7, 8, 9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15];
 
 export function getStats(level: number): Stats {
-  const pb = 2 + Math.floor((level - 1) / 4);
+  const pb = pbFor(level);
   const scores: Record<Ability, number> = {
     str: 8,
     dex: level >= 4 ? 14 : 13,
@@ -93,7 +47,7 @@ export function getStats(level: number): Stats {
     wis: 12,
     cha: level >= 12 ? 20 : level >= 8 ? 18 : 17,
   };
-  const mods = Object.fromEntries(ABILITIES.map((a) => [a, modOf(scores[a])])) as Record<Ability, number>;
+  const mods = modsOf(scores);
   const hp =
     8 + 5 * (level - 1) + mods.con * level + (level >= 7 ? 2 * level : 0) + (level >= 19 ? 40 : 0);
 
@@ -136,6 +90,7 @@ export function getStats(level: number): Stats {
     passivePerception: 10 + mods.wis + pb,
     spellDc: 8 + pb + mods.cha,
     spellAttack: pb + mods.cha,
+    slots: [{ level: slotLevel, count: slotCount }],
     slotCount,
     slotLevel,
     preparedCount: PREPARED[level - 1],
@@ -152,19 +107,7 @@ export function getStats(level: number): Stats {
   };
 }
 
-type Timed = { id: string; from: number; to?: number };
-export const isActive = (item: Timed, level: number) =>
-  item.from <= level && (item.to === undefined || level < item.to);
-
-export type FeatureSource = "species" | "background" | "class" | "subclass" | "feat";
-
-export type Feature = Timed & {
-  source: FeatureSource;
-  name: Loc;
-  desc: (s: Stats) => Loc;
-};
-
-export const FEATURES: Feature[] = [
+const FEATURES: Feature<Stats>[] = [
   // Species: Reborn
   {
     id: "escaped-death",
@@ -458,9 +401,7 @@ export const FEATURES: Feature[] = [
   },
 ];
 
-export type Invocation = Timed & { name: Loc; desc: (s: Stats) => Loc };
-
-export const INVOCATIONS: Invocation[] = [
+const INVOCATIONS: Option<Stats>[] = [
   {
     id: "pact-blade",
     from: 1,
@@ -562,10 +503,7 @@ export const INVOCATIONS: Invocation[] = [
   },
 ];
 
-export type SpellGroup = "cantrip" | "prepared" | "patron" | "arcanum" | "feature";
-export type SpellPick = Timed & { group: SpellGroup; why: Loc };
-
-export const SPELL_PICKS: SpellPick[] = [
+const SPELL_PICKS: SpellPick[] = [
   // Cantrips
   { id: "descarga-sobrenatural", from: 1, group: "cantrip", why: L("Ataque a distancia para voladores o enemigos fuera de alcance.", "Ranged attack for flyers or enemies out of reach.") },
   { id: "tanido-por-los-muertos", from: 1, group: "cantrip", why: L("Salvación de Sabiduría contra enemigos con CA alta.", "Wisdom save against high-AC enemies.") },
@@ -608,11 +546,7 @@ export const SPELL_PICKS: SpellPick[] = [
   { id: "presciencia", from: 17, group: "arcanum", why: L("Nivel 9: ventaja en todo durante 8 horas.", "Level 9: advantage on everything for 8 hours.") },
 ];
 
-export const SPELL_SLUGS = SPELL_PICKS.map((p) => p.id);
-
-export type Gear = Timed & { name: Loc };
-
-export const GEAR: Gear[] = [
+const GEAR: Gear[] = [
   { id: "studded", from: 1, to: 4, name: L("Armadura de cuero tachonado", "Studded leather armor") },
   { id: "scale", from: 4, to: 9, name: L("Cota de escamas o coraza", "Scale mail or breastplate") },
   { id: "half-plate", from: 9, name: L("Media armadura", "Half plate") },
@@ -622,9 +556,7 @@ export const GEAR: Gear[] = [
   { id: "pack", from: 1, name: L("Paquete de explorador, canalizador arcano, raciones, cuerda y antorchas", "Explorer's pack, arcane focus, rations, rope and torches") },
 ];
 
-export type Attack = { name: Loc; hit: Loc; damage: Loc; notes: Loc };
-
-export function getAttacks(s: Stats): Attack[] {
+function getAttacks(s: Stats): Attack[] {
   const atk = L(signed(s.spellAttack), signed(s.spellAttack));
   const list: Attack[] = [
     {
@@ -678,7 +610,7 @@ export function getAttacks(s: Stats): Attack[] {
   return list;
 }
 
-export const LEVEL_TIPS: Loc[] = [
+const LEVEL_TIPS: Loc[] = [
   L("Conjura la espada antes del combate. Maleficio sobre el enemigo más duro y deja que el guerrero reciba los primeros golpes.", "Conjure your sword before combat. Hex the toughest enemy and let the fighter take the first hits."),
   L("Armadura de sombras te da CA 14 gratis. Usa Astucia mágica tras un combate duro si no podéis descansar.", "Armor of Shadows gives you AC 14 for free. Use Magical Cunning after a hard fight if you can't rest."),
   L("Alterna Maleficio y Forma del terror como acción adicional. Un enemigo asustado tiene desventaja al atacarte.", "Alternate Hex and Form of Dread as your bonus action. A frightened enemy has disadvantage attacking you."),
@@ -700,3 +632,54 @@ export const LEVEL_TIPS: Loc[] = [
   L("Don de la fortaleza: +40 PG. Superas los 250 PG.", "Boon of Fortitude: +40 HP. You exceed 250 HP."),
   L("Astucia mágica recupera todos los espacios: hasta 8 espacios de nivel 5 entre descansos largos.", "Magical Cunning restores all slots: up to 8 level 5 slots between long rests."),
 ];
+
+export const undeadWarlockBuild = asBuild<Stats>({
+  id: "undead-warlock",
+  guideHref: "/undead-warlock",
+  title: L("Hoja interactiva: brujo no muerto", "Interactive sheet: undead warlock"),
+  subtitle: L(
+    "Renacido · Brujo (Patrón no muerto) · Trasfondo Atormentado · Pacto del filo",
+    "Reborn · Warlock (Undead Patron) · Haunted One background · Pact of the Blade",
+  ),
+  hitDie: 8,
+  saveProficiencies: ["wis", "cha"] as Ability[],
+  skillProficiencies: ["arcana", "deception", "intimidation", "perception", "survival"],
+  getStats,
+  resources: (s) => [
+    {
+      label: L("Forma del terror", "Form of Dread"),
+      value: s.formUses ? String(s.formUses) : "—",
+      sub: s.formUses ? L(`usos · 1d10+${s.level}`, `uses · 1d10+${s.level}`) : undefined,
+    },
+  ],
+  features: FEATURES,
+  featureSources: [
+    { key: "class", label: L("Brujo", "Warlock") },
+    { key: "subclass", label: L("Patrón no muerto", "Undead Patron") },
+    { key: "species", label: L("Especie: Renacido", "Species: Reborn") },
+    { key: "background", label: L("Trasfondo", "Background") },
+    { key: "feat", label: L("Dotes", "Feats") },
+  ],
+  options: { title: L("Invocaciones", "Invocations"), items: INVOCATIONS },
+  spellGroups: [
+    { key: "cantrip", label: L("Trucos", "Cantrips") },
+    { key: "prepared", label: L("Conjuros preparados", "Prepared spells") },
+    { key: "patron", label: L("Conjuros del patrón (siempre preparados)", "Patron spells (always prepared)") },
+    { key: "arcanum", label: L("Arcanum místico (1/descanso largo)", "Mystic Arcanum (1/long rest)") },
+    { key: "feature", label: L("Por rasgo de clase", "From a class feature") },
+  ],
+  spellPicks: SPELL_PICKS,
+  gear: GEAR,
+  getAttacks,
+  damage: (s) => ({
+    items: [
+      { label: L("Turno normal", "Normal turn"), value: s.avgTurn },
+      { label: L("Con Castigo arcano", "With Eldritch Smite"), value: s.smiteDice ? s.avgNova : null },
+    ],
+    note: L(
+      "Media si aciertan todos los ataques, con Maleficio activo",
+      "Average if every attack hits, with Hex active",
+    ),
+  }),
+  tips: LEVEL_TIPS,
+});
