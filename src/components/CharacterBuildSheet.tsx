@@ -186,6 +186,7 @@ export function CharacterBuildSheet({ buildId, locale, spells, initialLevel }: P
   const attacks = build.getAttacks(s);
   const damage = build.damage(s);
   const isNew = (item: { from: number }) => item.from === level;
+  const hasMagic = s.slots.length > 0 || build.spellPicks.length > 0;
 
   const news = useMemo(() => {
     const items: string[] = [];
@@ -356,7 +357,8 @@ export function CharacterBuildSheet({ buildId, locale, spells, initialLevel }: P
             </p>
           </Section>
 
-          <Section title={t.magic}>
+          {hasMagic ? (
+            <Section title={t.magic}>
             <div className="grid grid-cols-2 gap-2">
               <Tile label={t.dc} value={s.spellDc} />
               <Tile label={t.spellAtk} value={signed(s.spellAttack)} />
@@ -384,7 +386,8 @@ export function CharacterBuildSheet({ buildId, locale, spells, initialLevel }: P
                 );
               })}
             </div>
-          </Section>
+            </Section>
+          ) : null}
         </div>
       </div>
 
@@ -422,6 +425,7 @@ export function CharacterBuildSheet({ buildId, locale, spells, initialLevel }: P
       </Section>
 
       {/* Spells */}
+      {build.spellPicks.length ? (
       <Section title={t.spells}>
         <div className="space-y-5">
           {build.spellGroups.map((group) => {
@@ -496,6 +500,7 @@ export function CharacterBuildSheet({ buildId, locale, spells, initialLevel }: P
           })}
         </div>
       </Section>
+      ) : null}
 
       {/* Class options (e.g. invocations) */}
       {build.options ? (

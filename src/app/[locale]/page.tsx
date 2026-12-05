@@ -101,6 +101,12 @@ export default async function HomePage({ params }: Props) {
           icon: "star",
           description: t("home.lightClericDesc"),
         },
+        {
+          href: "/zealot-barbarian",
+          title: t("nav.zealotBarbarian"),
+          icon: "claw",
+          description: t("home.zealotBarbarianDesc"),
+        },
       ],
     },
   ];
