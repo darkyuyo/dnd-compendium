@@ -374,7 +374,7 @@ const SPELL_PICKS: SpellPick[] = [
   { id: "toque-helado", from: 1, group: "species", why: L("Truco del legado ctónico: impide curarse al objetivo.", "Chthonic legacy cantrip: stops the target from healing.") },
   { id: "taumaturgia", from: 1, group: "species", why: L("Voz atronadora, llamas que parpadean: perfecto para sermones.", "Booming voice, flickering flames: perfect for sermons.") },
   { id: "falsa-vida", from: 3, group: "species", why: L("PG temporales gratis una vez al día.", "Free temporary HP once per day.") },
-  { id: "rayo-debilitador", from: 5, group: "species", why: L("Reduce a la mitad el daño de un bruto (1 vez gratis al día).", "Halves a brute's damage (once free per day).") },
+  { id: "rayo-debilitador", from: 5, group: "species", why: L("Un bruto resta 1d8 a su daño y tiene desventaja en Fuerza (1 vez gratis al día).", "A brute subtracts 1d8 from its damage and has disadvantage on Strength (once free per day).") },
   // Prepared (what Morgoth has at level 5, then additions)
   { id: "bendicion", from: 1, group: "prepared", why: L("+1d4 a ataques y salvaciones de 3 aliados. El mejor conjuro de nivel 1 en peleas difíciles.", "+1d4 to attacks and saves for 3 allies. The best level 1 spell in hard fights.") },
   { id: "palabra-de-curacion", from: 1, group: "prepared", why: L("Curación a distancia con acción adicional: levanta a quien caiga.", "Ranged bonus-action healing: picks up whoever drops.") },
