@@ -167,6 +167,7 @@ export function CharacterSheetEditor({
   const [sheet, setSheet] = useState(() => normalizeCharacterSheet(initial));
   const [tab, setTab] = useState<"combat" | "magic">("combat");
   const [message, setMessage] = useState("");
+  const [photoStatus, setPhotoStatus] = useState("");
   const [picker, setPicker] = useState<PickerState>(null);
 
   const update = <K extends keyof CharacterSheet>(key: K, value: CharacterSheet[K]) => {
@@ -180,20 +181,23 @@ export function CharacterSheetEditor({
 
   async function onPhoto(file: File | null) {
     if (!file) return;
+    setPhotoStatus("Subiendo foto…");
     const form = new FormData();
-    form.append("photo", file);
+    // Shrink big images in the browser so they fit the server limit (2 MB).
+    form.append("photo", await shrinkImage(file));
     const res = await fetch(`/api/characters/${sheet.id}/photo`, {
       method: "POST",
       body: form,
     });
     if (!res.ok) {
-      setMessage("Error al subir la foto");
+      const data = await res.json().catch(() => null);
+      setPhotoStatus(`Error al subir la foto${data?.error ? `: ${data.error}` : ""}`);
       return;
     }
     const data = await res.json();
     // Take only the new photo so edits made meanwhile are kept.
     setSheet((s) => ({ ...s, photoUrl: data.photoUrl }));
-    setMessage("Foto actualizada");
+    setPhotoStatus("Foto actualizada");
   }
 
   async function removeCharacter() {
@@ -788,6 +792,9 @@ export function CharacterSheetEditor({
                   onChange={(e) => onPhoto(e.target.files?.[0] ?? null)}
                   className="text-sm"
                 />
+                {photoStatus ? (
+                  <p className="mt-1 text-sm text-[var(--muted)]">{photoStatus}</p>
+                ) : null}
                 <Field label="Notas de aspecto" className="mt-3">
                   <textarea className={`${inputClass()} min-h-20`} value={sheet.appearance} onChange={(e) => update("appearance", e.target.value)} />
                 </Field>
@@ -897,4 +904,30 @@ export function CharacterSheetEditor({
       ) : null}
     </div>
   );
+}
+
+const PHOTO_MAX_BYTES = 1.5 * 1024 * 1024;
+const PHOTO_MAX_SIDE = 1600;
+
+/** Re-encode an image as JPEG (max 1600 px) when it is too big to upload. */
+async function shrinkImage(file: File): Promise<File> {
+  if (file.size <= PHOTO_MAX_BYTES || file.type === "image/gif") return file;
+  try {
+    const bitmap = await createImageBitmap(file);
+    const scale = Math.min(1, PHOTO_MAX_SIDE / Math.max(bitmap.width, bitmap.height));
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.round(bitmap.width * scale);
+    canvas.height = Math.round(bitmap.height * scale);
+    canvas.getContext("2d")?.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    bitmap.close();
+    for (const quality of [0.88, 0.75, 0.6]) {
+      const blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, "image/jpeg", quality));
+      if (blob && blob.size <= PHOTO_MAX_BYTES) {
+        return new File([blob], file.name.replace(/.w+$/, "") + ".jpg", { type: "image/jpeg" });
+      }
+    }
+  } catch {
+    // Fall through: the server reports the size error.
+  }
+  return file;
 }
