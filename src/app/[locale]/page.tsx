@@ -113,6 +113,12 @@ export default async function HomePage({ params }: Props) {
           icon: "spark",
           description: t("home.fiendWarlockDesc"),
         },
+        {
+          href: "/shadow-sorcerer",
+          title: t("nav.shadowSorcerer"),
+          icon: "crest",
+          description: t("home.shadowSorcererDesc"),
+        },
       ],
     },
   ];

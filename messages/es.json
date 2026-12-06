@@ -23,6 +23,7 @@
     "lightCleric": "Morgoth, clérigo de la luz",
     "zealotBarbarian": "Dave, bárbaro fanático",
     "fiendWarlock": "Sylphiette, bruja infernal",
+    "shadowSorcerer": "Nim, hechicero sombrío",
     "login": "Entrar",
     "register": "Registro",
     "logout": "Salir",
@@ -48,7 +49,8 @@
     "undeadWarlockDesc": "Guía de nivel 1 a 20 de un brujo no muerto cuerpo a cuerpo: conjuros, turnos y hoja.",
     "lightClericDesc": "Guía de nivel 1 a 20 de Morgoth, clérigo tiefling de Selûne: conjuros, turnos y hoja.",
     "zealotBarbarianDesc": "Guía de nivel 1 a 20 de Dave, goliat bárbaro de la senda del fanático: revisión de la ficha, turnos y hoja.",
-    "fiendWarlockDesc": "Guía de nivel 1 a 20 de Sylphiette, elfa drow bruja del patrón infernal con pacto del filo: revisión de la ficha, conjuros, turnos y hoja."
+    "fiendWarlockDesc": "Guía de nivel 1 a 20 de Sylphiette, elfa drow bruja del patrón infernal con pacto del filo: revisión de la ficha, conjuros, turnos y hoja.",
+    "shadowSorcererDesc": "Guía de nivel 1 a 20 de Nim Sanizh, gnomo de los bosques hechicero de la hechicería sombría: revisión de la ficha, conjuros, metamagia, turnos y hoja."
   },
   "common": {
     "search": "Buscar…",
@@ -175,9 +177,11 @@
     "lightClericTitle": "Morgoth, clérigo de la luz",
     "zealotBarbarianTitle": "Dave, bárbaro fanático",
     "fiendWarlockTitle": "Sylphiette, bruja infernal",
+    "shadowSorcererTitle": "Nim, hechicero sombrío",
     "lightClericSheetCta": "Abrir la hoja de personaje interactiva de Morgoth: todos los niveles del 1 al 20",
     "zealotBarbarianSheetCta": "Abrir la hoja de personaje interactiva de Dave: todos los niveles del 1 al 20",
-    "fiendWarlockSheetCta": "Abrir la hoja de personaje interactiva de Sylphiette: todos los niveles del 1 al 20"
+    "fiendWarlockSheetCta": "Abrir la hoja de personaje interactiva de Sylphiette: todos los niveles del 1 al 20",
+    "shadowSorcererSheetCta": "Abrir la hoja de personaje interactiva de Nim: todos los niveles del 1 al 20"
   },
   "login": {
     "title": "Acceso privado",
