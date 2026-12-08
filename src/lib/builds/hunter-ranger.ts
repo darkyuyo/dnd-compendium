@@ -1,6 +1,6 @@
 // Level-by-level data for Thoñoron: Human ranger of the Hunter subclass, Haunted
-// One background, archer. Levels 1–4 follow the character the player already
-// built; 5–20 are the guide's recommendations.
+// One background, archer. Levels 1–5 follow the character the player already
+// built; 6–20 are the guide's recommendations.
 
 import {
   L,
