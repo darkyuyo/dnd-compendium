@@ -323,14 +323,15 @@ export function CharacterBuildSheet({ buildId, locale, spells, initialLevel }: P
           <ul className="grid grid-cols-1 gap-x-4 text-sm sm:grid-cols-2">
             {SKILLS.map((sk) => {
               const proficient = build.skillProficiencies.includes(sk.key);
+              const expert = build.skillExpertise?.some((e) => e.key === sk.key && e.from <= level) ?? false;
               return (
                 <li key={sk.key} className="flex justify-between border-b border-dotted border-[var(--border)] py-0.5">
                   <span className={proficient ? "font-semibold" : ""}>
-                    {proficient ? "● " : "○ "}
+                    {expert ? "◆ " : proficient ? "● " : "○ "}
                     {sk.name[locale]} <span className="text-xs text-[var(--muted)]">({ABILITY_ABBR[sk.ability][locale]})</span>
                   </span>
                   <span className={proficient ? "font-bold text-[var(--accent)]" : ""}>
-                    {signed(s.mods[sk.ability] + (proficient ? s.pb : 0))}
+                    {signed(s.mods[sk.ability] + (expert ? 2 * s.pb : proficient ? s.pb : 0))}
                   </span>
                 </li>
               );

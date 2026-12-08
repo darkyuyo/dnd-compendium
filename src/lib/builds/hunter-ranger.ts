@@ -59,10 +59,10 @@ export function getStats(level: number): Stats {
   const pb = pbFor(level);
   const scores: Record<Ability, number> = {
     str: 12,
-    dex: level >= 19 ? 21 : level >= 16 ? 20 : level >= 12 ? 19 : level >= 8 ? 18 : level >= 4 ? 16 : 14,
+    dex: level >= 19 ? 21 : level >= 16 ? 20 : level >= 12 ? 18 : level >= 8 ? 16 : level >= 4 ? 15 : 14,
     con: 13,
     int: 8,
-    wis: level >= 16 ? 16 : 15,
+    wis: 15,
     cha: 10,
   };
   const mods = modsOf(scores);
@@ -185,7 +185,7 @@ const FEATURES: Feature<Stats>[] = [
     from: 9,
     source: "class",
     name: L("Pericia", "Expertise"),
-    desc: () => L("Pericia en dos habilidades más: Supervivencia y Sigilo.", "Expertise in two more skills: Survival and Stealth."),
+    desc: () => L("Pericia en dos habilidades más: Supervivencia y Acrobacias (solo puedes elegir habilidades en las que ya eres competente).", "Expertise in two more skills: Survival and Acrobatics (you can only pick skills you're already proficient in)."),
   },
   {
     id: "tireless",
@@ -352,40 +352,40 @@ const FEATURES: Feature<Stats>[] = [
       ),
   },
   {
-    id: "asi-4",
+    id: "crossbow-expert",
     from: 4,
     source: "feat",
-    name: L("Mejora de característica", "Ability Score Improvement"),
+    name: L("Experto en ballestas", "Crossbow Expert"),
     desc: () =>
       L(
-        "+2 Destreza (14 → 16): +1 al ataque, al daño y a la iniciativa. Sustituye a Experto en ballestas, que no hace nada con el arco largo.",
-        "+2 Dexterity (14 → 16): +1 to hit, damage and initiative. Replaces Crossbow Expert, which does nothing with a longbow.",
+        "+1 Destreza (14 → 15). Ignoras la recarga de las ballestas y disparas con ellas sin desventaja con un enemigo al lado. Con el arco largo no hace nada: compra una ballesta de mano para cuando te rodeen.",
+        "+1 Dexterity (14 → 15). Ignore the Loading property of crossbows and shoot them without disadvantage with an enemy next to you. It does nothing with a longbow: buy a hand crossbow for when you're surrounded.",
       ),
   },
   {
-    id: "asi-8",
-    from: 8,
-    source: "feat",
-    name: L("Mejora de característica", "Ability Score Improvement"),
-    desc: () => L("+2 Destreza (16 → 18).", "+2 Dexterity (16 → 18)."),
-  },
-  {
     id: "sharpshooter",
-    from: 12,
+    from: 8,
     source: "feat",
     name: L("Tirador de primera", "Sharpshooter"),
     desc: () =>
       L(
-        "+1 Destreza (18 → 19). Ignoras la cobertura media y de tres cuartos, disparas cuerpo a cuerpo sin desventaja y a larga distancia sin desventaja.",
-        "+1 Dexterity (18 → 19). Ignore half and three-quarters cover, shoot in melee without disadvantage and at long range without disadvantage.",
+        "+1 Destreza (15 → 16). Ignoras la cobertura media y de tres cuartos, disparas cuerpo a cuerpo sin desventaja (ahora también con el arco) y a larga distancia sin desventaja.",
+        "+1 Dexterity (15 → 16). Ignore half and three-quarters cover, shoot in melee without disadvantage (now with the bow too) and at long range without disadvantage.",
       ),
+  },
+  {
+    id: "asi-12",
+    from: 12,
+    source: "feat",
+    name: L("Mejora de característica", "Ability Score Improvement"),
+    desc: () => L("+2 Destreza (16 → 18).", "+2 Dexterity (16 → 18)."),
   },
   {
     id: "asi-16",
     from: 16,
     source: "feat",
     name: L("Mejora de característica", "Ability Score Improvement"),
-    desc: () => L("+1 Destreza (19 → 20) y +1 Sabiduría (15 → 16).", "+1 Dexterity (19 → 20) and +1 Wisdom (15 → 16)."),
+    desc: () => L("+2 Destreza (18 → 20).", "+2 Dexterity (18 → 20)."),
   },
   {
     id: "boon-19",
@@ -465,6 +465,19 @@ function getAttacks(s: Stats): Attack[] {
         `${s.attacks} attack(s). Range 150/600 ft. Slow.${mark.en}${s.level >= 3 ? ", +1d8 Colossus Slayer 1/turn" : ""}`,
       ),
     },
+    ...(s.level >= 4
+      ? [
+          {
+            name: L("Ballesta de mano (Experto en ballestas)", "Hand crossbow (Crossbow Expert)"),
+            hit: L(bow, bow),
+            damage: L(`1d6 + ${s.mods.dex} perforante`, `1d6 + ${s.mods.dex} piercing`),
+            notes: L(
+              "Alcance 9/36 m. Sin recarga y sin desventaja con un enemigo al lado: úsala cuando te rodeen (75 po)",
+              "Range 30/120 ft. No Loading and no disadvantage with an enemy next to you: use it when surrounded (75 GP)",
+            ),
+          },
+        ]
+      : []),
     {
       name: L("Espada corta", "Shortsword"),
       hit: L(finesse, finesse),
@@ -496,19 +509,19 @@ const LEVEL_TIPS: Loc[] = [
   L("Marca del cazador (gratis) y flechas desde lejos. Alerta: casi siempre actúas primero.", "Hunter's Mark (free) and arrows from range. Alert: you almost always act first."),
   L("Tiro con arco (+2) y pericia en Percepción.", "Archery (+2) and Expertise in Perception."),
   L("Cazador: Azote de colosos, +1d8 a enemigos heridos.", "Hunter: Colossus Slayer, +1d8 against hurt enemies."),
-  L("Destreza 16: +1 al ataque y al daño.", "Dexterity 16: +1 to hit and damage."),
+  L("Experto en ballestas: Destreza 15 y, con una ballesta de mano, disparas aunque tengas un enemigo al lado.", "Crossbow Expert: Dexterity 15 and, with a hand crossbow, you shoot even with an enemy next to you."),
   L("Ataque adicional: dos flechas por turno. Espacios de nivel 2.", "Extra Attack: two arrows a turn. Level 2 slots."),
   L("Errante: 12 m de velocidad y trepas y nadas.", "Roving: 40 ft. speed and you climb and swim."),
   L("Defensa contra ataques múltiples.", "Multiattack Defense."),
-  L("Destreza 18 y media armadura: CA 17.", "Dexterity 18 and half plate: AC 17."),
-  L("Espacios de nivel 3 y pericia en Supervivencia y Sigilo.", "Level 3 slots and Expertise in Survival and Stealth."),
+  L("Tirador de primera: Destreza 16, ignoras la cobertura y disparas el arco cuerpo a cuerpo. Media armadura: CA 17.", "Sharpshooter: Dexterity 16, ignore cover and shoot the bow in melee. Half plate: AC 17."),
+  L("Espacios de nivel 3 y pericia en Supervivencia y Acrobacias.", "Level 3 slots and Expertise in Survival and Acrobatics."),
   L("Infatigable: PG temporales y menos cansancio.", "Tireless: temporary HP and less exhaustion."),
   L("El cazador experto y la presa: la marca daña a dos enemigos.", "Superior Hunter's Prey: the mark damages two enemies."),
-  L("Tirador de primera: ignoras la cobertura y disparas cuerpo a cuerpo.", "Sharpshooter: ignore cover and shoot in melee."),
+  L("Destreza 18: +1 al ataque y al daño.", "Dexterity 18: +1 to hit and damage."),
   L("Cazador persistente: el daño no rompe tu marca.", "Relentless Hunter: damage can't break your mark."),
   L("Velo de la naturaleza: invisible con acción adicional.", "Nature's Veil: invisible as a bonus action."),
   L("Defensa de cazador experto: resistencia como reacción.", "Superior Hunter's Defense: resistance as a reaction."),
-  L("Destreza 20 y Sabiduría 16.", "Dexterity 20 and Wisdom 16."),
+  L("Destreza 20.", "Dexterity 20."),
   L("Cazador preciso: ventaja contra tu presa. Carcaj veloz.", "Precise Hunter: advantage against your prey. Swift Quiver."),
   L("Sentidos salvajes: visión ciega 9 m.", "Feral Senses: 30-ft. blindsight."),
   L("Don de la pericia en combate: un fallo por turno se vuelve acierto.", "Boon of Combat Prowess: one miss a turn becomes a hit."),
@@ -523,6 +536,11 @@ export const hunterRangerBuild = asBuild<Stats>({
   hitDie: 10,
   saveProficiencies: ["str", "dex"] as Ability[],
   skillProficiencies: ["arcana", "survival", "perception", "athletics", "animal", "acrobatics"],
+  skillExpertise: [
+    { key: "perception", from: 2 },
+    { key: "survival", from: 9 },
+    { key: "acrobatics", from: 9 },
+  ],
   getStats,
   resources: (s) => [
     { label: L("Marca del cazador", "Hunter's Mark"), value: String(s.markUses), sub: L("gratis/día", "free/day") },

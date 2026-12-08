@@ -109,6 +109,8 @@ export type Build<S extends BaseStats = BaseStats> = {
   hitDie: number;
   saveProficiencies: Ability[];
   skillProficiencies: string[];
+  /** Skills with Expertise (double proficiency) and the level they gain it. */
+  skillExpertise?: { key: string; from: number }[];
   getStats: (level: number) => S;
   /** Extra tiles for the combat block (class resources, etc.). */
   resources: (s: S) => StatTile[];

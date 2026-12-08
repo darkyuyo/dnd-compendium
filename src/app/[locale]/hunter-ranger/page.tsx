@@ -17,7 +17,7 @@ export default async function HunterRangerPage({ params }: Props) {
     <div className="mx-auto max-w-3xl space-y-4 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-sm">
       <p className="sr-only">{messages("hunterRangerTitle")}</p>
       <Link
-        href="/hunter-ranger/sheet"
+        href="/hunter-ranger/sheet?level=5"
         className="flex items-center justify-between gap-3 rounded-lg border-2 border-[var(--gold)] bg-[var(--gold-soft)] px-4 py-3 font-semibold text-[var(--accent-strong)] hover:border-[var(--accent)]"
       >
         <span>{messages("hunterRangerSheetCta")}</span>
