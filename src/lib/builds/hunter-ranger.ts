@@ -1,6 +1,7 @@
 // Level-by-level data for Thoñoron: Human ranger of the Hunter subclass, Haunted
-// One background, archer. Levels 1–5 follow the character the player already
-// built; 6–20 are the guide's recommendations.
+// One background, archer. Levels 1–5 follow the character the player built, with
+// the creation fixed (standard array with DEX 15, Haunted One +2 WIS +1 CON) and
+// his real spells; 6–20 are the guide's recommendations.
 
 import {
   L,
@@ -59,10 +60,10 @@ export function getStats(level: number): Stats {
   const pb = pbFor(level);
   const scores: Record<Ability, number> = {
     str: 12,
-    dex: level >= 19 ? 21 : level >= 16 ? 20 : level >= 12 ? 18 : level >= 8 ? 16 : level >= 4 ? 15 : 14,
-    con: 13,
+    dex: level >= 19 ? 21 : level >= 12 ? 20 : level >= 8 ? 18 : level >= 4 ? 16 : 15,
+    con: 14,
     int: 8,
-    wis: 15,
+    wis: level >= 16 ? 18 : 16,
     cha: 10,
   };
   const mods = modsOf(scores);
@@ -358,34 +359,30 @@ const FEATURES: Feature<Stats>[] = [
     name: L("Experto en ballestas", "Crossbow Expert"),
     desc: () =>
       L(
-        "+1 Destreza (14 → 15). Ignoras la recarga de las ballestas y disparas con ellas sin desventaja con un enemigo al lado. Con el arco largo no hace nada: compra una ballesta de mano para cuando te rodeen.",
-        "+1 Dexterity (14 → 15). Ignore the Loading property of crossbows and shoot them without disadvantage with an enemy next to you. It does nothing with a longbow: buy a hand crossbow for when you're surrounded.",
+        "+1 Destreza (15 → 16). Ignoras la recarga de las ballestas y disparas con ellas sin desventaja con un enemigo al lado. Con el arco largo no hace nada: compra una ballesta de mano para cuando te rodeen.",
+        "+1 Dexterity (15 → 16). Ignore the Loading property of crossbows and shoot them without disadvantage with an enemy next to you. It does nothing with a longbow: buy a hand crossbow for when you're surrounded.",
       ),
   },
   {
-    id: "sharpshooter",
+    id: "asi-8",
     from: 8,
     source: "feat",
-    name: L("Tirador de primera", "Sharpshooter"),
-    desc: () =>
-      L(
-        "+1 Destreza (15 → 16). Ignoras la cobertura media y de tres cuartos, disparas cuerpo a cuerpo sin desventaja (ahora también con el arco) y a larga distancia sin desventaja.",
-        "+1 Dexterity (15 → 16). Ignore half and three-quarters cover, shoot in melee without disadvantage (now with the bow too) and at long range without disadvantage.",
-      ),
+    name: L("Mejora de característica", "Ability Score Improvement"),
+    desc: () => L("+2 Destreza (16 → 18).", "+2 Dexterity (16 → 18)."),
   },
   {
     id: "asi-12",
     from: 12,
     source: "feat",
     name: L("Mejora de característica", "Ability Score Improvement"),
-    desc: () => L("+2 Destreza (16 → 18).", "+2 Dexterity (16 → 18)."),
+    desc: () => L("+2 Destreza (18 → 20).", "+2 Dexterity (18 → 20)."),
   },
   {
     id: "asi-16",
     from: 16,
     source: "feat",
     name: L("Mejora de característica", "Ability Score Improvement"),
-    desc: () => L("+2 Destreza (18 → 20).", "+2 Dexterity (18 → 20)."),
+    desc: () => L("+2 Sabiduría (16 → 18): mejor CD de conjuros y Percepción.", "+2 Wisdom (16 → 18): better spell DC and Perception."),
   },
   {
     id: "boon-19",
@@ -424,14 +421,15 @@ const MASTERIES: Option<Stats>[] = [
 ];
 
 const SPELL_PICKS: SpellPick[] = [
-  { id: "marca-del-cazador", from: 1, group: "favored", why: L("Tu conjuro base: +1d6 de fuerza en cada flecha. Gratis varias veces al día.", "Your staple spell: +1d6 force on every arrow. Free several times a day.") },
-  { id: "curar-heridas", from: 1, group: "prepared", why: L("Curación de emergencia para ti o un aliado.", "Emergency healing for you or an ally.") },
-  { id: "golpe-apresador", from: 1, group: "prepared", why: L("Enreda a un enemigo que se acerque. Ojo: concentración, como Marca del cazador.", "Restrains an enemy that gets close. Careful: concentration, like Hunter's Mark.") },
-  { id: "buenas-bayas", from: 2, group: "prepared", why: L("Comida y curación para el grupo en viajes largos.", "Food and healing for the party on long journeys.") },
-  { id: "tormenta-de-espinas", from: 3, group: "prepared", why: L("Acción adicional al acertar: daño en área alrededor del objetivo, sin concentración.", "Bonus action on a hit: area damage around the target, no concentration.") },
-  { id: "zancada-prodigiosa", from: 4, group: "prepared", why: L("+3 m de velocidad durante 1 hora, sin concentración.", "+10 ft. speed for 1 hour, no concentration.") },
-  { id: "pasar-sin-rastro", from: 5, group: "prepared", why: L("+10 a Sigilo para todo el grupo.", "+10 Stealth for the whole party.") },
-  { id: "restablecimiento-menor", from: 7, group: "prepared", why: L("Quita cegado, ensordecido, paralizado o envenenado.", "Removes Blinded, Deafened, Paralyzed or Poisoned.") },
+  { id: "marca-del-cazador", from: 1, group: "favored", why: L("Tu conjuro base: +1d6 de fuerza en cada flecha. Gratis varias veces al día. Concentración, hasta 1 hora.", "Your staple spell: +1d6 force on every arrow. Free several times a day. Concentration, up to 1 hour.") },
+  { id: "golpe-apresador", from: 1, group: "prepared", why: L("Lo tienes. Apresa al enemigo y le hace 1d6 cada turno, pero es concentración: no lo uses con la marca puesta.", "You have it. Restrains the enemy and deals 1d6 a turn, but it's concentration: don't use it while the mark is up.") },
+  { id: "buenas-bayas", from: 1, group: "prepared", why: L("Lo tienes. Comida para el grupo y 10 PG repartidos; lánzalo antes de dormir.", "You have it. Food for the party and 10 HP spread out; cast it before sleeping.") },
+  { id: "tormenta-de-espinas", from: 2, group: "prepared", why: L("Lo tienes. Tu mejor conjuro de combate después de la marca: acción adicional al acertar, sin concentración, 1d10 en área (2d10 con espacio de nivel 2).", "You have it. Your best combat spell after the mark: bonus action on a hit, no concentration, 1d10 area (2d10 with a level 2 slot).") },
+  { id: "salto", from: 3, group: "prepared", why: L("Lo tienes. Utilidad para saltar abismos y muros; cámbialo más adelante si necesitas hueco.", "You have it. Utility for jumping chasms and walls; swap it later if you need room.") },
+  { id: "detectar-venenos-y-enfermedades", from: 4, to: 7, group: "prepared", why: L("Lo tienes. Se puede lanzar como ritual sin gastar espacio. Poco uso en combate: es el primero que cambiaría.", "You have it. It can be cast as a ritual without a slot. Little combat use: it's the first one I'd swap.") },
+  { id: "curar-heridas", from: 5, group: "prepared", why: L("Lo tienes. Tu única curación de verdad: 2d8 + 3, o 4d8 + 3 con espacio de nivel 2.", "You have it. Your only real healing: 2d8 + 3, or 4d8 + 3 with a level 2 slot.") },
+  { id: "pasar-sin-rastro", from: 7, group: "prepared", why: L("Sustituye a Detectar venenos: +10 a Sigilo para todo el grupo. Tu primer conjuro de nivel 2.", "Replaces Detect Poison: +10 Stealth for the whole party. Your first level 2 spell.") },
+  { id: "auxilio", from: 7, group: "prepared", why: L("+5 PG máximos a tres aliados durante 8 horas, sin concentración.", "+5 max HP to three allies for 8 hours, no concentration.") },
   { id: "conjurar-descarga-de-proyectiles", from: 9, group: "prepared", why: L("Cono de proyectiles contra grupos.", "A cone of missiles against groups.") },
   { id: "flecha-de-relampago", from: 9, group: "prepared", why: L("Una flecha que estalla en relámpagos.", "An arrow that bursts into lightning.") },
   { id: "proteccion-contra-energia", from: 11, group: "prepared", why: L("Resistencia a un tipo de energía para un aliado.", "Resistance to one energy type for an ally.") },
@@ -509,19 +507,19 @@ const LEVEL_TIPS: Loc[] = [
   L("Marca del cazador (gratis) y flechas desde lejos. Alerta: casi siempre actúas primero.", "Hunter's Mark (free) and arrows from range. Alert: you almost always act first."),
   L("Tiro con arco (+2) y pericia en Percepción.", "Archery (+2) and Expertise in Perception."),
   L("Cazador: Azote de colosos, +1d8 a enemigos heridos.", "Hunter: Colossus Slayer, +1d8 against hurt enemies."),
-  L("Experto en ballestas: Destreza 15 y, con una ballesta de mano, disparas aunque tengas un enemigo al lado.", "Crossbow Expert: Dexterity 15 and, with a hand crossbow, you shoot even with an enemy next to you."),
+  L("Experto en ballestas: Destreza 16 y, con una ballesta de mano, disparas aunque tengas un enemigo al lado.", "Crossbow Expert: Dexterity 16 and, with a hand crossbow, you shoot even with an enemy next to you."),
   L("Ataque adicional: dos flechas por turno. Espacios de nivel 2.", "Extra Attack: two arrows a turn. Level 2 slots."),
   L("Errante: 12 m de velocidad y trepas y nadas.", "Roving: 40 ft. speed and you climb and swim."),
   L("Defensa contra ataques múltiples.", "Multiattack Defense."),
-  L("Tirador de primera: Destreza 16, ignoras la cobertura y disparas el arco cuerpo a cuerpo. Media armadura: CA 17.", "Sharpshooter: Dexterity 16, ignore cover and shoot the bow in melee. Half plate: AC 17."),
+  L("Destreza 18 y media armadura: CA 17.", "Dexterity 18 and half plate: AC 17."),
   L("Espacios de nivel 3 y pericia en Supervivencia y Acrobacias.", "Level 3 slots and Expertise in Survival and Acrobatics."),
   L("Infatigable: PG temporales y menos cansancio.", "Tireless: temporary HP and less exhaustion."),
   L("El cazador experto y la presa: la marca daña a dos enemigos.", "Superior Hunter's Prey: the mark damages two enemies."),
-  L("Destreza 18: +1 al ataque y al daño.", "Dexterity 18: +1 to hit and damage."),
+  L("Destreza 20: +1 al ataque y al daño.", "Dexterity 20: +1 to hit and damage."),
   L("Cazador persistente: el daño no rompe tu marca.", "Relentless Hunter: damage can't break your mark."),
   L("Velo de la naturaleza: invisible con acción adicional.", "Nature's Veil: invisible as a bonus action."),
   L("Defensa de cazador experto: resistencia como reacción.", "Superior Hunter's Defense: resistance as a reaction."),
-  L("Destreza 20.", "Dexterity 20."),
+  L("Sabiduría 18: CD de conjuros y Percepción +1.", "Wisdom 18: spell DC and Perception +1."),
   L("Cazador preciso: ventaja contra tu presa. Carcaj veloz.", "Precise Hunter: advantage against your prey. Swift Quiver."),
   L("Sentidos salvajes: visión ciega 9 m.", "Feral Senses: 30-ft. blindsight."),
   L("Don de la pericia en combate: un fallo por turno se vuelve acierto.", "Boon of Combat Prowess: one miss a turn becomes a hit."),
