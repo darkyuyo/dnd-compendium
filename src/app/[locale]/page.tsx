@@ -119,6 +119,12 @@ export default async function HomePage({ params }: Props) {
           icon: "crest",
           description: t("home.shadowSorcererDesc"),
         },
+        {
+          href: "/hunter-ranger",
+          title: t("nav.hunterRanger"),
+          icon: "leaf",
+          description: t("home.hunterRangerDesc"),
+        },
       ],
     },
   ];
