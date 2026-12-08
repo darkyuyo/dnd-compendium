@@ -111,6 +111,8 @@ export type Build<S extends BaseStats = BaseStats> = {
   skillProficiencies: string[];
   /** Skills with Expertise (double proficiency) and the level they gain it. */
   skillExpertise?: { key: string; from: number }[];
+  /** Level from which non-proficient skills add half the proficiency bonus (Jack of All Trades). */
+  halfProficiencyFrom?: number;
   getStats: (level: number) => S;
   /** Extra tiles for the combat block (class resources, etc.). */
   resources: (s: S) => StatTile[];

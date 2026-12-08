@@ -125,6 +125,12 @@ export default async function HomePage({ params }: Props) {
           icon: "leaf",
           description: t("home.hunterRangerDesc"),
         },
+        {
+          href: "/spirits-bard",
+          title: t("nav.spiritsBard"),
+          icon: "quill",
+          description: t("home.spiritsBardDesc"),
+        },
       ],
     },
   ];

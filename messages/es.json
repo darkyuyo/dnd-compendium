@@ -25,6 +25,7 @@
     "fiendWarlock": "Sylphiette, bruja infernal",
     "shadowSorcerer": "Nim, hechicero sombrío",
     "hunterRanger": "Thoñoron, explorador cazador",
+    "spiritsBard": "Rolo, bardo de los espíritus",
     "login": "Entrar",
     "register": "Registro",
     "logout": "Salir",
@@ -52,7 +53,8 @@
     "zealotBarbarianDesc": "Guía de nivel 1 a 20 de Dave, goliat bárbaro de la senda del fanático: revisión de la ficha, turnos y hoja.",
     "fiendWarlockDesc": "Guía de nivel 1 a 20 de Sylphiette, elfa drow bruja del patrón infernal con pacto del filo: revisión de la ficha, conjuros, turnos y hoja.",
     "shadowSorcererDesc": "Guía de nivel 1 a 20 de Nim Sanizh, gnomo de los bosques hechicero de la hechicería sombría: revisión de la ficha, conjuros, metamagia, turnos y hoja.",
-    "hunterRangerDesc": "Guía de nivel 1 a 20 de Thoñoron, humano explorador cazador y arquero: revisión de la ficha, conjuros, turnos y hoja."
+    "hunterRangerDesc": "Guía de nivel 1 a 20 de Thoñoron, humano explorador cazador y arquero: revisión de la ficha, conjuros, turnos y hoja.",
+    "spiritsBardDesc": "Guía de nivel 1 a 20 de Rolo Malahierba, mediano bardo del Colegio de los Espíritus: revisión de la ficha, espíritus, conjuros, turnos y hoja."
   },
   "common": {
     "search": "Buscar…",
@@ -181,11 +183,13 @@
     "fiendWarlockTitle": "Sylphiette, bruja infernal",
     "shadowSorcererTitle": "Nim, hechicero sombrío",
     "hunterRangerTitle": "Thoñoron, explorador cazador",
+    "spiritsBardTitle": "Rolo, bardo de los espíritus",
     "lightClericSheetCta": "Abrir la hoja de personaje interactiva de Morgoth: todos los niveles del 1 al 20",
     "zealotBarbarianSheetCta": "Abrir la hoja de personaje interactiva de Dave: todos los niveles del 1 al 20",
     "fiendWarlockSheetCta": "Abrir la hoja de personaje interactiva de Sylphiette: todos los niveles del 1 al 20",
     "shadowSorcererSheetCta": "Abrir la hoja de personaje interactiva de Nim: todos los niveles del 1 al 20",
-    "hunterRangerSheetCta": "Abrir la hoja de personaje interactiva de Thoñoron: todos los niveles del 1 al 20"
+    "hunterRangerSheetCta": "Abrir la hoja de personaje interactiva de Thoñoron: todos los niveles del 1 al 20",
+    "spiritsBardSheetCta": "Abrir la hoja de personaje interactiva de Rolo: todos los niveles del 1 al 20"
   },
   "login": {
     "title": "Acceso privado",
