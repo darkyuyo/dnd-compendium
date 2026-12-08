@@ -25,7 +25,8 @@ type NavKey =
   | "fiendWarlock"
   | "shadowSorcerer"
   | "hunterRanger"
-  | "spiritsBard";
+  | "spiritsBard"
+  | "abjurerWizard";
 
 type NavLink = { href: string; key: NavKey };
 type NavGroup = { key: "compendium" | "gear" | "guides"; links: NavLink[] };
@@ -66,6 +67,7 @@ const nav: NavEntry[] = [
       { href: "/shadow-sorcerer", key: "shadowSorcerer" },
       { href: "/hunter-ranger", key: "hunterRanger" },
       { href: "/spirits-bard", key: "spiritsBard" },
+      { href: "/abjurer-wizard", key: "abjurerWizard" },
     ],
   },
 ];

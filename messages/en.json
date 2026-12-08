@@ -26,6 +26,7 @@
     "shadowSorcerer": "Nim, shadow sorcerer",
     "hunterRanger": "Thoñoron, hunter ranger",
     "spiritsBard": "Rolo, spirits bard",
+    "abjurerWizard": "Nano, abjurer wizard",
     "login": "Log in",
     "register": "Sign up",
     "logout": "Log out",
@@ -54,7 +55,8 @@
     "fiendWarlockDesc": "Level 1–20 guide to Sylphiette, drow warlock of the Fiend with Pact of the Blade: sheet review, spells, turns and sheet.",
     "shadowSorcererDesc": "Level 1–20 guide to Nim Sanizh, forest gnome sorcerer of Shadow Sorcery: sheet review, spells, Metamagic, turns and sheet.",
     "hunterRangerDesc": "Level 1–20 guide to Thoñoron, human hunter ranger and archer: sheet review, spells, turns and sheet.",
-    "spiritsBardDesc": "Level 1–20 guide to Rolo Malahierba, halfling bard of the College of Spirits: sheet review, spirits, spells, turns and sheet."
+    "spiritsBardDesc": "Level 1–20 guide to Rolo Malahierba, halfling bard of the College of Spirits: sheet review, spirits, spells, turns and sheet.",
+    "abjurerWizardDesc": "Level 1–20 guide to Nano, halfling abjurer wizard: sheet review, Arcane Ward, spellbook, turns and sheet."
   },
   "common": {
     "search": "Search…",
@@ -184,12 +186,14 @@
     "shadowSorcererTitle": "Nim, shadow sorcerer",
     "hunterRangerTitle": "Thoñoron, hunter ranger",
     "spiritsBardTitle": "Rolo, spirits bard",
+    "abjurerWizardTitle": "Nano, abjurer wizard",
     "lightClericSheetCta": "Open Morgoth's interactive character sheet: every level from 1 to 20",
     "zealotBarbarianSheetCta": "Open Dave's interactive character sheet: every level from 1 to 20",
     "fiendWarlockSheetCta": "Open Sylphiette's interactive character sheet: every level from 1 to 20",
     "shadowSorcererSheetCta": "Open Nim's interactive character sheet: every level from 1 to 20",
     "hunterRangerSheetCta": "Open Thoñoron's interactive character sheet: every level from 1 to 20",
-    "spiritsBardSheetCta": "Open Rolo's interactive character sheet: every level from 1 to 20"
+    "spiritsBardSheetCta": "Open Rolo's interactive character sheet: every level from 1 to 20",
+    "abjurerWizardSheetCta": "Open Nano's interactive character sheet: every level from 1 to 20"
   },
   "login": {
     "title": "Private access",

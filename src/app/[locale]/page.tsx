@@ -131,6 +131,12 @@ export default async function HomePage({ params }: Props) {
           icon: "quill",
           description: t("home.spiritsBardDesc"),
         },
+        {
+          href: "/abjurer-wizard",
+          title: t("nav.abjurerWizard"),
+          icon: "shield",
+          description: t("home.abjurerWizardDesc"),
+        },
       ],
     },
   ];

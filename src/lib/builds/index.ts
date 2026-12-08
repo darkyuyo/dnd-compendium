@@ -6,6 +6,7 @@ import { fiendWarlockBuild } from "./fiend-warlock";
 import { shadowSorcererBuild } from "./shadow-sorcerer";
 import { hunterRangerBuild } from "./hunter-ranger";
 import { spiritsBardBuild } from "./spirits-bard";
+import { abjurerWizardBuild } from "./abjurer-wizard";
 
 export const BUILDS: Record<string, Build> = {
   [undeadWarlockBuild.id]: undeadWarlockBuild,
@@ -15,6 +16,7 @@ export const BUILDS: Record<string, Build> = {
   [shadowSorcererBuild.id]: shadowSorcererBuild,
   [hunterRangerBuild.id]: hunterRangerBuild,
   [spiritsBardBuild.id]: spiritsBardBuild,
+  [abjurerWizardBuild.id]: abjurerWizardBuild,
 };
 
 export type BuildId = keyof typeof BUILDS;
