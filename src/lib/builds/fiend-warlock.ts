@@ -532,7 +532,7 @@ export const fiendWarlockBuild = asBuild<Stats>({
   guideHref: "/fiend-warlock",
   title: L("Hoja interactiva: Sylphiette", "Interactive sheet: Sylphiette"),
   subtitle: L(
-    "Elfa drow · Bruja del patrón infernal · Pacto del filo · Acólito",
+    "Elfa drow · Brujo del patrón infernal · Pacto del filo · Acólito",
     "Drow elf · Fiend Patron warlock · Pact of the Blade · Acolyte",
   ),
   hitDie: 8,
@@ -554,7 +554,7 @@ export const fiendWarlockBuild = asBuild<Stats>({
   ],
   features: FEATURES,
   featureSources: [
-    { key: "class", label: L("Bruja", "Warlock") },
+    { key: "class", label: L("Brujo", "Warlock") },
     { key: "subclass", label: L("Patrón infernal", "Fiend Patron") },
     { key: "species", label: L("Especie: Elfa drow", "Species: Drow elf") },
     { key: "background", label: L("Trasfondo", "Background") },
