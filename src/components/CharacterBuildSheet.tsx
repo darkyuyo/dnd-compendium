@@ -300,7 +300,9 @@ export function CharacterBuildSheet({ buildId, locale, spells, initialLevel }: P
           <div className="grid grid-cols-3 gap-2">
             {ABILITIES.map((a) => {
               const changed = prev && prev.scores[a] !== s.scores[a];
-              const proficient = build.saveProficiencies.includes(a);
+              const proficient =
+                build.saveProficiencies.includes(a) ||
+                (build.allSavesFrom !== undefined && level >= build.allSavesFrom);
               return (
                 <div
                   key={a}

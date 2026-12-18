@@ -108,6 +108,8 @@ export type Build<S extends BaseStats = BaseStats> = {
   subtitle: Loc;
   hitDie: number;
   saveProficiencies: Ability[];
+  /** Level from which the character is proficient in every saving throw (monk's Disciplined Survivor). */
+  allSavesFrom?: number;
   skillProficiencies: string[];
   /** Skills with Expertise (double proficiency) and the level they gain it. */
   skillExpertise?: { key: string; from: number }[];

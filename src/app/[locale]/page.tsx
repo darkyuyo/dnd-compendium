@@ -137,6 +137,12 @@ export default async function HomePage({ params }: Props) {
           icon: "shield",
           description: t("home.abjurerWizardDesc"),
         },
+        {
+          href: "/open-hand-monk",
+          title: t("nav.openHandMonk"),
+          icon: "claw",
+          description: t("home.openHandMonkDesc"),
+        },
       ],
     },
   ];
