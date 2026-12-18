@@ -27,7 +27,7 @@
     "hunterRanger": "Thoñoron, explorador cazador",
     "spiritsBard": "Rolo, bardo de los espíritus",
     "abjurerWizard": "Nano, mago abjurador",
-    "openHandMonk": "Kwalu, monje tortoga",
+    "championFighter": "Toñooway, guerrero tortle",
     "login": "Entrar",
     "register": "Registro",
     "logout": "Salir",
@@ -58,7 +58,7 @@
     "hunterRangerDesc": "Guía de nivel 1 a 20 de Thoñoron, humano explorador cazador y arquero: revisión de la ficha, conjuros, turnos y hoja.",
     "spiritsBardDesc": "Guía de nivel 1 a 20 de Rolo Malahierba, mediano bardo del Colegio de los Espíritus: revisión de la ficha, espíritus, conjuros, turnos y hoja.",
     "abjurerWizardDesc": "Guía de nivel 1 a 20 de Nano, mediano mago abjurador: revisión de la ficha, Salvaguarda arcana, libro de conjuros, turnos y hoja.",
-    "openHandMonkDesc": "Guía de nivel 1 a 20 de Kwalu, tortoga monje guerrero de la mano abierta: creación, caparazón contra Defensa sin armadura, puntos de concentración, turnos y hoja."
+    "championFighterDesc": "Guía de nivel 1 a 20 de Toñooway, tortle guerrero campeón con lanza y escudo: creación, Defensa de caparazón, ataques, turnos y hoja."
   },
   "common": {
     "search": "Buscar…",
@@ -189,7 +189,7 @@
     "hunterRangerTitle": "Thoñoron, explorador cazador",
     "spiritsBardTitle": "Rolo, bardo de los espíritus",
     "abjurerWizardTitle": "Nano, mago abjurador",
-    "openHandMonkTitle": "Kwalu, monje tortoga",
+    "championFighterTitle": "Toñooway, guerrero tortle",
     "lightClericSheetCta": "Abrir la hoja de personaje interactiva de Morgoth: todos los niveles del 1 al 20",
     "zealotBarbarianSheetCta": "Abrir la hoja de personaje interactiva de Dave: todos los niveles del 1 al 20",
     "fiendWarlockSheetCta": "Abrir la hoja de personaje interactiva de Sylphiette: todos los niveles del 1 al 20",
@@ -197,7 +197,7 @@
     "hunterRangerSheetCta": "Abrir la hoja de personaje interactiva de Thoñoron: todos los niveles del 1 al 20",
     "spiritsBardSheetCta": "Abrir la hoja de personaje interactiva de Rolo: todos los niveles del 1 al 20",
     "abjurerWizardSheetCta": "Abrir la hoja de personaje interactiva de Nano: todos los niveles del 1 al 20",
-    "openHandMonkSheetCta": "Abrir la hoja de personaje interactiva de Kwalu: todos los niveles del 1 al 20"
+    "championFighterSheetCta": "Abrir la hoja de personaje interactiva de Toñooway: todos los niveles del 1 al 20"
   },
   "login": {
     "title": "Acceso privado",

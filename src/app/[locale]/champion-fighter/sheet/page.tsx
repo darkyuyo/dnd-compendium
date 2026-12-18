@@ -7,9 +7,9 @@ type Props = {
   searchParams: Promise<{ level?: string }>;
 };
 
-export default async function OpenHandMonkSheetPage({ params, searchParams }: Props) {
+export default async function ChampionFighterSheetPage({ params, searchParams }: Props) {
   const { locale } = await params;
   const { level } = await searchParams;
   setRequestLocale(locale);
-  return <BuildSheetPage buildId="open-hand-monk" locale={locale as Locale} level={level} />;
+  return <BuildSheetPage buildId="champion-fighter" locale={locale as Locale} level={level} />;
 }
