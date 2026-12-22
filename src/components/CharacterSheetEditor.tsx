@@ -87,6 +87,11 @@ function inputClass() {
   return "w-full rounded-md border border-[var(--border)] bg-[var(--bg)] px-2 py-1.5 text-sm outline-none focus:ring-2 focus:ring-[var(--accent)]";
 }
 
+/** Small input for a manual bonus; dimmed while it is 0. */
+function extraInputClass(value: number) {
+  return `w-11 rounded border border-[var(--border)] bg-[var(--bg)] px-1 py-0.5 text-center text-xs tabular-nums outline-none focus:ring-2 focus:ring-[var(--accent)] ${value ? "font-semibold text-[var(--accent)]" : "text-[var(--muted)]"}`;
+}
+
 /** Numeric field that allows clearing 0 and typing over it without leading zeros. */
 function NumberInput({
   value,
@@ -372,7 +377,17 @@ export function CharacterSheetEditor({
               const block = sheet.abilities[key];
               const mod = abilityModifier(block.score);
               const prof = Number(sheet.proficiencyBonus) || 0;
-              const saveBonus = mod + (block.proficientSave ? prof : 0);
+              const checkExtra = block.checkBonus ?? 0;
+              const saveExtra = block.saveBonus ?? 0;
+              const saveBonus = mod + (block.proficientSave ? prof : 0) + saveExtra;
+              const setBlock = (patch: Partial<typeof block>) =>
+                setSheet((s) => ({
+                  ...s,
+                  abilities: {
+                    ...s.abilities,
+                    [key]: { ...s.abilities[key], ...patch },
+                  },
+                }));
               return (
                 <div key={key} className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3">
                   <div className="flex items-center justify-between">
@@ -383,68 +398,77 @@ export function CharacterSheetEditor({
                       {formatBonus(mod)}
                     </span>
                   </div>
-                  <Field label="Puntuación" className="mt-2">
-                    <NumberInput
-                      className={inputClass()}
-                      value={block.score}
-                      onChange={(n) =>
-                        setSheet((s) => ({
-                          ...s,
-                          abilities: {
-                            ...s.abilities,
-                            [key]: { ...block, score: n },
-                          },
-                        }))
-                      }
-                    />
-                  </Field>
-                  <label className="mt-2 flex items-center gap-2 text-sm">
+                  <div className="mt-2 grid grid-cols-2 gap-2">
+                    <Field label="Puntuación">
+                      <NumberInput
+                        className={inputClass()}
+                        value={block.score}
+                        onChange={(n) => setBlock({ score: n })}
+                      />
+                    </Field>
+                    <Field label="Extra pruebas">
+                      <NumberInput
+                        className={inputClass()}
+                        value={checkExtra}
+                        onChange={(n) => setBlock({ checkBonus: n })}
+                      />
+                    </Field>
+                  </div>
+                  <div className="mt-2 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-wide text-[var(--muted)]">
+                    <span className="flex-1">Comp.</span>
+                    <span className="w-11 text-center" title="Bonificador manual: objetos, dotes, pericia, reglas de mesa…">Extra</span>
+                    <span className="w-8 text-right">Total</span>
+                  </div>
+                  <div className="mt-1 flex items-center gap-2 text-sm">
                     <input
                       type="checkbox"
+                      aria-label={`Competencia en salvación de ${ABILITY_LABELS[key]}`}
                       checked={block.proficientSave}
-                      onChange={(e) =>
-                        setSheet((s) => ({
-                          ...s,
-                          abilities: {
-                            ...s.abilities,
-                            [key]: { ...block, proficientSave: e.target.checked },
-                          },
-                        }))
-                      }
+                      onChange={(e) => setBlock({ proficientSave: e.target.checked })}
                     />
                     <span className="flex-1">Tirada de salvación</span>
+                    <NumberInput
+                      className={extraInputClass(saveExtra)}
+                      value={saveExtra}
+                      onChange={(n) => setBlock({ saveBonus: n })}
+                    />
                     <span className="w-8 text-right font-semibold tabular-nums">
                       {formatBonus(saveBonus)}
                     </span>
-                  </label>
+                  </div>
                   <div className="mt-2 space-y-1">
-                    {Object.keys(block.skills).map((skill) => (
-                      <label key={skill} className="flex items-center gap-2 text-sm">
-                        <input
-                          type="checkbox"
-                          checked={block.skills[skill]}
-                          onChange={(e) =>
-                            setSheet((s) => ({
-                              ...s,
-                              abilities: {
-                                ...s.abilities,
-                                [key]: {
-                                  ...block,
-                                  skills: {
-                                    ...block.skills,
-                                    [skill]: e.target.checked,
-                                  },
-                                },
-                              },
-                            }))
-                          }
-                        />
-                        <span className="flex-1">{SKILL_LABELS[skill] || skill}</span>
-                        <span className="w-8 text-right font-semibold tabular-nums">
-                          {formatBonus(mod + (block.skills[skill] ? prof : 0))}
-                        </span>
-                      </label>
-                    ))}
+                    {Object.keys(block.skills).map((skill) => {
+                      const skillExtra = block.skillBonus?.[skill] ?? 0;
+                      const total =
+                        mod + (block.skills[skill] ? prof : 0) + checkExtra + skillExtra;
+                      return (
+                        <div key={skill} className="flex items-center gap-2 text-sm">
+                          <input
+                            type="checkbox"
+                            aria-label={`Competencia en ${SKILL_LABELS[skill] || skill}`}
+                            checked={block.skills[skill]}
+                            onChange={(e) =>
+                              setBlock({
+                                skills: { ...block.skills, [skill]: e.target.checked },
+                              })
+                            }
+                          />
+                          <span className="flex-1">{SKILL_LABELS[skill] || skill}</span>
+                          <NumberInput
+                            className={extraInputClass(skillExtra)}
+                            value={skillExtra}
+                            onChange={(n) =>
+                              setBlock({
+                                skillBonus: { ...block.skillBonus, [skill]: n },
+                              })
+                            }
+                          />
+                          <span className="w-8 text-right font-semibold tabular-nums">
+                            {formatBonus(total)}
+                          </span>
+                        </div>
+                      );
+                    })}
                   </div>
                 </div>
               );

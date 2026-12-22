@@ -4,6 +4,12 @@ export type AbilityBlock = {
   score: number;
   proficientSave: boolean;
   skills: Record<string, boolean>;
+  /** Manual extra added to every check of this ability (its skills too): items, feats, rules. */
+  checkBonus?: number;
+  /** Manual extra added to this ability's saving throw. */
+  saveBonus?: number;
+  /** Manual extra per skill, on top of the ability's checkBonus (expertise, items…). */
+  skillBonus?: Record<string, number>;
 };
 
 export type AttackRow = {
@@ -231,6 +237,17 @@ export function normalizeCharacterSheet(sheet: CharacterSheet): CharacterSheet {
   return {
     ...sheet,
     preparedSpellsMax: sheet.preparedSpellsMax ?? 0,
+    abilities: Object.fromEntries(
+      Object.entries(sheet.abilities).map(([key, block]) => [
+        key,
+        {
+          ...block,
+          checkBonus: block.checkBonus ?? 0,
+          saveBonus: block.saveBonus ?? 0,
+          skillBonus: block.skillBonus ?? {},
+        },
+      ]),
+    ) as CharacterSheet["abilities"],
     spells: (sheet.spells ?? []).map((sp) => ({
       ...sp,
       prepared: sp.prepared ?? false,
