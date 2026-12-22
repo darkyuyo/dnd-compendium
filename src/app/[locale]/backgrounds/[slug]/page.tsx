@@ -4,7 +4,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getBackgroundBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
-import { DetailPage, SourceBadge, SourceNotice, StatGrid } from "@/components/ui";
+import { contentImage } from "@/lib/contentImages";
+import { ContentFigure, DetailPage, SourceBadge, SourceNotice, StatGrid } from "@/components/ui";
 import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -25,6 +26,7 @@ export default async function BackgroundDetailPage({ params }: Props) {
       title={t(background.name, locale)}
       badge={<SourceBadge source={background.source} label={sourceShort(messages, background.source)} />}
     >
+      <ContentFigure image={contentImage("backgrounds", background.slug)} alt={t(background.name, locale)} />
       <SourceNotice source={background.source} text={sourceNotice(messages, background.source)} />
       <RichText text={t(background.description, locale)} />
       <StatGrid

@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getClasses } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
+import { contentImage } from "@/lib/contentImages";
 import { FilteredList } from "@/components/FilteredList";
 import { PageHeader } from "@/components/ui";
 
@@ -20,6 +21,7 @@ export default async function ClassesPage({ params }: Props) {
     subtitle: `${messages("classes.hitDie")} ${c.hitDie} · ${t(c.primaryAbility, locale)}`,
     tag: c.hitDie.replace(/^1/, ""),
     href: `/classes/${c.slug}`,
+    image: contentImage("classes", c.slug)?.src,
   }));
 
   return (

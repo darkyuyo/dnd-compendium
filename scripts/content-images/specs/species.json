@@ -1,0 +1,566 @@
+[
+{
+"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
+"slug": "aasimar",
+"page": 188,
+"box": [
+0.12,
+0.67,
+0.97,
+0.95
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
+"slug": "draconido",
+"page": 189,
+"box": [
+0,
+0,
+1,
+0.4
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
+"slug": "elfo",
+"page": 190,
+"box": [
+0,
+0,
+1,
+0.47
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
+"slug": "enano",
+"page": 192,
+"box": [
+0,
+0.01,
+1,
+0.5
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
+"slug": "gnomo",
+"page": 193,
+"box": [
+0,
+0,
+1,
+0.46
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
+"slug": "goliat",
+"page": 194,
+"box": [
+0,
+0.01,
+1,
+0.46
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
+"slug": "humano",
+"page": 195,
+"box": [
+0,
+0,
+1,
+0.47
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
+"slug": "mediano",
+"page": 196,
+"box": [
+0,
+0.01,
+1,
+0.48
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
+"slug": "orco",
+"page": 197,
+"box": [
+0,
+0,
+1,
+0.47
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
+"slug": "tiefling",
+"page": 199,
+"box": [
+0,
+0,
+1,
+0.46
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf",
+"slug": "dhampir",
+"page": 32,
+"box": [
+0,
+0,
+1,
+0.46
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf",
+"slug": "sangre-bruja",
+"page": 33,
+"box": [
+0,
+0,
+1,
+0.48
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf",
+"slug": "lupino",
+"page": 34,
+"box": [
+0,
+0,
+1,
+0.48
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf",
+"slug": "renacido",
+"page": 35,
+"box": [
+0,
+0,
+1,
+0.47
+],
+"width": 900
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "aarakocra",
+"page": 7,
+"box": [
+0,
+0,
+0.38,
+0.42
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "aasimar-multiverso",
+"page": 8,
+"box": [
+0.56,
+0.5,
+0.82,
+0.95
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "cambiante",
+"page": 9,
+"box": [
+0.02,
+0,
+0.56,
+0.58
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "centauro",
+"page": 10,
+"box": [
+0,
+0,
+0.85,
+0.63
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "duergar",
+"page": 11,
+"box": [
+0,
+0.02,
+0.44,
+0.56
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "eladrin",
+"page": 12,
+"box": [
+0.55,
+0.1,
+1,
+0.55
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "elfo-marino",
+"page": 13,
+"box": [
+0,
+0.07,
+0.5,
+0.64
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "firbolg",
+"page": 14,
+"box": [
+0.05,
+0.36,
+0.55,
+0.92
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "genasi-de-tierra",
+"page": 15,
+"box": [
+0,
+0.02,
+0.28,
+0.47
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "genasi-de-agua",
+"page": 15,
+"box": [
+0.24,
+0.02,
+0.51,
+0.47
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "genasi-de-fuego",
+"page": 15,
+"box": [
+0.47,
+0.02,
+0.73,
+0.47
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "genasi-de-aire",
+"page": 15,
+"box": [
+0.69,
+0.02,
+0.98,
+0.47
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "githyanki",
+"page": 17,
+"box": [
+0,
+0.02,
+0.55,
+0.47
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "githzerai",
+"page": 18,
+"box": [
+0,
+0.5,
+1,
+1
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "gnomo-de-las-profundidades",
+"page": 19,
+"box": [
+0,
+0.02,
+0.68,
+0.55
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "goblin",
+"page": 20,
+"box": [
+0,
+0.43,
+1,
+0.97
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "goliat-multiverso",
+"page": 21,
+"box": [
+0.1,
+0.02,
+0.7,
+0.6
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "hada",
+"page": 22,
+"box": [
+0.5,
+0.05,
+1,
+0.88
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "hobgoblin",
+"page": 23,
+"box": [
+0.5,
+0.04,
+1,
+0.75
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "hombre-lagarto",
+"page": 24,
+"box": [
+0.05,
+0,
+0.7,
+0.5
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "kenku",
+"page": 25,
+"box": [
+0.1,
+0.05,
+0.65,
+0.55
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "kobold",
+"page": 26,
+"box": [
+0.55,
+0.05,
+0.97,
+0.7
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "liebren",
+"page": 27,
+"box": [
+0.2,
+0.03,
+0.95,
+0.6
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "minotauro",
+"page": 28,
+"box": [
+0.35,
+0.02,
+0.85,
+0.5
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "orco-multiverso",
+"page": 29,
+"box": [
+0,
+0.43,
+1,
+0.97
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "osgo",
+"page": 30,
+"box": [
+0,
+0.36,
+0.72,
+0.95
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "replicante",
+"page": 31,
+"box": [
+0,
+0.02,
+0.5,
+0.65
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "satiro",
+"page": 32,
+"box": [
+0.2,
+0.03,
+0.78,
+0.52
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "shadar-kai",
+"page": 33,
+"box": [
+0.49,
+0.05,
+0.92,
+0.66
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "tabaxi",
+"page": 34,
+"box": [
+0.1,
+0,
+0.52,
+0.64
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "tortoga",
+"page": 35,
+"box": [
+0.05,
+0.03,
+1,
+0.5
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "triton",
+"page": 36,
+"box": [
+0.48,
+0.15,
+1,
+0.74
+],
+"width": 700
+},
+{
+"pdf": "D:/Descargas/Monstruos del Multiverso.pdf",
+"slug": "yuan-ti",
+"page": 37,
+"box": [
+0.25,
+0.45,
+0.75,
+0.75
+],
+"width": 700
+}
+]

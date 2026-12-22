@@ -4,7 +4,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getSpeciesBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
-import { DetailPage, FeatureList, SectionTitle, SourceBadge, SourceNotice, StatGrid } from "@/components/ui";
+import { contentImage } from "@/lib/contentImages";
+import { ContentFigure, DetailPage, FeatureList, SectionTitle, SourceBadge, SourceNotice, StatGrid } from "@/components/ui";
 import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -25,6 +26,7 @@ export default async function SpeciesDetailPage({ params }: Props) {
       title={t(species.name, locale)}
       badge={<SourceBadge source={species.source} label={sourceShort(messages, species.source)} />}
     >
+      <ContentFigure image={contentImage("species", species.slug)} alt={t(species.name, locale)} />
       <SourceNotice source={species.source} text={sourceNotice(messages, species.source)} />
       <StatGrid
         items={[

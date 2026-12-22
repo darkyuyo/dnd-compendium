@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getMonsters } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
+import { contentImage } from "@/lib/contentImages";
 import { FilteredList } from "@/components/FilteredList";
 import { PageHeader } from "@/components/ui";
 
@@ -36,6 +37,7 @@ export default async function MonstersPage({ params }: Props) {
     subtitle: t(monster.type, locale),
     tag: monster.challengeRating,
     href: `/monsters/${monster.slug}`,
+    image: contentImage("monsters", monster.slug)?.src,
     ...sourceBadge(messages, monster.source),
     filterValues: {
       source: messages(`sources.${monster.source}`),
@@ -56,6 +58,7 @@ export default async function MonstersPage({ params }: Props) {
         subtitle={messages("monsters.subtitle")}
       />
       <FilteredList
+        imageStyle="thumb"
         items={items}
         searchPlaceholder={messages("common.search")}
         allLabel={messages("common.all")}

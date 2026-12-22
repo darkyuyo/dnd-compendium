@@ -1,0 +1,40 @@
+# Book artwork for the compendium (private use)
+
+The book PDFs are full-page scans, so every image is a crop of a rendered page.
+`specs/<kind>.json` lists, per slug, the PDF, the page number (1-based) and the crop
+box as fractions of the page `[x0, y0, x1, y1]`. Kinds: species, classes,
+subclasses, backgrounds, monsters.
+
+Needs Python with PyMuPDF and numpy (`pip install pymupdf numpy`).
+
+## Rebuild the images
+
+```bash
+cd scripts/content-images
+python crop.py specs/monsters.json ../../public/images/monsters preview.png
+python manifest.py        # rewrites src/lib/contentImages.ts
+```
+
+`preview.png` is a contact sheet of the crops. For a labelled one, use
+`python sheet.py specs/monsters.json out 48` (writes out_0.png, out_1.png…).
+
+To fix one crop, edit its box in the spec, run `crop.py` again, then `manifest.py`.
+To drop one, remove it from the spec and delete its JPEG, then run `manifest.py`.
+
+## How the specs were made
+
+- **Species, classes, Ravenloft subclasses and Ravenloft backgrounds**: boxes set by
+  hand from gridded page renders.
+- **PHB backgrounds**: two per page (pages 180–187, alphabetical), the detector's
+  top and bottom picture.
+- **Multiverso monsters**: `mv_pages.py` reuses `scripts/multiverso/extract_bestiary.py`
+  (read only, nothing is written to content/) to get each stat block's page and
+  heading position. Then `assign.py mv_pages.json <pdf> out.json specs/multiverso-skip.txt` finds the
+  art on that page (`detect.py`: colourful or dark pixels outside the OCR text
+  blocks) and gives each picture to the monster whose heading is nearest.
+- **Ravenloft monsters**: `rav_pages.py` finds pages by English name; boxes by hand.
+- **PHB subclasses**: `phb_captions.py` matches the "Subclase de …" caption printed
+  on each picture; a few were set by hand.
+
+Every crop was checked on a contact sheet. Bad or doubtful ones were left out
+rather than kept.

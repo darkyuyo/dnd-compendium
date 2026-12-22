@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getSpecies } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
+import { contentImage } from "@/lib/contentImages";
 import { FilteredList } from "@/components/FilteredList";
 import { PageHeader } from "@/components/ui";
 
@@ -20,6 +21,7 @@ export default async function SpeciesPage({ params }: Props) {
     title: t(s.name, locale),
     subtitle: `${t(s.size, locale)} · ${t(s.speed, locale)}`,
     href: `/species/${s.slug}`,
+    image: contentImage("species", s.slug)?.src,
     filterValues: { source: messages(`sources.${s.source}`) },
     ...sourceBadge(messages, s.source),
   }));

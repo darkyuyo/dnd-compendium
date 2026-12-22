@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { SearchBar } from "@/components/SearchBar";
 import { FilterChips } from "@/components/FilterChips";
@@ -18,6 +19,8 @@ export type ListItem = {
   badge?: string;
   /** Source of the badge, for its colour. */
   badgeSource?: string;
+  /** Picture shown at the top of the card. */
+  image?: string;
   href: string;
   filterValues?: Record<string, string>;
 };
@@ -35,6 +38,8 @@ type Props = {
   noResults: string;
   filters?: FilterDef[];
   locale?: Locale;
+  /** "cover": picture across the top of the card; "thumb": small square beside the title. */
+  imageStyle?: "cover" | "thumb";
 };
 
 /** Lowercase and strip accents so "acido" finds "Ácido". */
@@ -47,6 +52,7 @@ export function FilteredList({
   allLabel,
   noResults,
   filters = [],
+  imageStyle = "cover",
 }: Props) {
   const t = useTranslations("common");
   const [query, setQuery] = useState("");
@@ -121,8 +127,26 @@ export function FilteredList({
             <li key={item.slug} className="min-w-0">
               <Link
                 href={item.href}
-                className="group flex h-full items-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 shadow-[var(--shadow-card)] transition hover:-translate-y-0.5 hover:border-[var(--accent)]/50 hover:shadow-[var(--shadow-lift)]"
+                className={`group flex h-full flex-wrap items-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 shadow-[var(--shadow-card)] transition hover:-translate-y-0.5 hover:border-[var(--accent)]/50 hover:shadow-[var(--shadow-lift)] ${
+                  item.image && imageStyle === "cover" ? "overflow-hidden pt-0" : ""
+                }`}
               >
+                {item.image && imageStyle === "thumb" ? (
+                  <span className="relative h-11 w-11 shrink-0 overflow-hidden rounded-lg border border-[var(--border)] bg-[var(--surface-2)]">
+                    <Image src={item.image} alt="" fill sizes="44px" className="object-cover object-top" />
+                  </span>
+                ) : null}
+                {item.image && imageStyle === "cover" ? (
+                  <span className="relative -mx-4 block aspect-[16/10] w-[calc(100%+2rem)] overflow-hidden border-b border-[var(--border)] bg-[var(--surface-2)]">
+                    <Image
+                      src={item.image}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                      className="object-cover object-[center_25%] transition duration-300 group-hover:scale-[1.03]"
+                    />
+                  </span>
+                ) : null}
                 {item.tag ? (
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[var(--gold)]/50 bg-[var(--gold-soft)] font-display text-sm font-bold text-[var(--accent-strong)]">
                     {item.tag}

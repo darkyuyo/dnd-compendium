@@ -5,7 +5,8 @@ import { Link } from "@/i18n/navigation";
 import { getClassBySlug, getSubclassBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
-import { DetailPage, FeatureList, SectionTitle, SourceBadge, SourceNotice } from "@/components/ui";
+import { contentImage } from "@/lib/contentImages";
+import { ContentFigure, DetailPage, FeatureList, SectionTitle, SourceBadge, SourceNotice } from "@/components/ui";
 import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -42,6 +43,7 @@ export default async function SubclassDetailPage({ params }: Props) {
         </>
       }
     >
+      <ContentFigure image={contentImage("subclasses", subclass.slug)} alt={t(subclass.name, locale)} />
       <SourceNotice source={subclass.source} text={sourceNotice(messages, subclass.source)} />
       <RichText text={t(subclass.description, locale)} />
 

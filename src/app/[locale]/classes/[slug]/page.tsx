@@ -4,7 +4,8 @@ import { Link } from "@/i18n/navigation";
 import { getClassBySlug, getSubclassesByClassSlug } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
-import { DetailPage, FeatureList, SectionTitle, StatGrid } from "@/components/ui";
+import { contentImage } from "@/lib/contentImages";
+import { ContentFigure, DetailPage, FeatureList, SectionTitle, StatGrid } from "@/components/ui";
 import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -26,6 +27,7 @@ export default async function ClassDetailPage({ params }: Props) {
       title={t(charClass.name, locale)}
       subtitle={`${messages("classes.hitDie")} ${charClass.hitDie} · ${t(charClass.primaryAbility, locale)}`}
     >
+      <ContentFigure image={contentImage("classes", charClass.slug)} alt={t(charClass.name, locale)} />
       <RichText text={t(charClass.description, locale)} />
 
       <section className="space-y-3">

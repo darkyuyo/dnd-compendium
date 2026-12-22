@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getBackgrounds } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
+import { contentImage } from "@/lib/contentImages";
 import { FilteredList } from "@/components/FilteredList";
 import { PageHeader } from "@/components/ui";
 
@@ -20,6 +21,7 @@ export default async function BackgroundsPage({ params }: Props) {
     title: t(b.name, locale),
     subtitle: t(b.feat, locale),
     href: `/backgrounds/${b.slug}`,
+    image: contentImage("backgrounds", b.slug)?.src,
     filterValues: { source: messages(`sources.${b.source}`) },
     ...sourceBadge(messages, b.source),
   }));

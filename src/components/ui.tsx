@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
 import { RichText } from "@/components/RichText";
@@ -195,5 +196,29 @@ export function FeatureList({
         </li>
       ))}
     </ol>
+  );
+}
+
+/** Book artwork at the top of a detail page. */
+export function ContentFigure({
+  image,
+  alt,
+}: {
+  image: { src: string; width: number; height: number } | undefined;
+  alt: string;
+}) {
+  if (!image) return null;
+  return (
+    <figure className="overflow-hidden rounded-xl border border-[var(--border)] bg-white shadow-[var(--shadow-card)]">
+      <Image
+        src={image.src}
+        alt={alt}
+        width={image.width}
+        height={image.height}
+        preload
+        sizes="(min-width: 768px) 768px, 100vw"
+        className="mx-auto h-auto max-h-[28rem] w-auto max-w-full object-contain"
+      />
+    </figure>
   );
 }

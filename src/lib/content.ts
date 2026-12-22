@@ -1,6 +1,15 @@
 import { promises as fs } from "fs";
 import path from "path";
 import { z } from "zod";
+
+/** Route params can arrive percent-encoded ("enga%C3%B1o" for "engaño"). */
+function decodeSlug(slug: string): string {
+  try {
+    return decodeURIComponent(slug);
+  } catch {
+    return slug;
+  }
+}
 import {
   ArmorSchema,
   BackgroundSchema,
@@ -58,7 +67,7 @@ export async function getSpells(): Promise<Spell[]> {
 
 export async function getSpellBySlug(slug: string): Promise<Spell | undefined> {
   const spells = await getSpells();
-  return spells.find((s) => s.slug === slug);
+  return spells.find((s) => s.slug === decodeSlug(slug));
 }
 
 export async function getMonsters(): Promise<Monster[]> {
@@ -69,7 +78,7 @@ export async function getMonsterBySlug(
   slug: string,
 ): Promise<Monster | undefined> {
   const monsters = await getMonsters();
-  return monsters.find((m) => m.slug === slug);
+  return monsters.find((m) => m.slug === decodeSlug(slug));
 }
 
 export async function getWeapons(): Promise<Weapon[]> {
@@ -80,7 +89,7 @@ export async function getWeaponBySlug(
   slug: string,
 ): Promise<Weapon | undefined> {
   const items = await getWeapons();
-  return items.find((w) => w.slug === slug);
+  return items.find((w) => w.slug === decodeSlug(slug));
 }
 
 export async function getEquipment(): Promise<EquipmentItem[]> {
@@ -94,7 +103,7 @@ export async function getEquipmentBySlug(
   slug: string,
 ): Promise<EquipmentItem | undefined> {
   const items = await getEquipment();
-  return items.find((e) => e.slug === slug);
+  return items.find((e) => e.slug === decodeSlug(slug));
 }
 
 export async function getClasses(): Promise<Class[]> {
@@ -103,7 +112,7 @@ export async function getClasses(): Promise<Class[]> {
 
 export async function getClassBySlug(slug: string): Promise<Class | undefined> {
   const classes = await getClasses();
-  return classes.find((c) => c.slug === slug);
+  return classes.find((c) => c.slug === decodeSlug(slug));
 }
 
 export async function getSubclasses(): Promise<Subclass[]> {
@@ -114,7 +123,7 @@ export async function getSubclassBySlug(
   slug: string,
 ): Promise<Subclass | undefined> {
   const items = await getSubclasses();
-  return items.find((s) => s.slug === slug);
+  return items.find((s) => s.slug === decodeSlug(slug));
 }
 
 export async function getSubclassesByClassSlug(
@@ -132,7 +141,7 @@ export async function getSpeciesBySlug(
   slug: string,
 ): Promise<Species | undefined> {
   const items = await getSpecies();
-  return items.find((s) => s.slug === slug);
+  return items.find((s) => s.slug === decodeSlug(slug));
 }
 
 export async function getBackgrounds(): Promise<Background[]> {
@@ -146,7 +155,7 @@ export async function getBackgroundBySlug(
   slug: string,
 ): Promise<Background | undefined> {
   const items = await getBackgrounds();
-  return items.find((b) => b.slug === slug);
+  return items.find((b) => b.slug === decodeSlug(slug));
 }
 
 export async function getFeats(): Promise<Feat[]> {
@@ -155,7 +164,7 @@ export async function getFeats(): Promise<Feat[]> {
 
 export async function getFeatBySlug(slug: string): Promise<Feat | undefined> {
   const items = await getFeats();
-  return items.find((f) => f.slug === slug);
+  return items.find((f) => f.slug === decodeSlug(slug));
 }
 
 export async function getArmor(): Promise<Armor[]> {
@@ -164,7 +173,7 @@ export async function getArmor(): Promise<Armor[]> {
 
 export async function getArmorBySlug(slug: string): Promise<Armor | undefined> {
   const items = await getArmor();
-  return items.find((a) => a.slug === slug);
+  return items.find((a) => a.slug === decodeSlug(slug));
 }
 
 export async function getGuideMarkdown(

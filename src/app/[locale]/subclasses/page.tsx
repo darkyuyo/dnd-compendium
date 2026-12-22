@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getSubclasses } from "@/lib/content";
 import { t } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
+import { contentImage } from "@/lib/contentImages";
 import { FilteredList } from "@/components/FilteredList";
 import { PageHeader } from "@/components/ui";
 
@@ -20,6 +21,7 @@ export default async function SubclassesPage({ params }: Props) {
     title: t(sc.name, locale),
     subtitle: t(sc.className, locale),
     href: `/subclasses/${sc.slug}`,
+    image: contentImage("subclasses", sc.slug)?.src,
     filterValues: { source: messages(`sources.${sc.source}`) },
     ...sourceBadge(messages, sc.source),
   }));
