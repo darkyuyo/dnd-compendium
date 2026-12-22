@@ -14,6 +14,10 @@ import {
   type CompendiumRef,
 } from "@/lib/characterTypes";
 
+function formatBonus(n: number): string {
+  return n >= 0 ? `+${n}` : `${n}`;
+}
+
 const ABILITY_LABELS: Record<AbilityKey, string> = {
   str: "Fuerza",
   dex: "Destreza",
@@ -367,6 +371,8 @@ export function CharacterSheetEditor({
             {abilityKeys.map((key) => {
               const block = sheet.abilities[key];
               const mod = abilityModifier(block.score);
+              const prof = Number(sheet.proficiencyBonus) || 0;
+              const saveBonus = mod + (block.proficientSave ? prof : 0);
               return (
                 <div key={key} className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3">
                   <div className="flex items-center justify-between">
@@ -374,7 +380,7 @@ export function CharacterSheetEditor({
                       {ABILITY_LABELS[key]}
                     </h3>
                     <span className="text-lg font-bold">
-                      {mod >= 0 ? `+${mod}` : mod}
+                      {formatBonus(mod)}
                     </span>
                   </div>
                   <Field label="Puntuación" className="mt-2">
@@ -406,7 +412,10 @@ export function CharacterSheetEditor({
                         }))
                       }
                     />
-                    Tirada de salvación
+                    <span className="flex-1">Tirada de salvación</span>
+                    <span className="w-8 text-right font-semibold tabular-nums">
+                      {formatBonus(saveBonus)}
+                    </span>
                   </label>
                   <div className="mt-2 space-y-1">
                     {Object.keys(block.skills).map((skill) => (
@@ -430,7 +439,10 @@ export function CharacterSheetEditor({
                             }))
                           }
                         />
-                        {SKILL_LABELS[skill] || skill}
+                        <span className="flex-1">{SKILL_LABELS[skill] || skill}</span>
+                        <span className="w-8 text-right font-semibold tabular-nums">
+                          {formatBonus(mod + (block.skills[skill] ? prof : 0))}
+                        </span>
                       </label>
                     ))}
                   </div>
