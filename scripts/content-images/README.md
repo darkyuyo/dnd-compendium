@@ -33,6 +33,13 @@ To drop one, remove it from the spec and delete its JPEG, then run `manifest.py`
   art on that page (`detect.py`: colourful or dark pixels outside the OCR text
   blocks) and gives each picture to the monster whose heading is nearest.
 - **Ravenloft monsters**: `rav_pages.py` finds pages by English name; boxes by hand.
+- **Monster Manual monsters** (English PDF, "Manual de Monstruos - Ingles.pdf"): its OCR
+  mangles the small-caps headings, so every stat block heading was indexed once
+  (`mm_headings.json`) and its name transcribed by eye (`mm_headings.txt`, same order).
+  `mm_pages.py` matches each content monster to a heading (`ALIAS`/`NONE` handle the
+  ones without a heading of their own), then
+  `assign_mm.py <pdf> out.json specs/mm-skip.txt` picks the art. `mm-skip.txt` lists the
+  wrong automatic picks and the slugs set by hand in `specs/mm-manual.json`.
 - **PHB subclasses**: `phb_captions.py` matches the "Subclase de …" caption printed
   on each picture; a few were set by hand.
 
