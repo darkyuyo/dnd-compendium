@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import {
   Avatar,
   Button,
@@ -9,69 +10,88 @@ import {
   Segmented,
   TOKEN_COLOR,
 } from "@/components/table/controls";
-import type { TokenView } from "@/lib/tableTypes";
+import { HpEditor, HpText } from "@/components/table/HpEditor";
+import type { Hp, TokenView } from "@/lib/tableTypes";
 
-type Patch = { name?: string; kind?: "ally" | "enemy"; size?: number; hidden?: boolean };
+type Patch = {
+  name?: string;
+  kind?: "ally" | "enemy";
+  size?: number;
+  hidden?: boolean;
+  hp?: Partial<Hp>;
+};
 
 type Props = {
   /** Mount with key={token.id}: the name field starts from the token. */
   token: TokenView;
+  isDm: boolean;
   busy: boolean;
   onClose: () => void;
   onChange: (patch: Patch) => Promise<boolean>;
   onDelete: () => void;
 };
 
-/** Editor for the token the DM selected. Player characters are read-only. */
-export function TokenCard({ token, busy, onClose, onChange, onDelete }: Props) {
+const NO_HP: Hp = { max: 0, current: 0, temp: 0 };
+
+/** Details of the selected token, with the controls this person may use. */
+export function TokenCard({ token, isDm, busy, onClose, onChange, onDelete }: Props) {
   const t = useTranslations("tables");
   const [name, setName] = useState(token.name);
-  const isPc = token.kind === "pc";
   const newName = name.trim();
+  const { kind } = token;
 
   return (
     <section
       aria-label={t("editToken")}
-      className="absolute bottom-3 left-3 z-50 w-72 max-w-[calc(100%-5.5rem)] space-y-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3 shadow-lg"
+      className="absolute bottom-3 left-3 z-50 max-h-[calc(100%-1.5rem)] w-72 max-w-[calc(100%-5.5rem)] space-y-2 overflow-y-auto rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3 shadow-lg"
     >
-      <div className="flex items-center gap-2">
-        <Avatar name={token.name} imageUrl={token.imageUrl} color={TOKEN_COLOR[token.kind]} />
-        <strong className="min-w-0 flex-1 truncate">{token.name}</strong>
+      <div className="flex items-center gap-3">
+        <Avatar
+          name={token.name}
+          imageUrl={token.imageUrl}
+          color={TOKEN_COLOR[kind]}
+          className="h-14 w-14 text-base"
+        />
+        <strong className="min-w-0 flex-1 break-words leading-tight">{token.name}</strong>
         <IconButton icon="close" label={t("close")} className="h-8 w-8" onClick={onClose} />
       </div>
 
-      {token.kind !== "pc" ? (
+      {token.canEditHp ? (
+        <HpEditor hp={token.hp ?? NO_HP} busy={busy} onChange={(hp) => onChange({ hp })} />
+      ) : token.hp ? (
+        <p className="text-sm">
+          {t("hp")}: <HpText hp={token.hp} />
+        </p>
+      ) : null}
+
+      {isDm && kind !== "pc" ? (
         <>
-          <form
-            className="flex gap-2"
-            onSubmit={(e) => {
-              e.preventDefault();
-              if (newName && newName !== token.name) void onChange({ name: newName });
-            }}
-          >
-            <input
-              value={name}
-              onChange={(e) => setName(e.target.value)}
-              aria-label={t("tokenName")}
-              maxLength={60}
-              className="h-9 min-w-0 flex-1 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2 text-sm"
-            />
-            {newName && newName !== token.name ? (
-              <Button type="submit" tone="on" disabled={busy}>
-                {t("save")}
-              </Button>
-            ) : null}
-          </form>
-          <Segmented
-            label={t("kind")}
-            value={token.kind}
-            options={[
-              { value: "enemy", label: t("enemy") },
-              { value: "ally", label: t("ally") },
-            ]}
-            onChange={(kind) => void onChange({ kind })}
-          />
-          <SizePicker value={token.size} onChange={(size) => void onChange({ size })} />
+          {!token.fromSheet ? (
+            <form
+              className="flex gap-2"
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (newName && newName !== token.name) void onChange({ name: newName });
+              }}
+            >
+              <input
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                aria-label={t("tokenName")}
+                maxLength={60}
+                className="h-9 min-w-0 flex-1 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2 text-sm"
+              />
+              {newName && newName !== token.name ? (
+                <Button type="submit" tone="on" disabled={busy}>
+                  {t("save")}
+                </Button>
+              ) : null}
+            </form>
+          ) : null}
+          <KindPicker value={kind} onChange={(next) => void onChange({ kind: next })} />
+          {!token.fromSheet ? (
+            <SizePicker value={token.size} onChange={(size) => void onChange({ size })} />
+          ) : null}
           <div className="flex gap-2">
             <Button
               icon={token.hidden ? "eye" : "fog"}
@@ -85,14 +105,44 @@ export function TokenCard({ token, busy, onClose, onChange, onDelete }: Props) {
               {t("deleteToken")}
             </Button>
           </div>
+          <p className="text-xs text-[var(--muted)]">
+            {token.hidden ? t("hiddenFromPlayers") : t("visibleToAll")}
+            {". "}
+            {kind === "enemy" ? t("hpSecret") : token.fromSheet ? t("fromSheet") : null}
+          </p>
+          {token.monsterSlug ? (
+            <Link
+              href={`/monsters/${encodeURIComponent(token.monsterSlug)}`}
+              target="_blank"
+              className="block text-sm text-[var(--gold)] underline"
+            >
+              {t("seeMonster")}
+            </Link>
+          ) : null}
         </>
       ) : null}
-      {!isPc ? (
-        <p className="text-xs text-[var(--muted)]">
-          {token.hidden ? t("hiddenFromPlayers") : t("visibleToAll")}
-        </p>
-      ) : null}
     </section>
+  );
+}
+
+export function KindPicker({
+  value,
+  onChange,
+}: {
+  value: "ally" | "enemy";
+  onChange: (kind: "ally" | "enemy") => void;
+}) {
+  const t = useTranslations("tables");
+  return (
+    <Segmented
+      label={t("kind")}
+      value={value}
+      options={[
+        { value: "enemy", label: t("enemy") },
+        { value: "ally", label: t("ally") },
+      ]}
+      onChange={onChange}
+    />
   );
 }
 

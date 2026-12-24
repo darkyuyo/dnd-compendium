@@ -9,19 +9,16 @@ import {
   Button,
   Icon,
   IconButton,
-  Segmented,
   TOKEN_COLOR,
   type IconName,
 } from "@/components/table/controls";
-import { SizePicker } from "@/components/table/TokenCard";
+import { AddToken, type Placement } from "@/components/table/AddToken";
+import { CharacterList } from "@/components/table/CharacterList";
+import { HpText } from "@/components/table/HpEditor";
+import type { CharacterOption } from "@/components/table/types";
 import type { TableView, TokenView } from "@/lib/tableTypes";
 
-export type NewToken = {
-  name: string;
-  kind: "ally" | "enemy";
-  size: number;
-  hidden: boolean;
-};
+export type { Placement };
 export type PanelTab = "players" | "maps" | "tokens";
 
 type Option = { id: string; name: string };
@@ -30,14 +27,14 @@ type Props = {
   view: TableView;
   tokens: TokenView[];
   maps: Option[];
-  characters: Option[];
+  characters: CharacterOption[];
   busy: boolean;
   run: (action: () => Promise<unknown>) => Promise<boolean>;
   tab: PanelTab;
   onTab: (tab: PanelTab) => void;
   onLeave: () => void;
   onShowToken: (token: TokenView) => void;
-  onPlace: (token: NewToken) => void;
+  onPlace: (token: Placement) => void;
 };
 
 const field =
@@ -137,27 +134,24 @@ function Players({ view, characters, busy, run, onLeave }: Props) {
       </section>
 
       {!isDm ? (
-        <label className="block space-y-2">
-          <span className={heading}>{t("changeCharacter")}</span>
-          <select
-            value={view.myCharacterId ?? ""}
-            disabled={busy || characters.length === 0}
-            onChange={(e) => {
-              const characterId = e.target.value;
-              void run(() => send("PUT", `${api}/me`, { characterId }));
-            }}
-            className={field}
-          >
-            <option value="" disabled>
-              {characters.length ? t("chooseCharacter") : t("noCharacters")}
-            </option>
-            {characters.map((c) => (
-              <option key={c.id} value={c.id}>
-                {c.name || t("unnamed")}
-              </option>
-            ))}
-          </select>
-        </label>
+        <section className="space-y-2">
+          <h2 className={heading}>{t("changeCharacter")}</h2>
+          {characters.length === 0 ? (
+            <p className="text-sm text-[var(--muted)]">
+              {t("noCharacters")}{" "}
+              <Link href="/characters" className="text-[var(--gold)] underline">
+                {t("createCharacter")}
+              </Link>
+            </p>
+          ) : (
+            <CharacterList
+              characters={characters}
+              currentId={view.myCharacterId}
+              disabled={busy}
+              onPick={(c) => void run(() => send("PUT", `${api}/me`, { characterId: c.id }))}
+            />
+          )}
+        </section>
       ) : null}
 
       <Button tone="danger" disabled={busy} onClick={onLeave} className="mt-auto w-full">
@@ -257,58 +251,17 @@ function Maps({ view, maps, busy, run }: Props) {
   );
 }
 
-function Tokens({ view, tokens, busy, run, onShowToken, onPlace }: Props) {
+function Tokens({ view, tokens, characters, busy, run, onShowToken, onPlace }: Props) {
   const t = useTranslations("tables");
-  const [token, setToken] = useState<NewToken>({
-    name: "",
-    kind: "enemy",
-    size: 1,
-    hidden: true,
-  });
   const api = `/api/tables/${view.id}`;
 
   if (!view.scene) return <p className="text-sm text-[var(--muted)]">{t("chooseMap")}</p>;
   return (
     <>
-      <form
-        className="space-y-2.5"
-        onSubmit={(e) => {
-          e.preventDefault();
-          if (token.name.trim()) onPlace({ ...token, name: token.name.trim() });
-        }}
-      >
+      <section className="space-y-2.5">
         <h2 className={heading}>{t("addToken")}</h2>
-        <input
-          value={token.name}
-          onChange={(e) => setToken({ ...token, name: e.target.value })}
-          placeholder={t("tokenName")}
-          aria-label={t("tokenName")}
-          maxLength={56}
-          required
-          className={field}
-        />
-        <Segmented
-          label={t("kind")}
-          value={token.kind}
-          options={[
-            { value: "enemy", label: t("enemy") },
-            { value: "ally", label: t("ally") },
-          ]}
-          onChange={(kind) => setToken({ ...token, kind })}
-        />
-        <SizePicker value={token.size} onChange={(size) => setToken({ ...token, size })} />
-        <label className="flex items-center gap-2 text-sm">
-          <input
-            type="checkbox"
-            checked={token.hidden}
-            onChange={(e) => setToken({ ...token, hidden: e.target.checked })}
-          />
-          {t("tokenHidden")}
-        </label>
-        <Button type="submit" tone="on" icon="plus" className="w-full">
-          {t("placeToken")}
-        </Button>
-      </form>
+        <AddToken characters={characters} onPlace={onPlace} />
+      </section>
 
       <section className="space-y-2">
         <h2 className={heading}>{t("onMap")}</h2>
@@ -325,7 +278,14 @@ function Tokens({ view, tokens, busy, run, onShowToken, onPlace }: Props) {
                 }`}
               >
                 <Avatar name={tk.name} imageUrl={tk.imageUrl} color={TOKEN_COLOR[tk.kind]} />
-                <span className="truncate text-sm font-semibold">{tk.name}</span>
+                <span className="min-w-0 leading-tight">
+                  <span className="block truncate text-sm font-semibold">{tk.name}</span>
+                  {tk.hp ? (
+                    <span className="block text-xs text-[var(--muted)]">
+                      <HpText hp={tk.hp} />
+                    </span>
+                  ) : null}
+                </span>
               </button>
               {tk.kind !== "pc" ? (
                 <IconButton

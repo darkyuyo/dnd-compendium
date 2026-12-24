@@ -48,6 +48,9 @@ const SKILL_LABELS: Record<string, string> = {
   persuasion: "Persuasión",
 };
 
+/** Also changed from an online table while the sheet is open. */
+const TABLE_FIELDS = ["hpCurrent", "hpMax", "hpTemp"] as const;
+
 type PickerState = {
   kind:
     | "spells"
@@ -186,6 +189,7 @@ export function CharacterSheetEditor({
   // Changes are saved automatically a moment after you stop typing.
   const { status: saveStatus, saveNow, cancel: cancelAutosave } = useAutosave(sheet, {
     url: `/api/characters/${sheet.id}`,
+    baseKeys: TABLE_FIELDS,
   });
 
   async function onPhoto(file: File | null) {

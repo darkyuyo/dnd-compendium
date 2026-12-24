@@ -574,7 +574,8 @@ export type ContentImageKind = keyof typeof IMAGES;
 export type ContentImage = { src: string; width: number; height: number };
 
 export function contentImage(kind: ContentImageKind, slug: string): ContentImage | undefined {
-  const size = (IMAGES[kind] as Record<string, [number, number]>)[slug];
+  const images = IMAGES[kind] as Record<string, [number, number]>;
+  const size = Object.hasOwn(images, slug) ? images[slug] : undefined;
   if (!size) return undefined;
   return { src: `/images/${kind}/${encodeURIComponent(slug)}.jpg`, width: size[0], height: size[1] };
 }

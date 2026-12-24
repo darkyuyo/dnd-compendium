@@ -14,6 +14,10 @@ export const FogZonesSchema = z
   .array(z.object({ id: z.string().max(64), x: pct, y: pct, width: pct, height: pct }))
   .max(1000);
 
+const points = z.number().int().min(0).max(9999);
+const HpSchema = z.strictObject({ max: points, current: points, temp: points });
+export type Hp = z.infer<typeof HpSchema>;
+
 const cell = z.number().int().min(-1000).max(1000);
 const tokenFields = {
   name: z.string().trim().min(1).max(60),
@@ -21,10 +25,32 @@ const tokenFields = {
   size: z.number().int().min(1).max(4),
   hidden: z.boolean(),
 };
-export const NewTokenSchema = z.object({ ...tokenFields, x: cell, y: cell });
-export const MoveTokenSchema = z.strictObject({ x: cell, y: cell });
+const kind = tokenFields.kind;
+export const NewTokenSchema = z.union([
+  /** One of the DM's own characters: name, photo, size and HP come from its sheet. */
+  z.strictObject({
+    characterId: z.string().max(64),
+    kind,
+    hidden: tokenFields.hidden,
+    x: cell,
+    y: cell,
+  }),
+  z.strictObject({
+    ...tokenFields,
+    x: cell,
+    y: cell,
+    hp: HpSchema.nullable(),
+    /** Compendium monster, for its picture and stat block. */
+    monsterSlug: z.string().max(100).nullable(),
+  }),
+]);
+export type NewToken = z.infer<typeof NewTokenSchema>;
+
+/** Only the numbers that change are sent, so two edits don't undo each other. */
+const hpPatch = HpSchema.partial();
+export const PlayerTokenPatchSchema = z.strictObject({ x: cell, y: cell, hp: hpPatch }).partial();
 export const TokenPatchSchema = z
-  .strictObject({ ...tokenFields, x: cell, y: cell })
+  .strictObject({ ...tokenFields, x: cell, y: cell, hp: hpPatch })
   .partial();
 
 export type TokenKind = "pc" | "ally" | "enemy";
@@ -33,6 +59,21 @@ export type TokenData = {
   name: string;
   size: number;
   hidden: boolean;
+  /** Hit points kept on the token. Tokens with a character use its sheet. */
+  hp?: Hp | null;
+  monsterSlug?: string | null;
+  /** One of the DM's own characters. */
+  characterId?: string;
+};
+
+export type CharacterState = {
+  id: string;
+  name: string;
+  photoUrl: string;
+  size: string;
+  hpCurrent: number;
+  hpMax: number;
+  hpTemp: number;
 };
 
 // ─── Server state (never sent to a browser as is) ─────────
@@ -51,7 +92,7 @@ export type MemberState = {
   id: string;
   userId: string;
   userName: string;
-  character: { id: string; name: string; photoUrl: string; size: string } | null;
+  character: CharacterState | null;
 };
 
 export type SceneState = {
@@ -80,16 +121,31 @@ export type TableState = {
   scenes: SceneState[];
   /** Tokens of the active scene. */
   tokens: TokenState[];
+  /** The DM's characters used by those tokens. */
+  dmCharacters: CharacterState[];
 };
 
 // ─── What a browser receives ──────────────────────────────
 
-export type TokenView = TokenData & {
+export type TokenView = {
   id: string;
+  kind: TokenKind;
+  name: string;
+  size: number;
+  hidden: boolean;
   x: number;
   y: number;
   imageUrl: string;
   canMove: boolean;
+  /** The viewer's own character. */
+  mine: boolean;
+  /** Null when unknown, or when the viewer may not know it (enemies). */
+  hp: Hp | null;
+  canEditHp: boolean;
+  /** Name and size come from a character sheet, so they can't be edited here. */
+  fromSheet: boolean;
+  /** DM only: compendium entry of the monster. */
+  monsterSlug: string | null;
 };
 
 export type TableView = {

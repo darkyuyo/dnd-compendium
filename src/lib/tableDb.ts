@@ -1,4 +1,5 @@
 import { randomInt, randomUUID } from "crypto";
+import { updateCharacter } from "@/lib/db";
 import type { FogZone, GameMap } from "@/lib/mapTypes";
 import {
   BUCKETS,
@@ -11,7 +12,10 @@ import {
 import { clampCell, freeCellNear, isTokenFogged, pxToCell, sizeToCells } from "@/lib/tableGrid";
 import { maskMapImage, normalizeMapImage } from "@/lib/tableImage";
 import type {
+  CharacterState,
+  Hp,
   MemberState,
+  NewToken,
   SceneGrid,
   SceneState,
   TableRow,
@@ -197,6 +201,33 @@ export async function rotateSecrets(tableId: string) {
   );
 }
 
+/** The parts of a character sheet that a table shows. */
+const CHARACTER_COLUMNS =
+  "id, name:data->>name, photoUrl:data->>photoUrl, size:data->>size, " +
+  "hpCurrent:data->hpCurrent, hpMax:data->hpMax, hpTemp:data->hpTemp";
+
+/** Older sheets may lack a number. */
+const toCharacter = (c: CharacterState): CharacterState => ({
+  ...c,
+  hpCurrent: c.hpCurrent ?? 0,
+  hpMax: c.hpMax ?? 0,
+  hpTemp: c.hpTemp ?? 0,
+});
+
+async function listDmCharacters(dmId: string, tokens: TokenState[]): Promise<CharacterState[]> {
+  const ids = tokens.flatMap((t) => t.data.characterId ?? []);
+  if (ids.length === 0) return [];
+  const rows = check(
+    await supabase()
+      .from("characters")
+      .select(CHARACTER_COLUMNS)
+      .eq("user_id", dmId)
+      .in("id", ids)
+      .overrideTypes<CharacterState[], { merge: false }>(),
+  );
+  return (rows ?? []).map(toCharacter);
+}
+
 // ─── Full state ───────────────────────────────────────────
 
 type MemberRow = {
@@ -211,7 +242,7 @@ async function listMembers(tableId: string): Promise<MemberState[]> {
     await supabase()
       .from("game_members")
       .select(
-        "id, user_id, users(name), characters(id, name:data->>name, photoUrl:data->>photoUrl, size:data->>size)",
+        `id, user_id, users(name), characters(${CHARACTER_COLUMNS})`,
       )
       .eq("table_id", tableId)
       .order("joined_at")
@@ -221,7 +252,7 @@ async function listMembers(tableId: string): Promise<MemberState[]> {
     id: r.id,
     userId: r.user_id,
     userName: r.users.name,
-    character: r.characters,
+    character: r.characters && toCharacter(r.characters),
   }));
 }
 
@@ -284,7 +315,7 @@ export async function getScene(tableId: string, sceneId: string): Promise<SceneS
 
 /** `table` must be read before calling, so its version is never too new. */
 export async function loadState(table: TableRow): Promise<TableState> {
-  const [members, scenes, tokens, dm] = await Promise.all([
+  const [members, scenes, { tokens, dmCharacters }, dm] = await Promise.all([
     listMembers(table.id),
     supabase()
       .from("game_scenes")
@@ -292,7 +323,11 @@ export async function loadState(table: TableRow): Promise<TableState> {
       .eq("table_id", table.id)
       .order("created_at")
       .overrideTypes<SceneRow[], { merge: false }>(),
-    table.active_scene_id ? listTokens(table.id, table.active_scene_id) : [],
+    (async () => {
+      if (!table.active_scene_id) return { tokens: [], dmCharacters: [] };
+      const list = await listTokens(table.id, table.active_scene_id);
+      return { tokens: list, dmCharacters: await listDmCharacters(table.dm_id, list) };
+    })(),
     supabase().from("users").select("name").eq("id", table.dm_id).maybeSingle(),
   ]);
   return {
@@ -301,6 +336,7 @@ export async function loadState(table: TableRow): Promise<TableState> {
     members,
     scenes: (check(scenes) ?? []).map(toScene),
     tokens,
+    dmCharacters,
   };
 }
 
@@ -457,42 +493,76 @@ function visibleStart(scene: SceneState) {
   return best ?? centre;
 }
 
-export async function createToken(
-  tableId: string,
-  scene: SceneState,
-  input: TokenData & { x: number; y: number },
-) {
-  const { x, y, ...data } = input;
-  // "Goblin", "Goblin 2", "Goblin 3"…
-  const names = new Set((await listTokens(tableId, scene.id)).map((t) => t.data.name));
-  let name = data.name;
-  for (let n = 2; names.has(name); n++) name = `${data.name} ${n}`;
+export async function createToken(table: TableRow, scene: SceneState, input: NewToken) {
+  const tokens = await listTokens(table.id, scene.id);
+  let data: TokenData;
+  if ("characterId" in input) {
+    const { characterId, kind, hidden } = input;
+    if (tokens.some((t) => t.data.characterId === characterId)) {
+      throw new TableError(409, "Ese personaje ya está en el mapa.");
+    }
+    const sheet = check(
+      await supabase()
+        .from("characters")
+        .select(CHARACTER_COLUMNS)
+        .eq("id", characterId)
+        .eq("user_id", table.dm_id)
+        .maybeSingle<CharacterState>(),
+    );
+    if (!sheet) throw new TableError(404, "Personaje no encontrado.");
+    // Name and size are only used if the character is deleted later.
+    const name = sheet.name || "Personaje";
+    data = { characterId, kind, hidden, name, size: sizeToCells(sheet.size ?? "") };
+  } else {
+    const { kind, size, hidden, hp, monsterSlug } = input;
+    // "Goblin", "Goblin 2", "Goblin 3"…
+    const names = new Set(tokens.map((t) => t.data.name));
+    let name = input.name;
+    for (let n = 2; names.has(name); n++) name = `${input.name} ${n}`;
+    data = { kind, name, size, hidden, hp, monsterSlug };
+  }
   check(
     await supabase()
       .from("game_tokens")
       .insert({
         id: randomUUID(),
-        table_id: tableId,
+        table_id: table.id,
         scene_id: scene.id,
-        ...clampCell(scene.grid, scene, { x, y }, data.size),
-        data: { ...data, name },
+        ...clampCell(scene.grid, scene, input, data.size),
+        data,
       }),
   );
 }
 
-export async function getToken(
-  tableId: string,
-  tokenId: string,
-): Promise<(TokenState & { sceneId: string }) | null> {
+type TokenDetail = TokenState & {
+  sceneId: string;
+  /** Sheet that holds this token's hit points, if any. */
+  sheet: { userId: string; characterId: string } | null;
+};
+
+export async function getToken(table: TableRow, tokenId: string): Promise<TokenDetail | null> {
+  type Row = TokenRow & {
+    scene_id: string;
+    game_members: { user_id: string; character_id: string | null } | null;
+  };
   const row = check(
     await supabase()
       .from("game_tokens")
-      .select("id, scene_id, member_id, x, y, data")
-      .eq("table_id", tableId)
+      .select("id, scene_id, member_id, x, y, data, game_members(user_id, character_id)")
+      .eq("table_id", table.id)
       .eq("id", tokenId)
-      .maybeSingle<TokenRow & { scene_id: string }>(),
+      .maybeSingle<Row>(),
   );
-  return row && { ...toToken(row), sceneId: row.scene_id };
+  if (!row) return null;
+  const member = row.game_members;
+  const [userId, characterId] = member
+    ? [member.user_id, member.character_id]
+    : [table.dm_id, row.data.characterId];
+  return {
+    ...toToken(row),
+    sceneId: row.scene_id,
+    sheet: characterId ? { userId, characterId } : null,
+  };
 }
 
 export async function updateToken(
@@ -500,9 +570,24 @@ export async function updateToken(
   tokenId: string,
   patch: { x?: number; y?: number; data?: TokenData },
 ) {
+  if (Object.keys(patch).length === 0) return;
   check(
     await supabase().from("game_tokens").update(patch).eq("id", tokenId).eq("table_id", tableId),
   );
+}
+
+/** Save hit points in the character sheet. False if the sheet is gone. */
+export async function updateSheetHp(
+  sheet: NonNullable<TokenDetail["sheet"]>,
+  hp: Partial<Hp>,
+): Promise<boolean> {
+  const saved = await updateCharacter(sheet.userId, sheet.characterId, (current) => ({
+    ...current,
+    hpMax: hp.max ?? current.hpMax,
+    hpCurrent: hp.current ?? current.hpCurrent,
+    hpTemp: hp.temp ?? current.hpTemp,
+  }));
+  return saved !== null;
 }
 
 export async function deleteToken(tableId: string, tokenId: string) {

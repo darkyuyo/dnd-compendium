@@ -1,5 +1,6 @@
+import { contentImage } from "@/lib/contentImages";
 import { isTokenFogged, sizeToCells } from "@/lib/tableGrid";
-import type { TableState, TableView, TokenData } from "@/lib/tableTypes";
+import type { TableState, TableView } from "@/lib/tableTypes";
 
 /** File name without folder or extension: changes whenever the image does. */
 function imageVersion(path: string): string {
@@ -9,7 +10,7 @@ function imageVersion(path: string): string {
 /**
  * The only place that decides what each person may see. Everything sent to a
  * browser about a table goes through here, so secrets are filtered once:
- * players never get hidden tokens, hidden zones, other scenes, the join code
+ * players never get hidden tokens, enemy hit points, hidden zones, other scenes, the join code
  * or anything that leads to the full map image.
  */
 export function viewFor(
@@ -28,31 +29,44 @@ export function viewFor(
     ? []
     : state.tokens.flatMap((tk) => {
         const owner = tk.memberId ? members.find((m) => m.id === tk.memberId) : undefined;
-        // Player characters always show the current name, photo and size.
-        const data: TokenData = owner
-          ? {
-              kind: "pc",
-              name: owner.character?.name || owner.userName,
-              size: sizeToCells(owner.character?.size ?? ""),
-              hidden: false,
-            }
-          : tk.data;
+        const sheet = owner
+          ? owner.character
+          : state.dmCharacters.find((c) => c.id === tk.data.characterId);
+        const kind = owner ? "pc" : tk.data.kind;
+        const hidden = !owner && tk.data.hidden;
+        // Characters always show the current name, photo, size and hit points.
+        const name = sheet?.name || owner?.userName || tk.data.name;
+        const size = sheet || owner ? sizeToCells(sheet?.size ?? "") : tk.data.size;
         if (!isDm && !owner) {
-          if (data.hidden) return [];
-          const at = { x: tk.x, y: tk.y, size: data.size };
+          if (hidden) return [];
+          const at = { x: tk.x, y: tk.y, size };
           if (isTokenFogged(scene.grid, scene, scene.fogZones, at)) return [];
         }
+        const mine = owner !== undefined && owner.id === me?.id;
+        const hp = sheet
+          ? { max: sheet.hpMax, current: sheet.hpCurrent, temp: sheet.hpTemp }
+          : (tk.data.hp ?? null);
+        const monsterSlug = tk.data.monsterSlug ?? null;
         return [
           {
             id: tk.id,
             x: tk.x,
             y: tk.y,
-            kind: data.kind,
-            name: data.name,
-            size: data.size,
-            hidden: data.hidden,
-            imageUrl: owner?.character?.photoUrl ?? "",
-            canMove: isDm || (owner !== undefined && owner.id === me?.id),
+            kind,
+            name,
+            size,
+            hidden,
+            imageUrl:
+              sheet?.photoUrl ||
+              (monsterSlug && contentImage("monsters", monsterSlug)?.src) ||
+              "",
+            canMove: isDm || mine || kind === "ally",
+            mine,
+            // Enemy hit points are the DM's secret.
+            hp: isDm || kind !== "enemy" ? hp : null,
+            canEditHp: isDm ? !owner || sheet != null : mine && sheet != null,
+            fromSheet: owner !== undefined || sheet != null,
+            monsterSlug: isDm ? monsterSlug : null,
           },
         ];
       });

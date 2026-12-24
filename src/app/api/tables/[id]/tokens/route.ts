@@ -12,7 +12,7 @@ export function POST(request: Request, ctx: Ctx) {
       ? await getScene(table.id, table.active_scene_id)
       : null;
     if (!scene) throw new TableError(409, "Primero elige un mapa.");
-    await createToken(table.id, scene, input);
+    await createToken(table, scene, input);
     await notifyChange(table);
     return ok();
   });

@@ -20,7 +20,7 @@ import {
   distanceCells,
   pxToCell,
 } from "@/lib/tableGrid";
-import type { SceneGrid, TableView, TokenKind, TokenView } from "@/lib/tableTypes";
+import type { Hp, SceneGrid, TableView, TokenKind, TokenView } from "@/lib/tableTypes";
 
 /** What dragging on the map does. */
 export type BoardTool = "move" | "rect" | "place";
@@ -42,10 +42,8 @@ type Props = {
   /** Make drawn rectangles follow the grid lines. */
   snapRect: boolean;
   /** Token being placed: a preview follows the pointer. */
-  ghost: { name: string; kind: TokenKind; size: number } | null;
+  ghost: { name: string; kind: TokenKind; size: number; imageUrl: string } | null;
   selectedId: string | null;
-  /** The viewer's own token gets a highlight (players only). */
-  highlightOwn: boolean;
   onSelect: (id: string | null) => void;
   onMoveToken: (id: string, cell: Point) => void;
   onRect: (rect: PxRect) => void;
@@ -53,7 +51,7 @@ type Props = {
 };
 
 type Gesture =
-  | { kind: "pan"; from: Point; start: Viewport; click: "place" | "deselect" | null }
+  | { kind: "pan"; from: Point; start: Viewport; click: "place" | "select" | null; tokenId?: string }
   | { kind: "pinch"; distance: number; middle: Point }
   | { kind: "token"; token: TokenView; from: Point; grab: Point }
   | { kind: "rect"; from: Point };
@@ -68,6 +66,22 @@ function zoomAt(v: Viewport, zoom: number, at: Point): Viewport {
   return { zoom: next.zoom, panX: next.panX, panY: next.panY };
 }
 
+/** Bar over a token: current hit points, plus temporary ones in blue. */
+function HpBar({ hp, unit }: { hp: Hp; unit: number }) {
+  const total = Math.max(hp.max, hp.current + hp.temp);
+  const share = hp.current / hp.max;
+  const color = share > 0.5 ? "#2fbf62" : share > 0.25 ? "#e0a92e" : "#e5483f";
+  return (
+    <div
+      className="pointer-events-none absolute inset-x-0 mx-auto flex overflow-hidden rounded-full bg-black/80"
+      style={{ top: -unit * 0.1, width: "84%", height: unit * 0.12, padding: unit * 0.02 }}
+    >
+      <div style={{ width: `${(hp.current / total) * 100}%`, background: color }} />
+      <div style={{ width: `${(hp.temp / total) * 100}%`, background: "#5aa9ff" }} />
+    </div>
+  );
+}
+
 export function TableBoard({
   ref,
   scene,
@@ -78,7 +92,6 @@ export function TableBoard({
   snapRect,
   ghost,
   selectedId,
-  highlightOwn,
   onSelect,
   onMoveToken,
   onRect,
@@ -254,7 +267,7 @@ export function TableBoard({
       };
       return;
     }
-    gesture.current = { ...pan, click: "deselect" };
+    gesture.current = { ...pan, click: "select", tokenId: token?.id };
   }
 
   function onPointerMove(e: PointerEvent) {
@@ -301,7 +314,7 @@ export function TableBoard({
     }
     gesture.current = null;
     if (!cancelled && g?.kind === "pan") {
-      if (g.click === "deselect") onSelect(null);
+      if (g.click === "select") onSelect(g.tokenId ?? null);
       if (g.click === "place" && ghost) onPlace(placeCell(toImage(boxPoint(e)), ghost.size));
     }
     if (!cancelled && g?.kind === "token" && !drag) onSelect(g.token.id);
@@ -384,7 +397,7 @@ export function TableBoard({
             const at = dragging ? drag.at : cellToPx(grid, tk);
             const side = tk.size * grid.cellPx;
             const selected = tk.id === selectedId;
-            const own = highlightOwn && tk.canMove;
+            const own = tk.mine;
             const cells = dragging ? distanceCells(tk, dropCell(tk, drag.at)) : 0;
             return (
               <div
@@ -419,12 +432,13 @@ export function TableBoard({
                       src={tk.imageUrl}
                       alt=""
                       draggable={false}
-                      className="h-full w-full object-cover"
+                      className="h-full w-full object-cover object-top"
                     />
                   ) : (
                     initials(tk.name)
                   )}
                 </div>
+                {tk.hp && tk.hp.max > 0 ? <HpBar hp={tk.hp} unit={grid.cellPx} /> : null}
                 <span
                   className="pointer-events-none absolute left-1/2 top-full -translate-x-1/2 whitespace-nowrap rounded bg-black/75 font-semibold text-white"
                   style={{
@@ -443,7 +457,7 @@ export function TableBoard({
 
           {ghost && hover ? (
             <div
-              className="pointer-events-none absolute grid place-items-center rounded-full bg-black/50 font-bold text-white"
+              className="pointer-events-none absolute grid place-items-center overflow-hidden rounded-full bg-black/50 font-bold text-white"
               style={{
                 ...(() => {
                   const at = cellToPx(grid, placeCell(hover, ghost.size));
@@ -455,7 +469,16 @@ export function TableBoard({
                 fontSize: ghost.size * grid.cellPx * 0.32,
               }}
             >
-              {initials(ghost.name)}
+              {ghost.imageUrl ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={ghost.imageUrl}
+                  alt=""
+                  className="h-full w-full object-cover object-top opacity-70"
+                />
+              ) : (
+                initials(ghost.name)
+              )}
             </div>
           ) : null}
 

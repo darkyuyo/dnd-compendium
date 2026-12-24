@@ -5,9 +5,10 @@ import { useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import { send } from "@/components/table/api";
 import { Button, Icon, IconButton, Segmented } from "@/components/table/controls";
-import { TablePanel, type NewToken, type PanelTab } from "@/components/table/TablePanel";
+import { TablePanel, type Placement, type PanelTab } from "@/components/table/TablePanel";
 import { TokenCard } from "@/components/table/TokenCard";
 import { TableBoard, type BoardHandle, type BoardTool, type PxRect } from "@/components/table/TableBoard";
+import type { CharacterOption } from "@/components/table/types";
 import { useStandalonePlayerLayout } from "@/hooks/useStandalonePlayerLayout";
 import { useTableSync } from "@/hooks/useTableSync";
 import { normalizeFogZone, subtractFogRect } from "@/lib/mapFog";
@@ -15,14 +16,14 @@ import type { FogZone } from "@/lib/mapTypes";
 import type { SceneGrid, TableView } from "@/lib/tableTypes";
 
 type Option = { id: string; name: string };
-type Props = { initial: TableView; maps: Option[]; characters: Option[] };
+type Props = { initial: TableView; maps: Option[]; characters: CharacterOption[] };
 
 /** What the DM is doing on the board. Drafts belong to one scene. */
 type Mode =
   | { kind: "move" }
   | { kind: "fog"; sceneId: string; brush: "hide" | "reveal"; zones: FogZone[] }
   | { kind: "grid"; sceneId: string; grid: SceneGrid }
-  | { kind: "place"; sceneId: string; token: NewToken };
+  | { kind: "place"; sceneId: string; token: Placement };
 
 const MOVE: Mode = { kind: "move" };
 const BOARD_TOOL: Record<Mode["kind"], BoardTool> = {
@@ -175,7 +176,7 @@ export function TableClient({ initial, maps, characters }: Props) {
   }
 
   const tokens = view.tokens.map((tk) => ({ ...tk, ...pending[tk.id] }));
-  const selected = isDm ? tokens.find((tk) => tk.id === selectedId) : undefined;
+  const selected = tokens.find((tk) => tk.id === selectedId);
   const statusText = live ? t("live") : view.realtime ? t("connecting") : t("polling");
 
   function togglePanel() {
@@ -229,15 +230,18 @@ export function TableClient({ initial, maps, characters }: Props) {
               fogZones={mode.kind === "fog" ? mode.zones : scene.fogZones}
               tool={BOARD_TOOL[mode.kind]}
               snapRect={mode.kind === "fog"}
-              ghost={mode.kind === "place" ? mode.token : null}
+              ghost={mode.kind === "place" ? mode.token.preview : null}
               selectedId={selected?.id ?? null}
-              highlightOwn={!isDm}
               onSelect={setSelectedId}
               onMoveToken={moveToken}
               onRect={onRect}
               onPlace={(cell) => {
                 if (mode.kind !== "place") return;
-                void run(() => send("POST", `${api}/tokens`, { ...mode.token, ...cell }));
+                const { body } = mode.token;
+                void run(() => send("POST", `${api}/tokens`, { ...body, ...cell })).then((done) => {
+                  // A character can only be placed once.
+                  if (done && "characterId" in body) setMode(MOVE);
+                });
               }}
             />
           ) : (
@@ -366,9 +370,11 @@ export function TableClient({ initial, maps, characters }: Props) {
 
                   {mode.kind === "place" ? (
                     <>
-                      <p className="text-sm">{t("placeHint", { name: mode.token.name })}</p>
+                      <p className="text-sm">{t("characterId" in mode.token.body ? "placeOneHint" : "placeHint", {
+                          name: mode.token.preview.name,
+                        })}</p>
                       <Button tone="on" onClick={() => setMode(MOVE)}>
-                        {t("done")}
+                        {"characterId" in mode.token.body ? t("cancel") : t("done")}
                       </Button>
                     </>
                   ) : (
@@ -429,6 +435,7 @@ export function TableClient({ initial, maps, characters }: Props) {
             <TokenCard
               key={selected.id}
               token={selected}
+              isDm={isDm}
               busy={busy}
               onClose={() => setSelectedId(null)}
               onChange={(patch) =>

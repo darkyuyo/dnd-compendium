@@ -226,6 +226,44 @@ export async function saveCharacter(sheet: CharacterSheet): Promise<CharacterShe
   return next;
 }
 
+/**
+ * Change a stored character without losing edits saved meanwhile: if the row
+ * changed after we read it, read again and repeat. Null if it doesn't exist.
+ */
+export async function updateCharacter(
+  userId: string,
+  characterId: string,
+  change: (current: CharacterSheet) => CharacterSheet,
+): Promise<CharacterSheet | null> {
+  if (!hasRemoteDb()) {
+    const current = await getCharacter(userId, characterId);
+    return current && saveCharacter(change(current));
+  }
+  for (let attempt = 0; attempt < 6; attempt++) {
+    const row = check(
+      await supabase()
+        .from("characters")
+        .select("data, updated_at")
+        .eq("id", characterId)
+        .eq("user_id", userId)
+        .maybeSingle(),
+    );
+    if (!row) return null;
+    const next = { ...change(row.data as CharacterSheet), updatedAt: new Date().toISOString() };
+    const saved = check(
+      await supabase()
+        .from("characters")
+        .update({ data: next, updated_at: next.updatedAt })
+        .eq("id", characterId)
+        .eq("user_id", userId)
+        .eq("updated_at", row.updated_at)
+        .select("id"),
+    );
+    if (saved && saved.length > 0) return next;
+  }
+  throw new Error("Character is being edited too often");
+}
+
 export async function deleteCharacter(userId: string, characterId: string) {
   if (hasRemoteDb()) {
     check(

@@ -12,6 +12,7 @@ import {
   pxToCell,
   sizeToCells,
 } from "@/lib/tableGrid";
+import { applyDamage, applyHealing, mergeSheetHp, parseHitPoints } from "@/lib/tableHp";
 import { maskMapImage, normalizeMapImage } from "@/lib/tableImage";
 import type { TableState } from "@/lib/tableTypes";
 import { viewFor } from "@/lib/tableView";
@@ -102,13 +103,13 @@ function state(): TableState {
         id: "M1",
         userId: "USER-1",
         userName: "Uno",
-        character: { id: "C1", name: "Bruenor", photoUrl: "", size: "Mediano" },
+        character: { id: "C1", name: "Bruenor", photoUrl: "/foto.jpg", size: "Mediano", hpCurrent: 18, hpMax: 20, hpTemp: 3 },
       },
       {
         id: "M2",
         userId: "USER-2",
         userName: "Dos",
-        character: { id: "C2", name: "Ogro bueno", photoUrl: "", size: "Grande" },
+        character: { id: "C2", name: "Ogro bueno", photoUrl: "", size: "Grande", hpCurrent: 30, hpMax: 40, hpTemp: 0 },
       },
     ],
     scenes: [
@@ -134,17 +135,26 @@ function state(): TableState {
     tokens: [
       { id: "pc1", memberId: "M1", x: 1, y: 1, data: { kind: "pc", name: "", size: 1, hidden: false } },
       { id: "pc2", memberId: "M2", x: 7, y: 1, data: { kind: "pc", name: "", size: 1, hidden: false } },
-      { id: "seen", memberId: null, x: 2, y: 2, data: { kind: "enemy", name: "Goblin", size: 1, hidden: false } },
+      { id: "seen", memberId: null, x: 2, y: 2, data: { kind: "enemy", name: "Goblin", size: 1, hidden: false, hp: { max: 7777, current: 6666, temp: 5555 }, monsterSlug: "abishai-azul" } },
       { id: "flagged", memberId: null, x: 3, y: 3, data: { kind: "enemy", name: "Asesino", size: 1, hidden: true } },
       { id: "fogged", memberId: null, x: 8, y: 3, data: { kind: "ally", name: "Dragón", size: 1, hidden: false } },
+      { id: "friend", memberId: null, x: 0, y: 5, data: { kind: "ally", name: "viejo", size: 1, hidden: false, characterId: "DMC" } },
+    ],
+    dmCharacters: [
+      { id: "DMC", name: "Elminster", photoUrl: "/e.jpg", size: "Mediano", hpCurrent: 9, hpMax: 50, hpTemp: 0 },
     ],
   };
 }
 
 test("view: a player receives nothing secret", () => {
   const view = viewFor(state(), "USER-1", null);
-  assert.deepEqual(view.tokens.map((t) => t.id), ["pc1", "pc2", "seen"]);
-  assert.deepEqual(view.tokens.map((t) => t.canMove), [true, false, false]);
+  assert.deepEqual(view.tokens.map((t) => t.id), ["pc1", "pc2", "seen", "friend"]);
+  assert.deepEqual(view.tokens.map((t) => t.canMove), [true, false, false, true]);
+  assert.deepEqual(view.tokens.map((t) => t.canEditHp), [true, false, false, false]);
+  assert.deepEqual(view.tokens[0].hp, { max: 20, current: 18, temp: 3 });
+  assert.equal(view.tokens[2].hp, null);
+  assert.match(view.tokens[2].imageUrl, /abishai-azul/);
+  assert.deepEqual([view.tokens[3].name, view.tokens[3].imageUrl], ["Elminster", "/e.jpg"]);
   assert.equal(view.tokens[1].size, 2);
   const json = JSON.stringify(view);
   for (const secret of [
@@ -158,6 +168,9 @@ test("view: a player receives nothing secret", () => {
     "Guarida",
     "Asesino",
     "Dragón",
+    "7777",
+    "6666",
+    "5555",
   ]) {
     assert.ok(!json.includes(secret), `leaks ${secret}`);
   }
@@ -167,7 +180,7 @@ test("view: a player receives nothing secret", () => {
 
 test("view: the DM receives everything and can move every token", () => {
   const view = viewFor(state(), "USER-DM", null);
-  assert.equal(view.tokens.length, 5);
+  assert.equal(view.tokens.length, 6);
   assert.ok(view.tokens.every((t) => t.canMove));
   assert.equal(view.joinCode, "SECRETCODE");
   assert.match(view.scene!.imageUrl, /v=FULLMAP$/);
@@ -175,4 +188,27 @@ test("view: the DM receives everything and can move every token", () => {
 
 test("view: outsiders are refused", () => {
   assert.throws(() => viewFor(state(), "USER-X", null));
+});
+
+test("hp: temporary points absorb first, healing stops at the maximum", () => {
+  const hp = { max: 20, current: 10, temp: 5 };
+  assert.deepEqual(applyDamage(hp, 3), { max: 20, current: 10, temp: 2 });
+  assert.deepEqual(applyDamage(hp, 8), { max: 20, current: 7, temp: 0 });
+  assert.deepEqual(applyDamage(hp, 99), { max: 20, current: 0, temp: 0 });
+  assert.deepEqual(applyHealing(hp, 99), { max: 20, current: 20, temp: 5 });
+  // Above the maximum already: healing must not lower it.
+  assert.equal(applyHealing({ max: 10, current: 12, temp: 0 }, 5).current, 12);
+  assert.equal(parseHitPoints("66 (12d8 + 12)"), 66);
+});
+
+test("hp: saving the sheet keeps table damage unless the editor changed it", () => {
+  const base = { hpCurrent: 20, hpMax: 20, hpTemp: 0 };
+  const stored = { hpCurrent: 8, hpMax: 20, hpTemp: 4 };
+  assert.deepEqual(mergeSheetHp(base, base, stored), stored);
+  assert.deepEqual(mergeSheetHp({ ...base, hpCurrent: 15 }, base, stored), {
+    ...stored,
+    hpCurrent: 15,
+  });
+  // Old clients send no base: their values are taken as they are.
+  assert.deepEqual(mergeSheetHp(base, {}, stored), base);
 });

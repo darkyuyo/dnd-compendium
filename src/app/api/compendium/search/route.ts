@@ -4,14 +4,63 @@ import {
   getClasses,
   getEquipment,
   getFeats,
+  getMonsters,
   getSpells,
   getSubclasses,
   getWeapons,
   getBackgrounds,
   getSpecies,
 } from "@/lib/content";
+import { contentImage } from "@/lib/contentImages";
 import { t } from "@/lib/localized";
+import { sizeToCells } from "@/lib/tableGrid";
+import { parseHitPoints } from "@/lib/tableHp";
 import type { Locale } from "@/i18n/routing";
+
+// 578 files: read once per server instance, not on every keystroke.
+let monsters: ReturnType<typeof getMonsters> | null = null;
+function cachedMonsters() {
+  monsters ??= getMonsters().catch((err) => {
+    monsters = null;
+    throw err;
+  });
+  return monsters;
+}
+
+/** Lower case, without accents: "dragon" finds "Dragón". */
+const fold = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase();
+
+/** Monsters for the online table: matches both languages, best matches first. */
+async function searchMonsters(q: string, locale: Locale) {
+  const query = fold(q);
+  return (await cachedMonsters())
+    .map((m) => {
+      const names = [t(m.name, locale), m.name.es, m.name.en].map(fold);
+      const rank = names.some((n) => n.startsWith(query))
+        ? 0
+        : names.some((n) => n.includes(query))
+          ? 1
+          : 2;
+      return { m, rank };
+    })
+    .filter((x) => x.rank < 2)
+    .sort((a, b) => a.rank - b.rank)
+    .slice(0, 30)
+    .map(({ m }) => ({
+      slug: m.slug,
+      name: t(m.name, locale),
+      subtitle: `${locale === "es" ? "VD" : "CR"} ${m.challengeRating} · ${t(m.type, locale)}`,
+      imageUrl: contentImage("monsters", m.slug)?.src ?? "",
+      size: sizeToCells(m.size.es || m.size.en),
+      hp: parseHitPoints(m.hitPoints),
+      /** The Monster Manual was read by OCR and many of its numbers are wrong. */
+      unverified: m.source === "mm",
+    }));
+}
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
@@ -20,6 +69,10 @@ export async function GET(request: Request) {
   const q = (searchParams.get("q") || "").toLowerCase().trim();
 
   const classSlug = searchParams.get("classSlug") || "";
+
+  if (kind === "monsters") {
+    return NextResponse.json({ items: await searchMonsters(q, locale) });
+  }
 
   type Item = {
     slug: string;

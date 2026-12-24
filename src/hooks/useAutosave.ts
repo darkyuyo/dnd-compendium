@@ -11,7 +11,19 @@ type Options = {
   delay?: number;
   /** Turn autosave off (e.g. read-only player view). */
   enabled?: boolean;
+  /**
+   * Fields that something else may also change. Their last saved values go
+   * along as `_base`, so the server can tell what was edited here.
+   */
+  baseKeys?: readonly string[];
 };
+
+function withBase(body: string, savedBody: string, keys: readonly string[] | undefined): string {
+  if (!keys) return body;
+  const saved = JSON.parse(savedBody) as Record<string, unknown>;
+  const _base = Object.fromEntries(keys.map((k) => [k, saved[k]]));
+  return JSON.stringify({ ...JSON.parse(body), _base });
+}
 
 /**
  * Saves `value` to `url` shortly after it stops changing.
@@ -23,7 +35,7 @@ type Options = {
  * - Pending changes are flushed with `keepalive` when the tab is hidden,
  *   closed, or the component unmounts (navigating away).
  */
-export function useAutosave<T>(value: T, { url, delay = 1000, enabled = true }: Options) {
+export function useAutosave<T>(value: T, { url, delay = 1000, enabled = true, baseKeys }: Options) {
   const [phase, setPhase] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const [savedJson, setSavedJson] = useState(() => JSON.stringify(value));
 
@@ -52,7 +64,7 @@ export function useAutosave<T>(value: T, { url, delay = 1000, enabled = true }: 
           const res = await fetch(url, {
             method: "PUT",
             headers: { "Content-Type": "application/json" },
-            body,
+            body: withBase(body, lastSaved.current, baseKeys),
           });
           if (!res.ok) throw new Error(String(res.status));
           lastSaved.current = body;
@@ -66,7 +78,7 @@ export function useAutosave<T>(value: T, { url, delay = 1000, enabled = true }: 
     } finally {
       inFlight.current = false;
     }
-  }, [url]);
+  }, [url, baseKeys]);
 
   /** Send pending changes now, surviving page unload. */
   const flush = useCallback(() => {
@@ -77,14 +89,15 @@ export function useAutosave<T>(value: T, { url, delay = 1000, enabled = true }: 
     if (cancelled.current) return;
     const body = JSON.stringify(latest.current);
     if (body === lastSaved.current) return;
+    const payload = withBase(body, lastSaved.current, baseKeys);
     lastSaved.current = body;
     void fetch(url, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
-      body,
+      body: payload,
       keepalive: true,
     });
-  }, [url]);
+  }, [url, baseKeys]);
 
   // Schedule a save whenever the value changes.
   useEffect(() => {
