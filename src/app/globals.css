@@ -299,3 +299,15 @@ body {
   color-scheme: dark;
   accent-color: var(--gold);
 }
+
+/* Temporary drawings: solid most of their life, then fade out. */
+@keyframes vtt-fade {
+  0%,
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}

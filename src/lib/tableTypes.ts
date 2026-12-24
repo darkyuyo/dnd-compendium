@@ -1,4 +1,5 @@
 import { z } from "zod";
+import type { Drawing } from "@/lib/tableDrawing";
 
 export const GridSchema = z.object({
   /** Side of one cell, in scene image pixels. */
@@ -114,6 +115,14 @@ export type TokenState = {
   data: TokenData;
 };
 
+export type DrawingState = {
+  id: string;
+  /** Null for the DM. */
+  memberId: string | null;
+  data: Drawing;
+  expiresAt: string | null;
+};
+
 export type TableState = {
   table: TableRow;
   dmName: string;
@@ -123,6 +132,8 @@ export type TableState = {
   tokens: TokenState[];
   /** The DM's characters used by those tokens. */
   dmCharacters: CharacterState[];
+  /** Drawings on the active scene that have not expired. */
+  drawings: DrawingState[];
 };
 
 // ─── What a browser receives ──────────────────────────────
@@ -146,6 +157,15 @@ export type TokenView = {
   fromSheet: boolean;
   /** DM only: compendium entry of the monster. */
   monsterSlug: string | null;
+};
+
+export type DrawingView = {
+  id: string;
+  drawing: Drawing;
+  author: string;
+  canErase: boolean;
+  /** Relative, so it works even if the viewer's clock is wrong. */
+  expiresInMs: number | null;
 };
 
 export type TableView = {
@@ -178,5 +198,6 @@ export type TableView = {
   /** DM only. */
   scenes: { id: string; name: string }[];
   tokens: TokenView[];
+  drawings: DrawingView[];
   realtime: { url: string; key: string; channel: string } | null;
 };

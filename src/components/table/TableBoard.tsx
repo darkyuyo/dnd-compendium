@@ -11,6 +11,7 @@ import {
 } from "react";
 import { useTranslations } from "next-intl";
 import { IconButton, TOKEN_COLOR, initials } from "@/components/table/controls";
+import { DrawingShape } from "@/components/table/DrawingShape";
 import type { FogZone } from "@/lib/mapTypes";
 import { zoomViewportAt } from "@/lib/mapViewport";
 import {
@@ -20,10 +21,17 @@ import {
   distanceCells,
   pxToCell,
 } from "@/lib/tableGrid";
-import type { Hp, SceneGrid, TableView, TokenKind, TokenView } from "@/lib/tableTypes";
+import {
+  simplifyStroke,
+  snapArea,
+  type DrawColor,
+  type DrawShape,
+  type Drawing,
+} from "@/lib/tableDrawing";
+import type { DrawingView, Hp, SceneGrid, TableView, TokenKind, TokenView } from "@/lib/tableTypes";
 
 /** What dragging on the map does. */
-export type BoardTool = "move" | "rect" | "place";
+export type BoardTool = "move" | "rect" | "place" | "draw" | "erase";
 export type PxRect = { x: number; y: number; width: number; height: number };
 
 type Point = { x: number; y: number };
@@ -43,6 +51,12 @@ type Props = {
   snapRect: boolean;
   /** Token being placed: a preview follows the pointer. */
   ghost: { name: string; kind: TokenKind; size: number; imageUrl: string } | null;
+  drawings: DrawingView[];
+  /** Drawings sent but not yet confirmed by the server. */
+  unsaved: Drawing[];
+  brush: { shape: DrawShape; color: DrawColor };
+  onDraw: (drawing: Drawing) => void;
+  onErase: (id: string) => void;
   selectedId: string | null;
   onSelect: (id: string | null) => void;
   onMoveToken: (id: string, cell: Point) => void;
@@ -54,7 +68,8 @@ type Gesture =
   | { kind: "pan"; from: Point; start: Viewport; click: "place" | "select" | null; tokenId?: string }
   | { kind: "pinch"; distance: number; middle: Point }
   | { kind: "token"; token: TokenView; from: Point; grab: Point }
-  | { kind: "rect"; from: Point };
+  | { kind: "rect"; from: Point }
+  | { kind: "draw"; from: Point; points: Point[] };
 
 /** Pointer travel, in screen pixels, that still counts as a click. */
 const CLICK_SLOP = 5;
@@ -91,6 +106,11 @@ export function TableBoard({
   tool,
   snapRect,
   ghost,
+  drawings,
+  unsaved,
+  brush,
+  onDraw,
+  onErase,
   selectedId,
   onSelect,
   onMoveToken,
@@ -102,6 +122,7 @@ export function TableBoard({
   const [view, setView] = useState<Viewport | null>(null);
   const [drag, setDrag] = useState<{ id: string; at: Point } | null>(null);
   const [rect, setRect] = useState<PxRect | null>(null);
+  const [sketch, setSketch] = useState<Drawing | null>(null);
   const [hover, setHover] = useState<Point | null>(null);
   const gesture = useRef<Gesture | null>(null);
   const pointers = useRef(new Map<number, Point>());
@@ -216,6 +237,13 @@ export function TableBoard({
     return dropCell({ size }, { x: img.x - half, y: img.y - half });
   }
 
+  function drawingFrom(from: Point, points: Point[]): Drawing | null {
+    const { shape, color } = brush;
+    if (shape !== "pen") return snapArea(grid, shape, color, from, points[points.length - 1]);
+    const line = simplifyStroke(points, 3 / (view?.zoom ?? 1));
+    return line.length < 2 ? null : { shape, color, points: line };
+  }
+
   function pinchState() {
     const [a, b] = [...pointers.current.values()];
     return {
@@ -234,6 +262,7 @@ export function TableBoard({
       // A second finger turns any gesture into zoom.
       setDrag(null);
       setRect(null);
+      setSketch(null);
       gesture.current = { kind: "pinch", ...pinchState() };
       return;
     }
@@ -248,6 +277,16 @@ export function TableBoard({
     const img = toImage(p);
     if (tool === "rect") {
       gesture.current = { kind: "rect", from: img };
+      return;
+    }
+    if (tool === "draw") {
+      gesture.current = { kind: "draw", from: img, points: [img] };
+      return;
+    }
+    if (tool === "erase") {
+      const hit = (e.target as Element).closest<SVGElement>("[data-drawing]")?.dataset.drawing;
+      if (hit) onErase(hit);
+      else gesture.current = pan;
       return;
     }
     if (tool === "place") {
@@ -301,6 +340,9 @@ export function TableBoard({
       setDrag({ id: g.token.id, at: { x: img.x - g.grab.x, y: img.y - g.grab.y } });
     } else if (g.kind === "rect") {
       setRect(rectBetween(g.from, toImage(p)));
+    } else if (g.kind === "draw") {
+      g.points.push(toImage(p));
+      setSketch(drawingFrom(g.from, g.points));
     }
   }
 
@@ -327,8 +369,13 @@ export function TableBoard({
       const r = rectBetween(g.from, toImage(boxPoint(e)));
       if (r.width > 4 && r.height > 4) onRect(r);
     }
+    if (!cancelled && g?.kind === "draw") {
+      const drawing = drawingFrom(g.from, [...g.points, toImage(boxPoint(e))]);
+      if (drawing) onDraw(drawing);
+    }
     setDrag(null);
     setRect(null);
+    setSketch(null);
   }
 
   const line = view ? 1 / view.zoom : 1;
@@ -392,6 +439,28 @@ export function TableBoard({
             />
           ) : null}
 
+          {/* Under the tokens, so it is clear who stands inside an area. */}
+          <svg
+            className="pointer-events-none absolute left-0 top-0 overflow-visible"
+            width={width}
+            height={height}
+          >
+            {drawings.map((d) => (
+              <DrawingShape
+                key={d.id}
+                drawing={d.drawing}
+                grid={grid}
+                zoom={view.zoom}
+                author={d.author}
+                expiresInMs={d.expiresInMs}
+                eraseId={tool === "erase" && d.canErase ? d.id : undefined}
+              />
+            ))}
+            {[...unsaved, ...(sketch ? [sketch] : [])].map((d, i) => (
+              <DrawingShape key={i} drawing={d} grid={grid} zoom={view.zoom} />
+            ))}
+          </svg>
+
           {tokens.map((tk) => {
             const dragging = drag?.id === tk.id;
             const at = dragging ? drag.at : cellToPx(grid, tk);
@@ -412,6 +481,7 @@ export function TableBoard({
                   transition: dragging ? "none" : "transform 200ms ease-out",
                   zIndex: dragging ? 30 : selected ? 20 : 10,
                   opacity: tk.hidden ? 0.6 : 1,
+                  pointerEvents: tool === "erase" ? "none" : undefined,
                   cursor: tool === "move" && tk.canMove ? "move" : undefined,
                 }}
               >

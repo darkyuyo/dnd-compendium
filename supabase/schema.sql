@@ -139,3 +139,19 @@ on conflict (id) do update set
   public = excluded.public,
   file_size_limit = excluded.file_size_limit,
   allowed_mime_types = excluded.allowed_mime_types;
+
+-- Areas and strokes drawn over a scene. Temporary ones carry an expiry.
+create table if not exists public.game_drawings (
+  id text primary key,
+  table_id text not null references public.game_tables(id) on delete cascade,
+  scene_id text not null references public.game_scenes(id) on delete cascade,
+  -- Player who drew it; null for the DM.
+  member_id text references public.game_members(id) on delete cascade,
+  data jsonb not null,
+  expires_at timestamptz,
+  created_at timestamptz not null default now()
+);
+create index if not exists game_drawings_table_id_idx on public.game_drawings(table_id);
+alter table public.game_drawings enable row level security;
+revoke all on table public.game_drawings from anon, authenticated;
+grant select, insert, update, delete on table public.game_drawings to service_role;

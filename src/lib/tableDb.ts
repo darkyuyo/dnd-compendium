@@ -10,9 +10,11 @@ import {
   supabase,
 } from "@/lib/supabase";
 import { clampCell, freeCellNear, isTokenFogged, pxToCell, sizeToCells } from "@/lib/tableGrid";
+import { DRAWING_SECONDS, type Drawing } from "@/lib/tableDrawing";
 import { maskMapImage, normalizeMapImage } from "@/lib/tableImage";
 import type {
   CharacterState,
+  DrawingState,
   Hp,
   MemberState,
   NewToken,
@@ -315,7 +317,7 @@ export async function getScene(tableId: string, sceneId: string): Promise<SceneS
 
 /** `table` must be read before calling, so its version is never too new. */
 export async function loadState(table: TableRow): Promise<TableState> {
-  const [members, scenes, { tokens, dmCharacters }, dm] = await Promise.all([
+  const [members, scenes, { tokens, dmCharacters }, dm, drawings] = await Promise.all([
     listMembers(table.id),
     supabase()
       .from("game_scenes")
@@ -329,6 +331,7 @@ export async function loadState(table: TableRow): Promise<TableState> {
       return { tokens: list, dmCharacters: await listDmCharacters(table.dm_id, list) };
     })(),
     supabase().from("users").select("name").eq("id", table.dm_id).maybeSingle(),
+    table.active_scene_id ? listDrawings(table.id, table.active_scene_id) : [],
   ]);
   return {
     table,
@@ -337,6 +340,7 @@ export async function loadState(table: TableRow): Promise<TableState> {
     scenes: (check(scenes) ?? []).map(toScene),
     tokens,
     dmCharacters,
+    drawings,
   };
 }
 
@@ -594,4 +598,88 @@ export async function deleteToken(tableId: string, tokenId: string) {
   check(
     await supabase().from("game_tokens").delete().eq("id", tokenId).eq("table_id", tableId),
   );
+}
+
+// ─── Drawings ─────────────────────────────────────────────
+
+const MAX_DRAWINGS = 200;
+
+/** The table was added after the others; the project may not have it yet. */
+const isMissingTable = (error: DbError) =>
+  error?.code === "PGRST205" || error?.code === "42P01";
+
+async function listDrawings(tableId: string, sceneId: string): Promise<DrawingState[]> {
+  const { data, error } = await supabase()
+    .from("game_drawings")
+    .select("id, member_id, data, expires_at")
+    .eq("table_id", tableId)
+    .eq("scene_id", sceneId)
+    .or(`expires_at.is.null,expires_at.gt.${new Date().toISOString()}`)
+    .order("created_at")
+    .overrideTypes<
+      { id: string; member_id: string | null; data: Drawing; expires_at: string | null }[],
+      { merge: false }
+    >();
+  // Without drawings the rest of the table must keep working.
+  if (isMissingTable(error)) return [];
+  return (check({ data, error }) ?? []).map((r) => ({
+    id: r.id,
+    memberId: r.member_id,
+    data: r.data,
+    expiresAt: r.expires_at,
+  }));
+}
+
+export async function createDrawing(
+  tableId: string,
+  sceneId: string,
+  memberId: string | null,
+  drawing: Drawing,
+  fixed: boolean,
+) {
+  const now = Date.now();
+  const cleanup = await supabase()
+    .from("game_drawings")
+    .delete()
+    .eq("table_id", tableId)
+    .lt("expires_at", new Date(now).toISOString());
+  if (isMissingTable(cleanup.error)) {
+    throw new TableError(503, "Para dibujar, ejecuta de nuevo supabase/schema.sql en Supabase.");
+  }
+  check(cleanup);
+
+  const { count, error } = await supabase()
+    .from("game_drawings")
+    .select("id", { count: "exact", head: true })
+    .eq("table_id", tableId);
+  if (error) throw new Error(error.message);
+  if ((count ?? 0) >= MAX_DRAWINGS) {
+    throw new TableError(409, "Hay demasiados dibujos. Borra algunos.");
+  }
+
+  check(
+    await supabase()
+      .from("game_drawings")
+      .insert({
+        id: randomUUID(),
+        table_id: tableId,
+        scene_id: sceneId,
+        member_id: memberId,
+        data: drawing,
+        expires_at: fixed ? null : new Date(now + DRAWING_SECONDS * 1000).toISOString(),
+      }),
+  );
+}
+
+/** Erase one drawing or all, limited to one player's when `only` is given. */
+export async function clearDrawings(
+  tableId: string,
+  only: { memberId: string } | null,
+  drawingId?: string,
+) {
+  let query = supabase().from("game_drawings").delete().eq("table_id", tableId);
+  if (only) query = query.eq("member_id", only.memberId);
+  if (drawingId) query = query.eq("id", drawingId);
+  const result = await query;
+  if (!isMissingTable(result.error)) check(result);
 }

@@ -100,6 +100,16 @@ export function viewFor(
     },
     scenes: isDm ? scenes.map((s) => ({ id: s.id, name: s.name })) : [],
     tokens,
+    drawings: state.drawings.map((d) => {
+      const author = members.find((m) => m.id === d.memberId);
+      return {
+        id: d.id,
+        drawing: d.data,
+        author: author ? author.character?.name || author.userName : state.dmName,
+        canErase: isDm || (author !== undefined && author.id === me?.id),
+        expiresInMs: d.expiresAt ? Math.max(0, Date.parse(d.expiresAt) - Date.now()) : null,
+      };
+    }),
     realtime: realtime && { ...realtime, channel: table.channel },
   };
 }

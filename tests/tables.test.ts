@@ -12,6 +12,7 @@ import {
   pxToCell,
   sizeToCells,
 } from "@/lib/tableGrid";
+import { MAX_POINTS, areaMeters, conePoints, simplifyStroke, snapArea } from "@/lib/tableDrawing";
 import { applyDamage, applyHealing, mergeSheetHp, parseHitPoints } from "@/lib/tableHp";
 import { maskMapImage, normalizeMapImage } from "@/lib/tableImage";
 import type { TableState } from "@/lib/tableTypes";
@@ -140,6 +141,10 @@ function state(): TableState {
       { id: "fogged", memberId: null, x: 8, y: 3, data: { kind: "ally", name: "Dragón", size: 1, hidden: false } },
       { id: "friend", memberId: null, x: 0, y: 5, data: { kind: "ally", name: "viejo", size: 1, hidden: false, characterId: "DMC" } },
     ],
+    drawings: [
+      { id: "d1", memberId: "M1", expiresAt: null, data: { shape: "circle", color: "#ff5a4f", a: { x: 0, y: 0 }, b: { x: 100, y: 0 } } },
+      { id: "d2", memberId: null, expiresAt: new Date(Date.now() + 5000).toISOString(), data: { shape: "circle", color: "#ff5a4f", a: { x: 0, y: 0 }, b: { x: 100, y: 0 } } },
+    ],
     dmCharacters: [
       { id: "DMC", name: "Elminster", photoUrl: "/e.jpg", size: "Mediano", hpCurrent: 9, hpMax: 50, hpTemp: 0 },
     ],
@@ -174,6 +179,9 @@ test("view: a player receives nothing secret", () => {
   ]) {
     assert.ok(!json.includes(secret), `leaks ${secret}`);
   }
+  assert.deepEqual(view.drawings.map((d) => [d.author, d.canErase]), [["Bruenor", true], ["Dana", false]]);
+  assert.equal(view.drawings[0].expiresInMs, null);
+  assert.ok(view.drawings[1].expiresInMs! > 3000 && view.drawings[1].expiresInMs! <= 5000);
   assert.deepEqual(view.scene?.fogZones, []);
   assert.match(view.scene!.imageUrl, /v=masked$/);
 });
@@ -211,4 +219,24 @@ test("hp: saving the sheet keeps table damage unless the editor changed it", () 
   });
   // Old clients send no base: their values are taken as they are.
   assert.deepEqual(mergeSheetHp(base, {}, stored), base);
+});
+
+test("drawings: areas snap to the grid and measure in metres", () => {
+  const red = "#ff5a4f";
+  const circle = snapArea(grid, "circle", red, { x: 222, y: 198 }, { x: 222, y: 595 })!;
+  assert.deepEqual(circle, { shape: "circle", color: red, a: { x: 220, y: 200 }, b: { x: 222, y: 600 } });
+  assert.deepEqual(areaMeters(grid, circle), [6]);
+  const rect = snapArea(grid, "rect", red, { x: 130, y: 90 }, { x: 410, y: 310 })!;
+  assert.deepEqual(areaMeters(grid, rect), [4.5, 3]);
+  assert.equal(snapArea(grid, "cone", red, { x: 220, y: 200 }, { x: 230, y: 200 }), null);
+  // A cone is as wide at its end as it is long.
+  const [, left, right] = conePoints({ x: 0, y: 0 }, { x: 300, y: 0 });
+  assert.equal(Math.hypot(left.x - right.x, left.y - right.y), 300);
+});
+
+test("drawings: long strokes are thinned but keep both ends", () => {
+  const long = Array.from({ length: 5000 }, (_, i) => ({ x: i * 5, y: 0 }));
+  const out = simplifyStroke(long, 3);
+  assert.equal(out.length, MAX_POINTS);
+  assert.deepEqual([out[0].x, out[out.length - 1].x], [0, 24995]);
 });

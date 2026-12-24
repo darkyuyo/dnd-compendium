@@ -39,7 +39,7 @@ Abre [http://localhost:3000](http://localhost:3000). Por defecto entra en `/es`.
 
 ### Mesas online
 
-En **Mesas**, el DM crea una mesa, comparte el enlace de invitación y elige uno de sus mapas. Los jugadores entran con su personaje y mueven su ficha y a los aliados; el DM mueve todas, coloca aliados y enemigos (buscándolos en el compendio, a mano o con sus propios personajes) y oculta zonas. Los puntos de golpe de los personajes se guardan en su hoja; los de los enemigos solo los ve el DM.
+En **Mesas**, el DM crea una mesa, comparte el enlace de invitación y elige uno de sus mapas. Los jugadores entran con su personaje y mueven su ficha y a los aliados; el DM mueve todas, coloca aliados y enemigos (buscándolos en el compendio, a mano o con sus propios personajes) y oculta zonas. Los puntos de golpe de los personajes se guardan en su hoja; los de los enemigos solo los ve el DM. Todos pueden dibujar áreas sobre el mapa (círculo, cono, rectángulo o trazo libre), que se borran solas a los 10 segundos o se quedan hasta que alguien las borre.
 
 - Necesita Supabase: ejecuta `supabase/schema.sql` en el SQL Editor (se puede repetir sin riesgo).
 - `SUPABASE_ANON_KEY` activa la actualización en directo, y en Supabase Realtime debe estar permitido el acceso público a canales. Sin ella, la mesa se actualiza cada 3 segundos.

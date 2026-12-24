@@ -12,6 +12,13 @@ import type { CharacterOption } from "@/components/table/types";
 import { useStandalonePlayerLayout } from "@/hooks/useStandalonePlayerLayout";
 import { useTableSync } from "@/hooks/useTableSync";
 import { normalizeFogZone, subtractFogRect } from "@/lib/mapFog";
+import {
+  DRAWING_SECONDS,
+  DRAW_COLORS,
+  type DrawColor,
+  type DrawShape,
+  type Drawing,
+} from "@/lib/tableDrawing";
 import type { FogZone } from "@/lib/mapTypes";
 import type { SceneGrid, TableView } from "@/lib/tableTypes";
 
@@ -23,6 +30,7 @@ type Mode =
   | { kind: "move" }
   | { kind: "fog"; sceneId: string; brush: "hide" | "reveal"; zones: FogZone[] }
   | { kind: "grid"; sceneId: string; grid: SceneGrid }
+  | { kind: "draw"; sceneId: string }
   | { kind: "place"; sceneId: string; token: Placement };
 
 const MOVE: Mode = { kind: "move" };
@@ -31,6 +39,7 @@ const BOARD_TOOL: Record<Mode["kind"], BoardTool> = {
   fog: "rect",
   grid: "rect",
   place: "place",
+  draw: "draw",
 };
 
 const floating =
@@ -48,6 +57,13 @@ export function TableClient({ initial, maps, characters }: Props) {
   const [tab, setTab] = useState<PanelTab>("players");
   /** null: open on wide screens, closed on phones. */
   const [panelOpen, setPanelOpen] = useState<boolean | null>(null);
+  const [pen, setPen] = useState<{ shape: DrawShape | "erase"; color: DrawColor; fixed: boolean }>({
+    shape: "circle",
+    color: DRAW_COLORS[0],
+    fixed: false,
+  });
+  /** Drawings shown before the server confirms them. */
+  const [unsaved, setUnsaved] = useState<{ sceneId: string; drawing: Drawing }[]>([]);
   const board = useRef<BoardHandle>(null);
   /** Moves shown before the server confirms them. */
   const [pending, setPending] = useState<Record<string, { x: number; y: number }>>({});
@@ -134,6 +150,20 @@ export function TableClient({ initial, maps, characters }: Props) {
       const rest = subtractFogRect(mode.zones, zone, () => crypto.randomUUID());
       setMode({ ...mode, zones: mode.brush === "hide" ? [...rest, zone] : rest });
     }
+  }
+
+  async function draw(drawing: Drawing) {
+    if (!scene) return;
+    const entry = { sceneId: scene.id, drawing };
+    setUnsaved((list) => [...list, entry]);
+    setError("");
+    try {
+      await send("POST", `${api}/drawings`, { ...entry, fixed: pen.fixed });
+    } catch (err) {
+      setError(err instanceof Error ? err.message : t("networkError"));
+    }
+    await refresh();
+    setUnsaved((list) => list.filter((x) => x !== entry));
   }
 
   async function applyDraft(patch: { fogZones: FogZone[] } | { grid: SceneGrid }) {
@@ -228,9 +258,14 @@ export function TableClient({ initial, maps, characters }: Props) {
               tokens={tokens}
               grid={mode.kind === "grid" ? mode.grid : scene.grid}
               fogZones={mode.kind === "fog" ? mode.zones : scene.fogZones}
-              tool={BOARD_TOOL[mode.kind]}
+              tool={mode.kind === "draw" && pen.shape === "erase" ? "erase" : BOARD_TOOL[mode.kind]}
               snapRect={mode.kind === "fog"}
               ghost={mode.kind === "place" ? mode.token.preview : null}
+              drawings={view.drawings}
+              unsaved={unsaved.filter((x) => x.sceneId === scene.id).map((x) => x.drawing)}
+              brush={{ shape: pen.shape === "erase" ? "pen" : pen.shape, color: pen.color }}
+              onDraw={(drawing) => void draw(drawing)}
+              onErase={(id) => void run(() => send("DELETE", `${api}/drawings/${id}`))}
               selectedId={selected?.id ?? null}
               onSelect={setSelectedId}
               onMoveToken={moveToken}
@@ -262,7 +297,7 @@ export function TableClient({ initial, maps, characters }: Props) {
             </div>
           )}
 
-          {isDm && scene ? (
+          {scene ? (
             <nav
               aria-label={t("boardLabel")}
               className={`${floating} left-3 top-3 flex flex-col gap-1 p-1`}
@@ -274,23 +309,36 @@ export function TableClient({ initial, maps, characters }: Props) {
                 onClick={() => setMode(MOVE)}
               />
               <IconButton
-                icon="fog"
-                label={t("toolFog")}
-                active={mode.kind === "fog"}
+                icon="draw"
+                label={t("toolDraw")}
+                active={mode.kind === "draw"}
                 onClick={() => {
                   setSelectedId(null);
-                  setMode({ kind: "fog", sceneId: scene.id, brush: "hide", zones: scene.fogZones });
+                  setMode({ kind: "draw", sceneId: scene.id });
                 }}
               />
-              <IconButton
-                icon="grid"
-                label={t("toolGrid")}
-                active={mode.kind === "grid"}
-                onClick={() => {
-                  setSelectedId(null);
-                  setMode({ kind: "grid", sceneId: scene.id, grid: scene.grid });
-                }}
-              />
+              {isDm ? (
+                <>
+                  <IconButton
+                    icon="fog"
+                    label={t("toolFog")}
+                    active={mode.kind === "fog"}
+                    onClick={() => {
+                      setSelectedId(null);
+                      setMode({ kind: "fog", sceneId: scene.id, brush: "hide", zones: scene.fogZones });
+                    }}
+                  />
+                  <IconButton
+                    icon="grid"
+                    label={t("toolGrid")}
+                    active={mode.kind === "grid"}
+                    onClick={() => {
+                      setSelectedId(null);
+                      setMode({ kind: "grid", sceneId: scene.id, grid: scene.grid });
+                    }}
+                  />
+                </>
+              ) : null}
             </nav>
           ) : null}
 
@@ -368,6 +416,68 @@ export function TableClient({ initial, maps, characters }: Props) {
                     </>
                   ) : null}
 
+                  {mode.kind === "draw" ? (
+                    <>
+                      <div className="flex" role="group" aria-label={t("toolDraw")}>
+                        {(
+                          [
+                            ["circle", t("shapeCircle")],
+                            ["cone", t("shapeCone")],
+                            ["rect", t("shapeRect")],
+                            ["pen", t("shapePen")],
+                            ["erase", t("shapeErase")],
+                          ] as const
+                        ).map(([shape, label]) => (
+                          <IconButton
+                            key={shape}
+                            icon={shape}
+                            label={label}
+                            active={pen.shape === shape}
+                            aria-pressed={pen.shape === shape}
+                            onClick={() => setPen({ ...pen, shape })}
+                          />
+                        ))}
+                      </div>
+                      {pen.shape !== "erase" ? (
+                        <>
+                          <div className="flex gap-1" role="group" aria-label={t("color")}>
+                            {DRAW_COLORS.map((color, i) => (
+                              <button
+                                key={color}
+                                type="button"
+                                aria-label={`${t("color")} ${i + 1}`}
+                                aria-pressed={pen.color === color}
+                                onClick={() => setPen({ ...pen, color })}
+                                className={`h-7 w-7 cursor-pointer rounded-full border-2 ${
+                                  pen.color === color ? "border-white" : "border-transparent"
+                                }`}
+                                style={{ background: color }}
+                              />
+                            ))}
+                          </div>
+                          <Segmented
+                            label={t("duration")}
+                            value={pen.fixed ? "fixed" : "short"}
+                            options={[
+                              { value: "short", label: t("seconds", { n: DRAWING_SECONDS }) },
+                              { value: "fixed", label: t("untilErased") },
+                            ]}
+                            onChange={(v) => setPen({ ...pen, fixed: v === "fixed" })}
+                          />
+                        </>
+                      ) : (
+                        <Button
+                          icon="trash"
+                          disabled={busy}
+                          onClick={() => void run(() => send("DELETE", `${api}/drawings`))}
+                        >
+                          {isDm ? t("eraseAll") : t("eraseMine")}
+                        </Button>
+                      )}
+                      <Button onClick={() => setMode(MOVE)}>{t("done")}</Button>
+                    </>
+                  ) : null}
+
                   {mode.kind === "place" ? (
                     <>
                       <p className="text-sm">{t("characterId" in mode.token.body ? "placeOneHint" : "placeHint", {
@@ -377,7 +487,9 @@ export function TableClient({ initial, maps, characters }: Props) {
                         {"characterId" in mode.token.body ? t("cancel") : t("done")}
                       </Button>
                     </>
-                  ) : (
+                  ) : null}
+
+                  {mode.kind === "fog" || mode.kind === "grid" ? (
                     <>
                       <Button
                         tone="on"
@@ -392,11 +504,19 @@ export function TableClient({ initial, maps, characters }: Props) {
                       </Button>
                       <Button onClick={() => setMode(MOVE)}>{t("cancel")}</Button>
                     </>
-                  )}
+                  ) : null}
                 </div>
                 {mode.kind !== "place" ? (
                   <p className="text-center text-xs text-[var(--muted)]">
-                    {mode.kind === "fog" ? t("fogHint") : t("gridHint")}
+                    {mode.kind === "fog"
+                      ? t("fogHint")
+                      : mode.kind === "grid"
+                        ? t("gridHint")
+                        : pen.shape === "erase"
+                          ? isDm
+                            ? t("eraseHintDm")
+                            : t("eraseHint")
+                          : t("drawHint")}
                   </p>
                 ) : null}
               </div>
