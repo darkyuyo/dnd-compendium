@@ -40,6 +40,13 @@ export function distanceCells(a: Cell, b: Cell): number {
   return Math.max(Math.abs(a.x - b.x), Math.abs(a.y - b.y));
 }
 
+/** Straight line between the centres of two cells, given any pixel in each. */
+export function measure(grid: SceneGrid, from: Cell, to: Cell) {
+  const [a, b] = [pxToCell(grid, from), pxToCell(grid, to)];
+  const centre = (c: Cell) => cellToPx(grid, { x: c.x + 0.5, y: c.y + 0.5 });
+  return { a: centre(a), b: centre(b), cells: distanceCells(a, b) };
+}
+
 /** True when at least half of the token's square lies under hidden zones. */
 export function isTokenFogged(
   grid: SceneGrid,

@@ -17,6 +17,7 @@ import { CharacterList } from "@/components/table/CharacterList";
 import { RollLog } from "@/components/table/RollLog";
 import { HpText } from "@/components/table/HpEditor";
 import type { CharacterOption } from "@/components/table/types";
+import { DM_KEY } from "@/lib/tableLive";
 import type { RollView } from "@/lib/tableDice";
 import type { TableView, TokenView } from "@/lib/tableTypes";
 
@@ -27,6 +28,8 @@ type Option = { id: string; name: string };
 type Props = {
   className: string;
   view: TableView;
+  /** Live keys of who has the table open. Null when we can't know. */
+  online: ReadonlySet<string> | null;
   tokens: TokenView[];
   /** Rolls whose dice have stopped. */
   rolls: RollView[];
@@ -94,7 +97,24 @@ export function TablePanel(props: Props) {
   );
 }
 
-function Players({ view, characters, busy, run, onLeave }: Props) {
+/** Green while the person has the table open. Nothing when we can't know. */
+function OnlineDot({ online }: { online: boolean | undefined }) {
+  const t = useTranslations("tables");
+  if (online === undefined) return null;
+  const label = online ? t("online") : t("offline");
+  return (
+    <span
+      role="img"
+      aria-label={label}
+      title={label}
+      className={`inline-block h-2.5 w-2.5 shrink-0 rounded-full ${
+        online ? "bg-green-500" : "border-2 border-[var(--muted)]"
+      }`}
+    />
+  );
+}
+
+function Players({ view, online, characters, busy, run, onLeave }: Props) {
   const t = useTranslations("tables");
   const isDm = view.role === "dm";
   const api = `/api/tables/${view.id}`;
@@ -121,6 +141,7 @@ function Players({ view, characters, busy, run, onLeave }: Props) {
                       .join(" · ")}
                   </span>
                 </span>
+                <OnlineDot online={online?.has(m.id)} />
                 {isDm ? (
                   <IconButton
                     icon="close"
@@ -137,7 +158,10 @@ function Players({ view, characters, busy, run, onLeave }: Props) {
             ))}
           </ul>
         )}
-        <p className="text-xs text-[var(--muted)]">DM: {view.dmName}</p>
+        <p className="flex items-center gap-1.5 text-xs text-[var(--muted)]">
+          DM: {view.dmName}
+          <OnlineDot online={online?.has(DM_KEY)} />
+        </p>
       </section>
 
       {!isDm ? (

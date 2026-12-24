@@ -19,6 +19,7 @@ import {
   cellToPx,
   clampCell,
   distanceCells,
+  measure,
   pxToCell,
 } from "@/lib/tableGrid";
 import {
@@ -31,7 +32,7 @@ import {
 import type { DrawingView, Hp, SceneGrid, TableView, TokenKind, TokenView } from "@/lib/tableTypes";
 
 /** What dragging on the map does. */
-export type BoardTool = "move" | "rect" | "place" | "draw" | "erase";
+export type BoardTool = "move" | "rect" | "place" | "draw" | "erase" | "measure" | "ping";
 export type PxRect = { x: number; y: number; width: number; height: number };
 
 type Point = { x: number; y: number };
@@ -57,6 +58,9 @@ type Props = {
   brush: { shape: DrawShape; color: DrawColor };
   onDraw: (drawing: Drawing) => void;
   onErase: (id: string) => void;
+  /** People pointing at a spot right now. */
+  pings: { id: string; x: number; y: number; name: string; color: string }[];
+  onPing: (at: Point) => void;
   selectedId: string | null;
   /** Token whose turn it is. */
   turnId: string | null;
@@ -67,10 +71,11 @@ type Props = {
 };
 
 type Gesture =
-  | { kind: "pan"; from: Point; start: Viewport; click: "place" | "select" | null; tokenId?: string }
+  | { kind: "pan"; from: Point; start: Viewport; click: "place" | "select" | "ping" | null; tokenId?: string }
   | { kind: "pinch"; distance: number; middle: Point }
   | { kind: "token"; token: TokenView; from: Point; grab: Point }
   | { kind: "rect"; from: Point }
+  | { kind: "measure"; from: Point }
   | { kind: "draw"; from: Point; points: Point[] };
 
 /** Pointer travel, in screen pixels, that still counts as a click. */
@@ -113,6 +118,8 @@ export function TableBoard({
   brush,
   onDraw,
   onErase,
+  pings,
+  onPing,
   selectedId,
   turnId,
   onSelect,
@@ -126,10 +133,17 @@ export function TableBoard({
   const [drag, setDrag] = useState<{ id: string; at: Point } | null>(null);
   const [rect, setRect] = useState<PxRect | null>(null);
   const [sketch, setSketch] = useState<Drawing | null>(null);
+  /** Only on this screen. Stays until the next one or another tool. */
+  const [ruler, setRuler] = useState<{ from: Point; to: Point } | null>(null);
   const [hover, setHover] = useState<Point | null>(null);
   const gesture = useRef<Gesture | null>(null);
   const pointers = useRef(new Map<number, Point>());
   const { width, height } = scene;
+  const [lastTool, setLastTool] = useState(tool);
+  if (tool !== lastTool) {
+    setLastTool(tool);
+    setRuler(null);
+  }
 
   const fit = useCallback(() => {
     const box = boxRef.current;
@@ -266,6 +280,7 @@ export function TableBoard({
       setDrag(null);
       setRect(null);
       setSketch(null);
+      setRuler(null);
       gesture.current = { kind: "pinch", ...pinchState() };
       return;
     }
@@ -292,9 +307,14 @@ export function TableBoard({
       else gesture.current = pan;
       return;
     }
-    if (tool === "place") {
-      // Placed on release, so dragging still pans the map.
-      gesture.current = { ...pan, click: "place" };
+    if (tool === "measure") {
+      gesture.current = { kind: "measure", from: img };
+      setRuler(null);
+      return;
+    }
+    if (tool === "place" || tool === "ping") {
+      // Done on release, so dragging still pans the map.
+      gesture.current = { ...pan, click: tool };
       return;
     }
     const id = (e.target as Element).closest<HTMLElement>("[data-token]")?.dataset.token;
@@ -343,6 +363,8 @@ export function TableBoard({
       setDrag({ id: g.token.id, at: { x: img.x - g.grab.x, y: img.y - g.grab.y } });
     } else if (g.kind === "rect") {
       setRect(rectBetween(g.from, toImage(p)));
+    } else if (g.kind === "measure") {
+      setRuler({ from: g.from, to: toImage(p) });
     } else if (g.kind === "draw") {
       g.points.push(toImage(p));
       setSketch(drawingFrom(g.from, g.points));
@@ -360,6 +382,7 @@ export function TableBoard({
     gesture.current = null;
     if (!cancelled && g?.kind === "pan") {
       if (g.click === "select") onSelect(g.tokenId ?? null);
+      if (g.click === "ping") onPing(toImage(boxPoint(e)));
       if (g.click === "place" && ghost) onPlace(placeCell(toImage(boxPoint(e)), ghost.size));
     }
     if (!cancelled && g?.kind === "token" && !drag) onSelect(g.token.id);
@@ -381,6 +404,7 @@ export function TableBoard({
     setSketch(null);
   }
 
+  const measured = ruler && measure(grid, ruler.from, ruler.to);
   const line = view ? 1 / view.zoom : 1;
   const gridLines = (dir: string) =>
     `linear-gradient(${dir}, rgba(255,255,255,.32) ${line}px, rgba(0,0,0,.3) ${line}px, rgba(0,0,0,.3) ${2 * line}px, transparent ${2 * line}px)`;
@@ -577,8 +601,75 @@ export function TableBoard({
               }}
             />
           ) : null}
+
+          {measured && measured.cells > 0 ? (
+            <svg
+              className="pointer-events-none absolute left-0 top-0 z-40 overflow-visible"
+              width={width}
+              height={height}
+            >
+              {/* Dark edge first, so the line shows on any map. */}
+              {[
+                ["#000", 7],
+                ["#ffd76a", 3],
+              ].map(([color, w]) => (
+                <g key={color} stroke={String(color)} strokeWidth={Number(w) * line} fill={String(color)}>
+                  <line
+                    x1={measured.a.x}
+                    y1={measured.a.y}
+                    x2={measured.b.x}
+                    y2={measured.b.y}
+                    strokeLinecap="round"
+                  />
+                  <circle cx={measured.a.x} cy={measured.a.y} r={4 * line} />
+                  <circle cx={measured.b.x} cy={measured.b.y} r={4 * line} />
+                </g>
+              ))}
+              <text
+                x={measured.b.x}
+                // On the side the line does not come from.
+                y={measured.b.y + (measured.b.y > measured.a.y ? 28 : -16) * line}
+                textAnchor="middle"
+                fontSize={16 * line}
+                fontWeight={700}
+                fill="#fff"
+                stroke="#000"
+                strokeWidth={4 * line}
+                paintOrder="stroke"
+              >
+                {t("measured", {
+                  meters: (measured.cells * METERS_PER_CELL).toLocaleString(),
+                  cells: measured.cells,
+                })}
+              </text>
+            </svg>
+          ) : null}
         </div>
       ) : null}
+
+      {/* Outside the scaled map: a ping off screen sticks to the nearest edge. */}
+      {view
+        ? pings.map((p) => (
+            <div
+              key={p.id}
+              className="pointer-events-none absolute z-[51] h-0 w-0"
+              style={{
+                left: `clamp(28px, ${view.panX + p.x * view.zoom}px, calc(100% - 28px))`,
+                top: `clamp(28px, ${view.panY + p.y * view.zoom}px, calc(100% - 48px))`,
+              }}
+            >
+              <span className="vtt-ping" style={{ borderColor: p.color }} />
+              <span className="vtt-ping vtt-ping-late" style={{ borderColor: p.color }} />
+              <span
+                className="absolute -left-1.5 -top-1.5 h-3 w-3 rounded-full border-2 border-black"
+                style={{ background: p.color }}
+              />
+              <span className="absolute left-0 top-4 -translate-x-1/2 whitespace-nowrap rounded bg-black/80 px-1.5 text-xs font-semibold text-white">
+                {p.name}
+              </span>
+            </div>
+          ))
+        : null}
 
       <div
         onPointerDown={(e) => e.stopPropagation()}

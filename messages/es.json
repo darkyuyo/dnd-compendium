@@ -208,6 +208,15 @@
     "error": "Contraseña incorrecta."
   },
   "tables": {
+    "toolMeasure": "Medir distancia",
+    "measureHint": "Arrastra de una casilla a otra. Solo lo ves tú.",
+    "measured": "{meters} m ({cells, plural, one {# casilla} other {# casillas}})",
+    "toolPing": "Señalar",
+    "pingHint": "Pulsa un punto del mapa y todos lo verán.",
+    "pingOffline": "Señalar necesita la conexión en directo",
+    "onlineCount": "{n, plural, one {# conectado} other {# conectados}}",
+    "online": "Conectado",
+    "offline": "Desconectado",
     "dice": "Dados",
     "rollDie": "Tirar {die}",
     "diceCount": "Cantidad de dados",

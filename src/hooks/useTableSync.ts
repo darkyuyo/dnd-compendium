@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { createClient } from "@supabase/supabase-js";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { createClient, type RealtimeChannel } from "@supabase/supabase-js";
+import { MAX_PINGS, PING_MS, PingSchema, liveKey, type Ping } from "@/lib/tableLive";
 import type { TableView } from "@/lib/tableTypes";
 
 /** Without a live connection, ask this often. */
@@ -36,11 +37,16 @@ function coalesce(task: () => Promise<void>): () => Promise<void> {
  * Keeps a table's view up to date. Realtime messages only say "something
  * changed"; the data always comes from our API, already filtered for this
  * user. Also reloads on reconnect and when the tab becomes visible.
+ * The same connection carries pings and who is online; both need it to be live.
  */
 export function useTableSync(initial: TableView) {
   const [view, setView] = useState(initial);
   const [live, setLive] = useState(false);
   const [gone, setGone] = useState(false);
+  /** Live keys of who has the table open. Null when we can't know. */
+  const [online, setOnline] = useState<ReadonlySet<string> | null>(null);
+  const [pings, setPings] = useState<Ping[]>([]);
+  const channelRef = useRef<RealtimeChannel | null>(null);
   const url = `/api/tables/${initial.id}`;
 
   const [refresh] = useState(() =>
@@ -57,6 +63,21 @@ export function useTableSync(initial: TableView) {
     }),
   );
 
+  const showPing = useCallback((ping: Ping) => {
+    setPings((list) => [...list, ping].slice(-MAX_PINGS));
+    setTimeout(() => setPings((list) => list.filter((p) => p !== ping)), PING_MS);
+  }, []);
+
+  const myKey = liveKey(view);
+  const sendPing = useCallback(
+    (at: Pick<Ping, "sceneId" | "x" | "y">) => {
+      const ping: Ping = { ...at, id: crypto.randomUUID(), from: myKey };
+      showPing(ping);
+      void channelRef.current?.send({ type: "broadcast", event: "ping", payload: ping });
+    },
+    [myKey, showPing],
+  );
+
   const rt = view.realtime;
   const rtUrl = rt?.url;
   const rtKey = rt?.key;
@@ -67,21 +88,33 @@ export function useTableSync(initial: TableView) {
       auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
     });
     let closed = false;
-    client
-      .channel(topic)
+    const channel = client.channel(topic, { config: { presence: { key: myKey } } });
+    channelRef.current = channel;
+    channel
       .on("broadcast", { event: "changed" }, () => void refresh())
+      .on("broadcast", { event: "ping" }, ({ payload }) => {
+        const ping = PingSchema.safeParse(payload);
+        if (ping.success && !closed) showPing(ping.data);
+      })
+      .on("presence", { event: "sync" }, () => {
+        if (!closed) setOnline(new Set(Object.keys(channel.presenceState())));
+      })
       .subscribe((status) => {
         if (closed) return;
         setLive(status === "SUBSCRIBED");
+        if (status !== "SUBSCRIBED") return setOnline(null);
+        void channel.track({});
         // Catch up on anything missed while disconnected.
-        if (status === "SUBSCRIBED") void refresh();
+        void refresh();
       });
     return () => {
       closed = true;
+      channelRef.current = null;
       setLive(false);
+      setOnline(null);
       void client.removeAllChannels();
     };
-  }, [rtUrl, rtKey, topic, gone, refresh]);
+  }, [rtUrl, rtKey, topic, myKey, gone, refresh, showPing]);
 
   useEffect(() => {
     if (gone) return;
@@ -98,5 +131,5 @@ export function useTableSync(initial: TableView) {
     };
   }, [live, gone, refresh]);
 
-  return { view, live, gone, refresh };
+  return { view, live, gone, refresh, online, pings, sendPing };
 }

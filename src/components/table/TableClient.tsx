@@ -7,7 +7,7 @@ import { send } from "@/components/table/api";
 import { CombatPanel } from "@/components/table/CombatPanel";
 import { DiceBar, DiceColors } from "@/components/table/DiceBar";
 import { DiceStage } from "@/components/table/DiceStage";
-import { Button, Icon, IconButton, Segmented } from "@/components/table/controls";
+import { Button, Icon, IconButton, Segmented, TOKEN_COLOR } from "@/components/table/controls";
 import { TablePanel, type Placement, type PanelTab } from "@/components/table/TablePanel";
 import { TokenCard } from "@/components/table/TokenCard";
 import {
@@ -32,17 +32,18 @@ import {
 import type { FogZone } from "@/lib/mapTypes";
 import type { CombatAction } from "@/lib/tableCombat";
 import { signed, type DiceColor, type DieSides } from "@/lib/tableDice";
+import { DM_KEY, countOnline, liveName } from "@/lib/tableLive";
 import type { SceneGrid, TableView } from "@/lib/tableTypes";
 
 type Option = { id: string; name: string };
 type Props = { initial: TableView; maps: Option[]; characters: CharacterOption[] };
 
-/** What the DM is doing on the board. Drafts belong to one scene. */
+/** What dragging or clicking on the board does now. Drafts belong to one scene. */
 type Mode =
   | { kind: "move" }
   | { kind: "fog"; sceneId: string; brush: "hide" | "reveal"; zones: FogZone[] }
   | { kind: "grid"; sceneId: string; grid: SceneGrid }
-  | { kind: "draw"; sceneId: string }
+  | { kind: "draw" | "measure" | "ping"; sceneId: string }
   | { kind: "place"; sceneId: string; token: Placement };
 
 const MOVE: Mode = { kind: "move" };
@@ -52,6 +53,8 @@ const BOARD_TOOL: Record<Mode["kind"], BoardTool> = {
   grid: "rect",
   place: "place",
   draw: "draw",
+  measure: "measure",
+  ping: "ping",
 };
 
 const floating =
@@ -60,7 +63,7 @@ const floating =
 export function TableClient({ initial, maps, characters }: Props) {
   const t = useTranslations("tables");
   const router = useRouter();
-  const { view, live, gone, refresh } = useTableSync(initial);
+  const { view, live, gone, refresh, online, pings, sendPing } = useTableSync(initial);
   const [storedMode, setMode] = useState<Mode>(MOVE);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -274,7 +277,11 @@ export function TableClient({ initial, maps, characters }: Props) {
   );
   const inTurns = combat?.status === "active" && spinningTokens.size === 0;
   const turnToken = inTurns ? tokens.find((tk) => tk.id === combat.turn) : undefined;
-  const statusText = live ? t("live") : view.realtime ? t("connecting") : t("polling");
+  const statusText = live
+    ? [t("live"), online && t("onlineCount", { n: countOnline(view, online) })]
+        .filter(Boolean)
+        .join(" · ")
+    : view.realtime ? t("connecting") : t("polling");
 
   function togglePanel() {
     setPanelOpen((open) => !(open ?? window.matchMedia("(min-width: 768px)").matches));
@@ -351,6 +358,12 @@ export function TableClient({ initial, maps, characters }: Props) {
                 brush={{ shape: pen.shape === "erase" ? "pen" : pen.shape, color: pen.color }}
                 onDraw={(drawing) => void draw(drawing)}
                 onErase={(id) => void run(() => send("DELETE", `${api}/drawings/${id}`))}
+                pings={pings.flatMap((p) => {
+                  const name = p.sceneId === scene.id ? liveName(view, p.from) : null;
+                  if (name === null) return [];
+                  return [{ ...p, name, color: p.from === DM_KEY ? "#ffb400" : TOKEN_COLOR.pc }];
+                })}
+                onPing={(at) => live && sendPing({ sceneId: scene.id, ...at })}
                 selectedId={selected?.id ?? null}
                 turnId={turnToken?.id ?? null}
                 onSelect={setSelectedId}
@@ -403,6 +416,25 @@ export function TableClient({ initial, maps, characters }: Props) {
                   onClick={() => {
                     setSelectedId(null);
                     setMode({ kind: "draw", sceneId: scene.id });
+                  }}
+                />
+                <IconButton
+                  icon="ruler"
+                  label={t("toolMeasure")}
+                  active={mode.kind === "measure"}
+                  onClick={() => {
+                    setSelectedId(null);
+                    setMode({ kind: "measure", sceneId: scene.id });
+                  }}
+                />
+                <IconButton
+                  icon="ping"
+                  label={live ? t("toolPing") : t("pingOffline")}
+                  active={mode.kind === "ping"}
+                  disabled={!live}
+                  onClick={() => {
+                    setSelectedId(null);
+                    setMode({ kind: "ping", sceneId: scene.id });
                   }}
                 />
                 {isDm ? (
@@ -578,6 +610,19 @@ export function TableClient({ initial, maps, characters }: Props) {
                       </>
                     ) : null}
 
+                    {mode.kind === "measure" || mode.kind === "ping" ? (
+                      <>
+                        <p className="text-sm">
+                          {mode.kind === "measure"
+                            ? t("measureHint")
+                            : live
+                              ? t("pingHint")
+                              : t("pingOffline")}
+                        </p>
+                        <Button onClick={() => setMode(MOVE)}>{t("done")}</Button>
+                      </>
+                    ) : null}
+
                     {mode.kind === "place" ? (
                       <>
                         <p className="text-sm">
@@ -608,7 +653,7 @@ export function TableClient({ initial, maps, characters }: Props) {
                       </>
                     ) : null}
                   </div>
-                  {mode.kind !== "place" ? (
+                  {mode.kind === "fog" || mode.kind === "grid" || mode.kind === "draw" ? (
                     <p className="text-center text-xs text-[var(--muted)]">
                       {mode.kind === "fog"
                         ? t("fogHint")
@@ -757,6 +802,7 @@ export function TableClient({ initial, maps, characters }: Props) {
         <TablePanel
           className={panelOpen === null ? "hidden md:flex" : panelOpen ? "flex" : "hidden"}
           view={view}
+          online={online}
           tokens={tokens}
           rolls={shownRolls}
           maps={maps}

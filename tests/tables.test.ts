@@ -9,6 +9,7 @@ import {
   distanceCells,
   freeCellNear,
   isTokenFogged,
+  measure,
   pxToCell,
   sizeToCells,
 } from "@/lib/tableGrid";
@@ -25,6 +26,7 @@ import {
 import { DIE_SIDES, monsterInitiative, sheetInitiative } from "@/lib/tableDice";
 import { MAX_POINTS, areaMeters, conePoints, simplifyStroke, snapArea } from "@/lib/tableDrawing";
 import { applyDamage, applyHealing, mergeSheetHp, parseHitPoints } from "@/lib/tableHp";
+import { PingSchema, countOnline, liveKey, liveName } from "@/lib/tableLive";
 import { maskMapImage, normalizeMapImage } from "@/lib/tableImage";
 import type { TableState } from "@/lib/tableTypes";
 import { viewFor } from "@/lib/tableView";
@@ -43,6 +45,24 @@ test("grid: cells and pixels convert both ways, with offset", () => {
   assert.deepEqual(cellToPx(grid, { x: 2, y: 3 }), { x: 220, y: 300 });
   assert.deepEqual(pxToCell(grid, { x: 219, y: 300 }), { x: 1, y: 3 });
   assert.equal(distanceCells({ x: 0, y: 0 }, { x: 3, y: -2 }), 3);
+});
+
+test("ruler: measures whole cells between centres, diagonals cost one", () => {
+  const m = measure(grid, { x: 25, y: 5 }, { x: 415, y: 290 });
+  assert.deepEqual(m, { a: { x: 70, y: 50 }, b: { x: 370, y: 250 }, cells: 3 });
+  assert.equal(measure(grid, { x: 30, y: 10 }, { x: 110, y: 90 }).cells, 0);
+});
+
+test("live: only people at the table count, and bad pings are refused", () => {
+  const member = { id: "m1", userName: "Ana", characterName: "", photoUrl: "", isMe: true };
+  const people = { dmName: "Leo", members: [member] };
+  assert.equal(countOnline(people, new Set(["dm", "m1", "stranger"])), 2);
+  assert.deepEqual([liveName(people, "m1"), liveName(people, "x")], ["Ana", null]);
+  assert.equal(liveKey({ ...people, role: "player" }), "m1");
+  assert.equal(liveKey({ ...people, role: "dm" }), "dm");
+  const ping = { id: "p", from: "dm", sceneId: "s", x: 1, y: 2 };
+  assert.ok(PingSchema.safeParse(ping).success);
+  assert.ok(!PingSchema.safeParse({ ...ping, x: "1" }).success);
 });
 
 test("grid: tokens stay on the map", () => {

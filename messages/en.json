@@ -208,6 +208,15 @@
     "error": "Incorrect password."
   },
   "tables": {
+    "toolMeasure": "Measure distance",
+    "measureHint": "Drag from one square to another. Only you see it.",
+    "measured": "{meters} m ({cells, plural, one {# square} other {# squares}})",
+    "toolPing": "Point",
+    "pingHint": "Click a spot on the map and everyone will see it.",
+    "pingOffline": "Pointing needs the live connection",
+    "onlineCount": "{n} online",
+    "online": "Online",
+    "offline": "Offline",
     "dice": "Dice",
     "rollDie": "Roll {die}",
     "diceCount": "Number of dice",
