@@ -58,6 +58,8 @@ type Props = {
   onDraw: (drawing: Drawing) => void;
   onErase: (id: string) => void;
   selectedId: string | null;
+  /** Token whose turn it is. */
+  turnId: string | null;
   onSelect: (id: string | null) => void;
   onMoveToken: (id: string, cell: Point) => void;
   onRect: (rect: PxRect) => void;
@@ -112,6 +114,7 @@ export function TableBoard({
   onDraw,
   onErase,
   selectedId,
+  turnId,
   onSelect,
   onMoveToken,
   onRect,
@@ -485,6 +488,16 @@ export function TableBoard({
                   cursor: tool === "move" && tk.canMove ? "move" : undefined,
                 }}
               >
+                {tk.id === turnId ? (
+                  <div
+                    className="vtt-turn pointer-events-none absolute rounded-full"
+                    style={{
+                      inset: -grid.cellPx * 0.1,
+                      border: `${grid.cellPx * 0.08}px solid #ffd76a`,
+                      boxShadow: `0 0 ${grid.cellPx * 0.35}px #ffb400`,
+                    }}
+                  />
+                ) : null}
                 <div
                   className="absolute flex items-center justify-center overflow-hidden rounded-full bg-[#2b211b] font-bold text-white"
                   style={{

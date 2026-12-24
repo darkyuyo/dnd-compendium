@@ -14,18 +14,22 @@ import {
 } from "@/components/table/controls";
 import { AddToken, type Placement } from "@/components/table/AddToken";
 import { CharacterList } from "@/components/table/CharacterList";
+import { RollLog } from "@/components/table/RollLog";
 import { HpText } from "@/components/table/HpEditor";
 import type { CharacterOption } from "@/components/table/types";
+import type { RollView } from "@/lib/tableDice";
 import type { TableView, TokenView } from "@/lib/tableTypes";
 
 export type { Placement };
-export type PanelTab = "players" | "maps" | "tokens";
+export type PanelTab = "players" | "maps" | "tokens" | "rolls";
 
 type Option = { id: string; name: string };
 type Props = {
   className: string;
   view: TableView;
   tokens: TokenView[];
+  /** Rolls whose dice have stopped. */
+  rolls: RollView[];
   maps: Option[];
   characters: CharacterOption[];
   busy: boolean;
@@ -37,8 +41,7 @@ type Props = {
   onPlace: (token: Placement) => void;
 };
 
-const field =
-  "h-10 w-full rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 text-sm";
+const field = "h-10 w-full rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 text-sm";
 const heading = "text-xs font-bold uppercase tracking-wider text-[var(--muted)]";
 const row = "flex items-center gap-2 rounded-lg p-1.5 hover:bg-[var(--surface-2)]";
 
@@ -49,39 +52,43 @@ export function TablePanel(props: Props) {
   const isDm = view.role === "dm";
   const tabs: { id: PanelTab; icon: IconName; label: string }[] = [
     { id: "players", icon: "players", label: t("players") },
-    { id: "maps", icon: "map", label: t("maps") },
-    { id: "tokens", icon: "token", label: t("tokensTab") },
+    ...(isDm
+      ? ([
+          { id: "maps", icon: "map", label: t("maps") },
+          { id: "tokens", icon: "token", label: t("tokensTab") },
+        ] as const)
+      : []),
+    { id: "rolls", icon: "dice", label: t("rolls") },
   ];
 
   return (
     <aside
       className={`${className} flex-col border-[var(--border)] bg-[var(--surface)] max-md:absolute max-md:inset-x-0 max-md:bottom-0 max-md:z-[60] max-md:h-[60%] max-md:rounded-t-2xl max-md:border-t md:w-80 md:border-l`}
     >
-      {isDm ? (
-        <div role="tablist" className="flex border-b border-[var(--border)]">
-          {tabs.map((x) => (
-            <button
-              key={x.id}
-              type="button"
-              role="tab"
-              aria-selected={tab === x.id}
-              onClick={() => onTab(x.id)}
-              className={`flex flex-1 cursor-pointer flex-col items-center gap-0.5 border-b-2 py-2 text-xs font-semibold ${
-                tab === x.id
-                  ? "border-[var(--gold)] text-[var(--gold)]"
-                  : "border-transparent text-[var(--muted)] hover:text-[var(--foreground)]"
-              }`}
-            >
-              <Icon name={x.icon} />
-              {x.label}
-            </button>
-          ))}
-        </div>
-      ) : null}
+      <div role="tablist" className="flex border-b border-[var(--border)]">
+        {tabs.map((x) => (
+          <button
+            key={x.id}
+            type="button"
+            role="tab"
+            aria-selected={tab === x.id}
+            onClick={() => onTab(x.id)}
+            className={`flex flex-1 cursor-pointer flex-col items-center gap-0.5 border-b-2 py-2 text-xs font-semibold ${
+              tab === x.id
+                ? "border-[var(--gold)] text-[var(--gold)]"
+                : "border-transparent text-[var(--muted)] hover:text-[var(--foreground)]"
+            }`}
+          >
+            <Icon name={x.icon} />
+            {x.label}
+          </button>
+        ))}
+      </div>
       <div className="flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto p-4">
-        {!isDm || tab === "players" ? <Players {...props} /> : null}
+        {tab === "players" ? <Players {...props} /> : null}
         {isDm && tab === "maps" ? <Maps {...props} /> : null}
         {isDm && tab === "tokens" ? <Tokens {...props} /> : null}
+        {tab === "rolls" ? <RollLog rolls={props.rolls} /> : null}
       </div>
     </aside>
   );

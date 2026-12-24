@@ -4,11 +4,21 @@ import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import { send } from "@/components/table/api";
+import { CombatPanel } from "@/components/table/CombatPanel";
+import { DiceBar, DiceColors } from "@/components/table/DiceBar";
+import { DiceStage } from "@/components/table/DiceStage";
 import { Button, Icon, IconButton, Segmented } from "@/components/table/controls";
 import { TablePanel, type Placement, type PanelTab } from "@/components/table/TablePanel";
 import { TokenCard } from "@/components/table/TokenCard";
-import { TableBoard, type BoardHandle, type BoardTool, type PxRect } from "@/components/table/TableBoard";
+import {
+  TableBoard,
+  type BoardHandle,
+  type BoardTool,
+  type PxRect,
+} from "@/components/table/TableBoard";
 import type { CharacterOption } from "@/components/table/types";
+import { useDiceColor } from "@/hooks/useDiceColor";
+import { useDiceStage } from "@/hooks/useDiceStage";
 import { useStandalonePlayerLayout } from "@/hooks/useStandalonePlayerLayout";
 import { useTableSync } from "@/hooks/useTableSync";
 import { normalizeFogZone, subtractFogRect } from "@/lib/mapFog";
@@ -20,6 +30,8 @@ import {
   type Drawing,
 } from "@/lib/tableDrawing";
 import type { FogZone } from "@/lib/mapTypes";
+import type { CombatAction } from "@/lib/tableCombat";
+import { signed, type DiceColor, type DieSides } from "@/lib/tableDice";
 import type { SceneGrid, TableView } from "@/lib/tableTypes";
 
 type Option = { id: string; name: string };
@@ -69,6 +81,9 @@ export function TableClient({ initial, maps, characters }: Props) {
   const [pending, setPending] = useState<Record<string, { x: number; y: number }>>({});
   const moveQueue = useRef(new Map<string, { last: Promise<void>; count: number }>());
 
+  const stage = useDiceStage(view.rolls);
+  const [diceColor, setDiceColor] = useDiceColor();
+
   // The table fills the window: no site header, no page scroll.
   useStandalonePlayerLayout(!gone);
 
@@ -83,7 +98,8 @@ export function TableClient({ initial, maps, characters }: Props) {
   }, []);
 
   const isDm = view.role === "dm";
-  const { scene } = view;
+  const { scene, combat } = view;
+  const me = view.members.find((m) => m.isMe);
   const api = `/api/tables/${view.id}`;
   // A draft for a map that is no longer on screen is dropped.
   const mode: Mode =
@@ -166,6 +182,50 @@ export function TableClient({ initial, maps, characters }: Props) {
     setUnsaved((list) => list.filter((x) => x !== entry));
   }
 
+  async function rollDie(roll: {
+    sides: DieSides;
+    count: number;
+    color: DiceColor;
+    secret: boolean;
+  }) {
+    const batch = crypto.randomUUID();
+    const { sides, count, color, secret } = roll;
+    stage.begin({
+      key: batch,
+      kind: "free",
+      author: isDm ? view.dmName : ((me?.characterName || me?.userName) ?? ""),
+      secret,
+      dice: Array.from({ length: count }, () => ({ sides, color, value: null, bonus: 0 })),
+    });
+    if (!(await run(() => send("POST", `${api}/rolls`, { ...roll, batch })))) stage.remove(batch);
+  }
+
+  const act = (action: CombatAction) => run(() => send("POST", `${api}/combat`, action));
+
+  async function rollInitiative(who: "npcs" | { tokenId: string }) {
+    const batch = crypto.randomUUID();
+    const waiting = new Set(
+      view.combat?.order.flatMap((x) => (x.total === null ? x.tokenId : [])) ?? [],
+    );
+    const rolling = view.tokens.filter((x) =>
+      who === "npcs" ? x.kind !== "pc" && waiting.has(x.id) : x.id === who.tokenId,
+    );
+    stage.begin({
+      key: batch,
+      kind: "initiative",
+      author: isDm ? view.dmName : (rolling[0]?.name ?? ""),
+      secret: false,
+      dice: rolling.map((x) => ({
+        sides: 20,
+        color: diceColor,
+        value: null,
+        label: x.name,
+        bonus: 0,
+      })),
+    });
+    if (!(await act({ type: "roll", who, color: diceColor, batch }))) stage.remove(batch);
+  }
+
   async function applyDraft(patch: { fogZones: FogZone[] } | { grid: SceneGrid }) {
     if (await run(() => send("PATCH", `${api}/scenes/${scene!.id}`, patch))) setMode(MOVE);
   }
@@ -207,6 +267,13 @@ export function TableClient({ initial, maps, characters }: Props) {
 
   const tokens = view.tokens.map((tk) => ({ ...tk, ...pending[tk.id] }));
   const selected = tokens.find((tk) => tk.id === selectedId);
+  // Results stay out of sight until their dice stop.
+  const shownRolls = view.rolls.filter((r) => !stage.spinning.has(r.batch));
+  const spinningTokens = new Set(
+    view.rolls.flatMap((r) => (r.token && stage.spinning.has(r.batch) ? r.token.id : [])),
+  );
+  const inTurns = combat?.status === "active" && spinningTokens.size === 0;
+  const turnToken = inTurns ? tokens.find((tk) => tk.id === combat.turn) : undefined;
   const statusText = live ? t("live") : view.realtime ? t("connecting") : t("polling");
 
   function togglePanel() {
@@ -239,6 +306,21 @@ export function TableClient({ initial, maps, characters }: Props) {
           <span className="max-sm:sr-only">{statusText}</span>
         </span>
         <span className="ml-auto flex shrink-0 items-center gap-2">
+          {isDm && scene ? (
+            <Button
+              icon="swords"
+              disabled={busy}
+              aria-label={combat ? t("endCombat") : t("startCombat")}
+              onClick={() => {
+                if (!combat) void act({ type: "start" });
+                else if (window.confirm(t("endCombatConfirm"))) {
+                  void run(() => send("DELETE", `${api}/combat`));
+                }
+              }}
+            >
+              <span className="max-sm:hidden">{combat ? t("endCombat") : t("startCombat")}</span>
+            </Button>
+          ) : null}
           {isDm ? (
             <Button tone="on" icon="link" onClick={invite}>
               {t("invite")}
@@ -249,335 +331,434 @@ export function TableClient({ initial, maps, characters }: Props) {
       </header>
 
       <div className="relative flex min-h-0 flex-1">
-        <div className="relative min-w-0 flex-1">
-          {scene ? (
-            <TableBoard
-              key={scene.id}
-              ref={board}
-              scene={scene}
-              tokens={tokens}
-              grid={mode.kind === "grid" ? mode.grid : scene.grid}
-              fogZones={mode.kind === "fog" ? mode.zones : scene.fogZones}
-              tool={mode.kind === "draw" && pen.shape === "erase" ? "erase" : BOARD_TOOL[mode.kind]}
-              snapRect={mode.kind === "fog"}
-              ghost={mode.kind === "place" ? mode.token.preview : null}
-              drawings={view.drawings}
-              unsaved={unsaved.filter((x) => x.sceneId === scene.id).map((x) => x.drawing)}
-              brush={{ shape: pen.shape === "erase" ? "pen" : pen.shape, color: pen.color }}
-              onDraw={(drawing) => void draw(drawing)}
-              onErase={(id) => void run(() => send("DELETE", `${api}/drawings/${id}`))}
-              selectedId={selected?.id ?? null}
-              onSelect={setSelectedId}
-              onMoveToken={moveToken}
-              onRect={onRect}
-              onPlace={(cell) => {
-                if (mode.kind !== "place") return;
-                const { body } = mode.token;
-                void run(() => send("POST", `${api}/tokens`, { ...body, ...cell })).then((done) => {
-                  // A character can only be placed once.
-                  if (done && "characterId" in body) setMode(MOVE);
-                });
-              }}
-            />
-          ) : (
-            <div className="flex h-full flex-col items-center justify-center gap-4 p-8 text-center text-[var(--muted)]">
-              <Icon name="map" className="h-14 w-14 opacity-50" />
-              <p>{isDm ? t("chooseMap") : t("waiting")}</p>
-              {isDm ? (
-                <Button
-                  tone="on"
-                  onClick={() => {
-                    setTab("maps");
-                    setPanelOpen(true);
-                  }}
-                >
-                  {t("openMaps")}
-                </Button>
-              ) : null}
-            </div>
-          )}
-
-          {scene ? (
-            <nav
-              aria-label={t("boardLabel")}
-              className={`${floating} left-3 top-3 flex flex-col gap-1 p-1`}
-            >
-              <IconButton
-                icon="move"
-                label={t("toolMove")}
-                active={mode.kind === "move"}
-                onClick={() => setMode(MOVE)}
-              />
-              <IconButton
-                icon="draw"
-                label={t("toolDraw")}
-                active={mode.kind === "draw"}
-                onClick={() => {
-                  setSelectedId(null);
-                  setMode({ kind: "draw", sceneId: scene.id });
+        <div className="flex min-w-0 flex-1 flex-col">
+          <div className="relative min-h-0 flex-1">
+            {scene ? (
+              <TableBoard
+                key={scene.id}
+                ref={board}
+                scene={scene}
+                tokens={tokens}
+                grid={mode.kind === "grid" ? mode.grid : scene.grid}
+                fogZones={mode.kind === "fog" ? mode.zones : scene.fogZones}
+                tool={
+                  mode.kind === "draw" && pen.shape === "erase" ? "erase" : BOARD_TOOL[mode.kind]
+                }
+                snapRect={mode.kind === "fog"}
+                ghost={mode.kind === "place" ? mode.token.preview : null}
+                drawings={view.drawings}
+                unsaved={unsaved.filter((x) => x.sceneId === scene.id).map((x) => x.drawing)}
+                brush={{ shape: pen.shape === "erase" ? "pen" : pen.shape, color: pen.color }}
+                onDraw={(drawing) => void draw(drawing)}
+                onErase={(id) => void run(() => send("DELETE", `${api}/drawings/${id}`))}
+                selectedId={selected?.id ?? null}
+                turnId={turnToken?.id ?? null}
+                onSelect={setSelectedId}
+                onMoveToken={moveToken}
+                onRect={onRect}
+                onPlace={(cell) => {
+                  if (mode.kind !== "place") return;
+                  const { body } = mode.token;
+                  void run(() => send("POST", `${api}/tokens`, { ...body, ...cell })).then(
+                    (done) => {
+                      // A character can only be placed once.
+                      if (done && "characterId" in body) setMode(MOVE);
+                    },
+                  );
                 }}
               />
-              {isDm ? (
-                <>
-                  <IconButton
-                    icon="fog"
-                    label={t("toolFog")}
-                    active={mode.kind === "fog"}
+            ) : (
+              <div className="flex h-full flex-col items-center justify-center gap-4 p-8 text-center text-[var(--muted)]">
+                <Icon name="map" className="h-14 w-14 opacity-50" />
+                <p>{isDm ? t("chooseMap") : t("waiting")}</p>
+                {isDm ? (
+                  <Button
+                    tone="on"
                     onClick={() => {
-                      setSelectedId(null);
-                      setMode({ kind: "fog", sceneId: scene.id, brush: "hide", zones: scene.fogZones });
+                      setTab("maps");
+                      setPanelOpen(true);
                     }}
-                  />
-                  <IconButton
-                    icon="grid"
-                    label={t("toolGrid")}
-                    active={mode.kind === "grid"}
-                    onClick={() => {
-                      setSelectedId(null);
-                      setMode({ kind: "grid", sceneId: scene.id, grid: scene.grid });
-                    }}
-                  />
-                </>
-              ) : null}
-            </nav>
-          ) : null}
+                  >
+                    {t("openMaps")}
+                  </Button>
+                ) : null}
+              </div>
+            )}
 
-          {/* Options of the current tool, and messages */}
-          <div className="pointer-events-none absolute inset-x-0 top-3 z-50 flex flex-col items-center gap-2 pl-18 pr-3">
-            {mode.kind !== "move" ? (
-              <div className="pointer-events-auto max-w-2xl space-y-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-2 shadow-lg">
-                <div className="flex flex-wrap items-center justify-center gap-2">
-                  {mode.kind === "fog" ? (
-                    <>
-                      <Segmented
-                        label={t("toolFog")}
-                        value={mode.brush}
-                        options={[
-                          { value: "hide", label: t("fogHide") },
-                          { value: "reveal", label: t("fogReveal") },
-                        ]}
-                        onChange={(brush) => setMode({ ...mode, brush })}
-                      />
-                      <Button
-                        onClick={() =>
-                          setMode({
-                            ...mode,
-                            brush: "reveal",
-                            zones: [
-                              { id: crypto.randomUUID(), x: 0, y: 0, width: 100, height: 100 },
-                            ],
-                          })
-                        }
-                      >
-                        {t("fogHideAll")}
-                      </Button>
-                      <Button onClick={() => setMode({ ...mode, brush: "hide", zones: [] })}>
-                        {t("fogRevealAll")}
-                      </Button>
-                    </>
-                  ) : null}
+            {scene ? (
+              <nav
+                aria-label={t("boardLabel")}
+                className={`${floating} left-3 top-3 flex flex-col gap-1 p-1`}
+              >
+                <IconButton
+                  icon="move"
+                  label={t("toolMove")}
+                  active={mode.kind === "move"}
+                  onClick={() => setMode(MOVE)}
+                />
+                <IconButton
+                  icon="draw"
+                  label={t("toolDraw")}
+                  active={mode.kind === "draw"}
+                  onClick={() => {
+                    setSelectedId(null);
+                    setMode({ kind: "draw", sceneId: scene.id });
+                  }}
+                />
+                {isDm ? (
+                  <>
+                    <IconButton
+                      icon="fog"
+                      label={t("toolFog")}
+                      active={mode.kind === "fog"}
+                      onClick={() => {
+                        setSelectedId(null);
+                        setMode({
+                          kind: "fog",
+                          sceneId: scene.id,
+                          brush: "hide",
+                          zones: scene.fogZones,
+                        });
+                      }}
+                    />
+                    <IconButton
+                      icon="grid"
+                      label={t("toolGrid")}
+                      active={mode.kind === "grid"}
+                      onClick={() => {
+                        setSelectedId(null);
+                        setMode({ kind: "grid", sceneId: scene.id, grid: scene.grid });
+                      }}
+                    />
+                  </>
+                ) : null}
+              </nav>
+            ) : null}
 
-                  {mode.kind === "grid" ? (
-                    <>
-                      {(
-                        [
-                          ["cellPx", t("gridCell"), 8],
-                          ["offsetX", t("gridX"), -2000],
-                          ["offsetY", t("gridY"), -2000],
-                        ] as const
-                      ).map(([key, label, min]) => (
-                        <label key={key} className="flex items-center gap-1.5 text-sm">
-                          {label}
-                          <input
-                            type="number"
-                            step={0.5}
-                            min={min}
-                            max={2000}
-                            value={mode.grid[key]}
-                            onChange={(e) => {
-                              const n = e.target.valueAsNumber;
-                              if (Number.isNaN(n) || n < min || n > 2000) return;
-                              setMode({ ...mode, grid: { ...mode.grid, [key]: n } });
-                            }}
-                            className="h-9 w-20 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2"
-                          />
-                        </label>
-                      ))}
-                      <label className="flex items-center gap-1.5 text-sm">
-                        <input
-                          type="checkbox"
-                          checked={mode.grid.visible}
-                          onChange={(e) =>
-                            setMode({ ...mode, grid: { ...mode.grid, visible: e.target.checked } })
-                          }
+            {/* Options of the current tool, and messages */}
+            <div
+              className={`pointer-events-none absolute inset-x-0 top-3 z-50 flex flex-col items-center gap-2 pl-18 pr-3 ${
+                combat ? "md:pr-72" : ""
+              }`}
+            >
+              {mode.kind !== "move" ? (
+                <div className="pointer-events-auto max-w-2xl space-y-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-2 shadow-lg">
+                  <div className="flex flex-wrap items-center justify-center gap-2">
+                    {mode.kind === "fog" ? (
+                      <>
+                        <Segmented
+                          label={t("toolFog")}
+                          value={mode.brush}
+                          options={[
+                            { value: "hide", label: t("fogHide") },
+                            { value: "reveal", label: t("fogReveal") },
+                          ]}
+                          onChange={(brush) => setMode({ ...mode, brush })}
                         />
-                        {t("gridVisible")}
-                      </label>
-                    </>
-                  ) : null}
+                        <Button
+                          onClick={() =>
+                            setMode({
+                              ...mode,
+                              brush: "reveal",
+                              zones: [
+                                { id: crypto.randomUUID(), x: 0, y: 0, width: 100, height: 100 },
+                              ],
+                            })
+                          }
+                        >
+                          {t("fogHideAll")}
+                        </Button>
+                        <Button onClick={() => setMode({ ...mode, brush: "hide", zones: [] })}>
+                          {t("fogRevealAll")}
+                        </Button>
+                      </>
+                    ) : null}
 
-                  {mode.kind === "draw" ? (
-                    <>
-                      <div className="flex" role="group" aria-label={t("toolDraw")}>
+                    {mode.kind === "grid" ? (
+                      <>
                         {(
                           [
-                            ["circle", t("shapeCircle")],
-                            ["cone", t("shapeCone")],
-                            ["rect", t("shapeRect")],
-                            ["pen", t("shapePen")],
-                            ["erase", t("shapeErase")],
+                            ["cellPx", t("gridCell"), 8],
+                            ["offsetX", t("gridX"), -2000],
+                            ["offsetY", t("gridY"), -2000],
                           ] as const
-                        ).map(([shape, label]) => (
-                          <IconButton
-                            key={shape}
-                            icon={shape}
-                            label={label}
-                            active={pen.shape === shape}
-                            aria-pressed={pen.shape === shape}
-                            onClick={() => setPen({ ...pen, shape })}
-                          />
+                        ).map(([key, label, min]) => (
+                          <label key={key} className="flex items-center gap-1.5 text-sm">
+                            {label}
+                            <input
+                              type="number"
+                              step={0.5}
+                              min={min}
+                              max={2000}
+                              value={mode.grid[key]}
+                              onChange={(e) => {
+                                const n = e.target.valueAsNumber;
+                                if (Number.isNaN(n) || n < min || n > 2000) return;
+                                setMode({ ...mode, grid: { ...mode.grid, [key]: n } });
+                              }}
+                              className="h-9 w-20 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2"
+                            />
+                          </label>
                         ))}
-                      </div>
-                      {pen.shape !== "erase" ? (
-                        <>
-                          <div className="flex gap-1" role="group" aria-label={t("color")}>
-                            {DRAW_COLORS.map((color, i) => (
-                              <button
-                                key={color}
-                                type="button"
-                                aria-label={`${t("color")} ${i + 1}`}
-                                aria-pressed={pen.color === color}
-                                onClick={() => setPen({ ...pen, color })}
-                                className={`h-7 w-7 cursor-pointer rounded-full border-2 ${
-                                  pen.color === color ? "border-white" : "border-transparent"
-                                }`}
-                                style={{ background: color }}
-                              />
-                            ))}
-                          </div>
-                          <Segmented
-                            label={t("duration")}
-                            value={pen.fixed ? "fixed" : "short"}
-                            options={[
-                              { value: "short", label: t("seconds", { n: DRAWING_SECONDS }) },
-                              { value: "fixed", label: t("untilErased") },
-                            ]}
-                            onChange={(v) => setPen({ ...pen, fixed: v === "fixed" })}
+                        <label className="flex items-center gap-1.5 text-sm">
+                          <input
+                            type="checkbox"
+                            checked={mode.grid.visible}
+                            onChange={(e) =>
+                              setMode({
+                                ...mode,
+                                grid: { ...mode.grid, visible: e.target.checked },
+                              })
+                            }
                           />
-                        </>
-                      ) : (
-                        <Button
-                          icon="trash"
-                          disabled={busy}
-                          onClick={() => void run(() => send("DELETE", `${api}/drawings`))}
-                        >
-                          {isDm ? t("eraseAll") : t("eraseMine")}
+                          {t("gridVisible")}
+                        </label>
+                      </>
+                    ) : null}
+
+                    {mode.kind === "draw" ? (
+                      <>
+                        <div className="flex" role="group" aria-label={t("toolDraw")}>
+                          {(
+                            [
+                              ["circle", t("shapeCircle")],
+                              ["cone", t("shapeCone")],
+                              ["rect", t("shapeRect")],
+                              ["pen", t("shapePen")],
+                              ["erase", t("shapeErase")],
+                            ] as const
+                          ).map(([shape, label]) => (
+                            <IconButton
+                              key={shape}
+                              icon={shape}
+                              label={label}
+                              active={pen.shape === shape}
+                              aria-pressed={pen.shape === shape}
+                              onClick={() => setPen({ ...pen, shape })}
+                            />
+                          ))}
+                        </div>
+                        {pen.shape !== "erase" ? (
+                          <>
+                            <div className="flex gap-1" role="group" aria-label={t("color")}>
+                              {DRAW_COLORS.map((color, i) => (
+                                <button
+                                  key={color}
+                                  type="button"
+                                  aria-label={`${t("color")} ${i + 1}`}
+                                  aria-pressed={pen.color === color}
+                                  onClick={() => setPen({ ...pen, color })}
+                                  className={`h-7 w-7 cursor-pointer rounded-full border-2 ${
+                                    pen.color === color ? "border-white" : "border-transparent"
+                                  }`}
+                                  style={{ background: color }}
+                                />
+                              ))}
+                            </div>
+                            <Segmented
+                              label={t("duration")}
+                              value={pen.fixed ? "fixed" : "short"}
+                              options={[
+                                { value: "short", label: t("seconds", { n: DRAWING_SECONDS }) },
+                                { value: "fixed", label: t("untilErased") },
+                              ]}
+                              onChange={(v) => setPen({ ...pen, fixed: v === "fixed" })}
+                            />
+                          </>
+                        ) : (
+                          <Button
+                            icon="trash"
+                            disabled={busy}
+                            onClick={() => void run(() => send("DELETE", `${api}/drawings`))}
+                          >
+                            {isDm ? t("eraseAll") : t("eraseMine")}
+                          </Button>
+                        )}
+                        <Button onClick={() => setMode(MOVE)}>{t("done")}</Button>
+                      </>
+                    ) : null}
+
+                    {mode.kind === "place" ? (
+                      <>
+                        <p className="text-sm">
+                          {t("characterId" in mode.token.body ? "placeOneHint" : "placeHint", {
+                            name: mode.token.preview.name,
+                          })}
+                        </p>
+                        <Button tone="on" onClick={() => setMode(MOVE)}>
+                          {"characterId" in mode.token.body ? t("cancel") : t("done")}
                         </Button>
-                      )}
-                      <Button onClick={() => setMode(MOVE)}>{t("done")}</Button>
-                    </>
-                  ) : null}
+                      </>
+                    ) : null}
 
-                  {mode.kind === "place" ? (
-                    <>
-                      <p className="text-sm">{t("characterId" in mode.token.body ? "placeOneHint" : "placeHint", {
-                          name: mode.token.preview.name,
-                        })}</p>
-                      <Button tone="on" onClick={() => setMode(MOVE)}>
-                        {"characterId" in mode.token.body ? t("cancel") : t("done")}
-                      </Button>
-                    </>
-                  ) : null}
-
-                  {mode.kind === "fog" || mode.kind === "grid" ? (
-                    <>
-                      <Button
-                        tone="on"
-                        disabled={busy}
-                        onClick={() =>
-                          applyDraft(
-                            mode.kind === "fog" ? { fogZones: mode.zones } : { grid: mode.grid },
-                          )
-                        }
-                      >
-                        {busy ? t("applying") : t("apply")}
-                      </Button>
-                      <Button onClick={() => setMode(MOVE)}>{t("cancel")}</Button>
-                    </>
+                    {mode.kind === "fog" || mode.kind === "grid" ? (
+                      <>
+                        <Button
+                          tone="on"
+                          disabled={busy}
+                          onClick={() =>
+                            applyDraft(
+                              mode.kind === "fog" ? { fogZones: mode.zones } : { grid: mode.grid },
+                            )
+                          }
+                        >
+                          {busy ? t("applying") : t("apply")}
+                        </Button>
+                        <Button onClick={() => setMode(MOVE)}>{t("cancel")}</Button>
+                      </>
+                    ) : null}
+                  </div>
+                  {mode.kind !== "place" ? (
+                    <p className="text-center text-xs text-[var(--muted)]">
+                      {mode.kind === "fog"
+                        ? t("fogHint")
+                        : mode.kind === "grid"
+                          ? t("gridHint")
+                          : pen.shape === "erase"
+                            ? isDm
+                              ? t("eraseHintDm")
+                              : t("eraseHint")
+                            : t("drawHint")}
+                    </p>
                   ) : null}
                 </div>
-                {mode.kind !== "place" ? (
-                  <p className="text-center text-xs text-[var(--muted)]">
-                    {mode.kind === "fog"
-                      ? t("fogHint")
-                      : mode.kind === "grid"
-                        ? t("gridHint")
-                        : pen.shape === "erase"
-                          ? isDm
-                            ? t("eraseHintDm")
-                            : t("eraseHint")
-                          : t("drawHint")}
-                  </p>
+              ) : null}
+              {error ? (
+                <p
+                  role="alert"
+                  className="pointer-events-auto flex items-center gap-2 rounded-lg border border-red-800 bg-red-950 py-1 pl-3 pr-1 text-sm text-red-100"
+                >
+                  {error}
+                  <IconButton
+                    icon="close"
+                    label={t("close")}
+                    className="h-8 w-8"
+                    onClick={() => setError("")}
+                  />
+                </p>
+              ) : null}
+              {inviteNote ? (
+                <p
+                  role="status"
+                  className="pointer-events-auto flex items-center gap-2 break-all rounded-lg border border-[var(--border)] bg-[var(--surface)] py-1 pl-3 pr-1 text-sm shadow-lg"
+                >
+                  {inviteNote}
+                  <IconButton
+                    icon="close"
+                    label={t("close")}
+                    className="h-8 w-8"
+                    onClick={() => setInviteNote("")}
+                  />
+                </p>
+              ) : null}
+            </div>
+
+            {selected && mode.kind === "move" ? (
+              <TokenCard
+                key={selected.id}
+                token={selected}
+                isDm={isDm}
+                busy={busy}
+                onClose={() => setSelectedId(null)}
+                onChange={(patch) =>
+                  run(() =>
+                    // The position goes along so a bigger token is kept on the map.
+                    send("PATCH", `${api}/tokens/${selected.id}`, {
+                      ...patch,
+                      ...(patch.size ? { x: selected.x, y: selected.y } : {}),
+                    }),
+                  )
+                }
+                onDelete={() => run(() => send("DELETE", `${api}/tokens/${selected.id}`))}
+              />
+            ) : null}
+
+            {combat ? (
+              <CombatPanel
+                combat={combat}
+                tokens={tokens}
+                spinning={spinningTokens}
+                isDm={isDm}
+                busy={busy}
+                onRoll={(who) => void rollInitiative(who)}
+                onOrder={(tokenIds) => void act({ type: "order", tokenIds })}
+                onAdd={(tokenId) => void act({ type: "add", tokenId })}
+                onRemove={(tokenId) => void act({ type: "remove", tokenId })}
+                onShowToken={(tk) => {
+                  board.current?.centerOn(tk);
+                  setSelectedId(tk.id);
+                  setMode(MOVE);
+                }}
+              />
+            ) : null}
+
+            {combat?.myRoll && stage.throws.every((x) => x.kind !== "initiative" || x.settled) ? (
+              <section
+                aria-label={t("combatStarts")}
+                className="absolute left-1/2 top-1/2 z-[56] w-72 max-w-[calc(100%-2rem)] -translate-x-1/2 -translate-y-1/2 space-y-3 rounded-2xl border border-[var(--gold)] bg-[var(--surface)] p-4 text-center shadow-2xl"
+              >
+                <h2 className="font-display text-xl font-bold text-[var(--gold)]">
+                  {t("combatStarts")}
+                </h2>
+                <p className="text-sm text-[var(--muted)]">{t("chooseDice")}</p>
+                <div className="flex justify-center">
+                  <DiceColors value={diceColor} onChange={setDiceColor} />
+                </div>
+                <Button
+                  tone="on"
+                  icon="dice"
+                  disabled={busy}
+                  className="min-h-11 w-full"
+                  onClick={() => void rollInitiative({ tokenId: combat.myRoll!.tokenId })}
+                >
+                  {t("rollInitiative", { bonus: signed(combat.myRoll.bonus) })}
+                </Button>
+              </section>
+            ) : null}
+
+            <DiceStage
+              throws={stage.throws}
+              aside={combat !== null}
+              onSettled={stage.settle}
+              onGone={stage.remove}
+            />
+          </div>
+
+          <footer className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-[var(--border)] bg-[var(--surface)] px-2 py-1.5">
+            <DiceBar isDm={isDm} onRoll={(roll) => void rollDie(roll)} />
+            {combat ? (
+              <div className="ml-auto flex min-w-0 items-center gap-3">
+                <p role="status" className="min-w-0 truncate text-sm font-semibold">
+                  {!inTurns ? (
+                    <span className="text-[var(--muted)]">{t("waitingInitiative")}</span>
+                  ) : turnToken?.mine ? (
+                    <span className="text-[var(--gold)]">{t("myTurn")}</span>
+                  ) : turnToken ? (
+                    t("turnOf", { name: turnToken.name })
+                  ) : (
+                    t("dmTurn")
+                  )}
+                </p>
+                {inTurns && combat.canEndTurn && combat.turn ? (
+                  <Button
+                    tone="on"
+                    disabled={busy}
+                    className="min-h-11 shrink-0"
+                    onClick={() => void act({ type: "next", turn: combat.turn! })}
+                  >
+                    {t("endTurn")}
+                  </Button>
                 ) : null}
               </div>
             ) : null}
-            {error ? (
-              <p
-                role="alert"
-                className="pointer-events-auto flex items-center gap-2 rounded-lg border border-red-800 bg-red-950 py-1 pl-3 pr-1 text-sm text-red-100"
-              >
-                {error}
-                <IconButton
-                  icon="close"
-                  label={t("close")}
-                  className="h-8 w-8"
-                  onClick={() => setError("")}
-                />
-              </p>
-            ) : null}
-            {inviteNote ? (
-              <p
-                role="status"
-                className="pointer-events-auto flex items-center gap-2 break-all rounded-lg border border-[var(--border)] bg-[var(--surface)] py-1 pl-3 pr-1 text-sm shadow-lg"
-              >
-                {inviteNote}
-                <IconButton
-                  icon="close"
-                  label={t("close")}
-                  className="h-8 w-8"
-                  onClick={() => setInviteNote("")}
-                />
-              </p>
-            ) : null}
-          </div>
-
-          {selected && mode.kind === "move" ? (
-            <TokenCard
-              key={selected.id}
-              token={selected}
-              isDm={isDm}
-              busy={busy}
-              onClose={() => setSelectedId(null)}
-              onChange={(patch) =>
-                run(() =>
-                  // The position goes along so a bigger token is kept on the map.
-                  send("PATCH", `${api}/tokens/${selected.id}`, {
-                    ...patch,
-                    ...(patch.size ? { x: selected.x, y: selected.y } : {}),
-                  }),
-                )
-              }
-              onDelete={() => run(() => send("DELETE", `${api}/tokens/${selected.id}`))}
-            />
-          ) : null}
+          </footer>
         </div>
 
         <TablePanel
-          className={
-            panelOpen === null ? "hidden md:flex" : panelOpen ? "flex" : "hidden"
-          }
+          className={panelOpen === null ? "hidden md:flex" : panelOpen ? "flex" : "hidden"}
           view={view}
           tokens={tokens}
+          rolls={shownRolls}
           maps={maps}
           characters={characters}
           busy={busy}

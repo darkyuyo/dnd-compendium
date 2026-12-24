@@ -12,6 +12,17 @@ import {
   pxToCell,
   sizeToCells,
 } from "@/lib/tableGrid";
+import { dieFaces, dot } from "@/lib/dieGeometry";
+import {
+  addCombatant,
+  endTurn,
+  reconcile,
+  reorder,
+  setInitiative,
+  startCombat,
+  type Combat,
+} from "@/lib/tableCombat";
+import { DIE_SIDES, monsterInitiative, sheetInitiative } from "@/lib/tableDice";
 import { MAX_POINTS, areaMeters, conePoints, simplifyStroke, snapArea } from "@/lib/tableDrawing";
 import { applyDamage, applyHealing, mergeSheetHp, parseHitPoints } from "@/lib/tableHp";
 import { maskMapImage, normalizeMapImage } from "@/lib/tableImage";
@@ -104,13 +115,13 @@ function state(): TableState {
         id: "M1",
         userId: "USER-1",
         userName: "Uno",
-        character: { id: "C1", name: "Bruenor", photoUrl: "/foto.jpg", size: "Mediano", hpCurrent: 18, hpMax: 20, hpTemp: 3 },
+        character: { id: "C1", name: "Bruenor", photoUrl: "/foto.jpg", size: "Mediano", hpCurrent: 18, hpMax: 20, hpTemp: 3, initiative: 4, dex: 10 },
       },
       {
         id: "M2",
         userId: "USER-2",
         userName: "Dos",
-        character: { id: "C2", name: "Ogro bueno", photoUrl: "", size: "Grande", hpCurrent: 30, hpMax: 40, hpTemp: 0 },
+        character: { id: "C2", name: "Ogro bueno", photoUrl: "", size: "Grande", hpCurrent: 30, hpMax: 40, hpTemp: 0, initiative: 0, dex: 14 },
       },
     ],
     scenes: [
@@ -145,8 +156,13 @@ function state(): TableState {
       { id: "d1", memberId: "M1", expiresAt: null, data: { shape: "circle", color: "#ff5a4f", a: { x: 0, y: 0 }, b: { x: 100, y: 0 } } },
       { id: "d2", memberId: null, expiresAt: new Date(Date.now() + 5000).toISOString(), data: { shape: "circle", color: "#ff5a4f", a: { x: 0, y: 0 }, b: { x: 100, y: 0 } } },
     ],
+    combat: null,
+    rolls: [
+      { id: 2, kind: "free", author: "Dana", sides: 20, values: [17], bonus: 0, color: "#c0392b", secret: true, batch: "SECRETROLL" },
+      { id: 1, kind: "free", author: "Bruenor", sides: 6, values: [3, 4], bonus: 0, color: "#c0392b", secret: false, batch: "open-roll" },
+    ],
     dmCharacters: [
-      { id: "DMC", name: "Elminster", photoUrl: "/e.jpg", size: "Mediano", hpCurrent: 9, hpMax: 50, hpTemp: 0 },
+      { id: "DMC", name: "Elminster", photoUrl: "/e.jpg", size: "Mediano", hpCurrent: 9, hpMax: 50, hpTemp: 0, initiative: 0, dex: 10 },
     ],
   };
 }
@@ -163,6 +179,7 @@ test("view: a player receives nothing secret", () => {
   assert.equal(view.tokens[1].size, 2);
   const json = JSON.stringify(view);
   for (const secret of [
+    "SECRETROLL",
     "SECRETCODE",
     "USER-DM",
     "USER-2",
@@ -239,4 +256,99 @@ test("drawings: long strokes are thinned but keep both ends", () => {
   const out = simplifyStroke(long, 3);
   assert.equal(out.length, MAX_POINTS);
   assert.deepEqual([out[0].x, out[out.length - 1].x], [0, 24995]);
+});
+
+const everyone = () => true;
+const without = (gone: string) => (id: string) => id !== gone;
+const totals = (c: Combat, rolls: Record<string, number>) =>
+  Object.entries(rolls).reduce((acc, [id, total]) => setInitiative(acc, id, { total, bonus: 0 }), c);
+const fight = () =>
+  startCombat([
+    { id: "orc", pc: false },
+    { id: "hero", pc: true },
+    { id: "bat", pc: false },
+  ]);
+const names = (c: Combat) => c.order.map((x) => x.tokenId).join();
+
+test("combat: starts once all have rolled, highest first, players win ties", () => {
+  const partial = reconcile(totals(fight(), { orc: 12, hero: 12 }), everyone);
+  assert.deepEqual([partial.status, partial.turn], ["rolling", null]);
+  const c = reconcile(totals(partial, { bat: 20 }), everyone);
+  assert.deepEqual([c.status, c.round, c.turn, names(c)], ["active", 1, "bat", "bat,hero,orc"]);
+  // A second roll changes nothing.
+  assert.equal(setInitiative(c, "orc", { total: 99, bonus: 0 }), c);
+});
+
+test("combat: turns go round, and a double click ends only one", () => {
+  let c = reconcile(totals(fight(), { bat: 20, hero: 15, orc: 5 }), everyone);
+  c = endTurn(endTurn(c, "bat"), "bat");
+  assert.equal(c.turn, "hero");
+  c = endTurn(endTurn(c, "hero"), "orc");
+  assert.deepEqual([c.turn, c.round], ["bat", 2]);
+});
+
+test("combat: a token that leaves passes on its turn", () => {
+  const c = reconcile(totals(fight(), { bat: 20, hero: 15, orc: 5 }), everyone);
+  assert.equal(reconcile(c, without("bat")).turn, "hero");
+  const last = reconcile(endTurn(endTurn(c, "bat"), "hero"), without("orc"));
+  assert.deepEqual([last.turn, last.round, names(last)], ["bat", 2, "bat,hero"]);
+  // The only one still to roll leaves: the fight can begin.
+  assert.equal(reconcile(totals(fight(), { bat: 1, hero: 2 }), without("orc")).status, "active");
+  assert.equal(reconcile(c, () => false).turn, null);
+});
+
+test("combat: latecomers wait for their roll and then slot in", () => {
+  let c = reconcile(totals(fight(), { bat: 20, hero: 15, orc: 5 }), everyone);
+  c = reconcile(addCombatant(c, { id: "late", pc: false }), everyone);
+  assert.equal(names(c), "bat,hero,orc,late");
+  assert.equal(endTurn({ ...c, turn: "orc" }, "orc").turn, "bat");
+  assert.equal(names(setInitiative(c, "late", { total: 10, bonus: 0 })), "bat,hero,late,orc");
+});
+
+test("combat: the DM can change the order, but not lose anyone", () => {
+  const c = reconcile(totals(fight(), { bat: 20, hero: 15, orc: 5 }), everyone);
+  assert.equal(names(reorder(c, ["orc", "bat", "hero"])!), "orc,bat,hero");
+  assert.equal(reorder(c, ["orc", "bat"]), null);
+  assert.equal(reorder(c, ["orc", "bat", "bat"]), null);
+});
+
+test("view: hidden creatures stay out of the players' turn order", () => {
+  const s = state();
+  s.combat = {
+    status: "active",
+    round: 1,
+    turn: "flagged",
+    order: ["flagged", "fogged", "pc1", "seen"].map((tokenId) => ({ tokenId, pc: false, total: 9, bonus: 0 })),
+  };
+  const player = viewFor(s, "USER-1", null).combat!;
+  assert.deepEqual(player.order.map((x) => x.tokenId), ["pc1", "seen"]);
+  assert.deepEqual([player.turn, player.canEndTurn], [null, false]);
+  assert.ok(!/flagged|fogged/.test(JSON.stringify(player)));
+  const dm = viewFor(s, "USER-DM", null).combat!;
+  assert.deepEqual([dm.turn, dm.canEndTurn, dm.order.length], ["flagged", true, 4]);
+  s.combat = { ...s.combat, status: "rolling", turn: null, order: [{ tokenId: "pc1", pc: true, total: null, bonus: 0 }] };
+  assert.deepEqual(viewFor(s, "USER-1", null).combat!.myRoll, { tokenId: "pc1", bonus: 4 });
+  assert.equal(viewFor(s, "USER-2", null).combat!.myRoll, null);
+});
+
+test("dice: initiative modifiers", () => {
+  assert.equal(sheetInitiative({ initiative: 5, dex: 10 }), 5);
+  assert.equal(sheetInitiative({ initiative: 0, dex: 14 }), 2);
+  const dex = { abilityScores: { dex: 8 } };
+  assert.equal(monsterInitiative({ ...dex, initiative: "−2 (8)" }), -2);
+  assert.equal(monsterInitiative({ ...dex, initiative: "+3 (13)" }), 3);
+  assert.equal(monsterInitiative(dex), -1);
+});
+
+test("dice: every solid has the right faces", () => {
+  const corners = { 4: 3, 6: 4, 8: 3, 10: 4, 12: 5, 20: 3 };
+  for (const sides of DIE_SIDES) {
+    const faces = dieFaces(sides);
+    assert.equal(faces.length, sides);
+    for (const f of faces) {
+      assert.equal(f.points.length, corners[sides], `d${sides}`);
+      assert.ok(Math.abs(dot(f.normal, f.up)) < 1e-6);
+      assert.ok(f.room > 0.15);
+    }
+  }
 });

@@ -155,3 +155,27 @@ create index if not exists game_drawings_table_id_idx on public.game_drawings(ta
 alter table public.game_drawings enable row level security;
 revoke all on table public.game_drawings from anon, authenticated;
 grant select, insert, update, delete on table public.game_drawings to service_role;
+
+-- Turn order of the fight on a scene; one per game table. `rev` changes on
+-- every write, so two people rolling at once never overwrite each other.
+create table if not exists public.game_combats (
+  table_id text primary key references public.game_tables(id) on delete cascade,
+  scene_id text not null references public.game_scenes(id) on delete cascade,
+  data jsonb not null,
+  rev bigint not null
+);
+alter table public.game_combats enable row level security;
+revoke all on table public.game_combats from anon, authenticated;
+grant select, insert, update, delete on table public.game_combats to service_role;
+
+-- Dice history. Only the server rolls, so results can't be made up.
+create table if not exists public.game_rolls (
+  id bigint generated always as identity primary key,
+  table_id text not null references public.game_tables(id) on delete cascade,
+  data jsonb not null,
+  created_at timestamptz not null default now()
+);
+create index if not exists game_rolls_table_id_idx on public.game_rolls(table_id, id desc);
+alter table public.game_rolls enable row level security;
+revoke all on table public.game_rolls from anon, authenticated;
+grant select, insert, update, delete on table public.game_rolls to service_role;

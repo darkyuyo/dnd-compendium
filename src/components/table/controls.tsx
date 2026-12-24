@@ -24,6 +24,10 @@ const PATHS = {
   close: "M6 6l12 12M18 6L6 18",
   panel: "M4 5h16v14H4zM15 5v14",
   target: "M12 5a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM12 2v5M12 17v5M2 12h5M17 12h5",
+  swords: "M4 4l11 11M20 4L9 15M4 4h3.5M4 4v3.5M20 4h-3.5M20 4v3.5M13 17l4-4M7 13l4 4M15.5 15.5L20 20M8.5 15.5L4 20",
+  dice: "M12 2.5l8.5 5v9l-8.5 5-8.5-5v-9zM12 7.5l5 8H7zM12 2.5v5M3.5 7.5L7 15.5M20.5 7.5L17 15.5M12 21.5v-6",
+  up: "M6 15l6-6 6 6",
+  down: "M6 9l6 6 6-6",
   link: "M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.3l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1",
 } as const;
 export type IconName = keyof typeof PATHS;

@@ -19,6 +19,7 @@ type Patch = {
   size?: number;
   hidden?: boolean;
   hp?: Partial<Hp>;
+  initiative?: number;
 };
 
 type Props = {
@@ -91,6 +92,25 @@ export function TokenCard({ token, isDm, busy, onClose, onChange, onDelete }: Pr
           <KindPicker value={kind} onChange={(next) => void onChange({ kind: next })} />
           {!token.fromSheet ? (
             <SizePicker value={token.size} onChange={(size) => void onChange({ size })} />
+          ) : null}
+          {!token.fromSheet ? (
+            <label className="flex items-center justify-between gap-2 text-sm">
+              {t("initiativeBonus")}
+              <input
+                type="number"
+                min={-20}
+                max={30}
+                defaultValue={token.initiative ?? ""}
+                placeholder={t("automatic")}
+                onBlur={(e) => {
+                  const n = e.target.valueAsNumber;
+                  if (Number.isInteger(n) && n >= -20 && n <= 30 && n !== token.initiative) {
+                    void onChange({ initiative: n });
+                  }
+                }}
+                className="h-9 w-20 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2"
+              />
+            </label>
           ) : null}
           <div className="flex gap-2">
             <Button

@@ -1,4 +1,6 @@
 import { z } from "zod";
+import type { Combat } from "@/lib/tableCombat";
+import type { RollData, RollView } from "@/lib/tableDice";
 import type { Drawing } from "@/lib/tableDrawing";
 
 export const GridSchema = z.object({
@@ -51,7 +53,13 @@ export type NewToken = z.infer<typeof NewTokenSchema>;
 const hpPatch = HpSchema.partial();
 export const PlayerTokenPatchSchema = z.strictObject({ x: cell, y: cell, hp: hpPatch }).partial();
 export const TokenPatchSchema = z
-  .strictObject({ ...tokenFields, x: cell, y: cell, hp: hpPatch })
+  .strictObject({
+    ...tokenFields,
+    x: cell,
+    y: cell,
+    hp: hpPatch,
+    initiative: z.number().int().min(-20).max(30),
+  })
   .partial();
 
 export type TokenKind = "pc" | "ally" | "enemy";
@@ -65,6 +73,8 @@ export type TokenData = {
   monsterSlug?: string | null;
   /** One of the DM's own characters. */
   characterId?: string;
+  /** Initiative modifier. Missing: taken from the monster. */
+  initiative?: number;
 };
 
 export type CharacterState = {
@@ -75,6 +85,9 @@ export type CharacterState = {
   hpCurrent: number;
   hpMax: number;
   hpTemp: number;
+  initiative: number;
+  /** Dexterity score. */
+  dex: number;
 };
 
 // ─── Server state (never sent to a browser as is) ─────────
@@ -134,6 +147,10 @@ export type TableState = {
   dmCharacters: CharacterState[];
   /** Drawings on the active scene that have not expired. */
   drawings: DrawingState[];
+  /** Fight on the active scene. */
+  combat: Combat | null;
+  /** Latest first. */
+  rolls: (RollData & { id: number })[];
 };
 
 // ─── What a browser receives ──────────────────────────────
@@ -157,6 +174,20 @@ export type TokenView = {
   fromSheet: boolean;
   /** DM only: compendium entry of the monster. */
   monsterSlug: string | null;
+  /** DM only: modifier set on the token, if any. */
+  initiative: number | null;
+};
+
+export type CombatView = {
+  status: Combat["status"];
+  round: number;
+  /** Null while rolling, or when it is the turn of something the viewer can't see. */
+  turn: string | null;
+  canEndTurn: boolean;
+  /** Only tokens the viewer can see. */
+  order: { tokenId: string; total: number | null }[];
+  /** The viewer's own pending initiative roll. */
+  myRoll: { tokenId: string; bonus: number } | null;
 };
 
 export type DrawingView = {
@@ -199,5 +230,8 @@ export type TableView = {
   scenes: { id: string; name: string }[];
   tokens: TokenView[];
   drawings: DrawingView[];
+  combat: CombatView | null;
+  /** Latest first. */
+  rolls: RollView[];
   realtime: { url: string; key: string; channel: string } | null;
 };

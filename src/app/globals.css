@@ -311,3 +311,34 @@ body {
     visibility: hidden;
   }
 }
+
+/* A die bounces in from the side while it spins. */
+.vtt-die {
+  animation: vtt-throw 900ms ease-out;
+}
+@keyframes vtt-throw {
+  0% {
+    transform: translate(-140px, -60px) scale(0.6);
+  }
+  35% {
+    transform: translate(-70px, 14px);
+  }
+  55% {
+    transform: translate(-34px, -26px);
+  }
+  75% {
+    transform: translate(-10px, 6px);
+  }
+  88% {
+    transform: translate(-3px, -6px);
+  }
+}
+
+.vtt-turn {
+  animation: vtt-pulse 1.4s ease-in-out infinite;
+}
+@keyframes vtt-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}

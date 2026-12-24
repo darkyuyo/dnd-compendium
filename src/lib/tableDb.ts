@@ -1,4 +1,5 @@
 import { randomInt, randomUUID } from "crypto";
+import { getMonsters } from "@/lib/content";
 import { updateCharacter } from "@/lib/db";
 import type { FogZone, GameMap } from "@/lib/mapTypes";
 import {
@@ -10,6 +11,8 @@ import {
   supabase,
 } from "@/lib/supabase";
 import { clampCell, freeCellNear, isTokenFogged, pxToCell, sizeToCells } from "@/lib/tableGrid";
+import { reconcile, type Combat } from "@/lib/tableCombat";
+import { monsterInitiative, type DieSides, type RollData } from "@/lib/tableDice";
 import { DRAWING_SECONDS, type Drawing } from "@/lib/tableDrawing";
 import { maskMapImage, normalizeMapImage } from "@/lib/tableImage";
 import type {
@@ -206,7 +209,8 @@ export async function rotateSecrets(tableId: string) {
 /** The parts of a character sheet that a table shows. */
 const CHARACTER_COLUMNS =
   "id, name:data->>name, photoUrl:data->>photoUrl, size:data->>size, " +
-  "hpCurrent:data->hpCurrent, hpMax:data->hpMax, hpTemp:data->hpTemp";
+  "hpCurrent:data->hpCurrent, hpMax:data->hpMax, hpTemp:data->hpTemp, " +
+  "initiative:data->initiative, dex:data->abilities->dex->score";
 
 /** Older sheets may lack a number. */
 const toCharacter = (c: CharacterState): CharacterState => ({
@@ -214,6 +218,8 @@ const toCharacter = (c: CharacterState): CharacterState => ({
   hpCurrent: c.hpCurrent ?? 0,
   hpMax: c.hpMax ?? 0,
   hpTemp: c.hpTemp ?? 0,
+  initiative: c.initiative ?? 0,
+  dex: c.dex ?? 10,
 });
 
 async function listDmCharacters(dmId: string, tokens: TokenState[]): Promise<CharacterState[]> {
@@ -239,7 +245,7 @@ type MemberRow = {
   characters: MemberState["character"];
 };
 
-async function listMembers(tableId: string): Promise<MemberState[]> {
+export async function listMembers(tableId: string): Promise<MemberState[]> {
   const rows = check(
     await supabase()
       .from("game_members")
@@ -317,7 +323,7 @@ export async function getScene(tableId: string, sceneId: string): Promise<SceneS
 
 /** `table` must be read before calling, so its version is never too new. */
 export async function loadState(table: TableRow): Promise<TableState> {
-  const [members, scenes, { tokens, dmCharacters }, dm, drawings] = await Promise.all([
+  const [members, scenes, { tokens, dmCharacters }, dm, drawings, combat, rolls] = await Promise.all([
     listMembers(table.id),
     supabase()
       .from("game_scenes")
@@ -332,6 +338,8 @@ export async function loadState(table: TableRow): Promise<TableState> {
     })(),
     supabase().from("users").select("name").eq("id", table.dm_id).maybeSingle(),
     table.active_scene_id ? listDrawings(table.id, table.active_scene_id) : [],
+    table.active_scene_id ? getCombat(table.id, table.active_scene_id) : null,
+    listRolls(table.id),
   ]);
   return {
     table,
@@ -341,6 +349,8 @@ export async function loadState(table: TableRow): Promise<TableState> {
     tokens,
     dmCharacters,
     drawings,
+    combat: combat?.data ?? null,
+    rolls,
   };
 }
 
@@ -681,5 +691,126 @@ export async function clearDrawings(
   if (only) query = query.eq("member_id", only.memberId);
   if (drawingId) query = query.eq("id", drawingId);
   const result = await query;
+  if (!isMissingTable(result.error)) check(result);
+}
+
+// ─── Dice ─────────────────────────────────────────────────
+
+/** Rolls a browser receives, and how many are kept. */
+const SHOWN_ROLLS = 60;
+const KEPT_ROLLS = 300;
+
+export const rollDice = (sides: DieSides, count: number) =>
+  Array.from({ length: count }, () => randomInt(1, sides + 1));
+
+async function listRolls(tableId: string): Promise<(RollData & { id: number })[]> {
+  const { data, error } = await supabase()
+    .from("game_rolls")
+    .select("id, data")
+    .eq("table_id", tableId)
+    .order("id", { ascending: false })
+    .limit(SHOWN_ROLLS)
+    .overrideTypes<{ id: number; data: RollData }[], { merge: false }>();
+  if (isMissingTable(error)) return [];
+  return (check({ data, error }) ?? []).map((r) => ({ ...r.data, id: r.id }));
+}
+
+export async function createRolls(tableId: string, rolls: RollData[]) {
+  const { error } = await supabase()
+    .from("game_rolls")
+    .insert(rolls.map((data) => ({ table_id: tableId, data })));
+  if (isMissingTable(error)) throw needsSchema();
+  check({ data: null, error });
+
+  const oldest = check(
+    await supabase()
+      .from("game_rolls")
+      .select("id")
+      .eq("table_id", tableId)
+      .order("id", { ascending: false })
+      .range(KEPT_ROLLS, KEPT_ROLLS)
+      .maybeSingle<{ id: number }>(),
+  );
+  if (oldest) {
+    check(
+      await supabase().from("game_rolls").delete().eq("table_id", tableId).lte("id", oldest.id),
+    );
+  }
+}
+
+// ─── Combat ───────────────────────────────────────────────
+
+const needsSchema = () =>
+  new TableError(
+    503,
+    "Para los dados y el combate, ejecuta de nuevo supabase/schema.sql en Supabase.",
+  );
+
+/** Initiative modifiers of tokens without a character sheet, by token id. */
+export async function npcInitiatives(tokens: TokenState[]): Promise<Map<string, number>> {
+  // Every monster is read from disk at once, so only when some token needs it.
+  const needed = tokens.some((t) => t.data.initiative === undefined && t.data.monsterSlug);
+  const monsters = needed ? await getMonsters() : [];
+  return new Map(
+    tokens.map((t) => {
+      const monster = monsters.find((m) => m.slug === t.data.monsterSlug);
+      return [t.id, t.data.initiative ?? (monster ? monsterInitiative(monster) : 0)];
+    }),
+  );
+}
+
+type CombatRow = { scene_id: string; data: Combat; rev: number };
+
+async function getCombat(tableId: string, sceneId: string): Promise<CombatRow | null> {
+  const { data, error } = await supabase()
+    .from("game_combats")
+    .select("scene_id, data, rev")
+    .eq("table_id", tableId)
+    .eq("scene_id", sceneId)
+    .maybeSingle<CombatRow>();
+  if (isMissingTable(error)) return null;
+  return check({ data, error });
+}
+
+/** Replaces a combat left on another map; the one on this map must be ended first. */
+export async function createCombat(tableId: string, sceneId: string, combat: Combat) {
+  if (await getCombat(tableId, sceneId)) throw new TableError(409, "Ya hay un combate en marcha.");
+  const { error } = await supabase()
+    .from("game_combats")
+    .upsert({ table_id: tableId, scene_id: sceneId, data: combat, rev: Date.now() });
+  if (isMissingTable(error)) throw needsSchema();
+  check({ data: null, error });
+}
+
+/**
+ * Apply a change to the current combat. If someone else changed it in the
+ * meantime, the change is applied again to the newer version.
+ */
+export async function updateCombat(
+  tableId: string,
+  sceneId: string,
+  onMap: Set<string>,
+  change: (combat: Combat) => Combat,
+) {
+  const tidy = (c: Combat) => reconcile(c, (id) => onMap.has(id));
+  for (let attempt = 0; attempt < 15; attempt++) {
+    const row = await getCombat(tableId, sceneId);
+    if (!row) throw new TableError(409, "No hay ningún combate en marcha.");
+    const saved = check(
+      await supabase()
+        .from("game_combats")
+        .update({ data: tidy(change(tidy(row.data))), rev: row.rev + 1 })
+        .eq("table_id", tableId)
+        .eq("rev", row.rev)
+        .select("rev"),
+    );
+    if (saved?.length) return;
+    await new Promise((done) => setTimeout(done, randomInt(20, 120)));
+  }
+  throw new TableError(409, "Demasiados cambios a la vez. Inténtalo de nuevo.");
+}
+
+export async function deleteCombat(tableId: string) {
+  const result = await supabase().from("game_combats").delete().eq("table_id", tableId);
   if (!isMissingTable(result.error)) check(result);
 }
