@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 type NavKey =
   | "characters"
   | "maps"
+  | "tables"
   | "monsters"
   | "spells"
   | "weapons"
@@ -36,6 +37,7 @@ type NavEntry = NavLink | NavGroup;
 const nav: NavEntry[] = [
   { href: "/characters", key: "characters" },
   { href: "/maps", key: "maps" },
+  { href: "/tables", key: "tables" },
   {
     key: "compendium",
     links: [

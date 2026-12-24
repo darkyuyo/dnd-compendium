@@ -17,7 +17,8 @@
     "reparse:gear": "tsx scripts/reparse-phb-gear.ts",
     "fill:i18n": "tsx scripts/fill-missing-translations.ts",
     "content:validate": "tsx scripts/curate-from-raw.ts validate-all",
-    "migrate:supabase": "tsx scripts/migrate-to-supabase.ts"
+    "migrate:supabase": "tsx scripts/migrate-to-supabase.ts",
+    "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",
@@ -35,6 +36,7 @@
     "react-dom": "19.2.4",
     "react-markdown": "^10.1.0",
     "remark-gfm": "^4.0.1",
+    "sharp": "^0.34.5",
     "unpdf": "^1.6.2",
     "zod": "^4.4.3"
   },

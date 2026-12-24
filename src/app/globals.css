@@ -280,3 +280,22 @@ body {
     animation: none !important;
   }
 }
+
+/* Online table: full-screen dark surface, so the map stands out. The site's
+   components keep working because only the color variables change. */
+.vtt {
+  --bg: #15100d;
+  --foreground: #f0e4cf;
+  --muted: #b09c81;
+  --surface: #221a15;
+  --surface-2: #32271f;
+  --border: #44352a;
+  --border-strong: #655040;
+  --accent: #a83625;
+  --accent-fg: #fff8f0;
+  --gold: #d9ab57;
+  background: var(--bg);
+  color: var(--foreground);
+  color-scheme: dark;
+  accent-color: var(--gold);
+}

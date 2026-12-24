@@ -19,7 +19,7 @@ export default async function proxy(request: NextRequest) {
   }
 
   const isProtectedRoute =
-    /\/(es|en)\/(characters|maps)(\/|$)/.test(pathname);
+    /\/(es|en)\/(characters|maps|tables)(\/|$)/.test(pathname);
 
   if (isProtectedRoute) {
     const token = request.cookies.get(SESSION_COOKIE)?.value;

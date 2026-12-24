@@ -37,6 +37,15 @@ Abre [http://localhost:3000](http://localhost:3000). Por defecto entra en `/es`.
 
 **Local:** usuarios y personajes en `data/` (gitignored). Fotos en `public/uploads/`.
 
+### Mesas online
+
+En **Mesas**, el DM crea una mesa, comparte el enlace de invitación y elige uno de sus mapas. Los jugadores entran con su personaje y mueven su ficha; el DM mueve todas, coloca aliados y enemigos y oculta zonas.
+
+- Necesita Supabase: ejecuta `supabase/schema.sql` en el SQL Editor (se puede repetir sin riesgo).
+- `SUPABASE_ANON_KEY` activa la actualización en directo, y en Supabase Realtime debe estar permitido el acceso público a canales. Sin ella, la mesa se actualiza cada 3 segundos.
+- Lo oculto no llega a los jugadores: `src/lib/tableView.ts` filtra los datos y el servidor pinta de negro las zonas ocultas en la imagen que reciben.
+- Pruebas: `npm test`.
+
 **Producción (Vercel):** hace falta Postgres. Crea una DB gratis en [Neon](https://neon.tech), copia el connection string y añádelo en Vercel → **Settings → Environment Variables**:
 
 ```env

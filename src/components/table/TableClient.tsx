@@ -1,0 +1,477 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { useTranslations } from "next-intl";
+import { Link, useRouter } from "@/i18n/navigation";
+import { send } from "@/components/table/api";
+import { Button, Icon, IconButton, Segmented } from "@/components/table/controls";
+import { TablePanel, type NewToken, type PanelTab } from "@/components/table/TablePanel";
+import { TokenCard } from "@/components/table/TokenCard";
+import { TableBoard, type BoardHandle, type BoardTool, type PxRect } from "@/components/table/TableBoard";
+import { useStandalonePlayerLayout } from "@/hooks/useStandalonePlayerLayout";
+import { useTableSync } from "@/hooks/useTableSync";
+import { normalizeFogZone, subtractFogRect } from "@/lib/mapFog";
+import type { FogZone } from "@/lib/mapTypes";
+import type { SceneGrid, TableView } from "@/lib/tableTypes";
+
+type Option = { id: string; name: string };
+type Props = { initial: TableView; maps: Option[]; characters: Option[] };
+
+/** What the DM is doing on the board. Drafts belong to one scene. */
+type Mode =
+  | { kind: "move" }
+  | { kind: "fog"; sceneId: string; brush: "hide" | "reveal"; zones: FogZone[] }
+  | { kind: "grid"; sceneId: string; grid: SceneGrid }
+  | { kind: "place"; sceneId: string; token: NewToken };
+
+const MOVE: Mode = { kind: "move" };
+const BOARD_TOOL: Record<Mode["kind"], BoardTool> = {
+  move: "move",
+  fog: "rect",
+  grid: "rect",
+  place: "place",
+};
+
+const floating =
+  "absolute z-50 rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-lg";
+
+export function TableClient({ initial, maps, characters }: Props) {
+  const t = useTranslations("tables");
+  const router = useRouter();
+  const { view, live, gone, refresh } = useTableSync(initial);
+  const [storedMode, setMode] = useState<Mode>(MOVE);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [inviteNote, setInviteNote] = useState("");
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [tab, setTab] = useState<PanelTab>("players");
+  /** null: open on wide screens, closed on phones. */
+  const [panelOpen, setPanelOpen] = useState<boolean | null>(null);
+  const board = useRef<BoardHandle>(null);
+  /** Moves shown before the server confirms them. */
+  const [pending, setPending] = useState<Record<string, { x: number; y: number }>>({});
+  const moveQueue = useRef(new Map<string, { last: Promise<void>; count: number }>());
+
+  // The table fills the window: no site header, no page scroll.
+  useStandalonePlayerLayout(!gone);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setMode(MOVE);
+      setSelectedId(null);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  const isDm = view.role === "dm";
+  const { scene } = view;
+  const api = `/api/tables/${view.id}`;
+  // A draft for a map that is no longer on screen is dropped.
+  const mode: Mode =
+    storedMode.kind !== "move" && storedMode.sceneId !== scene?.id ? MOVE : storedMode;
+
+  /** Run a change, show its error if any, and load the result. */
+  async function run(action: () => Promise<unknown>): Promise<boolean> {
+    setBusy(true);
+    setError("");
+    let done = true;
+    try {
+      await action();
+    } catch (err) {
+      done = false;
+      setError(err instanceof Error ? err.message : t("networkError"));
+    }
+    await refresh();
+    setBusy(false);
+    return done;
+  }
+
+  /** Moves of one token are sent in order; the newest one decides what we show. */
+  function moveToken(id: string, cell: { x: number; y: number }) {
+    setPending((p) => ({ ...p, [id]: cell }));
+    setError("");
+    const before = moveQueue.current.get(id);
+    const count = (before?.count ?? 0) + 1;
+    const last = (before?.last ?? Promise.resolve()).then(async () => {
+      try {
+        await send("PATCH", `${api}/tokens/${id}`, cell);
+      } catch (err) {
+        setError(err instanceof Error ? err.message : t("networkError"));
+      }
+      await refresh();
+      if (moveQueue.current.get(id)?.count !== count) return;
+      moveQueue.current.delete(id);
+      setPending((p) => {
+        const rest = { ...p };
+        delete rest[id];
+        return rest;
+      });
+    });
+    moveQueue.current.set(id, { last, count });
+  }
+
+  function onRect(rect: PxRect) {
+    if (!scene) return;
+    if (mode.kind === "grid") {
+      // The box marks one cell; shift the grid so its lines pass through it.
+      const cellPx = Math.max(8, Math.round(((rect.width + rect.height) / 2) * 100) / 100);
+      const offset = (n: number) => Math.round((n % cellPx) * 100) / 100;
+      setMode({
+        ...mode,
+        grid: { ...mode.grid, cellPx, offsetX: offset(rect.x), offsetY: offset(rect.y) },
+      });
+    } else if (mode.kind === "fog") {
+      const zone = normalizeFogZone({
+        id: crypto.randomUUID(),
+        x: (rect.x / scene.width) * 100,
+        y: (rect.y / scene.height) * 100,
+        width: (rect.width / scene.width) * 100,
+        height: (rect.height / scene.height) * 100,
+      });
+      const rest = subtractFogRect(mode.zones, zone, () => crypto.randomUUID());
+      setMode({ ...mode, zones: mode.brush === "hide" ? [...rest, zone] : rest });
+    }
+  }
+
+  async function applyDraft(patch: { fogZones: FogZone[] } | { grid: SceneGrid }) {
+    if (await run(() => send("PATCH", `${api}/scenes/${scene!.id}`, patch))) setMode(MOVE);
+  }
+
+  async function invite() {
+    const locale = window.location.pathname.split("/")[1];
+    const link = `${window.location.origin}/${locale}/tables/join/${view.joinCode}`;
+    try {
+      await navigator.clipboard.writeText(link);
+      setInviteNote(`${t("copied")} · ${view.joinCode}`);
+    } catch {
+      setInviteNote(`${t("copyFailed")} ${link}`);
+    }
+  }
+
+  async function leave() {
+    if (!window.confirm(isDm ? t("closeConfirm") : t("leaveConfirm"))) return;
+    setBusy(true);
+    try {
+      await send("DELETE", isDm ? api : `${api}/me`);
+      router.push("/tables");
+      router.refresh();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : t("networkError"));
+      setBusy(false);
+    }
+  }
+
+  if (gone) {
+    return (
+      <div className="card mx-auto max-w-lg space-y-4 p-8 text-center">
+        <p>{t("gone")}</p>
+        <Link href="/tables" className="text-[var(--accent)] underline">
+          {t("back")}
+        </Link>
+      </div>
+    );
+  }
+
+  const tokens = view.tokens.map((tk) => ({ ...tk, ...pending[tk.id] }));
+  const selected = isDm ? tokens.find((tk) => tk.id === selectedId) : undefined;
+  const statusText = live ? t("live") : view.realtime ? t("connecting") : t("polling");
+
+  function togglePanel() {
+    setPanelOpen((open) => !(open ?? window.matchMedia("(min-width: 768px)").matches));
+  }
+
+  return (
+    <div className="vtt fixed inset-0 z-[100] flex flex-col">
+      <header className="flex items-center gap-2 border-b border-[var(--border)] bg-[var(--surface)] px-2 py-1.5">
+        <Link
+          href="/tables"
+          aria-label={t("back")}
+          title={t("back")}
+          className="grid h-10 w-10 shrink-0 place-items-center rounded-lg hover:bg-[var(--surface-2)]"
+        >
+          <Icon name="back" />
+        </Link>
+        <h1 className="min-w-0 truncate font-display text-lg font-bold text-[var(--gold)]">
+          {view.name}
+        </h1>
+        <span
+          role="status"
+          title={statusText}
+          className="flex shrink-0 items-center gap-1.5 text-xs text-[var(--muted)]"
+        >
+          <span
+            aria-hidden
+            className={`h-2 w-2 rounded-full ${live ? "bg-green-500" : "bg-amber-500"}`}
+          />
+          <span className="max-sm:sr-only">{statusText}</span>
+        </span>
+        <span className="ml-auto flex shrink-0 items-center gap-2">
+          {isDm ? (
+            <Button tone="on" icon="link" onClick={invite}>
+              {t("invite")}
+            </Button>
+          ) : null}
+          <IconButton icon="panel" label={t("panel")} onClick={togglePanel} />
+        </span>
+      </header>
+
+      <div className="relative flex min-h-0 flex-1">
+        <div className="relative min-w-0 flex-1">
+          {scene ? (
+            <TableBoard
+              key={scene.id}
+              ref={board}
+              scene={scene}
+              tokens={tokens}
+              grid={mode.kind === "grid" ? mode.grid : scene.grid}
+              fogZones={mode.kind === "fog" ? mode.zones : scene.fogZones}
+              tool={BOARD_TOOL[mode.kind]}
+              snapRect={mode.kind === "fog"}
+              ghost={mode.kind === "place" ? mode.token : null}
+              selectedId={selected?.id ?? null}
+              highlightOwn={!isDm}
+              onSelect={setSelectedId}
+              onMoveToken={moveToken}
+              onRect={onRect}
+              onPlace={(cell) => {
+                if (mode.kind !== "place") return;
+                void run(() => send("POST", `${api}/tokens`, { ...mode.token, ...cell }));
+              }}
+            />
+          ) : (
+            <div className="flex h-full flex-col items-center justify-center gap-4 p-8 text-center text-[var(--muted)]">
+              <Icon name="map" className="h-14 w-14 opacity-50" />
+              <p>{isDm ? t("chooseMap") : t("waiting")}</p>
+              {isDm ? (
+                <Button
+                  tone="on"
+                  onClick={() => {
+                    setTab("maps");
+                    setPanelOpen(true);
+                  }}
+                >
+                  {t("openMaps")}
+                </Button>
+              ) : null}
+            </div>
+          )}
+
+          {isDm && scene ? (
+            <nav
+              aria-label={t("boardLabel")}
+              className={`${floating} left-3 top-3 flex flex-col gap-1 p-1`}
+            >
+              <IconButton
+                icon="move"
+                label={t("toolMove")}
+                active={mode.kind === "move"}
+                onClick={() => setMode(MOVE)}
+              />
+              <IconButton
+                icon="fog"
+                label={t("toolFog")}
+                active={mode.kind === "fog"}
+                onClick={() => {
+                  setSelectedId(null);
+                  setMode({ kind: "fog", sceneId: scene.id, brush: "hide", zones: scene.fogZones });
+                }}
+              />
+              <IconButton
+                icon="grid"
+                label={t("toolGrid")}
+                active={mode.kind === "grid"}
+                onClick={() => {
+                  setSelectedId(null);
+                  setMode({ kind: "grid", sceneId: scene.id, grid: scene.grid });
+                }}
+              />
+            </nav>
+          ) : null}
+
+          {/* Options of the current tool, and messages */}
+          <div className="pointer-events-none absolute inset-x-0 top-3 z-50 flex flex-col items-center gap-2 pl-18 pr-3">
+            {mode.kind !== "move" ? (
+              <div className="pointer-events-auto max-w-2xl space-y-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-2 shadow-lg">
+                <div className="flex flex-wrap items-center justify-center gap-2">
+                  {mode.kind === "fog" ? (
+                    <>
+                      <Segmented
+                        label={t("toolFog")}
+                        value={mode.brush}
+                        options={[
+                          { value: "hide", label: t("fogHide") },
+                          { value: "reveal", label: t("fogReveal") },
+                        ]}
+                        onChange={(brush) => setMode({ ...mode, brush })}
+                      />
+                      <Button
+                        onClick={() =>
+                          setMode({
+                            ...mode,
+                            brush: "reveal",
+                            zones: [
+                              { id: crypto.randomUUID(), x: 0, y: 0, width: 100, height: 100 },
+                            ],
+                          })
+                        }
+                      >
+                        {t("fogHideAll")}
+                      </Button>
+                      <Button onClick={() => setMode({ ...mode, brush: "hide", zones: [] })}>
+                        {t("fogRevealAll")}
+                      </Button>
+                    </>
+                  ) : null}
+
+                  {mode.kind === "grid" ? (
+                    <>
+                      {(
+                        [
+                          ["cellPx", t("gridCell"), 8],
+                          ["offsetX", t("gridX"), -2000],
+                          ["offsetY", t("gridY"), -2000],
+                        ] as const
+                      ).map(([key, label, min]) => (
+                        <label key={key} className="flex items-center gap-1.5 text-sm">
+                          {label}
+                          <input
+                            type="number"
+                            step={0.5}
+                            min={min}
+                            max={2000}
+                            value={mode.grid[key]}
+                            onChange={(e) => {
+                              const n = e.target.valueAsNumber;
+                              if (Number.isNaN(n) || n < min || n > 2000) return;
+                              setMode({ ...mode, grid: { ...mode.grid, [key]: n } });
+                            }}
+                            className="h-9 w-20 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2"
+                          />
+                        </label>
+                      ))}
+                      <label className="flex items-center gap-1.5 text-sm">
+                        <input
+                          type="checkbox"
+                          checked={mode.grid.visible}
+                          onChange={(e) =>
+                            setMode({ ...mode, grid: { ...mode.grid, visible: e.target.checked } })
+                          }
+                        />
+                        {t("gridVisible")}
+                      </label>
+                    </>
+                  ) : null}
+
+                  {mode.kind === "place" ? (
+                    <>
+                      <p className="text-sm">{t("placeHint", { name: mode.token.name })}</p>
+                      <Button tone="on" onClick={() => setMode(MOVE)}>
+                        {t("done")}
+                      </Button>
+                    </>
+                  ) : (
+                    <>
+                      <Button
+                        tone="on"
+                        disabled={busy}
+                        onClick={() =>
+                          applyDraft(
+                            mode.kind === "fog" ? { fogZones: mode.zones } : { grid: mode.grid },
+                          )
+                        }
+                      >
+                        {busy ? t("applying") : t("apply")}
+                      </Button>
+                      <Button onClick={() => setMode(MOVE)}>{t("cancel")}</Button>
+                    </>
+                  )}
+                </div>
+                {mode.kind !== "place" ? (
+                  <p className="text-center text-xs text-[var(--muted)]">
+                    {mode.kind === "fog" ? t("fogHint") : t("gridHint")}
+                  </p>
+                ) : null}
+              </div>
+            ) : null}
+            {error ? (
+              <p
+                role="alert"
+                className="pointer-events-auto flex items-center gap-2 rounded-lg border border-red-800 bg-red-950 py-1 pl-3 pr-1 text-sm text-red-100"
+              >
+                {error}
+                <IconButton
+                  icon="close"
+                  label={t("close")}
+                  className="h-8 w-8"
+                  onClick={() => setError("")}
+                />
+              </p>
+            ) : null}
+            {inviteNote ? (
+              <p
+                role="status"
+                className="pointer-events-auto flex items-center gap-2 break-all rounded-lg border border-[var(--border)] bg-[var(--surface)] py-1 pl-3 pr-1 text-sm shadow-lg"
+              >
+                {inviteNote}
+                <IconButton
+                  icon="close"
+                  label={t("close")}
+                  className="h-8 w-8"
+                  onClick={() => setInviteNote("")}
+                />
+              </p>
+            ) : null}
+          </div>
+
+          {selected && mode.kind === "move" ? (
+            <TokenCard
+              key={selected.id}
+              token={selected}
+              busy={busy}
+              onClose={() => setSelectedId(null)}
+              onChange={(patch) =>
+                run(() =>
+                  // The position goes along so a bigger token is kept on the map.
+                  send("PATCH", `${api}/tokens/${selected.id}`, {
+                    ...patch,
+                    ...(patch.size ? { x: selected.x, y: selected.y } : {}),
+                  }),
+                )
+              }
+              onDelete={() => run(() => send("DELETE", `${api}/tokens/${selected.id}`))}
+            />
+          ) : null}
+        </div>
+
+        <TablePanel
+          className={
+            panelOpen === null ? "hidden md:flex" : panelOpen ? "flex" : "hidden"
+          }
+          view={view}
+          tokens={tokens}
+          maps={maps}
+          characters={characters}
+          busy={busy}
+          run={run}
+          tab={tab}
+          onTab={setTab}
+          onLeave={leave}
+          onShowToken={(tk) => {
+            board.current?.centerOn(tk);
+            setSelectedId(tk.id);
+            setMode(MOVE);
+          }}
+          onPlace={(token) => {
+            if (!scene) return;
+            setSelectedId(null);
+            setMode({ kind: "place", sceneId: scene.id, token });
+            // On a phone the panel covers the map.
+            if (!window.matchMedia("(min-width: 768px)").matches) setPanelOpen(false);
+          }}
+        />
+      </div>
+    </div>
+  );
+}

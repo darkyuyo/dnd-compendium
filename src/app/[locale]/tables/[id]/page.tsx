@@ -1,0 +1,36 @@
+import { notFound, redirect } from "next/navigation";
+import { setRequestLocale } from "next-intl/server";
+import { getSessionUser } from "@/lib/session";
+import { listCharacters, listMaps } from "@/lib/db";
+import { isSupabaseConfigured, realtimeConfig } from "@/lib/supabase";
+import { getMember, getTable, loadState } from "@/lib/tableDb";
+import { viewFor } from "@/lib/tableView";
+import { TableClient } from "@/components/table/TableClient";
+
+type Props = { params: Promise<{ locale: string; id: string }> };
+
+export default async function TablePage({ params }: Props) {
+  const { locale, id } = await params;
+  setRequestLocale(locale);
+  const user = await getSessionUser();
+  if (!user) redirect(`/${locale}/login?from=/${locale}/tables/${id}`);
+  if (!isSupabaseConfigured()) redirect(`/${locale}/tables`);
+
+  const table = await getTable(id);
+  if (!table) notFound();
+  const isDm = table.dm_id === user.id;
+  if (!isDm && !(await getMember(id, user.id))) notFound();
+
+  const [state, maps, characters] = await Promise.all([
+    loadState(table),
+    isDm ? listMaps(user.id) : [],
+    isDm ? [] : listCharacters(user.id),
+  ]);
+  return (
+    <TableClient
+      initial={viewFor(state, user.id, realtimeConfig())}
+      maps={maps.filter((m) => m.imageUrl).map((m) => ({ id: m.id, name: m.name }))}
+      characters={characters.map((c) => ({ id: c.id, name: c.name }))}
+    />
+  );
+}

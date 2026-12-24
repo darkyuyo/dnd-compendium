@@ -1,13 +1,23 @@
 "use client";
 
 import { useState } from "react";
-import { useRouter } from "@/i18n/navigation";
+import { useSearchParams } from "next/navigation";
+import { useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 
 type Mode = "login" | "register";
 
+/** Page to return to after signing in: only paths of this site, without locale. */
+function returnPath(from: string | null): string | null {
+  const match = from?.match(/^\/(?:es|en)(\/[\w\-/]*)$/);
+  return match && !match[1].startsWith("//") ? match[1] : null;
+}
+
 export function AuthForm({ mode }: { mode: Mode }) {
-  const router = useRouter();
+  const locale = useLocale();
+  const from = useSearchParams().get("from");
+  const returnTo = returnPath(from);
+  const query = returnTo && from ? `?from=${encodeURIComponent(from)}` : "";
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -34,8 +44,9 @@ export function AuthForm({ mode }: { mode: Mode }) {
       setError(data.error || "Error al autenticar");
       return;
     }
-    router.push("/characters");
-    router.refresh();
+    // Full page load: the router may have cached "go to login" for protected
+    // pages it prefetched before there was a session.
+    window.location.assign(`/${locale}${returnTo ?? "/characters"}`);
   }
 
   return (
@@ -107,14 +118,14 @@ export function AuthForm({ mode }: { mode: Mode }) {
         {mode === "login" ? (
           <>
             ¿No tienes cuenta?{" "}
-            <Link href="/register" className="text-[var(--accent)] underline">
+            <Link href={`/register${query}`} className="text-[var(--accent)] underline">
               Regístrate
             </Link>
           </>
         ) : (
           <>
             ¿Ya tienes cuenta?{" "}
-            <Link href="/login" className="text-[var(--accent)] underline">
+            <Link href={`/login${query}`} className="text-[var(--accent)] underline">
               Inicia sesión
             </Link>
           </>

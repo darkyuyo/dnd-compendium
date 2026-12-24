@@ -8,6 +8,8 @@ import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 export const BUCKETS = {
   maps: "map-images",
   characters: "character-photos",
+  /** Private: reach it only through createDownloadUrl. */
+  tables: "table-images",
 } as const;
 export type Bucket = (typeof BUCKETS)[keyof typeof BUCKETS];
 
@@ -71,6 +73,26 @@ export async function createUploadUrl(bucket: Bucket, path: string) {
     .createSignedUploadUrl(path);
   if (error) throw error;
   return data.signedUrl;
+}
+
+export async function downloadObject(bucket: Bucket, path: string): Promise<Buffer> {
+  const { data, error } = await supabase().storage.from(bucket).download(path);
+  if (error) throw error;
+  return Buffer.from(await data.arrayBuffer());
+}
+
+/** Temporary link to a file in a private bucket. */
+export async function createDownloadUrl(bucket: Bucket, path: string, seconds: number) {
+  const { data, error } = await supabase().storage.from(bucket).createSignedUrl(path, seconds);
+  if (error) throw error;
+  return data.signedUrl;
+}
+
+/** Settings a browser needs to listen to Realtime; null when not configured. */
+export function realtimeConfig(): { url: string; key: string } | null {
+  const url = process.env.SUPABASE_URL;
+  const key = process.env.SUPABASE_ANON_KEY;
+  return url && key ? { url, key } : null;
 }
 
 export async function objectExists(bucket: Bucket, path: string): Promise<boolean> {

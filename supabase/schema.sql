@@ -56,3 +56,86 @@ on conflict (id) do update set
   public = excluded.public,
   file_size_limit = excluded.file_size_limit,
   allowed_mime_types = excluded.allowed_mime_types;
+
+-- ─── Online game tables ───────────────────────────────────
+-- One DM, many players. Only the server reads and writes these; browsers get
+-- a filtered view from /api/tables/[id] and a "version changed" broadcast.
+
+create table if not exists public.game_tables (
+  id text primary key,
+  dm_id text not null references public.users(id) on delete cascade,
+  name text not null,
+  join_code text unique not null,
+  -- Secret Realtime topic. Rotated when a player is removed.
+  channel text not null,
+  version bigint not null default 0,
+  active_scene_id text,
+  created_at timestamptz not null default now()
+);
+create index if not exists game_tables_dm_id_idx on public.game_tables(dm_id);
+
+create table if not exists public.game_members (
+  id text primary key,
+  table_id text not null references public.game_tables(id) on delete cascade,
+  user_id text not null references public.users(id) on delete cascade,
+  character_id text references public.characters(id) on delete set null,
+  joined_at timestamptz not null default now(),
+  unique (table_id, user_id)
+);
+create index if not exists game_members_user_id_idx on public.game_members(user_id);
+
+create table if not exists public.game_scenes (
+  id text primary key,
+  table_id text not null references public.game_tables(id) on delete cascade,
+  name text not null,
+  width integer not null,
+  height integer not null,
+  grid jsonb not null,
+  fog_zones jsonb not null default '[]'::jsonb,
+  -- Objects in the private bucket: the full map, and the copy with the
+  -- hidden zones painted black that players receive.
+  image_path text not null,
+  player_image_path text not null,
+  created_at timestamptz not null default now()
+);
+create index if not exists game_scenes_table_id_idx on public.game_scenes(table_id);
+
+-- One row per token, so two people moving at once never overwrite each other.
+create table if not exists public.game_tokens (
+  id text primary key,
+  table_id text not null references public.game_tables(id) on delete cascade,
+  scene_id text not null references public.game_scenes(id) on delete cascade,
+  -- Set only on player characters.
+  member_id text references public.game_members(id) on delete cascade,
+  x integer not null,
+  y integer not null,
+  data jsonb not null,
+  created_at timestamptz not null default now(),
+  unique (scene_id, member_id)
+);
+create index if not exists game_tokens_table_id_idx on public.game_tokens(table_id);
+
+create or replace function public.bump_game_table(p_id text)
+returns bigint language sql set search_path = '' as $$
+  update public.game_tables set version = version + 1 where id = p_id returning version;
+$$;
+
+alter table public.game_tables enable row level security;
+alter table public.game_members enable row level security;
+alter table public.game_scenes enable row level security;
+alter table public.game_tokens enable row level security;
+
+revoke all on table public.game_tables, public.game_members, public.game_scenes,
+  public.game_tokens from anon, authenticated;
+grant select, insert, update, delete on table public.game_tables, public.game_members,
+  public.game_scenes, public.game_tokens to service_role;
+revoke all on function public.bump_game_table(text) from public, anon, authenticated;
+grant execute on function public.bump_game_table(text) to service_role;
+
+-- Private: files are reached only through short-lived signed URLs.
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('table-images', 'table-images', false, 20971520, array['image/webp'])
+on conflict (id) do update set
+  public = excluded.public,
+  file_size_limit = excluded.file_size_limit,
+  allowed_mime_types = excluded.allowed_mime_types;

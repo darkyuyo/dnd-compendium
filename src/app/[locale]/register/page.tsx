@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { setRequestLocale } from "next-intl/server";
 import { AuthForm } from "@/components/AuthForm";
 
@@ -8,7 +9,9 @@ export default async function RegisterPage({ params }: Props) {
   setRequestLocale(locale);
   return (
     <div className="py-10">
-      <AuthForm mode="register" />
+      <Suspense>
+        <AuthForm mode="register" />
+      </Suspense>
     </div>
   );
 }
