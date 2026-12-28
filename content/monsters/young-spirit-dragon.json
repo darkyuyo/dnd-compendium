@@ -1,0 +1,104 @@
+{
+  "id": "monster-young-spirit-dragon",
+  "slug": "young-spirit-dragon",
+  "name": {
+    "es": "Dragón espiritual joven",
+    "en": "Young Spirit Dragon"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 17,
+  "hitPoints": "152 (16d10 + 64)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m, excavar 9 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 13,
+    "con": 19,
+    "int": 17,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +4, Con +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +5, Perspicacia +5, Sigilo +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarrar. Puede sustituir uno de ellos por un uso de Aliento distorsionador del tiempo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 14 (3d6 + 4) de daño cortante más 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento ruinoso (recarga 5–6)",
+        "en": "Ruinous Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 15, todas las criaturas en un cono de 9 m. Fallo: 36 (8d8) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento distorsionador del tiempo",
+        "en": "Time-Warping Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 15, todas las criaturas en un cono de 9 m que no estén ya bajo los efectos de este aliento. Fallo: la velocidad del objetivo se reduce a la mitad, no puede llevar a cabo reacciones y, en su turno, solo puede llevar a cabo una acción o una acción adicional, no ambas. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

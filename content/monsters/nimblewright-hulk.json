@@ -1,0 +1,115 @@
+{
+  "id": "monster-nimblewright-hulk",
+  "slug": "nimblewright-hulk",
+  "name": {
+    "es": "Mole autómata ágil",
+    "en": "Nimblewright Hulk"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 18,
+  "hitPoints": "104 (11d10 + 44)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 18,
+    "con": 19,
+    "int": 10,
+    "wis": 12,
+    "cha": 6
+  },
+  "savingThrows": {
+    "es": "Fue +7, Des +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +7, Percepción +7",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende el común y otro idioma, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": "Evasion"
+      },
+      "description": {
+        "es": "Si un efecto permite al autómata hacer una tirada de salvación de Destreza para sufrir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El autómata tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El autómata realiza cuatro ataques con cualquier combinación de golpetazo inmovilizador y rayo radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpetazo inmovilizador",
+        "en": "Halting Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 15 (2d10 + 4) de daño contundente, y la velocidad del objetivo se reduce a 0 hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo radiante",
+        "en": "Radiant Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 18 m. Acierto: 14 (4d6) de daño radiante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

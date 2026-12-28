@@ -39,6 +39,7 @@
     "guides": "Guides",
     "menu": "Menu",
     "eberron": "Eberron",
+    "faerun": "Faerûn",
     "dmGuide": "DM’s guide",
     "magicItems": "Magic items"
   },
@@ -452,7 +453,10 @@
     "dmg2024": "Dungeon Master’s Guide (2024)",
     "eberron": "Eberron: Forge of the Artificer",
     "eberronShort": "Eberron",
-    "eberronNotice": "Content from Eberron: Forge of the Artificer. Long texts are shown in Spanish."
+    "eberronNotice": "Content from Eberron: Forge of the Artificer. Long texts are shown in Spanish.",
+    "faerun": "Forgotten Realms: Adventures in Faerûn",
+    "faerunShort": "Faerûn",
+    "faerunNotice": "Content from Forgotten Realms: Adventures in Faerûn. Long texts are shown in Spanish."
   },
   "ravenloft": {
     "title": "Domains of Dread",
@@ -471,6 +475,11 @@
     "title": "Eberron",
     "subtitle": "Dragonmarks, houses, campaigns and airships.",
     "notice": "Our own summary of Eberron: Forge of the Artificer. The campaign pages spoil villains and secrets: they are for the DM. Only available in Spanish."
+  },
+  "faerun": {
+    "title": "Faerûn",
+    "subtitle": "The Dalelands, Icewind Dale, Calimshan, the Moonshaes and Baldur's Gate.",
+    "notice": "Our own summary of Forgotten Realms: Adventures in Faerûn. It spoils villains and secrets: it is for the DM. Only available in Spanish."
   },
   "magicItems": {
     "title": "Magic items",

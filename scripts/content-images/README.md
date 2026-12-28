@@ -3,7 +3,8 @@
 The book PDFs are full-page scans, so every image is a crop of a rendered page.
 `specs/<kind>.json` lists, per slug, the PDF, the page number (1-based) and the crop
 box as fractions of the page `[x0, y0, x1, y1]`. Kinds: species, classes,
-subclasses, backgrounds, monsters.
+subclasses, backgrounds, monsters, magic-items and books (header art of the summary
+pages, slug `<book>-<page>`).
 
 Needs Python with PyMuPDF and numpy (`pip install pymupdf numpy`).
 
@@ -43,8 +44,16 @@ To drop one, remove it from the spec and delete its JPEG, then run `manifest.py`
 - **PHB subclasses**: `phb_captions.py` matches the "Subclase de …" caption printed
   on each picture; a few were set by hand.
 
-The monsters added later (173 from the book, many from the SRD, and the Ravenloft
-Darklords) have no crop yet.
+- **Eberron, Adventures in Faerûn and the DM guide**: boxes set by hand. Stat blocks that
+  share one picture in the book share the crop here.
+- **DM guide magic items**: many items sit on one white plate, so `crop.py` separates them:
+  - `plate`: box of the whole picture. Keep every item of a plate in the same spec file.
+  - `seeds`: boxes that surely belong to the item, when neighbours touch it.
+  - `raw: true`: keep the neighbours, for items that overlap in the book.
+  - A slug that starts with `_` is a neighbour to remove; it writes no image.
+
+Without art: 324 Monster Manual, 67 Multiverso and 21 Ravenloft monsters (add boxes when
+the PDFs are at hand), and the items the books do not illustrate.
 
 Every crop was checked on a contact sheet. Bad or doubtful ones were left out
 rather than kept.

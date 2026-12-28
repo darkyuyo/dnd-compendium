@@ -1,0 +1,109 @@
+{
+  "id": "monster-cultist-of-myrkul",
+  "slug": "cultist-of-myrkul",
+  "name": {
+    "es": "Sectario de Myrkul",
+    "en": "Cultist of Myrkul"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "204 (24d8 + 96)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 14,
+    "con": 18,
+    "int": 20,
+    "wis": 18,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Con +8, Int +9, Sab +8, Car +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +9, Perspicacia +8, Religión +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": ""
+  },
+  "gear": {
+    "es": "Coraza, símbolo sagrado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Más cerca de los muertos",
+        "en": "Nearer to the Dead"
+      },
+      "description": {
+        "es": "Mientras esté maltrecho, el sectario es inmune a los estados de asustado y envenenado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El sectario realiza tres ataques de estallido necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido necrótico",
+        "en": "Necrotic Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 36 m a distancia. Acierto: 27 (5d10) de daño necrótico, y el objetivo no puede recuperar puntos de golpe hasta el final del siguiente turno del sectario.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El sectario lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: hablar con los muertos, taumaturgia\n1/día cada uno: animar a los muertos, círculo de muerte",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "monster-drow-of-lolth",
+  "slug": "drow-of-lolth",
+  "name": {
+    "es": "Drow de Lolth",
+    "en": "Drow of Lolth"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (elfo)",
+    "en": "Humanoid (Elf)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "13 (3d8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 10,
+    "int": 11,
+    "wis": 11,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Percepción +2, Sigilo +4",
+    "en": ""
+  },
+  "gear": {
+    "es": "Camisa de malla, estoque",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, élfico, infracomún",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Linaje feérico",
+        "en": "Fey Ancestry"
+      },
+      "description": {
+        "es": "El drow tiene ventaja en las tiradas de salvación que haga para evitar o poner fin al estado de hechizado, y la magia no puede dormir al drow.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la luz solar",
+        "en": "Sunlight Sensitivity"
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el drow tiene desventaja en las tiradas de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Estoque",
+        "en": "Rapier"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta de mano drow",
+        "en": "Drow Hand Crossbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 9/36 m. Acierto: 4 (1d4 + 2) de daño perforante, y el objetivo realiza una tirada de salvación. Tirada de salvación de Constitución: CD 12. Fallo: tiene el estado de envenenado durante 1 hora. Si falla por 5 o más, también tiene el estado de inconsciente mientras siga envenenado de este modo. Se despierta si recibe daño o si una criatura a 1,5 m o menos lleva a cabo una acción para despertarlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El drow lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 11):\nA voluntad: luces danzantes\n1/día: fuego feérico",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

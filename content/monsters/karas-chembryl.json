@@ -1,0 +1,171 @@
+{
+  "id": "monster-karas-chembryl",
+  "slug": "karas-chembryl",
+  "name": {
+    "es": "Karas Chembryl",
+    "en": "Karas Chembryl"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "104 (19d8 + 19)",
+  "initiative": "+11 (21)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 20,
+    "con": 12,
+    "int": 18,
+    "wis": 15,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +8, Con +4, Int +7, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +8, Percepción +8, Sigilo +11",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Psíquico, veneno",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, élfico, infernal, jerga de ladrones",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 3 m; Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": "Evasion"
+      },
+      "description": {
+        "es": "Si un efecto permite a Karas hacer una tirada de salvación de Destreza para sufrir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "Karas puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Karas realiza dos ataques con cualquier combinación de daga del terror y hoja del tirano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga del terror",
+        "en": "Dread Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +8, alcance 1,5 m o 6/18 m a distancia. Acierto: 10 (2d4 + 5) de daño perforante más 4 (1d8) de daño necrótico. Acierto o fallo: la daga vuelve mágicamente a la mano de Karas justo después de un ataque a distancia.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja del tirano",
+        "en": "Tyrant's Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 8 (1d6 + 5) de daño cortante, y el objetivo tiene el estado de asustado hasta el principio del siguiente turno de Karas. Si ya estaba asustado, en su lugar recibe 10 (3d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Karas lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 15, +7 a acertar con ataques de conjuro):\nA voluntad: amistad, silencio, taumaturgia\n2/día: rayo nauseabundo (versión de nivel 5)\n1/día cada uno: marchitar, engañar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Retirarse",
+        "en": "Withdraw"
+      },
+      "description": {
+        "es": "Karas se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad y realiza la acción de esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Karas puede emplear un uso para llevar a cabo una de las siguientes acciones. Karas recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atormentar",
+        "en": "Harrow"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 15, una criatura que Karas pueda ver a 27 m o menos. Fallo: 10 (3d6) de daño psíquico, y el objetivo tiene el estado de asustado durante 1 minuto. Mientras esté asustado, su velocidad es 0 y repite la tirada de salvación al final de cada uno de sus turnos; si la supera, pone fin al efecto. Fallo o éxito: Karas no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ataque sigiloso",
+        "en": "Stealth Attack"
+      },
+      "description": {
+        "es": "Karas realiza un ataque de daga del terror y usa Retirarse.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "faerun"
+}

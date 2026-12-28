@@ -1,242 +1,39 @@
 [
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "acolito",
-"page": 180,
-"width": 900,
-"box": [
-0,
-0.013999999999999999,
-1,
-0.27599999999999997
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "animador",
-"page": 180,
-"width": 900,
-"box": [
-0,
-0.439,
-1,
-0.739
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "artesano",
-"page": 181,
-"width": 900,
-"box": [
-0,
-0,
-0.53,
-0.258
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "campesino",
-"page": 181,
-"width": 900,
-"box": [
-0,
-0.439,
-0.98,
-0.758
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "charlatan",
-"page": 182,
-"width": 900,
-"box": [
-0,
-0,
-1,
-0.27599999999999997
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "comerciante",
-"page": 182,
-"width": 900,
-"box": [
-0,
-0.439,
-1,
-0.739
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "criminal",
-"page": 183,
-"width": 900,
-"box": [
-0,
-0,
-0.93,
-0.27599999999999997
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "ermitano",
-"page": 183,
-"width": 900,
-"box": [
-0.095,
-0.439,
-1,
-0.758
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "erudito",
-"page": 184,
-"width": 900,
-"box": [
-0,
-0,
-1,
-0.27599999999999997
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "escriba",
-"page": 184,
-"width": 900,
-"box": [
-0,
-0.439,
-1,
-0.739
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "guardia",
-"page": 185,
-"width": 900,
-"box": [
-0,
-0,
-1,
-0.27599999999999997
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "guia",
-"page": 185,
-"width": 900,
-"box": [
-0,
-0.439,
-1,
-0.758
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "marinero",
-"page": 186,
-"width": 900,
-"box": [
-0,
-0,
-1,
-0.27599999999999997
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "noble",
-"page": 186,
-"width": 900,
-"box": [
-0,
-0.514,
-1,
-0.739
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "soldado",
-"page": 187,
-"width": 900,
-"box": [
-0,
-0,
-1,
-0.27599999999999997
-]
-},
-{
-"pdf": "D:/Descargas/Manual del Jugador 2024.pdf",
-"slug": "vagabundo",
-"page": 187,
-"width": 900,
-"box": [
-0,
-0.439,
-1,
-0.758
-]
-},
-{
-"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf",
-"slug": "atormentado",
-"page": 30,
-"box": [
-0,
-0,
-1,
-0.27
-],
-"width": 900
-},
-{
-"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf",
-"slug": "investigador",
-"page": 30,
-"box": [
-0,
-0.47,
-1,
-0.75
-],
-"width": 900
-},
-{
-"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf",
-"slug": "errante-de-las-brumas",
-"page": 31,
-"box": [
-0,
-0,
-1,
-0.27
-],
-"width": 900
-},
-{
-"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf",
-"slug": "medium-espiritista",
-"page": 31,
-"box": [
-0,
-0.47,
-1,
-0.75
-],
-"width": 900
-}
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "acolito", "page": 180, "width": 900, "box": [0, 0.013999999999999999, 1, 0.27599999999999997]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "animador", "page": 180, "width": 900, "box": [0, 0.439, 1, 0.739]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "artesano", "page": 181, "width": 900, "box": [0, 0, 0.53, 0.258]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "campesino", "page": 181, "width": 900, "box": [0, 0.439, 0.98, 0.758]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "charlatan", "page": 182, "width": 900, "box": [0, 0, 1, 0.27599999999999997]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "comerciante", "page": 182, "width": 900, "box": [0, 0.439, 1, 0.739]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "criminal", "page": 183, "width": 900, "box": [0, 0, 0.93, 0.27599999999999997]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "ermitano", "page": 183, "width": 900, "box": [0.095, 0.439, 1, 0.758]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "erudito", "page": 184, "width": 900, "box": [0, 0, 1, 0.27599999999999997]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "escriba", "page": 184, "width": 900, "box": [0, 0.439, 1, 0.739]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "guardia", "page": 185, "width": 900, "box": [0, 0, 1, 0.27599999999999997]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "guia", "page": 185, "width": 900, "box": [0, 0.439, 1, 0.758]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "marinero", "page": 186, "width": 900, "box": [0, 0, 1, 0.27599999999999997]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "noble", "page": 186, "width": 900, "box": [0, 0.514, 1, 0.739]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "soldado", "page": 187, "width": 900, "box": [0, 0, 1, 0.27599999999999997]},
+  {"pdf": "D:/Descargas/Manual del Jugador 2024.pdf", "slug": "vagabundo", "page": 187, "width": 900, "box": [0, 0.439, 1, 0.758]},
+  {"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf", "slug": "atormentado", "page": 30, "box": [0, 0, 1, 0.27], "width": 900},
+  {"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf", "slug": "investigador", "page": 30, "box": [0, 0.47, 1, 0.75], "width": 900},
+  {"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf", "slug": "errante-de-las-brumas", "page": 31, "box": [0, 0, 1, 0.27], "width": 900},
+  {"pdf": "D:/Descargas/Ravenloft_ the Horrors within..pdf", "slug": "medium-espiritista", "page": 31, "box": [0, 0.47, 1, 0.75], "width": 900},
+  {"slug": "heredero-aberrante", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 34, "width": 900, "box": [0.13, 0.17, 0.87, 0.351]},
+  {"slug": "arqueologo", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 34, "width": 900, "box": [0.13, 0.535, 0.87, 0.723]},
+  {"slug": "agente-de-casa", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 35, "width": 900, "box": [0.13, 0.063, 0.87, 0.246]},
+  {"slug": "heredero-cannith", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 35, "width": 900, "box": [0.13, 0.419, 0.87, 0.609]},
+  {"slug": "heredero-deneith", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 35, "width": 900, "box": [0.13, 0.783, 0.87, 0.955]},
+  {"slug": "heredero-ghallanda", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 36, "width": 900, "box": [0.13, 0.199, 0.87, 0.388]},
+  {"slug": "heredero-jorasco", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 36, "width": 900, "box": [0.13, 0.562, 0.87, 0.745]},
+  {"slug": "heredero-kundarak", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 37, "width": 900, "box": [0.13, 0.063, 0.87, 0.251]},
+  {"slug": "heredero-lyrandar", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 37, "width": 900, "box": [0.13, 0.425, 0.87, 0.607]},
+  {"slug": "heredero-medani", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 38, "width": 900, "box": [0.13, 0.063, 0.87, 0.254]},
+  {"slug": "heredero-orien", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 38, "width": 900, "box": [0.13, 0.427, 0.87, 0.61]},
+  {"slug": "heredero-phiarlan", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 39, "width": 900, "box": [0.13, 0.063, 0.87, 0.247]},
+  {"slug": "heredero-sivis", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 39, "width": 900, "box": [0.13, 0.42, 0.87, 0.604]},
+  {"slug": "heredero-tharashk", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 40, "width": 900, "box": [0.13, 0.063, 0.87, 0.254]},
+  {"slug": "heredero-thuranni", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 40, "width": 900, "box": [0.13, 0.427, 0.87, 0.609]},
+  {"slug": "heredero-vadalis", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 41, "width": 900, "box": [0.13, 0.063, 0.87, 0.254]},
+  {"slug": "inquisitivo", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 41, "width": 900, "box": [0.13, 0.427, 0.87, 0.609]}
 ]

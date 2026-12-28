@@ -1,0 +1,166 @@
+{
+  "id": "monster-dead-three-scion",
+  "slug": "dead-three-scion",
+  "name": {
+    "es": "Vástago de los Tres Muertos",
+    "en": "Dead Three Scion"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "221 (26d8 + 104)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 14,
+    "con": 19,
+    "int": 18,
+    "wis": 21,
+    "cha": 24
+  },
+  "savingThrows": {
+    "es": "Con +9, Sab +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +9, Intimidación +12, Sigilo +7",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico; asustado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de exterminio",
+        "en": "Culling Aura"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 20, todas las criaturas maltrechas en una emanación de 9 m que se origina en el vástago al final de su turno. Fallo: el objetivo no puede recuperar puntos de golpe hasta el principio del siguiente turno del vástago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "El vástago puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El vástago tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El vástago realiza dos ataques con cualquier combinación de toque mortal y descarga atormentadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Toque mortal",
+        "en": "Death Touch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 1,5 m. Acierto: 25 (4d8 + 7) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga atormentadora",
+        "en": "Mindwrack Bolt"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +12, alcance 36 m. Acierto: 21 (6d6) de daño psíquico, y el objetivo tiene el estado de envenenado hasta el principio del siguiente turno del vástago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El vástago lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 20):\nA voluntad: detectar pensamientos, disipar magia\n2/día cada uno: puerta dimensional, invisibilidad, escudriñar\n1/día cada uno: círculo de muerte, crear muerto viviente",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el vástago puede emplear un uso para llevar a cabo una de las siguientes acciones. El vástago recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atacar",
+        "en": "Attack"
+      },
+      "description": {
+        "es": "El vástago realiza un ataque de toque mortal o de descarga atormentadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ordenar",
+        "en": "Command"
+      },
+      "description": {
+        "es": "El vástago lanza orden imperiosa (versión de nivel 2) usando la misma aptitud mágica que para su lanzamiento de conjuros. El vástago no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "faerun"
+}

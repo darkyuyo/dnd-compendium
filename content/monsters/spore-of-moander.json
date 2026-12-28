@@ -1,0 +1,115 @@
+{
+  "id": "monster-spore-of-moander",
+  "slug": "spore-of-moander",
+  "name": {
+    "es": "Espora de Moander",
+    "en": "Spore of Moander"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "230 (20d12 + 100)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 9,
+    "con": 20,
+    "int": 4,
+    "wis": 10,
+    "cha": 6
+  },
+  "savingThrows": {
+    "es": "Fue +10, Con +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, frío, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego, veneno; cansancio, cegado, derribado, ensordecido, envenenado, paralizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende el abisal, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Núcleo explosivo",
+        "en": "Explosive Core"
+      },
+      "description": {
+        "es": "Cuando la espora se ve sometida a daño de fuego, todas las criaturas en una emanación de 1,5 m que se origina en ella reciben 7 (2d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Masa rodante",
+        "en": "Rolling Mass"
+      },
+      "description": {
+        "es": "La espora no necesita gastar movimiento adicional para atravesar terreno difícil.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La espora realiza cuatro ataques de zarcillo. También puede realizar dos ataques de zarcillo y usar Consumir una vez.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Zarcillo",
+        "en": "Tendril"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 6 m. Acierto: 11 (1d10 + 6) de daño perforante más 10 (3d6) de daño de ácido. Si el objetivo es Grande o más pequeño, la espora tira de él 1,5 m en línea recta hacia sí.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Consumir",
+        "en": "Consume"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 18, una criatura Grande o más pequeña a 1,5 m o menos. Fallo: la espora arrastra al objetivo a su espacio, y este tiene el estado de agarrado (CD 16 para escapar). Hasta que termine el agarre, también tiene los estados de apresado y cegado, y recibe 17 (5d6) de daño de ácido al principio de cada uno de los turnos de la espora. Cuando la espora se mueve, el objetivo agarrado se mueve con ella sin costarle movimiento adicional. Puede tener agarradas a la vez a una criatura Grande o hasta a nueve criaturas Medianas o más pequeñas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

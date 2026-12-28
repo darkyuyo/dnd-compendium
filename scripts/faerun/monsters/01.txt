@@ -1,0 +1,301 @@
+# Aranea | Aranea
+Monstruosidad | M | N
+14 3 12d8+12 | 9 m, trepar 9 m (solo en forma de araña o híbrida)
+10 17 12 12 10 15
+hab: Percepción +2, Sigilo +5
+eq: honda
+sen: visión en la oscuridad 18 m
+id: común
+vd: 2
+$ la aranea
+[T]
+Trepar cual arácnido (solo en forma híbrida o de araña) | Spider Climb (Hybrid or Spider Form Only): $$ puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.
+!TELA
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de mordisco, golpetazo y honda.
+Mordisco (solo en forma híbrida o de araña) | Bite (Hybrid or Spider Form Only): @c +5 1,5: {1d6+3 perforante} más {1d4 veneno}.
+Golpetazo | Slam: @c +5 1,5: {1d8+3 contundente}.
+Honda (solo en forma humanoide o híbrida) | Sling (Humanoid or Hybrid Form Only): @d +5 9/36: {2d4+3 contundente}.
+!CONJ Car 12 nomat: A voluntad: *Friends*, *Silent Image* // 1/día: *Hold Person*
+[B]
+Cambiar de forma | Shape-Shift: $$ adopta una forma humanoide o una híbrida de humanoide y araña, o recupera su verdadera forma de araña. Su perfil es el mismo en todas las formas, salvo donde se indica. El equipo que lleve no se transforma.
+
+# Bestia de Malar | Beast of Malar
+Monstruosidad | M | CE
+17 7 16d8+96 | 15 m, excavar 12 m (solo en forma terrestre), nadar 12 m (solo en forma marina), volar 18 m (solo en forma aérea)
+21 16 23 10 14 12 | Fue +9
+hab: Percepción +10, Sigilo +7
+inm: asustado, hechizado
+sen: visión en la oscuridad 18 m
+id: entiende el común, pero no puede hablar
+vd: 11
+$ la bestia
+[T]
+Anfibio (solo en forma marina) | Amphibious (Sea Form Only): $$ puede respirar tanto dentro como fuera del agua.
+Inmortalidad divina | Divine Immortality: Si $ muere, su cuerpo se disuelve en una sustancia negra y viscosa. Obtiene un cuerpo nuevo tras 1d10 días y revive con todos sus puntos de golpe en un lugar elegido por Malar.
+!RL 3/día
+!RM
+Regeneración | Regeneration: $$ recupera 20 puntos de golpe al principio de su turno. Si recibe daño radiante o de un crítico, este atributo no funciona al principio de su siguiente turno. Solo muere si empieza su turno con 0 puntos de golpe y no se regenera.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de garras y mordisco.
+Mordisco | Bite: @c +9 1,5: {4d8+5 perforante}.
+Garras (solo en forma terrestre o aérea) | Claws (Land or Sky Form Only): @c +9 1,5: {3d8+5 cortante}. %D Grande
+[B]
+Cambio de forma reconstituyente | Recuperative Shape-Shift: $$ adopta su forma terrestre, marina o aérea y recupera {2d8} puntos de golpe. Su perfil es el mismo en todas las formas, salvo donde se indica. El equipo que lleve no se transforma.
+
+# Biha Babir | Biha Babir
+Elemental (genio) | L | LE
+17 9 17d10+136 | 9 m, nadar 27 m, volar 18 m
+22 12 26 18 17 20 | Des +5, Sab +7, Car +9
+hab: Engaño +9, Percepción +7, Perspicacia +7, Sigilo +5
+res: ácido, frío, relámpago
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: común, primordial (acuano)
+vd: 12
+$ Biha Babir
+[T]
+!ANF
+Recuperación elemental | Elemental Restoration: Si $ muere fuera del Plano Elemental del Agua, su cuerpo se disuelve en salmuera, obtiene un cuerpo nuevo tras 1d4 días y revive con todos sus puntos de golpe en algún lugar del Plano del Agua.
+!RL 3/día
+Deseos | Wishes: $$ conoce el conjuro *Wish*, pero solo puede lanzarlo en nombre de una criatura que no sea un genio y que le comunique un deseo de forma que lo entienda. Al hacerlo no sufre el estrés del conjuro. Tras lanzarlo tres veces, no puede volver a hacerlo durante 365 días.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de estallido marino. Puede sustituir uno de ellos por un ataque de cola.
+Estallido marino | Marine Burst: @x +10 1,5 18: {2d10+6 frío}.
+Cola (solo en forma de marid) | Tail (Marid Form Only): @c +10 4,5: {2d6+6 contundente}. %D Enorme
+!CONJ Car 17 nomat: A voluntad: *Create or Destroy Water*, *Detect Magic*, *Major Image* // 2/día cada uno: *Control Water* (solo inundación, dividir las aguas o redirigir la corriente), *Dispel Magic*, *Invisibility* // 1/día cada uno: *Control Weather*, *Plane Shift*
+[B]
+Forma fluida | Fluid Form: $$ adopta la apariencia de una bestia o un humanoide Mediano o más pequeño y conserva su perfil, salvo el tamaño, o recupera su verdadera forma de marid.
+[L3]
+Estallido brumoso | Misty Burst: $$ se teletransporta a un espacio sin ocupar que pueda ver a 9 m o menos y realiza un ataque de estallido marino.
+Remolino | Whirlpool: @s Fue 18, todas las criaturas en una emanación de 9 m que se origina en $. Fallo: {3d6 fuerza}, y tira del objetivo 4,5 m en línea recta hacia ella. Éxito: solo la mitad del daño. Fallo o éxito: $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+# Sectario de Bane | Cultist of Bane
+Humanoide | MS | NE
+16 6 19d8+57 | 9 m
+18 14 16 13 19 15 | Con +7, Sab +8, Car +6
+hab: Intimidación +6, Percepción +8
+eq: coraza, símbolo sagrado
+id: común
+vd: 9
+$ el sectario
+[T]
+Superviviente tenaz | Determined Survivor: $$ recupera 10 puntos de golpe al principio de cada uno de sus turnos si está maltrecho y le queda al menos 1 punto de golpe.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de guantelete y estallido opresor. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Dominate Person*, si lo tiene disponible.
+Guantelete | Gauntlet: @c +8 1,5: {3d8+4 contundente}.
+Estallido opresor | Oppressive Burst: @d +8 36: {2d10+5 psíquico}, y el objetivo no puede llevar a cabo reacciones hasta el principio del siguiente turno de $.
+!CONJ Sab 16: 2/día cada uno: *Calm Emotions*, *Detect Thoughts* // 1/día: *Dominate Person*
+[R]
+Contraataque | Counterattack: Detonante: una tirada de ataque acierta a $. Respuesta: $ realiza un ataque de guantelete o de estallido opresor contra la criatura que lo ha provocado.
+
+# Sectario de Bhaal | Cultist of Bhaal
+Humanoide | MS | NE
+16 7 17d8+68 | 9 m
+13 19 18 15 17 14 | Des +7, Int +5
+hab: Percepción +6, Sigilo +7
+eq: armadura de cuero tachonado, símbolo sagrado
+sen: visión en la oscuridad 18 m
+id: común
+vd: 7
+$ el sectario
+[T]
+Determinación sangrienta | Blood-Soaked Resolve: Mientras esté maltrecho, $ tiene ventaja en las tiradas de salvación.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de hoja maldita. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros.
+Hoja maldita | Cursed Blade: @x +7 1,5 6/24: {3d6+4 cortante}. $$ tiene ventaja en la tirada de ataque si al objetivo le faltan puntos de golpe. Acierto o fallo: la hoja vuelve mágicamente a la mano de $ justo después de un ataque a distancia.
+!CONJ Sab 14: 2/día: *Mind Spike* // 1/día cada uno: *Dimension Door*, *Mislead*
+
+# Sectario de Myrkul | Cultist of Myrkul
+Humanoide | MS | NE
+16 6 24d8+96 | 9 m
+13 14 18 20 18 15 | Con +8, Int +9, Sab +8, Car +6
+hab: Conocimiento arcano +9, Perspicacia +8, Religión +9
+res: necrótico
+eq: coraza, símbolo sagrado
+sen: visión en la oscuridad 18 m
+id: común
+vd: 11
+$ el sectario
+[T]
+Más cerca de los muertos | Nearer to the Dead: Mientras esté maltrecho, $ es inmune a los estados de asustado y envenenado.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de estallido necrótico.
+Estallido necrótico | Necrotic Burst: @x +9 1,5 36: {5d10 necrótico}, y el objetivo no puede recuperar puntos de golpe hasta el final del siguiente turno de $.
+!CONJ Int 17: A voluntad: *Speak with Dead*, *Thaumaturgy* // 1/día cada uno: *Animate Dead*, *Circle of Death*
+
+# Vástago de los Tres Muertos | Dead Three Scion
+Humanoide | MS | NE
+17 7 26d8+104 | 9 m
+20 14 19 18 21 24 | Con +9, Sab +10
+hab: Conocimiento arcano +9, Intimidación +12, Sigilo +7
+inm: necrótico; asustado, hechizado
+sen: visión verdadera 36 m
+id: común
+vd: 16
+$ el vástago
+[T]
+Aura de exterminio | Culling Aura: @s Con 20, todas las criaturas maltrechas en una emanación de 9 m que se origina en $ al final de su turno. Fallo: el objetivo no puede recuperar puntos de golpe hasta el principio del siguiente turno de $.
+!RL 3/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de toque mortal y descarga atormentadora.
+Toque mortal | Death Touch: @c +12 1,5: {4d8+7 necrótico}.
+Descarga atormentadora | Mindwrack Bolt: @d +12 36: {6d6 psíquico}, y el objetivo tiene el estado de envenenado hasta el principio del siguiente turno de $.
+!CONJ Car 20 nomat: A voluntad: *Detect Thoughts*, *Dispel Magic* // 2/día cada uno: *Dimension Door*, *Invisibility*, *Scrying* // 1/día cada uno: *Circle of Death*, *Create Undead*
+[L3]
+Atacar | Attack: $$ realiza un ataque de toque mortal o de descarga atormentadora.
+Ordenar | Command: $$ lanza *Command* (versión de nivel 2) usando la misma aptitud mágica que para su lanzamiento de conjuros. $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+# Cría de dragón de las profundidades | Deep Dragon Wyrmling
+Dragón | M | NE
+15 2 5d8+5 | 9 m, excavar 4,5 m, nadar 9 m, volar 18 m
+14 11 12 11 12 13 | Des +2, Sab +3
+hab: Percepción +5, Sigilo +4
+res: psíquico, veneno
+inm: asustado, envenenado, hechizado
+sen: visión ciega 3 m, visión en la oscuridad 18 m
+id: dracónico
+vd: 1
+$ el dragón
+[A]
+Desgarrar | Rend: @c +4 1,5: {1d8+2 cortante}.
+Aliento de pesadilla (recarga 5–6) | Nightmare Breath (Recharge 5–6): @s Sab 11, todas las criaturas en un cono de 4,5 m. Fallo: {2d6 psíquico}, y el objetivo tiene el estado de asustado hasta el final del siguiente turno de $. Éxito: solo la mitad del daño.
+
+# Dragón de las profundidades joven | Young Deep Dragon
+Dragón | L | NE
+16 4 11d10+33 | 12 m, excavar 6 m, nadar 12 m, volar 24 m
+18 13 16 12 14 16 | Des +4, Sab +5
+hab: Percepción +8, Sigilo +7
+res: psíquico, veneno
+inm: asustado, envenenado, hechizado
+sen: visión ciega 9 m, visión en la oscuridad 45 m
+id: común, dracónico, infracomún
+vd: 5
+$ el dragón
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de desgarrar.
+Desgarrar | Rend: @c +7 3: {2d6+4 cortante} más {1d6 veneno}.
+Aliento de pesadilla (recarga 5–6) | Nightmare Breath (Recharge 5–6): @s Sab 14, todas las criaturas en un cono de 9 m. Fallo: {4d10 psíquico}, y el objetivo tiene el estado de asustado hasta el final del siguiente turno de $. Éxito: solo la mitad del daño.
+
+# Dragón de las profundidades adulto | Adult Deep Dragon
+Dragón | H | NE
+17 10 17d12+51 | 12 m, excavar 9 m, nadar 12 m, volar 24 m
+20 14 17 16 16 18 | Des +6, Sab +7
+hab: Percepción +11, Sigilo +10
+res: psíquico, veneno
+inm: asustado, envenenado, hechizado
+sen: visión ciega 18 m, visión en la oscuridad 45 m
+id: común, dracónico, infracomún
+vd: 11
+$ el dragón
+[T]
+!RL 3/día o 4/día en la guarida
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de desgarrar.
+Desgarrar | Rend: @c +9 3: {2d8+5 cortante} más {1d10 veneno}.
+Aliento de pesadilla (recarga 5–6) | Nightmare Breath (Recharge 5–6): @s Sab 15, todas las criaturas en un cono de 9 m. Fallo: {7d10 psíquico}, y el objetivo tiene el estado de asustado hasta el final del siguiente turno de $. Éxito: solo la mitad del daño.
+[B]
+Cambiar de forma | Shape-Shift: $$ adopta la forma de un humanoide o una bestia de tamaño Pequeño o Mediano, o recupera su verdadera forma. Su perfil es el mismo en todas las formas, salvo el tamaño. El equipo que lleve no se transforma.
+[L3/4]
+Abalanzarse | Pounce: $$ se mueve hasta la mitad de su velocidad y realiza un ataque de desgarrar.
+Salva de esporas | Spore Salvo: @s Con 15, una criatura que $ pueda ver a 9 m o menos. Fallo: {3d8 veneno}, y el objetivo tiene el estado de envenenado. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente. Fallo o éxito: $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+# Dragón de las profundidades anciano | Ancient Deep Dragon
+Dragón | G | NE
+20 15 15d20+90 | 12 m, excavar 12 m, nadar 12 m, volar 24 m
+23 16 22 19 18 21 | Des +9, Sab +10
+hab: Percepción +16, Sigilo +15
+res: psíquico, veneno
+inm: asustado, envenenado, hechizado
+sen: visión ciega 18 m, visión en la oscuridad 90 m
+id: común, dracónico, infracomún
+vd: 18
+$ el dragón
+[T]
+!RL 4/día o 5/día en la guarida
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de desgarrar.
+Desgarrar | Rend: @c +12 4,5: {2d10+6 cortante} más {1d10 veneno}.
+Aliento de pesadilla (recarga 5–6) | Nightmare Breath (Recharge 5–6): @s Sab 20, todas las criaturas en un cono de 27 m. Fallo: {8d10 psíquico}, y el objetivo tiene el estado de asustado hasta el final del siguiente turno de $. Éxito: solo la mitad del daño.
+[B]
+Cambiar de forma | Shape-Shift: $$ adopta la forma de un humanoide o una bestia de tamaño Pequeño o Mediano, o recupera su verdadera forma. Su perfil es el mismo en todas las formas, salvo el tamaño. El equipo que lleve no se transforma.
+[L3/4]
+Abalanzarse | Pounce: $$ se mueve hasta la mitad de su velocidad y realiza un ataque de desgarrar.
+Salva de esporas | Spore Salvo: @s Con 20, una criatura que $ pueda ver a 9 m o menos. Fallo: {3d10 veneno}, y el objetivo tiene el estado de envenenado. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente. Fallo o éxito: $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+# Drow de Lolth | Drow of Lolth
+Humanoide (elfo) | M | CE
+15 2 3d8 | 9 m
+10 14 10 11 11 12
+hab: Percepción +2, Sigilo +4
+eq: camisa de malla, estoque
+sen: visión en la oscuridad 36 m
+id: común, élfico, infracomún
+vd: 1/4
+$ el drow
+[T]
+!FEER
+!SOLA
+[A]
+Estoque | Rapier: @c +4 1,5: {1d8+2 perforante}.
+Ballesta de mano drow | Drow Hand Crossbow: @d +4 9/36: {1d4+2 perforante}, y el objetivo realiza una tirada de salvación. @s Con 12. Fallo: tiene el estado de envenenado durante 1 hora. Si falla por 5 o más, también tiene el estado de inconsciente mientras siga envenenado de este modo. Se despierta si recibe daño o si una criatura a 1,5 m o menos lleva a cabo una acción para despertarlo.
+!CONJ Car 11 nomat: A voluntad: *Dancing Lights* // 1/día: *Faerie Fire*
+
+# Guerrero drow de élite de Lolth | Drow Elite Warrior of Lolth
+Humanoide (elfo) | M | CE
+18 4 11d8+22 | 9 m
+13 18 14 11 13 12 | Des +7, Con +5, Sab +4
+hab: Percepción +4, Sigilo +10
+eq: armadura de cuero tachonado, escudo, espada corta
+sen: visión en la oscuridad 36 m
+id: común, élfico, infracomún
+vd: 5
+$ el drow
+[T]
+!FEER
+!SOLA
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de espada corta y ballesta de mano drow.
+Espada corta | Shortsword: @c +7 1,5: {2d6+4 perforante} más {3d6 veneno}.
+Ballesta de mano drow | Drow Hand Crossbow: @d +7 9/36: {1d6+4 perforante}, y el objetivo realiza una tirada de salvación. @s Con 15. Fallo: tiene el estado de envenenado durante 1 hora y, mientras siga envenenado de este modo, también el de inconsciente. Se despierta si recibe daño o si una criatura a 1,5 m o menos lleva a cabo una acción para despertarlo.
+[B]
+Magia de la Infraoscuridad (3/día) | Underdark Magic (3/Day): $$ lanza *Darkness*, *Faerie Fire* o *Levitate* (solo sobre sí mismo), sin componentes materiales y con el Carisma como aptitud mágica (CD de salvación de conjuros 12).
+
+# Mago drow de Lolth | Drow Mage of Lolth
+Humanoide (elfo) | M | CE
+15 2 18d8 | 9 m, volar 4,5 m (levitar)
+9 14 10 17 13 12 | Des +5, Sab +4
+hab: Conocimiento arcano +6, Percepción +4, Sigilo +5
+sen: visión en la oscuridad 36 m
+id: abisal, común, élfico, infracomún
+vd: 7
+$ el drow
+[T]
+!FEER
+!SOLA
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de estallido abisal.
+Estallido abisal | Abyssal Burst: @x +6 1,5 36: {4d8+3 veneno}.
+!CONJ Int 14 +6 nomat: A voluntad: *Dancing Lights*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Minor Illusion* // 1/día: *Summon Fiend* (solo demonio)
+[B]
+Magia de la Infraoscuridad (3/día) | Underdark Magic (3/Day): $$ lanza *Faerie Fire* o *Misty Step*, sin componentes materiales y usando la misma aptitud mágica que para su lanzamiento de conjuros.
+
+# Sacerdotisa drow de Lolth | Drow Priestess of Lolth
+Humanoide (elfo) | M | CE
+16 2 18d8+18 | 9 m, volar 4,5 m (levitar)
+10 14 12 13 18 17 | Con +4, Sab +7, Car +6
+hab: Percepción +7, Perspicacia +7, Religión +4, Sigilo +5
+sen: visión en la oscuridad 36 m
+id: abisal, común, élfico, infracomún
+vd: 8
+$ la drow
+[T]
+!FEER
+!SOLA
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de azote.
+Azote | Scourge: @c +5 3: {1d6+3 perforante} más {5d6 veneno}.
+Lanzamiento de conjuros | Spellcasting: $$ lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica: // A voluntad: *Dancing Lights*, *Guidance*, *Thaumaturgy*
+Vórtice de arañas (recarga 5–6) | Spider Vortex (Recharge 5–6): @s Con 15, todos los enemigos en una emanación de 6 m que se origina en $. Fallo: {6d10 perforante}, y el objetivo tiene el estado de apresado hasta el principio del siguiente turno de $. Éxito: solo la mitad del daño.
+[B]
+Bendición de Lolth (3/día) | Lolth's Blessing (3/Day): $$ lanza *Cure Wounds*, *Darkness*, *Dispel Magic* o *Lesser Restoration* usando la misma aptitud mágica que para su lanzamiento de conjuros.

@@ -1,0 +1,166 @@
+{
+  "id": "monster-adult-spirit-dragon",
+  "slug": "adult-spirit-dragon",
+  "name": {
+    "es": "Dragón espiritual adulto",
+    "en": "Adult Spirit Dragon"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 18,
+  "hitPoints": "207 (18d12 + 90)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "12 m, excavar 9 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 15,
+    "con": 21,
+    "int": 20,
+    "wis": 15,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Historia +10, Percepción +7, Perspicacia +7, Sigilo +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarrar. Puede sustituir uno de ellos por un uso de Aliento distorsionador del tiempo o de Lanzamiento de conjuros para lanzar ola atronadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 3 m. Acierto: 15 (2d8 + 6) de daño cortante más 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento ruinoso (recarga 5–6)",
+        "en": "Ruinous Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 18, todas las criaturas en un cono de 18 m. Fallo: 63 (14d8) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: detectar magia, cambiar de forma (solo en forma de bestia o humanoide; no obtiene puntos de golpe temporales del conjuro ni necesita concentración o puntos de golpe temporales para mantenerlo), ola atronadora\n1/día: conocer las leyendas (como una acción)",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento distorsionador del tiempo",
+        "en": "Time-Warping Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 18, todas las criaturas en un cono de 18 m que no estén ya bajo los efectos de este aliento. Fallo: la velocidad del objetivo se reduce a la mitad, no puede llevar a cabo reacciones y, en su turno, solo puede llevar a cabo una acción o una acción adicional, no ambas. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Onda demoledora",
+        "en": "Shattering Wave"
+      },
+      "description": {
+        "es": "El dragón usa Lanzamiento de conjuros para lanzar ola atronadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desenterrar ruinas",
+        "en": "Unearth Ruins"
+      },
+      "description": {
+        "es": "El dragón hace surgir mágicamente ruinas antiguas en un cilindro de 6 m de radio y 18 m de altura centrado en un punto que pueda ver a 36 m o menos. El suelo del cilindro se convierte en terreno difícil y las criaturas que estén en él cuando aparece sufren el siguiente efecto. Tirada de salvación de Fuerza: CD 18. Fallo: 5 (2d4) de daño contundente, y el objetivo tiene el estado de derribado. Fallo o éxito: El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "faerun"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "monster-rusted-wyrm",
+  "slug": "rusted-wyrm",
+  "name": {
+    "es": "Sierpe oxidada",
+    "en": "Rusted Wyrm"
+  },
+  "size": {
+    "es": "Gargantuesco",
+    "en": "Gargantuan"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 20,
+  "hitPoints": "231 (14d20 + 84)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "12 m, nadar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 25,
+    "dex": 13,
+    "con": 22,
+    "int": 8,
+    "wis": 14,
+    "cha": 6
+  },
+  "immunities": {
+    "es": "Fuego, veneno; asustado, cansancio, envenenado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "La sierpe puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La sierpe realiza dos ataques de mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 6 m. Acierto: 29 (4d10 + 7) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de vapor (recarga 5–6)",
+        "en": "Steam Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 19, todas las criaturas y todos los objetos inflamables que nadie lleve puestos ni transporte en un cono de 18 m. Fallo: 45 (7d12) de daño de fuego, y el objetivo empieza a arder. Éxito: solo la mitad del daño. Fallo o éxito: estar bajo el agua no otorga resistencia a este daño de fuego.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Óxido envolvente",
+        "en": "Encasing Rust"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 19, una criatura situada a 6 m o menos de la sierpe. Fallo: 14 (4d6) de daño de veneno, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno. Mientras esté envenenado, también tiene el estado de paralizado.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

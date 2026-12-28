@@ -1,0 +1,98 @@
+{
+  "id": "monster-young-deep-dragon",
+  "slug": "young-deep-dragon",
+  "name": {
+    "es": "Dragón de las profundidades joven",
+    "en": "Young Deep Dragon"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "93 (11d10 + 33)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m, excavar 6 m, nadar 12 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 13,
+    "con": 16,
+    "int": 12,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +4, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +8, Sigilo +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Psíquico, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, infracomún",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 45 m; Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 11 (2d6 + 4) de daño cortante más 3 (1d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de pesadilla (recarga 5–6)",
+        "en": "Nightmare Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 14, todas las criaturas en un cono de 9 m. Fallo: 22 (4d10) de daño psíquico, y el objetivo tiene el estado de asustado hasta el final del siguiente turno del dragón. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

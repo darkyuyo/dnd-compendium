@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "campanas",
+    "title": {
+      "es": "Campañas y aventuras",
+      "en": "Campaigns and adventures"
+    },
+    "subtitle": {
+      "es": "Destinos épicos y las aventuras del libro por nivel",
+      "en": "Epic destinies and the book's adventures by level"
+    }
+  },
+  {
+    "slug": "valles",
+    "title": {
+      "es": "Los Valles",
+      "en": "The Dalelands"
+    },
+    "subtitle": {
+      "es": "Once valles, Myth Drannor y la podredumbre de Moander",
+      "en": "Eleven dales, Myth Drannor and the rot of Moander"
+    }
+  },
+  {
+    "slug": "valle-viento-helado",
+    "title": {
+      "es": "Valle del Viento Helado",
+      "en": "Icewind Dale"
+    },
+    "subtitle": {
+      "es": "Supervivencia, contagios y la amenaza de Zlan",
+      "en": "Survival, contagions and the threat of Zlan"
+    }
+  },
+  {
+    "slug": "calimshan",
+    "title": {
+      "es": "Calimshan",
+      "en": "Calimshan"
+    },
+    "subtitle": {
+      "es": "La sultana, cuatro cortes de genios y el desierto",
+      "en": "The sultana, four genie courts and the desert"
+    }
+  },
+  {
+    "slug": "moonshae",
+    "title": {
+      "es": "Islas Moonshae",
+      "en": "Moonshae Isles"
+    },
+    "subtitle": {
+      "es": "Hadas, norlandeses, barcos y la Herrumbre",
+      "en": "Fey, Norlanders, ships and the Rusting"
+    }
+  },
+  {
+    "slug": "puerta-de-baldur",
+    "title": {
+      "es": "Puerta de Baldur",
+      "en": "Baldur's Gate"
+    },
+    "subtitle": {
+      "es": "Patriarcas, cuadrillas, el Gremio y persecuciones",
+      "en": "Patriars, crews, the Guild and chases"
+    }
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "id": "monster-nimblewright-steed",
+  "slug": "nimblewright-steed",
+  "name": {
+    "es": "Corcel autómata ágil",
+    "en": "Nimblewright Steed"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "47 (5d10 + 20)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 18,
+    "con": 18,
+    "int": 6,
+    "wis": 10,
+    "cha": 6
+  },
+  "savingThrows": {
+    "es": "Des +6",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende el común y otro idioma, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": "Evasion"
+      },
+      "description": {
+        "es": "Si un efecto permite al autómata hacer una tirada de salvación de Destreza para sufrir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cascos",
+        "en": "Hooves"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño contundente. Si el autómata se ha movido al menos 6 m en línea recta hacia el objetivo justo antes de acertar, este recibe 4 (1d8) de daño contundente adicional y, si es Enorme o más pequeño, tiene el estado de derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Movimiento ágil",
+        "en": "Nimble Movement"
+      },
+      "description": {
+        "es": "El autómata realiza la acción de destrabarse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

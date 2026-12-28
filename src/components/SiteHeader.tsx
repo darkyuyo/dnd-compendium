@@ -20,6 +20,7 @@ type NavKey =
   | "feats"
   | "ravenloft"
   | "eberron"
+  | "faerun"
   | "dmGuide"
   | "magicItems"
   | "howToPlay"
@@ -54,6 +55,7 @@ const nav: NavEntry[] = [
       { href: "/feats", key: "feats" },
       { href: "/dm-guide", key: "dmGuide" },
       { href: "/eberron", key: "eberron" },
+      { href: "/faerun", key: "faerun" },
       { href: "/ravenloft", key: "ravenloft" },
     ],
   },

@@ -1,0 +1,97 @@
+{
+  "id": "monster-rusted-behemoth",
+  "slug": "rusted-behemoth",
+  "name": {
+    "es": "Behemot oxidado",
+    "en": "Rusted Behemoth"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 18,
+  "hitPoints": "157 (15d12 + 60)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 10,
+    "con": 19,
+    "int": 6,
+    "wis": 12,
+    "cha": 6
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, gigante",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El oxidado realiza tres ataques con cualquier combinación de golpetazo y lanzamiento oxidado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpetazo",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Acierto: 20 (4d6 + 6) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento oxidado",
+        "en": "Rusted Shot Put"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +10, alcance 18/72 m. Acierto: 15 (2d8 + 6) de daño contundente, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Piel carcomida por el óxido",
+        "en": "Rust-Riddled Hide"
+      },
+      "description": {
+        "es": "Detonante: al oxidado le acierta una tirada de ataque que inflige daño contundente, cortante o perforante. Respuesta: Tirada de salvación de Constitución: CD 16, todas las criaturas que elija el oxidado en una emanación de 1,5 m que se origina en él. Fallo: el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "faerun"
+}

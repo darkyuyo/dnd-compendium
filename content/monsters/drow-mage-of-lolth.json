@@ -1,0 +1,122 @@
+{
+  "id": "monster-drow-mage-of-lolth",
+  "slug": "drow-mage-of-lolth",
+  "name": {
+    "es": "Mago drow de Lolth",
+    "en": "Drow Mage of Lolth"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (elfo)",
+    "en": "Humanoid (Elf)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "81 (18d8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, volar 4,5 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 14,
+    "con": 10,
+    "int": 17,
+    "wis": 13,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +6, Percepción +4, Sigilo +5",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, común, élfico, infracomún",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Linaje feérico",
+        "en": "Fey Ancestry"
+      },
+      "description": {
+        "es": "El drow tiene ventaja en las tiradas de salvación que haga para evitar o poner fin al estado de hechizado, y la magia no puede dormir al drow.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la luz solar",
+        "en": "Sunlight Sensitivity"
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el drow tiene desventaja en las tiradas de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El drow realiza tres ataques de estallido abisal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido abisal",
+        "en": "Abyssal Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 36 m a distancia. Acierto: 21 (4d8 + 3) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El drow lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 14, +6 a acertar con ataques de conjuro):\nA voluntad: luces danzantes, armadura de mago (incluida en la CA), mano de mago, ilusión menor\n1/día: invocar infernal (solo demonio)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Magia de la Infraoscuridad (3/día)",
+        "en": "Underdark Magic (3/Day)"
+      },
+      "description": {
+        "es": "El drow lanza fuego feérico o paso brumoso, sin componentes materiales y usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

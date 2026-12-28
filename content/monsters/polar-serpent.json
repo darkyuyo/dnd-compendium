@@ -1,0 +1,105 @@
+{
+  "id": "monster-polar-serpent",
+  "slug": "polar-serpent",
+  "name": {
+    "es": "Serpiente polar",
+    "en": "Polar Serpent"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "58 (9d10 + 9)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m, volar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 19,
+    "con": 12,
+    "int": 4,
+    "wis": 12,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +6",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Frío",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende el primordial, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Deslizamiento brumoso",
+        "en": "Misty Slithering"
+      },
+      "description": {
+        "es": "La serpiente puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La serpiente realiza un ataque de mordisco y usa Constreñir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 8 (1d8 + 4) de daño perforante más 3 (1d6) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Constreñir",
+        "en": "Constrict"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 14, una criatura Mediana o más pequeña que la serpiente pueda ver a 3 m o menos. Fallo: 3 (1d6) de daño contundente más 7 (2d6) de daño de frío. El objetivo tiene el estado de agarrado (CD 14 para escapar) y también el de apresado hasta que termine el agarre.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

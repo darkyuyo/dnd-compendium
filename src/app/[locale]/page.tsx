@@ -73,6 +73,7 @@ export default async function HomePage({ params }: Props) {
         { href: "/feats", title: t("nav.feats"), icon: "star", description: t("feats.subtitle"), count: feats.length },
         { href: "/dm-guide", title: t("nav.dmGuide"), icon: "book", description: t("dmGuide.subtitle") },
         { href: "/eberron", title: t("nav.eberron"), icon: "map", description: t("eberron.subtitle") },
+        { href: "/faerun", title: t("nav.faerun"), icon: "map", description: t("faerun.subtitle") },
       ],
     },
     {

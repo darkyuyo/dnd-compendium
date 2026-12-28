@@ -1,0 +1,176 @@
+# Karas Chembryl | Karas Chembryl
+Humanoide (humano) | M | NE
+17 11 19d8+19 | 9 m, trepar 9 m
+11 20 12 18 15 17 | Des +8, Con +4, Int +7, Sab +5
+hab: Acrobacias +8, Percepción +8, Sigilo +11
+res: psíquico, veneno
+eq: armadura de cuero tachonado
+sen: visión ciega 3 m
+id: común, élfico, infernal, jerga de ladrones
+vd: 8
+$ Karas
+[T]
+!EVA
+!RL 3/día o 4/día en la guarida
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de daga del terror y hoja del tirano.
+Daga del terror | Dread Dagger: @x +8 1,5 6/18: {2d4+5 perforante} más {1d8 necrótico}. Acierto o fallo: la daga vuelve mágicamente a la mano de $ justo después de un ataque a distancia.
+Hoja del tirano | Tyrant's Blade: @c +8 1,5: {1d6+5 cortante}, y el objetivo tiene el estado de asustado hasta el principio del siguiente turno de $. Si ya estaba asustado, en su lugar recibe {3d6 psíquico}.
+!CONJ Int 15 +7 nomat: A voluntad: *Friends*, *Silence*, *Thaumaturgy* // 2/día: *Ray of Sickness* (versión de nivel 5) // 1/día cada uno: *Blight*, *Mislead*
+[B]
+Retirarse | Withdraw: $$ se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad y realiza la acción de esconderse.
+[L3/4]
+Atormentar | Harrow: @s Sab 15, una criatura que $ pueda ver a 27 m o menos. Fallo: {3d6 psíquico}, y el objetivo tiene el estado de asustado durante 1 minuto. Mientras esté asustado, su velocidad es 0 y repite la tirada de salvación al final de cada uno de sus turnos; si la supera, pone fin al efecto. Fallo o éxito: $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+Ataque sigiloso | Stealth Attack: $$ realiza un ataque de daga del terror y usa Retirarse.
+
+# Manshoon | Manshoon
+Humanoide (humano, mago) | M | LE
+15 7 33d8+66 | 9 m
+10 14 14 23 15 16 | Int +11, Sab +7
+hab: Conocimiento arcano +11, Historia +11, Perspicacia +7
+inm: psíquico; hechizado (con *mente en blanco*)
+eq: bolsa de componentes
+sen: visión en la oscuridad 18 m
+id: común, dracónico, infernal, infracomún
+vd: 13
+$ Manshoon
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de estallido arcano. Puede sustituir dos de ellos por un uso de Lanzamiento de conjuros.
+Estallido arcano | Arcane Burst: @x +11 1,5 36: {4d12+6 fuerza}.
+!CONJ Int 19: A voluntad: *Detect Magic*, *Detect Thoughts*, *Light*, *Lightning Bolt* (versión de nivel 4), *Mage Armor* (incluida en la CA), *Mage Hand*, *Prestidigitation* // 2/día cada uno: *Scrying*, *Sending*, *Wall of Force* // 1/día cada uno: *Befuddlement*, *Clone*, *Finger of Death*, *Mind Blank* (lanzado antes del combate), *Simulacrum*
+[B]
+Paso brumoso | Misty Step: $$ lanza *Misty Step* usando la misma aptitud mágica que para su lanzamiento de conjuros.
+[R]
+Magia protectora | Protective Magic: $$ lanza *Counterspell* o *Shield* %resp
+
+# Guardia autómata ágil | Nimblewright Guard
+Autómata | M | N
+16 6 9d8+27 | 18 m
+12 18 16 8 12 6 | Des +6
+hab: Acrobacias +6, Percepción +3
+inm: psíquico, veneno; cansancio, envenenado, hechizado, paralizado, petrificado
+sen: visión en la oscuridad 18 m
+id: entiende el común y otro idioma, pero no puede hablar
+vd: 3
+$ el autómata
+[T]
+!EVA
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de cimitarra y ballesta mecánica.
+Cimitarra | Scimitar: @c +6 1,5: {1d6+4 cortante}.
+Ballesta mecánica | Clockwork Crossbow: @d +6 24/96: {1d8+4 perforante}.
+[R]
+!PARADA 2
+
+# Mole autómata ágil | Nimblewright Hulk
+Autómata | L | N
+18 7 11d10+44 | 15 m
+19 18 19 10 12 6 | Fue +7, Des +7
+hab: Acrobacias +7, Percepción +7
+inm: psíquico, veneno; cansancio, envenenado, hechizado, paralizado, petrificado
+sen: visión en la oscuridad 18 m
+id: entiende el común y otro idioma, pero no puede hablar
+vd: 7
+$ el autómata
+[T]
+!EVA
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques con cualquier combinación de golpetazo inmovilizador y rayo radiante.
+Golpetazo inmovilizador | Halting Slam: @c +7 3: {2d10+4 contundente}, y la velocidad del objetivo se reduce a 0 hasta el final de su siguiente turno.
+Rayo radiante | Radiant Ray: @d +7 18: {4d6 radiante}.
+
+# Corcel autómata ágil | Nimblewright Steed
+Autómata | L | N
+16 6 5d10+20 | 18 m
+17 18 18 6 10 6 | Des +6
+inm: psíquico, veneno; cansancio, envenenado, hechizado, paralizado, petrificado
+sen: visión en la oscuridad 18 m
+id: entiende el común y otro idioma, pero no puede hablar
+vd: 2
+$ el autómata
+[T]
+!EVA
+[A]
+Cascos | Hooves: @c +6 1,5: {1d8+3 contundente}. Si $ se ha movido al menos 6 m en línea recta hacia el objetivo justo antes de acertar, este recibe {1d8 contundente} adicional y, si es Enorme o más pequeño, tiene el estado de derribado.
+[B]
+Movimiento ágil | Nimble Movement: $$ realiza la acción de destrabarse.
+
+# Cría de phaerimm | Phaerimm Hatchling
+Aberración | S | NE
+12 1 3d6+3 | 3 m, volar 9 m (levitar)
+11 12 12 14 16 14
+hab: Percepción +5
+inm: hechizado
+sen: visión verdadera 18 m
+id: entiende el común y el habla profunda, pero no puede hablar; telepatía 9 m
+vd: 1/4
+$ el phaerimm
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de aguijón.
+Aguijón | Stinger: @c +3 1,5: {1d4+1 perforante}.
+!CONJ Car 12 nocomp: A voluntad: *Detect Thoughts*, *Mage Hand*
+
+# Agente phaerimm | Phaerimm Agent
+Aberración | L | NE
+15 4 19d10+19 | 3 m, volar 12 m (levitar)
+12 18 12 17 16 18 | Con +4, Int +6, Sab +6, Car +7
+hab: Conocimiento arcano +9, Percepción +6, Perspicacia +6
+inm: hechizado
+sen: visión verdadera 36 m
+id: entiende el común y el habla profunda, pero no puede hablar; telepatía 36 m
+vd: 8
+$ el phaerimm
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de aguijón pavoroso y rayo distorsionador.
+Aguijón pavoroso | Dread Stinger: @c +7 1,5: {1d6+4 perforante} más {2d12 veneno}.
+Rayo distorsionador | Mindwarp Ray: @d +7 36: {2d8+4 psíquico}, y el objetivo tiene el estado de hechizado hasta el principio del siguiente turno de $.
+!CONJ Car 15 nocomp: A voluntad: *Detect Magic*, *Detect Thoughts*, *Mage Hand* // 1/día cada uno: *Clairvoyance*, *Major Image*, *Synaptic Static*
+[B]
+Teletransporte | Teleport: $$ se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver.
+[R]
+Magia protectora (3/día) | Protective Magic (3/Day): $$ lanza *Counterspell* o *Shield* %resp
+
+# Serpiente polar | Polar Serpent
+Elemental | L | N
+14 4 9d10+9 | 12 m, volar 12 m
+18 19 12 4 12 6
+hab: Percepción +3, Sigilo +6
+vul: fuego
+inm: frío
+sen: visión en la oscuridad 18 m
+id: entiende el primordial, pero no puede hablar
+vd: 3
+$ la serpiente
+[T]
+Deslizamiento brumoso | Misty Slithering: $$ puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.
+[A]
+Ataque múltiple | Multiattack: $$ realiza un ataque de mordisco y usa Constreñir.
+Mordisco | Bite: @c +6 1,5: {1d8+4 perforante} más {1d6 frío}.
+Constreñir | Constrict: @s Fue 14, una criatura Mediana o más pequeña que $ pueda ver a 3 m o menos. Fallo: {1d6 contundente} más {2d6 frío}. El objetivo tiene el estado de agarrado (CD 14 para escapar) y también el de apresado hasta que termine el agarre.
+
+# Reina Forfallen | Queen Forfallen
+Autómata | M | NE
+16 6 18d8+72 | 9 m
+20 14 19 15 17 18 | Sab +7
+hab: Atletismo +9, Percepción +7, Perspicacia +7
+inm: veneno; cansancio, envenenado, petrificado
+eq: coraza, gran hacha, hachas de mano (6)
+id: común
+vd: 10
+$ Forfallen
+[T]
+Presencia inspiradora | Inspiring Presence: Las criaturas que elija $ (salvo ella misma) en una emanación de 9 m que se origina en ella tienen ventaja en las tiradas de ataque. No puede usar este atributo si tiene el estado de incapacitada.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de gran hacha y hacha de mano.
+Gran hacha | Greataxe: @c +9 1,5: {2d12+5 cortante}, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.
+Hacha de mano | Handaxe: @x +9 1,5 6/18: {5d6+5 cortante}.
+[B]
+Presa del óxido | Rust's Grip: @s Con 16, una criatura que $ pueda ver a 6 m o menos. El objetivo tiene desventaja en esta salvación si está envenenado. Primer fallo: tiene el estado de apresado y repite la salvación al final de su siguiente turno si sigue apresado; si la supera, pone fin al efecto. Segundo fallo: tiene el estado de petrificado en lugar del de apresado y se convierte en una estatua de hierro oxidado.

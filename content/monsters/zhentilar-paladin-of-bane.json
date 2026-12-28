@@ -1,0 +1,115 @@
+{
+  "id": "monster-zhentilar-paladin-of-bane",
+  "slug": "zhentilar-paladin-of-bane",
+  "name": {
+    "es": "Paladín zhentilar de Bane",
+    "en": "Zhentilar Paladin of Bane"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "58 (9d8 + 18)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 11,
+    "con": 14,
+    "int": 12,
+    "wis": 13,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Fue +5, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +5, Intimidación +5, Religión +3",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de placas",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de pavor",
+        "en": "Aura of Dread"
+      },
+      "description": {
+        "es": "La velocidad de las criaturas en una emanación de 3 m que se origina en el zhentilar se reduce a la mitad mientras estén en ella. El zhentilar puede designar criaturas a las que el aura no afecte.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El zhentilar realiza tres ataques con cualquier combinación de hoja funesta y rayo opresor. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja funesta",
+        "en": "Dooming Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño contundente más 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo opresor",
+        "en": "Oppressive Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 27 m. Acierto: 16 (3d10) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El zhentilar lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13):\n1/día cada uno: orden imperiosa, terror",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

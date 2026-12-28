@@ -1,0 +1,324 @@
+# Behemot oxidado | Rusted Behemoth
+Autómata | H | N
+18 0 15d12+60 | 12 m
+22 10 19 6 12 6
+inm: veneno; cansancio, envenenado, petrificado
+sen: visión en la oscuridad 36 m
+id: común, gigante
+vd: 9
+$ el oxidado
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de golpetazo y lanzamiento oxidado.
+Golpetazo | Slam: @c +10 3: {4d6+6 contundente}.
+Lanzamiento oxidado | Rusted Shot Put: @d +10 18/72: {2d8+6 contundente}, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.
+[R]
+Piel carcomida por el óxido | Rust-Riddled Hide: Detonante: a $ le acierta una tirada de ataque que inflige daño contundente, cortante o perforante. Respuesta: @s Con 16, todas las criaturas que elija $ en una emanación de 1,5 m que se origina en él. Fallo: el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.
+
+# Berserker oxidado | Rusted Berserker
+Autómata | M | N
+16 2 11d8+33 | 9 m
+18 14 17 6 10 6
+inm: veneno; cansancio, envenenado, petrificado
+eq: espadón, jabalinas (6)
+id: común
+vd: 4
+$ el oxidado
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de espadón y jabalina.
+Espadón | Greatsword: @c +6 1,5: {2d6+4 cortante}, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.
+Jabalina | Javelin: @x +6 1,5 9/36: {2d6+4 perforante}, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.
+
+# Sierpe oxidada | Rusted Wyrm
+Autómata | G | N
+20 6 14d20+84 | 12 m, nadar 18 m
+25 13 22 8 14 6
+inm: fuego, veneno; asustado, cansancio, envenenado, petrificado
+sen: visión en la oscuridad 36 m
+id: común, dracónico
+vd: 14
+$ la sierpe
+[T]
+!RL 3/día
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de mordisco.
+Mordisco | Bite: @c +12 6: {4d10+7 perforante}.
+Aliento de vapor (recarga 5–6) | Steam Breath (Recharge 5–6): @s Des 19, todas las criaturas y todos los objetos inflamables que nadie lleve puestos ni transporte en un cono de 18 m. Fallo: {7d12 fuego}, y el objetivo empieza a arder. Éxito: solo la mitad del daño. Fallo o éxito: estar bajo el agua no otorga resistencia a este daño de fuego.
+[B]
+Óxido envolvente | Encasing Rust: @s Con 19, una criatura situada a 6 m o menos de $. Fallo: {4d6 veneno}, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno. Mientras esté envenenado, también tiene el estado de paralizado.
+
+# Sammaster (forma de dracoliche) | Sammaster (Dracolich Form)
+Muerto viviente | H | CE
+20 14 24d12+120 | 12 m, excavar 9 m, volar 24 m
+25 10 21 23 15 21 | Des +7, Con +12, Int +13, Sab +9
+hab: Conocimiento arcano +20, Historia +13, Percepción +16
+inm: ácido, necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado
+sen: visión ciega 18 m, visión en la oscuridad 36 m
+id: común, dracónico, infernal
+vd: 22
+$ Sammaster
+[T]
+!RL 3/día
+Supresión vital | Life Suppression: Las criaturas situadas a 18 m o menos de $ no pueden recuperar puntos de golpe.
+!RM
+Gema del alma | Soul Gem: El corazón de dracoliche de $ es una gema mágica que contiene su alma. No se puede dañar ni extraer hasta que sus puntos de golpe se reduzcan a 0. // Si eso ocurre, su forma de dracoliche se deshace en polvo. Tras 1d10 días, aparece en un espacio sin ocupar a 1,5 m o menos de la gema, si aún existe, con el perfil de Sammaster (forma de liche). // La gema es un objeto Diminuto con CA 20, 50 puntos de golpe e inmunidad al daño de ácido, necrótico, de veneno y psíquico. Recupera todos sus puntos de golpe al final de cada turno, pero se convierte en polvo si se reducen a 0.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de desgarrar. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros para lanzar *Blight* o *Ray of Sickness* (versión de nivel 6).
+Desgarrar | Rend: @c +14 3: {2d10+7 cortante} más {4d8 necrótico}.
+Aliento corrosivo (recarga 5–6) | Corroding Breath (Recharge 5–6): @s Con 20, todas las criaturas en un cono de 27 m. Fallo: {8d12} de daño necrótico o de ácido (a elección de $). ½
+!CONJ Int 21 +13 nomat: A voluntad: *Blight*, *Detect Magic*, *Dispel Magic*, *Mage Hand*, *Prestidigitation*, *Ray of Sickness* (versión de nivel 6) // 2/día cada uno: *Dimension Door*, *Speak with Dead* // 1/día cada uno: *Create Undead* (versión de nivel 8), *Power Word Kill*
+[L3]
+Abalanzarse | Pounce: $$ se mueve hasta la mitad de su velocidad y realiza un ataque de desgarrar.
+Rayo nauseabundo | Sickening Ray: $$ usa Lanzamiento de conjuros para lanzar *Ray of Sickness* (versión de nivel 6).
+Presencia aterradora | Terrifying Presence: @s Sab 21, todas las criaturas en una emanación de 6 m que se origina en $. Fallo: {2d12 psíquico}, y el objetivo tiene el estado de asustado hasta el final de su siguiente turno. Fallo o éxito: $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+# Sammaster (forma de liche) | Sammaster (Lich Form)
+Muerto viviente (mago) | M | CE
+18 16 43d8+129 | 9 m
+12 14 16 23 15 21 | Des +9, Con +10, Int +13, Sab +9
+hab: Conocimiento arcano +20, Historia +13, Percepción +9
+res: ácido, frío, relámpago
+inm: necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado
+sen: visión ciega 18 m, visión en la oscuridad 36 m
+id: común, dracónico, infernal
+vd: 22
+$ Sammaster
+[T]
+!RL 3/día
+Supresión vital | Life Suppression: Las criaturas situadas a 18 m o menos de $ no pueden recuperar puntos de golpe.
+!RM
+Gema del alma | Soul Gem: Si los puntos de golpe de $ se reducen a 0 mientras exista su gema mágica del alma, su forma de liche se deshace en polvo. Tras 1d10 días, aparece en el espacio de la gema con el perfil de Sammaster (forma de dracoliche). // La gema es un objeto Diminuto con CA 20, 50 puntos de golpe e inmunidad al daño de ácido, necrótico, de veneno y psíquico. Recupera todos sus puntos de golpe al final de cada turno, pero se convierte en polvo si se reducen a 0. Si se destruye, $ puede crear otra con un ritual de 8 horas que consume una gema valorada en 1000 po o más y un gasto de 5000 po.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de estallido corrosivo y toque paralizante. Puede sustituir dos de ellos por un uso de Lanzamiento de conjuros.
+Estallido corrosivo | Corrosive Burst: @x +13 1,5 36: {5d12+6} de daño necrótico o de ácido (a elección de $).
+Toque paralizante | Paralyzing Touch: @c +13 1,5: {3d6+6 frío}, y el objetivo tiene el estado de paralizado hasta el principio del siguiente turno de $.
+!CONJ Int 21 nomat: A voluntad: *Cone of Cold*, *Detect Magic*, *Dispel Magic*, *Invisibility*, *Mage Hand*, *Prestidigitation* // 2/día cada uno: *Speak with Dead*, *Wall of Force* // 1/día cada uno: *Create Undead* (versión de nivel 8), *Disintegrate*, *Power Word Kill*
+[R]
+Magia protectora | Protective Magic: $$ lanza *Counterspell* o *Shield* %resp
+[L3]
+Teletransporte mortal | Deathly Teleport: $$ se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver, y todas las criaturas a 3 m o menos del espacio que ha abandonado reciben {3d12 necrótico}.
+Disolver | Dissolve: $$ realiza un ataque de estallido corrosivo.
+Presencia aterradora | Terrifying Presence: @s Sab 21, todas las criaturas en una emanación de 6 m que se origina en $. Fallo: {2d12 psíquico}, y el objetivo tiene el estado de asustado hasta el final de su siguiente turno. Fallo o éxito: $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+# Cría de dragón espiritual | Spirit Dragon Wyrmling
+Dragón | M | N
+16 3 8d8+16 | 9 m, excavar 6 m, volar 18 m
+15 12 15 14 11 14 | Des +3, Con +4
+hab: Percepción +2, Sigilo +3
+res: necrótico
+sen: visión ciega 3 m, visión en la oscuridad 18 m
+id: común, dracónico; telepatía 36 m
+vd: 2
+$ el dragón
+[A]
+Desgarrar | Rend: @c +4 1,5: {2d6+2 cortante} más {1d6 necrótico}.
+Aliento ruinoso (recarga 5–6) | Ruinous Breath (Recharge 5–6): @s Con 12, todas las criaturas en un cono de 4,5 m. Fallo: {3d8 necrótico}. ½
+Aliento distorsionador del tiempo | Time-Warping Breath: @s Sab 12, todas las criaturas en un cono de 4,5 m que no estén ya bajo los efectos de este aliento. Fallo: la velocidad del objetivo se reduce a la mitad, no puede llevar a cabo reacciones y, en su turno, solo puede llevar a cabo una acción o una acción adicional, no ambas. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente.
+
+# Dragón espiritual joven | Young Spirit Dragon
+Dragón | L | N
+17 4 16d10+64 | 12 m, excavar 9 m, volar 24 m
+19 13 19 17 14 16 | Des +4, Con +7
+hab: Percepción +5, Perspicacia +5, Sigilo +4
+res: necrótico
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: común, dracónico; telepatía 36 m
+vd: 8
+$ el dragón
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de desgarrar. Puede sustituir uno de ellos por un uso de Aliento distorsionador del tiempo.
+Desgarrar | Rend: @c +7 3: {3d6+4 cortante} más {2d6 necrótico}.
+Aliento ruinoso (recarga 5–6) | Ruinous Breath (Recharge 5–6): @s Con 15, todas las criaturas en un cono de 9 m. Fallo: {8d8 necrótico}. ½
+Aliento distorsionador del tiempo | Time-Warping Breath: @s Sab 15, todas las criaturas en un cono de 9 m que no estén ya bajo los efectos de este aliento. Fallo: la velocidad del objetivo se reduce a la mitad, no puede llevar a cabo reacciones y, en su turno, solo puede llevar a cabo una acción o una acción adicional, no ambas. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente.
+
+# Dragón espiritual adulto | Adult Spirit Dragon
+Dragón | H | N
+18 7 18d12+90 | 12 m, excavar 9 m, volar 24 m
+22 15 21 20 15 19 | Des +7, Con +10
+hab: Historia +10, Percepción +7, Perspicacia +7, Sigilo +7
+res: necrótico
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: común, dracónico; telepatía 36 m
+vd: 15
+$ el dragón
+[T]
+!RL 3/día o 4/día en la guarida
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de desgarrar. Puede sustituir uno de ellos por un uso de Aliento distorsionador del tiempo o de Lanzamiento de conjuros para lanzar *Thunderwave*.
+Desgarrar | Rend: @c +11 3: {2d8+6 cortante} más {2d6 necrótico}.
+Aliento ruinoso (recarga 5–6) | Ruinous Breath (Recharge 5–6): @s Con 18, todas las criaturas en un cono de 18 m. Fallo: {14d8 necrótico}. ½
+!CONJ Int 18 nocomp: A voluntad: *Detect Magic*, *Shapechange* (solo en forma de bestia o humanoide; no obtiene puntos de golpe temporales del conjuro ni necesita concentración o puntos de golpe temporales para mantenerlo), *Thunderwave* // 1/día: *Legend Lore* (como una acción)
+Aliento distorsionador del tiempo | Time-Warping Breath: @s Sab 18, todas las criaturas en un cono de 18 m que no estén ya bajo los efectos de este aliento. Fallo: la velocidad del objetivo se reduce a la mitad, no puede llevar a cabo reacciones y, en su turno, solo puede llevar a cabo una acción o una acción adicional, no ambas. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente.
+[L3/4]
+Abalanzarse | Pounce: $$ se mueve hasta la mitad de su velocidad y realiza un ataque de desgarrar.
+Onda demoledora | Shattering Wave: $$ usa Lanzamiento de conjuros para lanzar *Thunderwave*.
+Desenterrar ruinas | Unearth Ruins: $$ hace surgir mágicamente ruinas antiguas en un cilindro de 6 m de radio y 18 m de altura centrado en un punto que pueda ver a 36 m o menos. El suelo del cilindro se convierte en terreno difícil y las criaturas que estén en él cuando aparece sufren el siguiente efecto. @s Fue 18. Fallo: {2d4 contundente}, y el objetivo tiene el estado de derribado. Fallo o éxito: $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+# Dragón espiritual anciano | Ancient Spirit Dragon
+Dragón | G | N
+21 9 24d20+168 | 12 m, excavar 9 m, volar 24 m
+26 14 25 24 18 23 | Des +9, Con +14
+hab: Historia +14, Percepción +11, Perspicacia +11, Sigilo +9
+res: necrótico
+sen: visión ciega 18 m, visión en la oscuridad 36 m
+id: común, dracónico; telepatía 36 m
+vd: 22
+$ el dragón
+[T]
+!RL 4/día o 5/día en la guarida
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de desgarrar. Puede sustituir uno de ellos por un uso de Aliento distorsionador del tiempo o de Lanzamiento de conjuros para lanzar *Thunderwave* (versión de nivel 2).
+Desgarrar | Rend: @c +15 4,5: {2d10+8 cortante} más {2d8 necrótico}.
+Aliento ruinoso (recarga 5–6) | Ruinous Breath (Recharge 5–6): @s Con 22, todas las criaturas en un cono de 27 m. Fallo: {16d8 necrótico}. ½
+!CONJ Int 22 nocomp: A voluntad: *Detect Magic*, *Shapechange* (solo en forma de bestia o humanoide; no obtiene puntos de golpe temporales del conjuro ni necesita concentración o puntos de golpe temporales para mantenerlo), *Thunderwave* (versión de nivel 2) // 1/día cada uno: *Legend Lore* (como una acción), *Sequester*
+Aliento distorsionador del tiempo | Time-Warping Breath: @s Sab 22, todas las criaturas en un cono de 27 m que no estén ya bajo los efectos de este aliento. Fallo: la velocidad del objetivo se reduce a la mitad, no puede llevar a cabo reacciones y, en su turno, solo puede llevar a cabo una acción o una acción adicional, no ambas. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente.
+[L3/4]
+Abalanzarse | Pounce: $$ se mueve hasta la mitad de su velocidad y realiza un ataque de desgarrar.
+Onda demoledora | Shattering Wave: $$ usa Lanzamiento de conjuros para lanzar *Thunderwave* (versión de nivel 2).
+Desenterrar ruinas | Unearth Ruins: $$ hace surgir mágicamente ruinas antiguas en un cilindro de 6 m de radio y 18 m de altura centrado en un punto que pueda ver a 36 m o menos. El suelo del cilindro se convierte en terreno difícil y las criaturas que estén en él cuando aparece sufren el siguiente efecto. @s Fue 22. Fallo: {3d8 contundente}, y el objetivo tiene el estado de derribado. Fallo o éxito: $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+# Espora de Moander | Spore of Moander
+Planta | H | CE
+19 3 20d12+100 | 9 m, trepar 9 m
+22 9 20 4 10 6 | Fue +10, Con +9
+res: ácido, frío, relámpago
+inm: fuego, veneno; cansancio, cegado, derribado, ensordecido, envenenado, paralizado
+sen: visión ciega 36 m
+id: entiende el abisal, pero no puede hablar
+vd: 12
+$ la espora
+[T]
+Núcleo explosivo | Explosive Core: Cuando $ se ve sometida a daño de fuego, todas las criaturas en una emanación de 1,5 m que se origina en ella reciben {2d6 fuego}.
+Masa rodante | Rolling Mass: $$ no necesita gastar movimiento adicional para atravesar terreno difícil.
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques de zarcillo. También puede realizar dos ataques de zarcillo y usar Consumir una vez.
+Zarcillo | Tendril: @c +10 6: {1d10+6 perforante} más {3d6 ácido}. Si el objetivo es Grande o más pequeño, $ tira de él 1,5 m en línea recta hacia sí.
+Consumir | Consume: @s Fue 18, una criatura Grande o más pequeña a 1,5 m o menos. Fallo: $ arrastra al objetivo a su espacio, y este tiene el estado de agarrado (CD 16 para escapar). Hasta que termine el agarre, también tiene los estados de apresado y cegado, y recibe {5d6 ácido} al principio de cada uno de los turnos de $. Cuando $ se mueve, el objetivo agarrado se mueve con ella sin costarle movimiento adicional. Puede tener agarradas a la vez a una criatura Grande o hasta a nueve criaturas Medianas o más pequeñas.
+
+# Doncella cisne | Swanmay
+Feérico | M | NG
+14 4 11d8+22 | 9 m, volar 12 m (solo en forma de cisne)
+10 18 14 10 16 15 | Con +4, Sab +5
+hab: Naturaleza +4, Percepción +5
+eq: arco largo, cimitarra
+id: común, silvano
+vd: 3
+$ la doncella cisne
+[T]
+Pasar volando (solo en forma de cisne) | Flyby (Swan Form Only): $$ no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de arco largo, cimitarra y pico.
+Pico (solo en forma de cisne) | Beak (Swan Form Only): @c +6 1,5: {1d6+4 perforante}. %D Grande
+Cimitarra (solo en forma humanoide) | Scimitar (Humanoid Form Only): @c +6 1,5: {2d6+4 cortante}.
+Arco largo (solo en forma humanoide) | Longbow (Humanoid Form Only): @d +6 45/180: {2d8+4 perforante}.
+Lanzamiento de conjuros | Spellcasting: $$ lanza uno de los siguientes conjuros, que no requiere componentes somáticos ni materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13): // A voluntad: *Druidcraft*, *Speak with Animals* (solo en forma de cisne) // 1/día cada uno: *Animal Friendship*, *Beast Sense*, *Spike Growth*
+[B]
+Cambiar de forma | Shape-Shift: $$ se transforma en un cisne Pequeño o recupera su verdadera forma humanoide. Su perfil es el mismo en todas las formas, salvo donde se indica. El equipo que lleve no se transforma.
+
+# Valindra Shadowmantle | Valindra Shadowmantle
+Muerto viviente (mago) | M | NE
+20 17 42d8+126 | 9 m
+11 16 16 21 14 16 | Des +10, Con +10, Int +12, Sab +9
+hab: Conocimiento arcano +19, Historia +12, Percepción +9, Perspicacia +9
+res: frío, relámpago
+inm: necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado
+eq: bolsa de componentes
+sen: visión verdadera 36 m
+id: todos
+vd: 21
+$ Valindra
+[T]
+!RL 4/día o 5/día en la guarida
+Gema espiritual | Spirit Gem: Si es destruida, $ se vuelve a formar tras 1d10 días, siempre que su gema espiritual esté intacta, y revive con todos sus puntos de golpe. El nuevo cuerpo aparece en un espacio sin ocupar dentro de su guarida.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de estallido sobrenatural y toque paralizante. Puede sustituir dos de ellos por un uso de Lanzamiento de conjuros para lanzar *Lightning Bolt* (versión de nivel 5).
+Estallido sobrenatural | Eldritch Burst: @x +12 1,5 36: {4d12+5 fuerza}.
+Toque paralizante | Paralyzing Touch: @c +12 1,5: {2d8+5 frío}, y el objetivo tiene el estado de paralizado hasta el principio del siguiente turno de $.
+Presa mortal (recarga 5–6) | Deathly Grasp (Recharge 5–6): @s Des 20, todas las criaturas en una emanación de 9 m que se origina en $. Primer fallo: {6d12 fuerza}, y el objetivo tiene el estado de apresado. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente. Fallos posteriores: {6d12 necrótico}, y $ obtiene 20 puntos de golpe temporales.
+!CONJ Int 20: A voluntad: *Detect Magic*, *Detect Thoughts*, *Dispel Magic*, *Fly*, *Invisibility*, *Lightning Bolt* (versión de nivel 5), *Mage Hand*, *Prestidigitation* // 2/día cada uno: *Animate Dead*, *Plane Shift* // 1/día cada uno: *Cone of Cold* (versión de nivel 8), *Finger of Death*, *Power Word Kill*, *Scrying*
+[B]
+Disfraz ilusorio | Illusory Disguise: $$ lanza *Disguise Self* usando la misma aptitud mágica que para su lanzamiento de conjuros. El conjuro dura hasta que le queden 30 puntos de golpe o menos o use su acción legendaria Mirada desgarradora. Las pruebas de Inteligencia (Investigación) para descubrir su verdadero aspecto tienen desventaja.
+[R]
+Magia protectora | Protective Magic: $$ lanza *Counterspell* o *Shield* %resp
+[L3/4]
+Perturbar la vida | Disrupt Life: @s Con 20, todas las criaturas que no sean muertos vivientes en una emanación de 6 m que se origina en $. Fallo: {6d6 necrótico}. ½ Fallo o éxito: $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+Salto sobrenatural | Eldritch Jaunt: $$ realiza un ataque de estallido sobrenatural. Antes o después del ataque, puede teletransportarse hasta 6 m a un espacio sin ocupar que pueda ver.
+Mirada desgarradora | Life-Rending Gaze: @s Sab 20, una criatura que $ pueda ver a 9 m o menos. Fallo: {4d10 necrótico}, y el objetivo tiene el estado de asustado hasta el final de su siguiente turno. Éxito: solo la mitad del daño.
+
+# Hombre guiverno | Werewyvern
+Dragón (licántropo) | M | CE
+16 5 16d8+80 | 9 m, volar 12 m (solo en forma de guiverno o híbrida)
+19 15 20 10 12 12 | Des +5, Sab +4
+hab: Percepción +4, Sigilo +5
+eq: jabalinas (6)
+sen: visión en la oscuridad 36 m
+id: común, dracónico (no puede hablar en forma de guiverno)
+vd: 8
+$ el hombre guiverno
+[T]
+Pasar volando (solo en forma de guiverno o híbrida) | Flyby (Wyvern or Hybrid Form Only): $$ no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de desgarrar y jabalina. Puede sustituir uno de ellos por un ataque de aguijón.
+Jabalina (solo en forma humanoide o híbrida) | Javelin (Humanoid or Hybrid Form Only): @x +7 1,5 9/36: {4d6+4 perforante}.
+Desgarrar | Rend: @c +7 1,5: {4d6+4 cortante}.
+Aguijón (solo en forma de guiverno o híbrida) | Stinger (Wyvern or Hybrid Form Only): @c +7 1,5: {1d6+4 perforante} más {3d10 veneno}, y el objetivo tiene el estado de envenenado hasta el principio del siguiente turno de $. Si el objetivo es un humanoide, sufre además el siguiente efecto. @s Con 16. Fallo: queda maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en vez de ello se convierte en un hombre guiverno bajo el control del DM con 20 puntos de golpe. Éxito: es inmune a la maldición de este hombre guiverno durante 24 horas.
+[B]
+Cambiar de forma | Shape-Shift: $$ se transforma en un híbrido Mediano de guiverno y humanoide o en un guiverno Grande, o recupera su verdadera forma humanoide. Su perfil es el mismo en todas las formas, salvo el tamaño. El equipo que lleve no se transforma.
+
+# Soldado zhentilar | Zhentilar Soldier
+Humanoide | MS | LE
+13 2 4d8+4 | 9 m
+14 14 13 10 11 11 | Des +4, Con +3
+hab: Acrobacias +4, Atletismo +4
+eq: armadura de cuero, espada corta, pistola
+id: común
+vd: 1
+$ el zhentilar
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de espada corta y pistola. Puede sustituir uno de ellos por un uso de Derribar.
+Espada corta | Shortsword: @c +4 1,5: {1d6+2 perforante} más {1d4 veneno}.
+Pistola | Pistol: @d +4 24/96: {1d10+2 perforante}.
+Derribar | Knock Down: @s Fue 12, una criatura que $ pueda ver a 1,5 m o menos. Fallo: {1d4+2 contundente}. %D Mediano
+
+# Paladín zhentilar de Bane | Zhentilar Paladin of Bane
+Humanoide | MS | LE
+18 0 9d8+18 | 9 m
+16 11 14 12 13 17 | Fue +5, Car +5
+hab: Atletismo +5, Intimidación +5, Religión +3
+eq: armadura de placas
+id: común
+vd: 4
+$ el zhentilar
+[T]
+Aura de pavor | Aura of Dread: La velocidad de las criaturas en una emanación de 3 m que se origina en $ se reduce a la mitad mientras estén en ella. $$ puede designar criaturas a las que el aura no afecte.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de hoja funesta y rayo opresor. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros.
+Hoja funesta | Dooming Blade: @c +5 1,5: {1d8+3 contundente} más {2d6 necrótico}.
+Rayo opresor | Oppressive Ray: @d +5 27: {3d10 psíquico}.
+!CONJ Car 13: 1/día cada uno: *Command*, *Fear*
+
+# Zlan | Zlan
+Muerto viviente (mago) | H | CE
+18 7 19d12+76 | 9 m
+20 12 19 21 18 14 | Des +7, Con +10, Int +11, Sab +10
+hab: Conocimiento arcano +17, Historia +11, Percepción +10
+res: necrótico, relámpago
+inm: frío, veneno; asustado, cansancio, envenenado, hechizado, paralizado
+sen: visión verdadera 36 m
+id: todos
+vd: 18
+$ Zlan
+[T]
+Sentir la chardalyn | Chardalyn Sense: $$ percibe las emociones de cualquiera que toque un trozo de chardalyn a 160 km o menos de él.
+!RL 3/día
+!RM
+El siguiente de los siete (6/año) | Next of the Seven (6/Year): Si $ muere a 160 km o menos de un trozo de chardalyn de al menos 10 cm de largo, se vuelve a formar a partir de él tras 1d10 días y recupera todos sus puntos de golpe. El nuevo cuerpo aparece en el espacio sin ocupar más cercano al trozo de chardalyn, y la mente de otro de los liches toma el control psíquico del cuerpo.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de descarga desconcertante y golpetazo. Puede sustituir dos de ellos por un uso de Lanzamiento de conjuros.
+Golpetazo | Slam: @c +11 3: {3d4+5 contundente} más {4d10 necrótico}.
+Descarga desconcertante | Bewildering Bolt: @d +11 36: {4d10+5 psíquico}, y el objetivo tiene el estado de hechizado hasta el final de su siguiente turno.
+!CONJ Int 19 nomat: A voluntad: *Detect Magic*, *Detect Thoughts*, *Dispel Magic*, *Mage Hand*, *Message* // 2/día cada uno: *Dimension Door*, *Fly*, *Scrying* // 1/día cada uno: *Befuddlement*, *Disintegrate*
+[R]
+Contrahechizo | Counterspell: $$ lanza *Counterspell* %resp
+[L3]
+Represalia | Retaliation: $$ realiza un ataque de descarga desconcertante o de golpetazo.
+Avivar la paranoia | Stoke Paranoia: @s Sab 19, una criatura que $ pueda ver a 9 m o menos (con desventaja si sostiene o lleva puesta chardalyn). Fallo: {6d8 psíquico}, y el objetivo tiene el estado de hechizado durante 1 minuto o hasta que $ muera. Mientras esté hechizado, no actúa como aliado de ninguna criatura. Éxito: solo la mitad del daño. Fallo o éxito: $$ no puede volver a realizar esta acción hasta el principio de su siguiente turno.

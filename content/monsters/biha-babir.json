@@ -1,0 +1,187 @@
+{
+  "id": "monster-biha-babir",
+  "slug": "biha-babir",
+  "name": {
+    "es": "Biha Babir",
+    "en": "Biha Babir"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Elemental (genio)",
+    "en": "Elemental (Genie)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "229 (17d10 + 136)",
+  "initiative": "+9 (19)",
+  "speed": {
+    "es": "9 m, nadar 27 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 12,
+    "con": 26,
+    "int": 18,
+    "wis": 17,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +7, Car +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +9, Percepción +7, Perspicacia +7, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, frío, relámpago",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, primordial (acuano)",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "Biha Babir puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Recuperación elemental",
+        "en": "Elemental Restoration"
+      },
+      "description": {
+        "es": "Si Biha Babir muere fuera del Plano Elemental del Agua, su cuerpo se disuelve en salmuera, obtiene un cuerpo nuevo tras 1d4 días y revive con todos sus puntos de golpe en algún lugar del Plano del Agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Biha Babir puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Deseos",
+        "en": "Wishes"
+      },
+      "description": {
+        "es": "Biha Babir conoce el conjuro deseo, pero solo puede lanzarlo en nombre de una criatura que no sea un genio y que le comunique un deseo de forma que lo entienda. Al hacerlo no sufre el estrés del conjuro. Tras lanzarlo tres veces, no puede volver a hacerlo durante 365 días.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Biha Babir realiza dos ataques de estallido marino. Puede sustituir uno de ellos por un ataque de cola.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido marino",
+        "en": "Marine Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +10, alcance 1,5 m o 18 m a distancia. Acierto: 17 (2d10 + 6) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cola (solo en forma de marid)",
+        "en": "Tail (Marid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 4,5 m. Acierto: 13 (2d6 + 6) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Biha Babir lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: crear o destruir agua, detectar magia, imagen mayor\n2/día cada uno: controlar agua (solo inundación, dividir las aguas o redirigir la corriente), disipar magia, invisibilidad\n1/día cada uno: controlar el clima, desplazamiento entre planos",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Forma fluida",
+        "en": "Fluid Form"
+      },
+      "description": {
+        "es": "Biha Babir adopta la apariencia de una bestia o un humanoide Mediano o más pequeño y conserva su perfil, salvo el tamaño, o recupera su verdadera forma de marid.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Biha Babir puede emplear un uso para llevar a cabo una de las siguientes acciones. Biha Babir recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido brumoso",
+        "en": "Misty Burst"
+      },
+      "description": {
+        "es": "Biha Babir se teletransporta a un espacio sin ocupar que pueda ver a 9 m o menos y realiza un ataque de estallido marino.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Remolino",
+        "en": "Whirlpool"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 18, todas las criaturas en una emanación de 9 m que se origina en Biha Babir. Fallo: 10 (3d6) de daño de fuerza, y tira del objetivo 4,5 m en línea recta hacia ella. Éxito: solo la mitad del daño. Fallo o éxito: Biha Babir no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "faerun"
+}

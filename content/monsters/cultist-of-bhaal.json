@@ -1,0 +1,105 @@
+{
+  "id": "monster-cultist-of-bhaal",
+  "slug": "cultist-of-bhaal",
+  "name": {
+    "es": "Sectario de Bhaal",
+    "en": "Cultist of Bhaal"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "144 (17d8 + 68)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 19,
+    "con": 18,
+    "int": 15,
+    "wis": 17,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Des +7, Int +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +6, Sigilo +7",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado, símbolo sagrado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Determinación sangrienta",
+        "en": "Blood-Soaked Resolve"
+      },
+      "description": {
+        "es": "Mientras esté maltrecho, el sectario tiene ventaja en las tiradas de salvación.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El sectario realiza tres ataques de hoja maldita. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja maldita",
+        "en": "Cursed Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 6/24 m a distancia. Acierto: 14 (3d6 + 4) de daño cortante. El sectario tiene ventaja en la tirada de ataque si al objetivo le faltan puntos de golpe. Acierto o fallo: la hoja vuelve mágicamente a la mano del sectario justo después de un ataque a distancia.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El sectario lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 14):\n2/día: clavo mental\n1/día cada uno: puerta dimensional, engañar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

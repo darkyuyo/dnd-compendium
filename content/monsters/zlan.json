@@ -1,0 +1,191 @@
+{
+  "id": "monster-zlan",
+  "slug": "zlan",
+  "name": {
+    "es": "Zlan",
+    "en": "Zlan"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Muerto viviente (mago)",
+    "en": "Undead (Wizard)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "199 (19d12 + 76)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 12,
+    "con": 19,
+    "int": 21,
+    "wis": 18,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +10, Int +11, Sab +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +17, Historia +11, Percepción +10",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Frío, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Todos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 20",
+    "en": ""
+  },
+  "challengeRating": "18",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Sentir la chardalyn",
+        "en": "Chardalyn Sense"
+      },
+      "description": {
+        "es": "Zlan percibe las emociones de cualquiera que toque un trozo de chardalyn a 160 km o menos de él.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Zlan puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Zlan tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "El siguiente de los siete (6/año)",
+        "en": "Next of the Seven (6/Year)"
+      },
+      "description": {
+        "es": "Si Zlan muere a 160 km o menos de un trozo de chardalyn de al menos 10 cm de largo, se vuelve a formar a partir de él tras 1d10 días y recupera todos sus puntos de golpe. El nuevo cuerpo aparece en el espacio sin ocupar más cercano al trozo de chardalyn, y la mente de otro de los liches toma el control psíquico del cuerpo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Zlan realiza tres ataques con cualquier combinación de descarga desconcertante y golpetazo. Puede sustituir dos de ellos por un uso de Lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpetazo",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 3 m. Acierto: 12 (3d4 + 5) de daño contundente más 22 (4d10) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga desconcertante",
+        "en": "Bewildering Bolt"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +11, alcance 36 m. Acierto: 27 (4d10 + 5) de daño psíquico, y el objetivo tiene el estado de hechizado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Zlan lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 19):\nA voluntad: detectar magia, detectar pensamientos, disipar magia, mano de mago, mensaje\n2/día cada uno: puerta dimensional, volar, escudriñar\n1/día cada uno: ofuscación, desintegrar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Contrahechizo",
+        "en": "Counterspell"
+      },
+      "description": {
+        "es": "Zlan lanza contrahechizo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Zlan puede emplear un uso para llevar a cabo una de las siguientes acciones. Zlan recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Represalia",
+        "en": "Retaliation"
+      },
+      "description": {
+        "es": "Zlan realiza un ataque de descarga desconcertante o de golpetazo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Avivar la paranoia",
+        "en": "Stoke Paranoia"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 19, una criatura que Zlan pueda ver a 9 m o menos (con desventaja si sostiene o lleva puesta chardalyn). Fallo: 27 (6d8) de daño psíquico, y el objetivo tiene el estado de hechizado durante 1 minuto o hasta que Zlan muera. Mientras esté hechizado, no actúa como aliado de ninguna criatura. Éxito: solo la mitad del daño. Fallo o éxito: Zlan no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "faerun"
+}

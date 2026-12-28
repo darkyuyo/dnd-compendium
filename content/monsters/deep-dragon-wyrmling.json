@@ -1,0 +1,88 @@
+{
+  "id": "monster-deep-dragon-wyrmling",
+  "slug": "deep-dragon-wyrmling",
+  "name": {
+    "es": "Cría de dragón de las profundidades",
+    "en": "Deep Dragon Wyrmling"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "27 (5d8 + 5)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, excavar 4,5 m, nadar 9 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 11,
+    "con": 12,
+    "int": 11,
+    "wis": 12,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Des +2, Sab +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Psíquico, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Dracónico",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de pesadilla (recarga 5–6)",
+        "en": "Nightmare Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 11, todas las criaturas en un cono de 4,5 m. Fallo: 7 (2d6) de daño psíquico, y el objetivo tiene el estado de asustado hasta el final del siguiente turno del dragón. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "monster-cultist-of-bane",
+  "slug": "cultist-of-bane",
+  "name": {
+    "es": "Sectario de Bane",
+    "en": "Cultist of Bane"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "142 (19d8 + 57)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 16,
+    "int": 13,
+    "wis": 19,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Con +7, Sab +8, Car +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +6, Percepción +8",
+    "en": ""
+  },
+  "gear": {
+    "es": "Coraza, símbolo sagrado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Superviviente tenaz",
+        "en": "Determined Survivor"
+      },
+      "description": {
+        "es": "El sectario recupera 10 puntos de golpe al principio de cada uno de sus turnos si está maltrecho y le queda al menos 1 punto de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El sectario realiza tres ataques con cualquier combinación de guantelete y estallido opresor. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar dominar persona, si lo tiene disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Guantelete",
+        "en": "Gauntlet"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 17 (3d8 + 4) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido opresor",
+        "en": "Oppressive Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +8, alcance 36 m. Acierto: 16 (2d10 + 5) de daño psíquico, y el objetivo no puede llevar a cabo reacciones hasta el principio del siguiente turno del sectario.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El sectario lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 16):\n2/día cada uno: calmar emociones, detectar pensamientos\n1/día: dominar persona",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Contraataque",
+        "en": "Counterattack"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta al sectario. Respuesta: el sectario realiza un ataque de guantelete o de estallido opresor contra la criatura que lo ha provocado.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "faerun"
+}

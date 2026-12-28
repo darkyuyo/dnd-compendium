@@ -1,5 +1,5 @@
 /** Supplement books that get a visible badge and notice (the core books get none). */
-export const EXTRA_SOURCES = ["ravenloft", "multiverso", "eberron"] as const;
+export const EXTRA_SOURCES = ["ravenloft", "multiverso", "eberron", "faerun"] as const;
 export type ExtraSource = (typeof EXTRA_SOURCES)[number];
 
 export function isExtraSource(source: string): source is ExtraSource {
@@ -19,6 +19,10 @@ export const SOURCE_STYLES: Record<ExtraSource, { badge: string; notice: string 
   eberron: {
     badge: "border-[#8a5a14]/40 bg-[#f8ecd2] text-[#6b430b]",
     notice: "border-[#8a5a14]/25 bg-[#fbf3e1] text-[#6b430b]",
+  },
+  faerun: {
+    badge: "border-[#2f5d3a]/40 bg-[#e3f0e5] text-[#234a2d]",
+    notice: "border-[#2f5d3a]/25 bg-[#edf5ee] text-[#234a2d]",
   },
 };
 

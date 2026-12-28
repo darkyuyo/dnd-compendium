@@ -1,0 +1,186 @@
+{
+  "id": "monster-sammaster-dracolich-form",
+  "slug": "sammaster-dracolich-form",
+  "name": {
+    "es": "Sammaster (forma de dracoliche)",
+    "en": "Sammaster (Dracolich Form)"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "276 (24d12 + 120)",
+  "initiative": "+14 (24)",
+  "speed": {
+    "es": "12 m, excavar 9 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 25,
+    "dex": 10,
+    "con": 21,
+    "int": 23,
+    "wis": 15,
+    "cha": 21
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +12, Int +13, Sab +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +20, Historia +13, Percepción +16",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Ácido, necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, infernal",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 26",
+    "en": ""
+  },
+  "challengeRating": "22",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Sammaster puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Supresión vital",
+        "en": "Life Suppression"
+      },
+      "description": {
+        "es": "Las criaturas situadas a 18 m o menos de Sammaster no pueden recuperar puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Sammaster tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Gema del alma",
+        "en": "Soul Gem"
+      },
+      "description": {
+        "es": "El corazón de dracoliche de Sammaster es una gema mágica que contiene su alma. No se puede dañar ni extraer hasta que sus puntos de golpe se reduzcan a 0.\nSi eso ocurre, su forma de dracoliche se deshace en polvo. Tras 1d10 días, aparece en un espacio sin ocupar a 1,5 m o menos de la gema, si aún existe, con el perfil de Sammaster (forma de liche).\nLa gema es un objeto Diminuto con CA 20, 50 puntos de golpe e inmunidad al daño de ácido, necrótico, de veneno y psíquico. Recupera todos sus puntos de golpe al final de cada turno, pero se convierte en polvo si se reducen a 0.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Sammaster realiza tres ataques de desgarrar. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros para lanzar marchitar o rayo nauseabundo (versión de nivel 6).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 3 m. Acierto: 18 (2d10 + 7) de daño cortante más 18 (4d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento corrosivo (recarga 5–6)",
+        "en": "Corroding Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 20, todas las criaturas en un cono de 27 m. Fallo: 52 (8d12) de daño necrótico o de ácido (a elección de Sammaster). Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Sammaster lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 21, +13 a acertar con ataques de conjuro):\nA voluntad: marchitar, detectar magia, disipar magia, mano de mago, prestidigitación, rayo nauseabundo (versión de nivel 6)\n2/día cada uno: puerta dimensional, hablar con los muertos\n1/día cada uno: crear muerto viviente (versión de nivel 8), palabra de poder: matar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Sammaster puede emplear un uso para llevar a cabo una de las siguientes acciones. Sammaster recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "Sammaster se mueve hasta la mitad de su velocidad y realiza un ataque de desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo nauseabundo",
+        "en": "Sickening Ray"
+      },
+      "description": {
+        "es": "Sammaster usa Lanzamiento de conjuros para lanzar rayo nauseabundo (versión de nivel 6).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia aterradora",
+        "en": "Terrifying Presence"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 21, todas las criaturas en una emanación de 6 m que se origina en Sammaster. Fallo: 13 (2d12) de daño psíquico, y el objetivo tiene el estado de asustado hasta el final de su siguiente turno. Fallo o éxito: Sammaster no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "faerun"
+}

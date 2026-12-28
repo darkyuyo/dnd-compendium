@@ -39,6 +39,7 @@
     "guides": "Guías",
     "menu": "Menú",
     "eberron": "Eberron",
+    "faerun": "Faerûn",
     "dmGuide": "Guía del DM",
     "magicItems": "Objetos mágicos"
   },
@@ -452,7 +453,10 @@
     "dmg2024": "Guía del Dungeon Master (2024)",
     "eberron": "Eberron: Forge of the Artificer",
     "eberronShort": "Eberron",
-    "eberronNotice": "Contenido de Eberron: Forge of the Artificer. Traducción no oficial al español."
+    "eberronNotice": "Contenido de Eberron: Forge of the Artificer. Traducción no oficial al español.",
+    "faerun": "Forgotten Realms: Adventures in Faerûn",
+    "faerunShort": "Faerûn",
+    "faerunNotice": "Contenido de Forgotten Realms: Adventures in Faerûn. Traducción no oficial al español."
   },
   "ravenloft": {
     "title": "Dominios del Terror",
@@ -471,6 +475,11 @@
     "title": "Eberron",
     "subtitle": "Marcas del dragón, casas, campañas y aeronaves.",
     "notice": "Resumen propio de Eberron: Forge of the Artificer. Las páginas de campaña destripan villanos y secretos: son para el DM."
+  },
+  "faerun": {
+    "title": "Faerûn",
+    "subtitle": "Los Valles, el Valle del Viento Helado, Calimshan, las Moonshae y Puerta de Baldur.",
+    "notice": "Resumen propio de Forgotten Realms: Adventures in Faerûn. Destripa villanos y secretos: es para el DM."
   },
   "magicItems": {
     "title": "Objetos mágicos",

@@ -1,0 +1,137 @@
+{
+  "id": "monster-phaerimm-agent",
+  "slug": "phaerimm-agent",
+  "name": {
+    "es": "Agente phaerimm",
+    "en": "Phaerimm Agent"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "123 (19d10 + 19)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "3 m, volar 12 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 18,
+    "con": 12,
+    "int": 17,
+    "wis": 16,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Con +4, Int +6, Sab +6, Car +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +9, Percepción +6, Perspicacia +6",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende el común y el habla profunda, pero no puede hablar; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El phaerimm tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El phaerimm realiza tres ataques con cualquier combinación de aguijón pavoroso y rayo distorsionador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón pavoroso",
+        "en": "Dread Stinger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño perforante más 13 (2d12) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo distorsionador",
+        "en": "Mindwarp Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 36 m. Acierto: 13 (2d8 + 4) de daño psíquico, y el objetivo tiene el estado de hechizado hasta el principio del siguiente turno del phaerimm.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El phaerimm lanza uno de los siguientes conjuros, que no requiere componentes y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: detectar magia, detectar pensamientos, mano de mago\n1/día cada uno: clarividencia, imagen mayor, estática sináptica",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": "Teleport"
+      },
+      "description": {
+        "es": "El phaerimm se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora (3/día)",
+        "en": "Protective Magic (3/Day)"
+      },
+      "description": {
+        "es": "El phaerimm lanza contrahechizo o escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "faerun"
+}

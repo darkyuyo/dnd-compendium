@@ -1,0 +1,116 @@
+{
+  "id": "monster-nimblewright-guard",
+  "slug": "nimblewright-guard",
+  "name": {
+    "es": "Guardia autómata ágil",
+    "en": "Nimblewright Guard"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "67 (9d8 + 27)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 18,
+    "con": 16,
+    "int": 8,
+    "wis": 12,
+    "cha": 6
+  },
+  "savingThrows": {
+    "es": "Des +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +6, Percepción +3",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende el común y otro idioma, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": "Evasion"
+      },
+      "description": {
+        "es": "Si un efecto permite al autómata hacer una tirada de salvación de Destreza para sufrir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El autómata realiza tres ataques con cualquier combinación de cimitarra y ballesta mecánica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": "Scimitar"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta mecánica",
+        "en": "Clockwork Crossbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +6, alcance 24/96 m. Acierto: 8 (1d8 + 4) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": "Parry"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque cuerpo a cuerpo acierta al autómata mientras sostiene un arma. Respuesta: el autómata suma 2 a su CA contra ese ataque, lo que puede hacer que falle.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "faerun"
+}

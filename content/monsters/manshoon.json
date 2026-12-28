@@ -1,0 +1,131 @@
+{
+  "id": "monster-manshoon",
+  "slug": "manshoon",
+  "name": {
+    "es": "Manshoon",
+    "en": "Manshoon"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano, mago)",
+    "en": "Humanoid (Human, Wizard)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "214 (33d8 + 66)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 14,
+    "int": 23,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Int +11, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +11, Historia +11, Perspicacia +7",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Psíquico; hechizado (con *mente en blanco*)",
+    "en": ""
+  },
+  "gear": {
+    "es": "Bolsa de componentes",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, infernal, infracomún",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Manshoon tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Manshoon realiza tres ataques de estallido arcano. Puede sustituir dos de ellos por un uso de Lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido arcano",
+        "en": "Arcane Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +11, alcance 1,5 m o 36 m a distancia. Acierto: 32 (4d12 + 6) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Manshoon lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 19):\nA voluntad: detectar magia, detectar pensamientos, luz, relámpago (versión de nivel 4), armadura de mago (incluida en la CA), mano de mago, prestidigitación\n2/día cada uno: escudriñar, recado, muro de fuerza\n1/día cada uno: ofuscación, clon, dedo de la muerte, mente en blanco (lanzado antes del combate), simulacro",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso brumoso",
+        "en": "Misty Step"
+      },
+      "description": {
+        "es": "Manshoon lanza paso brumoso usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora",
+        "en": "Protective Magic"
+      },
+      "description": {
+        "es": "Manshoon lanza contrahechizo o escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "faerun"
+}

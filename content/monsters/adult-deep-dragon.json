@@ -1,0 +1,151 @@
+{
+  "id": "monster-adult-deep-dragon",
+  "slug": "adult-deep-dragon",
+  "name": {
+    "es": "Dragón de las profundidades adulto",
+    "en": "Adult Deep Dragon"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "161 (17d12 + 51)",
+  "initiative": "+10 (20)",
+  "speed": {
+    "es": "12 m, excavar 9 m, nadar 12 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 14,
+    "con": 17,
+    "int": 16,
+    "wis": 16,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +11, Sigilo +10",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Psíquico, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, infracomún",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 45 m; Percepción pasiva 21",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Acierto: 14 (2d8 + 5) de daño cortante más 5 (1d10) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de pesadilla (recarga 5–6)",
+        "en": "Nightmare Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 15, todas las criaturas en un cono de 9 m. Fallo: 38 (7d10) de daño psíquico, y el objetivo tiene el estado de asustado hasta el final del siguiente turno del dragón. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El dragón adopta la forma de un humanoide o una bestia de tamaño Pequeño o Mediano, o recupera su verdadera forma. Su perfil es el mismo en todas las formas, salvo el tamaño. El equipo que lleve no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Salva de esporas",
+        "en": "Spore Salvo"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 15, una criatura que el dragón pueda ver a 9 m o menos. Fallo: 13 (3d8) de daño de veneno, y el objetivo tiene el estado de envenenado. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente. Fallo o éxito: El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "faerun"
+}

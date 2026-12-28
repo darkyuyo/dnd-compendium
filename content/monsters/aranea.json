@@ -1,0 +1,142 @@
+{
+  "id": "monster-aranea",
+  "slug": "aranea",
+  "name": {
+    "es": "Aranea",
+    "en": "Aranea"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "66 (12d8 + 12)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, trepar 9 m (solo en forma de araña o híbrida)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 17,
+    "con": 12,
+    "int": 12,
+    "wis": 10,
+    "cha": 15
+  },
+  "skills": {
+    "es": "Percepción +2, Sigilo +5",
+    "en": ""
+  },
+  "gear": {
+    "es": "Honda",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Trepar cual arácnido (solo en forma híbrida o de araña)",
+        "en": "Spider Climb (Hybrid or Spider Form Only)"
+      },
+      "description": {
+        "es": "La aranea puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Caminar por telarañas",
+        "en": "Web Walker"
+      },
+      "description": {
+        "es": "La aranea ignora todas las restricciones de movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La aranea realiza dos ataques con cualquier combinación de mordisco, golpetazo y honda.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo en forma híbrida o de araña)",
+        "en": "Bite (Hybrid or Spider Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño perforante más 2 (1d4) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpetazo",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Honda (solo en forma humanoide o híbrida)",
+        "en": "Sling (Humanoid or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 9/36 m. Acierto: 8 (2d4 + 3) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "La aranea lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12):\nA voluntad: amistad, imagen silenciosa\n1/día: inmovilizar persona",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "La aranea adopta una forma humanoide o una híbrida de humanoide y araña, o recupera su verdadera forma de araña. Su perfil es el mismo en todas las formas, salvo donde se indica. El equipo que lleve no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

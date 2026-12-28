@@ -1,0 +1,136 @@
+{
+  "id": "monster-swanmay",
+  "slug": "swanmay",
+  "name": {
+    "es": "Doncella cisne",
+    "en": "Swanmay"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 14,
+  "hitPoints": "71 (11d8 + 22)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m, volar 12 m (solo en forma de cisne)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 18,
+    "con": 14,
+    "int": 10,
+    "wis": 16,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Con +4, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Naturaleza +4, Percepción +5",
+    "en": ""
+  },
+  "gear": {
+    "es": "Arco largo, cimitarra",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Pasar volando (solo en forma de cisne)",
+        "en": "Flyby (Swan Form Only)"
+      },
+      "description": {
+        "es": "La doncella cisne no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La doncella cisne realiza dos ataques con cualquier combinación de arco largo, cimitarra y pico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pico (solo en forma de cisne)",
+        "en": "Beak (Swan Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra (solo en forma humanoide)",
+        "en": "Scimitar (Humanoid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 11 (2d6 + 4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo (solo en forma humanoide)",
+        "en": "Longbow (Humanoid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +6, alcance 45/180 m. Acierto: 13 (2d8 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "La doncella cisne lanza uno de los siguientes conjuros, que no requiere componentes somáticos ni materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: saber druídico, hablar con los animales (solo en forma de cisne)\n1/día cada uno: encantar animal, sentidos de la bestia, crecimiento espinoso",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "La doncella cisne se transforma en un cisne Pequeño o recupera su verdadera forma humanoide. Su perfil es el mismo en todas las formas, salvo donde se indica. El equipo que lleve no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

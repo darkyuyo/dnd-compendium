@@ -1,0 +1,104 @@
+{
+  "id": "monster-zhentilar-soldier",
+  "slug": "zhentilar-soldier",
+  "name": {
+    "es": "Soldado zhentilar",
+    "en": "Zhentilar Soldier"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "22 (4d8 + 4)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 14,
+    "con": 13,
+    "int": 10,
+    "wis": 11,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Des +4, Con +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +4, Atletismo +4",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero, espada corta, pistola",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El zhentilar realiza dos ataques con cualquier combinación de espada corta y pistola. Puede sustituir uno de ellos por un uso de Derribar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": "Shortsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño perforante más 2 (1d4) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pistola",
+        "en": "Pistol"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 24/96 m. Acierto: 7 (1d10 + 2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Derribar",
+        "en": "Knock Down"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 12, una criatura que el zhentilar pueda ver a 1,5 m o menos. Fallo: 4 (1d4 + 2) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

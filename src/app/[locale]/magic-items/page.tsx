@@ -3,6 +3,7 @@ import { FilteredList } from "@/components/FilteredList";
 import { PageHeader } from "@/components/ui";
 import type { Locale } from "@/i18n/routing";
 import { getMagicItems } from "@/lib/content";
+import { contentImage } from "@/lib/contentImages";
 import { t } from "@/lib/localized";
 import { sourceBadge } from "@/lib/sources";
 import { MAGIC_ITEM_CATEGORIES, MAGIC_ITEM_RARITIES } from "@/lib/types";
@@ -27,6 +28,7 @@ export default async function MagicItemsPage({ params }: Props) {
       .filter(Boolean)
       .join(" · "),
     href: `/magic-items/${item.slug}`,
+    image: contentImage("magic-items", item.slug)?.src,
     ...sourceBadge(messages, item.source),
     filterValues: {
       rarity: item.rarity,
@@ -47,6 +49,7 @@ export default async function MagicItemsPage({ params }: Props) {
       />
       <FilteredList
         items={items}
+        imageStyle="thumb"
         searchPlaceholder={messages("common.search")}
         allLabel={messages("common.all")}
         noResults={messages("common.noResults")}

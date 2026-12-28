@@ -1,9 +1,10 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { RichText } from "@/components/RichText";
-import { DetailPage, SourceBadge, SourceNotice, StatGrid } from "@/components/ui";
+import { ContentFigure, DetailPage, SourceBadge, SourceNotice, StatGrid } from "@/components/ui";
 import type { Locale } from "@/i18n/routing";
 import { getMagicItemBySlug } from "@/lib/content";
+import { contentImage } from "@/lib/contentImages";
 import { t } from "@/lib/localized";
 import { sourceNotice, sourceShort } from "@/lib/sources";
 
@@ -27,6 +28,7 @@ export default async function MagicItemDetailPage({ params }: Props) {
       badge={<SourceBadge source={item.source} label={sourceShort(messages, item.source)} />}
     >
       <SourceNotice source={item.source} text={sourceNotice(messages, item.source)} />
+      <ContentFigure image={contentImage("magic-items", item.slug)} alt={t(item.name, locale)} />
       <StatGrid
         items={[
           {

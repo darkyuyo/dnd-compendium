@@ -1,0 +1,94 @@
+{
+  "id": "monster-spirit-dragon-wyrmling",
+  "slug": "spirit-dragon-wyrmling",
+  "name": {
+    "es": "Cría de dragón espiritual",
+    "en": "Spirit Dragon Wyrmling"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "52 (8d8 + 16)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, excavar 6 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 12,
+    "con": 15,
+    "int": 14,
+    "wis": 11,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Des +3, Con +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +2, Sigilo +3",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 9 (2d6 + 2) de daño cortante más 3 (1d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento ruinoso (recarga 5–6)",
+        "en": "Ruinous Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 12, todas las criaturas en un cono de 4,5 m. Fallo: 13 (3d8) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento distorsionador del tiempo",
+        "en": "Time-Warping Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 12, todas las criaturas en un cono de 4,5 m que no estén ya bajo los efectos de este aliento. Fallo: la velocidad del objetivo se reduce a la mitad, no puede llevar a cabo reacciones y, en su turno, solo puede llevar a cabo una acción o una acción adicional, no ambas. Repite la tirada de salvación al final de cada uno de sus turnos y pone fin al efecto si la supera. Tras 1 minuto, la supera automáticamente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

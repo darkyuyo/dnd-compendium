@@ -1,0 +1,130 @@
+{
+  "id": "monster-queen-forfallen",
+  "slug": "queen-forfallen",
+  "name": {
+    "es": "Reina Forfallen",
+    "en": "Queen Forfallen"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "153 (18d8 + 72)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 14,
+    "con": 19,
+    "int": 15,
+    "wis": 17,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +9, Percepción +7, Perspicacia +7",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado, petrificado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Coraza, gran hacha, hachas de mano (6)",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Presencia inspiradora",
+        "en": "Inspiring Presence"
+      },
+      "description": {
+        "es": "Las criaturas que elija Forfallen (salvo ella misma) en una emanación de 9 m que se origina en ella tienen ventaja en las tiradas de ataque. No puede usar este atributo si tiene el estado de incapacitada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Forfallen tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Forfallen realiza tres ataques con cualquier combinación de gran hacha y hacha de mano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Gran hacha",
+        "en": "Greataxe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 18 (2d12 + 5) de daño cortante, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha de mano",
+        "en": "Handaxe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 6/18 m a distancia. Acierto: 22 (5d6 + 5) de daño cortante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Presa del óxido",
+        "en": "Rust's Grip"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 16, una criatura que Forfallen pueda ver a 6 m o menos. El objetivo tiene desventaja en esta salvación si está envenenado. Primer fallo: tiene el estado de apresado y repite la salvación al final de su siguiente turno si sigue apresado; si la supera, pone fin al efecto. Segundo fallo: tiene el estado de petrificado en lugar del de apresado y se convierte en una estatua de hierro oxidado.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

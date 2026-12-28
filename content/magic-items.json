@@ -2472,6 +2472,29 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-broche-de-los-arpistas",
+    "slug": "broche-de-los-arpistas",
+    "name": {
+      "es": "Broche de los Arpistas",
+      "en": "Harper Pin"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente (de plata) o raro (de oro) (requiere sintonización)",
+      "en": "Wondrous Item, Uncommon (Silver) or Rare (Golden) (Requires Attunement)"
+    },
+    "rarity": [
+      "uncommon",
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un arpa sobre una luna creciente. Al sintonizarte eliges una identidad falsa, con su alineamiento y su tipo de criatura: es lo que perciben los efectos mágicos que intenten averiguar tu tipo, tu alineamiento o tu ubicación.\n\n• Broche de plata — dejas preparada una línea de pensamiento de hasta 25 palabras. Quien intente leerte la mente percibe eso en lugar de tus pensamientos. Con una acción de estudiar e Inteligencia (Investigación) CD 13 se descubre el engaño.\n\n• Broche de oro — puedes lanzar indetectable sobre ti. Dura hasta que lo termines, te quites el broche o pierdas la sintonización.",
+      "en": ""
+    },
+    "source": "faerun"
+  },
+  {
     "id": "magic-broche-escudo",
     "slug": "broche-escudo",
     "name": {
@@ -3022,6 +3045,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-corona-de-cuernos",
+    "slug": "corona-de-cuernos",
+    "name": {
+      "es": "Corona de cuernos",
+      "en": "Crown of Horns"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, artefacto (requiere sintonización)",
+      "en": "Wondrous Item, Artifact (Requires Attunement)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Una diadema de plata con cuernos de hueso y un diamante negro, que guarda parte de la esencia de Myrkul.\n\n• Maldición — no querrás separarte de ella y tu alineamiento pasa a ser neutral malvado. A lo largo de 365 días te conviertes en un liche controlado por el DM; hasta entonces solo cambia tu aspecto, y se revierte si termina la sintonización. Solo deseo o el propio Myrkul rompen la maldición.\n\n• Prisa de Myrkul — cada uso del Cono de muerte en vida o de la Mano de Myrkul tiene un 10 % acumulativo de completar la transformación al instante.\n\n• Cono de muerte en vida — con una acción de magia, cono de 18 m; Constitución CD 18, 4d8 necrótico o la mitad. Un humanoide que muera así se alza como espectro y te obedece.\n\n• Inmunidad — al daño necrótico.\n\n• Aura de miedo — emanación de 18 m mientras no estés incapacitado, que enciendes o apagas con una acción adicional. Sabiduría CD 16 o la criatura queda asustada y debe alejarse de ti. Repite la tirada si la dañas o si termina su turno a más de 36 m; al superarla, es inmune durante 1 minuto.\n\n• Mano de Myrkul — lanzas palabra de poder: matar una vez por amanecer. Un humanoide que muera así se alza como aparición.\n\n• Teletransporte — lanzas teletransporte una vez cada 7 días. La corona también puede hacerlo por su cuenta.\n\n• Propiedades aleatorias — una menor beneficiosa, y una menor y una mayor perjudiciales.\n\nEs un objeto consciente, neutral malvado: Inteligencia 10, Sabiduría 16 y Carisma 19, con oído y visión en la oscuridad hasta 36 m. Habla común y se comunica por telepatía con quien la lleva.\n\nSe destruye si la lleva puesta Kelemvor sentado en el trono del Castillo de Hueso.",
+      "en": ""
+    },
+    "source": "faerun"
+  },
+  {
     "id": "magic-cota-de-escamas-de-dragon",
     "slug": "cota-de-escamas-de-dragon",
     "name": {
@@ -3064,6 +3109,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-cristal-de-calimemnon",
+    "slug": "cristal-de-calimemnon",
+    "name": {
+      "es": "Cristal de Calimemnon",
+      "en": "Calimemnon Crystal"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, artefacto (requiere sintonización)",
+      "en": "Wondrous Item, Artifact (Requires Attunement)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un diamante de sesenta caras que cabe en una mano. Dentro siguen presos los genios nobles Calim y Memnon, con más de cien de los suyos.\n\n• Canalizador — sirve como canalizador arcano.\n\n• Vuelo — tienes una velocidad volando de 9 m y puedes levitar.\n\n• Conjuros — puedes lanzar con él, con CD de salvación 18, agrandar/reducir, crear o destruir agua, imagen mayor e invisibilidad (solo sobre ti).\n\n• Aura de frío — emanación de 6 m desde el cristal. Una criatura que entre en ella o termine allí su turno recibe 2d6 de daño de frío, una vez por turno como máximo. Tú eres inmune y puedes encenderla o apagarla con una acción de magia.\n\n• Rayos — con una acción de magia lanzas seis rayos a uno o varios objetivos a 18 m o menos. Cada uno es de daño (Destreza CD 18: 6d6 + 6 radiante, la mitad si la supera) o de curación (2d6 + 2 puntos de golpe). No puedes repetirlo hasta el siguiente amanecer.\n\n• Propiedades aleatorias — una menor y una mayor beneficiosas, y una menor y una mayor perjudiciales.\n\nSe destruye si la criatura sintonizada lanza deseo con ese fin. Todos los genios quedan entonces en libertad.",
+      "en": ""
+    },
+    "source": "faerun"
   },
   {
     "id": "magic-cubo-de-fuerza",
@@ -4058,6 +4125,28 @@
       "en": "When this 4-foot-tall, 2-foot-wide mirror is viewed indirectly, its surface shows faint images of creatures. The mirror weighs 50 pounds, and it has AC 11, HP 10, Immunity to Poison and Psychic damage, and Vulnerability to Bludgeoning damage. It shatters and is destroyed when reduced to 0 Hit Points.\n\nIf the mirror is hanging on a vertical surface and you are within 5 feet of it, you can take a Magic action and use a command word to activate it. It remains activated until you take a Magic action and repeat the command word to deactivate it.\n\nAny creature other than you that sees its reflection in the activated mirror while within 30 feet of the mirror must succeed on a DC 15 Charisma saving throw or be trapped, along with anything it is wearing or carrying, in one of the mirror’s twelve extradimensional cells. A creature that knows the mirror’s nature makes the save with Advantage, and Constructs succeed on the save automatically.\n\nAn extradimensional cell is an infinite expanse filled with thick fog that reduces visibility to 10 feet. Creatures trapped in the mirror’s cells don’t age, and they don’t need to eat, drink, or sleep. A creature trapped within a cell can escape using magic that permits planar travel. Otherwise, the creature is confined to the cell until freed.\n\nIf the mirror traps a creature but its twelve extradimensional cells are already occupied, the mirror frees one trapped creature at random to accommodate the new prisoner. A freed creature appears in an unoccupied space within sight of the mirror but facing away from it. If the mirror is shattered, all creatures it contains are freed and appear in unoccupied spaces near it.\n\nWhile within 5 feet of the mirror, you can take a Magic action to name one creature trapped in it or call out a particular cell by number. The creature named or contained in the named cell appears as an image on the mirror’s surface. You and the creature can then communicate.\n\nIn a similar way, you can take a Magic action and use a second command word to free one creature trapped in the mirror. The freed creature appears, along with its possessions, in the unoccupied space nearest to the mirror and facing away from it.\n\nPlacing the mirror inside an extradimensional space created by a Bag of Holding, Portable Hole, or similar item instantly destroys both items and opens a gate to the Astral Plane. The gate originates where the one item was placed inside the other. Any creature within 10 feet of the gate and not behind Total Cover is sucked through it to a random location on the Astral Plane. The gate then closes. The gate is one-way only and can’t be reopened."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-esquife-del-viento",
+    "slug": "esquife-del-viento",
+    "name": {
+      "es": "Esquife del viento",
+      "en": "Windskiff"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro",
+      "en": "Wondrous Item, Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Una joya con 3 cargas, que recupera todas al amanecer. Con una acción de magia gastas 1 y se transforma durante 1 hora, o hasta que digas la palabra de mando, en una vela voladora del tamaño de una puerta.\n\nEs un objeto Mediano con CA 12, 30 puntos de golpe y velocidad de 12 m. Flota sobre el suelo y planea 1,5 m por cada 30 cm que desciende. Ni el esquife ni quienes lo montan reciben daño por caída.",
+      "en": ""
+    },
+    "source": "faerun"
   },
   {
     "id": "magic-estatuilla-de-poder-maravilloso",
@@ -5206,6 +5295,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-maravilla-mecanica",
+    "slug": "maravilla-mecanica",
+    "name": {
+      "es": "Maravilla mecánica",
+      "en": "Mechanical Wonder"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, rareza variable",
+      "en": "Wondrous Item, Rarity Varies"
+    },
+    "rarity": [
+      "varies"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Un ingenio de relojería de los talleres de Calimshan. Está inactivo hasta que le das cuerda durante 1 minuto con su llave, que es única, usando la acción de utilizar en cada turno. Si es una criatura, actúa justo después de ti, obedece tus órdenes habladas y, si no se las das, esquiva. Con 0 puntos de golpe se destruye.\n\n• Doméstica (infrecuente) — autómata Mediano que funciona 10 días. CA 9, Iniciativa −1, PG 5 (1d8 + 1), velocidad 9 m; Fue 13, Des 8, Con 13, Int 3, Sab 8, Car 1. Inmune al veneno, al cansancio y a quedar envenenada; Percepción pasiva 9; entiende el común; VD 0. Si baja a 0 PG, supera Constitución con CD 5 + el daño para quedarse en 1, salvo que el daño sea de relámpago o de un crítico.\n\n• Voladora (común) — autómata Diminuto que funciona 24 horas. CA 12, Iniciativa +2, PG 2 (1d4), velocidad 1,5 m, volando 9 m; Fue 2, Des 15, Con 10, Int 3, Sab 10, Car 1. Visión ciega 18 m, Percepción pasiva 10. Carga hasta 45 kg. Con una acción adicional puede correr o tintinear: un aliado a 18 m o menos tiene ventaja en su siguiente prueba con un instrumento musical o con herramientas de manitas.\n\n• Girocóptero (raro) — objeto Enorme de 225 kg para un piloto, que funciona 8 horas. CA 14, PG 50, velocidad 1,5 m, volando 6 m. Con más de 900 kg de carga se apaga. Ocho cuerdas espectrales permiten que otros planeen con él, 1,5 m en horizontal por cada 30 cm de descenso; desaparecen a más de 45 m.\n\n• De movilidad (común) — armazón metálico que se sujeta a la espalda o al costado durante 24 horas. Tu velocidad pasa a ser de 9 m, y nadie puede quitártelo si no quieres.",
+      "en": ""
+    },
+    "source": "faerun"
+  },
+  {
     "id": "magic-martillo-arrojadizo-enano",
     "slug": "martillo-arrojadizo-enano",
     "name": {
@@ -5603,6 +5714,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-orbe-de-damara",
+    "slug": "orbe-de-damara",
+    "name": {
+      "es": "Orbe de Damara",
+      "en": "Orb of Damara"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, artefacto (requiere sintonización)",
+      "en": "Wondrous Item, Artifact (Requires Attunement)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Una esfera de 15 cm parecida a la obsidiana, capaz de encoger hasta el tamaño de una uva para que alguien se la trague.\n\n• Aliento de dragón — con una acción de magia, cono de 4,5 m de ácido, frío, fuego, relámpago o veneno, a tu elección. Destreza CD 18, 6d6 o la mitad.\n\n• Aura de miedo — emanación de 6 m que enciendes o apagas con una acción de magia. Un enemigo que empiece allí su turno debe superar Sabiduría CD 18 o queda asustado hasta el inicio del siguiente; si la supera, es inmune 24 horas.\n\n• Vuelo — velocidad volando de 18 m, con levitación.\n\n• Conjuros — tiene 6 cargas y recupera 1d4 + 2 cada amanecer. Con CD 18 y +10 al ataque: disfrazarse (0 cargas), inmovilizar persona (1), ver invisibilidad (1), escudo de fuego (2) o invocar dragón a nivel 9 (4).\n\n• Propiedades aleatorias — dos menores beneficiosas y dos menores perjudiciales.\n\nQuien se lo traga se convierte para siempre en un dragón cromático adulto controlado por el DM. Si muere, el cuerpo recupera su forma y el orbe reaparece.\n\nSolo se destruye si un dragón de oro anciano se lo traga por voluntad propia; ambos perecen.",
+      "en": ""
+    },
+    "source": "faerun"
   },
   {
     "id": "magic-orbe-de-orientacion",
@@ -7013,6 +7146,28 @@
       "en": "This book contains memory and logic exercises, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book’s contents and practicing its guidelines, your Intelligence increases by 2, to a maximum of 30. The manual then loses its magic but regains it in a century."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-tomo-del-dragon",
+    "slug": "tomo-del-dragon",
+    "name": {
+      "es": "Tomo del dragón",
+      "en": "Tome of the Dragon"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, legendario",
+      "en": "Wondrous Item, Legendary"
+    },
+    "rarity": [
+      "legendary"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "El manual del Culto del Dragón para crear dracoliches.\n\n• Quién puede oficiar — un dragón, o un lanzador con al menos dos espacios de conjuro de nivel 5 o superior. Los ayudantes deben cumplir lo mismo.\n\n• Qué hace falta — un dragón adulto o anciano, vivo o muerto, y 80 000 po en materiales, incluida la gema que guardará el alma.\n\n• Duración — 180 días divididos entre los participantes, que no pueden descansar más de 8 horas al día. Si oficia un dragón, el coste y el tiempo se reducen a la mitad.\n\n• Final — el tomo estalla e inflige 12d6 de daño necrótico al oficiante y a sus ayudantes. Quien baje a 0 puntos de golpe muere y se alza como zombi controlado por el DM.\n\nEl objetivo se convierte en un dracolich que no debe nada a sus creadores. Un dragón vivo muere y su espíritu pasa a la gema; un cadáver lo ocupa un espíritu maligno.",
+      "en": ""
+    },
+    "source": "faerun"
   },
   {
     "id": "magic-tridente-de-comandar-peces",

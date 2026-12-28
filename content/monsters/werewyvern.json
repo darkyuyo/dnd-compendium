@@ -1,0 +1,126 @@
+{
+  "id": "monster-werewyvern",
+  "slug": "werewyvern",
+  "name": {
+    "es": "Hombre guiverno",
+    "en": "Werewyvern"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Dragón (licántropo)",
+    "en": "Dragon (Lycanthrope)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "152 (16d8 + 80)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m, volar 12 m (solo en forma de guiverno o híbrida)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 15,
+    "con": 20,
+    "int": 10,
+    "wis": 12,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +5",
+    "en": ""
+  },
+  "gear": {
+    "es": "Jabalinas (6)",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico (no puede hablar en forma de guiverno)",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Pasar volando (solo en forma de guiverno o híbrida)",
+        "en": "Flyby (Wyvern or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "El hombre guiverno no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hombre guiverno realiza tres ataques con cualquier combinación de desgarrar y jabalina. Puede sustituir uno de ellos por un ataque de aguijón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina (solo en forma humanoide o híbrida)",
+        "en": "Javelin (Humanoid or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 9/36 m a distancia. Acierto: 18 (4d6 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 18 (4d6 + 4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón (solo en forma de guiverno o híbrida)",
+        "en": "Stinger (Wyvern or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño perforante más 16 (3d10) de daño de veneno, y el objetivo tiene el estado de envenenado hasta el principio del siguiente turno del hombre guiverno. Si el objetivo es un humanoide, sufre además el siguiente efecto. Tirada de salvación de Constitución: CD 16. Fallo: queda maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en vez de ello se convierte en un hombre guiverno bajo el control del DM con 20 puntos de golpe. Éxito: es inmune a la maldición de este hombre guiverno durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambiar de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El hombre guiverno se transforma en un híbrido Mediano de guiverno y humanoide o en un guiverno Grande, o recupera su verdadera forma humanoide. Su perfil es el mismo en todas las formas, salvo el tamaño. El equipo que lleve no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "faerun"
+}

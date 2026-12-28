@@ -3,7 +3,7 @@
 usage: python -X utf8 build.py <SRD_CC_v5.2.1.pdf> <SP_SRD_CC_v5.2.1.pdf>
 
 - 258 items come verbatim from the SRD 5.2.1 (CC-BY-4.0), both editions, paired with names.json.
-- extra/*.txt: items that are only in the DMG 2024 or the Eberron book, summarised in Spanish.
+- extra/*.txt: items that are only in the DMG 2024, the Eberron book or Adventures in Faerûn, summarised in Spanish.
   Block: "## Nombre | English Name | Tipo, rareza (requiere sintonización…)" and one paragraph per line.
 """
 import glob, json, os, re, sys
@@ -157,7 +157,7 @@ def main(en_pdf, es_pdf):
     out = [item(v, k, es[v]["type"], en[k]["type"], es[v]["text"], en[k]["text"], "dmg2024", AKA.get(k)) for k, v in names.items()]
     ten = json.load(open(os.path.join(HERE, "types-en.json"), encoding="utf8"))
     for f in sorted(glob.glob(os.path.join(HERE, "extra", "*.txt"))):
-        src = "eberron" if "eberron" in f else "dmg2024"
+        src = next((s for s in ("eberron", "faerun") if s in os.path.basename(f)), "dmg2024")
         for b in re.split(r"^## ", open(f, encoding="utf8").read(), flags=re.M)[1:]:
             head, *lines = b.strip().split("\n")
             n, e, t = [x.strip() for x in head.split(" | ")]
