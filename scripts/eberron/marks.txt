@@ -1,0 +1,49 @@
+# slug | marca | Mark | Intuición | Intuition | prueba | prueba en | rasgos ; conjuros 1/2/3/4/5 ; mejora mayor
+deteccion | Marca de la detección | Mark of Detection | Intuición deductiva | Deductive Intuition | una prueba de Inteligencia (Investigación) o Sabiduría (Perspicacia)
+Detección mágica. @prep2 Detect Magic|Detect Poison and Disease|See Invisibility
+Detect Evil and Good, Identify / Detect Thoughts, Find Traps / Clairvoyance, Nondetection / Arcane Eye, Divination / Legend Lore
+Detección compartida. Cuando uses Detección mágica para lanzar *See Invisibility* sin espacio de conjuro, puedes elegir a una criatura que puedas ver a 9 m o menos de ti. Ella también obtiene los beneficios del conjuro.
+busqueda | Marca de la búsqueda | Mark of Finding | Intuición del cazador | Hunter's Intuition | una prueba de Sabiduría (Percepción o Supervivencia)
+Magia del buscador. @prep1 Hunter's Mark|Locate Object
+Faerie Fire, Longstrider / Locate Animals or Plants, Mind Spike / Clairvoyance, Speak with Plants / Divination, Locate Creature / Commune with Nature
+Búsqueda mejorada. Cuando uses Magia del buscador para lanzar *Hunter's Mark* sin espacio de conjuro, su alcance se duplica y puedes impedir que el objetivo se beneficie del estado de invisible mientras dure.
+adiestramiento | Marca del adiestramiento | Mark of Handling | Intuición salvaje | Wild Intuition | una prueba de Inteligencia (Naturaleza) o Sabiduría (Trato con animales)
+Conexión primigenia. @prep2 Animal Friendship|Speak with Animals//Conexiones monstruosas. A partir del nivel 3 de personaje, puedes elegir como objetivo de esos dos conjuros a una monstruosidad con Inteligencia 3 o menos.
+Command, Find Familiar / Beast Sense, Calm Emotions / Beacon of Hope, Conjure Animals / Aura of Life, Dominate Beast / Awaken
+Adiestramiento mejorado. Mientras vayas montado, justo después de acertar cuerpo a cuerpo a un objetivo a 1,5 m o menos de tu montura, esta puede usar una reacción para moverse hasta su velocidad o para hacer un solo ataque.//Someter animal. Como acción de magia, una bestia o monstruosidad que puedas ver a 9 m o menos de ti debe superar una tirada de salvación de Sabiduría (CD 8 más tu modificador por Sabiduría y tu bonificador por competencia) o queda asustada hasta el principio de tu siguiente turno. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas los usos tras finalizar un descanso largo.
+curacion | Marca de la curación | Mark of Healing | Intuición médica | Medical Intuition | una prueba de Sabiduría (Medicina) o una prueba de característica con útiles de herborista
+Toque sanador. @prep1 Cure Wounds|Lesser Restoration
+False Life, Healing Word / Arcane Vigor, Prayer of Healing / Aura of Vitality, Mass Healing Word / Aura of Life, Aura of Purity / Greater Restoration
+Curación mejorada. Puedes usar Toque sanador para lanzar *Cure Wounds* sin espacio de conjuro tantas veces como tu bonificador por competencia, y recuperas todos los usos tras finalizar un descanso largo. Además, al tirar los dados de *Cure Wounds*, puedes tratar cualquier 1 o 2 como un 3.
+hospitalidad | Marca de la hospitalidad | Mark of Hospitality | Siempre hospitalario | Ever Hospitable | una prueba de Carisma (Persuasión) o una prueba de característica con suministros de cervecero o útiles de cocinero
+Magia del posadero. @prep2 Purify Food and Drink|Unseen Servant|Calm Emotions
+Goodberry, Sleep / Aid, Enhance Ability / Create Food and Water, Leomund's Tiny Hut / Aura of Purity, Mordenkainen's Private Sanctum / Hallow
+Hospitalidad inspirada. Al lanzar *Purify Food and Drink*, puedes cambiar su efecto: las criaturas que elijas a 9 m o menos de ti reducen en 1 su nivel de cansancio y obtienen tantos puntos de golpe temporales como tu bonificador por competencia más tu modificador por Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote). No puedes repetirlo hasta que finalices un descanso largo.
+creacion | Marca de la creación | Mark of Making | Intuición del artesano | Artisan's Intuition | una prueba de Inteligencia (Conocimiento arcano) o una prueba de característica con herramientas de artesano
+Forjador de conjuros. Conoces el truco *Mending*. @prep1 Magic Weapon
+Identify, Tenser's Floating Disk / Continual Flame, Spiritual Weapon / Conjure Barrage, Elemental Weapon / Fabricate, Stone Shape / Creation
+Creación mejorada. Cuando uses Forjador de conjuros para lanzar *Magic Weapon* sin espacio de conjuro, lo lanzas en su versión de nivel 3.
+transito | Marca del tránsito | Mark of Passage | Movimiento intuitivo | Intuitive Motion | una prueba de Fuerza (Atletismo) o Destreza (Acrobacias)
+Velocidad del mensajero. Tu velocidad aumenta en 1,5 m.//Tránsito mágico. @prep1 Misty Step
+Expeditious Retreat, Jump / Find Steed, Pass without Trace / Blink, Phantom Steed / Dimension Door, Freedom of Movement / Teleportation Circle
+Tránsito inspirado. Cuando uses Tránsito mágico para lanzar *Misty Step* sin espacio de conjuro, puedes elegir antes de teletransportarte hasta dos criaturas voluntarias que puedas ver a 9 m o menos de ti. Cada una puede usar su reacción para teletransportarse hasta 9 m a un espacio sin ocupar que pueda ver.
+escritura | Marca de la escritura | Mark of Scribing | Escriba dotado | Gifted Scribe | una prueba de Inteligencia (Historia) o una prueba de característica con suministros de calígrafo
+Perspicacia del escriba. Conoces el truco *Message*. @prep1 Comprehend Languages|Magic Mouth
+Command, Illusory Script / Animal Messenger, Silence / Sending, Tongues / Arcane Eye, Confusion / Dream
+Escritura inspirada. Al lanzar *Comprehend Languages*, puedes incluir a hasta tres criaturas voluntarias que puedas ver a 9 m o menos de ti. Mientras dure, todos podéis además hablar por telepatía si estáis a 1,5 km o menos unos de otros. No puedes repetirlo hasta que finalices un descanso largo.
+centinela | Marca del centinela | Mark of Sentinel | Intuición del centinela | Sentinel's Intuition | una prueba de Sabiduría (Percepción o Perspicacia)
+Escudo del guardián. @prep1 Shield//Guardián vigilante. Cuando una tirada de ataque acierte a una criatura que puedas ver a 1,5 m o menos de ti, puedes usar una reacción para cambiarte de sitio con ella y recibir tú el ataque. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas los usos tras finalizar un descanso largo.
+Compelled Duel, Shield of Faith / Warding Bond, Zone of Truth / Counterspell, Protection from Energy / Death Ward, Guardian of Faith / Bigby's Hand
+Centinela mejorado. Cuando uses Guardián vigilante, puedes hacer también un ataque con un arma o sin armas como parte de la misma reacción.
+sombra | Marca de la sombra | Mark of Shadow | Intuición astuta | Cunning Intuition | una prueba de Destreza (Sigilo) o Carisma (Interpretación)
+Moldear las sombras. Conoces el truco *Minor Illusion*. @prep1 Invisibility
+Disguise Self, Silent Image / Darkness, Pass without Trace / Clairvoyance, Major Image / Greater Invisibility, Hallucinatory Terrain / Mislead
+Sombra mejorada. Cuando uses Moldear las sombras para lanzar *Invisibility* sin espacio de conjuro, lo lanzas en su versión de nivel 3.
+tormenta | Marca de la tormenta | Mark of Storm | Intuición del aeronauta | Windwright's Intuition | una prueba de Destreza (Acrobacias) o una prueba de característica con herramientas de navegante
+Favor de la tormenta. Tienes resistencia al daño de relámpago.//Magia de tormenta. Conoces el truco *Thunderclap*. @late Gust of Wind
+Feather Fall, Fog Cloud / Levitate, Shatter / Sleet Storm, Wind Wall / Conjure Minor Elementals, Control Water / Conjure Elemental
+Tormenta mejorada. Cuando uses Magia de tormenta para lanzar *Gust of Wind* sin espacio de conjuro, obtienes además una velocidad volando de 18 m mientras dure.
+custodia | Marca de la custodia | Mark of Warding | Intuición del custodio | Warder's Intuition | una prueba de Inteligencia (Investigación) o una prueba de característica con herramientas de ladrón
+Guardas y sellos. @prep2 Alarm|Mage Armor|Arcane Lock
+Armor of Agathys, Sanctuary / Knock, Nystul's Magic Aura / Glyph of Warding, Magic Circle / Leomund's Secret Chest, Mordenkainen's Faithful Hound / Antilife Shell
+Custodia mejorada. Cuando una criatura haga una tirada de ataque contra ti o contra otra criatura que puedas ver a 9 m o menos de ti, puedes usar una reacción para imponerle desventaja. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas los usos tras finalizar un descanso largo.

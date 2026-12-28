@@ -2,7 +2,7 @@
 
 Compendio privado de referencia para tu mesa de **Dungeons & Dragons** (reglas 2024).
 
-App en **Next.js + TypeScript** con interfaz en **español e inglés**. El contenido sale de tus PDFs (Manual del Jugador, Manual de Monstruos, Ravenloft y Monstruos del Multiverso) y del SRD 5.2.1.
+App en **Next.js + TypeScript** con interfaz en **español e inglés**. El contenido sale de tus PDFs (Manual del Jugador, Manual de Monstruos, Guía del Dungeon Master, Eberron, Ravenloft y Monstruos del Multiverso) y del SRD 5.2.1.
 
 
 ## Qué incluye
@@ -10,6 +10,9 @@ App en **Next.js + TypeScript** con interfaz en **español e inglés**. El conte
 | Sección | Descripción |
 |---------|-------------|
 | Monstruos | Stat blocks con búsqueda y filtro por tipo. Incluye los 503 del Manual de Monstruos |
+| Objetos mágicos | 359 objetos con filtros por rareza, tipo, sintonización y fuente |
+| Guía del DM | Resúmenes: encuentros, viajes, trampas, tesoro, bastiones, planos… |
+| Eberron | Artificiero, especies, marcas, monstruos y resúmenes de casas, campañas y aeronaves |
 | Ravenloft | Resúmenes para el DM: 16 dominios, sus señores oscuros y guías (bastiones, tarokka, crear dominios…) |
 | Conjuros | Listado completo con filtros (nivel, escuela) |
 | Clases | 12 clases con rasgos por nivel |
@@ -120,7 +123,7 @@ Para merges manuales o validación fina, ver [`scripts/README.md`](scripts/READM
 | `npm run build` / `npm start` | Build y servidor de producción |
 | `npm run lint` | ESLint |
 | `npm run extract:phb` | PDF PHB → `raw/phb/` |
-| `npm run content:validate` | Valida todo el JSON con Zod y los enlaces de Ravenloft |
+| `npm run content:validate` | Valida todo el JSON con Zod y los enlaces de los resúmenes |
 
 ## Estructura útil
 

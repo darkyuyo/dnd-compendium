@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "arbitrar",
+    "title": {
+      "es": "Arbitrar la partida",
+      "en": "Running the rules"
+    },
+    "subtitle": {
+      "es": "Dificultades, daño improvisado, moral y subida de nivel",
+      "en": "Difficulty, improvised damage, morale and levelling"
+    }
+  },
+  {
+    "slug": "encuentros",
+    "title": {
+      "es": "Encuentros y persecuciones",
+      "en": "Encounters and chases"
+    },
+    "subtitle": {
+      "es": "Presupuesto de PX, multitudes y huidas",
+      "en": "XP budgets, mobs and pursuits"
+    }
+  },
+  {
+    "slug": "viajes",
+    "title": {
+      "es": "Viajes",
+      "en": "Travel"
+    },
+    "subtitle": {
+      "es": "Etapas, terreno, orientación y clima",
+      "en": "Stages, terrain, navigation and weather"
+    }
+  },
+  {
+    "slug": "entorno",
+    "title": {
+      "es": "Entorno y peligros",
+      "en": "Environment and hazards"
+    },
+    "subtitle": {
+      "es": "Frío, calor, mohos, derrumbes y miedo",
+      "en": "Cold, heat, molds, rockslides and fear"
+    }
+  },
+  {
+    "slug": "trampas",
+    "title": {
+      "es": "Trampas, puertas y venenos",
+      "en": "Traps, doors and poisons"
+    },
+    "subtitle": {
+      "es": "Todo lo que espera en una mazmorra",
+      "en": "Everything waiting in a dungeon"
+    }
+  },
+  {
+    "slug": "asedio",
+    "title": {
+      "es": "Máquinas de asedio",
+      "en": "Siege equipment"
+    },
+    "subtitle": {
+      "es": "Balistas, cañones y torres",
+      "en": "Ballistas, cannons and towers"
+    }
+  },
+  {
+    "slug": "tesoro",
+    "title": {
+      "es": "Tesoro y recompensas",
+      "en": "Treasure and rewards"
+    },
+    "subtitle": {
+      "es": "Botines, precios, fabricación y renombre",
+      "en": "Hoards, prices, crafting and renown"
+    }
+  },
+  {
+    "slug": "bastiones",
+    "title": {
+      "es": "Bastiones",
+      "en": "Bastions"
+    },
+    "subtitle": {
+      "es": "La base de operaciones de cada personaje",
+      "en": "Each character's base of operations"
+    }
+  },
+  {
+    "slug": "planos",
+    "title": {
+      "es": "Los planos",
+      "en": "The planes"
+    },
+    "subtitle": {
+      "es": "La Gran Rueda y cómo recorrerla",
+      "en": "The Great Wheel and how to travel it"
+    }
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "id": "monster-tarkanan-marauder",
+  "slug": "tarkanan-marauder",
+  "name": {
+    "es": "Merodeador Tarkanan",
+    "en": "Tarkanan Marauder"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "247 (26d8 + 130)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 17,
+    "con": 20,
+    "int": 16,
+    "wis": 15,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +9, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +5, Percepción +6, Sigilo +7",
+    "en": ""
+  },
+  "gear": {
+    "es": "Coraza, espada corta",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, jerga de ladrones",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": "Evasion"
+      },
+      "description": {
+        "es": "Si el merodeador sufre un efecto que le permite hacer una tirada de salvación de Destreza para recibir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El merodeador realiza tres ataques de golpe aberrante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe aberrante",
+        "en": "Aberrant Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (3d6 + 3) de daño perforante, más 21 (6d6) de daño de fuerza si el merodeador tenía ventaja en la tirada de ataque.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El merodeador lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Constitución como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: mensaje\n1/día: desintegrar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Desgarrar el espacio",
+        "en": "Tear through Space"
+      },
+      "description": {
+        "es": "El merodeador se teletransporta a un espacio que pueda ver a 9 m o menos y aparece con un destello cegador. Tirada de salvación de Constitución: CD 17, todas las criaturas en una emanación de 1,5 m que se origina en el merodeador cuando aparece. Fallo: el objetivo tiene el estado de cegado hasta el final del siguiente turno del merodeador.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

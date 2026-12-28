@@ -1,0 +1,126 @@
+{
+  "id": "monster-vadalis-heir",
+  "slug": "vadalis-heir",
+  "name": {
+    "es": "Heredero de Vadalis",
+    "en": "Vadalis Heir"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "52 (8d8 + 16)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 16,
+    "con": 15,
+    "int": 10,
+    "wis": 17,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Des +5, Con +4, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Naturaleza +4, Sigilo +5, Trato con animales +7",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero, cimitarra",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El heredero tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados se encuentra a 1,5 m o menos de la criatura y no tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El heredero realiza cuatro ataques con cualquier combinación de cimitarra y brizna lunar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": "Scimitar"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño cortante más 3 (1d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Brizna lunar",
+        "en": "Lunar Wisp"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 18 m. Acierto: 9 (2d8) de daño radiante, y el objetivo emite luz tenue en un radio de 3 m y no puede beneficiarse del estado de invisible hasta el final del siguiente turno del heredero.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El heredero lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: hablar con los animales, luz, saber druídico\n3/día cada uno: encantar animal, mensajero animal\n1/día: tormenta de hielo",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Azuzar bestia",
+        "en": "Spur Beast"
+      },
+      "description": {
+        "es": "El heredero elige una bestia que pueda ver a 9 m o menos. El objetivo puede usar una reacción para moverse hasta la mitad de su velocidad y realizar un ataque cuerpo a cuerpo.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

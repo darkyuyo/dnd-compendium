@@ -1,0 +1,106 @@
+{
+  "id": "monster-jorasco-medic",
+  "slug": "jorasco-medic",
+  "name": {
+    "es": "Médico de Jorasco",
+    "en": "Jorasco Medic"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Humanoide (mediano)",
+    "en": "Humanoid (Halfling)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "58 (9d6 + 27)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 15,
+    "con": 16,
+    "int": 14,
+    "wis": 17,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Con +5, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Medicina +5, Percepción +5, Perspicacia +5, Sigilo +4",
+    "en": ""
+  },
+  "gear": {
+    "es": "Coraza",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, mediano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Suertudo",
+        "en": "Lucky"
+      },
+      "description": {
+        "es": "Cuando el médico saca un 1 en el d20 de una prueba con d20, puede volver a tirar el dado, pero debe usar el nuevo resultado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El médico realiza dos ataques de estallido radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido radiante",
+        "en": "Radiant Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 9 m a distancia. Acierto: 7 (2d6) de daño radiante, y la criatura tiene el estado de cegada hasta el principio del siguiente turno del médico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Marca de la curación (2/día)",
+        "en": "Mark of Healing (2/Day)"
+      },
+      "description": {
+        "es": "El médico lanza curar heridas o restablecimiento menor con Sabiduría como aptitud mágica.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

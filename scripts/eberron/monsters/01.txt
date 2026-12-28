@@ -1,0 +1,136 @@
+# Contrabandista Boromar | Boromar Smuggler
+Humanoide (mediano) | S | NE
+13 4 6d6+6 | 12 m
+11 15 12 11 10 14 | Des +4, Sab +2
+hab: Juego de manos +6, Percepción +2, Sigilo +6
+eq: armadura de cuero, espada corta, pistola
+id: común, jerga de ladrones, mediano
+vd: 1/2
+$ el contrabandista
+[T]
+Escurridizo | Hustle: $$ puede atravesar el espacio de cualquier criatura de un tamaño mayor que el suyo, pero no puede detenerse en él.
+[A]
+Espada corta | Shortsword: @c +4 1,5: {1d6+2 perforante} más {1d4 veneno}.
+Pistola | Pistol: @d +4 9/27: {1d10+2 perforante}.
+
+# Subjefe Boromar | Boromar Underboss
+Humanoide (mediano) | S | LE
+16 7 19d6+38 | 9 m
+10 18 15 12 14 17 | Des +7, Con +5, Sab +5
+hab: Juego de manos +10, Percepción +8, Perspicacia +5
+res: veneno
+eq: armadura de cuero tachonado
+id: común, jerga de ladrones, mediano
+vd: 8
+$ el subjefe
+[T]
+Escurridizo | Hustle: $$ puede atravesar el espacio de cualquier criatura de un tamaño mayor que el suyo, pero no puede detenerse en él.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de hoja envenenada y arma de fuego arcana.
+Hoja envenenada | Poisoned Blade: @c +7 1,5: {2d8+4 cortante} más {2d6 veneno}, y el objetivo tiene el estado de envenenado hasta el principio del siguiente turno de $. Si ya estaba envenenado, en su lugar sufre {2d6 veneno} adicional.
+Arma de fuego arcana | Arcane Firearm: @d +7 9/27: {4d10+4 fuerza}.
+[R]
+Esquiva asombrosa | Uncanny Dodge: Detonante: una tirada de ataque acierta a $. Respuesta: $ reduce a la mitad (redondeando hacia abajo) el daño que recibe de ese ataque.
+
+# Matón de Daask | Daask Bruiser
+Humanoide (gnoll) | M | NE
+17 5 20d8+60 | 9 m
+20 13 16 10 12 14 | Fue +9, Con +7, Sab +5
+hab: Atletismo +9, Intimidación +6, Percepción +5
+sen: visión en la oscuridad 18 m
+id: común, gnoll
+vd: 9
+$ el matón
+[T]
+Frenesí sangriento | Blood Frenzy: $$ tiene ventaja en las tiradas de ataque contra cualquier criatura a la que le falten puntos de golpe.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de paliza y usa mirada feroz.
+Paliza | Pummel: @c +9 1,5: {2d6+5 contundente}.
+Mirada feroz | Glare: @s Sab 14, una criatura que $ pueda ver a 9 m o menos. Fallo: el objetivo tiene el estado de asustado hasta el principio del siguiente turno de $.
+[R]
+Devolver el golpe | Smackback: Detonante: una criatura situada a 1,5 m o menos inflige daño a $. Respuesta: $ realiza un ataque de paliza contra esa criatura.
+
+# Saqueador de Daask | Daask Raider
+Humanoide (gnoll) | M | NE
+15 1 6d8+6 | 9 m
+16 12 13 10 11 8 | Fue +5
+hab: Atletismo +5, Percepción +2
+sen: visión en la oscuridad 18 m
+id: común, gnoll
+vd: 1
+$ el saqueador
+[T]
+!MANADA
+[A]
+Paliza | Pummel: @c +5 1,5: {1d4+3 contundente}.
+[R]
+Devolver el golpe | Smackback: Detonante: una criatura situada a 1,5 m o menos inflige daño a $. Respuesta: $ realiza un ataque de paliza contra esa criatura.
+
+# Infiltrador de la Oscuridad Soñadora | Dreaming Dark Infiltrator
+Humanoide | MS | LE
+15 3 16d8+32 | 9 m
+14 17 15 18 16 17 | Int +7, Sab +6, Car +6
+hab: Engaño +6, Perspicacia +6, Sigilo +6
+res: psíquico
+eq: camisa de malla
+sen: visión verdadera 9 m
+id: común, quori; telepatía 36 m
+vd: 7
+$ el infiltrador
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de hoja mental.
+Hoja mental | Mind Blade: @x +7 1,5 9: {3d6+4 psíquico}.
+!CONJ Int 15 nomat: 3/día: *Detect Thoughts* // 1/día: *Synaptic Static*
+[B]
+Maldición mental | Mind Curse: @s Sab 15, una criatura a la que $ haya acertado con hoja mental este turno. Fallo: el objetivo recibe {4d6 psíquico} y queda maldito. Mientras dure la maldición, tiene desventaja en las tiradas de ataque contra $, que siempre sabe dónde se encuentra si ambos están en el mismo plano de existencia. La criatura maldita repite la salvación cada vez que finaliza un descanso corto o largo, y pone fin al efecto si la supera. ½
+
+# Asesino mental de la Oscuridad Soñadora | Dreaming Dark Mindkiller
+Humanoide | MS | LE
+19 4 24d8+72 | 9 m
+15 19 16 21 18 17 | Int +9, Sab +8, Car +7
+hab: Engaño +7, Percepción +8, Perspicacia +8, Sigilo +8
+res: psíquico
+inm: asustado, hechizado
+sen: visión verdadera 9 m
+id: común, quori; telepatía 36 m
+vd: 11
+$ el asesino mental
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de susurro de pesadilla.
+Susurro de pesadilla | Nightmare Whisper: @x +9 1,5 9: {5d8+5 psíquico}, y el objetivo tiene el estado de asustado hasta el principio del siguiente turno de $. Si ya estaba asustado, en su lugar recibe {3d6 psíquico} adicional.
+Miedo primordial (1/día) | Primal Fear (1/Day): @s Sab 17, todas las criaturas en una esfera de 9 m de radio centrada en un punto que $ pueda ver a 36 m o menos. Fallo: {10d6 psíquico}, y el objetivo tiene el estado de asustado hasta el principio del siguiente turno de $. Mientras esté asustado de este modo, en cada uno de sus turnos solo puede hacer una de estas cosas: moverse, llevar a cabo una acción o llevar a cabo una acción adicional. ½
+[B]
+Marioneta del asesino (1/día) | Slayer's Puppet (1/Day): $$ lanza *Dominate Person* sin necesidad de componentes y con Inteligencia como aptitud mágica (CD de salvación de conjuros 17).
+
+# Merodeador Tarkanan | Tarkanan Marauder
+Humanoide | MS | CE
+16 7 26d8+130 | 9 m
+15 17 20 16 15 13 | Des +7, Con +9, Sab +6
+hab: Engaño +5, Percepción +6, Sigilo +7
+eq: coraza, espada corta
+id: común, jerga de ladrones
+vd: 11
+$ el merodeador
+[T]
+Evasión | Evasion: Si $ sufre un efecto que le permite hacer una tirada de salvación de Destreza para recibir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de golpe aberrante.
+Golpe aberrante | Aberrant Strike: @c +7 1,5: {3d6+3 perforante}, más {6d6 fuerza} si $ tenía ventaja en la tirada de ataque.
+!CONJ Con 17 nomat: A voluntad: *Message* // 1/día: *Disintegrate*
+[B]
+Desgarrar el espacio | Tear through Space: $$ se teletransporta a un espacio que pueda ver a 9 m o menos y aparece con un destello cegador. @s Con 17, todas las criaturas en una emanación de 1,5 m que se origina en $ cuando aparece. Fallo: el objetivo tiene el estado de cegado hasta el final del siguiente turno de $.
+
+# Rufián Tarkanan | Tarkanan Ruffian
+Humanoide | MS | CE
+13 1 5d8+10 | 12 m
+14 13 15 11 10 13 | Des +3, Con +4
+hab: Intimidación +3, Percepción +2
+eq: armadura de cuero tachonado, lanza
+id: común, jerga de ladrones
+vd: 1
+$ el rufián
+[T]
+Oleada aberrante | Aberrant Surge: Cuando $ lanza *Witch Bolt*, tira 1d8. Si sale par, $ obtiene tantos puntos de golpe temporales como el resultado. Si sale impar, una criatura de su elección a 9 m o menos recibe tanto daño de fuerza como el resultado; si no hay ninguna otra criatura al alcance, lo recibe $.
+[A]
+Lanza | Spear: @x +4 1,5 6/18: {1d8+2 perforante}.
+!CONJ Con 12 +4 nomat: A voluntad: *Thaumaturgy* // 1/día: *Witch Bolt*

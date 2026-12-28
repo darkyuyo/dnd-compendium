@@ -1,0 +1,187 @@
+{
+  "id": "class-artificiero",
+  "slug": "artificiero",
+  "name": {
+    "es": "Artificiero",
+    "en": "Artificer"
+  },
+  "hitDie": "d8",
+  "primaryAbility": {
+    "es": "Inteligencia",
+    "en": "Intelligence"
+  },
+  "savingThrows": {
+    "es": "Constitución e Inteligencia",
+    "en": "Constitution and Intelligence"
+  },
+  "armor": {
+    "es": "Armaduras ligeras y medias y escudos",
+    "en": "Light and Medium armor and Shields"
+  },
+  "weapons": {
+    "es": "Armas sencillas",
+    "en": "Simple weapons"
+  },
+  "skills": {
+    "es": "Elige dos: Conocimiento arcano, Historia, Investigación, Juego de manos, Medicina, Naturaleza o Percepción",
+    "en": "Choose 2: Arcana, History, Investigation, Medicine, Nature, Perception, or Sleight of Hand"
+  },
+  "tools": {
+    "es": "Herramientas de ladrón, herramientas de manitas y unas herramientas de artesano a tu elección",
+    "en": "Thieves' Tools, Tinker's Tools, and one type of Artisan's Tools of your choice"
+  },
+  "startingEquipment": {
+    "es": "Elige A o B: (A) armadura de cuero tachonado, daga, herramientas de ladrón, herramientas de manitas, paquete de explorador de mazmorras y 16 po; o (B) 150 po",
+    "en": "Choose A or B: (A) Studded Leather Armor, Dagger, Thieves' Tools, Tinker's Tools, Dungeoneer's Pack, and 16 GP; or (B) 150 GP"
+  },
+  "description": {
+    "es": "Los artificieros desbloquean con ingenio y magia capacidades extraordinarias en los objetos. Para ellos la magia es un sistema complejo que se puede descifrar y aprovechar en sus conjuros e inventos.\n\nComo personaje multiclase obtienes su dado de golpe, competencia con herramientas de manitas y en una habilidad de su lista, y entrenamiento con armaduras ligeras y medias y con escudos. Para calcular tus espacios de conjuro, suma la mitad de tus niveles de artificiero, redondeando hacia arriba.",
+    "en": ""
+  },
+  "features": [
+    {
+      "level": 1,
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Canalizas energía mágica a través de objetos. Esto es lo que necesitas saber para lanzar conjuros de artificiero.\n\nHerramientas necesarias. Lanzas tus conjuros con herramientas: de ladrón, de manitas u otras de artesano con las que tengas competencia. Son tu canalizador mágico y debes tenerlas en la mano, así que todos tus conjuros de artificiero tienen un componente M.\n\nTrucos. Conoces dos trucos de artificiero a tu elección; se recomiendan salpicadura ácida y prestidigitación. Tras finalizar un descanso largo, puedes cambiar uno por otro. Aprendes uno más en los niveles 10 y 14.\n\nEspacios de conjuro. La tabla «Progresión del artificiero» indica cuántos tienes. Los recuperas todos tras finalizar un descanso largo.\n\nConjuros preparados de nivel 1 o superior. Empiezas eligiendo dos conjuros de artificiero de nivel 1; se recomiendan curar heridas y grasa. La cantidad aumenta según la tabla, y deben ser de un nivel para el que tengas espacios. Los que un rasgo de artificiero te dé siempre preparados no cuentan para ese máximo.\n\nCambiar los conjuros preparados. Tras finalizar un descanso largo, puedes cambiar los conjuros que quieras de tu lista por otros de artificiero para los que tengas espacios.\n\nAptitud mágica. Inteligencia es tu aptitud mágica para los conjuros de artificiero.\n\nProgresión del artificiero\n• Nivel 1 — 2 trucos, 2 conjuros preparados; espacios de nivel 1 en adelante: 2\n• Nivel 2 — 4 planos, 2 objetos, 2 trucos, 3 conjuros preparados; espacios de nivel 1 en adelante: 2\n• Nivel 3 — 4 planos, 2 objetos, 2 trucos, 4 conjuros preparados; espacios de nivel 1 en adelante: 3\n• Nivel 4 — 4 planos, 2 objetos, 2 trucos, 5 conjuros preparados; espacios de nivel 1 en adelante: 3\n• Nivel 5 — 4 planos, 2 objetos, 2 trucos, 6 conjuros preparados; espacios de nivel 1 en adelante: 4/2\n• Nivel 6 — 5 planos, 3 objetos, 2 trucos, 6 conjuros preparados; espacios de nivel 1 en adelante: 4/2\n• Nivel 7 — 5 planos, 3 objetos, 2 trucos, 7 conjuros preparados; espacios de nivel 1 en adelante: 4/3\n• Nivel 8 — 5 planos, 3 objetos, 2 trucos, 7 conjuros preparados; espacios de nivel 1 en adelante: 4/3\n• Nivel 9 — 5 planos, 3 objetos, 2 trucos, 9 conjuros preparados; espacios de nivel 1 en adelante: 4/3/2\n• Nivel 10 — 6 planos, 4 objetos, 3 trucos, 9 conjuros preparados; espacios de nivel 1 en adelante: 4/3/2\n• Nivel 11 — 6 planos, 4 objetos, 3 trucos, 10 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3\n• Nivel 12 — 6 planos, 4 objetos, 3 trucos, 10 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3\n• Nivel 13 — 6 planos, 4 objetos, 3 trucos, 11 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3/1\n• Nivel 14 — 7 planos, 5 objetos, 4 trucos, 11 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3/1\n• Nivel 15 — 7 planos, 5 objetos, 4 trucos, 12 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3/2\n• Nivel 16 — 7 planos, 5 objetos, 4 trucos, 12 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3/2\n• Nivel 17 — 7 planos, 5 objetos, 4 trucos, 14 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3/3/1\n• Nivel 18 — 8 planos, 6 objetos, 4 trucos, 14 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3/3/1\n• Nivel 19 — 8 planos, 6 objetos, 4 trucos, 15 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3/3/2\n• Nivel 20 — 8 planos, 6 objetos, 4 trucos, 15 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3/3/2",
+        "en": ""
+      }
+    },
+    {
+      "level": 1,
+      "name": {
+        "es": "Magia de manitas",
+        "en": "Tinker's Magic"
+      },
+      "description": {
+        "es": "Conoces el truco reparar.\n\nComo acción de magia mientras sostienes herramientas de manitas, puedes crear un objeto en un espacio sin ocupar a 1,5 m o menos de ti. Dura hasta que finalices un descanso largo. Elige uno de estos: abrojos, aceite, antorcha, bolas de metal, bolsa, botella de cristal, campana, cesta, cordel, cubo, cuerda, esposas, frasco, garfio de escalada, jarro, lámpara, manta, pala, palanqueta, papel, pergamino, petate, polipasto, puntas de hierro, red, saco, trampa para cazar, vara, vela, vial o yesquero.\n\nPuedes usar este rasgo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 2,
+      "name": {
+        "es": "Replicar objeto mágico",
+        "en": "Replicate Magic Item"
+      },
+      "description": {
+        "es": "Has aprendido planos arcanos con los que fabricas objetos mágicos.\n\nPlanos conocidos. Aprendes cuatro planos de la lista de nivel 2 o más; se recomiendan bolsa de contención, gorra de respirar bajo el agua, piedras mensajeras y varita del mago de guerra. Cada vez que subes un nivel de artificiero, puedes cambiar uno por otro para el que cumplas el nivel. Aprendes más según la tabla de progresión.\n\nCrear un objeto. Tras finalizar un descanso largo con herramientas de manitas en la mano, puedes crear uno o dos objetos distintos a partir de tus planos (más en niveles superiores, según la columna «Objetos»). Si requieren sintonización, puedes sintonizarte al momento. Si superas tu máximo de objetos, desaparece el más antiguo.\n\nDuración. El objeto funciona como uno normal, pero desaparece 1d4 días después de tu muerte, o de inmediato si cambias el plano con el que lo hiciste. Si era un recipiente, su contenido aparece alrededor sin sufrir daños.\n\nCanalizador mágico. Las varitas y armas creadas con este rasgo te sirven de canalizador mágico.\n\nPlanos de nivel 2 o más\n• Arma +1, arma retornante, bolsa de contención, cuerda de escalada, disparo repetido, escudo +1, anteojos de la noche, gorra de respirar bajo el agua, herramienta versátil, jarra de alquimia, piedras mensajeras, varita de detección mágica, varita de secretos, varita del mago de guerra +1, vendas de poder sin armas +1\n• Un objeto mágico común que no sea una poción, un pergamino ni esté maldito (puedes elegir esta opción varias veces, con un objeto distinto cada vez)\n\nPlanos de nivel 6 o más\n• Agudizador mental, anillo de caminar sobre las aguas, anillo de natación, anillo de recarga de conjuros, arma de advertencia, arma deslumbrante, armadura +1, botas del camino sinuoso, botas élficas, capa de la mantarraya, capa élfica, collar de adaptación, escudo de repulsión, escudo centinela, linterna de revelación, flauta de la aparición, guantes de ladrón, anteojos de encantamiento, anteojos de visión minuciosa, varita de proyectiles mágicos, varita de telaraña, yelmo de alerta\n\nPlanos de nivel 10 o más\n• Anillo de caída de pluma, anillo de escudo mental, anillo de salto, arma +2, armadura de resistencia, malla élfica, daga de la ponzoña, escudo +2, varita del mago de guerra +2, vendas de poder sin armas +2\n• Un objeto maravilloso infrecuente que no esté maldito (varias veces, uno distinto cada vez)\n\nPlanos de nivel 14 o más\n• Anillo de libertad de acción, anillo de protección, anillo del carnero, armadura +2, escudo atrapaflechas, lengua de fuego\n• Un objeto maravilloso raro que no esté maldito (varias veces, uno distinto cada vez)",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Subclase de artificiero",
+        "en": "Artificer Subclass"
+      },
+      "description": {
+        "es": "Eliges una subclase: alquimista, armero, artillero, cartógrafo o herrero de batalla. Ravenloft añade el reanimador. Te da rasgos en los niveles 3, 5, 9 y 15.",
+        "en": ""
+      }
+    },
+    {
+      "level": 4,
+      "name": {
+        "es": "Mejora de característica",
+        "en": "Ability Score Improvement"
+      },
+      "description": {
+        "es": "Obtienes la dote Mejora de característica u otra dote de tu elección cuyos requisitos cumplas. Vuelves a obtener este rasgo en los niveles 8, 12 y 16 de artificiero.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Manipular objeto mágico",
+        "en": "Magic Item Tinker"
+      },
+      "description": {
+        "es": "Tu rasgo Replicar objeto mágico gana estas opciones, que se aplican a objetos creados con él que estén a 1,5 m o menos de ti y que puedas tocar.\n\nCargar objeto mágico. Como acción adicional, gastas un espacio de conjuro de nivel 1 o superior y el objeto recupera tantas cargas como el nivel del espacio.\n\nDrenar objeto mágico. Como acción adicional, haces desaparecer el objeto y lo conviertes en un espacio de conjuro: de nivel 1 si era común, o de nivel 2 si era infrecuente o raro. El espacio desaparece tras finalizar un descanso largo, y hasta entonces no puedes repetirlo.\n\nTransmutar objeto mágico. Como acción de magia, conviertes el objeto en otro cuyo plano conozcas. No puedes repetirlo hasta que finalices un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Destello de genialidad",
+        "en": "Flash of Genius"
+      },
+      "description": {
+        "es": "Cuando tú o una criatura que puedas ver a 9 m o menos de ti falle una prueba de característica o una tirada de salvación, puedes usar una reacción para sumar a la tirada tu modificador por Inteligencia (mínimo +1), lo que podría convertirla en un éxito.\n\nPuedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Adepto en objetos mágicos",
+        "en": "Magic Item Adept"
+      },
+      "description": {
+        "es": "Puedes estar sintonizado con hasta cuatro objetos mágicos a la vez.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Objeto almacenaconjuros",
+        "en": "Spell-Storing Item"
+      },
+      "description": {
+        "es": "Tras finalizar un descanso largo, puedes tocar un arma sencilla o marcial, o un objeto que puedas usar como canalizador mágico, y guardar en él un conjuro de artificiero de nivel 1, 2 o 3. No hace falta que lo tengas preparado, pero debe lanzarse con una acción y no consumir componentes materiales.\n\nQuien sostenga el objeto puede usar una acción de magia para producir el efecto del conjuro con tu modificador por aptitud mágica. Si exige concentración, la mantiene esa criatura. Una vez usado, el objeto no puede repetirlo hasta el principio del siguiente turno de esa criatura.\n\nEl conjuro permanece hasta que se use tantas veces como el doble de tu modificador por Inteligencia (mínimo dos) o hasta que guardes otro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Artificio avanzado",
+        "en": "Advanced Artifice"
+      },
+      "description": {
+        "es": "Obtienes los siguientes beneficios.\n\nErudito en objetos mágicos. Puedes estar sintonizado con hasta cinco objetos mágicos a la vez.\n\nGenialidad renovada. Tras finalizar un descanso corto, recuperas un uso de Destello de genialidad.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Maestro en objetos mágicos",
+        "en": "Magic Item Master"
+      },
+      "description": {
+        "es": "Puedes estar sintonizado con hasta seis objetos mágicos a la vez.",
+        "en": ""
+      }
+    },
+    {
+      "level": 19,
+      "name": {
+        "es": "Don épico",
+        "en": "Epic Boon"
+      },
+      "description": {
+        "es": "Obtienes una dote de don épico u otra dote de tu elección cuyos requisitos cumplas. Se recomienda Don de la resistencia a energías.",
+        "en": ""
+      }
+    },
+    {
+      "level": 20,
+      "name": {
+        "es": "Alma de artificio",
+        "en": "Soul of Artifice"
+      },
+      "description": {
+        "es": "Tienes un vínculo místico con tus objetos mágicos.\n\nEngañar a la muerte. Si tus puntos de golpe se reducen a 0 sin que mueras en el acto, puedes desintegrar los objetos infrecuentes o raros que quieras de los creados con Replicar objeto mágico. Tus puntos de golpe pasan a ser 20 por cada objeto desintegrado.\n\nGuía mágica. Tras finalizar un descanso corto, recuperas todos los usos de Destello de genialidad si estás sintonizado con al menos un objeto mágico.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "eberron"
+}

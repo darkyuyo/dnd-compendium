@@ -66,7 +66,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -137,7 +138,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -174,7 +176,8 @@
       "bard",
       "druid",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -209,7 +212,8 @@
     },
     "classes": [
       "ranger",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -278,7 +282,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -313,7 +318,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -492,7 +498,8 @@
     "classes": [
       "bard",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -600,7 +607,8 @@
     "classes": [
       "druid",
       "ranger",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -671,7 +679,8 @@
       "ranger",
       "sorcerer",
       "wizard",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -1095,7 +1104,8 @@
       "cleric",
       "druid",
       "ranger",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -1234,7 +1244,8 @@
     },
     "classes": [
       "bard",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -1443,7 +1454,8 @@
     "classes": [
       "bard",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -1513,7 +1525,8 @@
     },
     "classes": [
       "bard",
-      "druid"
+      "druid",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -1620,7 +1633,8 @@
       "cleric",
       "druid",
       "ranger",
-      "sorcerer"
+      "sorcerer",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -2064,7 +2078,8 @@
       "en": ""
     },
     "classes": [
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -2136,7 +2151,8 @@
     "classes": [
       "cleric",
       "wizard",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -2351,7 +2367,8 @@
       "en": ""
     },
     "classes": [
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -3012,7 +3029,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -3260,7 +3278,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -3295,7 +3314,8 @@
     },
     "classes": [
       "cleric",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -3614,7 +3634,8 @@
       "cleric",
       "druid",
       "ranger",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -3791,7 +3812,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -3965,7 +3987,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -4117,7 +4140,8 @@
       "ranger",
       "sorcerer",
       "wizard",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -4296,7 +4320,8 @@
     "classes": [
       "bard",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -4372,7 +4397,8 @@
       "ranger",
       "sorcerer",
       "wizard",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -4661,7 +4687,8 @@
     "classes": [
       "druid",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -5021,6 +5048,41 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-escudo",
+    "slug": "escudo",
+    "name": {
+      "es": "Escudo",
+      "en": "Shield"
+    },
+    "level": 1,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Reacción, que llevas a cabo cuando te acierta una tirada de ataque o eres el objetivo del conjuro proyectil mágico",
+      "en": "Reaction, which you take when you are hit by an attack roll or targeted by the Magic Missile spell"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "1 asalto",
+      "en": "1 round"
+    },
+    "description": {
+      "es": "Una barrera imperceptible de fuerza mágica te protege. Hasta el principio de tu siguiente turno, tienes un bonificador de +5 a la CA, incluido contra el ataque al que reacciona, y no recibes ningún daño del conjuro proyectil mágico.",
+      "en": "An imperceptible barrier of magical force protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from Magic Missile."
+    },
+    "classes": [
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "phb2024"
+  },
+  {
     "id": "spell-escudo-de-fe",
     "slug": "escudo-de-fe",
     "name": {
@@ -5265,7 +5327,8 @@
       "en": ""
     },
     "classes": [
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -5585,7 +5648,8 @@
       "en": ""
     },
     "classes": [
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -5620,7 +5684,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -5902,7 +5967,8 @@
     },
     "classes": [
       "bard",
-      "druid"
+      "druid",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -6083,7 +6149,8 @@
     "classes": [
       "bard",
       "cleric",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -6256,7 +6323,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -6432,7 +6500,8 @@
     },
     "classes": [
       "cleric",
-      "druid"
+      "druid",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -6826,7 +6895,8 @@
     },
     "classes": [
       "bard",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -7045,7 +7115,8 @@
       "bard",
       "warlock",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -7334,7 +7405,8 @@
       "bard",
       "warlock",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -7473,7 +7545,8 @@
       "en": ""
     },
     "classes": [
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -7859,7 +7932,8 @@
       "en": ""
     },
     "classes": [
-      "druid"
+      "druid",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -7931,7 +8005,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -7968,7 +8043,8 @@
       "bard",
       "cleric",
       "druid",
-      "ranger"
+      "ranger",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -8004,7 +8080,8 @@
     "classes": [
       "cleric",
       "druid",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -8222,7 +8299,8 @@
     "classes": [
       "bard",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -8259,7 +8337,8 @@
       "bard",
       "cleric",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -8403,7 +8482,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -8440,7 +8520,8 @@
       "bard",
       "warlock",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -8649,7 +8730,8 @@
       "en": ""
     },
     "classes": [
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -8686,7 +8768,8 @@
       "bard",
       "druid",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -8793,7 +8876,8 @@
     "classes": [
       "cleric",
       "druid",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -9003,7 +9087,8 @@
     "classes": [
       "druid",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -9325,7 +9410,8 @@
       "en": ""
     },
     "classes": [
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -10138,7 +10224,8 @@
     },
     "classes": [
       "cleric",
-      "druid"
+      "druid",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -10175,7 +10262,8 @@
       "druid",
       "ranger",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -10430,7 +10518,8 @@
       "druid",
       "ranger",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -10539,7 +10628,8 @@
       "bard",
       "warlock",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -10649,7 +10739,8 @@
       "druid",
       "ranger",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -10686,7 +10777,8 @@
       "cleric",
       "druid",
       "ranger",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -10901,7 +10993,8 @@
     "classes": [
       "cleric",
       "druid",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -11044,7 +11137,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -11538,7 +11632,8 @@
     },
     "classes": [
       "cleric",
-      "druid"
+      "druid",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -11575,7 +11670,8 @@
       "druid",
       "ranger",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -11613,7 +11709,8 @@
       "cleric",
       "druid",
       "ranger",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -11651,7 +11748,8 @@
       "cleric",
       "druid",
       "ranger",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -11757,7 +11855,8 @@
     "classes": [
       "warlock",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -11794,7 +11893,8 @@
       "cleric",
       "druid",
       "ranger",
-      "paladin"
+      "paladin",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -11939,7 +12039,8 @@
       "warlock",
       "druid",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -12042,7 +12143,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -12079,7 +12181,8 @@
       "druid",
       "ranger",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -12113,7 +12216,8 @@
       "en": ""
     },
     "classes": [
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -12147,7 +12251,8 @@
       "en": ""
     },
     "classes": [
-      "cleric"
+      "cleric",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -12188,6 +12293,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-senal-de-esperanza",
+    "slug": "senal-de-esperanza",
+    "name": {
+      "es": "Señal de esperanza",
+      "en": "Beacon of Hope"
+    },
+    "level": 3,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Elige cualquier cantidad de criaturas dentro del alcance. Hasta que el conjuro termine, todos los objetivos tienen ventaja en sus tiradas de salvación de Sabiduría y sus tiradas de salvación contra muerte, y también recuperan la cantidad máxima posible de puntos de golpe en cualquier curación.",
+      "en": ""
+    },
+    "classes": [
+      "cleric"
+    ],
+    "source": "phb2024"
+  },
+  {
     "id": "spell-sentidos-de-la-bestia",
     "slug": "sentidos-de-la-bestia",
     "name": {
@@ -12219,40 +12358,6 @@
     "classes": [
       "druid",
       "ranger"
-    ],
-    "source": "phb2024"
-  },
-  {
-    "id": "spell-senal-de-esperanza",
-    "slug": "senal-de-esperanza",
-    "name": {
-      "es": "Señal de esperanza",
-      "en": "Beacon of Hope"
-    },
-    "level": 3,
-    "school": {
-      "es": "Abjuración",
-      "en": "Abjuration"
-    },
-    "castingTime": {
-      "es": "Acción",
-      "en": "Action"
-    },
-    "range": {
-      "es": "9 m",
-      "en": "30 feet"
-    },
-    "components": "V, S",
-    "duration": {
-      "es": "Concentración, hasta 1 minuto",
-      "en": "Concentration, up to 1 minute"
-    },
-    "description": {
-      "es": "Elige cualquier cantidad de criaturas dentro del alcance. Hasta que el conjuro termine, todos los objetivos tienen ventaja en sus tiradas de salvación de Sabiduría y sus tiradas de salvación contra muerte, y también recuperan la cantidad máxima posible de puntos de golpe en cualquier curación.",
-      "en": ""
-    },
-    "classes": [
-      "cleric"
     ],
     "source": "phb2024"
   },
@@ -12396,6 +12501,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-sirviente-homunculo",
+    "slug": "sirviente-homunculo",
+    "name": {
+      "es": "Sirviente homúnculo",
+      "en": "Homunculus Servant"
+    },
+    "level": 2,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "1 hora o ritual",
+      "en": "1 hour or Ritual"
+    },
+    "range": {
+      "es": "3 m",
+      "en": "10 feet"
+    },
+    "components": "V, S, M (una gema valorada en 100 po o más)",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Invocas un homúnculo en un espacio sin ocupar dentro del alcance. Usa el perfil de abajo y tú decides su aspecto: un pájaro mecánico, un vial con alas o un caldero animado, por ejemplo. Si ya tenías uno de este conjuro, el nuevo lo sustituye.\n\nCombate. Es aliado tuyo y de tus aliados. Comparte tu iniciativa y actúa justo después de ti. Obedece tus órdenes sin que gastes ninguna acción; si no le das ninguna, esquiva y se mueve para evitar el peligro.\n\nUsar un espacio de conjuro de nivel superior. Usa el nivel del espacio como nivel del conjuro en el perfil.\n\nPerfil del homúnculo\n• Autómata Diminuto, neutral. CA 13; puntos de golpe 5 + 5 por nivel del conjuro (tantos dados de golpe d4 como ese nivel); velocidad 6 m, volar 9 m.\n• Características. Fue 4 (−3), Des 15 (+2), Con 12 (+1), Int 10 (+0), Sab 10 (+0), Car 7 (−2).\n• Inmunidades. Veneno; cansancio, envenenado.\n• Sentidos e idiomas. Visión en la oscuridad 18 m, Percepción pasiva 10; telepatía 1,5 km (solo contigo).\n• Evasión. Si un efecto le permite una tirada de salvación de Destreza para recibir la mitad del daño, no recibe nada si la supera y solo la mitad si la falla. No funciona si está incapacitado.\n• Vínculo mágico. Suma el nivel del conjuro a sus pruebas de característica y tiradas de salvación.\n• Golpe de fuerza. Ataque cuerpo a cuerpo o a distancia con tu modificador de ataque de conjuro, alcance 1,5 m o 9 m. Acierto: 1d6 + el nivel del conjuro de daño de fuerza.\n• Canalizar magia (reacción). Cuando lanzas un conjuro de alcance toque y el homúnculo está a 36 m o menos de ti, puede transmitirlo con su toque.",
+      "en": ""
+    },
+    "classes": [
+      "artificer"
+    ],
+    "source": "eberron"
   },
   {
     "id": "spell-sirviente-invisible",
@@ -12678,7 +12817,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -13352,7 +13492,8 @@
     "classes": [
       "warlock",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -13390,7 +13531,8 @@
       "warlock",
       "druid",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -13424,7 +13566,8 @@
       "en": ""
     },
     "classes": [
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -13528,7 +13671,8 @@
     "classes": [
       "bard",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -13631,7 +13775,8 @@
     },
     "classes": [
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -13703,7 +13848,8 @@
       "druid",
       "ranger",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -13777,7 +13923,8 @@
     "classes": [
       "warlock",
       "sorcerer",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },
@@ -13849,7 +13996,8 @@
       "bard",
       "druid",
       "ranger",
-      "wizard"
+      "wizard",
+      "artificer"
     ],
     "source": "phb2024"
   },

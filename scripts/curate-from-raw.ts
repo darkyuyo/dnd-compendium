@@ -15,9 +15,12 @@ import { z } from "zod";
 import {
   ArmorSchema,
   BackgroundSchema,
+  BookPageSchema,
+  BOOKS,
   ClassSchema,
   EquipmentItemSchema,
   FeatSchema,
+  MagicItemSchema,
   MonsterSchema,
   RavenloftPageSchema,
   SpeciesSchema,
@@ -36,6 +39,7 @@ type Section =
   | "species"
   | "backgrounds"
   | "feats"
+  | "magic-items"
   | "validate-all";
 
 const arraySections: Record<
@@ -49,6 +53,7 @@ const arraySections: Record<
   species: { file: "species.json", schema: SpeciesSchema },
   backgrounds: { file: "backgrounds.json", schema: BackgroundSchema },
   feats: { file: "feats.json", schema: FeatSchema },
+  "magic-items": { file: "magic-items.json", schema: MagicItemSchema },
 };
 
 async function readJson(filePath: string): Promise<unknown> {
@@ -142,23 +147,48 @@ async function validateAll() {
     console.log(`OK ${section}/ (${files.length} files)`);
   }
 
-  // Ravenloft pages: every page has its text and every internal link resolves.
-  const ravenloft = path.join(content, "ravenloft");
-  const pages = z.array(RavenloftPageSchema).parse(await readJson(path.join(ravenloft, "index.json")));
-  const monsters = new Set((await fs.readdir(path.join(content, "monsters"))).map((f) => f.replace(".json", "")));
-  const slugs = new Set(pages.map((p) => p.slug));
-  for (const page of pages) {
-    const text = await fs.readFile(path.join(ravenloft, `${page.slug}.es.md`), "utf-8");
-    const links = [
-      ...page.darklords.map((s) => ["monsters", s]),
-      ...[...text.matchAll(/\]\(\/es\/([^/)]+)\/([^)]+)\)/g)].map((m) => [m[1], m[2]]),
-    ];
-    for (const [section, slug] of links) {
-      const known = section === "monsters" ? monsters : section === "ravenloft" ? slugs : undefined;
-      if (!known?.has(slug)) throw new Error(`ravenloft/${page.slug}: broken link ${section}/${slug}`);
-    }
+  // Summary pages: every page has its text and every internal link resolves.
+  const ravenloft = z
+    .array(RavenloftPageSchema)
+    .parse(await readJson(path.join(content, "ravenloft", "index.json")));
+  const books: Record<string, { slug: string; darklords?: string[] }[]> = { ravenloft };
+  for (const book of BOOKS) {
+    books[book] = z
+      .array(BookPageSchema)
+      .parse(await readJson(path.join(content, book, "index.json")));
   }
-  console.log(`OK ravenloft/ (${pages.length} pages)`);
+
+  const known = new Map<string, Set<string>>();
+  for (const [book, pages] of Object.entries(books)) {
+    known.set(book, new Set(pages.map((p) => p.slug)));
+  }
+  for (const [section, meta] of Object.entries(arraySections)) {
+    const items = (await readJson(path.join(content, meta.file))) as { slug: string }[];
+    known.set(section, new Set(items.map((i) => i.slug)));
+  }
+  for (const section of ["monsters", "classes", "subclasses"]) {
+    const files = await fs.readdir(path.join(content, section));
+    known.set(section, new Set(files.map((f) => f.replace(".json", ""))));
+  }
+
+  for (const [book, pages] of Object.entries(books)) {
+    for (const page of pages) {
+      const text = await fs.readFile(path.join(content, book, `${page.slug}.es.md`), "utf-8");
+      const links: [string, string | undefined][] = [
+        ...(page.darklords ?? []).map((s): [string, string] => ["monsters", s]),
+        ...[...text.matchAll(/\]\(\/es\/([^/)]+)(?:\/([^)]+))?\)/g)].map(
+          (m): [string, string | undefined] => [m[1], m[2]],
+        ),
+      ];
+      for (const [section, slug] of links) {
+        const slugs = known.get(section);
+        if (!slugs || (slug && !slugs.has(slug))) {
+          throw new Error(`${book}/${page.slug}: broken link ${section}/${slug ?? ""}`);
+        }
+      }
+    }
+    console.log(`OK ${book}/ (${pages.length} pages)`);
+  }
   console.log("All content validated.");
 }
 
@@ -174,7 +204,7 @@ async function main() {
 
   if (!section || !target) {
     console.error(`Usage:
-  npx tsx scripts/curate-from-raw.ts <spells|weapons|equipment|species|backgrounds|feats> <partial.json>
+  npx tsx scripts/curate-from-raw.ts <spells|weapons|equipment|species|backgrounds|feats|magic-items> <partial.json>
   npx tsx scripts/curate-from-raw.ts <monsters|classes> <file-or-dir.json> [--dir]
   npx tsx scripts/curate-from-raw.ts validate-all`);
     process.exit(1);

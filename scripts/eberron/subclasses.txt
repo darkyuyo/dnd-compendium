@@ -1,0 +1,189 @@
+== alquimista | Alquimista | Alchemist | Reagents that heal and harm
+Mezcla reactivos para curar y para matar.
+
+El alquimista combina sustancias para lograr efectos mágicos: con unas creaciones da vida y con otras la arrebata. Es el artificiero de apoyo y curación.
+#3 Herramientas del oficio | Tools of the Trade
+Competencia con herramientas. Obtienes competencia con suministros de alquimista y útiles de herborista. Por cada una que ya tuvieras, elige otras herramientas de artesano.
+
+Elaborar pociones. Tardas la mitad del tiempo en crear pociones con las reglas de la guía del DM.
+#3 Conjuros de alquimista | Alchemist Spells
+@spells Healing Word, Ray of Sickness / Flaming Sphere, Melf's Acid Arrow / Gaseous Form, Mass Healing Word / Death Ward, Vitriolic Sphere / Cloudkill, Raise Dead
+#3 Elixir experimental | Experimental Elixir
+Tras finalizar un descanso largo con suministros de alquimista en la mano, produces dos elixires. Tira en la tabla el efecto de cada uno. Los que queden desaparecen al final de tu siguiente descanso largo. Creas tres en el nivel 5, cuatro en el nivel 9 y cinco en el nivel 15.
+
+Beber un elixir. Una criatura puede usar una acción adicional para beberlo o dárselo a otra a 1,5 m o menos.
+
+Crear más elixires. Como acción de magia con los suministros en la mano, puedes gastar un espacio de conjuro para crear otro elixir y elegir su efecto.
+
+Elixir experimental (1d6)
+• 1 — Curación. Recupera 2d8 + tu modificador por Inteligencia puntos de golpe (3d8 en el nivel 9 y 4d8 en el nivel 15).
+• 2 — Presteza. Su velocidad aumenta en 3 m durante 1 hora (4,5 m en el nivel 9 y 6 m en el nivel 15).
+• 3 — Resistencia. Tiene un +1 a la CA durante 10 minutos (1 hora en el nivel 9 y 8 horas en el nivel 15).
+• 4 — Audacia. Suma 1d4 a sus tiradas de ataque y de salvación durante 1 minuto (10 minutos en el nivel 9 y 1 hora en el nivel 15).
+• 5 — Vuelo. Tiene una velocidad volando de 3 m durante 10 minutos (6 m en el nivel 9 y 9 m en el nivel 15).
+• 6 — Eliges uno de los otros efectos.
+#5 Erudito alquímico | Alchemical Savant
+Cuando lanzas un conjuro usando tus suministros de alquimista como canalizador mágico, sumas tu modificador por Inteligencia (mínimo +1) a una tirada del conjuro que restaure puntos de golpe o cause daño de ácido, fuego o veneno.
+#9 Reactivos restauradores | Restorative Reagents
+Puedes lanzar *Lesser Restoration* sin gastar un espacio de conjuro y sin tenerlo preparado, con tus suministros de alquimista como canalizador mágico. Puedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.
+#15 Maestría química | Chemical Mastery
+Erupción alquímica. Una vez en cada uno de tus turnos, cuando un conjuro de artificiero tuyo cause daño de ácido, fuego o veneno a un objetivo, puedes causarle además 2d8 de daño de fuerza.
+
+Resistencia química. Tienes resistencia al daño de ácido y de veneno, e inmunidad al estado de envenenado.
+
+Caldero conjurado. Puedes lanzar *Tasha's Bubbling Cauldron* sin espacio de conjuro, sin tenerlo preparado y sin componentes materiales, con tus suministros de alquimista como canalizador mágico. No puedes repetirlo hasta que finalices un descanso largo.
+== armero | Armero | Armorer | Magic armor that enhances your abilities
+Convierte su armadura en una segunda piel.
+
+El armero modifica su armadura para afinar su magia, lanzar ataques potentes y montar una defensa formidable.
+#3 Herramientas del oficio | Tools of the Trade
+Entrenamiento con armaduras. Obtienes entrenamiento con armaduras pesadas.
+
+Competencia con herramientas. Obtienes competencia con herramientas de herrero. Si ya la tenías, elige otras herramientas de artesano.
+
+Fabricar armaduras. Tardas la mitad del tiempo en fabricar armaduras, sean mágicas o no.
+#3 Conjuros de armero | Armorer Spells
+@spells Magic Missile, Thunderwave / Mirror Image, Shatter / Hypnotic Pattern, Lightning Bolt / Fire Shield, Greater Invisibility / Passwall, Wall of Force
+#3 Armadura arcana | Arcane Armor
+Como acción de magia con herramientas de herrero en la mano, conviertes la armadura que llevas en tu armadura arcana. Lo es hasta que te pongas otra o mueras. Mientras la lleves:
+
+• Sin requisito de Fuerza. Ignoras el requisito de Fuerza de la armadura.
+• Poner y quitar rápido. Te la pones o te la quitas con la acción de utilizar, y nadie puede quitártela contra tu voluntad.
+• Canalizador mágico. Te sirve de canalizador para tus conjuros de artificiero.
+#3 Modelo de armadura | Armor Model
+Elige un modelo para tu armadura arcana. Cada uno incluye un arma especial, con la que puedes usar tu modificador por Inteligencia en lugar del de Fuerza o Destreza en las tiradas de ataque y de daño. Puedes cambiar de modelo tras finalizar un descanso corto o largo con herramientas de herrero en la mano.
+
+Acorazado
+• Demoledor de fuerza. Bola de demolición o mazo arcano: arma cuerpo a cuerpo sencilla con la propiedad de alcance que causa 1d10 de daño de fuerza. Si aciertas a una criatura al menos un tamaño menor que tú, puedes empujarla o atraerla hasta 3 m en línea recta.
+• Estatura gigante. Como acción adicional, durante 1 minuto tu alcance aumenta en 1,5 m y, si eras menor, pasas a ser Grande si hay sitio. Puedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas los usos tras finalizar un descanso largo.
+
+Guardián
+• Pulso atronador. Arma cuerpo a cuerpo sencilla que causa 1d8 de daño de trueno. La criatura alcanzada tiene desventaja en las tiradas de ataque contra objetivos que no seas tú hasta el principio de tu siguiente turno.
+• Campo defensivo. Mientras estés maltrecho, puedes usar una acción adicional para obtener tantos puntos de golpe temporales como tu nivel de artificiero. Los pierdes si te quitas la armadura.
+
+Infiltrado
+• Lanzarrayos. Arma a distancia sencilla con alcance 27/90 m que causa 1d6 de daño de relámpago. Una vez en cada uno de tus turnos, al acertar puedes causar 1d6 más.
+• Pasos potenciados. Tu velocidad aumenta en 1,5 m.
+• Campo amortiguador. Tienes ventaja en las pruebas de Destreza (Sigilo). Si la armadura impone desventaja, se anulan entre sí.
+#5 Ataque adicional | Extra Attack
+Cuando realices la acción de atacar en tu turno, puedes hacer dos ataques en lugar de uno.
+#9 Armero mejorado | Improved Armorer
+Replicar armaduras. Aprendes otro plano de Replicar objeto mágico, que debe ser de la categoría armadura (y solo puedes cambiarlo por otro de armadura). También puedes crear un objeto más con ese rasgo, de esa misma categoría.
+
+Arsenal mejorado. Tienes un +1 a las tiradas de ataque y de daño con el arma especial de tu modelo.
+#15 Armadura perfeccionada | Perfected Armor
+Tu armadura arcana mejora según su modelo.
+
+Acorazado. El demoledor de fuerza causa 2d6 de daño. Con Estatura gigante, tu alcance aumenta en 3 m, puedes hacerte Grande o Enorme, y tienes ventaja en las pruebas y tiradas de salvación de Fuerza.
+
+Guardián. El pulso atronador causa 1d10 de daño. Además, cuando una criatura Enorme o menor que puedas ver termine su turno a 9 m o menos de ti, puedes usar una reacción para obligarla a hacer una tirada de salvación de Fuerza contra tu CD de conjuros. Si la falla, la atraes hasta 7,5 m, y si queda a 1,5 m o menos puedes atacarla cuerpo a cuerpo con un arma como parte de la reacción. Tienes tantos usos como tu modificador por Inteligencia (mínimo uno), que recuperas tras finalizar un descanso largo.
+
+Infiltrado. El lanzarrayos causa 2d6 de daño. La criatura dañada brilla hasta el principio de tu siguiente turno: emite luz tenue en un radio de 1,5 m y tiene desventaja en las tiradas de ataque contra ti. Además, como acción adicional, puedes obtener una velocidad volando igual al doble de tu velocidad hasta el final del turno. Tienes tantos usos como tu modificador por Inteligencia (mínimo uno), que recuperas tras finalizar un descanso largo.
+== artillero | Artillero | Artillerist | Destructive power from afar
+Lanza energía, proyectiles y explosiones.
+
+El artillero destruye desde lejos con ayuda de un cañón sobrenatural que él mismo construye.
+#3 Herramientas del oficio | Tools of the Trade
+Armas a distancia. Obtienes competencia con armas a distancia marciales.
+
+Competencia con herramientas. Obtienes competencia con herramientas de ebanista. Si ya la tenías, elige otras herramientas de artesano.
+
+Fabricar varitas. Tardas la mitad del tiempo en fabricar varitas mágicas.
+#3 Conjuros de artillero | Artillerist Spells
+@spells Shield, Thunderwave / Scorching Ray, Shatter / Fireball, Wind Wall / Ice Storm, Wall of Fire / Cone of Cold, Wall of Force
+#3 Cañón sobrenatural | Eldritch Cannon
+Como acción de magia, con herramientas de herrero o de ebanista, creas un cañón Pequeño o Diminuto en una superficie horizontal, en un espacio sin ocupar a 1,5 m o menos de ti. Decides su aspecto y si lo llevas encima o tiene patas o ruedas. Desaparece a los 0 puntos de golpe, tras 1 hora o si lo despides con una acción de magia.
+
+Solo puedes tener uno. Para volver a crearlo debes finalizar un descanso largo o gastar un espacio de conjuro.
+
+Perfil. CA 18; puntos de golpe iguales a cinco veces tu nivel de artificiero (*Mending* le restaura 2d6); inmune al daño psíquico y de veneno.
+
+Activar el cañón. Como acción adicional, si estás a 18 m o menos, lo activas con una de estas opciones y puedes moverlo hasta 4,5 m antes o después:
+
+• Lanzallamas. Las criaturas en un cono de 4,5 m hacen una tirada de salvación de Destreza contra tu CD de conjuros. Reciben 2d8 de daño de fuego, o la mitad si la superan. Prende los objetos inflamables que nadie lleve.
+• Balista de fuerza. Haz un ataque de conjuro a distancia desde el cañón contra un objetivo a 36 m o menos. Si aciertas, causa 2d8 de daño de fuerza y, si es una criatura, la empuja hasta 1,5 m.
+• Protector. El cañón y las criaturas que elijas a 3 m o menos de él obtienen 1d8 + tu modificador por Inteligencia (mínimo +1) puntos de golpe temporales.
+#5 Arma de fuego arcana | Arcane Firearm
+Tras finalizar un descanso largo, puedes usar herramientas de ebanista para grabar sellos en un bastón, una vara, una varita o un arma a distancia marcial, que pasa a ser tu arma de fuego arcana hasta que grabes otra.
+
+Te sirve de canalizador para tus conjuros de artificiero. Cuando lances uno con ella, tira 1d8 y súmalo a una de las tiradas de daño del conjuro.
+#9 Cañón explosivo | Explosive Cannon
+Detonar. Cuando tu cañón reciba daño y estés a 18 m o menos, puedes usar una reacción para hacerlo estallar. Se destruye, y las criaturas a 6 m o menos de él hacen una tirada de salvación de Destreza contra tu CD de conjuros. Reciben 3d10 de daño de fuerza, o la mitad si la superan.
+
+Potencia de fuego. Las tiradas de daño del cañón y los puntos de golpe temporales de Protector aumentan en 1d8.
+#15 Posición fortificada | Fortified Position
+Doble potencia de fuego. Puedes tener dos cañones a la vez, crearlos con la misma acción de magia (cada uno con su espacio de conjuro, si hace falta) y activarlos con la misma acción adicional, con la misma opción o con opciones distintas.
+
+Campo resplandeciente. Tus aliados y tú tenéis cobertura media mientras estéis a 3 m o menos de tu cañón.
+== herrero-de-batalla | Herrero de batalla | Battle Smith | Command a construct guardian
+Protector y médico con un guardián de acero.
+
+El herrero de batalla defiende a los demás y repara tanto a las personas como el equipo, siempre acompañado de un defensor de acero que ha creado.
+#3 Herramientas del oficio | Tools of the Trade
+Competencia con herramientas. Obtienes competencia con herramientas de herrero. Si ya la tenías, elige otras herramientas de artesano.
+
+Fabricar armas. Tardas la mitad del tiempo en fabricar armas, sean mágicas o no.
+#3 Conjuros de herrero de batalla | Battle Smith Spells
+@spells Heroism, Shield / Shining Smite, Warding Bond / Aura of Vitality, Conjure Barrage / Aura of Purity, Fire Shield / Banishing Smite, Mass Cure Wounds
+#3 Listo para la batalla | Battle Ready
+Potenciación arcana. Cuando atacas con un arma mágica, puedes usar tu modificador por Inteligencia en lugar del de Fuerza o Destreza en las tiradas de ataque y de daño.
+
+Conocimiento de armas. Obtienes competencia con armas marciales. Las armas con las que tengas competencia te sirven de canalizador para tus conjuros de artificiero.
+#3 Defensor de acero | Steel Defender
+Creas un compañero, el defensor de acero. Decides su aspecto y si tiene dos o cuatro patas. Es amistoso contigo y con tus aliados, te obedece y desaparece si mueres.
+
+El defensor en combate. Actúa durante tu turno. Se mueve y usa su reacción por su cuenta, pero solo esquiva salvo que uses una acción adicional para ordenarle otra acción. Si estás incapacitado, actúa por sí solo.
+
+Restaurarlo o reemplazarlo. Si murió hace menos de 1 hora, puedes tocarlo con una acción de magia y gastar un espacio de conjuro: vuelve a la vida tras 1 minuto con todos sus puntos de golpe. Tras finalizar un descanso largo con herramientas de herrero, puedes crear uno nuevo, y el anterior desaparece.
+
+Perfil del defensor de acero
+• Autómata Mediano, neutral. CA 12 + tu modificador por Inteligencia; puntos de golpe 5 + cinco veces tu nivel de artificiero (tantos dados de golpe d8 como tu nivel); velocidad 12 m.
+• Características. Fue 14 (+2), Des 12 (+1), Con 14 (+2), Int 4 (−3), Sab 10 (+0), Car 6 (−2).
+• Inmunidades. Veneno; cansancio, envenenado, hechizado.
+• Sentidos e idiomas. Visión en la oscuridad 18 m, Percepción pasiva 10; entiende los idiomas que conozcas.
+• Vínculo de acero. Suma tu bonificador por competencia a sus pruebas de característica y tiradas de salvación.
+• Desgarro de fuerza. Ataque cuerpo a cuerpo con tu modificador de ataque de conjuro, alcance 1,5 m. Acierto: 1d8 + 2 + tu modificador por Inteligencia de daño de fuerza.
+• Reparar (3/día). El defensor, o un autómata u objeto que pueda ver a 1,5 m o menos, recupera 2d8 + tu modificador por Inteligencia puntos de golpe.
+• Desviar ataque (reacción). Cuando una criatura que pueda ver a 1,5 m o menos ataca a otra que no sea el defensor, esa tirada tiene desventaja.
+#5 Ataque adicional | Extra Attack
+Cuando realices la acción de atacar en tu turno, puedes hacer dos ataques en lugar de uno. Puedes renunciar a uno de ellos para ordenar a tu defensor de acero que use Desgarro de fuerza.
+#9 Sacudida arcana | Arcane Jolt
+Cuando aciertas con un arma mágica, o tu defensor de acero acierta a un objetivo, puedes canalizar energía por el golpe para lograr uno de estos efectos:
+
+• Energía destructiva. El objetivo recibe 2d6 de daño de fuerza adicional.
+• Energía restauradora. Una criatura u objeto que puedas ver a 9 m o menos del objetivo recupera 2d6 puntos de golpe.
+
+Puedes hacerlo una vez por turno, y tantas veces como tu modificador por Inteligencia (mínimo una). Recuperas todos los usos tras finalizar un descanso largo.
+#15 Defensor mejorado | Improved Defender
+Sacudida mejorada. El daño y la curación de Sacudida arcana aumentan a 4d6.
+
+Desvío mejorado. Cuando tu defensor de acero usa Desviar ataque, el atacante recibe 1d4 + tu modificador por Inteligencia de daño de fuerza.
+== cartografo | Cartógrafo | Cartographer | Chart advantageous courses through turmoil
+Traza rutas seguras en medio del caos.
+
+El cartógrafo es navegante y explorador. Sus creaciones señalan amenazas, protegen a sus aliados y abren portales a lugares lejanos.
+#3 Herramientas del oficio | Tools of the Trade
+Competencia con herramientas. Obtienes competencia con herramientas de cartógrafo y suministros de calígrafo. Por cada una que ya tuvieras, elige otras herramientas de artesano.
+
+Crear pergaminos. Tardas la mitad del tiempo en escribir pergaminos de conjuro.
+#3 Conjuros de cartógrafo | Cartographer Spells
+@spells Faerie Fire, Guiding Bolt, Healing Word / Locate Object, Mind Spike / Call Lightning, Clairvoyance / Banishment, Locate Creature / Scrying, Teleportation Circle
+#3 Atlas del aventurero | Adventurer's Atlas
+Tras finalizar un descanso largo con herramientas de cartógrafo en la mano, puedes crear mapas mágicos tocando al menos a dos criaturas, tú incluido si quieres, hasta un máximo de 1 + tu modificador por Inteligencia (mínimo dos). Cada mapa muestra dónde están los demás portadores y nadie más puede leerlo. Duran hasta que mueras o vuelvas a usar este rasgo. Quien lleve el suyo obtiene:
+
+• Alerta. Suma 1d4 a sus tiradas de iniciativa.
+• Posicionamiento. Sabe dónde están los demás portadores que estén en su mismo plano. Puede elegirlos como objetivo de conjuros y efectos que exijan ver al objetivo, sin importar la visión ni la cobertura, si están dentro del alcance.
+#3 Magia cartográfica | Mapping Magic
+Cartografía iluminada. Puedes lanzar *Faerie Fire* sin gastar un espacio de conjuro, con siluetas que parecen de tinta. Tienes tantos usos como tu modificador por Inteligencia (mínimo uno), que recuperas tras finalizar un descanso largo.
+
+Salto de portal. En tu turno, puedes gastar la mitad de tu velocidad en movimiento para teletransportarte a un espacio sin ocupar que puedas ver a 3 m o menos de ti, o a 1,5 m o menos de una criatura que lleve uno de tus mapas y esté a 9 m o menos de ti. No puedes hacerlo si tu velocidad es 0.
+#5 Precisión guiada | Guided Precision
+Una vez por turno, cuando lances un conjuro de tu lista de conjuros de cartógrafo o aciertes a una criatura afectada por tu *Faerie Fire*, puedes sumar tu modificador por Inteligencia a una tirada de daño de ese conjuro o ataque.
+
+Además, recibir daño no rompe tu concentración en *Faerie Fire*.
+#9 Movimiento ingenioso | Ingenious Movement
+Cuando usas Destello de genialidad, tú o una criatura voluntaria que puedas ver a 9 m o menos de ti puede teletransportarse hasta 9 m a un espacio sin ocupar que puedas ver, como parte de la misma reacción.
+#15 Atlas superior | Superior Atlas
+Refugio seguro. Cuando los puntos de golpe de un portador de mapa se reducirían a 0 sin matarlo en el acto, puede destruir su mapa. Sus puntos de golpe pasan a ser el doble de tu nivel de artificiero y se teletransporta a 1,5 m o menos de ti o de otro portador que elija.
+
+Senda infalible. Si llevas uno de tus mapas, puedes lanzar *Find the Path* sin espacio de conjuro, sin tenerlo preparado y sin componentes. No puedes repetirlo hasta que finalices un descanso largo.

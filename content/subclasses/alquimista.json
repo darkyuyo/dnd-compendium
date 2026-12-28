@@ -1,0 +1,86 @@
+{
+  "id": "subclass-alquimista",
+  "slug": "alquimista",
+  "name": {
+    "es": "Alquimista",
+    "en": "Alchemist"
+  },
+  "classSlug": "artificiero",
+  "className": {
+    "es": "Artificiero",
+    "en": "Artificer"
+  },
+  "description": {
+    "es": "Mezcla reactivos para curar y para matar.\n\nEl alquimista combina sustancias para lograr efectos mágicos: con unas creaciones da vida y con otras la arrebata. Es el artificiero de apoyo y curación.",
+    "en": "Reagents that heal and harm"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Herramientas del oficio",
+        "en": "Tools of the Trade"
+      },
+      "description": {
+        "es": "Competencia con herramientas. Obtienes competencia con suministros de alquimista y útiles de herborista. Por cada una que ya tuvieras, elige otras herramientas de artesano.\n\nElaborar pociones. Tardas la mitad del tiempo en crear pociones con las reglas de la guía del DM.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de alquimista",
+        "en": "Alchemist Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de artificiero de la lista, tienes siempre preparados esos conjuros:\n\n• Nivel 3: Palabra de curación, Rayo nauseabundo\n• Nivel 5: Esfera de llamas, Flecha ácida de Melf\n• Nivel 9: Forma gaseosa, Palabra de curación en masa\n• Nivel 13: Guarda contra la muerte, Esfera vitriólica\n• Nivel 17: Nube aniquiladora, Alzar a los muertos",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Elixir experimental",
+        "en": "Experimental Elixir"
+      },
+      "description": {
+        "es": "Tras finalizar un descanso largo con suministros de alquimista en la mano, produces dos elixires. Tira en la tabla el efecto de cada uno. Los que queden desaparecen al final de tu siguiente descanso largo. Creas tres en el nivel 5, cuatro en el nivel 9 y cinco en el nivel 15.\n\nBeber un elixir. Una criatura puede usar una acción adicional para beberlo o dárselo a otra a 1,5 m o menos.\n\nCrear más elixires. Como acción de magia con los suministros en la mano, puedes gastar un espacio de conjuro para crear otro elixir y elegir su efecto.\n\nElixir experimental (1d6)\n• 1 — Curación. Recupera 2d8 + tu modificador por Inteligencia puntos de golpe (3d8 en el nivel 9 y 4d8 en el nivel 15).\n• 2 — Presteza. Su velocidad aumenta en 3 m durante 1 hora (4,5 m en el nivel 9 y 6 m en el nivel 15).\n• 3 — Resistencia. Tiene un +1 a la CA durante 10 minutos (1 hora en el nivel 9 y 8 horas en el nivel 15).\n• 4 — Audacia. Suma 1d4 a sus tiradas de ataque y de salvación durante 1 minuto (10 minutos en el nivel 9 y 1 hora en el nivel 15).\n• 5 — Vuelo. Tiene una velocidad volando de 3 m durante 10 minutos (6 m en el nivel 9 y 9 m en el nivel 15).\n• 6 — Eliges uno de los otros efectos.",
+        "en": ""
+      }
+    },
+    {
+      "level": 5,
+      "name": {
+        "es": "Erudito alquímico",
+        "en": "Alchemical Savant"
+      },
+      "description": {
+        "es": "Cuando lanzas un conjuro usando tus suministros de alquimista como canalizador mágico, sumas tu modificador por Inteligencia (mínimo +1) a una tirada del conjuro que restaure puntos de golpe o cause daño de ácido, fuego o veneno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Reactivos restauradores",
+        "en": "Restorative Reagents"
+      },
+      "description": {
+        "es": "Puedes lanzar restablecimiento menor sin gastar un espacio de conjuro y sin tenerlo preparado, con tus suministros de alquimista como canalizador mágico. Puedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Maestría química",
+        "en": "Chemical Mastery"
+      },
+      "description": {
+        "es": "Erupción alquímica. Una vez en cada uno de tus turnos, cuando un conjuro de artificiero tuyo cause daño de ácido, fuego o veneno a un objetivo, puedes causarle además 2d8 de daño de fuerza.\n\nResistencia química. Tienes resistencia al daño de ácido y de veneno, e inmunidad al estado de envenenado.\n\nCaldero conjurado. Puedes lanzar caldero burbujeante de Tasha sin espacio de conjuro, sin tenerlo preparado y sin componentes materiales, con tus suministros de alquimista como canalizador mágico. No puedes repetirlo hasta que finalices un descanso largo.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "eberron"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "monster-cannith-artificer",
+  "slug": "cannith-artificer",
+  "name": {
+    "es": "Artificiero de Cannith",
+    "en": "Cannith Artificer"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "71 (11d8 + 22)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 13,
+    "con": 14,
+    "int": 18,
+    "wis": 14,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Con +4, Int +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +6, Juego de manos +3, Percepción +4",
+    "en": ""
+  },
+  "gear": {
+    "es": "Cota de malla, herramientas de manitas, maza",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El artificiero realiza dos ataques con cualquier combinación de maza demoledora y descarga de artillería.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Maza demoledora",
+        "en": "Battering Mace"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 14 (3d6 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga de artillería",
+        "en": "Artillery Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +6, alcance 36 m. Acierto: 22 (4d8 + 4) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El artificiero lanza uno de los siguientes conjuros, para los que utiliza sus herramientas de manitas como canalizador arcano e Inteligencia como aptitud mágica (CD de salvación de conjuros 14):\nA voluntad: manos ardientes (versión de nivel 3), reparar, ola atronadora (versión de nivel 3)\n1/día cada uno: curar heridas, invisibilidad",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

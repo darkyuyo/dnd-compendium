@@ -1,0 +1,97 @@
+{
+  "id": "subclass-cartografo",
+  "slug": "cartografo",
+  "name": {
+    "es": "Cartógrafo",
+    "en": "Cartographer"
+  },
+  "classSlug": "artificiero",
+  "className": {
+    "es": "Artificiero",
+    "en": "Artificer"
+  },
+  "description": {
+    "es": "Traza rutas seguras en medio del caos.\n\nEl cartógrafo es navegante y explorador. Sus creaciones señalan amenazas, protegen a sus aliados y abren portales a lugares lejanos.",
+    "en": "Chart advantageous courses through turmoil"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Herramientas del oficio",
+        "en": "Tools of the Trade"
+      },
+      "description": {
+        "es": "Competencia con herramientas. Obtienes competencia con herramientas de cartógrafo y suministros de calígrafo. Por cada una que ya tuvieras, elige otras herramientas de artesano.\n\nCrear pergaminos. Tardas la mitad del tiempo en escribir pergaminos de conjuro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de cartógrafo",
+        "en": "Cartographer Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de artificiero de la lista, tienes siempre preparados esos conjuros:\n\n• Nivel 3: Fuego feérico, Saeta guía, Palabra de curación\n• Nivel 5: Localizar objeto, Clavo mental\n• Nivel 9: Llamar al relámpago, Clarividencia\n• Nivel 13: Destierro, Localizar criatura\n• Nivel 17: Escudriñar, Círculo de teletransportación",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Atlas del aventurero",
+        "en": "Adventurer's Atlas"
+      },
+      "description": {
+        "es": "Tras finalizar un descanso largo con herramientas de cartógrafo en la mano, puedes crear mapas mágicos tocando al menos a dos criaturas, tú incluido si quieres, hasta un máximo de 1 + tu modificador por Inteligencia (mínimo dos). Cada mapa muestra dónde están los demás portadores y nadie más puede leerlo. Duran hasta que mueras o vuelvas a usar este rasgo. Quien lleve el suyo obtiene:\n\n• Alerta. Suma 1d4 a sus tiradas de iniciativa.\n• Posicionamiento. Sabe dónde están los demás portadores que estén en su mismo plano. Puede elegirlos como objetivo de conjuros y efectos que exijan ver al objetivo, sin importar la visión ni la cobertura, si están dentro del alcance.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Magia cartográfica",
+        "en": "Mapping Magic"
+      },
+      "description": {
+        "es": "Cartografía iluminada. Puedes lanzar fuego feérico sin gastar un espacio de conjuro, con siluetas que parecen de tinta. Tienes tantos usos como tu modificador por Inteligencia (mínimo uno), que recuperas tras finalizar un descanso largo.\n\nSalto de portal. En tu turno, puedes gastar la mitad de tu velocidad en movimiento para teletransportarte a un espacio sin ocupar que puedas ver a 3 m o menos de ti, o a 1,5 m o menos de una criatura que lleve uno de tus mapas y esté a 9 m o menos de ti. No puedes hacerlo si tu velocidad es 0.",
+        "en": ""
+      }
+    },
+    {
+      "level": 5,
+      "name": {
+        "es": "Precisión guiada",
+        "en": "Guided Precision"
+      },
+      "description": {
+        "es": "Una vez por turno, cuando lances un conjuro de tu lista de conjuros de cartógrafo o aciertes a una criatura afectada por tu fuego feérico, puedes sumar tu modificador por Inteligencia a una tirada de daño de ese conjuro o ataque.\n\nAdemás, recibir daño no rompe tu concentración en fuego feérico.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Movimiento ingenioso",
+        "en": "Ingenious Movement"
+      },
+      "description": {
+        "es": "Cuando usas Destello de genialidad, tú o una criatura voluntaria que puedas ver a 9 m o menos de ti puede teletransportarse hasta 9 m a un espacio sin ocupar que puedas ver, como parte de la misma reacción.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Atlas superior",
+        "en": "Superior Atlas"
+      },
+      "description": {
+        "es": "Refugio seguro. Cuando los puntos de golpe de un portador de mapa se reducirían a 0 sin matarlo en el acto, puede destruir su mapa. Sus puntos de golpe pasan a ser el doble de tu nivel de artificiero y se teletransporta a 1,5 m o menos de ti o de otro portador que elija.\n\nSenda infalible. Si llevas uno de tus mapas, puedes lanzar encontrar el camino sin espacio de conjuro, sin tenerlo preparado y sin componentes. No puedes repetirlo hasta que finalices un descanso largo.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "eberron"
+}

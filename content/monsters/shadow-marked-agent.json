@@ -1,0 +1,105 @@
+{
+  "id": "monster-shadow-marked-agent",
+  "slug": "shadow-marked-agent",
+  "name": {
+    "es": "Agente de la marca de la sombra",
+    "en": "Shadow-Marked Agent"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (elfo)",
+    "en": "Humanoid (Elf)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 17,
+  "hitPoints": "132 (24d8 + 24)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 20,
+    "con": 12,
+    "int": 11,
+    "wis": 16,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +8, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Interpretación +6, Juego de manos +8, Percepción +6, Sigilo +11",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, élfico, jerga de ladrones",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El agente realiza dos ataques de cuchillo de sombra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cuchillo de sombra",
+        "en": "Shadow Knife"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +8, alcance 1,5 m o 6/18 m a distancia. Acierto: 10 (2d4 + 5) de daño perforante más 14 (4d6) de daño necrótico, y la velocidad del objetivo se reduce 3 m hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El agente lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14):\nA voluntad: disfrazarse, ilusión menor\n1/día: pasar sin rastro",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Manto de sombras",
+        "en": "Shadow Cloak"
+      },
+      "description": {
+        "es": "El agente tiene el estado de invisible hasta el principio de su siguiente turno. Esta invisibilidad termina antes, justo después de que el agente haga una tirada de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

@@ -13,9 +13,11 @@ function decodeSlug(slug: string): string {
 import {
   ArmorSchema,
   BackgroundSchema,
+  BookPageSchema,
   ClassSchema,
   EquipmentItemSchema,
   FeatSchema,
+  MagicItemSchema,
   MonsterSchema,
   RavenloftPageSchema,
   SpeciesSchema,
@@ -24,9 +26,12 @@ import {
   WeaponSchema,
   type Armor,
   type Background,
+  type Book,
+  type BookPage,
   type Class,
   type EquipmentItem,
   type Feat,
+  type MagicItem,
   type Monster,
   type RavenloftPage,
   type Species,
@@ -176,6 +181,43 @@ export async function getArmor(): Promise<Armor[]> {
 export async function getArmorBySlug(slug: string): Promise<Armor | undefined> {
   const items = await getArmor();
   return items.find((a) => a.slug === decodeSlug(slug));
+}
+
+export async function getMagicItems(): Promise<MagicItem[]> {
+  return readJsonArray(
+    path.join(contentRoot, "magic-items.json"),
+    MagicItemSchema,
+  );
+}
+
+export async function getMagicItemBySlug(
+  slug: string,
+): Promise<MagicItem | undefined> {
+  const items = await getMagicItems();
+  return items.find((i) => i.slug === decodeSlug(slug));
+}
+
+export async function getBookPages(book: Book): Promise<BookPage[]> {
+  return readJsonArray(
+    path.join(contentRoot, book, "index.json"),
+    BookPageSchema,
+  );
+}
+
+/** Spanish-only summaries; the internal links are rewritten to the current locale. */
+export async function getBookPage(
+  book: Book,
+  slug: string,
+  locale: "es" | "en",
+): Promise<{ page: BookPage; markdown: string } | undefined> {
+  const pages = await getBookPages(book);
+  const page = pages.find((p) => p.slug === decodeSlug(slug));
+  if (!page) return undefined;
+  const markdown = await fs.readFile(
+    path.join(contentRoot, book, `${page.slug}.es.md`),
+    "utf-8",
+  );
+  return { page, markdown: markdown.replaceAll("](/es/", `](/${locale}/`) };
 }
 
 export async function getGuideMarkdown(

@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getSpells } from "@/lib/content";
 import { t } from "@/lib/localized";
+import { sourceBadge } from "@/lib/sources";
 import type { Locale } from "@/i18n/routing";
 import { FilteredList } from "@/components/FilteredList";
 import { PageHeader } from "@/components/ui";
@@ -30,6 +31,7 @@ export default async function SpellsPage({ params }: Props) {
         : `${messages("common.level")} ${spell.level} · ${t(spell.school, locale)}`,
     tag: spell.level === 0 ? "✦" : String(spell.level),
     href: `/spells/${spell.slug}`,
+    ...sourceBadge(messages, spell.source),
     filterValues: {
       level: String(spell.level),
       school: t(spell.school, locale),

@@ -1,0 +1,116 @@
+{
+  "id": "monster-orien-enforcer",
+  "slug": "orien-enforcer",
+  "name": {
+    "es": "Agente de Orien",
+    "en": "Orien Enforcer"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "55 (10d8 + 10)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "10,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 18,
+    "con": 13,
+    "int": 16,
+    "wis": 14,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +6, Percepción +4",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado, dagas (6)",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El agente realiza tres ataques de daga. Puede sustituir un ataque por un uso de jaula de relámpagos, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 6/18 m a distancia. Acierto: 9 (2d4 + 4) de daño perforante más 7 (2d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jaula de relámpagos (recarga 5-6)",
+        "en": "Lightning Cage (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, todas las criaturas en una esfera de 6 m de radio centrada en un punto que el agente pueda ver a 18 m o menos. Fallo: 13 (3d8) de daño de relámpago, y la criatura no puede llevar a cabo reacciones hasta el final del siguiente turno del agente. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso brumoso (2/día)",
+        "en": "Misty Step (2/Day)"
+      },
+      "description": {
+        "es": "El agente lanza paso brumoso con Inteligencia como aptitud mágica.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Alteración temporal (1/día)",
+        "en": "Temporal Disruption (1/Day)"
+      },
+      "description": {
+        "es": "Detonante: el agente recibe daño de un ataque cuerpo a cuerpo. Respuesta: el agente se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver. Todas las criaturas a 3 m o menos del espacio que abandona deben superar una tirada de salvación de Constitución CD 13 o su velocidad se reduce a la mitad hasta el principio del siguiente turno del agente.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "eberron"
+}

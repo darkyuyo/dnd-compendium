@@ -1,0 +1,105 @@
+{
+  "id": "monster-emerald-claw-commander",
+  "slug": "emerald-claw-commander",
+  "name": {
+    "es": "Comandante de la Garra Esmeralda",
+    "en": "Emerald Claw Commander"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "78 (12d8 + 24)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 11,
+    "con": 15,
+    "int": 15,
+    "wis": 12,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Con +4, Sab +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +6, Intimidación +4, Percepción +3",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de placas, escudo, jabalinas (5), mangual",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, enano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de autoridad",
+        "en": "Aura of Authority"
+      },
+      "description": {
+        "es": "En una emanación de 9 m que se origina en el comandante, tanto él como sus aliados tienen ventaja en las tiradas de ataque y de salvación, siempre que el comandante no tenga el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El comandante realiza dos ataques con cualquier combinación de mangual y jabalina.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mangual",
+        "en": "Flail"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 8 (1d8 + 4) de daño contundente, más 7 (2d6) de daño necrótico si el comandante está maltrecho, y el objetivo tiene desventaja en su siguiente tirada de ataque antes del principio del siguiente turno del comandante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina",
+        "en": "Javelin"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 9/36 m a distancia. Acierto: 7 (1d6 + 4) de daño perforante, más 7 (2d6) de daño necrótico si el comandante está maltrecho.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

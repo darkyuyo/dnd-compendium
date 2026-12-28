@@ -19,6 +19,9 @@ type NavKey =
   | "backgrounds"
   | "feats"
   | "ravenloft"
+  | "eberron"
+  | "dmGuide"
+  | "magicItems"
   | "howToPlay"
   | "characterCreation"
   | "undeadWarlock"
@@ -49,6 +52,8 @@ const nav: NavEntry[] = [
       { href: "/species", key: "species" },
       { href: "/backgrounds", key: "backgrounds" },
       { href: "/feats", key: "feats" },
+      { href: "/dm-guide", key: "dmGuide" },
+      { href: "/eberron", key: "eberron" },
       { href: "/ravenloft", key: "ravenloft" },
     ],
   },
@@ -58,6 +63,7 @@ const nav: NavEntry[] = [
       { href: "/weapons", key: "weapons" },
       { href: "/armor", key: "armor" },
       { href: "/equipment", key: "equipment" },
+      { href: "/magic-items", key: "magicItems" },
     ],
   },
   {

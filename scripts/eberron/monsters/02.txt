@@ -1,0 +1,213 @@
+# Artificiero de Cannith | Cannith Artificer
+Humanoide (humano) | MS | N
+16 1 11d8+22 | 9 m
+13 13 14 18 14 11 | Con +4, Int +6
+hab: Conocimiento arcano +6, Juego de manos +3, Percepción +4
+eq: cota de malla, herramientas de manitas, maza
+id: común y otros dos idiomas
+vd: 4
+$ el artificiero
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de maza demoledora y descarga de artillería.
+Maza demoledora | Battering Mace: @c +6 1,5: {3d6+4 contundente}. %D Grande
+Descarga de artillería | Artillery Strike: @d +6 36: {4d8+4 fuerza}.
+Lanzamiento de conjuros | Spellcasting: $$ lanza uno de los siguientes conjuros, para los que utiliza sus herramientas de manitas como canalizador arcano e Inteligencia como aptitud mágica (CD de salvación de conjuros 14): // A voluntad: *Burning Hands* (versión de nivel 3), *Mending*, *Thunderwave* (versión de nivel 3) // 1/día cada uno: *Cure Wounds*, *Invisibility*
+
+# Solucionador de Ghallanda | Ghallanda Troubleshooter
+Humanoide (mediano) | S | N
+14 3 12d6+36 | 9 m
+10 16 17 13 14 17 | Des +5, Con +5, Sab +4, Car +5
+hab: Percepción +4, Perspicacia +4, Sigilo +5
+inm: asustado
+eq: armadura de cuero, dagas (6)
+id: común, mediano
+vd: 3
+$ el solucionador
+[T]
+Escurridizo | Hustle: $$ puede atravesar el espacio de cualquier criatura de un tamaño mayor que el suyo, pero no puede detenerse en él.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de daga envenenada.
+Daga envenenada | Poisoned Dagger: @x +5 1,5 6/18: {1d4+3 perforante}, y el objetivo tiene el estado de envenenado hasta el principio del siguiente turno de $.
+!CONJ Car 13 nomat: 1/día cada uno: *Sleep*, *Unseen Servant*
+[B]
+!HUIDA
+
+# Médico de Jorasco | Jorasco Medic
+Humanoide (mediano) | S | N
+16 4 9d6+27 | 9 m
+12 15 16 14 17 14 | Con +5, Sab +5
+hab: Medicina +5, Percepción +5, Perspicacia +5, Sigilo +4
+eq: coraza
+id: común, mediano
+vd: 4
+$ el médico
+[T]
+Suertudo | Lucky: Cuando $ saca un 1 en el d20 de una prueba con d20, puede volver a tirar el dado, pero debe usar el nuevo resultado.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de estallido radiante.
+Estallido radiante | Radiant Burst: @x +5 1,5 9: {2d6 radiante}, y la criatura tiene el estado de cegada hasta el principio del siguiente turno de $.
+[B]
+Marca de la curación (2/día) | Mark of Healing (2/Day): $$ lanza *Cure Wounds* o *Lesser Restoration* con Sabiduría como aptitud mágica.
+
+# Guardián de Kundarak | Kundarak Warden
+Humanoide (enano) | M | N
+14 1 11d8+33 | 9 m
+15 12 16 17 13 10 | Con +6
+sen: visión en la oscuridad 36 m
+id: común, enano
+vd: 5
+$ el guardián
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de látigo arcano. Puede sustituir un ataque por un uso de glifo aprisionador, si está disponible.
+Látigo arcano | Arcane Whip: @c +6 3: {3d6+3 fuerza}. %D Mediano Si el objetivo ya estaba derribado, el ataque inflige {2d6 fuerza} adicional.
+Glifo aprisionador (recarga 6) | Shackling Glyph (Recharge 6): @s Fue 14, una criatura que $ pueda ver a 18 m o menos. Fallo: la criatura tiene el estado de agarrada (CD 14 para escapar). Mientras esté agarrada, tiene el estado de apresada.
+!CONJ Int 14 nomat: A voluntad: *Alarm*, *Mage Armor* (incluido en la CA), *Arcane Lock* // 1/día: *Dispel Magic*
+[R]
+Magia protectora (3/día) | Protective Magic (3/Day): $$ lanza *Counterspell* o *Shield* %resp
+
+# Vástago de Lyrandar | Lyrandar Scion
+Humanoide (khoravar) | MS | N
+13 3 11d8+11 | 9 m
+12 16 13 12 15 18 | Fue +3, Des +5
+hab: Acrobacias +5, Percepción +4
+res: relámpago, trueno
+eq: canalizador arcano (varita)
+sen: visión en la oscuridad 18 m
+id: común, élfico
+vd: 4
+$ el vástago
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de rayo atronador y usa su lanzamiento de conjuros.
+Rayo atronador | Thunderbolt: @x +6 1,5 9: {2d6+4 relámpago} más {2d8 trueno}. Crítico: la criatura también tiene el estado de ensordecida durante 1 minuto.
+!CONJ Car 14: A voluntad: *Elementalism*, *Thunderwave*, *Gust of Wind*
+[B]
+Salto (2/día) | Jump (2/Day): $$ lanza *Jump* sin necesidad de componentes, usando la misma aptitud mágica que para su lanzamiento de conjuros.
+[R]
+Caída de pluma (2/día) | Feather Fall (2/Day): $$ lanza *Feather Fall* %resp
+
+# Inquisitivo de Medani | Medani Inquisitive
+Humanoide (khoravar) | MS | N
+14 0 7d8+14 | 9 m
+14 10 14 15 16 14 | Con +4, Sab +5
+hab: Investigación +4, Perspicacia +5
+eq: bastón, coraza
+sen: visión en la oscuridad 18 m
+id: común, élfico
+vd: 3
+$ el inquisitivo
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de bastón curvo. Puede sustituir un ataque por un uso de ojo inquisitivo.
+Bastón curvo | Crooked Staff: @c +4 1,5: {1d8+2 contundente}. %D Mediano Si el objetivo ya estaba derribado, el ataque inflige {2d6 radiante} adicional.
+Ojo inquisitivo | Inquisitive Eye: @s Sab 13, una criatura que $ pueda ver a 18 m o menos. Fallo: {3d6 psíquico}, y el objetivo queda marcado. $$ tiene ventaja en las tiradas de ataque contra el objetivo marcado, que no puede esconderse de $ ni beneficiarse contra él del estado de invisible. La marca desaparece tras 1 minuto o cuando $ vuelve a usar esta acción. ½
+!CONJ Sab 13 nomat: A voluntad: *Guidance* // 1/día cada uno: *Detect Thoughts*, *See Invisibility*
+[R]
+Barrera espontánea (recarga 4-6) | Spontaneous Barrier (Recharge 4–6): Detonante: una tirada de ataque acierta a $ o a un aliado que pueda ver. Respuesta: $ suma 2 a su CA o a la del aliado contra ese ataque, lo que puede hacer que falle.
+
+# Agente de Orien | Orien Enforcer
+Humanoide (humano) | MS | N
+16 6 10d8+10 | 10,5 m
+12 18 13 16 14 11 | Des +6, Sab +4
+hab: Acrobacias +6, Percepción +4
+eq: armadura de cuero tachonado, dagas (6)
+id: común y otros dos idiomas
+vd: 4
+$ el agente
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de daga. Puede sustituir un ataque por un uso de jaula de relámpagos, si está disponible.
+Daga | Dagger: @x +6 1,5 6/18: {2d4+4 perforante} más {2d6 veneno}.
+Jaula de relámpagos (recarga 5-6) | Lightning Cage (Recharge 5–6): @s Con 13, todas las criaturas en una esfera de 6 m de radio centrada en un punto que $ pueda ver a 18 m o menos. Fallo: {3d8 relámpago}, y la criatura no puede llevar a cabo reacciones hasta el final del siguiente turno de $. ½
+[B]
+Paso brumoso (2/día) | Misty Step (2/Day): $$ lanza *Misty Step* con Inteligencia como aptitud mágica.
+[R]
+Alteración temporal (1/día) | Temporal Disruption (1/Day): Detonante: $ recibe daño de un ataque cuerpo a cuerpo. Respuesta: $ se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver. Todas las criaturas a 3 m o menos del espacio que abandona deben superar una tirada de salvación de Constitución CD 13 o su velocidad se reduce a la mitad hasta el principio del siguiente turno de $.
+
+# Alguacil Centinela | Sentinel Marshal
+Humanoide (humano) | MS | LN
+16 10 20d8+20 | 9 m
+18 19 12 11 15 10 | Des +7, Con +4
+hab: Atletismo +7, Percepción +8, Perspicacia +5
+eq: armadura de cuero tachonado, espada larga, pistola
+id: común y otros dos idiomas
+vd: 6
+$ el alguacil
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de espada larga y pistola.
+Espada larga | Longsword: @c +7 1,5: {2d8+4 cortante}, y el objetivo tiene desventaja en la siguiente tirada de ataque que realice antes del principio del siguiente turno de $.
+Pistola | Pistol: @d +7 9/27: {2d10+4 perforante}.
+[R]
+Escudo (3/día) | Shield (3/Day): $$ lanza *Shield* en respuesta al desencadenante de ese conjuro, con Sabiduría como aptitud mágica.
+
+# Agente de la marca de la sombra | Shadow-Marked Agent
+Humanoide (elfo) | M | N
+17 8 24d8+24 | 9 m
+12 20 12 11 16 17 | Des +8, Sab +6
+hab: Interpretación +6, Juego de manos +8, Percepción +6, Sigilo +11
+eq: armadura de cuero tachonado
+sen: visión en la oscuridad 18 m
+id: común, élfico, jerga de ladrones
+vd: 7
+$ el agente
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de cuchillo de sombra.
+Cuchillo de sombra | Shadow Knife: @x +8 1,5 6/18: {2d4+5 perforante} más {4d6 necrótico}, y la velocidad del objetivo se reduce 3 m hasta el final de su siguiente turno.
+!CONJ Car 14 nomat: A voluntad: *Disguise Self*, *Minor Illusion* // 1/día: *Pass without Trace*
+[B]
+Manto de sombras | Shadow Cloak: $$ tiene el estado de invisible hasta el principio de su siguiente turno. Esta invisibilidad termina antes, justo después de que $ haga una tirada de ataque.
+
+# Escriba de Sivis | Sivis Scribe
+Humanoide (gnomo) | S | N
+15 2 16d6 | 9 m
+11 15 10 16 12 11 | Sab +3
+hab: Conocimiento arcano +5, Juego de manos +4
+sen: visión en la oscuridad 18 m
+id: común, gnomo y otros tres idiomas
+vd: 3
+$ el escriba
+[T]
+Palabras de razón | Words of Reason: Los aliados en una emanación de 3 m que se origina en $ tienen ventaja en las tiradas de salvación para evitar los estados de asustado o hechizado o ponerles fin. Este atributo no funciona si $ tiene el estado de incapacitado.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de sello explosivo.
+Sello explosivo | Bursting Sigil: @x +5 1,5 18: {3d6+3 radiante}.
+!CONJ Int 13 nomat: A voluntad: *Mage Armor* (incluido en la CA), *Comprehend Languages*, *Message* // 1/día: *Sending*
+[B]
+Palabra de estasis (recarga 5-6) | Word of Stasis (Recharge 5–6): @s Con 13, todas las criaturas en una esfera de 6 m de radio centrada en un punto que $ pueda ver a 18 m o menos. Fallo: el objetivo tiene el estado de incapacitado hasta el principio del siguiente turno de $. Mientras esté incapacitado de este modo, su velocidad es 0 y no puede aumentar.
+
+# Cazador de Tharashk | Tharashk Hunter
+Humanoide (humano u orco) | MS | N
+16 4 15d8+30 | 12 m
+12 19 15 11 16 10 | Des +7, Con +5
+hab: Percepción +6, Sigilo +7, Supervivencia +6
+eq: arco largo, armadura de cuero tachonado, espada corta
+sen: visión en la oscuridad 18 m
+id: común, orco y otro idioma
+vd: 6
+$ el cazador
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de espada corta y arco largo.
+Espada corta | Shortsword: @c +7 1,5: {2d6+4 perforante}, y el objetivo tiene desventaja en las tiradas de ataque y las pruebas de característica hasta el final de su siguiente turno.
+Arco largo | Longbow: @d +7 45/180: {3d8+4 perforante}, y la velocidad del objetivo se reduce 3 m hasta el final de su siguiente turno.
+[B]
+Marca de Tharashk | Mark of Tharashk: $$ marca mágicamente a una criatura que pueda ver a 45 m o menos. La marca dura 1 hora, hasta que el objetivo muera o hasta que $ vuelva a usar esta acción adicional. Mientras el objetivo esté marcado, $ tiene ventaja en las tiradas de ataque contra él, y el objetivo no se beneficia contra $ del estado de invisible.
+[R]
+Esquiva asombrosa | Uncanny Dodge: Detonante: una tirada de ataque acierta a $. Respuesta: $ reduce a la mitad (redondeando hacia abajo) el daño que recibe de ese ataque.
+
+# Heredero de Vadalis | Vadalis Heir
+Humanoide (humano) | MS | N
+14 3 8d8+16 | 9 m
+12 16 15 10 17 13 | Des +5, Con +4, Sab +5
+hab: Naturaleza +4, Sigilo +5, Trato con animales +7
+eq: armadura de cuero, cimitarra
+id: común, silvano
+vd: 4
+$ el heredero
+[T]
+!MANADA
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques con cualquier combinación de cimitarra y brizna lunar.
+Cimitarra | Scimitar: @c +5 1,5: {1d6+3 cortante} más {1d6 veneno}.
+Brizna lunar | Lunar Wisp: @d +5 18: {2d8 radiante}, y el objetivo emite luz tenue en un radio de 3 m y no puede beneficiarse del estado de invisible hasta el final del siguiente turno de $.
+!CONJ Sab 13: A voluntad: *Speak with Animals*, *Light*, *Druidcraft* // 3/día cada uno: *Animal Friendship*, *Animal Messenger* // 1/día: *Ice Storm*
+[B]
+Azuzar bestia | Spur Beast: $$ elige una bestia que pueda ver a 9 m o menos. El objetivo puede usar una reacción para moverse hasta la mitad de su velocidad y realizar un ataque cuerpo a cuerpo.

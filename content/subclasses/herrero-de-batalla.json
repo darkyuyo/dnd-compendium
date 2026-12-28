@@ -1,0 +1,97 @@
+{
+  "id": "subclass-herrero-de-batalla",
+  "slug": "herrero-de-batalla",
+  "name": {
+    "es": "Herrero de batalla",
+    "en": "Battle Smith"
+  },
+  "classSlug": "artificiero",
+  "className": {
+    "es": "Artificiero",
+    "en": "Artificer"
+  },
+  "description": {
+    "es": "Protector y médico con un guardián de acero.\n\nEl herrero de batalla defiende a los demás y repara tanto a las personas como el equipo, siempre acompañado de un defensor de acero que ha creado.",
+    "en": "Command a construct guardian"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Herramientas del oficio",
+        "en": "Tools of the Trade"
+      },
+      "description": {
+        "es": "Competencia con herramientas. Obtienes competencia con herramientas de herrero. Si ya la tenías, elige otras herramientas de artesano.\n\nFabricar armas. Tardas la mitad del tiempo en fabricar armas, sean mágicas o no.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de herrero de batalla",
+        "en": "Battle Smith Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de artificiero de la lista, tienes siempre preparados esos conjuros:\n\n• Nivel 3: Heroísmo, Escudo\n• Nivel 5: Castigo brillante, Vínculo protector\n• Nivel 9: Aura de vitalidad, Conjurar descarga de proyectiles\n• Nivel 13: Aura de pureza, Escudo de fuego\n• Nivel 17: Castigo desterrador, Curar heridas en masa",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Listo para la batalla",
+        "en": "Battle Ready"
+      },
+      "description": {
+        "es": "Potenciación arcana. Cuando atacas con un arma mágica, puedes usar tu modificador por Inteligencia en lugar del de Fuerza o Destreza en las tiradas de ataque y de daño.\n\nConocimiento de armas. Obtienes competencia con armas marciales. Las armas con las que tengas competencia te sirven de canalizador para tus conjuros de artificiero.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Defensor de acero",
+        "en": "Steel Defender"
+      },
+      "description": {
+        "es": "Creas un compañero, el defensor de acero. Decides su aspecto y si tiene dos o cuatro patas. Es amistoso contigo y con tus aliados, te obedece y desaparece si mueres.\n\nEl defensor en combate. Actúa durante tu turno. Se mueve y usa su reacción por su cuenta, pero solo esquiva salvo que uses una acción adicional para ordenarle otra acción. Si estás incapacitado, actúa por sí solo.\n\nRestaurarlo o reemplazarlo. Si murió hace menos de 1 hora, puedes tocarlo con una acción de magia y gastar un espacio de conjuro: vuelve a la vida tras 1 minuto con todos sus puntos de golpe. Tras finalizar un descanso largo con herramientas de herrero, puedes crear uno nuevo, y el anterior desaparece.\n\nPerfil del defensor de acero\n• Autómata Mediano, neutral. CA 12 + tu modificador por Inteligencia; puntos de golpe 5 + cinco veces tu nivel de artificiero (tantos dados de golpe d8 como tu nivel); velocidad 12 m.\n• Características. Fue 14 (+2), Des 12 (+1), Con 14 (+2), Int 4 (−3), Sab 10 (+0), Car 6 (−2).\n• Inmunidades. Veneno; cansancio, envenenado, hechizado.\n• Sentidos e idiomas. Visión en la oscuridad 18 m, Percepción pasiva 10; entiende los idiomas que conozcas.\n• Vínculo de acero. Suma tu bonificador por competencia a sus pruebas de característica y tiradas de salvación.\n• Desgarro de fuerza. Ataque cuerpo a cuerpo con tu modificador de ataque de conjuro, alcance 1,5 m. Acierto: 1d8 + 2 + tu modificador por Inteligencia de daño de fuerza.\n• Reparar (3/día). El defensor, o un autómata u objeto que pueda ver a 1,5 m o menos, recupera 2d8 + tu modificador por Inteligencia puntos de golpe.\n• Desviar ataque (reacción). Cuando una criatura que pueda ver a 1,5 m o menos ataca a otra que no sea el defensor, esa tirada tiene desventaja.",
+        "en": ""
+      }
+    },
+    {
+      "level": 5,
+      "name": {
+        "es": "Ataque adicional",
+        "en": "Extra Attack"
+      },
+      "description": {
+        "es": "Cuando realices la acción de atacar en tu turno, puedes hacer dos ataques en lugar de uno. Puedes renunciar a uno de ellos para ordenar a tu defensor de acero que use Desgarro de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Sacudida arcana",
+        "en": "Arcane Jolt"
+      },
+      "description": {
+        "es": "Cuando aciertas con un arma mágica, o tu defensor de acero acierta a un objetivo, puedes canalizar energía por el golpe para lograr uno de estos efectos:\n\n• Energía destructiva. El objetivo recibe 2d6 de daño de fuerza adicional.\n• Energía restauradora. Una criatura u objeto que puedas ver a 9 m o menos del objetivo recupera 2d6 puntos de golpe.\n\nPuedes hacerlo una vez por turno, y tantas veces como tu modificador por Inteligencia (mínimo una). Recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Defensor mejorado",
+        "en": "Improved Defender"
+      },
+      "description": {
+        "es": "Sacudida mejorada. El daño y la curación de Sacudida arcana aumentan a 4d6.\n\nDesvío mejorado. Cuando tu defensor de acero usa Desviar ataque, el atacante recibe 1d4 + tu modificador por Inteligencia de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "eberron"
+}

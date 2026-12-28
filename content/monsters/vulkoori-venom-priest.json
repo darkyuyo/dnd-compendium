@@ -1,0 +1,110 @@
+{
+  "id": "monster-vulkoori-venom-priest",
+  "slug": "vulkoori-venom-priest",
+  "name": {
+    "es": "Sacerdote del veneno de Vulkoor",
+    "en": "Vulkoori Venom Priest"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (elfo)",
+    "en": "Humanoid (Elf)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "44 (8d8 + 8)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 16,
+    "con": 12,
+    "int": 10,
+    "wis": 16,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Con +3, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +5, Religión +2, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Veneno",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado, bastón, símbolo sagrado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, élfico, gigante",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Linaje feérico",
+        "en": "Fey Ancestry"
+      },
+      "description": {
+        "es": "La magia no puede dormir al sacerdote.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Bastón venenoso",
+        "en": "Venom Staff"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 9 (2d6 + 2) de daño contundente, y el objetivo tiene el estado de envenenado hasta el final del siguiente turno del sacerdote.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El sacerdote lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13, +5 a acertar con ataques de conjuro):\nA voluntad: luces danzantes, rayo nauseabundo, taumaturgia\n1/día cada uno: curar heridas, inmovilizar persona, protección contra veneno",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Intensificar veneno",
+        "en": "Intensify Poison"
+      },
+      "description": {
+        "es": "Todas las criaturas con el estado de envenenado en una emanación de 9 m que se origina en el sacerdote reciben 3 (1d6) de daño de veneno.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

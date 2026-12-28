@@ -658,5 +658,566 @@
       "en": "Through strange rituals and fateful encounters, you've discovered that you bear a unique connection to the spirits of the dead and damned. Your body is a conduit for such spirits, granting you prescient insight from beyond. But these spirits' intentions aren't always innocent, and their gifts come at a haunting cost."
     },
     "source": "ravenloft"
+  },
+  {
+    "id": "bg-heredero-aberrante",
+    "slug": "heredero-aberrante",
+    "name": {
+      "es": "Heredero aberrante",
+      "en": "Aberrant Heir"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Constitución, Carisma",
+      "en": "Strength, Constitution, Charisma"
+    },
+    "feat": {
+      "es": "Marca de dragón aberrante",
+      "en": "Aberrant Dragonmark"
+    },
+    "skillProficiencies": {
+      "es": "Historia e Intimidación",
+      "en": "History and Intimidation"
+    },
+    "toolProficiencies": {
+      "es": "Útiles para disfrazarse",
+      "en": "Disguise Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) daga, útiles para disfrazarse, disfraz, ropas de viaje y 16 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Dagger, Disguise Kit, Costume, Traveler's Clothes, and 16 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Tu marca de dragón aberrante te ha complicado la vida desde que apareció. Quizá la has escondido, o quizá has sufrido la desconfianza de la gente y el rechazo de las casas. Puede que te hayas acercado a la casa Tarkanan, una organización criminal, o que te abras camino por tu cuenta.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-arqueologo",
+    "slug": "arqueologo",
+    "name": {
+      "es": "Arqueólogo",
+      "en": "Archaeologist"
+    },
+    "abilityScores": {
+      "es": "Destreza, Inteligencia, Sabiduría",
+      "en": "Dexterity, Intelligence, Wisdom"
+    },
+    "feat": {
+      "es": "Habilidoso",
+      "en": "Skilled"
+    },
+    "skillProficiencies": {
+      "es": "Historia y Supervivencia",
+      "en": "History and Survival"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de cartógrafo",
+      "en": "Cartographer's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de cartógrafo, linterna de ojo de buey, mapa, estuche para mapas o pergaminos, pala, tienda, ropas de viaje y 17 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Cartographer's Tools, Bullseye Lantern, Map, Map or Scroll Case, Shovel, Tent, Traveler's Clothes, and 17 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Has dedicado tu vida a las culturas perdidas: visitas sus ruinas, descifras sus textos y estudias sus obras. Quizá pasaste por la Universidad Morgrave. Hay quien saquea el pasado por dinero o fama, pero para la mayoría aprender de él es una vocación.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-agente-de-casa",
+    "slug": "agente-de-casa",
+    "name": {
+      "es": "Agente de casa",
+      "en": "House Agent"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Inteligencia, Carisma",
+      "en": "Strength, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Afortunado",
+      "en": "Lucky"
+    },
+    "skillProficiencies": {
+      "es": "Investigación y Persuasión",
+      "en": "Investigation and Persuasion"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de herramientas de artesano",
+      "en": "Choose one kind of Artisan's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de artesano (las mismas), ropas de calidad y 20 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Artisan's Tools (same as above), Fine Clothes, and 20 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Trabajas para una de las casas con marca de dragón, aunque tú no tengas ninguna, al menos por ahora. Seas de la familia o un empleado, has sido las manos y los ojos de sus líderes, y tienes en ella amigos, mentores y rivales.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-cannith",
+    "slug": "heredero-cannith",
+    "name": {
+      "es": "Heredero de la casa Cannith",
+      "en": "House Cannith Heir"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Destreza, Inteligencia",
+      "en": "Strength, Dexterity, Intelligence"
+    },
+    "feat": {
+      "es": "Marca de la creación",
+      "en": "Mark of Making"
+    },
+    "skillProficiencies": {
+      "es": "Investigación y Juego de manos",
+      "en": "Investigation and Sleight of Hand"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de herramientas de artesano",
+      "en": "Choose one kind of Artisan's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de artesano (las mismas), palanqueta, ropas de calidad, 2 bolsas y 17 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Artisan's Tools (same as above), Crowbar, Fine Clothes, 2 Pouches, and 17 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "La casa Cannith crea las maravillas del mundo moderno, y se espera que contribuyas a su éxito con inventos, estudios, negocios o diplomacia. El gran obstáculo es su división interna: tres barones se disputan la dirección.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-deneith",
+    "slug": "heredero-deneith",
+    "name": {
+      "es": "Heredero de la casa Deneith",
+      "en": "House Deneith Heir"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Constitución, Sabiduría",
+      "en": "Strength, Constitution, Wisdom"
+    },
+    "feat": {
+      "es": "Marca del centinela",
+      "en": "Mark of Sentinel"
+    },
+    "skillProficiencies": {
+      "es": "Percepción y Perspicacia",
+      "en": "Insight and Perception"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de juego",
+      "en": "Choose one kind of Gaming Set"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) lanza, arco corto, 20 flechas, juego (el mismo), ropas de calidad, útiles de sanador, aljaba y 1 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Fine Clothes, Healer's Kit, Quiver, and 1 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Te entrenaron para el combate, no para buscarlo, pero tampoco para rehuirlo. Aprendiste el valor del deber, el honor y la ley. Quizá has sido guardaespaldas, mercenario o alguacil en busca de fugitivos.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-ghallanda",
+    "slug": "heredero-ghallanda",
+    "name": {
+      "es": "Heredero de la casa Ghallanda",
+      "en": "House Ghallanda Heir"
+    },
+    "abilityScores": {
+      "es": "Destreza, Sabiduría, Carisma",
+      "en": "Dexterity, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Marca de la hospitalidad",
+      "en": "Mark of Hospitality"
+    },
+    "skillProficiencies": {
+      "es": "Perspicacia y Persuasión",
+      "en": "Insight and Persuasion"
+    },
+    "toolProficiencies": {
+      "es": "Útiles de cocinero",
+      "en": "Cook's Utensils"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles de cocinero, ropas de calidad, olla de hierro, lámpara, aceite (5 frascos), perfume y 26 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Cook's Utensils, Fine Clothes, Iron Pot, Lamp, Oil (5 flasks), Perfume, and 26 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Creciste entre comodidades, buena conversación y mejor comida. Puedes ser alguien encantador que adora una velada junto al fuego, o quien se aprovecha de la confianza ajena. Quizá viajas para aprender otras cocinas o ahorrar para tu propia posada.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-jorasco",
+    "slug": "heredero-jorasco",
+    "name": {
+      "es": "Heredero de la casa Jorasco",
+      "en": "House Jorasco Heir"
+    },
+    "abilityScores": {
+      "es": "Destreza, Constitución, Sabiduría",
+      "en": "Dexterity, Constitution, Wisdom"
+    },
+    "feat": {
+      "es": "Marca de la curación",
+      "en": "Mark of Healing"
+    },
+    "skillProficiencies": {
+      "es": "Medicina y Sigilo",
+      "en": "Medicine and Stealth"
+    },
+    "toolProficiencies": {
+      "es": "Útiles de herborista",
+      "en": "Herbalism Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles de herborista, ropas de calidad, útiles de sanador y 25 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Herbalism Kit, Fine Clothes, Healer's Kit, and 25 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Tu casa enseña a combatir la enfermedad y las heridas con magia y con medicina, y también a cobrar por ello. Puedes ser alguien compasivo que no soporta la violencia, o un especialista frío que sabe muy bien cómo incapacitar a un enemigo.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-kundarak",
+    "slug": "heredero-kundarak",
+    "name": {
+      "es": "Heredero de la casa Kundarak",
+      "en": "House Kundarak Heir"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Constitución, Inteligencia",
+      "en": "Strength, Constitution, Intelligence"
+    },
+    "feat": {
+      "es": "Marca de la custodia",
+      "en": "Mark of Warding"
+    },
+    "skillProficiencies": {
+      "es": "Conocimiento arcano e Investigación",
+      "en": "Arcana and Investigation"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de ladrón",
+      "en": "Thieves' Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de ladrón, ropas de calidad y 10 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Thieves' Tools, Fine Clothes, and 10 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Tu familia custodia los bienes más valiosos de Khorvaire y tiene fama de profesional, honrada y ordenada entre los clanes de las Fortalezas de Mror. Puedes defender esa reputación, seguir tu propio honor o rebelarte.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-lyrandar",
+    "slug": "heredero-lyrandar",
+    "name": {
+      "es": "Heredero de la casa Lyrandar",
+      "en": "House Lyrandar Heir"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Destreza, Carisma",
+      "en": "Strength, Dexterity, Charisma"
+    },
+    "feat": {
+      "es": "Marca de la tormenta",
+      "en": "Mark of Storm"
+    },
+    "skillProficiencies": {
+      "es": "Acrobacias y Naturaleza",
+      "en": "Acrobatics and Nature"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de navegante",
+      "en": "Navigator's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de navegante, ropas de calidad y 10 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Navigator's Tools, Fine Clothes, and 10 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "El viento es tu aliado, y el mar y el cielo, tu dominio. Tu casa prospera gracias a las aeronaves. Quizá has sido marinero, constructor de barcos, invocador de lluvias o de los primeros en volar.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-medani",
+    "slug": "heredero-medani",
+    "name": {
+      "es": "Heredero de la casa Medani",
+      "en": "House Medani Heir"
+    },
+    "abilityScores": {
+      "es": "Destreza, Inteligencia, Sabiduría",
+      "en": "Dexterity, Intelligence, Wisdom"
+    },
+    "feat": {
+      "es": "Marca de la detección",
+      "en": "Mark of Detection"
+    },
+    "skillProficiencies": {
+      "es": "Investigación y Perspicacia",
+      "en": "Insight and Investigation"
+    },
+    "toolProficiencies": {
+      "es": "Útiles para disfrazarse",
+      "en": "Disguise Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles para disfrazarse, ropas de calidad y 10 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Disguise Kit, Fine Clothes, and 10 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Ves el mundo como una red de conspiraciones, y tu trabajo es impedirlas. Otros paran el puñal del asesino; un Medani se asegura de que nadie llegue a desenvainarlo.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-orien",
+    "slug": "heredero-orien",
+    "name": {
+      "es": "Heredero de la casa Orien",
+      "en": "House Orien Heir"
+    },
+    "abilityScores": {
+      "es": "Destreza, Constitución, Inteligencia",
+      "en": "Dexterity, Constitution, Intelligence"
+    },
+    "feat": {
+      "es": "Marca del tránsito",
+      "en": "Mark of Passage"
+    },
+    "skillProficiencies": {
+      "es": "Acrobacias y Atletismo",
+      "en": "Acrobatics and Athletics"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de cartógrafo",
+      "en": "Cartographer's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de cartógrafo, ropas de calidad, mapa, estuche para mapas o pergaminos y 18 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Cartographer's Tools, Fine Clothes, Map, Map or Scroll Case, and 18 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Las rutas y el tren de relámpago de Orien unían Khorvaire hasta que la guerra las cortó. Tu casa quiere recuperarlas a través de la Tierra Enlutada. Mientras tanto, busca mensajeros perdidos, mercancías robadas y averías en la línea.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-phiarlan",
+    "slug": "heredero-phiarlan",
+    "name": {
+      "es": "Heredero de la casa Phiarlan",
+      "en": "House Phiarlan Heir"
+    },
+    "abilityScores": {
+      "es": "Destreza, Sabiduría, Carisma",
+      "en": "Dexterity, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Marca de la sombra",
+      "en": "Mark of Shadow"
+    },
+    "skillProficiencies": {
+      "es": "Engaño y Sigilo",
+      "en": "Deception and Stealth"
+    },
+    "toolProficiencies": {
+      "es": "Útiles para disfrazarse",
+      "en": "Disguise Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles para disfrazarse, ropas de calidad y 10 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Disguise Kit, Fine Clothes, and 10 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Has conocido la riqueza, la fama y la belleza, pero para ti el mayor tesoro es el conocimiento. Quizá lo buscas como artista, atento a cualquier secreto, o en la rama de espionaje de tu casa: la Mesa Serpentina.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-sivis",
+    "slug": "heredero-sivis",
+    "name": {
+      "es": "Heredero de la casa Sivis",
+      "en": "House Sivis Heir"
+    },
+    "abilityScores": {
+      "es": "Inteligencia, Sabiduría, Carisma",
+      "en": "Intelligence, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Marca de la escritura",
+      "en": "Mark of Scribing"
+    },
+    "skillProficiencies": {
+      "es": "Historia y Percepción",
+      "en": "History and Perception"
+    },
+    "toolProficiencies": {
+      "es": "Suministros de calígrafo",
+      "en": "Calligrapher's Supplies"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) suministros de calígrafo, ropas de calidad, tinta, 5 plumas, papel (30 hojas), pergamino (9 hojas) y 8 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Calligrapher's Supplies, Fine Clothes, Ink, 5 Ink Pens, Paper (30 sheets), Parchment (9 sheets), and 8 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Tu familia lleva casi treinta siglos manteniendo el orden por medio de la comunicación. Mientras otras casas buscan fama, la tuya influye con discreción desde detrás del trono.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-tharashk",
+    "slug": "heredero-tharashk",
+    "name": {
+      "es": "Heredero de la casa Tharashk",
+      "en": "House Tharashk Heir"
+    },
+    "abilityScores": {
+      "es": "Constitución, Inteligencia, Sabiduría",
+      "en": "Constitution, Intelligence, Wisdom"
+    },
+    "feat": {
+      "es": "Marca de la búsqueda",
+      "en": "Mark of Finding"
+    },
+    "skillProficiencies": {
+      "es": "Percepción y Supervivencia",
+      "en": "Perception and Survival"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de juego",
+      "en": "Choose one kind of Gaming Set"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) juego (el mismo), útiles de escalada, ropas de calidad, trampa para cazar, esposas y 2 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Gaming Set (same as above), Climber's Kit, Fine Clothes, Hunting Trap, Manacles, and 2 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Otros herederos viven entre lujos; tú aprendiste pronto a valerte por ti mismo. Tu casa es joven y le faltan recursos, pero no determinación. Te enseñaron a cazar: estudia a tu enemigo, busca su punto débil y vence.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-thuranni",
+    "slug": "heredero-thuranni",
+    "name": {
+      "es": "Heredero de la casa Thuranni",
+      "en": "House Thuranni Heir"
+    },
+    "abilityScores": {
+      "es": "Destreza, Inteligencia, Carisma",
+      "en": "Dexterity, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Marca de la sombra",
+      "en": "Mark of Shadow"
+    },
+    "skillProficiencies": {
+      "es": "Interpretación y Sigilo",
+      "en": "Performance and Stealth"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de instrumento musical",
+      "en": "Choose one kind of Musical Instrument"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) instrumento musical (el mismo), disfraz, ropas de calidad y 13 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Musical Instrument (same as above), Costume, Fine Clothes, and 13 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Tu casa es reciente, vive del espionaje y espera que la sirvas en todo momento. No todos sus miembros son espías, pero hasta el artista más retirado debe estar al día de la política y pasar información cuando se la piden.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-heredero-vadalis",
+    "slug": "heredero-vadalis",
+    "name": {
+      "es": "Heredero de la casa Vadalis",
+      "en": "House Vadalis Heir"
+    },
+    "abilityScores": {
+      "es": "Constitución, Sabiduría, Carisma",
+      "en": "Constitution, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Marca del adiestramiento",
+      "en": "Mark of Handling"
+    },
+    "skillProficiencies": {
+      "es": "Naturaleza y Trato con animales",
+      "en": "Animal Handling and Nature"
+    },
+    "toolProficiencies": {
+      "es": "Útiles de herborista",
+      "en": "Herbalism Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles de herborista, ropas de calidad, red y 29 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Herbalism Kit, Fine Clothes, Net, and 29 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Creciste respetando a la familia y a la naturaleza. Entiendes la cultura de las Cinco Naciones, pero no juegas a sus juegos de poder. Tu conocimiento del mundo natural te ayuda a detectar las mentiras de la gente de ciudad.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "bg-inquisitivo",
+    "slug": "inquisitivo",
+    "name": {
+      "es": "Inquisitivo",
+      "en": "Inquisitive"
+    },
+    "abilityScores": {
+      "es": "Constitución, Inteligencia, Carisma",
+      "en": "Constitution, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Alerta",
+      "en": "Alert"
+    },
+    "skillProficiencies": {
+      "es": "Investigación y Perspicacia",
+      "en": "Insight and Investigation"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de ladrón",
+      "en": "Thieves' Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de ladrón, linterna de ojo de buey, palanqueta, aceite (10 frascos), ropas de viaje y 10 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Thieves' Tools, Bullseye Lantern, Crowbar, Oil (10 flasks), Traveler's Clothes, and 10 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Tu curiosidad no tiene límites, y la usas para encontrar desaparecidos, recuperar lo robado, destapar conspiraciones y resolver crímenes. Puede que hayas trabajado por tu cuenta, en una agencia, en un periódico o en la policía.",
+      "en": ""
+    },
+    "source": "eberron"
   }
 ]

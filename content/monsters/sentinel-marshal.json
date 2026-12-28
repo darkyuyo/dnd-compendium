@@ -1,0 +1,105 @@
+{
+  "id": "monster-sentinel-marshal",
+  "slug": "sentinel-marshal",
+  "name": {
+    "es": "Alguacil Centinela",
+    "en": "Sentinel Marshal"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "110 (20d8 + 20)",
+  "initiative": "+10 (20)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 19,
+    "con": 12,
+    "int": 11,
+    "wis": 15,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +7, Percepción +8, Perspicacia +5",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado, espada larga, pistola",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El alguacil realiza tres ataques con cualquier combinación de espada larga y pistola.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": "Longsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño cortante, y el objetivo tiene desventaja en la siguiente tirada de ataque que realice antes del principio del siguiente turno del alguacil.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pistola",
+        "en": "Pistol"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 9/27 m. Acierto: 15 (2d10 + 4) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Escudo (3/día)",
+        "en": "Shield (3/Day)"
+      },
+      "description": {
+        "es": "El alguacil lanza escudo en respuesta al desencadenante de ese conjuro, con Sabiduría como aptitud mágica.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "eberron"
+}

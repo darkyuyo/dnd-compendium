@@ -7,7 +7,7 @@ export const LocalizedStringSchema = z.object({
 
 export type LocalizedString = z.infer<typeof LocalizedStringSchema>;
 
-export const SourceSchema = z.enum(["phb2024", "mm", "ravenloft", "multiverso", "other"]);
+export const SourceSchema = z.enum(["phb2024", "mm", "ravenloft", "multiverso", "dmg2024", "eberron", "other"]);
 export type Source = z.infer<typeof SourceSchema>;
 
 export const SpellSchema = z.object({
@@ -195,6 +195,55 @@ export const ArmorSchema = z.object({
   source: SourceSchema,
 });
 export type Armor = z.infer<typeof ArmorSchema>;
+
+export const MAGIC_ITEM_CATEGORIES = [
+  "armor",
+  "potion",
+  "ring",
+  "rod",
+  "scroll",
+  "staff",
+  "wand",
+  "weapon",
+  "wondrous",
+] as const;
+
+export const MAGIC_ITEM_RARITIES = [
+  "common",
+  "uncommon",
+  "rare",
+  "very-rare",
+  "legendary",
+  "artifact",
+  "varies",
+] as const;
+
+export const MagicItemSchema = z.object({
+  id: z.string(),
+  slug: z.string(),
+  name: LocalizedStringSchema,
+  /** Other names of the item, for the search. */
+  aka: z.string().optional(),
+  category: z.enum(MAGIC_ITEM_CATEGORIES),
+  type: LocalizedStringSchema,
+  /** Several when each version of the item has its own (+1, +2, +3). */
+  rarity: z.array(z.enum(MAGIC_ITEM_RARITIES)).min(1),
+  attunement: z.boolean(),
+  description: LocalizedStringSchema,
+  source: SourceSchema,
+});
+export type MagicItem = z.infer<typeof MagicItemSchema>;
+
+/** Books with summary pages: content/<book>/index.json plus <slug>.es.md. */
+export const BOOKS = ["dm-guide", "eberron"] as const;
+export type Book = (typeof BOOKS)[number];
+
+export const BookPageSchema = z.object({
+  slug: z.string(),
+  title: LocalizedStringSchema,
+  subtitle: LocalizedStringSchema,
+});
+export type BookPage = z.infer<typeof BookPageSchema>;
 
 /** Entry of content/ravenloft/index.json; the text is in <slug>.es.md. */
 export const RavenloftPageSchema = z.object({

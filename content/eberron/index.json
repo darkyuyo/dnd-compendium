@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "marcas",
+    "title": {
+      "es": "Marcas del dragón",
+      "en": "Dragonmarks"
+    },
+    "subtitle": {
+      "es": "De dónde sale tu marca y cómo elegirla",
+      "en": "Where your mark comes from and how to take it"
+    }
+  },
+  {
+    "slug": "casas",
+    "title": {
+      "es": "Las casas del dragón",
+      "en": "The dragonmarked houses"
+    },
+    "subtitle": {
+      "es": "Las trece casas, sus rivalidades y el renombre",
+      "en": "The thirteen houses, their rivalries and renown"
+    }
+  },
+  {
+    "slug": "intriga",
+    "title": {
+      "es": "Campaña: intriga entre casas",
+      "en": "Campaign: dragonmarked intrigue"
+    },
+    "subtitle": {
+      "es": "Casas rivales, Tarkanan y la Cámara",
+      "en": "Rival houses, Tarkanan and the Chamber"
+    }
+  },
+  {
+    "slug": "sharn",
+    "title": {
+      "es": "Campaña: inquisitivos de Sharn",
+      "en": "Campaign: Sharn inquisitives"
+    },
+    "subtitle": {
+      "es": "Detectives en la Ciudad de las Torres",
+      "en": "Detectives in the City of Towers"
+    }
+  },
+  {
+    "slug": "morgrave",
+    "title": {
+      "es": "Campaña: expediciones Morgrave",
+      "en": "Campaign: Morgrave expeditions"
+    },
+    "subtitle": {
+      "es": "Ruinas, reliquias y viajes a Xen'drik",
+      "en": "Ruins, relics and journeys to Xen'drik"
+    }
+  },
+  {
+    "slug": "bastiones",
+    "title": {
+      "es": "Bastiones de Eberron",
+      "en": "Eberron bastions"
+    },
+    "subtitle": {
+      "es": "Bastiones móviles y nuevas instalaciones",
+      "en": "Mobile bastions and new facilities"
+    }
+  },
+  {
+    "slug": "aeronaves",
+    "title": {
+      "es": "Aeronaves",
+      "en": "Airships"
+    },
+    "subtitle": {
+      "es": "Modelos, combate, mejoras y viajes",
+      "en": "Models, combat, upgrades and travel"
+    }
+  }
+]

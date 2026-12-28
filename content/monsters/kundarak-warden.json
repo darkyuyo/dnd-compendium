@@ -1,0 +1,118 @@
+{
+  "id": "monster-kundarak-warden",
+  "slug": "kundarak-warden",
+  "name": {
+    "es": "Guardián de Kundarak",
+    "en": "Kundarak Warden"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (enano)",
+    "en": "Humanoid (Dwarf)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "82 (11d8 + 33)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 12,
+    "con": 16,
+    "int": 17,
+    "wis": 13,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Con +6",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, enano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El guardián tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El guardián realiza dos ataques de látigo arcano. Puede sustituir un ataque por un uso de glifo aprisionador, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Látigo arcano",
+        "en": "Arcane Whip"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 13 (3d6 + 3) de daño de fuerza. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de derribada. Si el objetivo ya estaba derribado, el ataque inflige 7 (2d6) de daño de fuerza adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Glifo aprisionador (recarga 6)",
+        "en": "Shackling Glyph (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 14, una criatura que el guardián pueda ver a 18 m o menos. Fallo: la criatura tiene el estado de agarrada (CD 14 para escapar). Mientras esté agarrada, tiene el estado de apresada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El guardián lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 14):\nA voluntad: alarma, armadura de mago (incluido en la CA), cerradura arcana\n1/día: disipar magia",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora (3/día)",
+        "en": "Protective Magic (3/Day)"
+      },
+      "description": {
+        "es": "El guardián lanza contrahechizo o escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "eberron"
+}

@@ -1756,5 +1756,593 @@
       "en": ""
     },
     "source": "ravenloft"
+  },
+  {
+    "id": "feat-marca-de-dragon-aberrante",
+    "slug": "marca-de-dragon-aberrante",
+    "name": {
+      "es": "Marca de dragón aberrante",
+      "en": "Aberrant Dragonmark"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nFortaleza aberrante. Cuando falles una tirada de salvación de Constitución, puedes usar una reacción para sumarle 1d4, lo que podría convertirla en un éxito. No puedes repetirlo hasta que finalices un descanso largo.\n\nMagia aberrante. Conoces un truco de la lista de hechicero y siempre tienes preparado un conjuro de nivel 1 de esa lista, ambos a tu elección. Puedes lanzar el conjuro una vez sin espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso corto o largo. También puedes lanzarlo con tus espacios. Constitución es tu aptitud mágica para él.\n\nOleada aberrante. Cuando lances ese conjuro de nivel 1, puedes gastar uno de tus dados de golpe y tirarlo. Si sale par, obtienes esa cantidad de puntos de golpe temporales. Si sale impar, otra criatura a 9 m o menos de ti recibe esa cantidad de daño de fuerza; si no hay ninguna, la recibes tú.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-deteccion",
+    "slug": "marca-de-deteccion",
+    "name": {
+      "es": "Marca de la detección",
+      "en": "Mark of Detection"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nIntuición deductiva. Cuando hagas una prueba de Inteligencia (Investigación) o Sabiduría (Perspicacia), puedes tirar 1d4 y sumarlo.\n\nDetección mágica. Siempre tienes preparados detectar magia y detectar venenos y enfermedades. Puedes lanzar cada uno una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlos con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca. A partir del nivel 3 de personaje, también tienes siempre preparado ver invisibilidad, que puedes lanzar de la misma forma.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Detectar el bien y el mal, Identificar\n• Nivel de conjuro 2: Detectar pensamientos, Detectar trampas\n• Nivel de conjuro 3: Clarividencia, Indetectable\n• Nivel de conjuro 4: Ojo arcano, Adivinación\n• Nivel de conjuro 5: Conocer las leyendas",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-busqueda",
+    "slug": "marca-de-busqueda",
+    "name": {
+      "es": "Marca de la búsqueda",
+      "en": "Mark of Finding"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nIntuición del cazador. Cuando hagas una prueba de Sabiduría (Percepción o Supervivencia), puedes tirar 1d4 y sumarlo.\n\nMagia del buscador. Siempre tienes preparado marca del cazador. Puedes lanzarlo una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca. A partir del nivel 3 de personaje, también tienes siempre preparado localizar objeto, que puedes lanzar de la misma forma.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Fuego feérico, Zancada prodigiosa\n• Nivel de conjuro 2: Localizar animales o plantas, Clavo mental\n• Nivel de conjuro 3: Clarividencia, Hablar con las plantas\n• Nivel de conjuro 4: Adivinación, Localizar criatura\n• Nivel de conjuro 5: Comunión con la naturaleza",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-adiestramiento",
+    "slug": "marca-de-adiestramiento",
+    "name": {
+      "es": "Marca del adiestramiento",
+      "en": "Mark of Handling"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nIntuición salvaje. Cuando hagas una prueba de Inteligencia (Naturaleza) o Sabiduría (Trato con animales), puedes tirar 1d4 y sumarlo.\n\nConexión primigenia. Siempre tienes preparados encantar animal y hablar con los animales. Puedes lanzar cada uno una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlos con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca.\n\nConexiones monstruosas. A partir del nivel 3 de personaje, puedes elegir como objetivo de esos dos conjuros a una monstruosidad con Inteligencia 3 o menos.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Orden imperiosa, Encontrar familiar\n• Nivel de conjuro 2: Sentidos de la bestia, Calmar emociones\n• Nivel de conjuro 3: Señal de esperanza, Conjurar animales\n• Nivel de conjuro 4: Aura de vida, Dominar bestia\n• Nivel de conjuro 5: Despertar",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-curacion",
+    "slug": "marca-de-curacion",
+    "name": {
+      "es": "Marca de la curación",
+      "en": "Mark of Healing"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nIntuición médica. Cuando hagas una prueba de Sabiduría (Medicina) o una prueba de característica con útiles de herborista, puedes tirar 1d4 y sumarlo.\n\nToque sanador. Siempre tienes preparado curar heridas. Puedes lanzarlo una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca. A partir del nivel 3 de personaje, también tienes siempre preparado restablecimiento menor, que puedes lanzar de la misma forma.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Falsa vida, Palabra de curación\n• Nivel de conjuro 2: Vigor arcano, Plegaria de curación\n• Nivel de conjuro 3: Aura de vitalidad, Palabra de curación en masa\n• Nivel de conjuro 4: Aura de vida, Aura de pureza\n• Nivel de conjuro 5: Restablecimiento mayor",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-hospitalidad",
+    "slug": "marca-de-hospitalidad",
+    "name": {
+      "es": "Marca de la hospitalidad",
+      "en": "Mark of Hospitality"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nSiempre hospitalario. Cuando hagas una prueba de Carisma (Persuasión) o una prueba de característica con suministros de cervecero o útiles de cocinero, puedes tirar 1d4 y sumarlo.\n\nMagia del posadero. Siempre tienes preparados purificar comida y bebida y sirviente invisible. Puedes lanzar cada uno una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlos con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca. A partir del nivel 3 de personaje, también tienes siempre preparado calmar emociones, que puedes lanzar de la misma forma.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Buenas bayas, Dormir\n• Nivel de conjuro 2: Auxilio, Potenciar característica\n• Nivel de conjuro 3: Crear comida y agua, Pequeña choza de Leomund\n• Nivel de conjuro 4: Aura de pureza, Sanctasanctórum privado de Mordenkainen\n• Nivel de conjuro 5: Consagrar",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-creacion",
+    "slug": "marca-de-creacion",
+    "name": {
+      "es": "Marca de la creación",
+      "en": "Mark of Making"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nIntuición del artesano. Cuando hagas una prueba de Inteligencia (Conocimiento arcano) o una prueba de característica con herramientas de artesano, puedes tirar 1d4 y sumarlo.\n\nForjador de conjuros. Conoces el truco reparar. Siempre tienes preparado arma mágica. Puedes lanzarlo una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Identificar, Disco flotante de Tenser\n• Nivel de conjuro 2: Llama permanente, Arma espiritual\n• Nivel de conjuro 3: Conjurar descarga de proyectiles, Arma elemental\n• Nivel de conjuro 4: Fabricar, Moldear la piedra\n• Nivel de conjuro 5: Creación",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-transito",
+    "slug": "marca-de-transito",
+    "name": {
+      "es": "Marca del tránsito",
+      "en": "Mark of Passage"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMovimiento intuitivo. Cuando hagas una prueba de Fuerza (Atletismo) o Destreza (Acrobacias), puedes tirar 1d4 y sumarlo.\n\nVelocidad del mensajero. Tu velocidad aumenta en 1,5 m.\n\nTránsito mágico. Siempre tienes preparado paso brumoso. Puedes lanzarlo una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Retirada expeditiva, Salto\n• Nivel de conjuro 2: Hallar corcel, Pasar sin rastro\n• Nivel de conjuro 3: Desplazamiento, Corcel fantasma\n• Nivel de conjuro 4: Puerta dimensional, Libertad de movimiento\n• Nivel de conjuro 5: Círculo de teletransportación",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-escritura",
+    "slug": "marca-de-escritura",
+    "name": {
+      "es": "Marca de la escritura",
+      "en": "Mark of Scribing"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nEscriba dotado. Cuando hagas una prueba de Inteligencia (Historia) o una prueba de característica con suministros de calígrafo, puedes tirar 1d4 y sumarlo.\n\nPerspicacia del escriba. Conoces el truco mensaje. Siempre tienes preparado entender idiomas. Puedes lanzarlo una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca. A partir del nivel 3 de personaje, también tienes siempre preparado boca mágica, que puedes lanzar de la misma forma.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Orden imperiosa, Texto ilusorio\n• Nivel de conjuro 2: Mensajero animal, Silencio\n• Nivel de conjuro 3: Recado, Don de lenguas\n• Nivel de conjuro 4: Ojo arcano, Confusión\n• Nivel de conjuro 5: Ensueño",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-centinela",
+    "slug": "marca-de-centinela",
+    "name": {
+      "es": "Marca del centinela",
+      "en": "Mark of Sentinel"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nIntuición del centinela. Cuando hagas una prueba de Sabiduría (Percepción o Perspicacia), puedes tirar 1d4 y sumarlo.\n\nEscudo del guardián. Siempre tienes preparado escudo. Puedes lanzarlo una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca.\n\nGuardián vigilante. Cuando una tirada de ataque acierte a una criatura que puedas ver a 1,5 m o menos de ti, puedes usar una reacción para cambiarte de sitio con ella y recibir tú el ataque. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas los usos tras finalizar un descanso largo.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Duelo forzado, Escudo de fe\n• Nivel de conjuro 2: Vínculo protector, Zona de la verdad\n• Nivel de conjuro 3: Contrahechizo, Protección contra energía\n• Nivel de conjuro 4: Guarda contra la muerte, Guardián de la fe\n• Nivel de conjuro 5: Mano de Bigby",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-sombra",
+    "slug": "marca-de-sombra",
+    "name": {
+      "es": "Marca de la sombra",
+      "en": "Mark of Shadow"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nIntuición astuta. Cuando hagas una prueba de Destreza (Sigilo) o Carisma (Interpretación), puedes tirar 1d4 y sumarlo.\n\nMoldear las sombras. Conoces el truco ilusión menor. Siempre tienes preparado invisibilidad. Puedes lanzarlo una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Disfrazarse, Imagen silenciosa\n• Nivel de conjuro 2: Oscuridad, Pasar sin rastro\n• Nivel de conjuro 3: Clarividencia, Imagen mayor\n• Nivel de conjuro 4: Invisibilidad mejorada, Terreno alucinatorio\n• Nivel de conjuro 5: Engañar",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-tormenta",
+    "slug": "marca-de-tormenta",
+    "name": {
+      "es": "Marca de la tormenta",
+      "en": "Mark of Storm"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nIntuición del aeronauta. Cuando hagas una prueba de Destreza (Acrobacias) o una prueba de característica con herramientas de navegante, puedes tirar 1d4 y sumarlo.\n\nFavor de la tormenta. Tienes resistencia al daño de relámpago.\n\nMagia de tormenta. Conoces el truco tronar. A partir del nivel 3 de personaje, siempre tienes preparado ráfaga de viento. Puedes lanzarlo una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Caída de pluma, Nube de oscurecimiento\n• Nivel de conjuro 2: Levitar, Hacer añicos\n• Nivel de conjuro 3: Tormenta de aguanieve, Muro de viento\n• Nivel de conjuro 4: Conjurar elementales menores, Controlar agua\n• Nivel de conjuro 5: Conjurar elemental",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-custodia",
+    "slug": "marca-de-custodia",
+    "name": {
+      "es": "Marca de la custodia",
+      "en": "Mark of Warding"
+    },
+    "category": {
+      "es": "Marca de dragón",
+      "en": "Dragonmark"
+    },
+    "prerequisite": {
+      "es": "campaña de Eberron, no tener otra dote de marca de dragón",
+      "en": "Eberron Campaign, Can't Have Another Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nIntuición del custodio. Cuando hagas una prueba de Inteligencia (Investigación) o una prueba de característica con herramientas de ladrón, puedes tirar 1d4 y sumarlo.\n\nGuardas y sellos. Siempre tienes preparados alarma y armadura de mago. Puedes lanzar cada uno una vez sin gastar un espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlos con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para los conjuros de esta marca. A partir del nivel 3 de personaje, también tienes siempre preparado cerradura arcana, que puedes lanzar de la misma forma.\n\nConjuros de la marca. Si tienes el rasgo Lanzamiento de conjuros o Magia de pacto, estos conjuros se añaden a la lista de ese rasgo:\n\n• Nivel de conjuro 1: Armadura de Agathys, Santuario\n• Nivel de conjuro 2: Abrir, Aura mágica de Nystul\n• Nivel de conjuro 3: Glifo custodio, Círculo mágico\n• Nivel de conjuro 4: Cofre oculto de Leomund, Mastín fiel de Mordenkainen\n• Nivel de conjuro 5: Caparazón antivida",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-aberrante-mayor",
+    "slug": "marca-aberrante-mayor",
+    "name": {
+      "es": "Marca aberrante mayor",
+      "en": "Greater Aberrant Mark"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca de dragón aberrante",
+      "en": "Level 4+, Aberrant Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta tu Constitución en 1, hasta un máximo de 20.\n\nFortaleza mejorada. Con Fortaleza aberrante tiras 1d6 en lugar de 1d4, y la recuperas tras finalizar un descanso corto o largo.\n\nMarca de inspiración. Cuando lances un truco, puedes gastar y tirar uno o dos de tus dados de golpe. Obtienes tantos puntos de golpe temporales como el resultado más tu modificador por Constitución, y otra criatura que elijas a 9 m o menos de ti recibe el resultado como daño de fuerza. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-deteccion",
+    "slug": "marca-mayor-de-deteccion",
+    "name": {
+      "es": "Marca mayor de la detección",
+      "en": "Greater Mark of Detection"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca de la detección",
+      "en": "Level 4+, Mark of Detection Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Intuición deductiva tiras 1d6 en lugar de 1d4.\n\nDetección compartida. Cuando uses Detección mágica para lanzar ver invisibilidad sin espacio de conjuro, puedes elegir a una criatura que puedas ver a 9 m o menos de ti. Ella también obtiene los beneficios del conjuro.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-busqueda",
+    "slug": "marca-mayor-de-busqueda",
+    "name": {
+      "es": "Marca mayor de la búsqueda",
+      "en": "Greater Mark of Finding"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca de la búsqueda",
+      "en": "Level 4+, Mark of Finding Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Intuición del cazador tiras 1d6 en lugar de 1d4.\n\nBúsqueda mejorada. Cuando uses Magia del buscador para lanzar marca del cazador sin espacio de conjuro, su alcance se duplica y puedes impedir que el objetivo se beneficie del estado de invisible mientras dure.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-adiestramiento",
+    "slug": "marca-mayor-de-adiestramiento",
+    "name": {
+      "es": "Marca mayor del adiestramiento",
+      "en": "Greater Mark of Handling"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca del adiestramiento",
+      "en": "Level 4+, Mark of Handling Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Intuición salvaje tiras 1d6 en lugar de 1d4.\n\nAdiestramiento mejorado. Mientras vayas montado, justo después de acertar cuerpo a cuerpo a un objetivo a 1,5 m o menos de tu montura, esta puede usar una reacción para moverse hasta su velocidad o para hacer un solo ataque.\n\nSometer animal. Como acción de magia, una bestia o monstruosidad que puedas ver a 9 m o menos de ti debe superar una tirada de salvación de Sabiduría (CD 8 más tu modificador por Sabiduría y tu bonificador por competencia) o queda asustada hasta el principio de tu siguiente turno. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-curacion",
+    "slug": "marca-mayor-de-curacion",
+    "name": {
+      "es": "Marca mayor de la curación",
+      "en": "Greater Mark of Healing"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca de la curación",
+      "en": "Level 4+, Mark of Healing Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Intuición médica tiras 1d6 en lugar de 1d4.\n\nCuración mejorada. Puedes usar Toque sanador para lanzar curar heridas sin espacio de conjuro tantas veces como tu bonificador por competencia, y recuperas todos los usos tras finalizar un descanso largo. Además, al tirar los dados de curar heridas, puedes tratar cualquier 1 o 2 como un 3.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-hospitalidad",
+    "slug": "marca-mayor-de-hospitalidad",
+    "name": {
+      "es": "Marca mayor de la hospitalidad",
+      "en": "Greater Mark of Hospitality"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca de la hospitalidad",
+      "en": "Level 4+, Mark of Hospitality Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Siempre hospitalario tiras 1d6 en lugar de 1d4.\n\nHospitalidad inspirada. Al lanzar purificar comida y bebida, puedes cambiar su efecto: las criaturas que elijas a 9 m o menos de ti reducen en 1 su nivel de cansancio y obtienen tantos puntos de golpe temporales como tu bonificador por competencia más tu modificador por Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote). No puedes repetirlo hasta que finalices un descanso largo.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-creacion",
+    "slug": "marca-mayor-de-creacion",
+    "name": {
+      "es": "Marca mayor de la creación",
+      "en": "Greater Mark of Making"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca de la creación",
+      "en": "Level 4+, Mark of Making Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Intuición del artesano tiras 1d6 en lugar de 1d4.\n\nCreación mejorada. Cuando uses Forjador de conjuros para lanzar arma mágica sin espacio de conjuro, lo lanzas en su versión de nivel 3.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-transito",
+    "slug": "marca-mayor-de-transito",
+    "name": {
+      "es": "Marca mayor del tránsito",
+      "en": "Greater Mark of Passage"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca del tránsito",
+      "en": "Level 4+, Mark of Passage Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Movimiento intuitivo tiras 1d6 en lugar de 1d4.\n\nTránsito inspirado. Cuando uses Tránsito mágico para lanzar paso brumoso sin espacio de conjuro, puedes elegir antes de teletransportarte hasta dos criaturas voluntarias que puedas ver a 9 m o menos de ti. Cada una puede usar su reacción para teletransportarse hasta 9 m a un espacio sin ocupar que pueda ver.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-escritura",
+    "slug": "marca-mayor-de-escritura",
+    "name": {
+      "es": "Marca mayor de la escritura",
+      "en": "Greater Mark of Scribing"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca de la escritura",
+      "en": "Level 4+, Mark of Scribing Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Escriba dotado tiras 1d6 en lugar de 1d4.\n\nEscritura inspirada. Al lanzar entender idiomas, puedes incluir a hasta tres criaturas voluntarias que puedas ver a 9 m o menos de ti. Mientras dure, todos podéis además hablar por telepatía si estáis a 1,5 km o menos unos de otros. No puedes repetirlo hasta que finalices un descanso largo.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-centinela",
+    "slug": "marca-mayor-de-centinela",
+    "name": {
+      "es": "Marca mayor del centinela",
+      "en": "Greater Mark of Sentinel"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca del centinela",
+      "en": "Level 4+, Mark of Sentinel Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Intuición del centinela tiras 1d6 en lugar de 1d4.\n\nCentinela mejorado. Cuando uses Guardián vigilante, puedes hacer también un ataque con un arma o sin armas como parte de la misma reacción.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-sombra",
+    "slug": "marca-mayor-de-sombra",
+    "name": {
+      "es": "Marca mayor de la sombra",
+      "en": "Greater Mark of Shadow"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca de la sombra",
+      "en": "Level 4+, Mark of Shadow Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Intuición astuta tiras 1d6 en lugar de 1d4.\n\nSombra mejorada. Cuando uses Moldear las sombras para lanzar invisibilidad sin espacio de conjuro, lo lanzas en su versión de nivel 3.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-tormenta",
+    "slug": "marca-mayor-de-tormenta",
+    "name": {
+      "es": "Marca mayor de la tormenta",
+      "en": "Greater Mark of Storm"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca de la tormenta",
+      "en": "Level 4+, Mark of Storm Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Intuición del aeronauta tiras 1d6 en lugar de 1d4.\n\nTormenta mejorada. Cuando uses Magia de tormenta para lanzar ráfaga de viento sin espacio de conjuro, obtienes además una velocidad volando de 18 m mientras dure.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-mayor-de-custodia",
+    "slug": "marca-mayor-de-custodia",
+    "name": {
+      "es": "Marca mayor de la custodia",
+      "en": "Greater Mark of Warding"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Marca de la custodia",
+      "en": "Level 4+, Mark of Warding Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nIntuición mejorada. Con Intuición del custodio tiras 1d6 en lugar de 1d4.\n\nCustodia mejorada. Cuando una criatura haga una tirada de ataque contra ti o contra otra criatura que puedas ver a 9 m o menos de ti, puedes usar una reacción para imponerle desventaja. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-marca-de-dragon-potente",
+    "slug": "marca-de-dragon-potente",
+    "name": {
+      "es": "Marca de dragón potente",
+      "en": "Potent Dragonmark"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, cualquier dote de marca de dragón",
+      "en": "Level 4+, Any Dragonmark Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 la característica de tu aptitud mágica para tu dote de marca de dragón, hasta un máximo de 20.\n\nPreparación de la marca. Siempre tienes preparados los conjuros de tu lista de conjuros de la marca, si la hay.\n\nLanzamiento de la marca. Tienes un espacio de conjuro adicional, de un nivel igual a la mitad del tuyo (redondeando hacia arriba, máximo 5). Solo sirve para los conjuros que tienes preparados por tu dote de marca de dragón o por esta. Lo recuperas tras finalizar un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "eberron"
+  },
+  {
+    "id": "feat-don-de-siberys",
+    "slug": "don-de-siberys",
+    "name": {
+      "es": "Don de Siberys",
+      "en": "Boon of Siberys"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más, campaña de Eberron",
+      "en": "Level 19+, Eberron Campaign"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 30.\n\nMagia aberrante. Elige un conjuro de nivel 8 o inferior de la lista de hechicero, o uno de la lista de abajo. Siempre lo tienes preparado. Puedes lanzarlo una vez sin espacio de conjuro ni componentes, y recuperas esa posibilidad tras finalizar un descanso corto o largo. También puedes lanzarlo con tus espacios. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él.\n\nConjuros de marca de Siberys\n\n• Aspectos animales — marca sugerida: adiestramiento\n• Controlar el clima — marca sugerida: tormenta\n• Semiplano — marca sugerida: creación\n• Festín de héroes — marca sugerida: hospitalidad\n• Laberinto — marca sugerida: custodia\n• Mente en blanco — marca sugerida: centinela\n• Desplazamiento entre planos — marca sugerida: tránsito\n• Proyectar imagen — marca sugerida: sombra\n• Regenerar — marca sugerida: curación\n• Símbolo — marca sugerida: escritura\n• Teletransporte — marca sugerida: búsqueda\n• Visión veraz — marca sugerida: detección",
+      "en": ""
+    },
+    "source": "eberron"
   }
 ]

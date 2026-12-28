@@ -1,0 +1,109 @@
+{
+  "id": "monster-dreaming-dark-mindkiller",
+  "slug": "dreaming-dark-mindkiller",
+  "name": {
+    "es": "Asesino mental de la Oscuridad Soñadora",
+    "en": "Dreaming Dark Mindkiller"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "180 (24d8 + 72)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 19,
+    "con": 16,
+    "int": 21,
+    "wis": 18,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Int +9, Sab +8, Car +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +7, Percepción +8, Perspicacia +8, Sigilo +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Psíquico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, quori; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 9 m; Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El asesino mental realiza dos ataques de susurro de pesadilla.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Susurro de pesadilla",
+        "en": "Nightmare Whisper"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 9 m a distancia. Acierto: 27 (5d8 + 5) de daño psíquico, y el objetivo tiene el estado de asustado hasta el principio del siguiente turno del asesino mental. Si ya estaba asustado, en su lugar recibe 10 (3d6) de daño psíquico adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Miedo primordial (1/día)",
+        "en": "Primal Fear (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 17, todas las criaturas en una esfera de 9 m de radio centrada en un punto que el asesino mental pueda ver a 36 m o menos. Fallo: 35 (10d6) de daño psíquico, y el objetivo tiene el estado de asustado hasta el principio del siguiente turno del asesino mental. Mientras esté asustado de este modo, en cada uno de sus turnos solo puede hacer una de estas cosas: moverse, llevar a cabo una acción o llevar a cabo una acción adicional. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Marioneta del asesino (1/día)",
+        "en": "Slayer's Puppet (1/Day)"
+      },
+      "description": {
+        "es": "El asesino mental lanza dominar persona sin necesidad de componentes y con Inteligencia como aptitud mágica (CD de salvación de conjuros 17).",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

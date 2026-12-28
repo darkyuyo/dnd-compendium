@@ -7,6 +7,7 @@ import {
   getClasses,
   getEquipment,
   getFeats,
+  getMagicItems,
   getMonsters,
   getSpecies,
   getSpells,
@@ -29,7 +30,7 @@ export default async function HomePage({ params }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations();
 
-  const [spells, monsters, classes, subclasses, species, backgrounds, feats, weapons, armor, equipment] =
+  const [spells, monsters, classes, subclasses, species, backgrounds, feats, weapons, armor, equipment, magicItems] =
     await Promise.all([
       getSpells(),
       getMonsters(),
@@ -41,6 +42,7 @@ export default async function HomePage({ params }: Props) {
       getWeapons(),
       getArmor(),
       getEquipment(),
+      getMagicItems(),
     ]);
 
   const groups: { title: string; sections: Section[] }[] = [
@@ -69,6 +71,8 @@ export default async function HomePage({ params }: Props) {
         { href: "/species", title: t("nav.species"), icon: "leaf", description: t("species.subtitle"), count: species.length },
         { href: "/backgrounds", title: t("nav.backgrounds"), icon: "scroll", description: t("backgrounds.subtitle"), count: backgrounds.length },
         { href: "/feats", title: t("nav.feats"), icon: "star", description: t("feats.subtitle"), count: feats.length },
+        { href: "/dm-guide", title: t("nav.dmGuide"), icon: "book", description: t("dmGuide.subtitle") },
+        { href: "/eberron", title: t("nav.eberron"), icon: "map", description: t("eberron.subtitle") },
       ],
     },
     {
@@ -77,6 +81,7 @@ export default async function HomePage({ params }: Props) {
         { href: "/weapons", title: t("nav.weapons"), icon: "sword", description: t("weapons.subtitle"), count: weapons.length },
         { href: "/armor", title: t("nav.armor"), icon: "armor", description: t("armor.subtitle"), count: armor.length },
         { href: "/equipment", title: t("nav.equipment"), icon: "pack", description: t("equipment.subtitle"), count: equipment.length },
+        { href: "/magic-items", title: t("nav.magicItems"), icon: "spark", description: t("magicItems.subtitle"), count: magicItems.length },
       ],
     },
     {

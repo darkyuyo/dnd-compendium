@@ -1,0 +1,97 @@
+{
+  "id": "subclass-armero",
+  "slug": "armero",
+  "name": {
+    "es": "Armero",
+    "en": "Armorer"
+  },
+  "classSlug": "artificiero",
+  "className": {
+    "es": "Artificiero",
+    "en": "Artificer"
+  },
+  "description": {
+    "es": "Convierte su armadura en una segunda piel.\n\nEl armero modifica su armadura para afinar su magia, lanzar ataques potentes y montar una defensa formidable.",
+    "en": "Magic armor that enhances your abilities"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Herramientas del oficio",
+        "en": "Tools of the Trade"
+      },
+      "description": {
+        "es": "Entrenamiento con armaduras. Obtienes entrenamiento con armaduras pesadas.\n\nCompetencia con herramientas. Obtienes competencia con herramientas de herrero. Si ya la tenías, elige otras herramientas de artesano.\n\nFabricar armaduras. Tardas la mitad del tiempo en fabricar armaduras, sean mágicas o no.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de armero",
+        "en": "Armorer Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de artificiero de la lista, tienes siempre preparados esos conjuros:\n\n• Nivel 3: Proyectil mágico, Ola atronadora\n• Nivel 5: Imagen múltiple, Hacer añicos\n• Nivel 9: Patrón hipnótico, Relámpago\n• Nivel 13: Escudo de fuego, Invisibilidad mejorada\n• Nivel 17: Pasamuros, Muro de fuerza",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Armadura arcana",
+        "en": "Arcane Armor"
+      },
+      "description": {
+        "es": "Como acción de magia con herramientas de herrero en la mano, conviertes la armadura que llevas en tu armadura arcana. Lo es hasta que te pongas otra o mueras. Mientras la lleves:\n\n• Sin requisito de Fuerza. Ignoras el requisito de Fuerza de la armadura.\n• Poner y quitar rápido. Te la pones o te la quitas con la acción de utilizar, y nadie puede quitártela contra tu voluntad.\n• Canalizador mágico. Te sirve de canalizador para tus conjuros de artificiero.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Modelo de armadura",
+        "en": "Armor Model"
+      },
+      "description": {
+        "es": "Elige un modelo para tu armadura arcana. Cada uno incluye un arma especial, con la que puedes usar tu modificador por Inteligencia en lugar del de Fuerza o Destreza en las tiradas de ataque y de daño. Puedes cambiar de modelo tras finalizar un descanso corto o largo con herramientas de herrero en la mano.\n\nAcorazado\n• Demoledor de fuerza. Bola de demolición o mazo arcano: arma cuerpo a cuerpo sencilla con la propiedad de alcance que causa 1d10 de daño de fuerza. Si aciertas a una criatura al menos un tamaño menor que tú, puedes empujarla o atraerla hasta 3 m en línea recta.\n• Estatura gigante. Como acción adicional, durante 1 minuto tu alcance aumenta en 1,5 m y, si eras menor, pasas a ser Grande si hay sitio. Puedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas los usos tras finalizar un descanso largo.\n\nGuardián\n• Pulso atronador. Arma cuerpo a cuerpo sencilla que causa 1d8 de daño de trueno. La criatura alcanzada tiene desventaja en las tiradas de ataque contra objetivos que no seas tú hasta el principio de tu siguiente turno.\n• Campo defensivo. Mientras estés maltrecho, puedes usar una acción adicional para obtener tantos puntos de golpe temporales como tu nivel de artificiero. Los pierdes si te quitas la armadura.\n\nInfiltrado\n• Lanzarrayos. Arma a distancia sencilla con alcance 27/90 m que causa 1d6 de daño de relámpago. Una vez en cada uno de tus turnos, al acertar puedes causar 1d6 más.\n• Pasos potenciados. Tu velocidad aumenta en 1,5 m.\n• Campo amortiguador. Tienes ventaja en las pruebas de Destreza (Sigilo). Si la armadura impone desventaja, se anulan entre sí.",
+        "en": ""
+      }
+    },
+    {
+      "level": 5,
+      "name": {
+        "es": "Ataque adicional",
+        "en": "Extra Attack"
+      },
+      "description": {
+        "es": "Cuando realices la acción de atacar en tu turno, puedes hacer dos ataques en lugar de uno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Armero mejorado",
+        "en": "Improved Armorer"
+      },
+      "description": {
+        "es": "Replicar armaduras. Aprendes otro plano de Replicar objeto mágico, que debe ser de la categoría armadura (y solo puedes cambiarlo por otro de armadura). También puedes crear un objeto más con ese rasgo, de esa misma categoría.\n\nArsenal mejorado. Tienes un +1 a las tiradas de ataque y de daño con el arma especial de tu modelo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Armadura perfeccionada",
+        "en": "Perfected Armor"
+      },
+      "description": {
+        "es": "Tu armadura arcana mejora según su modelo.\n\nAcorazado. El demoledor de fuerza causa 2d6 de daño. Con Estatura gigante, tu alcance aumenta en 3 m, puedes hacerte Grande o Enorme, y tienes ventaja en las pruebas y tiradas de salvación de Fuerza.\n\nGuardián. El pulso atronador causa 1d10 de daño. Además, cuando una criatura Enorme o menor que puedas ver termine su turno a 9 m o menos de ti, puedes usar una reacción para obligarla a hacer una tirada de salvación de Fuerza contra tu CD de conjuros. Si la falla, la atraes hasta 7,5 m, y si queda a 1,5 m o menos puedes atacarla cuerpo a cuerpo con un arma como parte de la reacción. Tienes tantos usos como tu modificador por Inteligencia (mínimo uno), que recuperas tras finalizar un descanso largo.\n\nInfiltrado. El lanzarrayos causa 2d6 de daño. La criatura dañada brilla hasta el principio de tu siguiente turno: emite luz tenue en un radio de 1,5 m y tiene desventaja en las tiradas de ataque contra ti. Además, como acción adicional, puedes obtener una velocidad volando igual al doble de tu velocidad hasta el final del turno. Tienes tantos usos como tu modificador por Inteligencia (mínimo uno), que recuperas tras finalizar un descanso largo.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "eberron"
+}

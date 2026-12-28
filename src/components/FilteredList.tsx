@@ -22,7 +22,8 @@ export type ListItem = {
   /** Picture shown at the top of the card. */
   image?: string;
   href: string;
-  filterValues?: Record<string, string>;
+  /** An array matches any of its values. */
+  filterValues?: Record<string, string | string[]>;
 };
 
 type FilterDef = {
@@ -73,7 +74,7 @@ export function FilteredList({
       for (const f of filters) {
         const sel = selected[f.key];
         if (sel && sel !== "all") {
-          if ((item.filterValues?.[f.key] ?? "") !== sel) return false;
+          if (![item.filterValues?.[f.key] ?? ""].flat().includes(sel)) return false;
         }
       }
       return true;

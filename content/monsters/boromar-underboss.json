@@ -1,0 +1,120 @@
+{
+  "id": "monster-boromar-underboss",
+  "slug": "boromar-underboss",
+  "name": {
+    "es": "Subjefe Boromar",
+    "en": "Boromar Underboss"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Humanoide (mediano)",
+    "en": "Humanoid (Halfling)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "104 (19d6 + 38)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 18,
+    "con": 15,
+    "int": 12,
+    "wis": 14,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +5, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Juego de manos +10, Percepción +8, Perspicacia +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Veneno",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, jerga de ladrones, mediano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Escurridizo",
+        "en": "Hustle"
+      },
+      "description": {
+        "es": "El subjefe puede atravesar el espacio de cualquier criatura de un tamaño mayor que el suyo, pero no puede detenerse en él.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El subjefe realiza tres ataques con cualquier combinación de hoja envenenada y arma de fuego arcana.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja envenenada",
+        "en": "Poisoned Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño cortante más 7 (2d6) de daño de veneno, y el objetivo tiene el estado de envenenado hasta el principio del siguiente turno del subjefe. Si ya estaba envenenado, en su lugar sufre 7 (2d6) de daño de veneno adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arma de fuego arcana",
+        "en": "Arcane Firearm"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 9/27 m. Acierto: 26 (4d10 + 4) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Esquiva asombrosa",
+        "en": "Uncanny Dodge"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta al subjefe. Respuesta: el subjefe reduce a la mitad (redondeando hacia abajo) el daño que recibe de ese ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "eberron"
+}

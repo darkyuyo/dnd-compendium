@@ -1,0 +1,112 @@
+{
+  "id": "monster-sivis-scribe",
+  "slug": "sivis-scribe",
+  "name": {
+    "es": "Escriba de Sivis",
+    "en": "Sivis Scribe"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Humanoide (gnomo)",
+    "en": "Humanoid (Gnome)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "56 (16d6)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 15,
+    "con": 10,
+    "int": 16,
+    "wis": 12,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Sab +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +5, Juego de manos +4",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, gnomo y otros tres idiomas",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Palabras de razón",
+        "en": "Words of Reason"
+      },
+      "description": {
+        "es": "Los aliados en una emanación de 3 m que se origina en el escriba tienen ventaja en las tiradas de salvación para evitar los estados de asustado o hechizado o ponerles fin. Este atributo no funciona si el escriba tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El escriba realiza dos ataques de sello explosivo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sello explosivo",
+        "en": "Bursting Sigil"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 18 m a distancia. Acierto: 13 (3d6 + 3) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El escriba lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: armadura de mago (incluido en la CA), entender idiomas, mensaje\n1/día: recado",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Palabra de estasis (recarga 5-6)",
+        "en": "Word of Stasis (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, todas las criaturas en una esfera de 6 m de radio centrada en un punto que el escriba pueda ver a 18 m o menos. Fallo: el objetivo tiene el estado de incapacitado hasta el principio del siguiente turno del escriba. Mientras esté incapacitado de este modo, su velocidad es 0 y no puede aumentar.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

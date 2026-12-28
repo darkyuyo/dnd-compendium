@@ -2,7 +2,7 @@
   "meta": {
     "title": "D&D Compendium",
     "description": "Private reference for your Dungeons & Dragons table",
-    "srdNotice": "Many of the 2024 Monster Manual statistics come from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd and licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/legalcode). They have been adapted to the format of this site."
+    "srdNotice": "Many of the 2024 Monster Manual statistics and magic items, and the Shield spell, come from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd and licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/legalcode). They have been adapted to the format of this site."
   },
   "nav": {
     "home": "Home",
@@ -37,7 +37,10 @@
     "compendium": "Compendium",
     "gear": "Gear",
     "guides": "Guides",
-    "menu": "Menu"
+    "menu": "Menu",
+    "eberron": "Eberron",
+    "dmGuide": "DM’s guide",
+    "magicItems": "Magic items"
   },
   "home": {
     "title": "Table Compendium",
@@ -445,7 +448,11 @@
     "ravenloftShort": "Ravenloft",
     "ravenloftNotice": "Content from Ravenloft: The Horrors Within (gothic horror).",
     "multiversoShort": "Multiverse",
-    "multiversoNotice": "Content from Mordenkainen Presents: Monsters of the Multiverse. Shown in Spanish (from the Spanish edition)."
+    "multiversoNotice": "Content from Mordenkainen Presents: Monsters of the Multiverse. Shown in Spanish (from the Spanish edition).",
+    "dmg2024": "Dungeon Master’s Guide (2024)",
+    "eberron": "Eberron: Forge of the Artificer",
+    "eberronShort": "Eberron",
+    "eberronNotice": "Content from Eberron: Forge of the Artificer. Long texts are shown in Spanish."
   },
   "ravenloft": {
     "title": "Domains of Dread",
@@ -454,5 +461,44 @@
     "domains": "Domains",
     "guides": "DM guides",
     "notice": "Our own summary of Ravenloft: The Horrors Within, in Spanish only. You need the book to run its adventures."
+  },
+  "dmGuide": {
+    "title": "Dungeon Master’s Guide",
+    "subtitle": "Difficulty, encounters, travel, traps, treasure and bastions, ready to look up at the table.",
+    "notice": "Our own summary of the 2024 Dungeon Master’s Guide, for the DM. It doesn’t replace the book. Only available in Spanish."
+  },
+  "eberron": {
+    "title": "Eberron",
+    "subtitle": "Dragonmarks, houses, campaigns and airships.",
+    "notice": "Our own summary of Eberron: Forge of the Artificer. The campaign pages spoil villains and secrets: they are for the DM. Only available in Spanish."
+  },
+  "magicItems": {
+    "title": "Magic items",
+    "subtitle": "Weapons, potions, rings and wonders, with filters by rarity and attunement.",
+    "rarity": "Rarity",
+    "type": "Type",
+    "attunement": "Attunement",
+    "yes": "Required",
+    "no": "Not required",
+    "categories": {
+      "armor": "Armor",
+      "potion": "Potion",
+      "ring": "Ring",
+      "rod": "Rod",
+      "scroll": "Scroll",
+      "staff": "Staff",
+      "wand": "Wand",
+      "weapon": "Weapon",
+      "wondrous": "Wondrous item"
+    },
+    "rarities": {
+      "common": "Common",
+      "uncommon": "Uncommon",
+      "rare": "Rare",
+      "very-rare": "Very rare",
+      "legendary": "Legendary",
+      "artifact": "Artifact",
+      "varies": "Varies"
+    }
   }
 }

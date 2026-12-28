@@ -1,0 +1,120 @@
+{
+  "id": "monster-ghallanda-troubleshooter",
+  "slug": "ghallanda-troubleshooter",
+  "name": {
+    "es": "Solucionador de Ghallanda",
+    "en": "Ghallanda Troubleshooter"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Humanoide (mediano)",
+    "en": "Humanoid (Halfling)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "78 (12d6 + 36)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 16,
+    "con": 17,
+    "int": 13,
+    "wis": 14,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +5, Con +5, Sab +4, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +4, Perspicacia +4, Sigilo +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero, dagas (6)",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, mediano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Escurridizo",
+        "en": "Hustle"
+      },
+      "description": {
+        "es": "El solucionador puede atravesar el espacio de cualquier criatura de un tamaño mayor que el suyo, pero no puede detenerse en él.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El solucionador realiza dos ataques de daga envenenada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga envenenada",
+        "en": "Poisoned Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 6/18 m a distancia. Acierto: 5 (1d4 + 3) de daño perforante, y el objetivo tiene el estado de envenenado hasta el principio del siguiente turno del solucionador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El solucionador lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13):\n1/día cada uno: dormir, sirviente invisible",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Huida veloz",
+        "en": "Nimble Escape"
+      },
+      "description": {
+        "es": "El solucionador realiza las acciones de destrabarse o esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

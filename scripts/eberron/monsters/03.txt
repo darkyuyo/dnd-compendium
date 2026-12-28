@@ -1,0 +1,86 @@
+# Comandante de la Garra Esmeralda | Emerald Claw Commander
+Humanoide | MS | LE
+20 2 12d8+24 | 9 m
+18 11 15 15 12 14 | Con +4, Sab +3
+hab: Atletismo +6, Intimidación +4, Percepción +3
+eq: armadura de placas, escudo, jabalinas (5), mangual
+id: común, enano
+vd: 4
+$ el comandante
+[T]
+Aura de autoridad | Aura of Authority: En una emanación de 9 m que se origina en $, tanto él como sus aliados tienen ventaja en las tiradas de ataque y de salvación, siempre que $ no tenga el estado de incapacitado.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de mangual y jabalina.
+Mangual | Flail: @c +6 1,5: {1d8+4 contundente}, más {2d6 necrótico} si $ está maltrecho, y el objetivo tiene desventaja en su siguiente tirada de ataque antes del principio del siguiente turno de $.
+Jabalina | Javelin: @x +6 1,5 9/36: {1d6+4 perforante}, más {2d6 necrótico} si $ está maltrecho.
+
+# Caballero de la Garra Esmeralda | Emerald Claw Knight
+Humanoide | MS | LE
+18 0 8d8+16 | 9 m
+17 11 14 13 10 13 | Sab +2
+hab: Atletismo +5, Percepción +2
+eq: cota de malla, escudo, jabalinas (5), mangual
+id: común, enano
+vd: 2
+$ el caballero
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de mangual y jabalina.
+Mangual | Flail: @c +5 1,5: {1d8+3 contundente}, más {1d8 necrótico} si $ está maltrecho, y el objetivo tiene desventaja en su siguiente tirada de ataque antes del principio del siguiente turno de $.
+Jabalina | Javelin: @x +5 1,5 9/36: {1d6+3 perforante}, más {1d8 necrótico} si $ está maltrecho.
+
+# Hoja de aguijón de Vulkoor | Vulkoori Stingblade
+Humanoide (elfo) | M | N
+14 4 6d8 | 9 m
+11 15 10 11 12 12 | Des +4
+hab: Percepción +3, Sigilo +4
+res: veneno
+eq: armadura de cuero tachonado, espada corta
+sen: visión en la oscuridad 36 m
+id: común, élfico, gigante
+vd: 1/2
+$ el hoja de aguijón
+[T]
+Linaje feérico | Fey Ancestry: La magia no puede dormir a $.
+[A]
+Hoja de aguijón | Stingblade: @c +4 1,5: {1d6+2 perforante} más {1d4 veneno}.
+Bumerán | Boomerang: @d +4 9/36: {2d4+2 contundente}.
+
+# Sacerdote del veneno de Vulkoor | Vulkoori Venom Priest
+Humanoide (elfo) | M | NE
+15 3 8d8+8 | 9 m
+15 16 12 10 16 13 | Con +3, Sab +5
+hab: Percepción +5, Religión +2, Sigilo +5
+res: veneno
+eq: armadura de cuero tachonado, bastón, símbolo sagrado
+sen: visión en la oscuridad 36 m
+id: común, élfico, gigante
+vd: 2
+$ el sacerdote
+[T]
+Linaje feérico | Fey Ancestry: La magia no puede dormir a $.
+[A]
+Bastón venenoso | Venom Staff: @c +4 1,5: {2d6+2 contundente}, y el objetivo tiene el estado de envenenado hasta el final del siguiente turno de $.
+!CONJ Sab 13 +5: A voluntad: *Dancing Lights*, *Ray of Sickness*, *Thaumaturgy* // 1/día cada uno: *Cure Wounds*, *Hold Person*, *Protection from Poison*
+[B]
+Intensificar veneno | Intensify Poison: Todas las criaturas con el estado de envenenado en una emanación de 9 m que se origina en $ reciben {1d6 veneno}.
+
+# Caminante de las sombras umbragen | Umbragen Shadow Walker
+Humanoide (elfo) | M | N
+14 4 25d8+50 | 9 m
+12 19 14 13 15 20 | Des +8, Sab +6
+hab: Conocimiento arcano +5, Percepción +6, Sigilo +8
+vul: radiante
+sen: visión en la oscuridad 36 m
+id: común, élfico, infracomún
+vd: 9
+$ el caminante de las sombras
+[T]
+Linaje feérico | Fey Ancestry: La magia no puede dormir a $.
+!SOL
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de estallido lóbrego y usa capucha de sombras.
+Estallido lóbrego | Gloom Burst: @x +9 1,5 36: {2d8+5 psíquico}.
+Capucha de sombras | Shadow Cowl: @s Sab 17, una criatura que $ pueda ver a 36 m o menos. Fallo: {4d6 necrótico}, y el objetivo tiene el estado de cegado hasta el principio del siguiente turno de $.
+!CONJ Car 17 nomat: A voluntad: *Minor Illusion*, *Dancing Lights*, *Darkness*
+[B]
+Teletransporte agotador | Draining Teleport: Mientras esté en luz tenue u oscuridad, $ se teletransporta hasta 18 m a un espacio que pueda ver y que también esté en luz tenue u oscuridad. @s Con 17, todas las criaturas en una emanación de 1,5 m que se origina en $ en su espacio de destino. Fallo: {2d8 necrótico}.

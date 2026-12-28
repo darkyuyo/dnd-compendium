@@ -52,6 +52,19 @@ The site footer carries the attribution that the SRD licence requires.
   `<slug>.es.md`, written by hand. They are our own summaries, not the book's text.
   `content:validate` checks their internal links.
 
+## Magic items and Eberron
+
+```bash
+python -X utf8 scripts/magic-items/build.py <SRD_en.pdf> <SRD_es.pdf>   # content/magic-items.json
+python -X utf8 scripts/eberron/build.py      # class, subclasses, species, backgrounds, feats, spells
+python -X utf8 scripts/eberron/monsters.py   # 25 stat blocks
+```
+
+- Items in the SRD 5.2.1 keep its text; the rest are transcribed in `scripts/magic-items/extra`.
+- Fix the `.txt` files in `scripts/eberron/`, not `content/`.
+- `content/dm-guide/` and `content/eberron/` are hand-written summaries in Spanish
+  (`index.json` plus `<slug>.es.md`). `content:validate` checks their links.
+
 ## Coverage checklist
 
 - [ ] Spells

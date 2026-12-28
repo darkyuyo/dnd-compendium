@@ -1,0 +1,109 @@
+{
+  "id": "monster-dreaming-dark-infiltrator",
+  "slug": "dreaming-dark-infiltrator",
+  "name": {
+    "es": "Infiltrador de la Oscuridad Soñadora",
+    "en": "Dreaming Dark Infiltrator"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "104 (16d8 + 32)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 17,
+    "con": 15,
+    "int": 18,
+    "wis": 16,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Int +7, Sab +6, Car +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +6, Perspicacia +6, Sigilo +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Psíquico",
+    "en": ""
+  },
+  "gear": {
+    "es": "Camisa de malla",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, quori; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 9 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El infiltrador realiza tres ataques de hoja mental.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja mental",
+        "en": "Mind Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 9 m a distancia. Acierto: 14 (3d6 + 4) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El infiltrador lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 15):\n3/día: detectar pensamientos\n1/día: estática sináptica",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Maldición mental",
+        "en": "Mind Curse"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 15, una criatura a la que el infiltrador haya acertado con hoja mental este turno. Fallo: el objetivo recibe 14 (4d6) de daño psíquico y queda maldito. Mientras dure la maldición, tiene desventaja en las tiradas de ataque contra el infiltrador, que siempre sabe dónde se encuentra si ambos están en el mismo plano de existencia. La criatura maldita repite la salvación cada vez que finaliza un descanso corto o largo, y pone fin al efecto si la supera. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

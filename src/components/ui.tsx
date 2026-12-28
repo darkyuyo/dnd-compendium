@@ -156,6 +156,8 @@ const SOURCE_ICONS = {
   // ringed planet
   multiverso:
     "M8 3.5a4.5 4.5 0 0 1 4.4 3.6c1.6.3 2.6.9 2.6 1.6 0 1.2-3.1 2.3-7 2.3s-7-1-7-2.3c0-.7 1-1.3 2.6-1.6A4.5 4.5 0 0 1 8 3.5Zm-4.3 6.4A4.5 4.5 0 0 0 8 12.5a4.5 4.5 0 0 0 4.3-2.6c-1.2.3-2.7.5-4.3.5s-3.1-.2-4.3-.5Z",
+  // dragonshard
+  eberron: "M8 1 12.5 6 8 15 3.5 6 8 1Zm0 2.2L5.6 6.2 8 11.2l2.4-5L8 3.2Z",
 } as const;
 
 /** Banner on detail pages for supplement content (Ravenloft, Multiverso…). */

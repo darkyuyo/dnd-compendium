@@ -4,6 +4,7 @@ import {
   getClasses,
   getEquipment,
   getFeats,
+  getMagicItems,
   getMonsters,
   getSpells,
   getSubclasses,
@@ -112,6 +113,13 @@ export async function GET(request: Request) {
       name: t(e.name, locale),
       subtitle: t(e.category, locale),
       href: `/${locale}/equipment/${e.slug}`,
+    }));
+  } else if (kind === "magic-items") {
+    items = (await getMagicItems()).map((i) => ({
+      slug: i.slug,
+      name: t(i.name, locale),
+      subtitle: t(i.type, locale),
+      href: `/${locale}/magic-items/${i.slug}`,
     }));
   } else if (kind === "feats") {
     items = (await getFeats()).map((f) => ({

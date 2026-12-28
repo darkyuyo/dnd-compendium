@@ -1,0 +1,86 @@
+{
+  "id": "subclass-artillero",
+  "slug": "artillero",
+  "name": {
+    "es": "Artillero",
+    "en": "Artillerist"
+  },
+  "classSlug": "artificiero",
+  "className": {
+    "es": "Artificiero",
+    "en": "Artificer"
+  },
+  "description": {
+    "es": "Lanza energía, proyectiles y explosiones.\n\nEl artillero destruye desde lejos con ayuda de un cañón sobrenatural que él mismo construye.",
+    "en": "Destructive power from afar"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Herramientas del oficio",
+        "en": "Tools of the Trade"
+      },
+      "description": {
+        "es": "Armas a distancia. Obtienes competencia con armas a distancia marciales.\n\nCompetencia con herramientas. Obtienes competencia con herramientas de ebanista. Si ya la tenías, elige otras herramientas de artesano.\n\nFabricar varitas. Tardas la mitad del tiempo en fabricar varitas mágicas.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de artillero",
+        "en": "Artillerist Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de artificiero de la lista, tienes siempre preparados esos conjuros:\n\n• Nivel 3: Escudo, Ola atronadora\n• Nivel 5: Rayo abrasador, Hacer añicos\n• Nivel 9: Bola de fuego, Muro de viento\n• Nivel 13: Tormenta de hielo, Muro de fuego\n• Nivel 17: Cono de frío, Muro de fuerza",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Cañón sobrenatural",
+        "en": "Eldritch Cannon"
+      },
+      "description": {
+        "es": "Como acción de magia, con herramientas de herrero o de ebanista, creas un cañón Pequeño o Diminuto en una superficie horizontal, en un espacio sin ocupar a 1,5 m o menos de ti. Decides su aspecto y si lo llevas encima o tiene patas o ruedas. Desaparece a los 0 puntos de golpe, tras 1 hora o si lo despides con una acción de magia.\n\nSolo puedes tener uno. Para volver a crearlo debes finalizar un descanso largo o gastar un espacio de conjuro.\n\nPerfil. CA 18; puntos de golpe iguales a cinco veces tu nivel de artificiero (reparar le restaura 2d6); inmune al daño psíquico y de veneno.\n\nActivar el cañón. Como acción adicional, si estás a 18 m o menos, lo activas con una de estas opciones y puedes moverlo hasta 4,5 m antes o después:\n\n• Lanzallamas. Las criaturas en un cono de 4,5 m hacen una tirada de salvación de Destreza contra tu CD de conjuros. Reciben 2d8 de daño de fuego, o la mitad si la superan. Prende los objetos inflamables que nadie lleve.\n• Balista de fuerza. Haz un ataque de conjuro a distancia desde el cañón contra un objetivo a 36 m o menos. Si aciertas, causa 2d8 de daño de fuerza y, si es una criatura, la empuja hasta 1,5 m.\n• Protector. El cañón y las criaturas que elijas a 3 m o menos de él obtienen 1d8 + tu modificador por Inteligencia (mínimo +1) puntos de golpe temporales.",
+        "en": ""
+      }
+    },
+    {
+      "level": 5,
+      "name": {
+        "es": "Arma de fuego arcana",
+        "en": "Arcane Firearm"
+      },
+      "description": {
+        "es": "Tras finalizar un descanso largo, puedes usar herramientas de ebanista para grabar sellos en un bastón, una vara, una varita o un arma a distancia marcial, que pasa a ser tu arma de fuego arcana hasta que grabes otra.\n\nTe sirve de canalizador para tus conjuros de artificiero. Cuando lances uno con ella, tira 1d8 y súmalo a una de las tiradas de daño del conjuro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Cañón explosivo",
+        "en": "Explosive Cannon"
+      },
+      "description": {
+        "es": "Detonar. Cuando tu cañón reciba daño y estés a 18 m o menos, puedes usar una reacción para hacerlo estallar. Se destruye, y las criaturas a 6 m o menos de él hacen una tirada de salvación de Destreza contra tu CD de conjuros. Reciben 3d10 de daño de fuerza, o la mitad si la superan.\n\nPotencia de fuego. Las tiradas de daño del cañón y los puntos de golpe temporales de Protector aumentan en 1d8.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Posición fortificada",
+        "en": "Fortified Position"
+      },
+      "description": {
+        "es": "Doble potencia de fuego. Puedes tener dos cañones a la vez, crearlos con la misma acción de magia (cada uno con su espacio de conjuro, si hace falta) y activarlos con la misma acción adicional, con la misma opción o con opciones distintas.\n\nCampo resplandeciente. Tus aliados y tú tenéis cobertura media mientras estéis a 3 m o menos de tu cañón.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "eberron"
+}

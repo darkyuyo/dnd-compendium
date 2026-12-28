@@ -1,0 +1,92 @@
+{
+  "id": "monster-daask-raider",
+  "slug": "daask-raider",
+  "name": {
+    "es": "Saqueador de Daask",
+    "en": "Daask Raider"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (gnoll)",
+    "en": "Humanoid (Gnoll)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "33 (6d8 + 6)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 12,
+    "con": 13,
+    "int": 10,
+    "wis": 11,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Fue +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +5, Percepción +2",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, gnoll",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El saqueador tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados se encuentra a 1,5 m o menos de la criatura y no tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Paliza",
+        "en": "Pummel"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 5 (1d4 + 3) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Devolver el golpe",
+        "en": "Smackback"
+      },
+      "description": {
+        "es": "Detonante: una criatura situada a 1,5 m o menos inflige daño al saqueador. Respuesta: el saqueador realiza un ataque de paliza contra esa criatura.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "eberron"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "monster-tarkanan-ruffian",
+  "slug": "tarkanan-ruffian",
+  "name": {
+    "es": "Rufián Tarkanan",
+    "en": "Tarkanan Ruffian"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "32 (5d8 + 10)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 13,
+    "con": 15,
+    "int": 11,
+    "wis": 10,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Des +3, Con +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +3, Percepción +2",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado, lanza",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, jerga de ladrones",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Oleada aberrante",
+        "en": "Aberrant Surge"
+      },
+      "description": {
+        "es": "Cuando el rufián lanza rayo de hechicería, tira 1d8. Si sale par, el rufián obtiene tantos puntos de golpe temporales como el resultado. Si sale impar, una criatura de su elección a 9 m o menos recibe tanto daño de fuerza como el resultado; si no hay ninguna otra criatura al alcance, lo recibe el rufián.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Lanza",
+        "en": "Spear"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +4, alcance 1,5 m o 6/18 m a distancia. Acierto: 6 (1d8 + 2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El rufián lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Constitución como aptitud mágica (CD de salvación de conjuros 12, +4 a acertar con ataques de conjuro):\nA voluntad: taumaturgia\n1/día: rayo de hechicería",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "eberron"
+}

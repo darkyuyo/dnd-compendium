@@ -3327,5 +3327,330 @@
       }
     ],
     "source": "multiverso"
+  },
+  {
+    "id": "species-replicante-eberron",
+    "slug": "replicante-eberron",
+    "name": {
+      "es": "Replicante (Eberron)",
+      "en": "Changeling (Eberron)"
+    },
+    "creatureType": {
+      "es": "Feérico",
+      "en": "Fey"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 0,6 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "De rostro siempre cambiante, los replicantes viven en muchas sociedades sin que nadie los descubra. Vienen del Feywild, y su esencia mudable sigue en ellos aunque nunca lo hayan pisado.\n\nSu forma verdadera es pálida y de rasgos casi borrados, y rara vez la enseñan. Muchos crean personalidades completas, con historia y creencias, para cada aspecto. A veces varios comparten una misma identidad o la heredan en la familia.\n\nVersión de 2024. La de Monstruos del Multiverso se mantiene aparte.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Instintos de replicante",
+          "en": "Changeling Instincts"
+        },
+        "description": {
+          "es": "Obtienes competencia en dos de estas habilidades, a tu elección: Engaño, Interpretación, Intimidación, Perspicacia o Persuasión.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Cambiaformas",
+          "en": "Shape-Shifter"
+        },
+        "description": {
+          "es": "Como acción, cambias tu aspecto y tu voz: color, pelo, sexo, altura y peso, y puedes pasar de Mediano a Pequeño o al revés. Puedes parecer de otra especie jugable, sin que cambien tus estadísticas. No puedes imitar a alguien a quien nunca hayas visto, y la forma debe tener la misma disposición de extremidades. Tu ropa y tu equipo no cambian.\n\nMientras estés transformado, tienes ventaja en las pruebas de Carisma. Conservas la forma hasta que uses una acción para volver a la verdadera.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "eberron"
+  },
+  {
+    "id": "species-cambiante-eberron",
+    "slug": "cambiante-eberron",
+    "name": {
+      "es": "Cambiante (Eberron)",
+      "en": "Shifter (Eberron)"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 0,6 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los cambiantes descienden de personas con licantropía. No pueden transformarse del todo, pero sí acentuar por un momento sus rasgos animales, lo que llaman «cambiar».\n\nSe parecen a los humanos, pero son más ágiles y tienen ojos grandes, orejas puntiagudas, colmillos marcados y vello en casi todo el cuerpo.\n\nVersión de 2024. La de Monstruos del Multiverso se mantiene aparte.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Instintos bestiales",
+          "en": "Bestial Instincts"
+        },
+        "description": {
+          "es": "Obtienes competencia en una de estas habilidades, a tu elección: Acrobacias, Atletismo, Intimidación o Supervivencia.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Cambiar",
+          "en": "Shifting"
+        },
+        "description": {
+          "es": "Como acción adicional, adoptas un aspecto más bestial durante 1 minuto o hasta que lo termines con otra acción adicional. Al cambiar, obtienes tantos puntos de golpe temporales como el doble de tu bonificador por competencia. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.\n\nAdemás, al escoger esta especie eliges uno de estos beneficios:\n\n• Piel de bestia. Obtienes 1d6 puntos de golpe temporales más y, mientras dure, un +1 a la CA.\n• Dientes largos. Al cambiar, y como acción adicional en tus otros turnos mientras dure, puedes hacer un ataque sin armas con los colmillos. Si causa daño, puede ser 1d6 + tu modificador por Fuerza de daño perforante en lugar del normal.\n• Zancada veloz. Tu velocidad aumenta en 3 m. Además, cuando una criatura termine su turno a 1,5 m o menos de ti, puedes usar una reacción para moverte hasta 3 m sin provocar ataques de oportunidad.\n• Caza salvaje. Tienes ventaja en las pruebas de Sabiduría, y ninguna criatura a 9 m o menos de ti puede tener ventaja en las tiradas de ataque contra ti, salvo que estés incapacitado.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "eberron"
+  },
+  {
+    "id": "species-kalashtar",
+    "slug": "kalashtar",
+    "name": {
+      "es": "Kalashtar",
+      "en": "Kalashtar"
+    },
+    "creatureType": {
+      "es": "Aberración",
+      "en": "Aberration"
+    },
+    "size": {
+      "es": "Mediano (entre 1,8 y 2,1 m de altura)",
+      "en": "Medium (about 6–7 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los kalashtar nacieron de la unión entre humanos y espíritus renegados del plano de los sueños, los quori. Parecen humanos de rasgos simétricos y algo angulosos, y sus ojos brillan cuando se concentran o se emocionan.\n\nNo pueden hablar con su espíritu, pero lo sienten como instinto e inspiración, y mientras duermen reviven sus recuerdos. De ese vínculo salen sus dones psiónicos.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Mente dual",
+          "en": "Dual Mind"
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación de Sabiduría y Carisma.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Disciplina mental",
+          "en": "Mental Discipline"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño psíquico.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Enlace mental",
+          "en": "Mind Link"
+        },
+        "description": {
+          "es": "Tienes telepatía con un alcance de 3 m por cada nivel que tengas. Cuando hablas así con una criatura, puedes usar una acción de magia para que ella también pueda hablarte por telepatía durante 1 hora o hasta que uses otra acción de magia para terminarlo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Apartado de los sueños",
+          "en": "Severed from Dreams"
+        },
+        "description": {
+          "es": "No puedes ser objetivo del conjuro ensueño. Además, tras finalizar un descanso largo, obtienes competencia en una habilidad a tu elección hasta tu siguiente descanso largo.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "eberron"
+  },
+  {
+    "id": "species-khoravar",
+    "slug": "khoravar",
+    "name": {
+      "es": "Khoravar",
+      "en": "Khoravar"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 1,8 m de altura) o Pequeño (entre 0,6 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 4–6 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los khoravar descienden a la vez de humanos y elfos. Con los siglos han formado sus propias comunidades en Khorvaire, impulsadas por las casas Lyrandar y Medani. Su nombre significa «hijos de Khorvaire» en élfico, y no les gusta que los llamen semielfos.\n\nMuchos se ven como un puente entre pueblos y acaban siendo bardos, diplomáticos o traductores. A otros les atrae su lejano parentesco feérico y se hacen druidas o brujos.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje feérico",
+          "en": "Fey Ancestry"
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar el estado de hechizado o ponerle fin.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Don feérico",
+          "en": "Fey Gift"
+        },
+        "description": {
+          "es": "Conoces el truco amistad. Tras finalizar un descanso largo, puedes cambiarlo por otro truco de la lista de clérigo, druida o mago. Tu aptitud mágica para él es Inteligencia, Sabiduría o Carisma, a elegir al escoger esta especie.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia al letargo",
+          "en": "Lethargy Resilience"
+        },
+        "description": {
+          "es": "Cuando falles una tirada de salvación para evitar el estado de inconsciente o ponerle fin, puedes superarla. No puedes repetirlo hasta que finalices 1d4 descansos largos.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Versatilidad con habilidades",
+          "en": "Skill Versatility"
+        },
+        "description": {
+          "es": "Obtienes competencia en una habilidad o con unas herramientas a tu elección. Tras finalizar un descanso largo, puedes cambiarla por otra.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "eberron"
+  },
+  {
+    "id": "species-forjado",
+    "slug": "forjado",
+    "name": {
+      "es": "Forjado",
+      "en": "Warforged"
+    },
+    "creatureType": {
+      "es": "Autómata",
+      "en": "Construct"
+    },
+    "size": {
+      "es": "Mediano (entre 1,8 y 2,4 m de altura) o Pequeño (entre 0,9 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 6–8 feet tall) or Small (about 3–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los forjados son seres mecánicos construidos como armas para la Última Guerra. Un avance inesperado los hizo conscientes: son de madera y metal, pero sienten dolor y emociones.\n\nMezclan partes orgánicas y artificiales. Sus músculos son cuerdas parecidas a raíces, sobre un armazón de acero, madera oscura o piedra, con placas que los protegen. Muchos modifican su cuerpo para expresar su individualidad.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Resistencia de autómata",
+          "en": "Construct Resilience"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño de veneno y ventaja en las tiradas de salvación para evitar el estado de envenenado o ponerle fin.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Protección integrada",
+          "en": "Integrated Protection"
+        },
+        "description": {
+          "es": "Tienes un +1 a la CA. Además, nadie puede quitarte la armadura contra tu voluntad mientras vivas.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Descanso del centinela",
+          "en": "Sentry's Rest"
+        },
+        "description": {
+          "es": "No necesitas dormir, y la magia no puede dormirte. Finalizas un descanso largo en 6 horas si las pasas inmóvil e inactivo. Pareces inerte, pero sigues consciente.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Diseño especializado",
+          "en": "Specialized Design"
+        },
+        "description": {
+          "es": "Obtienes competencia en una habilidad y con unas herramientas a tu elección.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Incansable",
+          "en": "Tireless"
+        },
+        "description": {
+          "es": "No ganas niveles de cansancio por deshidratación, desnutrición o asfixia.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "eberron"
   }
 ]

@@ -4,7 +4,8 @@ import { Link } from "@/i18n/navigation";
 import { getClasses, getSpellBySlug } from "@/lib/content";
 import { t, isMissingTranslation } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
-import { Badge, DetailPage, StatGrid } from "@/components/ui";
+import { sourceNotice, sourceShort } from "@/lib/sources";
+import { Badge, DetailPage, SourceBadge, SourceNotice, StatGrid } from "@/components/ui";
 import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -19,6 +20,7 @@ const CLASS_SLUG: Record<string, string> = {
   ranger: "explorador",
   paladin: "paladin",
   warlock: "brujo",
+  artificer: "artificiero",
 };
 
 export default async function SpellDetailPage({ params }: Props) {
@@ -49,9 +51,12 @@ export default async function SpellDetailPage({ params }: Props) {
       badge={
         missing ? (
           <Badge tone="warning">{messages("common.missingTranslation")}</Badge>
-        ) : null
+        ) : (
+          <SourceBadge source={spell.source} label={sourceShort(messages, spell.source)} />
+        )
       }
     >
+      <SourceNotice source={spell.source} text={sourceNotice(messages, spell.source)} />
       {concentration || ritual ? (
         <div className="flex flex-wrap gap-2">
           {concentration ? (

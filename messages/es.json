@@ -2,7 +2,7 @@
   "meta": {
     "title": "Compendio D&D",
     "description": "Referencia privada para tu mesa de Dungeons & Dragons",
-    "srdNotice": "Las estadísticas de monstruos del Manual de Monstruos 2024 proceden en gran parte del System Reference Document 5.2.1 («SRD 5.2.1») de Wizards of the Coast LLC, disponible en https://www.dndbeyond.com/srd y con licencia Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Se han adaptado al formato de este sitio."
+    "srdNotice": "Las estadísticas de monstruos del Manual de Monstruos 2024, los objetos mágicos y el conjuro Escudo proceden en gran parte del System Reference Document 5.2.1 («SRD 5.2.1») de Wizards of the Coast LLC, disponible en https://www.dndbeyond.com/srd y con licencia Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Se han adaptado al formato de este sitio."
   },
   "nav": {
     "home": "Inicio",
@@ -37,7 +37,10 @@
     "compendium": "Compendio",
     "gear": "Equipo",
     "guides": "Guías",
-    "menu": "Menú"
+    "menu": "Menú",
+    "eberron": "Eberron",
+    "dmGuide": "Guía del DM",
+    "magicItems": "Objetos mágicos"
   },
   "home": {
     "title": "Compendio de la mesa",
@@ -445,7 +448,11 @@
     "ravenloftShort": "Ravenloft",
     "ravenloftNotice": "Contenido de Ravenloft: The Horrors Within (horror gótico). Traducción no oficial al español.",
     "multiversoShort": "Multiverso",
-    "multiversoNotice": "Contenido de Monstruos del Multiverso (Mordenkainen presenta). Texto de la edición en español, extraído del PDF."
+    "multiversoNotice": "Contenido de Monstruos del Multiverso (Mordenkainen presenta). Texto de la edición en español, extraído del PDF.",
+    "dmg2024": "Guía del Dungeon Master (2024)",
+    "eberron": "Eberron: Forge of the Artificer",
+    "eberronShort": "Eberron",
+    "eberronNotice": "Contenido de Eberron: Forge of the Artificer. Traducción no oficial al español."
   },
   "ravenloft": {
     "title": "Dominios del Terror",
@@ -454,5 +461,44 @@
     "domains": "Dominios",
     "guides": "Guías para el DM",
     "notice": "Resumen propio de Ravenloft: The Horrors Within. Para dirigir las aventuras necesitas el libro."
+  },
+  "dmGuide": {
+    "title": "Guía del Dungeon Master",
+    "subtitle": "Dificultades, encuentros, viajes, trampas, tesoro y bastiones, listos para consultar en la mesa.",
+    "notice": "Resumen propio de la Guía del Dungeon Master de 2024, pensado para el DM. No sustituye al libro."
+  },
+  "eberron": {
+    "title": "Eberron",
+    "subtitle": "Marcas del dragón, casas, campañas y aeronaves.",
+    "notice": "Resumen propio de Eberron: Forge of the Artificer. Las páginas de campaña destripan villanos y secretos: son para el DM."
+  },
+  "magicItems": {
+    "title": "Objetos mágicos",
+    "subtitle": "Armas, pociones, anillos y maravillas, con filtros por rareza y sintonización.",
+    "rarity": "Rareza",
+    "type": "Tipo",
+    "attunement": "Sintonización",
+    "yes": "Requiere",
+    "no": "No requiere",
+    "categories": {
+      "armor": "Armadura",
+      "potion": "Poción",
+      "ring": "Anillo",
+      "rod": "Cetro",
+      "scroll": "Pergamino",
+      "staff": "Bastón",
+      "wand": "Varita",
+      "weapon": "Arma",
+      "wondrous": "Objeto maravilloso"
+    },
+    "rarities": {
+      "common": "Común",
+      "uncommon": "Infrecuente",
+      "rare": "Raro",
+      "very-rare": "Muy raro",
+      "legendary": "Legendario",
+      "artifact": "Artefacto",
+      "varies": "Variable"
+    }
   }
 }
