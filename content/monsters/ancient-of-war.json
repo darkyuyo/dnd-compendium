@@ -1,0 +1,119 @@
+{
+  "id": "monster-ancient-of-war",
+  "slug": "ancient-of-war",
+  "name": {
+    "es": "Ancestro de guerra",
+    "en": "Ancient of War"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 18,
+  "hitPoints": "200 (16d12 + 96)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 14,
+    "con": 22,
+    "int": 12,
+    "wis": 18,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Sab +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Naturaleza +6, Supervivencia +9",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Contundente, perforante",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, darnassiano, druídico",
+    "en": ""
+  },
+  "senses": {
+    "es": "Sentir vibraciones 18 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "El ancestro inflige el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El ancestro hace tres ataques, con Golpe o Arrojar relámpago en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +13, alcance 3 m. Acierto: 34 (4d12 + 8) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arrojar relámpago",
+        "en": "Hurl Lightning"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +9, alcance 150 m. Acierto: 37 (6d10 + 4) de daño de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Furia de la naturaleza (recarga 5-6)",
+        "en": "Nature’s Fury (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 17, cada criatura en un cilindro de 3 m de radio y 12 m de altura que se origina en un punto que el ancestro pueda ver a 60 m o menos. Fallo: 27 (5d10) de daño perforante más 55 (10d10) de daño de relámpago, y el objetivo tiene los estados de cegado y ensordecido hasta el principio del siguiente turno del ancestro. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

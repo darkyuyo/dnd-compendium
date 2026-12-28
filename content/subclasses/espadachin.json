@@ -1,0 +1,75 @@
+{
+  "id": "subclass-espadachin",
+  "slug": "espadachin",
+  "name": {
+    "es": "Espadachín",
+    "en": "Swashbuckler"
+  },
+  "classSlug": "picaro",
+  "className": {
+    "es": "Pícaro",
+    "en": "Rogue"
+  },
+  "description": {
+    "es": "Entra en combate con garbo y agilidad.\n\nEl espadachín se centra en el arte de la espada: rapidez, elegancia y encanto. Destaca en el combate singular y convierte cada duelo en un espectáculo.",
+    "en": "Glide into melee with panache and agility"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Juego de pies",
+        "en": "Fancy Footwork"
+      },
+      "description": {
+        "es": "Si en tu turno haces una tirada de ataque cuerpo a cuerpo contra una criatura, esta no puede hacer ataques de oportunidad contra ti durante el resto de ese turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Audacia libertina",
+        "en": "Rakish Audacity"
+      },
+      "description": {
+        "es": "Cuando tires iniciativa, puedes sumar tu modificador por Carisma.\n\nAdemás, no necesitas ventaja en la tirada de ataque para usar Ataque furtivo contra una criatura si estás a 1,5 m o menos de ella, no hay ninguna otra criatura a 1,5 m o menos de ti y no tienes desventaja en la tirada. El resto de reglas de Ataque furtivo siguen aplicándose.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Garbo",
+        "en": "Panache"
+      },
+      "description": {
+        "es": "Añade estos efectos a tus opciones de Golpe astuto:\n\nProvocar (coste: 1d6). El objetivo debe superar una tirada de salvación de Sabiduría o, hasta el final de su siguiente turno, tiene desventaja en las tiradas de ataque contra otros objetivos que no seas tú y no puede hacer ataques de oportunidad contra ellos.\n\nDeslumbrar (coste: 3d6). Cada criatura que elijas a 9 m o menos de ti debe superar una tirada de salvación de Sabiduría o queda hechizada hasta el final de tu siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 13,
+      "name": {
+        "es": "Golpes gallardos",
+        "en": "Dashing Strikes"
+      },
+      "description": {
+        "es": "Añade estos efectos a tus opciones de Golpe astuto:\n\nVigorizar (coste: 2d6). Elige a una criatura que puedas ver a 9 m o menos de ti. Hasta el final de su siguiente turno, cada vez que haga una tirada de ataque o de salvación, puede tirar 1d6 y sumarlo.\n\nGuardia (coste: 2d6). Tira 1d6. Hasta el principio de tu siguiente turno, tienes ese bonificador a la CA.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Maestro duelista",
+        "en": "Master Duelist"
+      },
+      "description": {
+        "es": "Justo después de usar Ataque furtivo, puedes hacer otro ataque contra el mismo objetivo si estás a 1,5 m o menos de él y no hay ninguna otra criatura a 1,5 m o menos de ti.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "monster-voidcaller",
+  "slug": "voidcaller",
+  "name": {
+    "es": "Llamador del Vacío",
+    "en": "Voidcaller"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "49 (9d8 + 9)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 12,
+    "con": 13,
+    "int": 14,
+    "wis": 12,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Sab +3",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico; agotado, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, eredun, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El llamador del Vacío tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El llamador del Vacío hace dos ataques de Ráfaga del Vacío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ráfaga del Vacío",
+        "en": "Void Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 27 m a distancia. Acierto: 7 (1d6 + 4) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Resistencia reactiva (3/día)",
+        "en": "Reactive Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Detonante: el llamador del Vacío recibe daño de ácido, frío, fuego, fuerza, necrótico, psíquico, radiante, relámpago o trueno. Respuesta: el llamador del Vacío obtiene inmunidad a ese tipo de daño (también contra el ataque que lo ha detonado) hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

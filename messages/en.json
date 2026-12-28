@@ -42,6 +42,7 @@
     "faerun": "Faerûn",
     "arcana": "Arcana",
     "heroes": "Heroes of Faerûn",
+    "warcraft": "World of Warcraft",
     "dmGuide": "DM’s guide",
     "magicItems": "Magic items"
   },
@@ -464,7 +465,10 @@
     "arcanaNotice": "Content from Arcana Unleashed. Long texts are shown in Spanish.",
     "heroes": "Forgotten Realms: Heroes of Faerûn",
     "heroesShort": "Heroes of Faerûn",
-    "heroesNotice": "Content from Forgotten Realms: Heroes of Faerûn. Long texts are shown in Spanish."
+    "heroesNotice": "Content from Forgotten Realms: Heroes of Faerûn. Long texts are shown in Spanish.",
+    "warcraft": "D&D: World of Warcraft",
+    "warcraftShort": "Warcraft",
+    "warcraftNotice": "Content from D&D: World of Warcraft. Long texts are shown in Spanish."
   },
   "ravenloft": {
     "title": "Domains of Dread",
@@ -498,6 +502,11 @@
     "title": "Heroes of Faerûn",
     "subtitle": "The Forgotten Realms for players: history, regions, gods, circle magic, factions and catalog.",
     "notice": "Our own summary of Forgotten Realms: Heroes of Faerûn, for players. It doesn’t replace the book. Only available in Spanish."
+  },
+  "warcraft": {
+    "title": "World of Warcraft",
+    "subtitle": "Azeroth in D&D: classes, origins, professions, factions, regions and dungeons.",
+    "notice": "Our own summary of D&D: World of Warcraft. The conflicts and dungeons page spoils villains and secrets: it is for the DM. Only available in Spanish."
   },
   "magicItems": {
     "title": "Magic items",

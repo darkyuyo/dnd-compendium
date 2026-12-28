@@ -1,0 +1,130 @@
+{
+  "id": "monster-bloodmage-thalnos",
+  "slug": "bloodmage-thalnos",
+  "name": {
+    "es": "Mago sangriento Thalnos",
+    "en": "Bloodmage Thalnos"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "153 (18d8 + 72)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 8,
+    "con": 18,
+    "int": 20,
+    "wis": 14,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Des +3, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +9, Percepción +6",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Frío, necrótico, veneno; agotado, asustado, envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Bastón",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (2/día)",
+        "en": "Legendary Resistance (2/Day)"
+      },
+      "description": {
+        "es": "Thalnos puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Thalnos hace tres ataques de Descarga de las Sombras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga de las Sombras",
+        "en": "Shadow Bolt"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 36 m a distancia. Acierto: 21 (3d10 + 5) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Llamas divinas (1/día)",
+        "en": "Divine Flames (1/Day)"
+      },
+      "description": {
+        "es": "Thalnos lanza golpe flamígero, utilizando la Inteligencia como aptitud mágica (CD de salvación 17).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vendaval de espíritus (recarga 5-6)",
+        "en": "Spirit Gale (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 17, cada criatura en una esfera de 3 m de radio centrada en un punto que Thalnos pueda ver a 18 m o menos. Fallo: 27 (6d8) de daño necrótico, y el objetivo tiene el estado de apresado hasta el principio del siguiente turno de Thalnos. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora (3/día)",
+        "en": "Protective Magic (3/Day)"
+      },
+      "description": {
+        "es": "Thalnos lanza contrahechizo o escudo en respuesta al detonante del conjuro, utilizando la misma aptitud mágica que Llamas divinas.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

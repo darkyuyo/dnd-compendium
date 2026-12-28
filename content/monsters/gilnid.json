@@ -1,0 +1,116 @@
+{
+  "id": "monster-gilnid",
+  "slug": "gilnid",
+  "name": {
+    "es": "Gilnid",
+    "en": "Gilnid"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (trasgo)",
+    "en": "Humanoid (Goblinoid)"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "90 (12d8 + 36)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 16,
+    "int": 19,
+    "wis": 7,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Con +5, Int +6, Sab +0",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +2, Percepción +0, Sigilo +4",
+    "en": ""
+  },
+  "gear": {
+    "es": "Camisa de malla, maza",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, goblin, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Gilnid hace dos ataques de Maza abrasadora. Puede sustituir un ataque por un uso de Lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Maza abrasadora",
+        "en": "Searing Mace"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño contundente más 3 (1d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Gilnid lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 14):\n1/día cada uno: fuego feérico, grasa, calentar metal",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Reparar prototipo",
+        "en": "Repair Prototype"
+      },
+      "description": {
+        "es": "Gilnid devuelve 13 (3d8) puntos de golpe a un autómata a 1,5 m o menos.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Redirigir ataque",
+        "en": "Redirect Attack"
+      },
+      "description": {
+        "es": "Detonante: una criatura que Gilnid pueda ver hace una tirada de ataque contra él. Respuesta: Gilnid elige a un aliado Pequeño o Mediano a 1,5 m o menos. Ambos intercambian sus posiciones, y el aliado pasa a ser el objetivo del ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

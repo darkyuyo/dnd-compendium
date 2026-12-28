@@ -1,0 +1,156 @@
+{
+  "id": "monster-red-dragonflight-dragon",
+  "slug": "red-dragonflight-dragon",
+  "name": {
+    "es": "Dragón del vuelo rojo",
+    "en": "Red Dragonflight Dragon"
+  },
+  "size": {
+    "es": "Gargantuesco o Enorme",
+    "en": "Gargantuan or Huge"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 21,
+  "hitPoints": "296 (16d20 + 128)",
+  "initiative": "+16 (26)",
+  "speed": {
+    "es": "12 m, trepar 12 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 14,
+    "con": 27,
+    "int": 18,
+    "wis": 18,
+    "cha": 25
+  },
+  "savingThrows": {
+    "es": "Des +9, Sab +11",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +18, Sigilo +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, orco y otros dos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 28",
+    "en": ""
+  },
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar orden imperiosa (versión de nivel 2).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +16, alcance 4,5 m. Acierto: 30 (6d6 + 9) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego arrasador (recarga 5-6)",
+        "en": "Razing Fire Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 23, cada criatura en un cono de 27 m. Fallo: 70 (20d6) de daño de fuego. Éxito: la mitad del daño. Fallo o éxito: las plantas no mágicas del cono quedan calcinadas y vuelven a crecer al triple de su ritmo normal, más abundantes que antes.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 22):\nA voluntad: orden imperiosa (versión de nivel 2), detectar el bien y el mal, cambiar de forma (solo forma de bestia o humanoide, sin obtener puntos de golpe temporales y sin necesitar concentración ni puntos de golpe temporales para mantenerlo)\n1/día: golpe flamígero (versión de nivel 8)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rugido atronador",
+        "en": "Bellowing Roar"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 23, cada criatura en un cubo de 9 m que se origina en el dragón. Fallo: 22 (5d8) de daño de trueno, y la criatura es empujada 3 m para alejarla del dragón. Éxito: solo la mitad del daño. Fallo o éxito: El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y hace un ataque de Desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Llama renovadora",
+        "en": "Renewing Flame"
+      },
+      "description": {
+        "es": "El dragón exhala un chorro de fuego vivificante que no quema. Cada criatura en una línea de 27 m de largo y 3 m de ancho obtiene 21 (6d6) puntos de golpe temporales, y el dragón pone fin en ellas a uno de estos estados, a su elección: cegado, ensordecido, envenenado o paralizado. El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

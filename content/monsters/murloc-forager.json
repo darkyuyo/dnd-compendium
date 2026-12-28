@@ -1,0 +1,105 @@
+{
+  "id": "monster-murloc-forager",
+  "slug": "murloc-forager",
+  "name": {
+    "es": "Múrloc recolector",
+    "en": "Murloc Forager"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "32 (5d8 + 10)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, nadar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 14,
+    "con": 14,
+    "int": 11,
+    "wis": 16,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Des +4, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Naturaleza +2, Supervivencia +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": ""
+  },
+  "languages": {
+    "es": "Nerglish",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 9 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El múrloc puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El múrloc hace dos ataques de Hoja dentada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja dentada",
+        "en": "Jagged Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ráfaga fría",
+        "en": "Cold Burst"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 13, una criatura que el múrloc pueda ver a 6 m o menos. Fallo: 8 (2d4 + 3) de daño de frío. Si el objetivo es una criatura Grande o más pequeña, es empujado 3 m en línea recta para alejarlo del múrloc y tiene el estado de derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

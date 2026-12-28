@@ -1,0 +1,245 @@
+# Abominación | Abomination
+Autómata | H | NE
+14 5 16d12+64 | 12 m
+21 13 18 8 12 10 |
+inm: relámpago, veneno; agotado, asustado, envenenado, hechizado, paralizado, petrificado
+sen: visión en la oscuridad 18 m
+id: común, orco, renegado
+vd: 12
+$ la abominación
+[T]
+Cadáver pestilente | Reeking Corpse: $$ desprende un aura de podredumbre tóxica en una emanación de 6 m. @s Con 16, cualquier criatura que empiece su turno en la emanación. Fallo: {4d6 veneno}.
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Cuchilla y un ataque de Aplastar. Puede sustituir cualquiera de ellos por un ataque de Arrojar carne.
+Cuchilla | Cleaver: @c +9 3: {3d10+5 cortante} más {2d6 necrótico}.
+Aplastar | Crush: @c +9 3: {3d10+5 contundente}. %G Grande 13 por uno de sus dos brazos y, mientras siga agarrado, también el estado de apresado.
+Arrojar carne | Throw Flesh: @d +9 36: {2d8+5 contundente} más {2d6 necrótico}. %D Grande
+[B]
+Consumir vida | Consume Life: @s Con 16, una criatura agarrada por $. Fallo: {2d10 necrótico}. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico recibido, y $ recupera esa misma cantidad de puntos de golpe.
+
+# Alleria Brisaveloz | Alleria Windrunner
+Humanoide (elfo) | M | NG
+19 20 51d8+204 | 9 m
+17 23 19 16 22 18 | Des +13, Int +10, Sab +13, Car +11
+hab: Arcanos +10, Percepción +20, Supervivencia +13
+res: necrótico, radiante, veneno
+sen: visión en la oscuridad 36 m (la oscuridad mágica no la impide)
+id: común, darnassiano, thalassiano
+vd: 21
+$ Alleria
+[T]
+!RL 4/día
+Susurros del Vacío | Whispers of the Void: $$ proyecta un aura en una emanación de 3 m mientras no tenga el estado de incapacitada. @s Int 21, cualquier enemigo que empiece su turno en el aura. Fallo: {3d6 psíquico}, y el objetivo tiene el estado de asustado hasta el principio de su siguiente turno.
+[A]
+Ataque múltiple | Multiattack: $$ hace cuatro ataques, con Daga del Vacío o Arco de Brisaveloz en cualquier combinación.
+Daga del Vacío | Void Dagger: @x +13 1,5 6/18: {2d4+6 perforante} más {4d6 necrótico}.
+Arco de Brisaveloz | Windrunner’s Bow: @d +13 45/180: {2d8+6 perforante} más {3d10 necrótico}.
+Abrazo de la nada (recarga 5-6) | Grasp of Emptiness (Recharge 5–6): @s Int 21, cada criatura en una esfera de 9 m de radio centrada en un punto que $ pueda ver a 36 m o menos. Fallo: {10d10 psíquico}. Hasta el final de su siguiente turno, la velocidad del objetivo se reduce a la mitad, no puede llevar a cabo reacciones y en su turno solo puede llevar a cabo una acción o una acción adicional, no ambas. Éxito: solo la mitad del daño.
+[B]
+Sigilo del Vacío | Void Stealth: Mientras está en luz tenue u oscuridad, $ puede teletransportarse hasta 18 m a un espacio sin ocupar que pueda ver y que también esté en luz tenue u oscuridad. Después tiene el estado de invisible hasta el principio de su siguiente turno.
+[R]
+Grieta espacial | Spatial Rift: Detonante: una tirada de ataque acierta a $. Respuesta: $ reduce a la mitad (redondeando hacia abajo) el daño que recibe de ese ataque y se teletransporta a un espacio sin ocupar que pueda ver a 9 m o menos.
+
+# Ancestro de guerra | Ancient of War
+Planta | H | N
+18 7 16d12+96 | 9 m
+26 14 22 12 18 11 | Sab +9
+hab: Naturaleza +6, Supervivencia +9
+vul: fuego
+res: contundente, perforante
+sen: sentir vibraciones 18 m
+id: común, darnassiano, druídico
+vd: 14
+$ el ancestro
+[T]
+!ASEDIO
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques, con Golpe o Arrojar relámpago en cualquier combinación.
+Golpe | Slam: @c +13 3: {4d12+8 contundente}.
+Arrojar relámpago | Hurl Lightning: @d +9 150: {6d10+4 relámpago}.
+Furia de la naturaleza (recarga 5-6) | Nature’s Fury (Recharge 5–6): @s Des 17, cada criatura en un cilindro de 3 m de radio y 12 m de altura que se origina en un punto que $ pueda ver a 60 m o menos. Fallo: {5d10 perforante} más {10d10 relámpago}, y el objetivo tiene los estados de cegado y ensordecido hasta el principio del siguiente turno de $. Éxito: solo la mitad del daño.
+
+# Anduin Wrynn | Anduin Wrynn
+Humanoide (clérigo, humano) | M | LG
+18 15 41d8+164 | 9 m
+20 16 18 17 21 19 | Des +9, Con +10, Sab +11, Car +10
+hab: Medicina +11, Percepción +17, Perspicacia +11, Religión +9
+res: radiante
+eq: armadura de placas, Shalamayne, símbolo sagrado
+id: común, enano
+vd: 20
+$ Anduin
+[T]
+!RL 4/día
+[A]
+Ataque múltiple | Multiattack: $$ hace cuatro ataques, con Shalamayne o Fuego Sagrado en cualquier combinación.
+Shalamayne | Shalamayne: @c +14 1,5: {2d10+8 cortante} más {2d12 fuerza}.
+Fuego Sagrado | Holy Fire: @d +11 36: {3d10 fuego} más {3d10 radiante}.
+Andanada radiante (recarga 5-6) | Radiant Volley (Recharge 5–6): $$ desata una oleada de energía radiante en una emanación de 18 m y devuelve {7d12} puntos de golpe a sí mismo o a un aliado de la emanación que pueda ver. @s Des 19, cada enemigo en la emanación. Fallo: {7d12 radiante}. ½
+!CONJ Sab 19: A voluntad: *Light*, *Thaumaturgy* // 2/día cada uno: *Daylight*, *Dispel Evil and Good*, *Zone of Truth* // 1/día cada uno: *Raise Dead*, *Sunburst*
+[B]
+Ayuda divina | Divine Aid: $$ lanza *Bless*, *Dispel Magic* o *Greater Restoration* usando la misma aptitud mágica que para su lanzamiento de conjuros.
+[R]
+Palabra de poder, escudo | Power Word, Shield: Detonante: una tirada de ataque acierta a $. Respuesta: $ obtiene 25 puntos de golpe temporales.
+
+# Cría del vuelo negro | Black Dragonflight Whelp
+Dragón | M | NE
+16 6 22d8+66 | 9 m, trepar 9 m, volar 18 m
+19 14 17 11 11 15 | Des +6, Sab +4
+hab: Engaño +6, Percepción +8, Sigilo +6
+res: fuego
+sen: visión ciega 3 m, visión en la oscuridad 18 m
+id: común, dracónico, orco
+vd: 9
+$ la cría
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar.
+Desgarrar | Rend: @c +8 1,5: {4d6+4 perforante}.
+Aliento de magma (recarga 5-6) | Magma Breath (Recharge 5–6): @s Des 15, cada criatura en un cono de 4,5 m. Fallo: {6d8 fuego} más {6d8 contundente}. ½
+
+# Draco del vuelo negro | Black Dragonflight Drake
+Dragón | L | NE
+19 12 22d10+154 | 12 m, trepar 12 m, volar 24 m
+26 14 24 15 15 22 | Des +7, Sab +7
+hab: Engaño +11, Percepción +12, Sigilo +7
+res: fuego
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: común, dracónico, orco
+vd: 16
+$ el draco
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Heat Metal* (versión de nivel 7).
+Desgarrar | Rend: @c +13 3: {7d6+8 perforante}.
+Aliento de magma (recarga 5-6) | Magma Breath (Recharge 5–6): @s Des 20, cada criatura en un cono de 18 m. Fallo: {10d6 fuego} más {10d6 contundente}. ½
+!CONJ Car 19 nomat: A voluntad: *Heat Metal* (versión de nivel 7), *Stone Shape*
+
+# Dragón del vuelo negro | Black Dragonflight Dragon
+Dragón | GH | NE
+21 16 19d20+152 | 12 m, trepar 12 m, volar 24 m
+29 14 27 18 18 25 | Des +9, Sab +11
+hab: Engaño +14, Percepción +18, Sigilo +9
+res: fuego
+sen: visión ciega 18 m, visión en la oscuridad 36 m
+id: común, dracónico, orco y otros dos
+vd: 22
+$ el dragón
+[T]
+!RL 4/día
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Heat Metal* (versión de nivel 8).
+Desgarrar | Rend: @c +16 4,5: {7d6+9 perforante}.
+Aliento de magma (recarga 5-6) | Magma Breath (Recharge 5–6): @s Des 23, cada criatura en un cono de 27 m. Fallo: {10d6 fuego} más {10d6 contundente}. ½
+!CONJ Car 22 nomat: A voluntad: *Heat Metal* (versión de nivel 8), *Shapechange* (solo forma de bestia o humanoide, sin obtener puntos de golpe temporales y sin necesitar concentración ni puntos de golpe temporales para mantenerlo), *Stone Shape* // 1/día: *Incendiary Cloud*
+[L3]
+Abalanzarse | Pounce: $$ se mueve hasta la mitad de su velocidad y hace un ataque de Desgarrar.
+Erupción piroclástica | Pyroclastic Eruption: @s Des 22, cada criatura en un cilindro de 3 m de radio y 18 m de altura centrado en un punto del suelo que $ pueda ver a 36 m o menos. Fallo: {3d6 fuego} más {3d6 contundente}, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño. Fallo o éxito: %1x Además, el suelo de la zona se funde durante 1 minuto: es terreno difícil, y cualquier criatura que termine su turno en él empieza a arder.
+
+# Cría del vuelo azul | Blue Dragonflight Whelp
+Dragón | M | N
+16 5 16d8+48 | 9 m, excavar 4,5 m, nadar 9 m, volar 18 m
+19 14 17 15 11 11 | Des +5, Sab +3
+hab: Arcanos +8, Percepción +6, Sigilo +5
+res: frío
+sen: visión ciega 3 m, visión en la oscuridad 18 m
+id: común, dracónico, orco
+vd: 7
+$ la cría
+[T]
+Caminar por el hielo | Ice Walk: $$ puede moverse y trepar por superficies heladas sin tener que hacer pruebas de característica. Además, desplazarse por terreno difícil compuesto de nieve o hielo no le cuesta movimiento adicional.
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar.
+Desgarrar | Rend: @c +7 1,5: {4d6+4 perforante}.
+Aliento congelahechizos (recarga 5-6) | Spellfreeze Breath (Recharge 5–6): @s Con 14, cada criatura en un cono de 4,5 m. Fallo: {9d6 frío}, y el objetivo no puede lanzar conjuros ni llevar a cabo la acción de magia hasta el principio del siguiente turno de $. Éxito: solo la mitad del daño.
+
+# Draco del vuelo azul | Blue Dragonflight Drake
+Dragón | L | N
+19 12 15d10+105 | 12 m, excavar 9 m, nadar 12 m, volar 24 m
+26 14 24 22 15 15 | Des +7, Sab +7
+hab: Arcanos +16, Percepción +12, Sigilo +7
+res: frío
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: común, dracónico, orco
+vd: 13
+$ el draco
+[T]
+Caminar por el hielo | Ice Walk: $$ puede moverse y trepar por superficies heladas sin tener que hacer pruebas de característica. Además, desplazarse por terreno difícil compuesto de nieve o hielo no le cuesta movimiento adicional.
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Ice Storm*.
+Desgarrar | Rend: @c +13 3: {7d6+8 perforante}.
+!CONJ Int 19 nomat: A voluntad: *Ice Storm*, *Major Image* // 1/día cada uno: *Scrying*, *Wall of Ice* (versión de nivel 8)
+Aliento congelahechizos (recarga 5-6) | Spellfreeze Breath (Recharge 5–6): @s Con 20, cada criatura en un cono de 18 m. Fallo: {17d6 frío}, y el objetivo no puede lanzar conjuros ni llevar a cabo la acción de magia hasta el principio del siguiente turno de $. Éxito: solo la mitad del daño.
+
+# Dragón del vuelo azul | Blue Dragonflight Dragon
+Dragón | GH | N
+21 14 16d20+128 | 12 m, excavar 12 m, nadar 12 m, volar 24 m
+29 14 27 25 18 18 | Des +8, Sab +10
+hab: Arcanos +19, Percepción +16, Sigilo +8
+res: frío
+sen: visión ciega 18 m, visión en la oscuridad 36 m
+id: común, dracónico, orco y otros dos
+vd: 20
+$ el dragón
+[T]
+Caminar por el hielo | Ice Walk: $$ puede moverse y trepar por superficies heladas sin tener que hacer pruebas de característica. Además, desplazarse por terreno difícil compuesto de nieve o hielo no le cuesta movimiento adicional.
+!RL 4/día
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Ice Storm*.
+Desgarrar | Rend: @c +15 4,5: {5d6+9 perforante}.
+!CONJ Int 21 nomat: A voluntad: *Fog Cloud*, *Ice Storm*, *Major Image*, *Shapechange* (solo forma de bestia o humanoide, sin obtener puntos de golpe temporales y sin necesitar concentración ni puntos de golpe temporales para mantenerlo) // 1/día cada uno: *Legend Lore*, *Magic Mouth*, *Scrying*, *Sending*, *Wall of Ice* (versión de nivel 8)
+Aliento congelahechizos (recarga 5-6) | Spellfreeze Breath (Recharge 5–6): @s Con 22, cada criatura en un cono de 27 m. Fallo: {17d6 frío}, y el objetivo no puede lanzar conjuros ni llevar a cabo la acción de magia hasta el principio del siguiente turno de $. Éxito: solo la mitad del daño.
+[L3]
+Disipar | Dispel: $$ lanza *Dispel Magic* usando la misma aptitud mágica que para su lanzamiento de conjuros. Si el objetivo es una criatura, recibe {5d6 fuerza} por cada conjuro activo al que se ponga fin. %1x
+Abalanzarse | Pounce: $$ se mueve hasta la mitad de su velocidad y hace un ataque de Desgarrar.
+
+# Cría del vuelo bronce | Bronze Dragonflight Whelp
+Dragón | M | LN
+17 6 23d8+69 | 9 m, excavar 4,5 m, volar 18 m
+19 14 17 11 15 11 | Des +6, Sab +6
+hab: Historia +8, Percepción +10, Sigilo +6
+res: fuego
+sen: visión ciega 3 m, visión en la oscuridad 18 m
+id: común, dracónico, orco
+vd: 10
+$ la cría
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar.
+Desgarrar | Rend: @c +8 1,5: {6d6+4 perforante}.
+Aliento de arena abrasadora (recarga 5-6) | Superheated Sand Breath (Recharge 5–6): @s Des 15, cada criatura en un cono de 4,5 m. Fallo: {7d6 fuego} más {7d6 cortante}. ½
+
+# Draco del vuelo bronce | Bronze Dragonflight Drake
+Dragón | L | LN
+20 14 22d10+154 | 12 m, excavar 9 m, volar 24 m
+26 14 24 15 22 15 | Des +8, Sab +12
+hab: Historia +14, Percepción +18, Sigilo +8
+res: fuego
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: común, dracónico, orco
+vd: 17
+$ el draco
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Slow*.
+Desgarrar | Rend: @c +14 3: {9d6+8 perforante}.
+!CONJ Sab 20 nomat: A voluntad: *Augury*, *Slow* // 1/día cada uno: *Divination*, *Legend Lore*, *Scrying*
+Aliento de arena abrasadora (recarga 5-6) | Superheated Sand Breath (Recharge 5–6): @s Des 21, cada criatura en un cono de 18 m. Fallo: {11d6 fuego} más {11d6 cortante}. ½
+
+# Dragón del vuelo bronce | Bronze Dragonflight Dragon
+Dragón | GH | LN
+22 16 20d20+160 | 12 m, excavar 12 m, volar 24 m
+29 14 27 18 25 18 | Des +9, Sab +14
+hab: Historia +18, Percepción +21, Sigilo +9
+res: fuego
+sen: visión ciega 18 m, visión en la oscuridad 36 m
+id: común, dracónico, orco y otros dos
+vd: 23
+$ el dragón
+[T]
+!RL 4/día
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Slow*.
+Desgarrar | Rend: @c +16 4,5: {9d6+9 perforante}.
+!CONJ Sab 22 nomat: A voluntad: *Augury*, *Shapechange* (solo forma de bestia o humanoide, sin obtener puntos de golpe temporales y sin necesitar concentración ni puntos de golpe temporales para mantenerlo), *Slow* // 2/día cada uno: *Divination*, *Legend Lore*, *Scrying* // 1/día: *Time Stop*
+Aliento de arena abrasadora (recarga 5-6) | Superheated Sand Breath (Recharge 5–6): @s Des 23, cada criatura en un cono de 27 m. Fallo: {11d6 fuego} más {11d6 cortante}. ½
+[L3]
+Abalanzarse | Pounce: $$ se mueve hasta la mitad de su velocidad y hace un ataque de Desgarrar.
+Arenas del tiempo | Sands of Time: $$ crea un torbellino de arena mágica. @s Des 22, cada criatura en un cilindro de 3 m de radio y 9 m de altura que se origina en un punto que $ pueda ver a 36 m o menos. Fallo: {6d4 cortante}, y el objetivo obtiene 1 nivel de agotamiento. Mientras tenga algún nivel de agotamiento, el objetivo parece 3d10 años mayor. Éxito: solo la mitad del daño. Fallo o éxito: %1x
+Lanza de luz | Spear of Light: $$ lanza *Guiding Bolt* (versión de nivel 8) usando la misma aptitud mágica que para su lanzamiento de conjuros (+14 a acertar con ataques de conjuro). %1x

@@ -1,0 +1,105 @@
+{
+  "id": "monster-naga-myrmidon",
+  "slug": "naga-myrmidon",
+  "name": {
+    "es": "Naga mirmidón",
+    "en": "Naga Myrmidon"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "112 (15d10 + 30)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 16,
+    "con": 15,
+    "int": 12,
+    "wis": 15,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Fue +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": ""
+  },
+  "gear": {
+    "es": "Tridente",
+    "en": ""
+  },
+  "languages": {
+    "es": "Darnassiano, nazja",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El naga hace tres ataques de Hoja oceánica o dos ataques de Tridente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja oceánica",
+        "en": "Ocean Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tridente",
+        "en": "Trident"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 6/18 m a distancia. Acierto: 13 (2d8 + 4) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, el naga tira de él hasta 4,5 m en línea recta hacia sí, y el objetivo tiene el estado de derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Interponerse",
+        "en": "Interpose"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta a una criatura a 1,5 m o menos del naga. Respuesta: el naga y esa criatura intercambian sus posiciones, y el ataque pasa a tener como objetivo al naga.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

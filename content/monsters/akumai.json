@@ -1,0 +1,190 @@
+{
+  "id": "monster-akumai",
+  "slug": "akumai",
+  "name": {
+    "es": "Aku’mai",
+    "en": "Aku’mai"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "149 (13d12 + 65)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "12 m, nadar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 16,
+    "con": 20,
+    "int": 6,
+    "wis": 10,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Sab +3, Car +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +7, Intimidación +7, Percepción +3",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico, psíquico, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, aturdido, cegado, ensordecido, hechizado, inconsciente",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende todos los idiomas, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aguantar la respiración",
+        "en": "Hold Breath"
+      },
+      "description": {
+        "es": "Aku’mai puede aguantar la respiración durante 1 hora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (1/día)",
+        "en": "Legendary Resistance (1/Day)"
+      },
+      "description": {
+        "es": "Aku’mai puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cabezas reactivas",
+        "en": "Reactive Heads"
+      },
+      "description": {
+        "es": "Por cada cabeza de Aku’mai a partir de la segunda, obtiene una reacción adicional que solo puede usar para hacer ataques de oportunidad.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar el Vacío (2/día)",
+        "en": "Tearing the Void (2/Day)"
+      },
+      "description": {
+        "es": "Aku’mai tiene tres cabezas. Si sus puntos de golpe fueran a reducirse a 0, vuelven en su lugar a 149, recarga su Bilis cáustica, recupera los usos gastados de Resistencia legendaria y muere una de las cabezas que le quedan. Además, durante 1 hora puede usar las acciones míticas indicadas abajo. Los personajes obtienen otros 3900 PX por derrotar a Aku’mai tras la primera vez que se activa este atributo y otros 3900 PX tras la segunda (11 700 PX en total).",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Aku’mai hace tantos ataques de Mordisco como cabezas tenga.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 9 (1d10 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bilis cáustica (recarga 5-6)",
+        "en": "Caustic Bile (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 16, cada criatura en una esfera de 6 m de radio centrada en un punto que Aku’mai pueda ver a 9 m o menos. Fallo: 9 (2d8) de daño de ácido, y 4 (1d8) de daño de ácido al final de su siguiente turno. Éxito: solo la mitad del daño inicial.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Aku’mai puede emplear un uso para llevar a cabo una de las siguientes acciones. Aku’mai recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Aku’mai hace un ataque de Mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sacudir la caverna",
+        "en": "Quake Cavern"
+      },
+      "description": {
+        "es": "Aku’mai hace temblar la tierra y caer rocas. Tirada de salvación de Destreza: CD 16, cada criatura a 9 m o menos de Aku’mai. Fallo: 9 (2d8) de daño contundente, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño. Fallo o éxito: Aku’mai no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cuerpo del Vacío (acción mítica)",
+        "en": "Void Body (Mythic Action)"
+      },
+      "description": {
+        "es": "Disponible desde la primera activación de Desgarrar el Vacío. Del cuerpo de Aku’mai surge un tentáculo espectral. Tirada de salvación de Constitución: CD 16, una criatura que Aku’mai pueda ver a 9 m o menos. Fallo: 3 (1d6) de daño necrótico, y el objetivo obtiene 1 nivel de agotamiento.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Canción de Ny’alotha (acción mítica)",
+        "en": "Song of Ny’alotha (Mythic Action)"
+      },
+      "description": {
+        "es": "Disponible desde la segunda activación de Desgarrar el Vacío. Tirada de salvación de Sabiduría: CD 12, una criatura que Aku’mai pueda ver a 18 m o menos. Fallo: el objetivo tiene el estado de inconsciente hasta el final de su siguiente turno; el efecto termina antes si recibe daño o si una criatura a 1,5 m o menos usa una acción para despertarlo. Fallo o éxito: Aku’mai no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "subclass-senda-del-guardian-espiritual",
+  "slug": "senda-del-guardian-espiritual",
+  "name": {
+    "es": "Senda del Guardián Espiritual",
+    "en": "Path of the Spiritual Guardian"
+  },
+  "classSlug": "barbaro",
+  "className": {
+    "es": "Bárbaro",
+    "en": "Barbarian"
+  },
+  "description": {
+    "es": "Invoca a los espíritus para que te ayuden en combate.\n\nEs la senda del chamán de mejora. Llama a espíritus de la naturaleza, de los antepasados o de los elementos para que lo guíen y lo protejan. Si juegas como chamán, a nivel 3 obtienes además el rasgo Tótems en lugar de Conocimiento primigenio (consulta las páginas de Warcraft).",
+    "en": "Call on the spirits for combat aid"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Protectores espirituales",
+        "en": "Spiritual Protectors"
+      },
+      "description": {
+        "es": "Mientras tu Furia esté activa, cuando aciertes a una criatura con un arma o un ataque sin armas, los espíritus le causan uno de estos efectos a tu elección:\n\nDistraer. Hasta el principio de tu siguiente turno, el objetivo tiene desventaja en las tiradas de ataque contra objetivos que no seáis tú u otro bárbaro con este rasgo.\n\nEntorpecer. Puedes activar la propiedad de maestría Ralentizar además de otra propiedad de maestría que uses con esa arma.\n\nGolpear. El objetivo recibe 1d4 de daño adicional de frío, de fuego o de relámpago, a tu elección.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Escudo espiritual",
+        "en": "Spirit Shield"
+      },
+      "description": {
+        "es": "Mientras tu Furia esté activa, cuando otra criatura que puedas ver a 9 m o menos de ti reciba daño, puedes usar una reacción para reducirlo. Tira tantos d6 como tu bonificador de daño por Furia y resta el total.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Consultar a los espíritus",
+        "en": "Consult the Spirits"
+      },
+      "description": {
+        "es": "Puedes lanzar augurio o clarividencia sin gastar un espacio de conjuro ni usar componentes materiales. Con esta versión de clarividencia no creas un sensor esférico, sino que uno de tus espíritus aparece, invisible, en el lugar elegido. Sabiduría es tu aptitud mágica para estos conjuros.\n\nUna vez lanzado cualquiera de los dos así, no puedes repetir este rasgo hasta que finalices un descanso corto o largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Furia de los espíritus",
+        "en": "Spirits' Fury"
+      },
+      "description": {
+        "es": "Cuando hagas una tirada de ataque con un arma cuerpo a cuerpo como parte de la acción de atacar y saques de 18 a 20 en el d20, puedes hacer una tirada de ataque adicional con la misma arma como parte de esa acción. Una vez usado este rasgo, no puedes repetirlo hasta el principio de tu siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

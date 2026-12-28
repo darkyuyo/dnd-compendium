@@ -1,0 +1,97 @@
+{
+  "id": "monster-pustulant-monstrosity",
+  "slug": "pustulant-monstrosity",
+  "name": {
+    "es": "Monstruosidad pustulenta",
+    "en": "Pustulant Monstrosity"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 9,
+  "hitPoints": "57 (6d10 + 24)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 8,
+    "con": 19,
+    "int": 3,
+    "wis": 8,
+    "cha": 5
+  },
+  "immunities": {
+    "es": "Veneno; agotado, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende común y gigante, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Pústulas pestilentes",
+        "en": "Pestilent Pustules"
+      },
+      "description": {
+        "es": "Una criatura que acierte a la monstruosidad con una tirada de ataque cuerpo a cuerpo recibe 3 (1d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fortaleza de muerto viviente",
+        "en": "Undead Fortitude"
+      },
+      "description": {
+        "es": "Si el daño reduce a 0 los puntos de golpe de la monstruosidad, hará una tirada de salvación de Constitución (CD 5 más el daño sufrido), siempre que el daño no sea radiante o proceda de un crítico. Si la supera, se queda con 1 punto de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 8 (1d8 + 4) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Escupir plaga",
+        "en": "Spit Plague"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, una criatura que la monstruosidad pueda ver a 9 m o menos. Fallo: 3 (1d6) de daño de veneno, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

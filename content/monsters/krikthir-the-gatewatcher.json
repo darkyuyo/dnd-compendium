@@ -1,0 +1,210 @@
+{
+  "id": "monster-krikthir-the-gatewatcher",
+  "slug": "krikthir-the-gatewatcher",
+  "name": {
+    "es": "Krik’thir el Vigía de las Puertas",
+    "en": "Krik’thir the Gatewatcher"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "231 (22d12 + 88)",
+  "initiative": "+14 (24)",
+  "speed": {
+    "es": "12 m, trepar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 26,
+    "con": 19,
+    "int": 12,
+    "wis": 22,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Con +10, Int +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Historia +7, Percepción +12",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agotado, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, nerubiano, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 22",
+    "en": ""
+  },
+  "challengeRating": "17",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Krik’thir puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atacar en manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "Krik’thir tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados se encuentra a 1,5 m o menos de la criatura y no tiene el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "Krik’thir puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fortaleza de muerto viviente",
+        "en": "Undead Fortitude"
+      },
+      "description": {
+        "es": "Si el daño reduce a 0 los puntos de golpe de Krik’thir, hará una tirada de salvación de Constitución (CD 5 más el daño sufrido), siempre que el daño no sea radiante o proceda de un crítico. Si la supera, se queda con 1 punto de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Caminar por telarañas",
+        "en": "Web Walker"
+      },
+      "description": {
+        "es": "Krik’thir ignora todas las restricciones de movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Krik’thir hace un ataque de Mordisco y dos ataques de Garra. Puede sustituir un ataque de Garra por un uso de Telaraña mental.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 3 m. Acierto: 13 (1d10 + 8) de daño perforante más 11 (2d10) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 3 m. Acierto: 19 (2d10 + 8) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Telaraña mental",
+        "en": "Mind Web"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 20, una criatura a 18 m o menos. Fallo: 27 (5d10) de daño psíquico, y el objetivo tiene el estado de aturdido. Krik’thir mantiene la concentración en esta aptitud, y el estado termina cuando la pierde. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sacrificio",
+        "en": "Sacrifice"
+      },
+      "description": {
+        "es": "Krik’thir elige a un aliado muerto viviente a 18 m o menos, que muere. Si su VD era 10 o más, Krik’thir recupera 115 (11d12 + 44) puntos de golpe y obtiene resistencia a todo el daño hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Krik’thir puede emplear un uso para llevar a cabo una de las siguientes acciones. Krik’thir recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Retirada cobarde",
+        "en": "Craven Retreat"
+      },
+      "description": {
+        "es": "Krik’thir se mueve hasta su velocidad y después usa Sacrificio. Krik’thir no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Maldición de fatiga",
+        "en": "Curse of Fatigue"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 20, cada criatura en una emanación de 3 m que se origina en Krik’thir. Fallo: 14 (4d6) de daño necrótico, y el objetivo queda maldito hasta que Krik’thir muera. Mientras lo esté, solo puede llevar a cabo en su turno una acción o una acción adicional, no ambas, y no puede llevar a cabo reacciones.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arremetida",
+        "en": "Lunge"
+      },
+      "description": {
+        "es": "Krik’thir se mueve hasta la mitad de su velocidad, hace un ataque de Garra y puede volver a moverse hasta la mitad de su velocidad.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

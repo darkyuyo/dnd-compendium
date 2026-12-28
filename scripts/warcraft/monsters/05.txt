@@ -1,0 +1,21 @@
+# Mecazancudo | Mechanostrider
+Autómata | L | U
+13 2 4d10+12 | 18 m
+14 15 16 2 9 6 |
+inm: veneno; agotado, envenenado
+vd: 1/2
+$ el mecazancudo
+[A]
+Picotazo | Peck: @c +4 1,5: {2d4+2 perforante}.
+
+# Tortuga dragón de Pandaria | Pandarian Dragon Turtle
+Bestia | L | U
+17 1 4d10+8 | 9 m, nadar 18 m
+16 12 15 2 12 9 |
+sen: visión en la oscuridad 18 m
+vd: 1/2
+$ la tortuga
+[T]
+!ANF
+[A]
+Mordisco | Bite: @c +5 1,5: {1d8+3 perforante}. %G Grande 13.

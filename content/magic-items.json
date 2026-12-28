@@ -132,6 +132,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-agonia-de-escarcha",
+    "slug": "agonia-de-escarcha",
+    "name": {
+      "es": "Agonía de Escarcha",
+      "en": "Frostmourne"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (espadón), artefacto (requiere sintonización)",
+      "en": "Weapon (Greatsword), Artifact (Requires Attunement)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Una hoja gélida cubierta de runas de dominación. El Carcelero, uno de los señores de las Tierras Sombrías, quiso someter Azeroth con ella. Arthas Menethil perdió el alma al empuñarla y acabó convertido en el Rey Exánime.\n\n• Arma mágica — tienes un +3 a las tiradas de ataque y daño. Causa 2d12 de daño de frío adicional. Cuando reduces con ella a una criatura a 0 puntos de golpe, muere y su alma queda atrapada en la espada: no puede volver a la vida hasta que Agonía de Escarcha sea destruida.\n\n• Peón del Rey Exánime — mientras estés sintonizado, el Rey Exánime ve por tus ojos, oye por tus oídos y se comunica contigo por telepatía a cualquier distancia, incluso entre planos.\n\n• Profecía de Agonía de Escarcha — al sintonizarte, tu tipo de criatura pasa a ser muerto viviente y tu alineamiento, neutral malvado. Los cambios permanecen aunque termine la sintonización.\n\n• Aura retorcida — si eres paladín, los muertos vivientes que elijas en tu Aura de protección (salvo tú) tienen ventaja en las tiradas de ataque y de salvación, y tus aliados en ella tienen inmunidad al daño de frío.\n\n• Propiedades aleatorias — 1 propiedad beneficiosa mayor, 1 perjudicial menor y 1 perjudicial mayor.\n\n• Destruirla — se hace añicos si su portador muere a manos de Crematoria. Solo el Tallarruna que la forjó puede rehacerla con los fragmentos.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-agudizador-mental",
     "slug": "agudizador-mental",
     "name": {
@@ -1568,6 +1590,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-armadura-del-juicio",
+    "slug": "armadura-del-juicio",
+    "name": {
+      "es": "Armadura del Juicio",
+      "en": "Judgment Armor"
+    },
+    "category": "armor",
+    "type": {
+      "es": "Armadura (de placas), legendaria",
+      "en": "Armor (Plate), Legendary"
+    },
+    "rarity": [
+      "legendary"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Mientras la lleves, estás bajo los efectos de detectar el bien y el mal y protección contra el bien y el mal, sin necesidad de concentración. Si eres paladín, el segundo se extiende a las criaturas que elijas en tu Aura de protección.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-armadura-demoniaca",
     "slug": "armadura-demoniaca",
     "name": {
@@ -1698,6 +1742,28 @@
       "en": "While you wear these light shoes, you can move up, down, and across vertical surfaces and along ceilings, while leaving your hands free. You have a Climb Speed equal to your Speed. However, the slippers don’t allow you to move this way on a slippery surface, such as one covered by ice or oil."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-baculo-de-vida-de-la-guarida-de-la-telarana",
+    "slug": "baculo-de-vida-de-la-guarida-de-la-telarana",
+    "name": {
+      "es": "Báculo de vida de la Guarida de la Telaraña",
+      "en": "Life-Staff of the Web Lair"
+    },
+    "category": "staff",
+    "type": {
+      "es": "Bastón, legendario (requiere sintonización)",
+      "en": "Staff, Legendary (Requires Attunement)"
+    },
+    "rarity": [
+      "legendary"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Este bastón tiene 8 cargas y recupera 1d6 + 2 cada día al amanecer. Si gastas la última, tira 1d20: con un 1 se deshace en un enjambre de arañas inofensivas y queda destruido.\n\n• Gracia arácnida — mientras estés sintonizado, puedes moverte por superficies verticales y techos sin usar las manos y tienes una velocidad trepando igual a tu velocidad. Ignoras las restricciones de movimiento de las telarañas y conoces la ubicación de quienes toquen la misma que tú.\n\n• Telaraña — mientras lo sostengas, puedes gastar 1 carga para lanzar telaraña (CD de salvación 18).\n\n• Seda vampírica — mientras lo sostengas, puedes usar una acción adicional y 1 carga para que una criatura en la zona de tu telaraña haga una tirada de salvación de Constitución CD 18, con desventaja si la telaraña la tiene apresada. Recibe 4d10 de daño necrótico si la falla, o la mitad si la supera. En ambos casos, recuperas la mitad del daño causado.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-bandas-de-hierro",
@@ -2140,6 +2206,28 @@
       "en": "This staff has 50 charges and can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. While you hold it, you gain a +2 bonus to spell attack rolls.\n\nSpell Absorption. While holding the staff, you have Advantage on saving throws against spells. In addition, you can take a Reaction when another creature casts a spell that targets only you. If you do, the staff absorbs the magic of the spell, canceling its effect and gaining a number of charges equal to the absorbed spell’s level. However, if doing so brings the staff’s total number of charges above 50, the staff explodes as if you activated its Retributive Strike (see below).\n\nSpells. While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.\n\n• Arcane Lock 0\n\n• Conjure Elemental 7\n\n• Detect Magic 0\n\n• Dispel Magic 3\n\n• Enlarge/Reduce 0\n\n• Fireball (level 7 version) 7\n\n• Flaming Sphere 2\n\n• Ice Storm 4\n\n• Invisibility 2\n\n• Knock 2\n\n• Light 0\n\n• Lightning Bolt (level 7 version) 7\n\n• Mage Hand 0\n\n• Passwall 5\n\n• Plane Shift 7\n\n• Protection from Evil and Good 0\n\n• Telekinesis 5\n\n• Wall of Fire 4\n\n• Web 2\n\nRegaining Charges. The staff regains 4d6 + 2 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 20, the staff regains 1d12 + 1 charges.\n\nRetributive Strike. You can take a Magic action to break the staff over your knee or against a solid surface. The staff is destroyed and releases its magic in an explosion that fills a 30-foot Emanation originating from itself. You have a 50 percent chance to instantly travel to a random plane of existence, avoiding the explosion. If you fail to avoid the effect, you take Force damage equal to 16 times the number of charges in the staff. Each other creature in the area makes a DC 17 Dexterity saving throw. On a failed save, a creature takes Force damage equal to 6 times the number of charges in the staff. On a successful save, a creature takes half as much damage."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-baston-de-luz-y-sombra",
+    "slug": "baston-de-luz-y-sombra",
+    "name": {
+      "es": "Bastón de luz y sombra",
+      "en": "Staff of Light and Shadow"
+    },
+    "category": "staff",
+    "type": {
+      "es": "Bastón, legendario (requiere sintonización por parte de un clérigo)",
+      "en": "Staff, Legendary (Requires Attunement by a Cleric)"
+    },
+    "rarity": [
+      "legendary"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Tiene dos formas: una sombría, llamada Anatema, y otra sagrada, llamada Bendición. Mientras estés sintonizado, puedes cambiar de una a otra al amanecer.\n\n• Anatema — tienes resistencia al daño necrótico. Además, mientras lo sostengas, cuando lances un conjuro de nigromancia de nivel 1 a 5 que vaya a gastar un espacio, puedes tirar 1d6: si el resultado supera el nivel del conjuro, el espacio no se gasta.\n\n• Bendición — tienes resistencia al daño radiante. Además, mientras lo sostengas, los conjuros con los que devuelvas puntos de golpe cuentan como lanzados con un espacio de un nivel superior.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-baston-de-marchitamiento",
@@ -2869,6 +2957,28 @@
     "source": "arcana"
   },
   {
+    "id": "magic-cables-de-arranque-goblin",
+    "slug": "cables-de-arranque-goblin",
+    "name": {
+      "es": "Cables de arranque goblin",
+      "en": "Goblin Jumper Cables"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente",
+      "en": "Wondrous Item, Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Con una acción de magia, conectas los cables a una criatura muerta para intentar revivirla. Haz una prueba de Inteligencia (Conocimiento arcano) CD 15 con herramientas de manitas. Si la superas, la criatura revive con 1 punto de golpe, siempre que lleve muerta 1 minuto como máximo y no muriera de vieja. Si la fallas, recibes 2d6 de daño de relámpago.\n\nNo pueden volver a usarse hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-caldero-del-renacimiento",
     "slug": "caldero-del-renacimiento",
     "name": {
@@ -3397,6 +3507,28 @@
     "source": "arcana"
   },
   {
+    "id": "magic-colmillo-oscuro",
+    "slug": "colmillo-oscuro",
+    "name": {
+      "es": "Colmillo Oscuro",
+      "en": "Shadowfang"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (espada larga), rara",
+      "en": "Weapon (Longsword), Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Tienes un +1 a las tiradas de ataque y daño con esta arma mágica.\n\n• Marca del huargen — parece un arma corriente, pero bajo el cielo nocturno le brotan pelo y colmillos en la guarda. Así transformada, causa 2d6 de daño necrótico adicional. Vuelve a la normalidad al amanecer o si se lleva a un interior.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-contundente",
     "slug": "contundente",
     "name": {
@@ -3441,6 +3573,28 @@
     "source": "faerun"
   },
   {
+    "id": "magic-corona-del-rey-ogro",
+    "slug": "corona-del-rey-ogro",
+    "name": {
+      "es": "Corona del rey ogro",
+      "en": "Crown of the Ogre King"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, muy raro (requiere sintonización)",
+      "en": "Wondrous Item, Very Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Mientras lleves la corona, puedes usar una acción de magia para soltar un eructo descomunal que se oye a 90 m. Cada criatura en un cono de 6 m hace una tirada de salvación de Fuerza CD 17. Si la falla, es empujada hasta 6 m para alejarla de ti y queda derribada.\n\n• Maldición — al sintonizarte quedas maldito hasta que seas objetivo de levantar maldición o una magia similar; quitarte la corona no basta. Mientras dure, tienes mucha más hambre de lo normal, pierdes los modales en la mesa y necesitas el triple de comida al día.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-cota-de-escamas-de-dragon",
     "slug": "cota-de-escamas-de-dragon",
     "name": {
@@ -3483,6 +3637,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-crematoria",
+    "slug": "crematoria",
+    "name": {
+      "es": "Crematoria",
+      "en": "Ashbringer"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (espadón), artefacto (requiere sintonización por parte de un paladín)",
+      "en": "Weapon (Greatsword), Artifact (Requires Attunement by a Paladin)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "El rey Magni Barbabronce la forjó en el Gran Yunque de Forjaz y la imbuyó de Luz Sagrada para la familia Mograine. Se corrompió cuando Renault Mograine mató con ella a su padre, y volvió a su forma verdadera cuando su hermano Darion se la entregó a Tirion Vadín.\n\n• Arma mágica — tienes un +3 a las tiradas de ataque y daño. Causa 1d10 de daño de fuego adicional, o 3d10 si el objetivo es un muerto viviente.\n\n• Estados — está en su estado verdadero o en su estado corrupto. El DM puede cambiarlo cuando su portador cometa con ella un acto legendario de heroísmo o de maldad.\n\n• Robar vida (solo corrupta) — cada vez que reduces con ella a una criatura a 0 puntos de golpe, obtienes 20 puntos de golpe temporales.\n\n• Estela de cenizas (solo verdadera) — cuando reduces con ella a una criatura a 0 puntos de golpe, puedes hacer que el cadáver estalle en ceniza ardiente. Cada criatura que elijas en una emanación de 3 m alrededor del objetivo debe superar una tirada de salvación de Constitución CD 18 o queda cegada hasta el final de su siguiente turno.\n\n• Consciencia — Inteligencia 14, Sabiduría 17 y Carisma 17. Es legal buena en su estado verdadero y legal malvada en el corrupto. Oye y tiene visión en la oscuridad hasta 36 m, se comunica por telepatía con su portador y habla común y enano.\n\n• Personalidad — su voz son susurros débiles e intermitentes. Verdadera, quiere servir a la Luz y reducir a cenizas lo impío; corrupta, quiere socavar la fe en la Luz y destruir a los justos. Entra en conflicto con quien no comparta la meta de su estado actual.\n\n• Propiedades aleatorias — 1 propiedad beneficiosa menor, 1 beneficiosa mayor y 1 perjudicial menor.\n\n• Destruirla — solo puede hacerlo su creador, Magni Barbabronce, golpeándola contra el Gran Yunque de Forjaz.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-cristal-de-calimemnon",
@@ -3727,6 +3903,28 @@
       "en": "You can take a Magic action to blow this horn. In response, warrior spirits from the plane of Ysgard appear in unoccupied spaces within 60 feet of you. Each spirit uses the Berserker stat block and returns to Ysgard after 1 hour or when it drops to 0 Hit Points. The spirits look like living, breathing warriors, and they have Immunity to the Charmed and Frightened conditions. Once you use the horn, it can’t be used again until 7 days have passed.\n\nFour types of Horn of Valhalla are known to exist, each made of a different metal. The horn’s type determines how many spirits it summons, as well as the requirement for its use. The GM chooses the horn’s type or determines it randomly by rolling on the following table.\n\nIf you blow the horn without meeting its requirement, the summoned spirits attack you. If you meet the requirement, they are Friendly to you and your allies and follow your commands.\n\n• 01–40 — Horn Type: Silver; Spirits: 2; Requirement: None\n\n• 41–75 — Horn Type: Brass; Spirits: 3; Requirement: Proficiency with all Simple weapons\n\n• 76–90 — Horn Type: Bronze; Spirits: 4; Requirement: Training with all Medium armor\n\n• 91–00 — Horn Type: Iron; Spirits: 5; Requirement: Proficiency with all Martial weapons"
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-cuero-defias",
+    "slug": "cuero-defias",
+    "name": {
+      "es": "Cuero Defias",
+      "en": "Defias Leather"
+    },
+    "category": "armor",
+    "type": {
+      "es": "Armadura (de cuero), rara",
+      "en": "Armor (Leather), Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "La élite de la Hermandad Defias la lleva en honor de los canteros que la fundaron.\n\n• Camuflaje de cantero — mientras la lleves, tienes ventaja en las pruebas de Destreza (Sigilo) para esconderte tras objetos y estructuras de piedra.\n\n• Fusión con la piedra — puedes lanzar fundirse con la piedra con la armadura. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-cuero-tachonado-encantado",
@@ -4079,6 +4277,50 @@
       "en": "When you drink this potion, you are cured of all magical contagions. In addition, the following conditions end on you: Blinded, Deafened, Paralyzed, and Poisoned.\n\nThe clear, red liquid has tiny bubbles of light in it."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-elixir-de-sangre-de-trol",
+    "slug": "elixir-de-sangre-de-trol",
+    "name": {
+      "es": "Elixir de sangre de trol",
+      "en": "Troll's Blood Elixir"
+    },
+    "category": "potion",
+    "type": {
+      "es": "Poción, rareza variable",
+      "en": "Potion, Rarity Varies"
+    },
+    "rarity": [
+      "varies"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Al beberlo, recuperas puntos de golpe según su rareza. Durante 1 minuto, vuelves a recuperar esa cantidad al principio de cada uno de tus turnos si tienes al menos 1 punto de golpe. Es verde, espeso y se hace con hierbas, no con trols.\n\n• Elixir de sangre de trol — infrecuente; 2 puntos de golpe.\n\n• Elixir de sangre de trol mayor — raro; 4 puntos de golpe.\n\n• Elixir de sangre de trol superior — muy raro; 6 puntos de golpe.\n\n• Elixir de sangre de trol supremo — legendario; 8 puntos de golpe.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
+    "id": "magic-elixir-de-tragonublo",
+    "slug": "elixir-de-tragonublo",
+    "name": {
+      "es": "Elixir de Tragonublo",
+      "en": "Noggenfogger Elixir"
+    },
+    "category": "potion",
+    "type": {
+      "es": "Poción, rara",
+      "en": "Potion, Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "La inventó Marin Tragonublo, príncipe mercante del cártel Bonvapor, y sus efectos son imprevisibles. Al beberla, tira 1d6.\n\n• 1-2 — adoptas aspecto de esqueleto durante 1d4 horas y no necesitas respirar.\n\n• 3-4 — obtienes el efecto de reducir del conjuro agrandar/reducir durante 1d4 horas, sin concentración.\n\n• 5-6 — durante 10 minutos, desciendes a 18 m por asalto cuando caes y no recibes daño por caída.\n\nBeber varios de estos elixires no obliga a tirar por mezclar pociones. Es verde y deja un tacto aceitoso en la boca.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-escarabajo-protector",
@@ -4677,6 +4919,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-estatuilla-de-poder-maravilloso-pantera-enjoyada",
+    "slug": "estatuilla-de-poder-maravilloso-pantera-enjoyada",
+    "name": {
+      "es": "Estatuilla de poder maravilloso (pantera enjoyada)",
+      "en": "Figurine of Wondrous Power (Jeweled Panther)"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro",
+      "en": "Wondrous Item, Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Esta estatuilla de jade, ónice, rubí, zafiro o piedra solar sigue las reglas de las demás estatuillas de poder maravilloso. Puede convertirse durante un máximo de 12 horas en una pantera Grande con una velocidad volando de 9 m que sirve de montura. Después no puede volver a usarse hasta que pasen 2 días.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-ficha-de-pluma",
     "slug": "ficha-de-pluma",
     "name": {
@@ -4853,6 +5117,28 @@
       "en": "While holding this brass-stoppered iron flask, you can take a Magic action to target a creature that you can see within 60 feet of yourself. If the flask is empty and the target is native to a plane of existence other than the one you’re on, the target must succeed on a DC 17 Wisdom saving throw or be trapped in the flask. If the target has been trapped by the flask before, it has Advantage on the save. Once trapped, a creature remains in the flask until released. The flask can hold only one creature at a time. A creature trapped in the flask doesn’t age and doesn’t need to breathe, eat, or drink.\n\nYou can take a Magic action to remove the flask’s stopper and release the creature in the flask. The creature then obeys your commands for 1 hour, understanding those commands even if it doesn’t know the language in which the commands are given. If you issue no commands or give the creature a command that is likely to result in its death or imprisonment, it defends itself but otherwise takes no actions. At the end of the duration, the creature acts in accordance with its normal disposition and alignment.\n\nAn Identify spell reveals if the flask contains a creature, but the only way to determine the type of creature is to open the flask. A newly discovered Iron Flask might already contain a creature chosen by the GM."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-frasco-de-los-titanes",
+    "slug": "frasco-de-los-titanes",
+    "name": {
+      "es": "Frasco de los titanes",
+      "en": "Flask of the Titans"
+    },
+    "category": "potion",
+    "type": {
+      "es": "Poción, muy rara",
+      "en": "Potion, Very Rare"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Al beberla, tus puntos de golpe máximos y actuales aumentan en 30 durante 1 hora.\n\nEl líquido dorado sabe a miel y brilla como el amanecer.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-fuelle-del-estrangulamiento",
@@ -5359,6 +5645,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-hojas-gemelas-de-azzinoth",
+    "slug": "hojas-gemelas-de-azzinoth",
+    "name": {
+      "es": "Hojas gemelas de Azzinoth",
+      "en": "Twin Blades of Azzinoth"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (cimitarra), artefacto (requiere sintonización)",
+      "en": "Weapon (Scimitar), Artifact (Requires Attunement)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Estas dos gujas demoníacas fueron de Azzinoth, un comandante guardia apocalíptico de la Legión Ardiente. Illidan Tempestira lo mató en la Guerra de los Ancestros y las volvió a forjar para usar la magia vil contra los demonios.\n\n• Armas mágicas — tienes un +3 a las tiradas de ataque y daño. Cada una causa 2d8 de daño psíquico adicional a los infernales, que ignora la resistencia y la inmunidad.\n\n• Sincronización vil — si aciertas a la misma criatura con ambas en un turno, justo después del segundo acierto debe superar una tirada de salvación de Sabiduría CD 18 o queda aturdida hasta el final de su siguiente turno.\n\n• Llamas de Azzinoth — con una acción de magia, lanzas una de las hojas a un espacio sin ocupar del suelo que puedas ver a 9 m o menos. Se transforma en un infernal de fuego verde, como con el conjuro invocar infernal (opción de diablo), durante 1 minuto. Cuando desaparece, el arma vuelve a tu mano. No puedes repetirlo con esa misma hoja hasta que pasen 7 días.\n\n• Propiedades aleatorias — 1 propiedad beneficiosa menor, 1 beneficiosa mayor y 1 perjudicial menor.\n\n• Destruirlas — se deshacen en polvo brillante si se recita ante ellas el antiguo poema «Don de la Luz», que solo recuerdan unos pocos naaru.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-idolo-de-la-buena-fortuna",
@@ -6043,6 +6351,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-martillo-maldito",
+    "slug": "martillo-maldito",
+    "name": {
+      "es": "Martillo Maldito",
+      "en": "Doomhammer"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (martillo de guerra), artefacto (requiere sintonización por parte de un bárbaro)",
+      "en": "Weapon (Warhammer), Artifact (Requires Attunement by a Barbarian)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "El orco Gelnar lo forjó en Draenor, en el calor de un estanque de lava elemental, para que su pueblo pudiera enfrentarse a los ogros. Pasó de generación en generación entre los orcos Roca Negra hasta que, como decía una profecía, salió de ese linaje: Thrall demostró ser digno de él.\n\n• Arma mágica — tienes un +3 a las tiradas de ataque y daño. Causa 1d8 de daño de relámpago adicional.\n\n• Vientos de fatalidad — mientras tu Furia esté activa y lo empuñes, tu velocidad se duplica y puedes realizar en cada uno de tus turnos una acción de atacar adicional, con un solo ataque.\n\n• Paso de lava — mientras lo empuñes, la lava no te hace daño y puedes caminar sobre ella como si fuera suelo firme.\n\n• Pararrayos — cuando una criatura que puedas ver a 18 m o menos de ti vaya a recibir daño de relámpago, puedes usar una reacción para reducirlo a 0.\n\n• Paso de la tormenta — puedes lanzar viajar con el viento con el arma. No puedes repetirlo hasta el siguiente amanecer.\n\n• Propiedades aleatorias — 2 propiedades beneficiosas menores, 1 beneficiosa mayor y 1 perjudicial menor.\n\n• Destruirlo — un descendiente de Gelnar debe arrojarlo al ojo de una tormenta en Terrallende, los restos de Draenor.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-matadragones",
     "slug": "matadragones",
     "name": {
@@ -6195,6 +6525,28 @@
       "en": ""
     },
     "source": "arcana"
+  },
+  {
+    "id": "magic-mochila-cohete-goblin-experimental",
+    "slug": "mochila-cohete-goblin-experimental",
+    "name": {
+      "es": "Mochila cohete goblin experimental",
+      "en": "Experimental Goblin Jetpack"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro (requiere sintonización)",
+      "en": "Wondrous Item, Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Mientras la lleves, puedes usar una acción de magia para encender los propulsores, que te dan una velocidad volando de 18 m durante 1 hora o hasta que los apagues con una acción de magia. Si estás en el aire cuando se apagan, caes. Después no puedes volver a usarlos durante 1d12 horas.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-moneda-de-rivales",
@@ -6861,6 +7213,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-piedra-de-hogar",
+    "slug": "piedra-de-hogar",
+    "name": {
+      "es": "Piedra de hogar",
+      "en": "Hearthstone"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente (requiere sintonización)",
+      "en": "Wondrous Item, Uncommon (Requires Attunement)"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Te teletransporta a un lugar fijado de antemano, casi siempre una posada. Activarla lleva 1 minuto y una acción de magia. Apareces en un espacio sin ocupar a 9 m o menos del destino.\n\nPara fijar el destino, usa una acción de magia mientras estés en una posada u otro lugar que permita el DM. Se mantiene hasta que lo cambies.\n\nUna Piedra de hogar no cuenta para el máximo de objetos mágicos con los que puedes estar sintonizado.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-piedra-de-la-buena-fortuna-piedra-de-la-suerte",
     "slug": "piedra-de-la-buena-fortuna-piedra-de-la-suerte",
     "name": {
@@ -6881,6 +7255,28 @@
       "en": "While this polished agate is on your person, you gain a +1 bonus to ability checks and saving throws."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-piedra-filosofal",
+    "slug": "piedra-filosofal",
+    "name": {
+      "es": "Piedra filosofal",
+      "en": "Philosopher's Stone"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, muy raro (requiere sintonización por parte de su creador)",
+      "en": "Wondrous Item, Very Rare (Requires Attunement by Its Creator)"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un poderoso reactivo que solo puede aprovechar quien lo creó.\n\n• Canalizador — mientras la lleves encima, puedes usarla como canalizador mágico para tus conjuros.\n\n• Transmutar recursos — si pasas 1 hora (que puede coincidir con un descanso corto) con la piedra y recursos de un solo tipo (pescado, gemas, hierbas, menas o piedras, cuero o pieles, o tela), los conviertes en recursos de otro tipo con el mismo valor.\n\n• Mixología — cuando tires un dado para determinar el efecto de una poción que bebas, incluso al mezclar pociones, puedes tirarlo dos veces y elegir el resultado. Si la poción tiene duración, se duplica.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-piedra-ioun",
@@ -6970,6 +7366,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-pluma-de-aviana",
+    "slug": "pluma-de-aviana",
+    "name": {
+      "es": "Pluma de Aviana",
+      "en": "Aviana's Feather"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, legendario (requiere sintonización)",
+      "en": "Wondrous Item, Legendary (Requires Attunement)"
+    },
+    "rarity": [
+      "legendary"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Mientras estés sintonizado con esta pluma dorada, puedes usar una acción de magia para que te broten unas alas de luz. Te dan una velocidad volando de 24 m, y las criaturas tienen desventaja en los ataques de oportunidad contra ti cuando sales volando de su alcance. Si caes con las alas desplegadas, desciendes a 18 m por asalto.\n\nLas alas duran hasta que las retiras con una acción de magia o termina la sintonización. Si estás en el aire cuando desaparecen, caes.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-pluma-de-dictado",
@@ -7346,6 +7764,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-pocion-de-mana",
+    "slug": "pocion-de-mana",
+    "name": {
+      "es": "Poción de maná",
+      "en": "Potion of Mana"
+    },
+    "category": "potion",
+    "type": {
+      "es": "Poción, rareza variable",
+      "en": "Potion, Rarity Varies"
+    },
+    "rarity": [
+      "varies"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Al beberla, recuperas un espacio de conjuro gastado. Si se indica un rango de niveles, eliges cuál. El líquido azul brilla con luz propia.\n\n• Poción de maná — común; espacio de nivel 1.\n\n• Poción de maná mayor — infrecuente; espacio de nivel 1 a 3.\n\n• Poción de maná superior — rara; espacio de nivel 1 a 5.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-pocion-de-pugilismo",
     "slug": "pocion-de-pugilismo",
     "name": {
@@ -7366,6 +7806,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-pocion-de-rejuvenecimiento",
+    "slug": "pocion-de-rejuvenecimiento",
+    "name": {
+      "es": "Poción de rejuvenecimiento",
+      "en": "Potion of Rejuvenation"
+    },
+    "category": "potion",
+    "type": {
+      "es": "Poción, rareza variable",
+      "en": "Potion, Rarity Varies"
+    },
+    "rarity": [
+      "varies"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Al beberla, recuperas puntos de golpe y un espacio de conjuro gastado. Si se indica un rango de niveles, eliges cuál. El líquido magenta brilla tenuemente.\n\n• Poción de rejuvenecimiento — infrecuente; 3d4 + 3 puntos de golpe y un espacio de nivel 1.\n\n• Poción de rejuvenecimiento mayor — rara; 6d4 + 6 puntos de golpe y un espacio de nivel 1 a 3.\n\n• Poción de rejuvenecimiento superior — muy rara; 9d4 + 9 puntos de golpe y un espacio de nivel 1 a 5.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-pocion-de-resistencia",
@@ -7830,6 +8292,28 @@
     "source": "arcana"
   },
   {
+    "id": "magic-shalamayne",
+    "slug": "shalamayne",
+    "name": {
+      "es": "Shalamayne",
+      "en": "Shalamayne"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (espadón), artefacto (requiere sintonización)",
+      "en": "Weapon (Greatsword), Artifact (Requires Attunement)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "La magia de un dragón dividió al rey Varian Wrynn en dos, y cada mitad empuñó una hoja de los elfos de la noche: Shalla'tor y Ellemayne. Al volver a ser uno, Varian fundió también las espadas. El Carcelero la robó y la transformó, pero Anduin Wrynn le devolvió su forma.\n\n• Arma mágica — tienes un +3 a las tiradas de ataque y daño. Causa 2d12 de daño de fuerza adicional.\n\n• Doble maestría — si tienes el rasgo Maestría con armas y has elegido el espadón, puedes usar a la vez con ella las propiedades de maestría rozar y debilitar.\n\n• Dividir y reunir la espada — mientras la empuñes, puedes usar una acción de magia para terminar la sintonización y dividirla en Shalla'tor y Ellemayne: dos espadas largas +3 con las propiedades ligera y sutil. Quien empuñe ambas puede reunirlas con una acción de magia y queda sintonizado al instante.\n\n• Propiedades aleatorias — 2 propiedades beneficiosas menores y 1 beneficiosa mayor.\n\n• Destruirla — hay que dividirla y enterrar una o ambas espadas entre las raíces de un Árbol del Mundo en el Sueño Esmeralda. Al cabo de un año se deshacen en la tierra.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-silla-de-montar-del-caballero",
     "slug": "silla-de-montar-del-caballero",
     "name": {
@@ -7938,6 +8422,28 @@
       "en": "This pointed hat has the following properties.\n\nSpellcasting Focus. While holding the hat, you can use it as a Spellcasting Focus for your Wizard spells. Any spell you cast using the hat gains a special Somatic component: you must reach into the hat and “pull” the spell out of it.\n\nUnknown Spell. While holding the hat, you can try to cast a level 1+ spell you don’t know. The spell must be on the Wizard spell list, it must be of a level you can cast, and it can’t have Material components costing more than 1,000 GP. Once you decide on the spell, you must expend a spell slot of the spell’s level. Then, to determine whether you cast the spell, make an Intelligence (Arcana) check (DC 10 plus the spell’s level). On a successful check, you cast the spell using its normal casting time, and you can’t use this property again until you finish a Short or Long Rest. On a failed check, you fail to cast the spell and a random effect occurs instead, determined by rolling on the following table.\n\nAny spell you cast from the hat uses your spell save DC and spell attack bonus.\n\n• 01–50 — You cast a random spell determined by rolling 1d10: on a 1, Enlarge/Reduce (enlarge effect); on a 2, Enlarge/Reduce (reduce effect); on a 3, Faerie Fire; on a 4, Fireball; on a 5, Gust of Wind; on a 6, Invisibility (cast on yourself); on a 7, Lightning Bolt; on an 8, Phantasmal Force; on a 9, Polymorph; on a 10, Stinking Cloud.\n\n• 51–55 — You have the Stunned condition until the end of your next turn, believing something awesome just happened.\n\n• 56–60 — A harmless swarm of butterflies fills a 10-foot Cube within 30 feet of yourself. The swarm disperses after 1 minute.\n\n• 61–65 — You pull a nonmagical object out of the hat. Roll 1d4 to determine the object: on a 1, a vial of Acid; on a 2, a flask of Alchemist’s Fire; on a 3, a Crowbar; on a 4, a lit Torch.\n\n• 66–70 — You suffer a bout of “magic sickness” and have the Poisoned condition for 1 hour.\n\n• 71–75 — You have the Petrified condition until the end of your next turn.\n\n• 76–80 — You pull a nonmagical object out of the hat. Roll 1d4 to determine the object: on a 1, a Dagger; on a 2, a Rope with a Grappling Hook tied to one end; on a 3, a bag of Caltrops; on a 4, a gem worth 50 GP.\n\n• 81–85 — A creature appears in an unoccupied space as close to you as possible. The creature isn’t under your control and acts as it normally would, and it disappears after 1 hour or when it drops to 0 Hit Points. Roll 1d4 to determine the creature: on a 1, a Camel; on a 2, a Constrictor Snake; on a 3, an Elephant; on a 4, a Mule.\n\n• 86–90 — A Hostile Swarm of Bats flies out of the hat, occupies your space, and attacks you.\n\n• 91–95 — A vertical, 10-foot-diameter, two-way portal to another plane of existence opens in an unoccupied space within 30 feet of you and remains open until the end of your next turn. The GM determines where it leads.\n\n• 96–00 — You pull a magic item out of the hat. Roll 1d6 to determine the item’s rarity: on a 1–3, Common; on a 4–5, Uncommon; on a 6, Rare. The GM chooses the item, which disappears after 1 hour if it’s not consumed or destroyed before then."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-sulfuras-mano-de-ragnaros",
+    "slug": "sulfuras-mano-de-ragnaros",
+    "name": {
+      "es": "Sulfuras, Mano de Ragnaros",
+      "en": "Sulfuras, Hand of Ragnaros"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (mazo), artefacto (requiere sintonización)",
+      "en": "Weapon (Maul), Artifact (Requires Attunement)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "El mazo de elementium de Ragnaros, el señor elemental del fuego, que con él volvió contra los demás señores elementales sus propios elementos.\n\n• Arma mágica — tienes un +3 a las tiradas de ataque y daño. Al acertar, causa 1d10 de daño de fuego adicional y la criatura empieza a arder, pero recibe 1d10 de daño de fuego al principio de cada uno de sus turnos en lugar del daño normal por arder.\n\n• Punto de ebullición — con una acción de magia, haces hervir durante 1 minuto un recipiente o masa de agua a 1,5 km o menos de ti. Una criatura que entre en ella o empiece allí su turno recibe 2d10 de daño de fuego. No puedes repetirlo hasta el siguiente amanecer.\n\n• Humo de ascuas — con una acción de magia, lanzas nube incendiaria (CD de salvación 18). No puedes repetirlo hasta el siguiente amanecer.\n\n• Erupción — con una acción de magia, haces brotar lava en un cilindro de 3 m de radio y 18 m de altura centrado en un punto del suelo que puedas ver a 36 m o menos. Cada criatura en la zona hace una tirada de salvación de Destreza CD 18. Recibe 9d10 de daño de fuego más 9d10 de daño contundente si la falla, o la mitad si la supera. No puedes repetirlo hasta el siguiente amanecer.\n\n• Propiedades aleatorias — 1 propiedad beneficiosa menor, 1 beneficiosa mayor, 1 perjudicial menor y 1 perjudicial mayor.\n\n• Destruirlo — hay que colocarlo en el altar central de un templo abandonado de Neptulon, lleno de trampas, en unos túneles bajo Vashj'ir. Su fuego se apaga para siempre y queda como un mazo corriente.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-tablero-de-espiritus",
@@ -8580,6 +9086,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-vara-del-sonambulo",
+    "slug": "vara-del-sonambulo",
+    "name": {
+      "es": "Vara del sonámbulo",
+      "en": "Rod of the Sleepwalker"
+    },
+    "category": "rod",
+    "type": {
+      "es": "Vara, muy rara",
+      "en": "Rod, Very Rare"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Sume a las criaturas en un estado de sonambulismo en el que obedecen. Puedes lanzar dominar monstruo (CD de salvación 17) con ella, con estos cambios:\n\n• Duración — concentración, hasta 8 horas.\n\n• Inmunidad — las criaturas que no duermen, como los elfos, o que son inmunes al agotamiento superan la salvación automáticamente.\n\n• Memoria — cuando el conjuro termina, la criatura no recuerda nada de lo ocurrido mientras duró.\n\nNo puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-vara-en-flor",
     "slug": "vara-en-flor",
     "name": {
@@ -9134,6 +9662,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-vithrak-mirada-del-muerto",
+    "slug": "vithrak-mirada-del-muerto",
+    "name": {
+      "es": "Vithrak, mirada del muerto",
+      "en": "Vithrak, Gaze of the Deadman"
+    },
+    "category": "ring",
+    "type": {
+      "es": "Anillo, muy raro",
+      "en": "Ring, Very Rare"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Este anillo tiene 3 cargas y recupera 1d3 cada día al amanecer. Mientras lo lleves, puedes usar una acción de magia y 1 carga para conocer las resistencias, vulnerabilidades e inmunidades de una criatura que puedas ver a 36 m o menos. Al hacerlo, tus ojos se vuelven por un momento grises y vidriosos.",
+      "en": ""
+    },
+    "source": "warcraft"
+  },
+  {
     "id": "magic-yelmo-de-alerta",
     "slug": "yelmo-de-alerta",
     "name": {
@@ -9154,6 +9704,28 @@
       "en": ""
     },
     "source": "eberron"
+  },
+  {
+    "id": "magic-yelmo-de-dominacion",
+    "slug": "yelmo-de-dominacion",
+    "name": {
+      "es": "Yelmo de dominación",
+      "en": "Helm of Domination"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, artefacto (requiere sintonización)",
+      "en": "Wondrous Item, Artifact (Requires Attunement)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Este yelmo está imbuido de magia rúnica capaz de anular la voluntad ajena. Junto con Agonía de Escarcha, permitió a tres Reyes Exánimes sucesivos gobernar la Plaga.\n\n• Sintonizarse — haz una tirada de salvación de Carisma CD 18. Si la superas, recibes 10d6 de daño psíquico. Si la fallas, tu alma se funde con el Rey Exánime, que toma el control de tu cuerpo, y pasas a ser un PNJ del DM. Mientras estés sintonizado llevas siempre el yelmo y no puedes terminar la sintonización por voluntad propia.\n\n• Alineamiento — mientras estés sintonizado, es neutral malvado.\n\n• Dar órdenes a la Plaga — con una acción de magia, envías una orden mental a los muertos vivientes de la Plaga. Haz una prueba de característica con tu aptitud mágica, CD 20. Si la superas, das una orden general a toda la Plaga o una concreta a uno de sus miembros. La superes o no, no puedes repetirlo hasta el siguiente amanecer.\n\n• Visión verdadera — tienes visión verdadera con un alcance de 36 m.\n\n• Conjuros — tiene 8 cargas y recupera 1d4 + 4 cada día al amanecer. Con él puedes lanzar (CD de salvación 18) animar a los muertos (1 carga), hablar con los muertos (1), clarividencia (2), ensueño (4), telepatía (5) o palabra de regreso (5).\n\n• Propiedades aleatorias — 1 propiedad beneficiosa mayor, 1 perjudicial menor y 1 perjudicial mayor.\n\n• Destruirlo — se hace añicos si lo golpea una hoja forjada en las Tierras Sombrías. Solo el Tallarruna que lo forjó puede rehacerlo.",
+      "en": ""
+    },
+    "source": "warcraft"
   },
   {
     "id": "magic-yelmo-de-entender-idiomas",

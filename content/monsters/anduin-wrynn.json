@@ -1,0 +1,151 @@
+{
+  "id": "monster-anduin-wrynn",
+  "slug": "anduin-wrynn",
+  "name": {
+    "es": "Anduin Wrynn",
+    "en": "Anduin Wrynn"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (clérigo, humano)",
+    "en": "Humanoid (Cleric, Human)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 18,
+  "hitPoints": "348 (41d8 + 164)",
+  "initiative": "+15 (25)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 16,
+    "con": 18,
+    "int": 17,
+    "wis": 21,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Des +9, Con +10, Sab +11, Car +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Medicina +11, Percepción +17, Perspicacia +11, Religión +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Radiante",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de placas, Shalamayne, símbolo sagrado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, enano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 27",
+    "en": ""
+  },
+  "challengeRating": "20",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "Anduin puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Anduin hace cuatro ataques, con Shalamayne o Fuego Sagrado en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Shalamayne",
+        "en": "Shalamayne"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 1,5 m. Acierto: 19 (2d10 + 8) de daño cortante más 13 (2d12) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego Sagrado",
+        "en": "Holy Fire"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +11, alcance 36 m. Acierto: 16 (3d10) de daño de fuego más 16 (3d10) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Andanada radiante (recarga 5-6)",
+        "en": "Radiant Volley (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Anduin desata una oleada de energía radiante en una emanación de 18 m y devuelve 45 (7d12) puntos de golpe a sí mismo o a un aliado de la emanación que pueda ver. Tirada de salvación de Destreza: CD 19, cada enemigo en la emanación. Fallo: 45 (7d12) de daño radiante. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Anduin lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 19):\nA voluntad: luz, taumaturgia\n2/día cada uno: luz del día, disipar el bien y el mal, zona de la verdad\n1/día cada uno: alzar a los muertos, explosión solar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Ayuda divina",
+        "en": "Divine Aid"
+      },
+      "description": {
+        "es": "Anduin lanza bendición, disipar magia o restablecimiento mayor usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Palabra de poder, escudo",
+        "en": "Power Word, Shield"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta a Anduin. Respuesta: Anduin obtiene 25 puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

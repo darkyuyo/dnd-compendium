@@ -1,0 +1,122 @@
+{
+  "id": "monster-commander-springvale",
+  "slug": "commander-springvale",
+  "name": {
+    "es": "Comandante Vallefont",
+    "en": "Commander Springvale"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "66 (12d8 + 12)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 11,
+    "con": 12,
+    "int": 11,
+    "wis": 12,
+    "cha": 16
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, agotado, apresado, asustado, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco, renegado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de profanación",
+        "en": "Aura of Desecration"
+      },
+      "description": {
+        "es": "Durante el combate, un aura sombría rodea a Vallefont en una emanación de 6 m mientras no tenga el estado de incapacitado. Es terreno difícil para las criaturas que no sean muertos vivientes, que además reciben 3 (1d6) de daño necrótico cuando terminan su turno en ella.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (1/día)",
+        "en": "Legendary Resistance (1/Day)"
+      },
+      "description": {
+        "es": "Vallefont puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Vallefont hace dos ataques de Golpe maléfico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe maléfico",
+        "en": "Malefic Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Escudo de los pérfidos (recarga 5-6)",
+        "en": "Shield of the Perfidious (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, cada criatura en un cono de 9 m. Fallo: 22 (4d10) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Repeler a los intrusos (1/día)",
+        "en": "Repel the Intruders (1/Day)"
+      },
+      "description": {
+        "es": "Si Vallefont está maltrecho y no tiene aliados a 9 m o menos, invoca dos espectros de Vallefont, uno oficial atormentado y otro guardia gimiente, en espacios sin ocupar distintos a 3 m o menos. Los espectros están bajo su control y comparten su posición en la iniciativa, pero actúan justo después de él.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

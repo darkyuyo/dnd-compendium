@@ -1,0 +1,147 @@
+{
+  "id": "monster-alleria-windrunner",
+  "slug": "alleria-windrunner",
+  "name": {
+    "es": "Alleria Brisaveloz",
+    "en": "Alleria Windrunner"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (elfo)",
+    "en": "Humanoid (Elf)"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 19,
+  "hitPoints": "433 (51d8 + 204)",
+  "initiative": "+20 (30)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 23,
+    "con": 19,
+    "int": 16,
+    "wis": 22,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +13, Int +10, Sab +13, Car +11",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +10, Percepción +20, Supervivencia +13",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico, radiante, veneno",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, darnassiano, thalassiano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m (la oscuridad mágica no la impide); Percepción pasiva 30",
+    "en": ""
+  },
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "Alleria puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Susurros del Vacío",
+        "en": "Whispers of the Void"
+      },
+      "description": {
+        "es": "Alleria proyecta un aura en una emanación de 3 m mientras no tenga el estado de incapacitada. Tirada de salvación de Inteligencia: CD 21, cualquier enemigo que empiece su turno en el aura. Fallo: 10 (3d6) de daño psíquico, y el objetivo tiene el estado de asustado hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Alleria hace cuatro ataques, con Daga del Vacío o Arco de Brisaveloz en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga del Vacío",
+        "en": "Void Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +13, alcance 1,5 m o 6/18 m a distancia. Acierto: 11 (2d4 + 6) de daño perforante más 14 (4d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco de Brisaveloz",
+        "en": "Windrunner’s Bow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +13, alcance 45/180 m. Acierto: 15 (2d8 + 6) de daño perforante más 16 (3d10) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abrazo de la nada (recarga 5-6)",
+        "en": "Grasp of Emptiness (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 21, cada criatura en una esfera de 9 m de radio centrada en un punto que Alleria pueda ver a 36 m o menos. Fallo: 55 (10d10) de daño psíquico. Hasta el final de su siguiente turno, la velocidad del objetivo se reduce a la mitad, no puede llevar a cabo reacciones y en su turno solo puede llevar a cabo una acción o una acción adicional, no ambas. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Sigilo del Vacío",
+        "en": "Void Stealth"
+      },
+      "description": {
+        "es": "Mientras está en luz tenue u oscuridad, Alleria puede teletransportarse hasta 18 m a un espacio sin ocupar que pueda ver y que también esté en luz tenue u oscuridad. Después tiene el estado de invisible hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Grieta espacial",
+        "en": "Spatial Rift"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta a Alleria. Respuesta: Alleria reduce a la mitad (redondeando hacia abajo) el daño que recibe de ese ataque y se teletransporta a un espacio sin ocupar que pueda ver a 9 m o menos.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

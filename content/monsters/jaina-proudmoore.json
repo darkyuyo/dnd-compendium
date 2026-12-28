@@ -1,0 +1,226 @@
+{
+  "id": "monster-jaina-proudmoore",
+  "slug": "jaina-proudmoore",
+  "name": {
+    "es": "Jaina Valiente",
+    "en": "Jaina Proudmoore"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano, mago)",
+    "en": "Humanoid (Human, Wizard)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 17,
+  "hitPoints": "450 (53d8 + 212)",
+  "initiative": "+11 (21)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 18,
+    "con": 19,
+    "int": 25,
+    "wis": 20,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +11, Con +11, Int +14, Sab +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +21, Percepción +12, Perspicacia +12",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Frío, psíquico; hechizado (con Mente en blanco)",
+    "en": ""
+  },
+  "gear": {
+    "es": "Bolsita de componentes",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, enano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 22",
+    "en": ""
+  },
+  "challengeRating": "22",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "Jaina puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Jaina tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Maestra de la escarcha",
+        "en": "Master of Frost"
+      },
+      "description": {
+        "es": "El daño del Báculo de Antonidas, la Esquirla de hielo, la Lanza demoledora y la Nova de escarcha de Jaina ignora la resistencia al daño de frío.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Jaina hace tres ataques, con Báculo de Antonidas o Esquirla de hielo en cualquier combinación. Puede sustituir un ataque por un uso de Prisión de hielo o de Lanza demoledora, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Báculo de Antonidas",
+        "en": "Staff of Antonidas"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 1,5 m. Acierto: 14 (2d6 + 7) de daño de fuerza más 18 (4d8) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Esquirla de hielo",
+        "en": "Ice Shard"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +14, alcance 45 m. Acierto: 14 (2d6 + 7) de daño perforante más 14 (4d6) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Prisión de hielo",
+        "en": "Ice Prison"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 22, una criatura que Jaina pueda ver a 18 m o menos. Fallo: el objetivo tiene el estado de petrificado hasta el final del siguiente turno de Jaina, convertido en una estatua de hielo. Si mientras tanto fuera a recibir daño de fuego, no lo recibe, sino que se descongela y el efecto termina.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza demoledora (recarga 5-6)",
+        "en": "Shattering Lance (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 22, una criatura que Jaina pueda ver a 18 m o menos. Fallo: 36 (8d8) de daño de frío. Si el objetivo está bajo el efecto de Prisión de hielo, ese efecto termina y cada otra criatura en una emanación de 6 m que se origina en el objetivo recibe 14 (4d6) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Jaina lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 22):\nA voluntad: elementalismo, armadura de mago (incluida en la CA), mano de mago, mensaje\n2/día cada uno: detectar pensamientos, invisibilidad\n1/día cada uno: mente en blanco (lanzado antes del combate), teletransporte, muro de fuerza",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso brumoso (3/día)",
+        "en": "Misty Step (3/Day)"
+      },
+      "description": {
+        "es": "Jaina lanza paso brumoso usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Contrahechizo gélido",
+        "en": "Freezing Counterspell"
+      },
+      "description": {
+        "es": "Jaina lanza contrahechizo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros. Si el objetivo falla la tirada de salvación, tiene el estado de apresado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Jaina puede emplear un uso para llevar a cabo una de las siguientes acciones. Jaina recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Nova de escarcha",
+        "en": "Frost Nova"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 22, cada criatura en una emanación de 6 m que se origina en Jaina. Fallo: 14 (4d6) de daño de frío, y la velocidad del objetivo es 0 hasta el final de su siguiente turno. Éxito: solo la mitad del daño. Fallo o éxito: Jaina no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Barrera de hielo",
+        "en": "Ice Barrier"
+      },
+      "description": {
+        "es": "Jaina obtiene 30 puntos de golpe temporales. Jaina no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpear",
+        "en": "Strike"
+      },
+      "description": {
+        "es": "Jaina hace un ataque de Esquirla de hielo.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

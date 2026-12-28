@@ -1,5 +1,39 @@
 [
   {
+    "id": "spell-abrazo-entropico",
+    "slug": "abrazo-entropico",
+    "name": {
+      "es": "Abrazo entrópico",
+      "en": "Entropic Embrace"
+    },
+    "level": 1,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Reacción, que llevas a cabo cuando haces una prueba con d20 con ventaja o desventaja y sacas el mismo número en los dos dados",
+      "en": "Reaction, which you take when you make a D20 Test with Advantage or Disadvantage and roll the same number on both dice"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Disponible para brujos y para los elfos del Vacío.\n\nLa esencia del Vacío te envuelve en sombras y te da un tono azul oscuro o púrpura. Mientras dure, obtienes estos beneficios:\n\n• Calma sobrenatural. Superas automáticamente las tiradas de salvación de Constitución para mantener la concentración.\n\n• Mortaja de sombras. Tu espacio está ligeramente oscurecido.\n\n• Toque del Vacío. Una vez en cada uno de tus turnos, cuando causes daño a una criatura puedes infligirle 1d4 de daño necrótico adicional, o cuando cures a una criatura puedes devolverle 1d4 puntos de golpe adicionales.\n\nCon un espacio de conjuro de nivel superior. El daño o la curación adicional de Toque del Vacío aumenta en 1d4 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "warlock"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-abrir",
     "slug": "abrir",
     "name": {
@@ -34,6 +68,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-acecho-felino",
+    "slug": "acecho-felino",
+    "name": {
+      "es": "Acecho felino",
+      "en": "Feral Prowl"
+    },
+    "level": 2,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Cambias de forma como si usaras Forma salvaje, pero sin gastar ninguno de sus usos. Eres invisible hasta que termine el conjuro. Termina antes, justo después de que hagas una tirada de ataque, causes daño, lances un conjuro o recuperes tu forma natural.",
+      "en": ""
+    },
+    "classes": [
+      "druid"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-acelerar",
@@ -142,6 +210,40 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-agitacion",
+    "slug": "agitacion",
+    "name": {
+      "es": "Agitación",
+      "en": "Upheaval"
+    },
+    "level": 4,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "27 m",
+      "en": "90 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Unas piedras ardientes salen disparadas y llenan un cilindro de 6 m de radio y 3 m de altura que se origina en un punto del suelo que puedas ver dentro del alcance. Cada criatura en él hace una tirada de salvación de Destreza. Si la falla, recibe 1d12 de daño contundente más 3d8 de daño de fuego y sale despedida hasta lo alto del cilindro, desde donde cae. Si la supera, solo recibe la mitad del daño.\n\nEl suelo del cilindro es terreno difícil hasta el final de tu siguiente turno.\n\nCon un espacio de conjuro de nivel superior. El daño contundente aumenta en 1d12 por cada nivel del espacio por encima del 4.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-agrandar-reducir",
@@ -288,6 +390,74 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-aliento-de-eones",
+    "slug": "aliento-de-eones",
+    "name": {
+      "es": "Aliento de eones",
+      "en": "Breath of Eons"
+    },
+    "level": 4,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Recurres a la magia del vuelo bronce y obtienes estos beneficios mientras dure:\n\nHeridas temporales. Cuando te muevas a 1,5 m o menos de una criatura, puedes maldecirla hasta el principio de tu siguiente turno. La próxima vez que reciba daño mientras esté maldita, recibe 1d10 de daño de fuerza adicional y la maldición termina. Cada criatura solo puede quedar maldita así una vez por turno.\n\nAlas. Si no tienes alas, te brotan unas espectrales. Tienes una velocidad volando de 18 m, puedes levitar y tu movimiento no provoca ataques de oportunidad.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-aliento-onirico",
+    "slug": "aliento-onirico",
+    "name": {
+      "es": "Aliento onírico",
+      "en": "Dream Breath"
+    },
+    "level": 2,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Exhalas magia curativa de color verde. Cada criatura que elijas en un cono de 4,5 m recupera 2d6 puntos de golpe.\n\nCon un espacio de conjuro de nivel superior. La curación aumenta en 2d6 por cada nivel del espacio por encima del 2.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-alterar-el-propio-aspecto",
     "slug": "alterar-el-propio-aspecto",
     "name": {
@@ -357,6 +527,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-aluvion",
+    "slug": "aluvion",
+    "name": {
+      "es": "Aluvión",
+      "en": "Flurry"
+    },
+    "level": 3,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Lanzas tres esquirlas de hielo contra uno o varios objetivos dentro del alcance. Haz un ataque de conjuro a distancia por cada una. Si aciertas, el objetivo recibe 3d6 de daño de frío. Con un golpe crítico, además queda apresado hasta el final de tu siguiente turno.\n\nCon un espacio de conjuro de nivel superior. Creas una esquirla más por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-alzar-a-los-muertos",
@@ -613,6 +817,74 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-apoteosis",
+    "slug": "apoteosis",
+    "name": {
+      "es": "Apoteosis",
+      "en": "Apotheosis"
+    },
+    "level": 9,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Adoptas una forma espectral y angelical que te otorga estos beneficios:\n\nAlas de ángel. Tienes una velocidad volando de 27 m.\n\nForma espectral. Tienes resistencia al daño contundente, cortante, perforante y radiante.\n\nPoder sagrado. Cuando lances con un espacio un conjuro que devuelva puntos de golpe o cause daño radiante, sus efectos se determinan como si hubieras usado un espacio 2 niveles superior (máximo nivel 9).",
+      "en": ""
+    },
+    "classes": [
+      "cleric"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-arbol-de-vida",
+    "slug": "arbol-de-vida",
+    "name": {
+      "es": "Árbol de vida",
+      "en": "Tree of Life"
+    },
+    "level": 8,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Te transformas en un Árbol de vida parecido a un ent. En esta forma obtienes estos beneficios:\n\nForma arbórea. Tu tamaño pasa a ser Grande y tu velocidad, 3 m. No puede reducirse, y el terreno difícil no te cuesta movimiento adicional.\n\nPiel de corteza. Tienes un bonificador de +2 a la CA y obtienes 10 puntos de golpe temporales.\n\nInmunidad a estados. No puedes quedar apresado ni paralizado, ni cambiar de forma contra tu voluntad.\n\nFuente de vida. Cuando un conjuro que lances con un espacio devuelva puntos de golpe a una criatura, esta recupera 1d8 más en el turno en que lo lanzas.\n\nConjuros potenciados. La CD de salvación de tus conjuros de druida aumenta en 1 y tienes ventaja en sus tiradas de ataque.",
+      "en": ""
+    },
+    "classes": [
+      "druid"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-arma-elemental",
     "slug": "arma-elemental",
     "name": {
@@ -826,6 +1098,40 @@
     "source": "heroes"
   },
   {
+    "id": "spell-arrasar",
+    "slug": "arrasar",
+    "name": {
+      "es": "Arrasar",
+      "en": "Lay Waste"
+    },
+    "level": 7,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Tomas aire y escupes ascuas fundidas en una línea de 36 m de largo y 3 m de ancho que se origina en ti en la dirección que elijas. Cada criatura en ella hace una tirada de salvación de Destreza. Recibe 12d6 de daño de fuego si la falla, o la mitad si la supera.\n\nDespués te teletransportas a un espacio libre a 1,5 m o menos del final de la línea.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-asesino-fantasmal",
     "slug": "asesino-fantasmal",
     "name": {
@@ -931,6 +1237,74 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-ataque-azur",
+    "slug": "ataque-azur",
+    "name": {
+      "es": "Ataque azur",
+      "en": "Azure Strike"
+    },
+    "level": 1,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "1 asalto",
+      "en": "1 round"
+    },
+    "description": {
+      "es": "Disparas rayos arcanos y gélidos a un máximo de dos objetivos dentro del alcance que estén a 9 m o menos entre sí. Haz un ataque de conjuro a distancia contra cada uno. Si aciertas, el objetivo recibe 2d6 de daño de fuerza y su velocidad se reduce en 3 m hasta el final de su siguiente turno.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-atraccion-letal",
+    "slug": "atraccion-letal",
+    "name": {
+      "es": "Atracción letal",
+      "en": "Death Grip"
+    },
+    "level": 1,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para paladines con el Juramento de la Espada de Ébano.\n\nTu energía rúnica atrapa a un enemigo. Una criatura que puedas ver dentro del alcance debe superar una tirada de salvación de Fuerza o es arrastrada en línea recta hacia ti, hasta el espacio libre más cercano a 1,5 m o menos de ti.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-augurio",
@@ -1287,6 +1661,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-barrido-azur",
+    "slug": "barrido-azur",
+    "name": {
+      "es": "Barrido azur",
+      "en": "Azure Sweep"
+    },
+    "level": 6,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "La magia pura barre una emanación de 9 m que se origina en ti. Las criaturas que elijas en ella hacen una tirada de salvación de Constitución. Si la fallan, reciben 7d8 de daño de fuerza y su velocidad se reduce en 6 m mientras dure el conjuro. Si la superan, solo reciben la mitad del daño.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-bendicion",
     "slug": "bendicion",
     "name": {
@@ -1566,6 +1974,40 @@
       "wizard"
     ],
     "source": "arcana"
+  },
+  {
+    "id": "spell-cadenas-de-hielo",
+    "slug": "cadenas-de-hielo",
+    "name": {
+      "es": "Cadenas de hielo",
+      "en": "Chains of Ice"
+    },
+    "level": 1,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para paladines con el Juramento de la Espada de Ébano.\n\nUnas cadenas de hielo rodean a una criatura que puedas ver dentro del alcance, que hace una tirada de salvación de Destreza. Si la falla, recibe 1d10 de daño de frío y su velocidad se reduce a la mitad hasta el final de su siguiente turno. Si la supera, solo recibe la mitad del daño.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d10 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-caida-de-pluma",
@@ -2236,6 +2678,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-celeridad-vil",
+    "slug": "celeridad-vil",
+    "name": {
+      "es": "Celeridad vil",
+      "en": "Fel Rush"
+    },
+    "level": 1,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nTe envuelve un fuego vil que te da una velocidad explosiva. Hasta el final de tu turno, tu velocidad aumenta en 9 m y tu movimiento no provoca ataques de oportunidad.\n\nCuando te muevas a 1,5 m o menos de una criatura o de un objeto que nadie lleve puesto ni encima, hace una tirada de salvación de Destreza. Recibe 2d6 de daño de fuego si la falla, o la mitad si la supera. Cada criatura u objeto solo puede recibir este daño una vez por turno.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-cerradura-arcana",
     "slug": "cerradura-arcana",
     "name": {
@@ -2558,6 +3034,74 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-colera",
+    "slug": "colera",
+    "name": {
+      "es": "Cólera",
+      "en": "Wrath"
+    },
+    "level": 0,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Lanzas una esfera de energía contra un objetivo dentro del alcance. Haz un ataque de conjuro a distancia. Si aciertas, recibe 1d8 de daño de relámpago y su velocidad se reduce en 3 m hasta el final de tu siguiente turno.\n\nMejora del truco. El daño aumenta en 1d8 cuando alcanzas los niveles 5 (2d8), 11 (3d8) y 17 (4d8).",
+      "en": ""
+    },
+    "classes": [
+      "druid"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-combustion",
+    "slug": "combustion",
+    "name": {
+      "es": "Combustión",
+      "en": "Combustion"
+    },
+    "level": 6,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Mientras dure, te envuelven unas llamas que emiten luz brillante en un radio de 6 m y luz tenue 3 m más allá. Tienes inmunidad al daño de fuego y ventaja en las tiradas de ataque de conjuro.\n\nAl final de cada uno de tus turnos, cada criatura que elijas en una emanación de 1,5 m que se origina en ti recibe 3d8 de daño de fuego.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-compulsion",
@@ -3082,6 +3626,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-consagracion",
+    "slug": "consagracion",
+    "name": {
+      "es": "Consagración",
+      "en": "Consecration"
+    },
+    "level": 2,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Consagras una emanación de 4,5 m que se origina en ti. Las criaturas que elijas que empiecen su turno en ella reciben 1d8 de daño radiante. La emanación es terreno difícil para los infernales y los muertos vivientes.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-consagrar",
     "slug": "consagrar",
     "name": {
@@ -3151,6 +3729,40 @@
       "wizard"
     ],
     "source": "arcana"
+  },
+  {
+    "id": "spell-consumir-alma",
+    "slug": "consumir-alma",
+    "name": {
+      "es": "Consumir alma",
+      "en": "Consume Soul"
+    },
+    "level": 1,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nDrenas la esencia de una criatura dentro del alcance, que hace una tirada de salvación de Constitución. Si la falla, recibe 4d4 de daño de fuerza y tú obtienes tantos puntos de golpe temporales como la mitad del daño causado. Si la supera, solo recibe la mitad del daño.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d4 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-contactar-con-otro-plano",
@@ -3504,6 +4116,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-cosecha-de-almas",
+    "slug": "cosecha-de-almas",
+    "name": {
+      "es": "Cosecha de almas",
+      "en": "Soul Reap"
+    },
+    "level": 3,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nAbres un agujero en la realidad y lanzas un proyectil de materia cósmica contra una criatura dentro del alcance. Haz un ataque de conjuro a distancia contra ella, que no se beneficia de cobertura media ni de tres cuartos. Si aciertas, causas 6d6 de daño de fuerza.\n\nSi sacas un 6 en uno de esos d6, puedes tirar otro d6 y sumarlo al daño. En cada lanzamiento puedes añadir así como máximo tantos d6 como tu modificador por aptitud mágica.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-creacion",
@@ -4620,6 +5266,40 @@
     "source": "arcana"
   },
   {
+    "id": "spell-dilatacion-temporal",
+    "slug": "dilatacion-temporal",
+    "name": {
+      "es": "Dilatación temporal",
+      "en": "Time Dilation"
+    },
+    "level": 4,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Reacción, que llevas a cabo en respuesta a que tú o una criatura que puedas ver a 18 m o menos de ti reciba daño",
+      "en": "Reaction, which you take in response to you or a creature you can see within 60 feet of yourself taking damage"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "El objetivo reduce el daño recibido en 4d8. Después, al final de cada uno de sus turnos pierde 1d8 puntos de golpe, hasta perder un total de 4d8. Tira estos 4d8 aparte de los de la reducción.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-disco-flotante-de-tenser",
     "slug": "disco-flotante-de-tenser",
     "name": {
@@ -5589,6 +6269,108 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-erupcion",
+    "slug": "erupcion",
+    "name": {
+      "es": "Erupción",
+      "en": "Eruption"
+    },
+    "level": 2,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "El suelo estalla en llamas en una esfera de 6 m de radio centrada en un punto dentro del alcance. Cada criatura en ella hace una tirada de salvación de Destreza. Recibe 3d8 de daño de fuego si la falla, o la mitad si la supera.\n\nLas grietas convierten el suelo de la esfera en terreno difícil hasta el final de tu siguiente turno.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d8 por cada nivel del espacio por encima del 2.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-erupcion-del-vacio",
+    "slug": "erupcion-del-vacio",
+    "name": {
+      "es": "Erupción del Vacío",
+      "en": "Void Eruption"
+    },
+    "level": 5,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "La energía del Vacío estalla en una esfera de 6 m de radio centrada en un punto a tu elección dentro del alcance. Cada criatura en ella hace una tirada de salvación de Constitución. Recibe 5d6 de daño necrótico si la falla, o la mitad si la supera. Al mismo tiempo adoptas una forma del Vacío y obtienes estos beneficios mientras dure:\n\nDescarga del Vacío. Como acción adicional en tu turno, puedes lanzar una descarga contra una criatura a 18 m o menos de ti. Haz un ataque de conjuro a distancia. Si aciertas, recibe 2d6 más tu modificador por aptitud mágica de daño necrótico.\n\nSigilo del Vacío. Mientras estés en una zona de luz tenue u oscuridad, eres invisible.",
+      "en": ""
+    },
+    "classes": [
+      "cleric"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-escamas-abrasadoras",
+    "slug": "escamas-abrasadoras",
+    "name": {
+      "es": "Escamas abrasadoras",
+      "en": "Blistering Scales"
+    },
+    "level": 3,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "components": "V, S, M (una escama de dragón)",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Elige a una criatura voluntaria que puedas ver dentro del alcance. Se forman sobre ella cinco escamas explosivas que le otorgan un bonificador de +1 a la CA mientras dure el conjuro. Cuando una criatura le acierte con una tirada de ataque cuerpo a cuerpo, una escama explota y el atacante recibe 1d8 de daño de fuego. El conjuro termina antes si no le quedan escamas.\n\nCon un espacio de conjuro de nivel superior. Se forma una escama más por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-escudo",
     "slug": "escudo",
     "name": {
@@ -5729,6 +6511,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-escudo-divino",
+    "slug": "escudo-divino",
+    "name": {
+      "es": "Escudo divino",
+      "en": "Divine Shield"
+    },
+    "level": 4,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Reacción, que llevas a cabo en respuesta a recibir daño",
+      "en": "Reaction, which you take in response to taking damage"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 asalto",
+      "en": "1 round"
+    },
+    "description": {
+      "es": "Tienes inmunidad a todo el daño, incluido el que desencadena el conjuro, hasta el principio de tu siguiente turno. Mientras dure, tu velocidad no puede reducirse, las reducciones que ya tuviera se suspenden y ningún efecto puede moverte contra tu voluntad.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-escudrinar",
@@ -6231,6 +7047,108 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-estimular",
+    "slug": "estimular",
+    "name": {
+      "es": "Estimular",
+      "en": "Innervate"
+    },
+    "level": 5,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Una criatura a tu elección dentro del alcance obtiene un espacio de conjuro de nivel 4, con el que puede lanzar cualquier conjuro que tenga preparado. El espacio desaparece al gastarlo o cuando la criatura finaliza un descanso largo.\n\nAdemás, recuperas un uso gastado de Forma salvaje.",
+      "en": ""
+    },
+    "classes": [
+      "druid"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-estrella-colapsada",
+    "slug": "estrella-colapsada",
+    "name": {
+      "es": "Estrella colapsada",
+      "en": "Collapsing Star"
+    },
+    "level": 4,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nUna explosión de energía del Vacío llena una esfera de 6 m de radio centrada en un punto que puedas ver dentro del alcance. Cada criatura que elijas en ella hace una tirada de salvación de Constitución. Recibe 4d12 de daño de fuerza si la falla, o la mitad si la supera.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-estrella-devastadora",
+    "slug": "estrella-devastadora",
+    "name": {
+      "es": "Estrella devastadora",
+      "en": "Shattering Star"
+    },
+    "level": 5,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "27 m",
+      "en": "90 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Exhalas un proyectil de poder concentrado contra una criatura dentro del alcance. Haz un ataque de conjuro a distancia. Si aciertas, recibe 10d8 de daño de fuerza y la escarcha vuelve quebradiza su protección: tiene un penalizador de −2 a la CA hasta el principio de tu siguiente turno.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d8 por cada nivel del espacio por encima del 5.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-estrella-sagrada-de-mystra",
     "slug": "estrella-sagrada-de-mystra",
     "name": {
@@ -6696,6 +7614,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-flor-esmeralda",
+    "slug": "flor-esmeralda",
+    "name": {
+      "es": "Flor esmeralda",
+      "en": "Emerald Blossom"
+    },
+    "level": 3,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Haces brotar un bulbo espectral en un espacio libre del suelo que puedas ver dentro del alcance. Al final de cada uno de tus turnos, los aliados que elijas en una emanación de 3 m alrededor del bulbo recuperan 5 puntos de golpe. El bulbo desaparece cuando ha devuelto un total de 20.\n\nCon un espacio de conjuro de nivel superior. El total que puede devolver aumenta en 5 por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-forma-gaseosa",
     "slug": "forma-gaseosa",
     "name": {
@@ -6802,6 +7754,40 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-fuego-lunar",
+    "slug": "fuego-lunar",
+    "name": {
+      "es": "Fuego lunar",
+      "en": "Moonfire"
+    },
+    "level": 1,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 asalto",
+      "en": "1 round"
+    },
+    "description": {
+      "es": "Un rayo de luz lunar quema a una criatura que puedas ver dentro del alcance, que hace una tirada de salvación de Destreza. Si la falla, recibe 2d8 de daño radiante, emite luz tenue en un radio de 3 m y no puede beneficiarse del estado de invisible hasta el final de su siguiente turno. Al terminar ese turno recibe 1d8 de daño radiante más y el conjuro termina. Si la supera, solo recibe la mitad del daño inicial.\n\nCon un espacio de conjuro de nivel superior. Tanto el daño inicial como el posterior aumentan en 1d8 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "druid"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-fuente-de-luz-lunar",
@@ -7055,6 +8041,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-golpe-de-la-plaga",
+    "slug": "golpe-de-la-plaga",
+    "name": {
+      "es": "Golpe de la Plaga",
+      "en": "Scourge Strike"
+    },
+    "level": 1,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción adicional, que llevas a cabo justo después de acertar a un objetivo con un arma cuerpo a cuerpo o un ataque sin armas",
+      "en": "Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Solo para paladines con el Juramento de la Espada de Ébano.\n\nEl objetivo recibe 2d6 de daño necrótico adicional y debe superar una tirada de salvación de Constitución o queda envenenado hasta que termine el conjuro. Repite la salvación al final de cada uno de sus turnos y, si la supera, el conjuro termina.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-golpe-de-viento-acerado",
     "slug": "golpe-de-viento-acerado",
     "name": {
@@ -7124,6 +8144,108 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-golpe-infernal",
+    "slug": "golpe-infernal",
+    "name": {
+      "es": "Golpe infernal",
+      "en": "Infernal Strike"
+    },
+    "level": 1,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nSaltas por el aire sin provocar ataques de oportunidad y aterrizas en un espacio libre a 9 m o menos. Cada criatura en una emanación de 3 m que se origina en ti hace una tirada de salvación de Destreza. Si la falla, recibe 2d6 de daño de fuego y tiene desventaja en las tiradas de ataque contra otras criaturas que no seas tú hasta el principio de tu siguiente turno. Si la supera, solo recibe la mitad del daño.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-golpe-runico",
+    "slug": "golpe-runico",
+    "name": {
+      "es": "Golpe rúnico",
+      "en": "Rune Strike"
+    },
+    "level": 1,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción adicional, que llevas a cabo justo después de acertar a un objetivo con un arma cuerpo a cuerpo o un ataque sin armas",
+      "en": "Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para paladines con el Juramento de la Espada de Ébano.\n\nEl objetivo recibe 2d8 de daño necrótico adicional, o 3d8 si es un celestial.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d8 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-golpe-sanguijuela",
+    "slug": "golpe-sanguijuela",
+    "name": {
+      "es": "Golpe sanguijuela",
+      "en": "Leeching Strike"
+    },
+    "level": 3,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción adicional, que llevas a cabo justo después de acertar a un objetivo con un arma cuerpo a cuerpo o un ataque sin armas",
+      "en": "Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para paladines con el Juramento de la Espada de Ébano.\n\nEl objetivo del golpe recibe 3d8 de daño necrótico adicional y tú recuperas 3d4 puntos de golpe.\n\nCon un espacio de conjuro de nivel superior. Por cada nivel del espacio por encima del 3, el daño aumenta en 1d8 y los puntos de golpe que recuperas, en 1d4.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-grasa",
     "slug": "grasa",
     "name": {
@@ -7158,6 +8280,40 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-guadana-de-escarcha",
+    "slug": "guadana-de-escarcha",
+    "name": {
+      "es": "Guadaña de escarcha",
+      "en": "Frostscythe"
+    },
+    "level": 2,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para paladines con el Juramento de la Espada de Ébano.\n\nBarres el aire con tu arma y desatas una ráfaga gélida. Cada criatura en un cono de 6 m hace una tirada de salvación de Constitución. Si la falla, recibe 3d8 de daño de frío y su velocidad se reduce en 3 m durante 1 minuto. Si la supera, solo recibe la mitad del daño.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d8 por cada nivel del espacio por encima del 2.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-guarda-contra-la-muerte",
@@ -7767,6 +8923,40 @@
     "source": "heroes"
   },
   {
+    "id": "spell-horror-psiquico",
+    "slug": "horror-psiquico",
+    "name": {
+      "es": "Horror psíquico",
+      "en": "Psychic Horror"
+    },
+    "level": 4,
+    "school": {
+      "es": "Encantamiento",
+      "en": "Enchantment"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "components": "V, M",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Abrumas a una criatura dentro del alcance con visiones del Vacío. Hace una tirada de salvación de Sabiduría. Si la falla, recibe 2d10 de daño psíquico y queda asustada durante 1 minuto, y además aturdida hasta el final de tu siguiente turno. Repite la salvación al final de cada uno de sus turnos y, si la supera, el efecto termina. Si supera la primera, solo recibe la mitad del daño.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d10 por cada nivel del espacio por encima del 4.",
+      "en": ""
+    },
+    "classes": [
+      "cleric"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-identificar",
     "slug": "identificar",
     "name": {
@@ -8346,6 +9536,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-invierno-despiadado",
+    "slug": "invierno-despiadado",
+    "name": {
+      "es": "Invierno despiadado",
+      "en": "Remorseless Winter"
+    },
+    "level": 3,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para paladines con el Juramento de la Espada de Ébano.\n\nAbsorbes el calor de quienes te rodean. Cada criatura que elijas en una emanación de 9 m que se origina en ti hace una tirada de salvación de Constitución. Recibe 6d6 de daño de frío si la falla, o la mitad si la supera. En ambos casos, su velocidad se reduce a 3 m hasta el final de su siguiente turno.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-invisibilidad",
@@ -9053,6 +10277,40 @@
     "source": "heroes"
   },
   {
+    "id": "spell-lanzar-guja",
+    "slug": "lanzar-guja",
+    "name": {
+      "es": "Lanzar guja",
+      "en": "Throw Glaive"
+    },
+    "level": 1,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nCreas una guja demoníaca y la arrojas contra una criatura u objeto dentro del alcance. Haz un ataque de conjuro a distancia. Si aciertas, el objetivo recibe 1d8 de daño cortante más 1d8 de daño de fuego, y la guja rebota hacia otro objetivo que elijas a 9 m o menos del primero. Haz nuevas tiradas de ataque y de daño contra él.\n\nCon un espacio de conjuro de nivel superior. El daño de fuego aumenta en 1d8 por cada nivel del espacio por encima del 1. La guja rebota como máximo tantas veces como el nivel del espacio, y cada criatura solo puede ser objetivo una vez por lanzamiento.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-latigo-de-espinas",
     "slug": "latigo-de-espinas",
     "name": {
@@ -9270,6 +10528,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-llama-viva",
+    "slug": "llama-viva",
+    "name": {
+      "es": "Llama viva",
+      "en": "Living Flame"
+    },
+    "level": 1,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Lanzas unas llamas hacia una criatura a tu elección dentro del alcance y eliges su efecto:\n\nLlamas curativas. El objetivo recupera 2d6 puntos de golpe.\n\nLlamas abrasadoras. Haz una tirada de ataque a distancia contra el objetivo. Si aciertas, recibe 2d8 de daño de fuego.\n\nCon un espacio de conjuro de nivel superior. Puedes elegir un objetivo adicional por cada dos niveles del espacio por encima del 1 (dos objetivos con un espacio de nivel 3 o 4, tres con uno de nivel 5 o 6, cuatro con uno de nivel 7 u 8, y cinco con uno de nivel 9). Eliges el efecto de las llamas por separado para cada uno.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-llamar-al-relampago",
     "slug": "llamar-al-relampago",
     "name": {
@@ -9302,6 +10594,74 @@
       "druid"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-lluvia-de-estrellas",
+    "slug": "lluvia-de-estrellas",
+    "name": {
+      "es": "Lluvia de estrellas",
+      "en": "Starfall"
+    },
+    "level": 4,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S, M (una pizca de polvo de estrellas)",
+    "duration": {
+      "es": "1 asalto",
+      "en": "1 round"
+    },
+    "description": {
+      "es": "Haces caer estrellas en un cilindro de 9 m de radio y 12 m de altura dentro del alcance. Cada criatura en él hace una tirada de salvación de Destreza. Recibe 7d8 de daño radiante si la falla, o la mitad si la supera.\n\nHasta el principio de tu siguiente turno, una criatura que entre en el cilindro por primera vez en un turno o termine allí su turno recibe tanto daño radiante como tu nivel de druida. Solo puede recibirlo una vez por turno.",
+      "en": ""
+    },
+    "classes": [
+      "druid"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-lluvia-de-fuego",
+    "slug": "lluvia-de-fuego",
+    "name": {
+      "es": "Lluvia de fuego",
+      "en": "Rain of Fire"
+    },
+    "level": 3,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "El fuego infernal llueve en un cilindro de 6 m de radio y 12 m de altura centrado en un punto dentro del alcance. En turnos posteriores, puedes usar una acción de magia para moverlo hasta 18 m.\n\nCuando aparece, cada criatura en él hace una tirada de salvación de Destreza. Recibe 3d8 de daño de fuego si la falla, o la mitad si la supera. También hace esta salvación cuando la zona se mueve a su espacio, cuando entra en ella o cuando termina allí su turno, pero solo una vez por turno.\n\nTienes ventaja en las tiradas de ataque de conjuro contra las criaturas del cilindro y, si aciertas, causas 1d6 de daño necrótico adicional.\n\nCon un espacio de conjuro de nivel superior. El daño de fuego aumenta en 1d8 por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "warlock"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-localizar-animales-o-plantas",
@@ -9602,6 +10962,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-maldicion-de-agonia",
+    "slug": "maldicion-de-agonia",
+    "name": {
+      "es": "Maldición de agonía",
+      "en": "Curse of Agony"
+    },
+    "level": 2,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Maldices con un dolor insoportable a una criatura dentro del alcance, que hace una tirada de salvación de Constitución. El daño del conjuro empieza siendo 1d4 psíquico.\n\nSi falla, recibe el daño y el dado aumenta un paso: de 1d4 a 1d6, 1d8, 1d10 y 1d12, que es el máximo. Si la supera, recibe el daño y el efecto termina. El objetivo repite la salvación al final de cada uno de sus turnos.",
+      "en": ""
+    },
+    "classes": [
+      "warlock"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-maleficio",
     "slug": "maleficio",
     "name": {
@@ -9670,6 +11064,40 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-mano-de-guldan",
+    "slug": "mano-de-guldan",
+    "name": {
+      "es": "Mano de Gul'dan",
+      "en": "Hand of Gul'dan"
+    },
+    "level": 3,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Un meteoro demoníaco cae sobre un punto a tu elección dentro del alcance y estalla. Cada criatura en una esfera de 6 m de radio centrada en ese punto hace una tirada de salvación de Destreza. Recibe 2d8 de daño de fuego más 2d8 de daño necrótico si la falla, o la mitad si la supera.\n\nMientras dure, unos espíritus parecidos a diablillos viles revolotean por la esfera. Una criatura que entre en ella o termine allí su turno hace una tirada de salvación de Destreza. Recibe 1d8 de daño de fuego más 1d8 de daño necrótico si la falla, o la mitad si la supera. El conjuro solo puede afectar a cada criatura una vez por turno.",
+      "en": ""
+    },
+    "classes": [
+      "warlock"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-mano-de-mago",
@@ -9883,6 +11311,40 @@
       "ranger"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-marca-ignea",
+    "slug": "marca-ignea",
+    "name": {
+      "es": "Marca ígnea",
+      "en": "Fiery Brand"
+    },
+    "level": 2,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nGrabas un símbolo demoníaco en llamas sobre una criatura dentro del alcance, que hace una tirada de salvación de Sabiduría. Si la falla, recibe 3d10 de daño de fuego y queda maldita: mientras lo esté, tienes resistencia a todo el daño que cause. Si la supera, solo recibe la mitad del daño.\n\nLa criatura maldita repite la salvación al final de cada uno de sus turnos y, si la supera, el conjuro termina.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-marchitar",
@@ -10174,6 +11636,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-metamorfosis-demoniaca",
+    "slug": "metamorfosis-demoniaca",
+    "name": {
+      "es": "Metamorfosis demoníaca",
+      "en": "Metamorphosis"
+    },
+    "level": 3,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (un fragmento de alma, que se consume con el conjuro)",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nRecurres a la magia vil o del Vacío y adoptas rasgos demoníacos. Elige un beneficio, que dura hasta que termine el conjuro:\n\nDevorador. Cuando tires daño por un conjuro, arma o rasgo que cause daño de fuerza, puedes tratar cada 1 o 2 de los dados como un 3.\n\nDevastación. Cada vez que aciertes a una criatura con una tirada de ataque con un arma cuerpo a cuerpo, recibe 1d6 de daño de fuego adicional.\n\nVenganza. Tienes un bonificador de +2 a la CA, y tus puntos de golpe máximos y actuales aumentan en 5.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-moldear-la-piedra",
     "slug": "moldear-la-piedra",
     "name": {
@@ -10279,6 +11775,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-muerte-y-descomposicion",
+    "slug": "muerte-y-descomposicion",
+    "name": {
+      "es": "Muerte y descomposición",
+      "en": "Death and Decay"
+    },
+    "level": 2,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para paladines con el Juramento de la Espada de Ébano.\n\nLa corrupción se extiende en una esfera de 6 m de radio desde un punto del suelo que puedas ver dentro del alcance. Cada criatura en la zona hace una tirada de salvación de Sabiduría. Si la falla, recibe 2d6 de daño necrótico y queda maldita hasta el final de tu siguiente turno: cuando le causes daño con una tirada de ataque, recibe 1d6 de daño necrótico adicional. Si la supera, solo recibe la mitad del daño.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-muro-de-espinas",
@@ -10524,6 +12054,108 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-nova-de-caos",
+    "slug": "nova-de-caos",
+    "name": {
+      "es": "Nova de caos",
+      "en": "Chaos Nova"
+    },
+    "level": 4,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nLa energía del caos estalla en una emanación de 6 m que se origina en ti. Cada criatura que elijas en ella recibe 2d6 de daño de fuerza y debe superar una tirada de salvación de Sabiduría o queda aturdida hasta el final de tu siguiente turno.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-nova-de-escarcha",
+    "slug": "nova-de-escarcha",
+    "name": {
+      "es": "Nova de escarcha",
+      "en": "Frost Nova"
+    },
+    "level": 1,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Desatas un estallido de escarcha en una emanación de 4,5 m que se origina en ti. Cada criatura que elijas en ella hace una tirada de salvación de Constitución. Si la falla, recibe 2d6 de daño de frío y queda apresada hasta el final de tu siguiente turno. Si la supera, solo recibe la mitad del daño.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-nova-sagrada",
+    "slug": "nova-sagrada",
+    "name": {
+      "es": "Nova sagrada",
+      "en": "Holy Nova"
+    },
+    "level": 4,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Una explosión de luz sagrada llena una emanación de 9 m a tu alrededor. Cada criatura que elijas en ella hace una tirada de salvación de Constitución. Recibe 5d6 de daño radiante si la falla, o la mitad si la supera. Las demás criaturas en la emanación recuperan 3d6 puntos de golpe.\n\nCon un espacio de conjuro de nivel superior. El daño y la curación aumentan en 1d6 cada uno por cada nivel del espacio por encima del 4.",
+      "en": ""
+    },
+    "classes": [
+      "cleric"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-nube-aniquiladora",
@@ -11062,6 +12694,40 @@
       "cleric"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-palabra-de-las-sombras-dolor",
+    "slug": "palabra-de-las-sombras-dolor",
+    "name": {
+      "es": "Palabra de las Sombras: dolor",
+      "en": "Shadow Word: Pain"
+    },
+    "level": 1,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Con una palabra del Vacío causas un dolor atroz a una criatura dentro del alcance, que hace una tirada de salvación de Sabiduría. Si la falla, recibe 1d10 más tu modificador por aptitud mágica de daño psíquico y queda maldita mientras dure el conjuro. Si la supera, solo recibe la mitad del daño.\n\nHasta que termine la maldición, el objetivo recibe 1d10 de daño psíquico al principio de cada uno de sus turnos. Repite la salvación al final de cada uno de ellos y, si la supera, la maldición termina.\n\nCon un espacio de conjuro de nivel superior. El daño inicial aumenta en 1d10 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "cleric"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-palabra-de-poder-aturdir",
@@ -11630,6 +13296,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-picadura-de-serpiente",
+    "slug": "picadura-de-serpiente",
+    "name": {
+      "es": "Picadura de serpiente",
+      "en": "Serpent Sting"
+    },
+    "level": 3,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción adicional, que llevas a cabo justo después de acertar a una criatura con un arma",
+      "en": "Bonus Action, which you take immediately after hitting a creature with a weapon"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "El objetivo recibe 4d6 de daño de veneno adicional y queda envenenado hasta que termine el conjuro. Al final de cada uno de sus turnos hace una tirada de salvación de Constitución. Si la falla, recibe 2d6 de daño de veneno. Si la supera, el conjuro termina.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-piedad-con-los-moribundos",
     "slug": "piedad-con-los-moribundos",
     "name": {
@@ -11810,6 +13510,74 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-plegaria-guiada",
+    "slug": "plegaria-guiada",
+    "name": {
+      "es": "Plegaria guiada",
+      "en": "Guided Prayer"
+    },
+    "level": 3,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Reacción, que llevas a cabo cuando quedas maltrecho o recibes daño estando maltrecho",
+      "en": "Reaction, which you take when you become Bloodied or take damage while Bloodied"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Recuperas 8d4 más tu modificador por aptitud mágica puntos de golpe. Tienes ventaja en la próxima tirada de ataque que hagas antes del final de tu siguiente turno.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-poderio-de-ebano",
+    "slug": "poderio-de-ebano",
+    "name": {
+      "es": "Poderío de ébano",
+      "en": "Ebon Might"
+    },
+    "level": 1,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Invocas al vuelo negro y su poder brota de ti. Potencias a cada criatura que elijas en una emanación de 3 m que se origina en ti hasta el final de tu siguiente turno. Cuando una criatura potenciada acierte a un objetivo con una tirada de ataque, causa 1d4 de daño de fuerza adicional.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-polimorfar",
     "slug": "polimorfar",
     "name": {
@@ -11845,6 +13613,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-polimorfar-en-masa",
+    "slug": "polimorfar-en-masa",
+    "name": {
+      "es": "Polimorfar en masa",
+      "en": "Mass Polymorph"
+    },
+    "level": 9,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (un capullo de oruga)",
+    "duration": {
+      "es": "Concentración, hasta 1 hora",
+      "en": "Concentration, up to 1 hour"
+    },
+    "description": {
+      "es": "Intentas transformar a tantas criaturas como quieras en una emanación de 9 m que se origina en ti en bestias idénticas. Cada una debe superar una tirada de salvación de Sabiduría o adopta la forma de bestia mientras dure el conjuro. La supera automáticamente cualquier criatura que no sea una bestia, un gigante, un humanoide o una monstruosidad.\n\nLa nueva forma puede ser cualquier bestia de valor de desafío 0; se recomienda la cabra. El perfil del objetivo se sustituye por el de la bestia, pero conserva su alineamiento, personalidad, tipo de criatura, puntos de golpe y dados de puntos de golpe.\n\nCada objetivo obtiene tantos puntos de golpe temporales como los puntos de golpe de la bestia. El conjuro termina antes para él si se queda sin ellos.\n\nLas acciones del objetivo se limitan a las que permita su nueva anatomía, y no puede hablar ni lanzar conjuros. Su equipo se funde con la forma y no puede usarlo ni beneficiarse de él.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-polimorfar-verdadero",
@@ -12325,6 +14127,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-puas-demoniacas",
+    "slug": "puas-demoniacas",
+    "name": {
+      "es": "Púas demoníacas",
+      "en": "Demon Spikes"
+    },
+    "level": 3,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nEl poder vil hace brotar de tu cuerpo púas duras y afiladas. Mientras dure, tienes un bonificador de +2 a la CA y, cuando una criatura a 1,5 m o menos de ti te acierte con una tirada de ataque cuerpo a cuerpo, recibe 10 de daño perforante.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-puerta-arcana",
     "slug": "puerta-arcana",
     "name": {
@@ -12396,6 +14232,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-pulso-arcano",
+    "slug": "pulso-arcano",
+    "name": {
+      "es": "Pulso arcano",
+      "en": "Arcane Pulse"
+    },
+    "level": 0,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "1 asalto",
+      "en": "1 round"
+    },
+    "description": {
+      "es": "Disponible para magos y para los elfos natonocturnos.\n\nEmites un pulso de energía arcana en una emanación de 3 m que se origina en ti. Cada criatura que elijas en ella hace una tirada de salvación de Constitución. Si la falla, recibe 1d8 de daño de fuerza y su velocidad se reduce en 3 m hasta el final de tu siguiente turno.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-purificar-comida-y-bebida",
@@ -12719,6 +14589,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-rayo-ocular",
+    "slug": "rayo-ocular",
+    "name": {
+      "es": "Rayo ocular",
+      "en": "Eye Beam"
+    },
+    "level": 2,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nConcentras la magia vil en tus ojos. Al lanzar el conjuro, y como acción de magia en tus turnos posteriores mientras dure, puedes desatar una descarga. Cada criatura en un cono de 4,5 m hace una tirada de salvación de Destreza. Recibe 3d6 de daño de fuerza si la falla, o la mitad si la supera.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 por cada nivel del espacio por encima del 2.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-rayo-solar",
     "slug": "rayo-solar",
     "name": {
@@ -12861,6 +14765,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-recrecimiento",
+    "slug": "recrecimiento",
+    "name": {
+      "es": "Recrecimiento",
+      "en": "Regrowth"
+    },
+    "level": 3,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Una criatura que puedas ver dentro del alcance recupera 3d8 puntos de golpe. Mientras dure, recupera 1d8 más al principio de cada uno de tus turnos. El conjuro termina antes si ya ha devuelto al menos 24 puntos de golpe.",
+      "en": ""
+    },
+    "classes": [
+      "druid"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-reencarnar",
@@ -13110,6 +15048,40 @@
       "wizard"
     ],
     "source": "heroes"
+  },
+  {
+    "id": "spell-rescate",
+    "slug": "rescate",
+    "name": {
+      "es": "Rescate",
+      "en": "Rescue"
+    },
+    "level": 5,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Te teletransportas a un espacio libre que puedas ver dentro del alcance. Una criatura voluntaria a 18 m o menos del espacio que dejas también se teletransporta a un espacio libre a 1,5 m o menos de tu destino.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-resistencia",
@@ -13480,6 +15452,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-rezo-de-alivio",
+    "slug": "rezo-de-alivio",
+    "name": {
+      "es": "Rezo de alivio",
+      "en": "Prayer of Mending"
+    },
+    "level": 3,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, M (una pizca de polvo de plata)",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Colocas una protección sagrada sobre una criatura voluntaria dentro del alcance. La próxima vez que reciba daño, la protección se activa y la criatura recupera 1d8 más tu modificador por aptitud mágica puntos de golpe.\n\nDespués, la protección salta a otro aliado que elijas a 9 m o menos de esa criatura, con el mismo efecto. El conjuro termina si no hay ningún aliado al alcance o cuando la protección haya curado cinco veces.\n\nCon un espacio de conjuro de nivel superior. El conjuro puede curar una vez más por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "cleric"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-risa-horrible-de-tasha",
     "slug": "risa-horrible-de-tasha",
     "name": {
@@ -13624,6 +15630,40 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-rugido-de-ursoc",
+    "slug": "rugido-de-ursoc",
+    "name": {
+      "es": "Rugido de Ursoc",
+      "en": "Roar of Ursoc"
+    },
+    "level": 2,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 asalto",
+      "en": "1 round"
+    },
+    "description": {
+      "es": "Cambias de forma como si usaras Forma salvaje, pero sin gastar ninguno de sus usos. Hasta el principio de tu siguiente turno, cualquier criatura que empiece su turno a 1,5 m o menos de ti tiene desventaja en las tiradas de ataque contra otras criaturas que no seas tú.",
+      "en": ""
+    },
+    "classes": [
+      "druid"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-saber-druidico",
@@ -13803,6 +15843,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-sangre-vampirica",
+    "slug": "sangre-vampirica",
+    "name": {
+      "es": "Sangre vampírica",
+      "en": "Vampiric Blood"
+    },
+    "level": 1,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Solo para paladines con el Juramento de la Espada de Ébano.\n\nMientras dure, tus puntos de golpe máximos aumentan en 10 y, cada vez que recuperes puntos de golpe, recuperas 1d6 más.\n\nCon un espacio de conjuro de nivel superior. La curación adicional aumenta en 1d6 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-santuario",
     "slug": "santuario",
     "name": {
@@ -13975,6 +16049,74 @@
       "druid"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-sigilo-de-cadenas",
+    "slug": "sigilo-de-cadenas",
+    "name": {
+      "es": "Sigilo de cadenas",
+      "en": "Sigil of Chains"
+    },
+    "level": 5,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "27 m",
+      "en": "90 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 asalto",
+      "en": "1 round"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nUn sigilo aparece en un punto del suelo que puedas ver dentro del alcance y estalla en una esfera de 6 m de radio. Cada criatura en ella hace una tirada de salvación de Destreza. Si la falla, recibe 5d6 de daño de fuerza, es arrastrada hasta 3 m en línea recta hacia el sigilo y queda apresada hasta el final de tu siguiente turno. Si la supera, recibe la mitad del daño y su velocidad se reduce en 3 m hasta el final de tu siguiente turno.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-sigilo-de-llamas",
+    "slug": "sigilo-de-llamas",
+    "name": {
+      "es": "Sigilo de llamas",
+      "en": "Sigil of Flame"
+    },
+    "level": 2,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "27 m",
+      "en": "90 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para exploradores con la subclase Cazador de demonios.\n\nTrazas en el aire un sigilo que aparece sobre una criatura que puedas ver dentro del alcance. El objetivo hace una tirada de salvación de Constitución y recibe 2d8 de daño de fuego si la falla, o la mitad si la supera. En ambos casos, irradia calor en una emanación de 3 m que se origina en él hasta el final de su siguiente turno. Al principio de ese turno, el objetivo y cada criatura en la emanación deben superar una tirada de salvación de Constitución o reciben 1d8 de daño de fuego.\n\nCon un espacio de conjuro de nivel superior. Tanto el daño inicial como el posterior aumentan en 1d8 por cada nivel del espacio por encima del 2.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-silencio",
@@ -14940,6 +17082,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-tormenta-de-ascuas",
+    "slug": "tormenta-de-ascuas",
+    "name": {
+      "es": "Tormenta de ascuas",
+      "en": "Emberstorm"
+    },
+    "level": 4,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Unas ascuas al rojo blanco llenan una esfera de 6 m de radio centrada en un punto a tu elección dentro del alcance. Cada criatura en ella hace una tirada de salvación de Constitución. Recibe 6d8 de daño de fuego si la falla, o la mitad si la supera.\n\nLas criaturas y los objetos inflamables de la zona que nadie lleve puestos ni encima empiezan a arder y reciben 1d8 de daño de fuego al principio de cada uno de sus turnos, en lugar del daño normal por arder.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d8 por cada nivel del espacio por encima del 4.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-tormenta-de-espinas",
     "slug": "tormenta-de-espinas",
     "name": {
@@ -15081,6 +17257,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-tormenta-de-huesos",
+    "slug": "tormenta-de-huesos",
+    "name": {
+      "es": "Tormenta de huesos",
+      "en": "Bonestorm"
+    },
+    "level": 5,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Solo para paladines con el Juramento de la Espada de Ébano.\n\nUn torbellino de huesos y vísceras gira a tu alrededor. Recuperas 4d6 puntos de golpe, y cada criatura en una emanación de 3 m que se origina en ti hace una tirada de salvación de Constitución. Recibe 4d8 de daño necrótico si la falla, o la mitad si la supera.",
+      "en": ""
+    },
+    "classes": [
+      "paladin"
+    ],
+    "source": "warcraft"
+  },
+  {
     "id": "spell-tormenta-de-la-venganza",
     "slug": "tormenta-de-la-venganza",
     "name": {
@@ -15218,6 +17428,108 @@
       "wizard"
     ],
     "source": "arcana"
+  },
+  {
+    "id": "spell-trampa-congelante",
+    "slug": "trampa-congelante",
+    "name": {
+      "es": "Trampa congelante",
+      "en": "Freezing Trap"
+    },
+    "level": 1,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Colocas una trampa invisible e intangible en un punto del suelo a tu elección dentro del alcance. La primera vez que una criatura se acerque a 1,5 m o menos de ella, la trampa estalla en escarcha y el conjuro termina. La criatura debe superar una tirada de salvación de Constitución o queda apresada durante 1 minuto. Ese estado termina si recibe daño.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-trampa-explosiva",
+    "slug": "trampa-explosiva",
+    "name": {
+      "es": "Trampa explosiva",
+      "en": "Explosive Trap"
+    },
+    "level": 5,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Colocas una trampa invisible e intangible en un punto del suelo a tu elección dentro del alcance. La primera vez que una criatura se acerque a 1,5 m o menos de ella, estalla en una esfera de fuego de 6 m de radio y el conjuro termina. Cada criatura en la esfera debe superar una tirada de salvación de Destreza o recibe 8d6 de daño de fuego y, si es Enorme o más pequeña, es empujada 6 m en línea recta desde la trampa.",
+      "en": ""
+    },
+    "classes": [
+      "ranger"
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "spell-tranquilidad",
+    "slug": "tranquilidad",
+    "name": {
+      "es": "Tranquilidad",
+      "en": "Tranquility"
+    },
+    "level": 6,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Mientras dure, el poder de la naturaleza fluye a tu alrededor en una emanación de 18 m. Las criaturas que elijas en ella tienen resistencia al daño contundente, cortante y perforante. Como acción adicional, puedes hacer que cada aliado en la emanación recupere 2d8 más tu modificador por aptitud mágica puntos de golpe.\n\nCon un espacio de conjuro de nivel superior. La curación aumenta en 1d8 por cada nivel del espacio por encima del 6.",
+      "en": ""
+    },
+    "classes": [
+      "druid"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-trepar-cual-aracnido",
@@ -15793,6 +18105,40 @@
       "druid"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-vuelo-onirico",
+    "slug": "vuelo-onirico",
+    "name": {
+      "es": "Vuelo onírico",
+      "en": "Dream Flight"
+    },
+    "level": 5,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Recurres a la magia del vuelo verde y obtienes estos beneficios mientras dure:\n\nPresencia curativa. Cuando te muevas a 1,5 m o menos de una criatura, puedes devolverle 5d4 puntos de golpe. Cada criatura solo puede recuperarlos una vez por turno.\n\nAlas. Si no tienes alas, te brotan unas espectrales. Tienes una velocidad volando de 18 m, puedes levitar y tu movimiento no provoca ataques de oportunidad.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer"
+    ],
+    "source": "warcraft"
   },
   {
     "id": "spell-zancada-prodigiosa",

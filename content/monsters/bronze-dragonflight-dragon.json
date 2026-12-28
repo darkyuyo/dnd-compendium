@@ -1,0 +1,156 @@
+{
+  "id": "monster-bronze-dragonflight-dragon",
+  "slug": "bronze-dragonflight-dragon",
+  "name": {
+    "es": "Dragón del vuelo bronce",
+    "en": "Bronze Dragonflight Dragon"
+  },
+  "size": {
+    "es": "Gargantuesco o Enorme",
+    "en": "Gargantuan or Huge"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 22,
+  "hitPoints": "370 (20d20 + 160)",
+  "initiative": "+16 (26)",
+  "speed": {
+    "es": "12 m, excavar 12 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 14,
+    "con": 27,
+    "int": 18,
+    "wis": 25,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +9, Sab +14",
+    "en": ""
+  },
+  "skills": {
+    "es": "Historia +18, Percepción +21, Sigilo +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, orco y otros dos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 31",
+    "en": ""
+  },
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar ralentizar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +16, alcance 4,5 m. Acierto: 40 (9d6 + 9) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 22):\nA voluntad: augurio, cambiar de forma (solo forma de bestia o humanoide, sin obtener puntos de golpe temporales y sin necesitar concentración ni puntos de golpe temporales para mantenerlo), ralentizar\n2/día cada uno: adivinación, conocer las leyendas, escudriñar\n1/día: parar el tiempo",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de arena abrasadora (recarga 5-6)",
+        "en": "Superheated Sand Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 23, cada criatura en un cono de 27 m. Fallo: 38 (11d6) de daño de fuego más 38 (11d6) de daño cortante. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y hace un ataque de Desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arenas del tiempo",
+        "en": "Sands of Time"
+      },
+      "description": {
+        "es": "El dragón crea un torbellino de arena mágica. Tirada de salvación de Destreza: CD 22, cada criatura en un cilindro de 3 m de radio y 9 m de altura que se origina en un punto que el dragón pueda ver a 36 m o menos. Fallo: 15 (6d4) de daño cortante, y el objetivo obtiene 1 nivel de agotamiento. Mientras tenga algún nivel de agotamiento, el objetivo parece 3d10 años mayor. Éxito: solo la mitad del daño. Fallo o éxito: El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza de luz",
+        "en": "Spear of Light"
+      },
+      "description": {
+        "es": "El dragón lanza saeta guía (versión de nivel 8) usando la misma aptitud mágica que para su lanzamiento de conjuros (+14 a acertar con ataques de conjuro). El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "monster-naga-sea-witch",
+  "slug": "naga-sea-witch",
+  "name": {
+    "es": "Naga bruja marina",
+    "en": "Naga Sea Witch"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "136 (21d8 + 42)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 10,
+    "con": 14,
+    "int": 18,
+    "wis": 16,
+    "cha": 14
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, darnassiano, nazja, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La naga hace tres ataques de Descarga de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga de relámpago",
+        "en": "Lightning Blast"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 18 m a distancia. Acierto: 17 (5d6) de daño de relámpago.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Reprensión acuosa",
+        "en": "Watery Rebuke"
+      },
+      "description": {
+        "es": "Detonante: un enemigo que la naga pueda ver entra en un espacio a 1,5 m o menos de ella. Respuesta: Tirada de salvación de Fuerza: CD 15, el enemigo que lo ha detonado. Fallo: 14 (4d6) de daño de frío. Si el objetivo es Grande o más pequeño, un torrente de agua lo empuja hasta 9 m en línea recta para alejarlo de la naga.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

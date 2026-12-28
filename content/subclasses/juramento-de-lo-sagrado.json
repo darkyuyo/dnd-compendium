@@ -1,0 +1,75 @@
+{
+  "id": "subclass-juramento-de-lo-sagrado",
+  "slug": "juramento-de-lo-sagrado",
+  "name": {
+    "es": "Juramento de lo Sagrado",
+    "en": "Oath of the Holy"
+  },
+  "classSlug": "paladin",
+  "className": {
+    "es": "Paladín",
+    "en": "Paladin"
+  },
+  "description": {
+    "es": "Sé un faro de la Luz.\n\nEste juramento une a los paladines que protegen la vida y usan el poder de la Luz para sanar y apoyar a los demás. Comparten estos principios:\n\n• Vive al servicio de quienes tienen buena voluntad.\n• Haz cuanto puedas por aliviar el sufrimiento de los inocentes.\n• Deja que la Luz brille a través de ti para desterrar la oscuridad.",
+    "en": "Serve as a beacon of the Light"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Juramento de lo Sagrado",
+        "en": "Oath of the Holy Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de paladín de la lista, a partir de entonces siempre tienes preparados esos conjuros:\n\n• Nivel 3: Curar heridas, Palabra de curación\n• Nivel 5: Restablecimiento menor, Plegaria de curación\n• Nivel 9: Disipar magia, Palabra de curación en masa\n• Nivel 13: Aura de vida, Guarda contra la muerte\n• Nivel 17: Restablecimiento mayor, Curar heridas en masa",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Señal de la Luz",
+        "en": "Beacon of Light"
+      },
+      "description": {
+        "es": "Con una acción de magia, puedes gastar un uso de Canalizar divinidad para envolver en energía sagrada a un aliado a 18 m o menos. Durante 1 minuto, cada vez que cures a otra criatura con un conjuro o con Imponer las manos, ese aliado recupera también la mitad de esos puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Aura del Iluminado",
+        "en": "Lightbringer's Aura"
+      },
+      "description": {
+        "es": "Cada vez que lances un conjuro o uses Imponer las manos para devolver puntos de golpe a una criatura maltrecha dentro de tu Aura de protección, recupera 1d6 más.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Infusión de Luz",
+        "en": "Infusion of Light"
+      },
+      "description": {
+        "es": "Cada vez que lances un conjuro que cause daño radiante, tu reserva de Imponer las manos recupera tantos puntos de golpe como el total de los dados de ese daño, hasta un máximo de cinco veces tu nivel de paladín.",
+        "en": ""
+      }
+    },
+    {
+      "level": 20,
+      "name": {
+        "es": "Liberación sagrada",
+        "en": "Holy Deliverance"
+      },
+      "description": {
+        "es": "Como acción adicional, infundes poder sagrado en tu Aura de protección y obtienes estos beneficios durante 10 minutos o hasta que los termines (sin acción). Una vez usado este rasgo, no puedes repetirlo hasta que finalices un descanso largo, aunque también puedes recuperar el uso gastando un espacio de conjuro de nivel 5 (sin acción).\n\nPoder sanador. Cada vez que un aliado maltrecho empiece su turno en el aura, recupera tantos puntos de golpe como tu modificador por Carisma más tu bonificador por competencia.\n\nLuz solar. El aura está llena de luz brillante, que es luz solar.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

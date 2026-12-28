@@ -112,7 +112,7 @@ Perfil del homúnculo
     todo = {n.strip().lower() for n in re.split(r",\s+", ARTIFICER)}
     for s in spells:
         n = s["name"]["en"].replace("’", "'").lower()
-        if s["source"] in ("arcana", "heroes"):  # those scripts set the classes of their own spells
+        if s["source"] in ("arcana", "heroes", "warcraft"):  # those scripts set the classes of their own spells
             continue
         s["classes"] = [c for c in s["classes"] if c != "artificer"] + (["artificer"] if n in todo else [])
         todo.discard(n)

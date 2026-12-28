@@ -1,0 +1,64 @@
+{
+  "id": "subclass-senda-de-los-elementos",
+  "slug": "senda-de-los-elementos",
+  "name": {
+    "es": "Senda de los Elementos",
+    "en": "Path of the Elements"
+  },
+  "classSlug": "barbaro",
+  "className": {
+    "es": "Bárbaro",
+    "en": "Barbarian"
+  },
+  "description": {
+    "es": "Desata la furia de los elementos.\n\nEs la senda del chamán elemental. Convierte la Furia en una tormenta de llamas, escarcha y relámpagos. Si juegas como chamán, a nivel 3 obtienes además el rasgo Tótems en lugar de Conocimiento primigenio (consulta las páginas de Warcraft).",
+    "en": "Wield the fury of the elements"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Elementos furiosos",
+        "en": "Raging Elements"
+      },
+      "description": {
+        "es": "Cada vez que actives tu Furia, puedes usar una de estas opciones como parte de esa acción adicional. Mientras siga activa, puedes repetir la misma opción u otra con una acción adicional. La CD de sus tiradas de salvación es 8 más tu modificador por Constitución y tu bonificador por competencia.\n\nFuria de hielo. Tira tantos d8 como tu bonificador de daño por Furia. Lanzas hielo a una criatura a 9 m o menos de ti: haz un ataque de conjuro cuerpo a cuerpo (si está a 1,5 m o menos) o a distancia, con Constitución como aptitud mágica. Si aciertas, recibe el total como daño de frío, y la próxima vez que reciba daño de fuego antes del final de tu siguiente turno, recibe 1d10 de daño de fuego adicional.\n\nRáfaga de lava. Tira tantos d4 como tu bonificador de daño por Furia. Lanzas lava a una criatura que puedas ver a 9 m o menos, que hace una tirada de salvación de Destreza. Si la falla, recibe el total como daño de fuego, y la próxima vez que reciba daño de relámpago antes del final de tu siguiente turno, recibe 1d8 de daño de relámpago adicional. Si la supera, solo recibe la mitad del daño.\n\nDescarga de relámpagos. Tira tantos d6 como tu bonificador de daño por Furia. Lanzas un relámpago a otra criatura que puedas ver a 9 m o menos, que hace una tirada de salvación de Destreza. Si la falla, recibe el total como daño de relámpago, y la próxima vez que reciba daño de frío antes del final de tu siguiente turno, recibe 1d6 de daño de frío adicional. Si la supera, solo recibe la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Eco de los elementos",
+        "en": "Echo of the Elements"
+      },
+      "description": {
+        "es": "Conoces el truco elementalismo. Además, puedes gastar un uso de Furia para lanzar luz del día, caminar sobre el agua o muro de viento. Sabiduría es tu aptitud mágica para estos conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Vínculo primordial",
+        "en": "Primordial Bond"
+      },
+      "description": {
+        "es": "Mientras tu Furia esté activa, tienes resistencia al daño de frío, de fuego y de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Sobrecarga elemental",
+        "en": "Elemental Overload"
+      },
+      "description": {
+        "es": "Tus opciones de Elementos furiosos ganan estos efectos:\n\nFuria de hielo. Aciertes o no, el objetivo resta la mitad del total (redondeando hacia abajo) de la próxima tirada de daño que haga antes del principio de tu siguiente turno.\n\nRáfaga de lava. Supere o no la salvación, el objetivo y cada enemigo a 3 m o menos de él empiezan a arder.\n\nDescarga de relámpagos. Supere o no la salvación, un relámpago salta del objetivo a otro que elijas y puedas ver a 9 m o menos del primero. Hace una tirada de salvación de Destreza y recibe el total como daño de relámpago si la falla, o la mitad si la supera.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

@@ -31,5 +31,11 @@
   {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-dioses", "page": 97, "width": 1100, "box": [0.06, 0.05, 0.93, 0.58]},
   {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-magia", "page": 142, "width": 1100, "box": [0.01, 0.01, 0.915, 0.42]},
   {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-facciones", "page": 151, "width": 1100, "box": [0.09, 0.12, 0.93, 0.7]},
-  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-catalogo-de-aurora", "page": 134, "width": 1100, "box": [0.01, 0.79, 0.98, 0.99]}
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-catalogo-de-aurora", "page": 134, "width": 1100, "box": [0.01, 0.79, 0.98, 0.99]},
+  {"slug": "warcraft-clases", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 35, "box": [0.0, 0.2, 1.0, 0.9], "width": 1100},
+  {"slug": "warcraft-origenes", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 70, "box": [0.0, 0.35, 1.0, 0.93], "width": 1100},
+  {"slug": "warcraft-profesiones", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 107, "box": [0.0, 0.0, 1.0, 0.43], "width": 1100},
+  {"slug": "warcraft-facciones", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 116, "box": [0.0, 0.08, 1.0, 0.72], "width": 1100},
+  {"slug": "warcraft-azeroth", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 134, "box": [0.0, 0.02, 1.0, 0.75], "width": 1100},
+  {"slug": "warcraft-conflictos", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 165, "box": [0.0, 0.0, 1.0, 0.4], "width": 1100}
 ]

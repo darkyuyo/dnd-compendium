@@ -1,0 +1,125 @@
+{
+  "id": "monster-doomguard",
+  "slug": "doomguard",
+  "name": {
+    "es": "Guardia apocalíptico",
+    "en": "Doomguard"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "180 (19d10 + 76)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "12 m, volar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 13,
+    "con": 18,
+    "int": 12,
+    "wis": 12,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Fue +9, Des +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, eredun, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación demoníaca",
+        "en": "Demonic Restoration"
+      },
+      "description": {
+        "es": "Si el guardia apocalíptico muere fuera del Vacío Abisal, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo en 2d4 semanas y revive con todos sus puntos de golpe en algún lugar del Vacío Abisal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El guardia apocalíptico tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El guardia apocalíptico hace dos ataques de Garra vil y un ataque de Cornada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra vil",
+        "en": "Fel Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 19 (4d6 + 5) de daño cortante más 10 (3d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cornada",
+        "en": "Gore"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 26 (6d6 + 5) de daño perforante. Si el objetivo es una criatura Grande o más pequeña y el guardia apocalíptico se ha movido al menos 3 m en línea recta hacia ella justo antes de acertar, el objetivo recibe 17 (5d6) de daño perforante adicional y tiene el estado de derribado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pisotón de guerra",
+        "en": "War Stomp"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 17, cada criatura que esté en el suelo en una emanación de 3 m que se origina en el guardia apocalíptico. Fallo: 40 (9d8) de daño de trueno, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

@@ -1,0 +1,403 @@
+# Alzzin el Moldeador Salvaje | Alzzin the Wildshaper
+Infernal (sátiro) | M | CE
+18 12 24d8+96 | 9 m
+14 24 18 9 8 22 | Fue +7, Sab +4, Car +11
+hab: Arcanos +4, Engaño +11, Naturaleza +9
+res: necrótico
+inm: veneno; asustado, envenenado
+sen: sentir vibraciones 90 m
+id: común, darnassiano, druídico, orco
+vd: 13
+$ Alzzin
+[T]
+Forma salvaje vil (2/día) | Fel Wildshape (2/Day): Si los puntos de golpe de $ fueran a reducirse a 0, vuelven en su lugar a 200, y recupera los usos gastados de Resistencia legendaria. Además, durante 1 hora puede usar una de las acciones míticas indicadas abajo. La primera vez se transforma en un oso Enorme y la segunda, en un lobo Grande; aparte del tamaño y las acciones míticas, su perfil no cambia. Los personajes obtienen otros 10 000 PX por derrotarlo en cada una de esas formas (30 000 PX en total).
+!RL 3/día
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Garra vil. Puede sustituir un ataque por un uso de Enervación y el otro por un uso de Marchitar.
+Garra vil | Fel Claw: @c +12 1,5: {1d8+7 cortante} más {2d6 fuego}.
+Enervación | Enervation: @s Con 19, una criatura a 18 m o menos. Fallo: {4d8 necrótico}. Si el objetivo puede lanzar conjuros, no puede usar espacios de conjuro de nivel 1 hasta el final de su siguiente turno.
+Marchitar | Wither: @s Con 19, una criatura a 18 m o menos. Fallo: {3d8 necrótico}, y hasta el final de su siguiente turno el objetivo tiene desventaja en las pruebas con d20 basadas en Fuerza y resta 1d8 de sus tiradas de daño.
+[L3]
+Garra | Claw: $$ hace un ataque de Garra vil.
+Infierno vil | Fel Inferno: @s Con 19, cada criatura en una emanación de 18 m que se origina en $. Fallo: {3d6 fuego}. ½ Fallo o éxito: %1x
+Ira de Mardum (acción mítica, solo en forma de oso) | Wrath of Mardum (Mythic Action, Bear Form Only): Disponible desde la primera activación de Forma salvaje vil. @s Fue 19, una criatura a 1,5 m o menos. Fallo: {2d8 contundente} más {1d10 fuego}, y el objetivo es empujado 6 m en línea recta para alejarlo de $ y deja caer, en el espacio del que ha sido empujado, un objeto de su elección que sostenga. Durante 1 minuto, unas llamas verdes envuelven el objeto, y la criatura que lo sostenga tiene desventaja en las tiradas de ataque y de salvación.
+Presteza de Xoroth (acción mítica, solo en forma de lobo) | Alacrity of Xoroth (Mythic Action, Wolf Form Only): Disponible desde la segunda activación de Forma salvaje vil. $$ se mueve hasta 18 m sin provocar ataques de oportunidad y puede atravesar los espacios de criaturas Medianas o más pequeñas. Cada criatura sufre el siguiente efecto la primera vez que $ entra en su espacio durante este movimiento. @s Fue 19. Fallo: {3d6 cortante}, y la velocidad del objetivo se reduce en 3 m hasta el final de su siguiente turno.
+
+# Illyanna Roblecuervo | Illyanna Ravenoak
+Muerto viviente | M | CN
+18 10 17d8+51 | 9 m
+17 22 16 6 16 3 | Con +7, Sab +7
+hab: Arcanos +6, Percepción +7
+res: contundente, cortante, frío, perforante
+inm: necrótico, veneno; agotado, asustado, envenenado
+eq: arco largo, armadura de cuero tachonado, cimitarra
+sen: visión en la oscuridad 36 m
+id: común, darnassiano, orco
+vd: 11
+$ Illyanna
+[T]
+!RL 3/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques, con Cimitarra o Arco largo en cualquier combinación.
+Cimitarra | Scimitar: @c +10 1,5: {1d6+6 cortante} más {2d4 necrótico}.
+Arco largo | Longbow: @d +10 45/180: {1d8+6 perforante} más {2d4 necrótico}.
+[B]
+Orden de matar (recarga 4-6) | Kill Command (Recharge 4–6): Un aliado muerto viviente a 18 m o menos de $ puede moverse hasta la mitad de su velocidad y hacer un ataque.
+[L3]
+Trampa explosiva | Explosive Trap: $$ coloca una trampa invisible e intangible en el suelo, en un punto que pueda ver a 18 m o menos, que dura hasta el final de su siguiente turno. %1x La primera vez que una criatura que no sea $ se acerca a 1,5 m o menos de la trampa, esta explota. @s Des 15, cada criatura en una esfera de 6 m de radio centrada en la trampa. Fallo: {3d8 fuego}. ½
+Golpear | Strike: $$ hace un ataque de Cimitarra.
+
+# Immol’thar | Immol’thar
+Infernal (demonio) | G | CE
+17 7 11d20+77 | 12 m
+24 14 24 5 20 3 | Des +7, Car +1
+hab: Percepción +10
+res: contundente, cortante, frío, fuego, perforante, relámpago
+inm: veneno; agotado, asustado, envenenado
+sen: visión verdadera 90 m
+vd: 16
+$ Immol’thar
+[T]
+!RL 3/día
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Mordisco y usa Pisotón.
+Mordisco | Bite: @c +12 3: {2d10+7 perforante} más {1d8 veneno}.
+Pisotón | Stomp: @s Fue 20, una criatura que $ pueda ver a 1,5 m o menos. Fallo: {3d12 contundente}, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño.
+[B]
+Invocar Ojos de Immol’thar (recarga 6) | Summon Eyes of Immol’thar (Recharge 6): Aparecen dos Ojos de Immol’thar en espacios sin ocupar a 18 m o menos de $. Cada Ojo es un objeto Diminuto (CA 19; PG 10; inmunidad al daño psíquico y de veneno). Una criatura que empiece su turno a 1,5 m o menos de un Ojo ve reducida a la mitad su velocidad, sufre una penalización de −2 a la CA y a las tiradas de salvación de Destreza y no puede llevar a cabo reacciones; además, en su turno solo puede llevar a cabo una acción o una acción adicional, no ambas, y hacer un único ataque si realiza la acción de atacar. En su turno, $ puede mover ambos Ojos hasta 18 m como acción adicional.
+[L3]
+Dentellada | Chomp: $$ hace un ataque de Mordisco.
+Embestida vil | Fel Rush: $$ se mueve hasta su velocidad sin provocar ataques de oportunidad. Cada criatura que quede a 1,5 m o menos de $ durante el movimiento sufre una vez el siguiente efecto. @s Des 20. Fallo: {2d10 contundente} más {2d6 fuego}. ½ Fallo o éxito: %1x
+Mirada marchitadora | Withering Gaze: @s Con 18, una criatura que $ pueda ver a 18 m o menos. Fallo: {2d10 necrótico}, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.
+
+# Príncipe Tortheldrin | Prince Tortheldrin
+Humanoide (elfo) | M | LE
+17 9 21d8+84 | 9 m, volar 18 m (tras Metamorfosis vil)
+9 18 19 20 9 16 | Fue +4, Des +9, Sab +4, Car +8
+hab: Arcanos +15, Percepción +4, Religión +10, Sigilo +9
+res: fuego, veneno
+inm: agarrado, apresado, paralizado
+eq: armadura de cuero tachonado, espadas cortas (2; gujas de guerra)
+sen: visión en la oscuridad 18 m
+id: común, darnassiano, orco
+vd: 15
+$ Tortheldrin
+[T]
+Invencibilidad demoníaca | Demonic Invincibility: $$ tiene inmunidad a todo el daño mientras esté a 90 m o menos de Immol’thar. Este atributo termina si Immol’thar muere.
+Metamorfosis vil (se recarga tras un descanso corto o largo) | Fel Metamorphosis (Recharges after a Short or Long Rest): Si los puntos de golpe de $ fueran a reducirse a 0, vuelven en su lugar a 178, obtiene una velocidad volando de 18 m, recupera los usos gastados de Resistencia legendaria, pasa a ser Grande y su tipo cambia a infernal (demonio). Además, durante 1 hora puede usar la acción mítica indicada abajo. Los personajes obtienen otros 13 000 PX (26 000 PX en total) por derrotarlo después.
+Libertad de movimiento | Freedom of Movement: El terreno difícil no afecta al movimiento de $, y los conjuros y otros efectos mágicos no pueden reducir su velocidad.
+!RL 3/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Guja de guerra y usa Explosión Arcana.
+Guja de guerra | Warglaive: @c +9 1,5: {1d6+4 cortante} más {3d6 fuego}.
+Explosión Arcana | Arcane Blast: @s Fue 18, una criatura que $ pueda ver a 18 m o menos. Fallo: {8d6 fuerza}, y el objetivo es empujado hasta 9 m en línea recta para alejarlo de $.
+!CONJ Int 18: A voluntad: *Burning Hands* (versión de nivel 2), *Command* (versión de nivel 2), *Detect Thoughts*, *Mage Hand*
+[R]
+Contrahechizo (2/día) | Counterspell (2/Day): $$ lanza *Counterspell* %resp
+[L3]
+Orden imperial | Imperial Command: $$ usa Lanzamiento de conjuros para lanzar *Command* (versión de nivel 2). %1x
+Incinerar | Incinerate: $$ usa Lanzamiento de conjuros para lanzar *Burning Hands* (versión de nivel 2).
+Golpear | Strike: $$ hace un ataque de Guja de guerra.
+Embestida vil (acción mítica) | Fel Rush (Mythic Action): Disponible si Metamorfosis vil se ha activado en la última hora. $$ se mueve hasta su velocidad sin provocar ataques de oportunidad. Cada criatura que quede a 1,5 m o menos de él durante el movimiento sufre una vez el siguiente efecto. @s Des 18. Fallo: {4d6 fuego}. ½
+
+# Cho’Rush el Observador | Cho’Rush the Observer
+Gigante (ogro) | L | LE
+11 2 14d10+56 | 12 m
+19 7 18 11 24 9 | Fue +8, Des +2, Con +8
+hab: Percepción +11
+eq: bastón
+id: común, ogro, orco
+vd: 9
+$ Cho’Rush
+[T]
+!RL 2/día
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Bastón relampagueante y después usa Lanzamiento de conjuros para lanzar *Fear*.
+Bastón relampagueante | Lightning Staff: @x +11 3 18: {3d10 relámpago}.
+!CONJ Sab 18: A voluntad: *Fear* // 1/día cada uno: *Chain Lightning*, *Warding Bond*, *Zone of Truth*
+[B]
+Ayuda del consejero (2/día) | Adviser’s Aid (2/Day): $$ lanza *Bless*, *Dispel Magic*, *Healing Word* (versión de nivel 4) o *Lesser Restoration*, que no requiere componentes y utiliza la misma aptitud mágica que Lanzamiento de conjuros.
+
+# Rey Gordok | King Gordok
+Gigante (ogro) | L | LE
+16 6 18d10+90 | 12 m
+24 13 20 8 18 9 | Fue +12, Con +10
+hab: Atletismo +12, Intimidación +9, Supervivencia +9
+eq: espadón, semiplaca
+id: común, ogro, orco
+vd: 15
+$ Gordok
+[T]
+!RL 3/día
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques, con Hoja bárbara o Roca en cualquier combinación.
+Hoja bárbara | Barbarous Blade: @c +12 3: {4d6+7 cortante}. Si el objetivo es una criatura que no tiene ya una herida desgarradora, sufre el siguiente efecto. @s Con 20. Fallo: el objetivo recibe una herida desgarradora y pierde {1d10} puntos de golpe al principio de cada uno de sus turnos. La herida se cierra tras 1 minuto, cuando un conjuro le devuelve puntos de golpe o cuando él u otra criatura a 1,5 m o menos usa una acción para taponarla y supera una prueba de Sabiduría (Medicina) CD 20.
+Roca | Boulder: @d +12 18/72: {2d12+7 contundente}. %D Mediano
+[L3]
+Carga enloquecida | Berserk Charge: $$ se mueve hasta su velocidad y hace un ataque de Hoja bárbara.
+Pisotón de guerra | War Stomp: @s Fue 20, cada criatura en una emanación de 4,5 m que se origina en $. Fallo: {4d12 contundente}, y el objetivo tiene el estado de incapacitado hasta el final de su siguiente turno. Éxito: solo la mitad del daño. Fallo o éxito: %1x
+
+# Mago sangriento Thalnos | Bloodmage Thalnos
+Muerto viviente | M | CE
+15 3 18d8+72 | 9 m
+16 8 18 20 14 8 | Des +3, Sab +6
+hab: Arcanos +9, Percepción +6
+inm: frío, necrótico, veneno; agotado, asustado, envenenado, hechizado, paralizado
+eq: bastón
+sen: visión en la oscuridad 36 m
+id: común, orco
+vd: 9
+$ Thalnos
+[T]
+!RL 2/día
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Descarga de las Sombras.
+Descarga de las Sombras | Shadow Bolt: @x +9 1,5 36: {3d10+5 necrótico}.
+Llamas divinas (1/día) | Divine Flames (1/Day): $$ lanza *Flame Strike*, utilizando la Inteligencia como aptitud mágica (CD de salvación 17).
+Vendaval de espíritus (recarga 5-6) | Spirit Gale (Recharge 5–6): @s Des 17, cada criatura en una esfera de 3 m de radio centrada en un punto que $ pueda ver a 18 m o menos. Fallo: {6d8 necrótico}, y el objetivo tiene el estado de apresado hasta el principio del siguiente turno de $. Éxito: solo la mitad del daño.
+[R]
+Magia protectora (3/día) | Protective Magic (3/Day): $$ lanza *Counterspell* o *Shield* en respuesta al detonante del conjuro, utilizando la misma aptitud mágica que Llamas divinas.
+
+# Maestro de canes Loksey | Houndmaster Loksey
+Humanoide (humano) | M | NE
+16 8 20d8+80 | 9 m
+20 18 18 9 20 11 |
+hab: Percepción +9, Trato con animales +13
+eq: armadura de cuero tachonado, hachas de mano (4)
+id: común, orco
+vd: 9
+$ Loksey
+[T]
+Aura de lealtad | Aura of Loyalty: $$ emite un aura en una emanación de 9 m mientras no tenga el estado de incapacitado. Cada bestia en el aura tiene ventaja en las tiradas de salvación, obtiene {2d12} puntos de golpe temporales cuando empieza su turno en ella y causa {1d10} de daño adicional cuando acierta con una tirada de ataque.
+!RL 2/día
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Hacha de mano.
+Hacha de mano | Handaxe: @x +9 1,5 6/18: {1d6+5 cortante}, más {4d6 cortante} si el objetivo está a 1,5 m o menos de una bestia.
+[B]
+Orden de matar (recarga 4-6) | Kill Command (Recharge 4–6): Hasta tres bestias que elija $ a 18 m o menos pueden usar su reacción para moverse hasta la mitad de su velocidad y hacer un ataque.
+
+# Arcanista Doan | Arcanist Doan
+Humanoide (humano, mago) | M | NE
+15 6 22d8+66 | 12 m
+9 14 16 21 16 11 | Des +6, Int +9, Sab +7
+hab: Arcanos +13, Religión +9, Sigilo +6
+eq: bastón
+id: común, orco
+vd: 10
+$ Doan
+[T]
+Burbuja arcana (se recarga tras un descanso corto o largo) | Arcane Bubble (Recharges after a Short or Long Rest): Si los puntos de golpe de $ fueran a reducirse a 0, vuelven en su lugar a 165, tiene inmunidad a todo el daño hasta el principio de su siguiente turno y recupera los usos gastados de Resistencia legendaria. Además, durante 1 hora puede usar la acción Detonar y la acción adicional Tomo antihechizos. Los personajes obtienen otros 5900 PX (11 800 PX en total) por derrotarlo después.
+!RL 2/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Deflagración Arcana y usa Lanzamiento de conjuros para lanzar *Polymorph*, si está disponible.
+Deflagración Arcana | Arcane Explosion: @x +9 1,5 36: {3d8+5 fuerza}.
+Detonar (requiere Burbuja arcana; recarga 5-6) | Detonate (Requires Arcane Bubble; Recharge 5–6): @s Des 17, cada criatura que elija $ en una emanación de 18 m que se origina en él. Fallo: {7d10 fuego}. ½
+!CONJ Int 17: A voluntad: *Detect Thoughts*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Prestidigitation* // 2/día: *Polymorph* // 1/día: *Prismatic Spray*
+[B]
+Paso brumoso | Misty Step: $$ se teletransporta a un espacio sin ocupar que pueda ver a 9 m o menos.
+Tomo antihechizos (requiere Burbuja arcana) | Anti-Spell Tome (Requires Arcane Bubble): $$ invoca un tomo flotante en un espacio sin ocupar a 9 m o menos. Es un objeto con CA 20, PG 25, inmunidad al daño psíquico y de veneno y una velocidad volando de 6 m, y supera automáticamente las tiradas de salvación. Las criaturas que no sean $ no pueden llevar a cabo la acción de magia a 3 m o menos del tomo.
+
+# Campeón Escarlata Herod | Scarlet Champion Herod
+Humanoide (humano) | M | LE
+17 9 22d8+110 | 12 m
+20 18 20 7 9 11 | Fue +11, Con +11
+hab: Atletismo +10, Intimidación +10, Perspicacia +4
+eq: gran hacha, semiplaca, yelmo pavoroso
+id: común, orco
+vd: 18
+$ Herod
+[T]
+Desafío maltrecho | Bloodied Defiance: Mientras esté maltrecho, $ tiene resistencia al daño contundente, cortante y perforante.
+!RL 3/día
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Gran hacha.
+Gran hacha | Greataxe: @c +11 1,5: {2d12+5 cortante} más {4d6 fuerza}.
+[B]
+Salto heroico | Heroic Leap: $$ salta hasta 9 m gastando 3 m de movimiento. Después tiene ventaja en la siguiente tirada de ataque que haga antes del final de este turno.
+[R]
+Carga vengativa | Vengeful Charge: Detonante: una tirada de ataque a distancia acierta a $. Respuesta: $ se mueve hasta su velocidad hacia la criatura que lo ha provocado sin provocar ataques de oportunidad.
+[L3]
+Golpe frenético | Frenzied Strike: $$ hace un ataque de Gran hacha.
+Tajo del devastador | Ravager’s Cleave: @s Des 19, cada criatura en una emanación de 3 m que se origina en $. Fallo: {4d12 cortante} más {4d6 fuerza}. ½ Fallo o éxito: %1x
+
+# Comandante Escarlata Mograine | Scarlet Commander Mograine
+Humanoide (humano) | M | LE
+20 6 26d8+104 | 9 m
+20 13 18 16 12 20 | Fue +10, Con +9, Sab +6
+hab: Atletismo +10, Percepción +6, Religión +13, Supervivencia +6
+res: radiante, veneno
+eq: armadura de placas, escudo
+id: común, orco
+vd: 13
+$ Mograine
+[T]
+Aura consagrada | Consecrated Aura: Al final de cada uno de los turnos de $, cada criatura en una emanación de 1,5 m que se origina en él recibe {2d8 radiante}, siempre que $ no tenga el estado de incapacitado.
+!RL 2/día
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Golpe de cruzado.
+Golpe de cruzado | Crusader Strike: @x +10 1,5 18: {1d8+5 contundente} más {6d8 radiante}, y el objetivo sufre uno de estos efectos a elección de $. Cegado: tiene el estado de cegado hasta el final de su siguiente turno. Tambaleante: hasta el final de su siguiente turno, solo puede llevar a cabo en su turno una acción o una acción adicional, no ambas.
+Golpes súbitos (1/día) | Sudden Strikes (1/Day): $$ lanza *Steel Wind Strike*, utilizando el Carisma como aptitud mágica (+10 a acertar con ataques de conjuro).
+
+# Alta inquisidora Sally Melenablanca | High Inquisitor Sally Whitemane
+Humanoide (humano) | M | LE
+16 9 20d8+40 | 9 m
+9 18 14 18 20 18 | Des +9, Con +7, Sab +10
+hab: Engaño +9, Intimidación +14, Religión +14
+res: contundente, cortante, perforante, veneno
+inm: aturdido
+id: común, orco
+vd: 13
+$ Melenablanca
+[T]
+!RL 3/día
+Resurrección Escarlata (se recarga tras un descanso corto o largo) | Scarlet Resurrection (Recharges after a Short or Long Rest): Si los puntos de golpe de $ fueran a reducirse a 0, vuelven en su lugar a 130, y resucita al comandante Escarlata Mograine con todos sus puntos de golpe. Ambos recuperan los usos gastados de Resistencia legendaria. Los personajes obtienen otros 20 000 PX (40 000 PX en total por los dos) por derrotarlos después.
+Espíritus guardianes | Spirit Guardians: Unos espíritus condenados rodean a $ en una emanación de 9 m mientras no tenga el estado de incapacitado. La emanación es terreno difícil para sus enemigos. @s Sab 18, cualquier enemigo que empiece su turno en la emanación. Fallo: {4d8 radiante}. ½
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Bastón sagrado. Puede sustituir un ataque por un uso de Lanzamiento de conjuros.
+Bastón sagrado | Holy Staff: @x +10 1,5 36: {4d10+5 radiante}. $$ o una criatura que pueda ver a 36 m o menos obtiene tantos puntos de golpe temporales como la mitad del daño radiante causado.
+!CONJ Sab 18: A voluntad: *Freedom of Movement*, *Zone of Truth* // 2/día: *Flame Strike* // 1/día: *Dominate Person*
+[B]
+Restablecimiento | Restoration: $$ lanza *Lesser Restoration*, utilizando la misma aptitud mágica que Lanzamiento de conjuros.
+
+# Barón Ashbury | Baron Ashbury
+Muerto viviente | M | NE
+16 4 11d8+33 | 9 m, volar 9 m (tras Forma de arcángel oscuro)
+15 14 16 10 13 15 |
+hab: Percepción +5, Sigilo +4
+res: necrótico
+inm: veneno; agotado, envenenado
+sen: visión en la oscuridad 18 m
+id: común, orco, renegado
+vd: 4
+$ Ashbury
+[T]
+Forma de arcángel oscuro (se recarga tras un descanso corto o largo) | Dark Archangel Form (Recharges after a Short or Long Rest): Si los puntos de golpe de $ fueran a reducirse a 0, vuelven en su lugar a 82, y obtiene una velocidad volando de 9 m. Además, durante 1 hora puede usar la acción mítica indicada abajo. Los personajes obtienen otros 1100 PX (2200 PX en total) por derrotarlo después.
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Explosión de dolor.
+Explosión de dolor | Pain Blast: @x +4 1,5 18: {1d10+2 psíquico}.
+Asfixiar (recarga 6) | Asphyxiate (Recharge 6): @s Con 13, cada criatura que elija $ a 9 m o menos. Fallo: {4d8 necrótico}. ½
+[L3]
+Dolor atroz | Wracking Pain: @s Sab 13, una criatura que $ pueda ver a 9 m o menos. Fallo: {1d8 psíquico}.
+Calamidad (acción mítica) | Calamity (Mythic Action): Disponible si Forma de arcángel oscuro se ha activado en la última hora. @s Con 13, cada criatura que elija $ en una emanación de 3 m que se origina en él. Fallo: {1d8 psíquico}. Fallo o éxito: %1x
+
+# Barón Filargenta | Baron Silverlaine
+Muerto viviente | M | NE
+12 5 12d8 | 1,5 m, volar 9 m (levitar)
+1 14 11 10 10 14 | Sab +3
+res: ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno
+inm: necrótico, veneno; agarrado, agotado, apresado, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado
+sen: visión en la oscuridad 18 m
+id: común, orco, renegado
+vd: 5
+$ Filargenta
+[T]
+Movimiento incorpóreo | Incorporeal Movement: $$ puede atravesar otras criaturas y objetos como si fueran terreno difícil. Recibe {1d10 fuerza} si termina su turno dentro de un objeto.
+[A]
+Ataque múltiple | Multiattack: $$ hace un ataque de Golpe con objeto y usa Empujón telequinético.
+Golpe con objeto | Object Slam: @x +5 1,5 9: {2d4+2 contundente}.
+Empujón telequinético | Telekinetic Thrust: @s Fue 13, una criatura que $ pueda ver a 9 m o menos. Fallo: {2d6+2 fuerza}, y el objetivo es empujado hasta 9 m en línea recta para alejarlo de $.
+[L3]
+Velo maldito | Cursed Veil: @s Con 13, una criatura que $ pueda ver a 9 m o menos. Fallo: {2d6 necrótico}.
+Sombras cegadoras de Odo | Odo’s Blinding Shadows: El espíritu de Odo el Vigía Ciego lanza sombras. @s Con 13, una criatura que $ pueda ver a 18 m o menos. Fallo: {2d6 necrótico}, y el objetivo tiene el estado de cegado hasta el final del siguiente turno de $. Fallo o éxito: %1x
+Drenaje de alma de Rethilgore | Rethilgore’s Soul Drain: El espíritu de Rethilgore devora el alma de un enemigo. @s Car 13, una criatura que $ pueda ver a 18 m o menos. Fallo: {2d6 necrótico}, y el objetivo tiene el estado de apresado hasta el final del siguiente turno de $. Fallo o éxito: %1x
+
+# Comandante Vallefont | Commander Springvale
+Muerto viviente | M | NE
+18 6 12d8+12 | 9 m, volar 9 m (levitar)
+1 11 12 11 12 16 |
+res: ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno
+inm: necrótico, veneno; agarrado, agotado, apresado, asustado, envenenado
+sen: visión en la oscuridad 18 m
+id: común, orco, renegado
+vd: 5
+$ Vallefont
+[T]
+Aura de profanación | Aura of Desecration: Durante el combate, un aura sombría rodea a $ en una emanación de 6 m mientras no tenga el estado de incapacitado. Es terreno difícil para las criaturas que no sean muertos vivientes, que además reciben {1d6 necrótico} cuando terminan su turno en ella.
+!RL 1/día
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Golpe maléfico.
+Golpe maléfico | Malefic Strike: @c +6 1,5: {2d6+3 cortante}.
+Escudo de los pérfidos (recarga 5-6) | Shield of the Perfidious (Recharge 5–6): @s Des 14, cada criatura en un cono de 9 m. Fallo: {4d10 necrótico}. ½
+[B]
+Repeler a los intrusos (1/día) | Repel the Intruders (1/Day): Si $ está maltrecho y no tiene aliados a 9 m o menos, invoca dos espectros de Vallefont, uno oficial atormentado y otro guardia gimiente, en espacios sin ocupar distintos a 3 m o menos. Los espectros están bajo su control y comparten su posición en la iniciativa, pero actúan justo después de él.
+
+# Espectro de Vallefont | Springvale’s Specter
+Muerto viviente | M | CE
+12 2 3d8 | 1,5 m, volar 15 m (levitar)
+1 14 11 10 10 14 |
+res: ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno
+inm: necrótico, veneno; agarrado, agotado, apresado, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado
+sen: visión en la oscuridad 18 m
+id: entiende común, orco y renegado, pero no puede hablar
+vd: 1
+$ el espectro
+[T]
+Movimiento incorpóreo | Incorporeal Movement: $$ puede atravesar otras criaturas y objetos como si fueran terreno difícil. Recibe {1d10 fuerza} si termina su turno dentro de un objeto.
+Sensibilidad a la luz solar | Sunlight Sensitivity: Bajo la luz del sol, $ tiene desventaja en las pruebas de característica y las tiradas de ataque.
+[A]
+Consumir vida | Life Drain: @c +4 1,5: {2d6 necrótico}. Si el objetivo es una criatura, sus puntos de golpe máximos se reducen en una cantidad igual al daño recibido.
+Gritos del pasado (solo guardia gimiente) | Screams of the Past (Wailing Guard Only): @s Con 12, cada criatura en una emanación de 6 m que se origina en $. Fallo: {2d6 psíquico}, y la criatura pierde la concentración.
+Potenciación profana (solo oficial atormentado) | Unholy Empowerment (Tormented Officer Only): Un muerto viviente a 1,5 m o menos de $ recupera {1d6} puntos de golpe.
+[R]
+Muro de escudos (solo oficial atormentado) | Shield Wall (Tormented Officer Only): Detonante: una tirada de ataque cuerpo a cuerpo acierta a un aliado a 1,5 m o menos de $. Respuesta: el objetivo suma 2 a su CA contra ese ataque, lo que puede hacer que falle.
+
+# Lord Walden | Lord Walden
+Muerto viviente | M | NE
+16 6 15d8+30 | 9 m
+16 17 14 18 14 8 | Con +5, Sab +5
+hab: Arcanos +7, Percepción +5
+res: frío
+inm: necrótico, veneno; agotado, envenenado, hechizado
+sen: visión en la oscuridad 36 m
+id: común, orco, renegado
+vd: 6
+$ Walden
+[T]
+!RL 1/día
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Esquirla de hielo.
+Esquirla de hielo | Ice Shard: @x +7 1,5 36: {2d10 frío}.
+Viales alquímicos | Alchemical Vials: $$ crea una mezcla al azar (tira 1d6) en una esfera de 3 m de radio centrada en un punto que pueda ver a 9 m o menos: 1-2, Mezcla venenosa; 3-4, Mezcla de escarcha; 5, Coagulante tóxico; 6, Catalizador tóxico.
+Mezcla venenosa (vial 1-2) | Poisonous Mixture (Vial 1–2): @s Con 15, cada criatura en la esfera. Fallo: {2d6 veneno}, y el objetivo tiene el estado de envenenado y repite la salvación al final de cada uno de sus turnos, poniendo fin al efecto si la supera. Tras 1 minuto la supera automáticamente. Mientras esté envenenado, recibe {1d6 veneno} al principio de cada uno de sus turnos. Éxito: solo la mitad del daño.
+Mezcla de escarcha (vial 3-4) | Frost Mixture (Vial 3–4): @s Con 15, cada criatura en la esfera. Fallo: {4d6 frío}, y la velocidad del objetivo se reduce en 3 m hasta el final de su siguiente turno. Éxito: solo la mitad del daño.
+Coagulante tóxico (vial 5) | Toxic Coagulant (Vial 5): Llena la esfera durante 1 minuto o hasta que $ muera, y la convierte en terreno difícil. @s Des 15, cualquier criatura que entre en la esfera o empiece su turno en ella (una vez por turno como máximo). Fallo: {3d8 veneno}, y el objetivo tiene el estado de envenenado. Mientras lo esté por este efecto, su velocidad se reduce en 3 m. Repite la salvación al final de cada uno de sus turnos, poniendo fin al efecto si la supera; cada fallo reduce su velocidad otros 3 m. Éxito: solo la mitad del daño.
+Catalizador tóxico (vial 6) | Toxic Catalyst (Vial 6): Llena la esfera durante 1 minuto o hasta que $ muera, y la convierte en terreno difícil. @s Des 15, cualquier criatura que entre en la esfera o empiece su turno en ella (una vez por turno como máximo). Fallo: {3d10 fuego}. ½
+[L3]
+Golpe gélido | Freezing Strike: $$ hace un ataque de Esquirla de hielo.
+
+# Lord Godfrey | Lord Godfrey
+Muerto viviente | M | NE
+16 6 16d8+32 | 9 m
+16 17 14 18 14 8 | Con +5, Sab +5
+hab: Percepción +5
+inm: necrótico, veneno; agotado, envenenado, hechizado
+sen: visión en la oscuridad 36 m
+id: común, orco, renegado
+vd: 6
+$ Godfrey
+[T]
+!RL 1/día
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques, con Pistola con hoja o Bala maldita en cualquier combinación.
+Pistola con hoja | Bladed Pistol: @c +6 1,5: {2d10+3 necrótico}, y el objetivo tiene el estado de asustado hasta el final de su siguiente turno.
+Bala maldita | Cursed Bullet: @d +6 18: {2d10+3 necrótico}, y el objetivo tiene el estado de envenenado. Al final de cada uno de sus turnos hace una tirada de salvación de Constitución CD 15, poniendo fin al efecto si la supera. Tras 1 minuto la supera automáticamente. Mientras esté envenenado, recibe {1d10 veneno} al principio de cada uno de sus turnos.
+Descarga de pistola (recarga 5-6) | Pistol Barrage (Recharge 5–6): @s Des 14, cada criatura en un cono de 18 m. Fallo: {8d6 necrótico}. ½
+
+# Monstruosidad pustulenta | Pustulant Monstrosity
+Muerto viviente | L | NE
+9 -1 6d10+24 | 9 m
+19 8 19 3 8 5 |
+inm: veneno; agotado, envenenado
+sen: visión en la oscuridad 18 m
+id: entiende común y gigante, pero no puede hablar
+vd: 2
+$ la monstruosidad
+[T]
+Pústulas pestilentes | Pestilent Pustules: Una criatura que acierte a $ con una tirada de ataque cuerpo a cuerpo recibe {1d6 veneno}.
+!FORT
+[A]
+Golpe | Slam: @c +6 1,5: {1d8+4 contundente}.
+Escupir plaga | Spit Plague: @s Des 14, una criatura que $ pueda ver a 9 m o menos. Fallo: {1d6 veneno}, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.

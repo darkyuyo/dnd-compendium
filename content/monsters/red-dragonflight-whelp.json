@@ -1,0 +1,94 @@
+{
+  "id": "monster-red-dragonflight-whelp",
+  "slug": "red-dragonflight-whelp",
+  "name": {
+    "es": "Cría del vuelo rojo",
+    "en": "Red Dragonflight Whelp"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 16,
+  "hitPoints": "135 (18d8 + 54)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m, trepar 9 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 14,
+    "con": 17,
+    "int": 11,
+    "wis": 11,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +6, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La cría hace tres ataques de Desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 21 (5d6 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego arrasador (recarga 5-6)",
+        "en": "Razing Fire Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, cada criatura en un cono de 4,5 m. Fallo: 42 (12d6) de daño de fuego. Éxito: la mitad del daño. Fallo o éxito: las plantas no mágicas del cono quedan calcinadas y vuelven a crecer al triple de su ritmo normal, más abundantes que antes.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

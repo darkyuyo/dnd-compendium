@@ -1,0 +1,201 @@
+{
+  "id": "monster-ragnaros",
+  "slug": "ragnaros",
+  "name": {
+    "es": "Ragnaros, Señor del Fuego",
+    "en": "Ragnaros"
+  },
+  "size": {
+    "es": "Gargantuesco",
+    "en": "Gargantuan"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "296 (16d20 + 128)",
+  "initiative": "+18 (28)",
+  "speed": {
+    "es": "18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 19,
+    "con": 27,
+    "int": 15,
+    "wis": 16,
+    "cha": 23
+  },
+  "savingThrows": {
+    "es": "Des +11, Con +15, Sab +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +10",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego, veneno; agotado, agarrado, apresado, asustado, aturdido, cegado, derribado, ensordecido, envenenado, hechizado, inconsciente, paralizado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Sulfuras, Mano de Ragnaros",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, kalimag, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 20",
+    "en": ""
+  },
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Combustión potenciada",
+        "en": "Empowered Burning"
+      },
+      "description": {
+        "es": "Las criaturas y los objetos que ardan por las aptitudes de Ragnaros reciben 6 (1d12) de daño de fuego al principio de cada uno de sus turnos en lugar del daño normal por arder.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aura de fuego",
+        "en": "Fire Aura"
+      },
+      "description": {
+        "es": "Al final de cada turno de Ragnaros, cada criatura en una emanación de 3 m que se origina en él recibe 7 (2d6) de daño de fuego. Las criaturas y los objetos inflamables que haya en la emanación empiezan a arder.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día o 5/día en la guarida)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Lair)"
+      },
+      "description": {
+        "es": "Ragnaros puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Señor de las llamas",
+        "en": "Master of Flames"
+      },
+      "description": {
+        "es": "El daño del Aura de fuego, el Aplastamiento de Sulfuras, el Fuego elemental, la Explosión de magma y la Ira de Ragnaros ignora la resistencia al daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "Ragnaros inflige el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Ragnaros hace dos ataques, con Aplastamiento de Sulfuras o Fuego elemental en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aplastamiento de Sulfuras",
+        "en": "Sulfuras Smash"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +15, alcance 9 m. Acierto: 22 (4d6 + 8) de daño de fuerza más 14 (4d6) de daño de fuego. Acierto o fallo: brotan llamas del espacio del objetivo. Tirada de salvación de Destreza: CD 23, el objetivo y cada criatura en una emanación de 6 m que se origina en él. Fallo: 14 (4d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego elemental",
+        "en": "Elemental Fire"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +15, alcance 45 m. Acierto: 22 (4d6 + 8) de daño de fuego, y el objetivo empieza a arder.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Explosión de magma (recarga 4-6)",
+        "en": "Magma Blast (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 23, cada criatura en una esfera de 18 m de radio centrada en un punto que Ragnaros pueda ver a 45 m o menos. Fallo: 42 (12d6) de daño de fuego. Éxito: la mitad del daño. Fallo o éxito: el objetivo empieza a arder.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Sumergirse (1/día)",
+        "en": "Submerge (1/Day)"
+      },
+      "description": {
+        "es": "Detonante: Ragnaros queda maltrecho o recibe daño estando maltrecho. Respuesta: Ragnaros entra en un estanque de lava cercano y se sumerge. Mientras está en la lava tiene cobertura completa contra ataques y otros efectos de fuera de ella, y recupera 30 puntos de golpe al principio de cada uno de sus turnos. Emerge cuando alcanza sus puntos de golpe máximos o si mueren todos sus aliados a 45 m o menos.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Ragnaros puede emplear un uso para llevar a cabo una de las siguientes acciones. Ragnaros recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga elemental",
+        "en": "Elemental Barrage"
+      },
+      "description": {
+        "es": "Ragnaros hace un ataque de Fuego elemental.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ira de Ragnaros",
+        "en": "Wrath of Ragnaros"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 23, cada criatura en una esfera de 9 m de radio centrada en un punto que Ragnaros pueda ver a 45 m o menos. Fallo: 11 (2d10) de daño de fuerza más 11 (2d10) de daño de fuego, y la criatura es empujada 9 m para alejarla del centro de la esfera. Éxito: solo la mitad del daño. Fallo o éxito: Ragnaros no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

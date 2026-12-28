@@ -50,5 +50,18 @@
   {"slug": "kalashtar", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 43, "width": 900, "box": [0.132, 0.07, 0.866, 0.404]},
   {"slug": "khoravar", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 44, "width": 900, "box": [0.132, 0.07, 0.866, 0.404]},
   {"slug": "cambiante-eberron", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 45, "width": 900, "box": [0.132, 0.07, 0.866, 0.404]},
-  {"slug": "forjado", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 46, "width": 900, "box": [0.132, 0.07, 0.866, 0.404]}
+  {"slug": "forjado", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 46, "width": 900, "box": [0.132, 0.07, 0.866, 0.404]},
+  {"slug": "dracthyr", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 72, "box": [0.02, 0.0, 0.98, 0.47], "width": 900},
+  {"slug": "draenei", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 74, "box": [0.0, 0.03, 0.96, 0.54], "width": 900},
+  {"slug": "terraneo", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 76, "box": [0.02, 0.0, 0.92, 0.4], "width": 900},
+  {"slug": "elfo-azeroth", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 77, "box": [0.03, 0.03, 0.99, 0.47], "width": 900},
+  {"slug": "renegado", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 80, "box": [0.02, 0.0, 0.94, 0.45], "width": 900},
+  {"slug": "mecagnomo", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 81, "box": [0.1, 0.02, 0.97, 0.46], "width": 900},
+  {"slug": "goblin-azeroth", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 83, "box": [0.05, 0.02, 0.98, 0.46], "width": 900},
+  {"slug": "haranir", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 84, "box": [0.02, 0.48, 1.0, 1.0], "width": 900},
+  {"slug": "pandaren", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 89, "box": [0.01, 0.0, 0.98, 0.47], "width": 900},
+  {"slug": "tauren", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 90, "box": [0.0, 0.51, 1.0, 1.0], "width": 900},
+  {"slug": "trol", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 92, "box": [0.0, 0.0, 0.94, 0.45], "width": 900},
+  {"slug": "vulpera", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 93, "box": [0.04, 0.42, 0.94, 0.9], "width": 900},
+  {"slug": "huargen", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 94, "box": [0.0, 0.02, 0.92, 0.42], "width": 900}
 ]

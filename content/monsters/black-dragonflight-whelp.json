@@ -1,0 +1,94 @@
+{
+  "id": "monster-black-dragonflight-whelp",
+  "slug": "black-dragonflight-whelp",
+  "name": {
+    "es": "Cría del vuelo negro",
+    "en": "Black Dragonflight Whelp"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "165 (22d8 + 66)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m, trepar 9 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 14,
+    "con": 17,
+    "int": 11,
+    "wis": 11,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +6, Percepción +8, Sigilo +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La cría hace tres ataques de Desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 18 (4d6 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de magma (recarga 5-6)",
+        "en": "Magma Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, cada criatura en un cono de 4,5 m. Fallo: 27 (6d8) de daño de fuego más 27 (6d8) de daño contundente. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

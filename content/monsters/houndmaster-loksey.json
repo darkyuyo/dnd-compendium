@@ -1,0 +1,112 @@
+{
+  "id": "monster-houndmaster-loksey",
+  "slug": "houndmaster-loksey",
+  "name": {
+    "es": "Maestro de canes Loksey",
+    "en": "Houndmaster Loksey"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "170 (20d8 + 80)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 18,
+    "con": 18,
+    "int": 9,
+    "wis": 20,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Percepción +9, Trato con animales +13",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado, hachas de mano (4)",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 19",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de lealtad",
+        "en": "Aura of Loyalty"
+      },
+      "description": {
+        "es": "Loksey emite un aura en una emanación de 9 m mientras no tenga el estado de incapacitado. Cada bestia en el aura tiene ventaja en las tiradas de salvación, obtiene 13 (2d12) puntos de golpe temporales cuando empieza su turno en ella y causa 5 (1d10) de daño adicional cuando acierta con una tirada de ataque.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (2/día)",
+        "en": "Legendary Resistance (2/Day)"
+      },
+      "description": {
+        "es": "Loksey puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Loksey hace dos ataques de Hacha de mano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha de mano",
+        "en": "Handaxe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 6/18 m a distancia. Acierto: 8 (1d6 + 5) de daño cortante, más 14 (4d6) de daño cortante si el objetivo está a 1,5 m o menos de una bestia.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Orden de matar (recarga 4-6)",
+        "en": "Kill Command (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Hasta tres bestias que elija Loksey a 18 m o menos pueden usar su reacción para moverse hasta la mitad de su velocidad y hacer un ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "monster-baron-ashbury",
+  "slug": "baron-ashbury",
+  "name": {
+    "es": "Barón Ashbury",
+    "en": "Baron Ashbury"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "82 (11d8 + 33)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m, volar 9 m (tras Forma de arcángel oscuro)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 14,
+    "con": 16,
+    "int": 10,
+    "wis": 13,
+    "cha": 15
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; agotado, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco, renegado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma de arcángel oscuro (se recarga tras un descanso corto o largo)",
+        "en": "Dark Archangel Form (Recharges after a Short or Long Rest)"
+      },
+      "description": {
+        "es": "Si los puntos de golpe de Ashbury fueran a reducirse a 0, vuelven en su lugar a 82, y obtiene una velocidad volando de 9 m. Además, durante 1 hora puede usar la acción mítica indicada abajo. Los personajes obtienen otros 1100 PX (2200 PX en total) por derrotarlo después.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Ashbury hace dos ataques de Explosión de dolor.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Explosión de dolor",
+        "en": "Pain Blast"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +4, alcance 1,5 m o 18 m a distancia. Acierto: 7 (1d10 + 2) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Asfixiar (recarga 6)",
+        "en": "Asphyxiate (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, cada criatura que elija Ashbury a 9 m o menos. Fallo: 18 (4d8) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Ashbury puede emplear un uso para llevar a cabo una de las siguientes acciones. Ashbury recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Dolor atroz",
+        "en": "Wracking Pain"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 13, una criatura que Ashbury pueda ver a 9 m o menos. Fallo: 4 (1d8) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Calamidad (acción mítica)",
+        "en": "Calamity (Mythic Action)"
+      },
+      "description": {
+        "es": "Disponible si Forma de arcángel oscuro se ha activado en la última hora. Tirada de salvación de Constitución: CD 13, cada criatura que elija Ashbury en una emanación de 3 m que se origina en él. Fallo: 4 (1d8) de daño psíquico. Fallo o éxito: Ashbury no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

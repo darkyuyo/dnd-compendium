@@ -1,0 +1,216 @@
+{
+  "id": "monster-lich-king-arthas",
+  "slug": "lich-king-arthas",
+  "name": {
+    "es": "Rey Exánime Arthas",
+    "en": "Lich King Arthas"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "500 (40d10 + 280)",
+  "initiative": "+18 (28)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 14,
+    "con": 25,
+    "int": 20,
+    "wis": 20,
+    "cha": 24
+  },
+  "savingThrows": {
+    "es": "Des +10, Sab +13",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +13, Percepción +21, Persuasión +23",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Psíquico, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Frío, necrótico; agotado, asustado, aturdido, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Agonía de Escarcha, Yelmo de dominación (consulta Equipo especial)",
+    "en": ""
+  },
+  "languages": {
+    "es": "Todos; telepatía 160 km",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 31",
+    "en": ""
+  },
+  "challengeRating": "25",
+  "proficiencyBonus": "+8",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "Arthas puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Arthas tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mariscal de los muertos",
+        "en": "Marshal Undead"
+      },
+      "description": {
+        "es": "Los muertos vivientes que elija Arthas (salvo él mismo) a 1,5 km o menos de él tienen ventaja en las tiradas de ataque y de salvación mientras Arthas no tenga el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Equipo especial",
+        "en": "Special Equipment"
+      },
+      "description": {
+        "es": "Arthas lleva el Yelmo de dominación (incluido en sus idiomas) y blande Agonía de Escarcha. Mientras los tenga, puede usar las acciones Agonía de Escarcha y Conjuros del yelmo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Arthas hace dos ataques, con Agonía de Escarcha o Ráfaga de hielo en cualquier combinación. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar dedo de la muerte.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Agonía de Escarcha",
+        "en": "Frostmourne"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +18, alcance 3 m. Acierto: 17 (2d6 + 10) de daño cortante más 13 (2d12) de daño de frío. Además, Arthas crea uno de los siguientes efectos:\n• Segador de almas. Tirada de salvación de Constitución: CD 23, el objetivo del ataque. Fallo: 21 (6d6) de daño de fuerza. Si sus puntos de golpe se reducen a 0, el objetivo muere y su alma queda atrapada en Agonía de Escarcha. No puede volver a la vida hasta que su alma sea liberada.\n• Oleada de sufrimiento. Tirada de salvación de Constitución: CD 23, cada criatura en un cono de 9 m. Fallo: 10 (3d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ráfaga de hielo",
+        "en": "Ice Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +15, alcance 3 m o 36 m a distancia. Acierto: 40 (9d8) de daño de frío, y Arthas empuja al objetivo hasta 3 m en línea recta para alejarlo de sí.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Conjuros del yelmo",
+        "en": "Helm Spellcasting"
+      },
+      "description": {
+        "es": "Arthas lanza uno de los siguientes conjuros (CD de salvación de conjuros 18). Algunos gastan cargas: el yelmo tiene 8 y recupera 1d4 + 4 cada día al amanecer.\nA voluntad: hablar con los muertos\n1 carga cada uno: clarividencia, ensueño\n4 cargas cada uno: telepatía, palabra de regreso",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Arthas lanza uno de los siguientes conjuros, que no requiere componentes y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 23):\nA voluntad: animar a los muertos, crear muerto viviente, dedo de la muerte",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Embestida",
+        "en": "Rush"
+      },
+      "description": {
+        "es": "Arthas se mueve hasta su velocidad sin provocar ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Profanar",
+        "en": "Defile"
+      },
+      "description": {
+        "es": "Arthas lanza contrahechizo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros. Si el objetivo falla la tirada de salvación, queda maldito hasta el final de su siguiente turno. Cuando la maldición termina, el objetivo y cada criatura en una emanación de 3 m que se origina en él reciben 11 (2d10) de daño necrótico.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Arthas puede emplear un uso para llevar a cabo una de las siguientes acciones. Arthas recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Invierno sin remordimientos",
+        "en": "Remorseless Winter"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 23, cada criatura en una emanación de 9 m que se origina en Arthas. Fallo: 24 (7d6) de daño de frío, y la criatura obtiene 1 nivel de agotamiento. Éxito: solo la mitad del daño. Fallo o éxito: Arthas no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpear",
+        "en": "Strike"
+      },
+      "description": {
+        "es": "Arthas se mueve hasta su velocidad y hace un ataque de Agonía de Escarcha o de Ráfaga de hielo.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

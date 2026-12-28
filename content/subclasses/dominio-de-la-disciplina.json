@@ -1,0 +1,75 @@
+{
+  "id": "subclass-dominio-de-la-disciplina",
+  "slug": "dominio-de-la-disciplina",
+  "name": {
+    "es": "Dominio de la Disciplina",
+    "en": "Discipline Domain"
+  },
+  "classSlug": "clerigo",
+  "className": {
+    "es": "Clérigo",
+    "en": "Cleric"
+  },
+  "description": {
+    "es": "Sana a tus aliados mientras castigas a tus enemigos.\n\nEste dominio busca el equilibrio entre la Luz Sagrada y su reflejo oscuro, el Vacío. Sus clérigos usan ambos poderes a la vez, a menudo con un solo conjuro.",
+    "en": "Cure allies' wounds while smiting enemies"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de la Disciplina",
+        "en": "Discipline Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de clérigo de la lista, a partir de entonces siempre tienes preparados esos conjuros:\n\n• Nivel 3: Vigor arcano, Saeta guía, Arma mágica, Escudo de fe\n• Nivel 5: Rezo de alivio, Protección contra energía\n• Nivel 7: Guardián de la fe, Piel pétrea\n• Nivel 9: Círculo de poder, Ola destructora",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Descarga sagrada",
+        "en": "Holy Bolt"
+      },
+      "description": {
+        "es": "Como acción adicional, presentas tu símbolo sagrado y gastas un uso de Canalizar divinidad para hacer un ataque de conjuro a distancia contra una criatura a 18 m o menos de ti. Si aciertas, recibe 2d10 más tu modificador por Sabiduría de daño radiante, y una criatura que elijas y puedas ver a 18 m o menos de ti recupera 1d10 más tu modificador por Sabiduría puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Expiación",
+        "en": "Atonement"
+      },
+      "description": {
+        "es": "Cuando un conjuro de nivel 1 o superior que lances devuelva puntos de golpe a una o más criaturas, cada una recibe una bendición hasta el final de tu siguiente turno. Cada vez que lances con un espacio un conjuro que cause daño a una criatura, cada criatura bendecida recupera tantos puntos de golpe como el nivel de ese espacio.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Barrera luminosa",
+        "en": "Luminous Barrier"
+      },
+      "description": {
+        "es": "Como acción adicional, puedes gastar un uso de Canalizar divinidad para proteger con luz mágica a cada criatura bendecida por tu Expiación. Obtiene tantos puntos de golpe temporales como tu nivel de clérigo más tu modificador por Sabiduría. Mientras los conserve, tiene resistencia a todo el daño.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Penitencia definitiva",
+        "en": "Ultimate Penitence"
+      },
+      "description": {
+        "es": "Tu Descarga sagrada mejora.\n\nPaso ascendente. Al usarla, puedes teletransportarte a un espacio libre que puedas ver a 9 m o menos antes de hacer la tirada de ataque.\n\nAndanada ascendente. Al usarla, puedes gastar un espacio de conjuro como parte de la acción adicional para lanzar tantas descargas adicionales como el nivel de ese espacio. Puedes dirigirlas a una o varias criaturas; haz una tirada de ataque por cada una.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

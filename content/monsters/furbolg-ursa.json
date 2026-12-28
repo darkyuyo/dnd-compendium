@@ -1,0 +1,116 @@
+{
+  "id": "monster-furbolg-ursa",
+  "slug": "furbolg-ursa",
+  "name": {
+    "es": "Fúrbolg ursa",
+    "en": "Furbolg Ursa"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "110 (13d10 + 39)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 12,
+    "con": 17,
+    "int": 10,
+    "wis": 11,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Fue +7, Con +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +7, Naturaleza +3, Percepción +3",
+    "en": ""
+  },
+  "gear": {
+    "es": "Jabalinas (12), maza",
+    "en": ""
+  },
+  "languages": {
+    "es": "Fúrbolg",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Frenesí maltrecho",
+        "en": "Bloodied Frenzy"
+      },
+      "description": {
+        "es": "Mientras está maltrecho, el fúrbolg tiene ventaja en las tiradas de ataque y de salvación.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El fúrbolg hace tres ataques, con Jabalina o Maza en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina",
+        "en": "Javelin"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 3 m o 9/36 m a distancia. Acierto: 11 (2d6 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Maza",
+        "en": "Mace"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 11 (2d6 + 4) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Pisotón atronador (se recarga la primera vez cada día que queda maltrecho)",
+        "en": "Thunder Stomp (Recharges the First Time Each Day the Furbolg Becomes Bloodied)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 14, todas las criaturas a 1,5 m o menos del fúrbolg. Fallo: 7 (2d6) de daño de trueno, y el objetivo no puede llevar a cabo reacciones hasta el principio del siguiente turno del fúrbolg.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

@@ -74,5 +74,12 @@
   {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "caminante-invernal", "page": 25, "width": 700, "box": [0.07, 0.05, 0.46, 0.88]},
   {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "vastago-de-los-tres", "page": 26, "width": 700, "box": [0.53, 0.05, 0.9, 0.93]},
   {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "hechiceria-del-fuego-magico", "page": 27, "width": 700, "box": [0.07, 0.05, 0.45, 0.9]},
-  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "cantor-de-la-hoja", "page": 29, "width": 700, "box": [0.07, 0.06, 0.49, 0.9]}
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "cantor-de-la-hoja", "page": 29, "width": 700, "box": [0.07, 0.06, 0.49, 0.9]},
+  {"slug": "juramento-de-la-espada-de-ebano", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 11, "box": [0.05, 0.1, 0.98, 0.75], "width": 700},
+  {"slug": "cazador-de-demonios", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 17, "box": [0.1, 0.05, 1.0, 0.7], "width": 700},
+  {"slug": "guerrero-de-las-cervezas-misticas", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 43, "box": [0.02, 0.2, 0.95, 0.9], "width": 700},
+  {"slug": "juramento-de-lo-sagrado", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 47, "box": [0.15, 0.05, 0.9, 0.95], "width": 700},
+  {"slug": "dominio-de-la-disciplina", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 51, "box": [0.02, 0.1, 0.98, 0.75], "width": 700},
+  {"slug": "senda-de-los-elementos", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 62, "box": [0.5, 0.0, 1.0, 0.69], "width": 700},
+  {"slug": "senda-del-guardian-espiritual", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 59, "box": [0.0, 0.0, 1.0, 0.7], "width": 700}
 ]

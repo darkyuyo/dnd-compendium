@@ -1,0 +1,91 @@
+{
+  "id": "monster-voidwalker",
+  "slug": "voidwalker",
+  "name": {
+    "es": "Abisario",
+    "en": "Voidwalker"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "38 (7d8 + 7)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 11,
+    "con": 13,
+    "int": 8,
+    "wis": 12,
+    "cha": 14
+  },
+  "resistances": {
+    "es": "Veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico; agotado, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, eredun, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El abisario tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia amenazadora",
+        "en": "Threatening Presence"
+      },
+      "description": {
+        "es": "Los enemigos que empiecen su turno a 1,5 m o menos del abisario tienen desventaja en las tiradas de ataque contra cualquier criatura que no sea un abisario.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Sombras consumidoras",
+        "en": "Consuming Shadows"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 6 (1d4 + 4) de daño necrótico, y el abisario recupera 3 puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

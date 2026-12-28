@@ -1,0 +1,130 @@
+{
+  "id": "subclass-cazador-de-demonios",
+  "slug": "cazador-de-demonios",
+  "name": {
+    "es": "Cazador de demonios",
+    "en": "Demon Hunter"
+  },
+  "classSlug": "explorador",
+  "className": {
+    "es": "Explorador",
+    "en": "Ranger"
+  },
+  "description": {
+    "es": "Usa la magia de los demonios para combatirlos con sus propias armas.\n\nLos cazadores de demonios, o Illidari, siguen el ejemplo de Illidan Tempestira. Sacrifican la vista, la familia y sus aspiraciones a cambio de un poder vil con el que luchar contra la Legión Ardiente. En Warcraft todos son elfos, así que habla con tu DM si quieres otra especie.\n\nEs una clase de héroe: lo normal es empezar a nivel 3 o más. Como cambia rasgos del explorador desde el nivel 1, elige esta subclase al crear el personaje.",
+    "en": "Embrace the magic of demons to fight fire with fire"
+  },
+  "features": [
+    {
+      "level": 1,
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Puedes usar un canalizador arcano, y no un canalizador druídico, como canalizador mágico para tus conjuros de explorador.",
+        "en": ""
+      }
+    },
+    {
+      "level": 2,
+      "name": {
+        "es": "Explorador hábil",
+        "en": "Deft Explorer"
+      },
+      "description": {
+        "es": "Los idiomas que elijas con este rasgo pueden ser los de Azeroth. Se recomiendan el eredun y el nathrezim.",
+        "en": ""
+      }
+    },
+    {
+      "level": 2,
+      "name": {
+        "es": "Estilo de combate",
+        "en": "Fighting Style"
+      },
+      "description": {
+        "es": "Puedes elegir una dote de estilo de combate, la opción de guerrero druídico o esta otra:\n\nGuerrero del Vacío. Aprendes dos trucos de brujo a tu elección; se recomiendan toque helado y fragmento mental. Para ti cuentan como conjuros de explorador, y tu aptitud mágica para ellos es Sabiduría. Cada vez que subas un nivel de explorador, puedes cambiar uno por otro truco de brujo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de cazador de demonios",
+        "en": "Demon Hunter Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de explorador de la lista, a partir de entonces siempre tienes preparados los conjuros comunes. También tienes los de una especialización a tu elección: Devorador, Devastación o Venganza.\n\n• Nivel 3 — lanzar guja. Devorador: consumir alma. Devastación: celeridad vil. Venganza: golpe infernal\n• Nivel 5 — sigilo de llamas. Devorador: paso brumoso. Devastación: rayo ocular. Venganza: marca ígnea\n• Nivel 9 — metamorfosis demoníaca. Devorador: cosecha de almas. Devastación: desplazamiento. Venganza: púas demoníacas\n• Nivel 13 — nova de caos. Devorador: estrella colapsada. Devastación: escudo de fuego. Venganza: destierro\n• Nivel 17 — ola destructora. Devorador: golpe de viento acerado. Devastación: conjurar lluvia de flechas. Venganza: sigilo de cadenas",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Fragmentos de alma",
+        "en": "Soul Fragments"
+      },
+      "description": {
+        "es": "Cada vez que finalizas un descanso largo, obtienes tantos fragmentos de alma como tu modificador por Sabiduría (mínimo uno): cristales Diminutos que duran hasta tu siguiente descanso largo. Si te alejas más de 9 m de uno, se teletransporta contigo. Obtienes un fragmento más a nivel 13 de explorador y dos más a nivel 17. Sus efectos usan tu CD de salvación de conjuros de explorador.\n\nPuedes usarlos así:\n\nDoble salto. Gasta un fragmento para lanzar caída de pluma o salto sin gastar un espacio de conjuro.\n\nRajar alma. Una vez en cada uno de tus turnos, cuando lleves a cabo la acción de atacar, puedes gastar un fragmento y sustituir un ataque por un torbellino de energía. Cada criatura en una emanación de 3 m que se origina en ti hace una tirada de salvación de Destreza. Si la falla, recibe 1d12 más tu modificador por Sabiduría de daño psíquico y tú recuperas tantos puntos de golpe como ese modificador.\n\nRecuperar fragmentos. Cuando muera un enemigo que puedas ver a 9 m o menos de ti, puedes usar una reacción para recuperar un fragmento gastado.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Visión espectral",
+        "en": "Spectral Sight"
+      },
+      "description": {
+        "es": "Tienes visión ciega con un alcance de 3 m.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Tormento",
+        "en": "Torment"
+      },
+      "description": {
+        "es": "Las criaturas marcadas con tu marca del cazador tienen desventaja en las tiradas de ataque contra otros objetivos que no seas tú.\n\nAdemás, una vez por turno, cuando aciertes a una de ellas con una tirada de ataque con un arma o un conjuro de explorador, puedes imponerle uno de estos efectos:\n\nAura de dolor. Resta 1d4 de la próxima tirada de salvación que haga antes del final de tu siguiente turno.\n\nGolpe de caos. Recibe 1d8 de daño de fuego adicional.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Saber illidari",
+        "en": "Illidari Knowledge"
+      },
+      "description": {
+        "es": "Tus fragmentos de alma tienen nuevos usos.\n\nInterrumpir. Gasta dos fragmentos para lanzar contrahechizo en respuesta al desencadenante de ese conjuro, con tu aptitud mágica.\n\nMaestría con gujas. Como acción adicional, gasta un fragmento para lanzar lanzar guja sin gastar un espacio de conjuro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Romper almas",
+        "en": "Soul Shatter"
+      },
+      "description": {
+        "es": "El daño de Rajar alma aumenta a 2d12 más tu modificador por Sabiduría. Además, cuando tires iniciativa sin tener ningún fragmento de alma, recuperas uno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Visión espectral mejorada",
+        "en": "Improved Spectral Sight"
+      },
+      "description": {
+        "es": "Este rasgo sustituye a Sentidos salvajes. Tienes visión verdadera con un alcance de 9 m.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "subclass-dominio-de-las-sombras",
+  "slug": "dominio-de-las-sombras",
+  "name": {
+    "es": "Dominio de las Sombras",
+    "en": "Shadow Domain"
+  },
+  "classSlug": "clerigo",
+  "className": {
+    "es": "Clérigo",
+    "en": "Cleric"
+  },
+  "description": {
+    "es": "Recurre al poder debilitante del Vacío.\n\nEste dominio trata con las sombras y el Vacío, reflejo siniestro de los poderes vivificantes de la Luz. Sus clérigos marchitan la carne de sus enemigos y debilitan su mente.",
+    "en": "Draw on the debilitating power of the Void"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de las Sombras",
+        "en": "Shadow Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de clérigo de la lista, a partir de entonces siempre tienes preparados esos conjuros:\n\n• Nivel 3: Corona de la locura, Susurros discordantes, Clavo mental, Palabra de las Sombras: dolor\n• Nivel 5: Invocar muerto viviente, Toque vampírico\n• Nivel 7: Tentáculos negros de Evard, Horror psíquico\n• Nivel 9: Dominar persona, Erupción del Vacío",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Forma de las Sombras",
+        "en": "Shadowform"
+      },
+      "description": {
+        "es": "Como acción adicional, puedes gastar un uso de Canalizar divinidad para adoptar una forma sombría durante 1 minuto. Termina antes si la abandonas (sin acción), si quedas incapacitado o si causas daño radiante con un conjuro. Mientras dure:\n\nSigilo sombrío. Cuando estés en una zona de luz tenue u oscuridad, puedes llevar a cabo la acción de esconderse como acción adicional.\n\nPoder del Vacío. Cuando lances con un espacio un conjuro que cause daño necrótico o psíquico, puedes sumar 1d6 a una de sus tiradas de daño.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Peste devoradora",
+        "en": "Devouring Plague"
+      },
+      "description": {
+        "es": "Cuando una criatura que puedas ver a 9 m o menos de ti falle una tirada de salvación, puedes hacer que reciba 1d10 de daño necrótico. En ese caso, recuperas tantos puntos de golpe como el daño causado.\n\nPuedes usar este rasgo tantas veces como tu modificador por Sabiduría (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Dispersión",
+        "en": "Dispersion"
+      },
+      "description": {
+        "es": "Cuando te acierte una tirada de ataque, puedes usar una reacción para dispersarte en energía sombría. Hasta el final de tu siguiente turno, tienes resistencia a todo el daño (incluido el de ese ataque) y una velocidad volando de 12 m, pero no puedes usar acciones, acciones adicionales ni reacciones. Cuando termina el efecto, puedes gastar hasta la mitad de tus dados de puntos de golpe totales y recuperar puntos de golpe como en un descanso corto.\n\nUna vez usado este rasgo, no puedes repetirlo hasta que finalices un descanso corto o largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Abrazo vampírico",
+        "en": "Vampiric Embrace"
+      },
+      "description": {
+        "es": "Mientras tu Forma de las Sombras esté activa, cada vez que tires 1d6 para sumar daño a un conjuro, una criatura a tu elección a 9 m o menos de ti recupera esa cantidad de puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

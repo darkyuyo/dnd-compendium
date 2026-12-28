@@ -1,0 +1,66 @@
+{
+  "id": "monster-mechanostrider",
+  "slug": "mechanostrider",
+  "name": {
+    "es": "Mecazancudo",
+    "en": "Mechanostrider"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "34 (4d10 + 12)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 15,
+    "con": 16,
+    "int": 2,
+    "wis": 9,
+    "cha": 6
+  },
+  "immunities": {
+    "es": "Veneno; agotado, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Percepción pasiva 9",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Picotazo",
+        "en": "Peck"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 7 (2d4 + 2) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

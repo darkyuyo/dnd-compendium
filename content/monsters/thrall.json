@@ -1,0 +1,157 @@
+{
+  "id": "monster-thrall",
+  "slug": "thrall",
+  "name": {
+    "es": "Thrall",
+    "en": "Thrall"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (bárbaro, orco)",
+    "en": "Humanoid (Barbarian, Orc)"
+  },
+  "alignment": {
+    "es": "Caótico bueno",
+    "en": "Chaotic Good"
+  },
+  "armorClass": 19,
+  "hitPoints": "475 (50d8 + 250)",
+  "initiative": "+17 (27)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 16,
+    "con": 20,
+    "int": 18,
+    "wis": 22,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Des +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Naturaleza +11, Percepción +13, Supervivencia +13",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, kalimag, orco, taurahe",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 23",
+    "en": ""
+  },
+  "challengeRating": "22",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "Thrall puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Thrall hace tres ataques, con Dra’gora o Ráfaga de lava en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Dra’gora",
+        "en": "Dra’gora"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +13, alcance 1,5 m. Acierto: 17 (2d10 + 6) de daño cortante más 18 (4d8) de daño de frío, fuego o relámpago, a elección de Thrall.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ráfaga de lava",
+        "en": "Lava Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +13, alcance 36 m. Acierto: 31 (9d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cadena de relámpagos (recarga 4-6)",
+        "en": "Chain Lightning (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 21, una criatura que Thrall pueda ver a 27 m o menos. Fallo: 36 (8d8) de daño de relámpago, y dos rayos saltan del objetivo a otras criaturas, hasta un máximo de dos, que elija Thrall y que estén a 9 m o menos del objetivo. Esas criaturas también hacen la tirada de salvación, pero de ellas no salta ningún rayo más.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Carga",
+        "en": "Charge"
+      },
+      "description": {
+        "es": "Thrall se mueve hasta su velocidad sin provocar ataques de oportunidad y obtiene 10 puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Thrall puede emplear un uso para llevar a cabo una de las siguientes acciones. Thrall recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe del lobo espiritual",
+        "en": "Spirit Wolf Strike"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 21, una criatura que Thrall pueda ver a 18 m o menos. Fallo: 36 (8d8) de daño de fuerza, y Thrall tiene ventaja en las tiradas de ataque contra el objetivo hasta el final de su siguiente turno. Éxito: solo la mitad del daño. Fallo o éxito: Thrall no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpear",
+        "en": "Strike"
+      },
+      "description": {
+        "es": "Thrall hace un ataque de Dra’gora o de Ráfaga de lava.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

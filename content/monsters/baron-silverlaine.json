@@ -1,0 +1,146 @@
+{
+  "id": "monster-baron-silverlaine",
+  "slug": "baron-silverlaine",
+  "name": {
+    "es": "Barón Filargenta",
+    "en": "Baron Silverlaine"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "54 (12d8)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "1,5 m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 14,
+    "con": 11,
+    "int": 10,
+    "wis": 10,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Sab +3",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, agotado, apresado, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco, renegado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Movimiento incorpóreo",
+        "en": "Incorporeal Movement"
+      },
+      "description": {
+        "es": "Filargenta puede atravesar otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si termina su turno dentro de un objeto.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Filargenta hace un ataque de Golpe con objeto y usa Empujón telequinético.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe con objeto",
+        "en": "Object Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 9 m a distancia. Acierto: 7 (2d4 + 2) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Empujón telequinético",
+        "en": "Telekinetic Thrust"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 13, una criatura que Filargenta pueda ver a 9 m o menos. Fallo: 9 (2d6 + 2) de daño de fuerza, y el objetivo es empujado hasta 9 m en línea recta para alejarlo de Filargenta.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Filargenta puede emplear un uso para llevar a cabo una de las siguientes acciones. Filargenta recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Velo maldito",
+        "en": "Cursed Veil"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, una criatura que Filargenta pueda ver a 9 m o menos. Fallo: 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sombras cegadoras de Odo",
+        "en": "Odo’s Blinding Shadows"
+      },
+      "description": {
+        "es": "El espíritu de Odo el Vigía Ciego lanza sombras. Tirada de salvación de Constitución: CD 13, una criatura que Filargenta pueda ver a 18 m o menos. Fallo: 7 (2d6) de daño necrótico, y el objetivo tiene el estado de cegado hasta el final del siguiente turno de Filargenta. Fallo o éxito: Filargenta no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Drenaje de alma de Rethilgore",
+        "en": "Rethilgore’s Soul Drain"
+      },
+      "description": {
+        "es": "El espíritu de Rethilgore devora el alma de un enemigo. Tirada de salvación de Carisma: CD 13, una criatura que Filargenta pueda ver a 18 m o menos. Fallo: 7 (2d6) de daño necrótico, y el objetivo tiene el estado de apresado hasta el final del siguiente turno de Filargenta. Fallo o éxito: Filargenta no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

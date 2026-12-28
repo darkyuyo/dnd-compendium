@@ -1,0 +1,167 @@
+# Guardia apocalíptico | Doomguard
+Infernal (demonio) | L | CE
+16 5 19d10+76 | 12 m, volar 12 m
+20 13 18 12 12 16 | Fue +9, Des +5
+res: frío, fuego, relámpago
+inm: veneno; envenenado
+sen: visión en la oscuridad 36 m
+id: común, eredun, orco
+vd: 11
+$ el guardia apocalíptico
+[T]
+Recuperación demoníaca | Demonic Restoration: Si $ muere fuera del Vacío Abisal, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo en 2d4 semanas y revive con todos sus puntos de golpe en algún lugar del Vacío Abisal.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Garra vil y un ataque de Cornada.
+Garra vil | Fel Claw: @c +9 1,5: {4d6+5 cortante} más {3d6 fuego}.
+Cornada | Gore: @c +9 1,5: {6d6+5 perforante}. Si el objetivo es una criatura Grande o más pequeña y $ se ha movido al menos 3 m en línea recta hacia ella justo antes de acertar, el objetivo recibe {5d6 perforante} adicional y tiene el estado de derribado.
+Pisotón de guerra | War Stomp: @s Fue 17, cada criatura que esté en el suelo en una emanación de 3 m que se origina en $. Fallo: {9d8 trueno}, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño.
+
+# Diablillo vil | Fel Imp
+Infernal (demonio) | T | CE
+13 3 6d4+6 | 6 m
+6 17 13 11 12 14 |
+hab: Sigilo +5
+res: frío
+inm: fuego, veneno; envenenado
+sen: visión en la oscuridad 36 m
+id: común, eredun, orco
+vd: 1
+$ el diablillo
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Descarga de fuego vil.
+Descarga de fuego vil | Fel Firebolt: @d +4 9: {2d6 fuego}.
+
+# Guardia vil | Felguard
+Infernal (demonio) | M | NE
+17 2 8d8+24 | 9 m
+16 14 17 8 10 11 |
+hab: Atletismo +5
+res: frío, fuego, relámpago
+inm: veneno; envenenado
+sen: visión en la oscuridad 18 m
+id: común, eredun, orco
+vd: 4
+$ el guardia vil
+[T]
+Recuperación demoníaca | Demonic Restoration: Si $ muere fuera del Vacío Abisal, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo en 2d4 semanas y revive con todos sus puntos de golpe en algún lugar del Vacío Abisal.
+Devoción infernal | Fiendish Devotion: $$ tiene ventaja en las tiradas de salvación contra los estados de asustado y hechizado.
+!MANADA
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques, con Hacha de batalla vil o Jabalina vil en cualquier combinación.
+Hacha de batalla vil | Fel Battleaxe: @c +5 1,5: {2d8+3 cortante} más {2d6 fuego}.
+Jabalina vil | Fel Javelin: @x +5 1,5 9/36: {2d6+3 perforante} más {2d6 fuego}.
+
+# Can manáfago | Felhound
+Infernal (demonio) | M | NE
+15 3 13d8+26 | 15 m
+16 17 14 4 14 8 | Des +6
+hab: Percepción +8
+res: frío, fuego, relámpago
+inm: veneno; envenenado
+sen: visión en la oscuridad 18 m
+id: entiende eredun, pero no puede hablar
+vd: 5
+$ el can manáfago
+[T]
+Recuperación demoníaca | Demonic Restoration: Si $ muere fuera del Vacío Abisal, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo en 2d4 semanas y revive con todos sus puntos de golpe en algún lugar del Vacío Abisal.
+!RM
+Oler magia | Smell Magic: $$ percibe la presencia y la ubicación de la magia a 36 m o menos de él. Además, tiene ventaja en las tiradas de ataque contra las criaturas que hayan lanzado un conjuro o llevado a cabo la acción de magia desde el final de su último turno.
+[A]
+Ataque múltiple | Multiattack: $$ hace un ataque de Mordisco y un ataque de Tentáculos apresadores.
+Mordisco | Bite: @c +6 1,5: {3d6+3 perforante}. %D Mediano
+Tentáculos apresadores | Grappling Tentacles: @c +6 1,5: {2d8+3 contundente}. %G Mediano 13 por ambos tentáculos.
+[B]
+Beber magia | Drink Magic: @s Con 13, una criatura Mediana o más pequeña agarrada por $. Fallo: {3d6 necrótico}, y el objetivo no puede llevar a cabo la acción de magia hasta el principio del siguiente turno de $.
+
+# Fúrbolg totémico | Furbolg Totemic
+Humanoide | M | N
+13 1 11d8+22 | 9 m
+14 12 15 12 15 11 | Con +4, Sab +4
+hab: Medicina +4, Naturaleza +3, Percepción +4
+eq: bastón
+id: fúrbolg
+vd: 4
+$ el fúrbolg
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Bastón.
+Bastón | Quarterstaff: @c +4 1,5: {1d8+2 contundente} más {1d10 relámpago}.
+!CONJ Sab 12 nomat: A voluntad: *Druidcraft*, *Elementalism* // 1/día: *Entangle*
+[B]
+Tótem de curación (1/día) | Healing Totem (1/Day): $$ crea un tótem curativo, un objeto Pequeño con CA 15 y 10 puntos de golpe. Cuando aparece, y al principio de cada turno de $ hasta que este muera o el tótem sea destruido, el tótem devuelve {2d6} puntos de golpe a una criatura que elija $ a 9 m o menos del tótem.
+Tótem abrasador | Searing Totem: $$ crea un tótem abrasador, un objeto Pequeño con CA 15 y 10 puntos de golpe. Cuando aparece, y al principio de cada turno de $ hasta que este muera o el tótem sea destruido, el tótem lanza una esfera de fuego contra una criatura que elija $. @d +4 9: {4d6 fuego}.
+
+# Fúrbolg ursa | Furbolg Ursa
+Gigante | L | N
+13 1 13d10+39 | 9 m
+18 12 17 10 11 12 | Fue +7, Con +6
+hab: Atletismo +7, Naturaleza +3, Percepción +3
+eq: jabalinas (12), maza
+id: fúrbolg
+vd: 5
+$ el fúrbolg
+[T]
+Frenesí maltrecho | Bloodied Frenzy: Mientras está maltrecho, $ tiene ventaja en las tiradas de ataque y de salvación.
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques, con Jabalina o Maza en cualquier combinación.
+Jabalina | Javelin: @x +7 3 9/36: {2d6+4 perforante}.
+Maza | Mace: @c +7 3: {2d6+4 contundente}.
+[B]
+Pisotón atronador (se recarga la primera vez cada día que queda maltrecho) | Thunder Stomp (Recharges the First Time Each Day the Furbolg Becomes Bloodied): @s Con 14, todas las criaturas a 1,5 m o menos de $. Fallo: {2d6 trueno}, y el objetivo no puede llevar a cabo reacciones hasta el principio del siguiente turno de $.
+
+# Cría del vuelo verde | Green Dragonflight Whelp
+Dragón | M | NG
+16 5 17d8+51 | 9 m, trepar 9 m, volar 18 m
+19 14 17 11 15 11 | Des +5, Sab +5
+hab: Percepción +8, Sigilo +5
+res: ácido, veneno
+sen: visión ciega 3 m, visión en la oscuridad 18 m
+id: común, dracónico, orco
+vd: 6
+$ la cría
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar.
+Desgarrar | Rend: @c +7 1,5: {3d6+4 perforante}.
+Aliento de gas esmeralda (recarga 5-6) | Emerald Gas Breath (Recharge 5–6): @s Con 14, cada criatura en un cono de 4,5 m. Fallo: {4d6 ácido} más {4d6 veneno}. ½
+
+# Draco del vuelo verde | Green Dragonflight Drake
+Dragón | L | NG
+19 10 18d10+126 | 12 m, trepar 12 m, volar 24 m
+26 14 24 15 22 15 | Des +6, Sab +10
+hab: Percepción +14, Sigilo +6
+res: ácido, veneno
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: común, dracónico, orco
+vd: 12
+$ el draco
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Sleep*.
+Desgarrar | Rend: @c +12 3: {5d6+8 perforante}.
+Aliento de gas esmeralda (recarga 5-6) | Emerald Gas Breath (Recharge 5–6): @s Con 19, cada criatura en un cono de 18 m. Fallo: {7d6 ácido} más {7d6 veneno}. ½
+!CONJ Sab 18 nomat: A voluntad: *Sleep*, *Speak with Animals*, *Speak with Plants* // 1/día cada uno: *Greater Restoration*, *Lesser Restoration*
+
+# Dragón del vuelo verde | Green Dragonflight Dragon
+Dragón | GH | NG
+21 14 13d20+104 | 12 m, trepar 12 m, volar 24 m
+29 14 27 18 25 18 | Des +8, Sab +13
+hab: Percepción +19, Sigilo +8
+res: ácido, veneno
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: común, dracónico, orco y otros dos
+vd: 19
+$ el dragón
+[T]
+!RL 4/día
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Sleep*.
+Desgarrar | Rend: @c +15 4,5: {5d6+9 perforante}.
+Aliento de gas esmeralda (recarga 5-6) | Emerald Gas Breath (Recharge 5–6): @s Con 22, cada criatura en un cono de 27 m. Fallo: {7d6 ácido} más {7d6 veneno}. ½
+!CONJ Sab 21 nomat: A voluntad: *Shapechange* (solo forma de bestia o humanoide, sin obtener puntos de golpe temporales y sin necesitar concentración ni puntos de golpe temporales para mantenerlo), *Sleep*, *Speak with Animals*, *Speak with Plants* // 2/día: *Dream*
+[B]
+Restauración esmeralda (2/día) | Emerald Restoration (2/Day): $$ lanza *Greater Restoration*, *Lesser Restoration* o *Remove Curse* usando la misma aptitud mágica que para su lanzamiento de conjuros.
+[L3]
+Flecha ácida | Acid Arrow: $$ lanza *Melf's Acid Arrow* (versión de nivel 5) usando la misma aptitud mágica que para su lanzamiento de conjuros (+13 a acertar con ataques de conjuro). %1x
+Destierro onírico | Dream Banishment: @s Car 21, una criatura que $ pueda ver a 36 m o menos. Fallo: {3d6 fuerza}, y el objetivo tiene el estado de incapacitado y es transportado a un semiplano inofensivo que se parece al Sueño Esmeralda hasta el principio del siguiente turno de $; entonces reaparece en el espacio que dejó o en el espacio sin ocupar más cercano. Fallo o éxito: %1x
+Abalanzarse | Pounce: $$ se mueve hasta la mitad de su velocidad y hace un ataque de Desgarrar.

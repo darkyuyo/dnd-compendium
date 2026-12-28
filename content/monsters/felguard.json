@@ -1,0 +1,125 @@
+{
+  "id": "monster-felguard",
+  "slug": "felguard",
+  "name": {
+    "es": "Guardia vil",
+    "en": "Felguard"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "60 (8d8 + 24)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 14,
+    "con": 17,
+    "int": 8,
+    "wis": 10,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Atletismo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, eredun, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación demoníaca",
+        "en": "Demonic Restoration"
+      },
+      "description": {
+        "es": "Si el guardia vil muere fuera del Vacío Abisal, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo en 2d4 semanas y revive con todos sus puntos de golpe en algún lugar del Vacío Abisal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Devoción infernal",
+        "en": "Fiendish Devotion"
+      },
+      "description": {
+        "es": "El guardia vil tiene ventaja en las tiradas de salvación contra los estados de asustado y hechizado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Atacar en manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El guardia vil tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados se encuentra a 1,5 m o menos de la criatura y no tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El guardia vil hace dos ataques, con Hacha de batalla vil o Jabalina vil en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha de batalla vil",
+        "en": "Fel Battleaxe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 12 (2d8 + 3) de daño cortante más 7 (2d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina vil",
+        "en": "Fel Javelin"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 9/36 m a distancia. Acierto: 10 (2d6 + 3) de daño perforante más 7 (2d6) de daño de fuego.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

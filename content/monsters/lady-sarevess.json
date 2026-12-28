@@ -1,0 +1,140 @@
+{
+  "id": "monster-lady-sarevess",
+  "slug": "lady-sarevess",
+  "name": {
+    "es": "Lady Sarevess",
+    "en": "Lady Sarevess"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Aberración (naga)",
+    "en": "Aberration (Naga)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "135 (18d8 + 54)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 16,
+    "con": 17,
+    "int": 19,
+    "wis": 15,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +7, Engaño +6, Religión +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, psíquico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; agotado, agarrado, apresado, asustado, aturdido, envenenado, paralizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, nazja, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Libertad de movimiento",
+        "en": "Freedom of Movement"
+      },
+      "description": {
+        "es": "El terreno difícil no afecta al movimiento de Sarevess, y los conjuros y otros efectos mágicos no pueden reducir su velocidad.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (1/día)",
+        "en": "Legendary Resistance (1/Day)"
+      },
+      "description": {
+        "es": "Sarevess puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Sarevess tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Sarevess hace tres ataques de Descarga de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga de relámpago",
+        "en": "Lightning Blast"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 18 m a distancia. Acierto: 14 (4d6) de daño de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Sarevess lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: detectar pensamientos, mano de mago",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Nova de escarcha (recarga 5-6)",
+        "en": "Frost Nova (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Detonante: un enemigo que Sarevess pueda ver entra en un espacio a 6 m o menos de ella. Respuesta: Tirada de salvación de Constitución: CD 15, cada criatura en una emanación de 6 m que se origina en Sarevess. Fallo: 10 (3d6) de daño de frío, y el objetivo tiene el estado de apresado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

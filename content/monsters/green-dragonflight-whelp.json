@@ -1,0 +1,94 @@
+{
+  "id": "monster-green-dragonflight-whelp",
+  "slug": "green-dragonflight-whelp",
+  "name": {
+    "es": "Cría del vuelo verde",
+    "en": "Green Dragonflight Whelp"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 16,
+  "hitPoints": "127 (17d8 + 51)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m, trepar 9 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 14,
+    "con": 17,
+    "int": 11,
+    "wis": 15,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +8, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, veneno",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La cría hace tres ataques de Desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 14 (3d6 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de gas esmeralda (recarga 5-6)",
+        "en": "Emerald Gas Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 14, cada criatura en un cono de 4,5 m. Fallo: 14 (4d6) de daño de ácido más 14 (4d6) de daño de veneno. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

@@ -1,0 +1,167 @@
+{
+  "id": "monster-anubarak",
+  "slug": "anubarak",
+  "name": {
+    "es": "Anub’arak, el Rey Traidor",
+    "en": "Anub’arak"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 24,
+  "hitPoints": "216 (16d12 + 112)",
+  "initiative": "+11 (21)",
+  "speed": {
+    "es": "15 m, excavar 15 m, trepar 15 m, volar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 18,
+    "con": 24,
+    "int": 16,
+    "wis": 8,
+    "cha": 24
+  },
+  "savingThrows": {
+    "es": "Sab +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, frío, perforante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agotado, envenenado, hechizado, inconsciente",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, nerubiano, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
+    "en": ""
+  },
+  "challengeRating": "22",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "Anub’arak puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aura de enjambre",
+        "en": "Swarm Aura"
+      },
+      "description": {
+        "es": "Anub’arak desprende un enjambre de insectos muertos vivientes en una emanación de 3 m mientras no tenga el estado de incapacitado. Al final de cada uno de sus turnos, cada criatura en la emanación recibe 18 (4d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fortaleza de muerto viviente",
+        "en": "Undead Fortitude"
+      },
+      "description": {
+        "es": "Si el daño reduce a 0 los puntos de golpe de Anub’arak, hará una tirada de salvación de Constitución (CD 5 más el daño sufrido), siempre que el daño no sea radiante o proceda de un crítico. Si la supera, se queda con 1 punto de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Anub’arak hace dos ataques, con Garra gélida o Descarga de cripta en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra gélida",
+        "en": "Icy Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +15, alcance 3 m. Acierto: 21 (2d12 + 8) de daño cortante más 13 (2d12) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga de cripta",
+        "en": "Crypt Bolt"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +14, alcance 36 m. Acierto: 20 (2d12 + 7) de daño de frío más 13 (2d12) de daño necrótico, y la velocidad del objetivo se reduce en 6 m hasta el principio del siguiente turno de Anub’arak.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Sumergirse (1/día)",
+        "en": "Submerge (1/Day)"
+      },
+      "description": {
+        "es": "Detonante: Anub’arak queda maltrecho o recibe daño estando maltrecho. Respuesta: Anub’arak se mueve bajo tierra hasta su velocidad excavando. Mientras está bajo tierra tiene cobertura completa contra ataques y otros efectos de fuera, y recupera 30 puntos de golpe al principio de cada uno de sus turnos. Emerge en su turno cuando alcanza sus puntos de golpe máximos o si mueren todos sus aliados a 36 m o menos.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Anub’arak puede emplear un uso para llevar a cabo una de las siguientes acciones. Anub’arak recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga de cripta",
+        "en": "Crypt Bolt"
+      },
+      "description": {
+        "es": "Anub’arak hace un ataque de Descarga de cripta.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Púa de tierra",
+        "en": "Earth Spike"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 22, cada criatura en un cilindro de 3 m de radio y 12 m de altura centrado en un punto de una superficie de tierra a 18 m o menos de Anub’arak. Fallo: 28 (8d6) de daño perforante, y el objetivo tiene el estado de derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

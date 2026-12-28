@@ -1,0 +1,141 @@
+{
+  "id": "monster-infernal",
+  "slug": "infernal",
+  "name": {
+    "es": "Infernal de fuego vil",
+    "en": "Infernal"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "195 (17d12 + 85)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 10,
+    "con": 20,
+    "int": 3,
+    "wis": 8,
+    "cha": 5
+  },
+  "resistances": {
+    "es": "Frío, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego, psíquico, veneno; agotado, asustado, envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende eredun y kalimag, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 9",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Frenesí",
+        "en": "Berserk"
+      },
+      "description": {
+        "es": "Cuando el infernal empieza su turno maltrecho, tira 1d6. Con un 6, entra en frenesí. En cada uno de sus turnos en frenesí usa Ataque múltiple o Lanzar fuego vil (si está disponible) contra la criatura más cercana que pueda ver. Si no hay ninguna lo bastante cerca como para moverse hasta ella y atacarla, ataca un objeto. El frenesí dura hasta que el infernal es destruido o deja de estar maltrecho.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido mortal",
+        "en": "Death Burst"
+      },
+      "description": {
+        "es": "El infernal explota al morir. Tirada de salvación de Destreza: CD 17, cada criatura en una emanación de 4,5 m que se origina en el infernal. Fallo: 10 (3d6) de daño contundente más 10 (3d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Forma inmutable",
+        "en": "Immutable Form"
+      },
+      "description": {
+        "es": "El infernal no puede cambiar de forma.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El infernal tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "El infernal inflige el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El infernal hace dos ataques de Golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 3 m. Acierto: 16 (2d8 + 7) de daño contundente más 9 (2d8) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzar fuego vil (recarga 5-6)",
+        "en": "Lob Felfire (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El infernal arroja una bola explosiva de fuego vil. Tirada de salvación de Destreza: CD 19, cada criatura en una esfera de 6 m de radio centrada en un punto que el infernal pueda ver a 18 m o menos. Fallo: 14 (4d6) de daño de fuego más 14 (4d6) de daño psíquico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

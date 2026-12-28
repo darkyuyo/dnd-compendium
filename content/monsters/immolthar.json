@@ -1,0 +1,161 @@
+{
+  "id": "monster-immolthar",
+  "slug": "immolthar",
+  "name": {
+    "es": "Immol’thar",
+    "en": "Immol’thar"
+  },
+  "size": {
+    "es": "Gargantuesco",
+    "en": "Gargantuan"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "192 (11d20 + 77)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 14,
+    "con": 24,
+    "int": 5,
+    "wis": 20,
+    "cha": 3
+  },
+  "savingThrows": {
+    "es": "Des +7, Car +1",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +10",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Contundente, cortante, frío, fuego, perforante, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; agotado, asustado, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión verdadera 90 m; Percepción pasiva 20",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Immol’thar puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Immol’thar hace dos ataques de Mordisco y usa Pisotón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 3 m. Acierto: 18 (2d10 + 7) de daño perforante más 4 (1d8) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pisotón",
+        "en": "Stomp"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 20, una criatura que Immol’thar pueda ver a 1,5 m o menos. Fallo: 19 (3d12) de daño contundente, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Invocar Ojos de Immol’thar (recarga 6)",
+        "en": "Summon Eyes of Immol’thar (Recharge 6)"
+      },
+      "description": {
+        "es": "Aparecen dos Ojos de Immol’thar en espacios sin ocupar a 18 m o menos de Immol’thar. Cada Ojo es un objeto Diminuto (CA 19; PG 10; inmunidad al daño psíquico y de veneno). Una criatura que empiece su turno a 1,5 m o menos de un Ojo ve reducida a la mitad su velocidad, sufre una penalización de −2 a la CA y a las tiradas de salvación de Destreza y no puede llevar a cabo reacciones; además, en su turno solo puede llevar a cabo una acción o una acción adicional, no ambas, y hacer un único ataque si realiza la acción de atacar. En su turno, Immol’thar puede mover ambos Ojos hasta 18 m como acción adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Immol’thar puede emplear un uso para llevar a cabo una de las siguientes acciones. Immol’thar recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Dentellada",
+        "en": "Chomp"
+      },
+      "description": {
+        "es": "Immol’thar hace un ataque de Mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Embestida vil",
+        "en": "Fel Rush"
+      },
+      "description": {
+        "es": "Immol’thar se mueve hasta su velocidad sin provocar ataques de oportunidad. Cada criatura que quede a 1,5 m o menos de Immol’thar durante el movimiento sufre una vez el siguiente efecto. Tirada de salvación de Destreza: CD 20. Fallo: 11 (2d10) de daño contundente más 7 (2d6) de daño de fuego. Éxito: la mitad del daño. Fallo o éxito: Immol’thar no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada marchitadora",
+        "en": "Withering Gaze"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 18, una criatura que Immol’thar pueda ver a 18 m o menos. Fallo: 11 (2d10) de daño necrótico, y el objetivo tiene el estado de envenenado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

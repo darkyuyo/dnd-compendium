@@ -1,0 +1,170 @@
+{
+  "id": "monster-lord-walden",
+  "slug": "lord-walden",
+  "name": {
+    "es": "Lord Walden",
+    "en": "Lord Walden"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "97 (15d8 + 30)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 17,
+    "con": 14,
+    "int": 18,
+    "wis": 14,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Con +5, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +7, Percepción +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agotado, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco, renegado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (1/día)",
+        "en": "Legendary Resistance (1/Day)"
+      },
+      "description": {
+        "es": "Walden puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Walden hace dos ataques de Esquirla de hielo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Esquirla de hielo",
+        "en": "Ice Shard"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 36 m a distancia. Acierto: 11 (2d10) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Viales alquímicos",
+        "en": "Alchemical Vials"
+      },
+      "description": {
+        "es": "Walden crea una mezcla al azar (tira 1d6) en una esfera de 3 m de radio centrada en un punto que pueda ver a 9 m o menos: 1-2, Mezcla venenosa; 3-4, Mezcla de escarcha; 5, Coagulante tóxico; 6, Catalizador tóxico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mezcla venenosa (vial 1-2)",
+        "en": "Poisonous Mixture (Vial 1–2)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 15, cada criatura en la esfera. Fallo: 7 (2d6) de daño de veneno, y el objetivo tiene el estado de envenenado y repite la salvación al final de cada uno de sus turnos, poniendo fin al efecto si la supera. Tras 1 minuto la supera automáticamente. Mientras esté envenenado, recibe 3 (1d6) de daño de veneno al principio de cada uno de sus turnos. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mezcla de escarcha (vial 3-4)",
+        "en": "Frost Mixture (Vial 3–4)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 15, cada criatura en la esfera. Fallo: 14 (4d6) de daño de frío, y la velocidad del objetivo se reduce en 3 m hasta el final de su siguiente turno. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Coagulante tóxico (vial 5)",
+        "en": "Toxic Coagulant (Vial 5)"
+      },
+      "description": {
+        "es": "Llena la esfera durante 1 minuto o hasta que Walden muera, y la convierte en terreno difícil. Tirada de salvación de Destreza: CD 15, cualquier criatura que entre en la esfera o empiece su turno en ella (una vez por turno como máximo). Fallo: 13 (3d8) de daño de veneno, y el objetivo tiene el estado de envenenado. Mientras lo esté por este efecto, su velocidad se reduce en 3 m. Repite la salvación al final de cada uno de sus turnos, poniendo fin al efecto si la supera; cada fallo reduce su velocidad otros 3 m. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Catalizador tóxico (vial 6)",
+        "en": "Toxic Catalyst (Vial 6)"
+      },
+      "description": {
+        "es": "Llena la esfera durante 1 minuto o hasta que Walden muera, y la convierte en terreno difícil. Tirada de salvación de Destreza: CD 15, cualquier criatura que entre en la esfera o empiece su turno en ella (una vez por turno como máximo). Fallo: 16 (3d10) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Walden puede emplear un uso para llevar a cabo una de las siguientes acciones. Walden recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe gélido",
+        "en": "Freezing Strike"
+      },
+      "description": {
+        "es": "Walden hace un ataque de Esquirla de hielo.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "monster-lord-godfrey",
+  "slug": "lord-godfrey",
+  "name": {
+    "es": "Lord Godfrey",
+    "en": "Lord Godfrey"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "104 (16d8 + 32)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 17,
+    "con": 14,
+    "int": 18,
+    "wis": 14,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Con +5, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agotado, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco, renegado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (1/día)",
+        "en": "Legendary Resistance (1/Day)"
+      },
+      "description": {
+        "es": "Godfrey puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Godfrey hace dos ataques, con Pistola con hoja o Bala maldita en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pistola con hoja",
+        "en": "Bladed Pistol"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 14 (2d10 + 3) de daño necrótico, y el objetivo tiene el estado de asustado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bala maldita",
+        "en": "Cursed Bullet"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +6, alcance 18 m. Acierto: 14 (2d10 + 3) de daño necrótico, y el objetivo tiene el estado de envenenado. Al final de cada uno de sus turnos hace una tirada de salvación de Constitución CD 15, poniendo fin al efecto si la supera. Tras 1 minuto la supera automáticamente. Mientras esté envenenado, recibe 5 (1d10) de daño de veneno al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga de pistola (recarga 5-6)",
+        "en": "Pistol Barrage (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, cada criatura en un cono de 18 m. Fallo: 28 (8d6) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

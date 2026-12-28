@@ -1,0 +1,97 @@
+{
+  "id": "subclass-guerrero-de-las-cervezas-misticas",
+  "slug": "guerrero-de-las-cervezas-misticas",
+  "name": {
+    "es": "Guerrero de las Cervezas Místicas",
+    "en": "Warrior of Mystic Brews"
+  },
+  "classSlug": "monje",
+  "className": {
+    "es": "Monje",
+    "en": "Monk"
+  },
+  "description": {
+    "es": "Bebe cervezas místicas para abrumar y confundir a tus enemigos.\n\nEstos monjes se mueven como si estuvieran ebrios, pero sus tropiezos esconden una danza de bloqueos, paradas y ataques. Frecuentan las tabernas para reunir información, y sus brebajes mágicos potencian sus artes marciales.",
+    "en": "Drink mystic brews to overwhelm and confound foes"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Competencias adicionales",
+        "en": "Bonus Proficiencies"
+      },
+      "description": {
+        "es": "Obtienes competencia en Interpretación o, si ya la tienes, en otra habilidad a tu elección de las disponibles para los monjes de nivel 1. También obtienes competencia con los suministros de cervecero si no la tenías.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Técnica del borracho",
+        "en": "Drunken Technique"
+      },
+      "description": {
+        "es": "Cada vez que gastes un punto de concentración en Defensa paciente, tu velocidad aumenta en 3 m hasta el final del turno actual y puedes hacer un ataque sin armas justo después de la acción adicional.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Vaivén achispado",
+        "en": "Tipsy Sway"
+      },
+      "description": {
+        "es": "Te mueves con balanceos repentinos y obtienes estos beneficios:\n\nEn pie de un salto. Cuando estés derribado, puedes levantarte gastando 1,5 m de movimiento.\n\nDesviar el golpe. Cuando un enemigo falle una tirada de ataque cuerpo a cuerpo contra ti, puedes usar una reacción y gastar 1 punto de concentración para que ese ataque acierte a otra criatura a tu elección, que no sea el atacante, que puedas ver a 1,5 m o menos de ti.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Cerveza mística",
+        "en": "Mystic Brew"
+      },
+      "description": {
+        "es": "Cada vez que finalices un descanso corto o largo con unos suministros de cervecero en las manos, puedes crear una pinta de una bebida mágica: Dragón de canela, Espíritu celestial o Chapuzón refrescante. Aparece en una botella o frasco que lleves; si no tienes ninguno, se derrama. Lo que quede desaparece cuando finalizas otro descanso corto o largo.\n\nSolo tú puedes beneficiarte. Tardas 1 minuto en beberla entera, y sus beneficios duran 1 hora o hasta que bebas otra. Al crearla, puedes gastar 1 punto de concentración para que duren 8 horas.\n\nDragón de canela. Con una acción de magia exhalas llamas tóxicas en un cono de 9 m. Cada criatura en él hace una tirada de salvación de Destreza (CD 8 más tu modificador por Sabiduría y tu bonificador por competencia). Si la falla, recibe tanto daño de fuego como cuatro tiradas de tu dado de Artes marciales y queda envenenada hasta el final de su siguiente turno. Si la supera, solo recibe la mitad del daño.\n\nEspíritu celestial. Obtienes resistencia a dos de estos tipos de daño a tu elección: frío, necrótico, psíquico o radiante.\n\nChapuzón refrescante. Tienes una reserva de dados del mismo tipo que tu dado de Artes marciales. Su número máximo es tu modificador por Sabiduría más la mitad de tu nivel de monje (redondeando hacia abajo). Cada vez que recuperes puntos de golpe, puedes gastar un dado, tirarlo y recuperar esa cantidad de más.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Cervecero veterano",
+        "en": "Wizened Brewer"
+      },
+      "description": {
+        "es": "Añade estas bebidas a las opciones de Cerveza mística:\n\nRelámpago azul. Cada vez que uses una reacción que no sea hacer un ataque de oportunidad ni lanzar un conjuro, puedes hacer un ataque sin armas como parte de ella.\n\nSuerte del borracho. Obtienes inspiración heroica si no la tienes. Además, puedes dártela a ti mismo cuando hagas una prueba de característica o una tirada de salvación sin tenerla.\n\nMonje tambaleante. Cuando uses una acción adicional que no sea Defensa paciente, puedes usar también Defensa paciente justo después.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Maestro cervecero",
+        "en": "Master Brewer"
+      },
+      "description": {
+        "es": "Cuando crees una bebida con Cerveza mística, puedes elegir dos opciones distintas. Al beberla obtienes los efectos de ambas.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Frenesí embriagado",
+        "en": "Intoxicated Frenzy"
+      },
+      "description": {
+        "es": "Justo después de usar Defensa paciente, puedes moverte hasta tu velocidad. Durante ese movimiento, cada vez que entres en un espacio a 1,5 m o menos de una criatura, puedes hacer un ataque sin armas contra ella. Si aciertas, debe superar una tirada de salvación de Destreza o queda derribada. Cada criatura solo puede ser objetivo de estos ataques una vez por turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

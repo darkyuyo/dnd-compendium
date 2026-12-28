@@ -1,0 +1,156 @@
+{
+  "id": "monster-arcanist-doan",
+  "slug": "arcanist-doan",
+  "name": {
+    "es": "Arcanista Doan",
+    "en": "Arcanist Doan"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano, mago)",
+    "en": "Humanoid (Human, Wizard)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "165 (22d8 + 66)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 14,
+    "con": 16,
+    "int": 21,
+    "wis": 16,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Des +6, Int +9, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +13, Religión +9, Sigilo +6",
+    "en": ""
+  },
+  "gear": {
+    "es": "Bastón",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Burbuja arcana (se recarga tras un descanso corto o largo)",
+        "en": "Arcane Bubble (Recharges after a Short or Long Rest)"
+      },
+      "description": {
+        "es": "Si los puntos de golpe de Doan fueran a reducirse a 0, vuelven en su lugar a 165, tiene inmunidad a todo el daño hasta el principio de su siguiente turno y recupera los usos gastados de Resistencia legendaria. Además, durante 1 hora puede usar la acción Detonar y la acción adicional Tomo antihechizos. Los personajes obtienen otros 5900 PX (11 800 PX en total) por derrotarlo después.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (2/día)",
+        "en": "Legendary Resistance (2/Day)"
+      },
+      "description": {
+        "es": "Doan puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Doan tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Doan hace tres ataques de Deflagración Arcana y usa Lanzamiento de conjuros para lanzar polimorfar, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Deflagración Arcana",
+        "en": "Arcane Explosion"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 36 m a distancia. Acierto: 18 (3d8 + 5) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Detonar (requiere Burbuja arcana; recarga 5-6)",
+        "en": "Detonate (Requires Arcane Bubble; Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 17, cada criatura que elija Doan en una emanación de 18 m que se origina en él. Fallo: 38 (7d10) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Doan lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: detectar pensamientos, armadura de mago (incluida en la CA), mano de mago, prestidigitación\n2/día: polimorfar\n1/día: rociada prismática",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso brumoso",
+        "en": "Misty Step"
+      },
+      "description": {
+        "es": "Doan se teletransporta a un espacio sin ocupar que pueda ver a 9 m o menos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tomo antihechizos (requiere Burbuja arcana)",
+        "en": "Anti-Spell Tome (Requires Arcane Bubble)"
+      },
+      "description": {
+        "es": "Doan invoca un tomo flotante en un espacio sin ocupar a 9 m o menos. Es un objeto con CA 20, PG 25, inmunidad al daño psíquico y de veneno y una velocidad volando de 6 m, y supera automáticamente las tiradas de salvación. Las criaturas que no sean Doan no pueden llevar a cabo la acción de magia a 3 m o menos del tomo.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

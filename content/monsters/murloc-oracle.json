@@ -1,0 +1,137 @@
+{
+  "id": "monster-murloc-oracle",
+  "slug": "murloc-oracle",
+  "name": {
+    "es": "Múrloc oráculo",
+    "en": "Murloc Oracle"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "54 (12d8)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, nadar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 16,
+    "con": 11,
+    "int": 14,
+    "wis": 16,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Int +4, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +4, Naturaleza +4",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Relámpago",
+    "en": ""
+  },
+  "languages": {
+    "es": "Nerglish",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 9 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El múrloc puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El múrloc hace dos ataques, con Báculo de coral o Arrojar relámpago en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Báculo de coral",
+        "en": "Coral Staff"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño perforante más 3 (1d6) de daño de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arrojar relámpago",
+        "en": "Hurl Lightning"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 36 m. Acierto: 10 (2d6 + 3) de daño de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El múrloc lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: guía, reparar\n1/día: augurio",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Palabra de curación (1/día)",
+        "en": "Healing Word (1/Day)"
+      },
+      "description": {
+        "es": "El múrloc lanza palabra de curación usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Reprensión relampagueante",
+        "en": "Lightning Rebuke"
+      },
+      "description": {
+        "es": "Detonante: una criatura a 36 m o menos del múrloc le inflige daño. Respuesta: Tirada de salvación de Destreza: CD 13, la criatura que lo ha detonado. Fallo: 7 (2d6) de daño de relámpago.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "monster-foreman-rhahkzor",
+  "slug": "foreman-rhahkzor",
+  "name": {
+    "es": "Capataz Rhahk’Zor",
+    "en": "Foreman Rhahk’Zor"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Gigante (ogro)",
+    "en": "Giant (Ogre)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "76 (8d10 + 32)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 12,
+    "con": 18,
+    "int": 5,
+    "wis": 7,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Fue +6, Sab +0",
+    "en": ""
+  },
+  "gear": {
+    "es": "Mazo",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, gigante, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 8",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Puño",
+        "en": "Fist"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 11 (2d6 + 4) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 14 para escapar) por uno de sus dos puños.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzar enemigo",
+        "en": "Hurl Foe"
+      },
+      "description": {
+        "es": "Rhahk’Zor arroja a una criatura Grande o más pequeña que tenga agarrada a un espacio que pueda ver a 9 m o menos y que no esté en el aire. Tirada de salvación de Destreza: CD 14, la criatura arrojada y cada criatura en el espacio de destino. Fallo: 2 (1d4) de daño contundente, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Torbellino de mazo (recarga 5-6)",
+        "en": "Whirlwind Maul (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, cada criatura en una emanación de 3 m que se origina en Rhahk’Zor. Fallo: 10 (1d12 + 4) de daño contundente, y el objetivo es empujado 3 m y tiene el estado de derribado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Ni inmutarse (1/día)",
+        "en": "No Sell (1/Day)"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta a Rhahk’Zor. Respuesta: el daño del ataque se reduce en 11 (2d10).",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "monster-black-dragonflight-dragon",
+  "slug": "black-dragonflight-dragon",
+  "name": {
+    "es": "Dragón del vuelo negro",
+    "en": "Black Dragonflight Dragon"
+  },
+  "size": {
+    "es": "Gargantuesco o Enorme",
+    "en": "Gargantuan or Huge"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 21,
+  "hitPoints": "351 (19d20 + 152)",
+  "initiative": "+16 (26)",
+  "speed": {
+    "es": "12 m, trepar 12 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 14,
+    "con": 27,
+    "int": 18,
+    "wis": 18,
+    "cha": 25
+  },
+  "savingThrows": {
+    "es": "Des +9, Sab +11",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +14, Percepción +18, Sigilo +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, orco y otros dos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 28",
+    "en": ""
+  },
+  "challengeRating": "22",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar calentar metal (versión de nivel 8).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +16, alcance 4,5 m. Acierto: 33 (7d6 + 9) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de magma (recarga 5-6)",
+        "en": "Magma Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 23, cada criatura en un cono de 27 m. Fallo: 35 (10d6) de daño de fuego más 35 (10d6) de daño contundente. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 22):\nA voluntad: calentar metal (versión de nivel 8), cambiar de forma (solo forma de bestia o humanoide, sin obtener puntos de golpe temporales y sin necesitar concentración ni puntos de golpe temporales para mantenerlo), moldear la piedra\n1/día: nube incendiaria",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y hace un ataque de Desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Erupción piroclástica",
+        "en": "Pyroclastic Eruption"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 22, cada criatura en un cilindro de 3 m de radio y 18 m de altura centrado en un punto del suelo que el dragón pueda ver a 36 m o menos. Fallo: 10 (3d6) de daño de fuego más 10 (3d6) de daño contundente, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño. Fallo o éxito: El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno. Además, el suelo de la zona se funde durante 1 minuto: es terreno difícil, y cualquier criatura que termine su turno en él empieza a arder.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

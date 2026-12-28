@@ -42,6 +42,7 @@
     "faerun": "Faerûn",
     "arcana": "Arcana",
     "heroes": "Héroes de Faerûn",
+    "warcraft": "World of Warcraft",
     "dmGuide": "Guía del DM",
     "magicItems": "Objetos mágicos"
   },
@@ -464,7 +465,10 @@
     "arcanaNotice": "Contenido de Arcana Unleashed. Traducción no oficial al español.",
     "heroes": "Forgotten Realms: Heroes of Faerûn",
     "heroesShort": "Héroes de Faerûn",
-    "heroesNotice": "Contenido de Forgotten Realms: Heroes of Faerûn. Traducción no oficial al español."
+    "heroesNotice": "Contenido de Forgotten Realms: Heroes of Faerûn. Traducción no oficial al español.",
+    "warcraft": "D&D: World of Warcraft",
+    "warcraftShort": "Warcraft",
+    "warcraftNotice": "Contenido de D&D: World of Warcraft. Traducción no oficial al español."
   },
   "ravenloft": {
     "title": "Dominios del Terror",
@@ -498,6 +502,11 @@
     "title": "Héroes de Faerûn",
     "subtitle": "Los Reinos Olvidados para jugadores: historia, regiones, dioses, magia de círculo, facciones y catálogo.",
     "notice": "Resumen propio de Forgotten Realms: Heroes of Faerûn, pensado para jugadores. No sustituye al libro."
+  },
+  "warcraft": {
+    "title": "World of Warcraft",
+    "subtitle": "Azeroth en D&D: clases, orígenes, profesiones, facciones, regiones y mazmorras.",
+    "notice": "Resumen propio de D&D: World of Warcraft. La página de conflictos y mazmorras destripa villanos y secretos: es para el DM."
   },
   "magicItems": {
     "title": "Objetos mágicos",

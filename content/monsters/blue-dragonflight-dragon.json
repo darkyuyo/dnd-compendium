@@ -1,0 +1,156 @@
+{
+  "id": "monster-blue-dragonflight-dragon",
+  "slug": "blue-dragonflight-dragon",
+  "name": {
+    "es": "Dragón del vuelo azul",
+    "en": "Blue Dragonflight Dragon"
+  },
+  "size": {
+    "es": "Gargantuesco o Enorme",
+    "en": "Gargantuan or Huge"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 21,
+  "hitPoints": "296 (16d20 + 128)",
+  "initiative": "+14 (24)",
+  "speed": {
+    "es": "12 m, excavar 12 m, nadar 12 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 14,
+    "con": 27,
+    "int": 25,
+    "wis": 18,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +8, Sab +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +19, Percepción +16, Sigilo +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, orco y otros dos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 26",
+    "en": ""
+  },
+  "challengeRating": "20",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Caminar por el hielo",
+        "en": "Ice Walk"
+      },
+      "description": {
+        "es": "El dragón puede moverse y trepar por superficies heladas sin tener que hacer pruebas de característica. Además, desplazarse por terreno difícil compuesto de nieve o hielo no le cuesta movimiento adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar tormenta de hielo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +15, alcance 4,5 m. Acierto: 26 (5d6 + 9) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 21):\nA voluntad: nube de oscurecimiento, tormenta de hielo, imagen mayor, cambiar de forma (solo forma de bestia o humanoide, sin obtener puntos de golpe temporales y sin necesitar concentración ni puntos de golpe temporales para mantenerlo)\n1/día cada uno: conocer las leyendas, boca mágica, escudriñar, recado, muro de hielo (versión de nivel 8)",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento congelahechizos (recarga 5-6)",
+        "en": "Spellfreeze Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 22, cada criatura en un cono de 27 m. Fallo: 59 (17d6) de daño de frío, y el objetivo no puede lanzar conjuros ni llevar a cabo la acción de magia hasta el principio del siguiente turno del dragón. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Disipar",
+        "en": "Dispel"
+      },
+      "description": {
+        "es": "El dragón lanza disipar magia usando la misma aptitud mágica que para su lanzamiento de conjuros. Si el objetivo es una criatura, recibe 17 (5d6) de daño de fuerza por cada conjuro activo al que se ponga fin. El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y hace un ataque de Desgarrar.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

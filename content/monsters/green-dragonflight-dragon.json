@@ -1,0 +1,167 @@
+{
+  "id": "monster-green-dragonflight-dragon",
+  "slug": "green-dragonflight-dragon",
+  "name": {
+    "es": "Dragón del vuelo verde",
+    "en": "Green Dragonflight Dragon"
+  },
+  "size": {
+    "es": "Gargantuesco o Enorme",
+    "en": "Gargantuan or Huge"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 21,
+  "hitPoints": "240 (13d20 + 104)",
+  "initiative": "+14 (24)",
+  "speed": {
+    "es": "12 m, trepar 12 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 14,
+    "con": 27,
+    "int": 18,
+    "wis": 25,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +8, Sab +13",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +19, Sigilo +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, veneno",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, orco y otros dos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 29",
+    "en": ""
+  },
+  "challengeRating": "19",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +15, alcance 4,5 m. Acierto: 26 (5d6 + 9) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de gas esmeralda (recarga 5-6)",
+        "en": "Emerald Gas Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 22, cada criatura en un cono de 27 m. Fallo: 24 (7d6) de daño de ácido más 24 (7d6) de daño de veneno. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 21):\nA voluntad: cambiar de forma (solo forma de bestia o humanoide, sin obtener puntos de golpe temporales y sin necesitar concentración ni puntos de golpe temporales para mantenerlo), dormir, hablar con los animales, hablar con las plantas\n2/día: ensueño",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Restauración esmeralda (2/día)",
+        "en": "Emerald Restoration (2/Day)"
+      },
+      "description": {
+        "es": "El dragón lanza restablecimiento mayor, restablecimiento menor o levantar maldición usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Flecha ácida",
+        "en": "Acid Arrow"
+      },
+      "description": {
+        "es": "El dragón lanza flecha ácida de Melf (versión de nivel 5) usando la misma aptitud mágica que para su lanzamiento de conjuros (+13 a acertar con ataques de conjuro). El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Destierro onírico",
+        "en": "Dream Banishment"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 21, una criatura que el dragón pueda ver a 36 m o menos. Fallo: 10 (3d6) de daño de fuerza, y el objetivo tiene el estado de incapacitado y es transportado a un semiplano inofensivo que se parece al Sueño Esmeralda hasta el principio del siguiente turno del dragón; entonces reaparece en el espacio que dejó o en el espacio sin ocupar más cercano. Fallo o éxito: El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y hace un ataque de Desgarrar.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

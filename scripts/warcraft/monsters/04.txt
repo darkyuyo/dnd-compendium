@@ -1,0 +1,258 @@
+# Señor del foso | Pit Lord
+Infernal (demonio) | H | CE
+20 13 25d12+200 | 15 m, volar 6 m
+26 12 26 22 18 24 | Des +7, Sab +10
+hab: Intimidación +13, Percepción +10
+res: frío, fuego, relámpago
+inm: veneno; envenenado
+sen: visión verdadera 36 m
+id: eredun; telepatía 36 m
+vd: 20
+$ el señor del foso
+[T]
+Recuperación demoníaca | Demonic Restoration: Si $ muere fuera del Vacío Abisal, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo en 2d4 semanas y revive con todos sus puntos de golpe en algún lugar del Vacío Abisal.
+Aura de miedo | Fear Aura: $$ proyecta un aura en una emanación de 6 m mientras no tenga el estado de incapacitado. @s Sab 21, cualquier enemigo que empiece su turno en el aura. Fallo: el objetivo tiene el estado de asustado hasta el principio de su siguiente turno. Éxito: el objetivo es inmune al aura de este señor del foso durante 24 horas.
+!RL 3/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Guja de guerra vil.
+Guja de guerra vil | Fel Warglaive: @c +14 3: {3d10+8 cortante} más {3d8 fuego}.
+Lluvia de fuego vil | Rain of Felfire: @s Des 21, cada criatura en un cilindro de 9 m de radio y 18 m de altura centrado en un punto que $ pueda ver a 36 m o menos. Fallo: {8d6 fuego} más {8d6 psíquico}. ½
+[B]
+Carga arrolladora (recarga 5-6) | Trampling Charge (Recharge 5–6): $$ se mueve hasta su velocidad sin provocar ataques de oportunidad y puede atravesar los espacios de criaturas Grandes o más pequeñas. Cada criatura en cuyo espacio entre es objetivo una vez del siguiente efecto. @s Fue 22. Fallo: {8d6+8 contundente}, y el objetivo tiene el estado de derribado.
+
+# Jabaespín tejespinas | Quilboar Thornweaver
+Humanoide | M | N
+17 4 16d8+32 | 9 m
+13 18 14 15 19 11 | Sab +7
+hab: Arcanos +5, Naturaleza +5
+sen: sentir vibraciones 18 m
+id: común, jabaespín, orco
+vd: 7
+$ el jabaespín
+[T]
+Lomo erizado | Bristlebacked: Mientras una criatura esté agarrando a $, esa criatura recibe {1d4 perforante} al principio de cada uno de sus turnos.
+Caminar entre espinas | Thornwalker: El terreno difícil compuesto de maleza no le cuesta movimiento adicional a $.
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques, con Báculo de espinas o Rociada de púas en cualquier combinación.
+Báculo de espinas | Thorn Staff: @c +7 1,5: {2d8+4 perforante}.
+Rociada de púas | Quill Spray: @d +7 9: {2d8+4 perforante}.
+!CONJ Sab 15 nocomp: A voluntad: *Druidcraft*, *Mage Armor* (incluida en la CA) // 1/día cada uno: *Lightning Bolt* (versión de nivel 4), *Wall of Thorns*
+[B]
+Magia tejespinas (2/día) | Thornweaving Magic (2/Day): $$ lanza *Entangle*, *Spike Growth* o *Thunderwave* (versión de nivel 2), que no requieren componentes materiales y usan la misma aptitud mágica que su lanzamiento de conjuros.
+
+# Ragnaros, Señor del Fuego | Ragnaros
+Elemental | G | CE
+20 18 16d20+128 | 18 m
+26 19 27 15 16 23 | Des +11, Con +15, Sab +10
+hab: Percepción +10
+inm: fuego, veneno; agotado, agarrado, apresado, asustado, aturdido, cegado, derribado, ensordecido, envenenado, hechizado, inconsciente, paralizado
+eq: Sulfuras, Mano de Ragnaros
+sen: visión verdadera 36 m
+id: común, kalimag, orco
+vd: 23
+$ Ragnaros
+[T]
+Combustión potenciada | Empowered Burning: Las criaturas y los objetos que ardan por las aptitudes de $ reciben {1d12 fuego} al principio de cada uno de sus turnos en lugar del daño normal por arder.
+Aura de fuego | Fire Aura: Al final de cada turno de $, cada criatura en una emanación de 3 m que se origina en él recibe {2d6 fuego}. Las criaturas y los objetos inflamables que haya en la emanación empiezan a arder.
+!RL 4/día o 5/día en la guarida
+Señor de las llamas | Master of Flames: El daño del Aura de fuego, el Aplastamiento de Sulfuras, el Fuego elemental, la Explosión de magma y la Ira de Ragnaros ignora la resistencia al daño de fuego.
+!ASEDIO
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques, con Aplastamiento de Sulfuras o Fuego elemental en cualquier combinación.
+Aplastamiento de Sulfuras | Sulfuras Smash: @c +15 9: {4d6+8 fuerza} más {4d6 fuego}. Acierto o fallo: brotan llamas del espacio del objetivo. @s Des 23, el objetivo y cada criatura en una emanación de 6 m que se origina en él. Fallo: {4d6 fuego}.
+Fuego elemental | Elemental Fire: @d +15 45: {4d6+8 fuego}, y el objetivo empieza a arder.
+Explosión de magma (recarga 4-6) | Magma Blast (Recharge 4–6): @s Des 23, cada criatura en una esfera de 18 m de radio centrada en un punto que $ pueda ver a 45 m o menos. Fallo: {12d6 fuego}. ½ Fallo o éxito: el objetivo empieza a arder.
+[R]
+Sumergirse (1/día) | Submerge (1/Day): Detonante: $ queda maltrecho o recibe daño estando maltrecho. Respuesta: $ entra en un estanque de lava cercano y se sumerge. Mientras está en la lava tiene cobertura completa contra ataques y otros efectos de fuera de ella, y recupera 30 puntos de golpe al principio de cada uno de sus turnos. Emerge cuando alcanza sus puntos de golpe máximos o si mueren todos sus aliados a 45 m o menos.
+[L3/4]
+Descarga elemental | Elemental Barrage: $$ hace un ataque de Fuego elemental.
+Ira de Ragnaros | Wrath of Ragnaros: @s Des 23, cada criatura en una esfera de 9 m de radio centrada en un punto que $ pueda ver a 45 m o menos. Fallo: {2d10 fuerza} más {2d10 fuego}, y la criatura es empujada 9 m para alejarla del centro de la esfera. Éxito: solo la mitad del daño. Fallo o éxito: %1x
+
+# Cría del vuelo rojo | Red Dragonflight Whelp
+Dragón | M | LG
+16 5 18d8+54 | 9 m, trepar 9 m, volar 18 m
+19 14 17 11 11 15 | Des +5, Sab +3
+hab: Percepción +6, Sigilo +5
+res: fuego
+sen: visión ciega 3 m, visión en la oscuridad 18 m
+id: común, dracónico, orco
+vd: 8
+$ la cría
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar.
+Desgarrar | Rend: @c +7 1,5: {5d6+4 perforante}.
+Aliento de fuego arrasador (recarga 5-6) | Razing Fire Breath (Recharge 5–6): @s Des 14, cada criatura en un cono de 4,5 m. Fallo: {12d6 fuego}. ½ Fallo o éxito: las plantas no mágicas del cono quedan calcinadas y vuelven a crecer al triple de su ritmo normal, más abundantes que antes.
+
+# Draco del vuelo rojo | Red Dragonflight Drake
+Dragón | L | LG
+19 12 20d10+140 | 12 m, trepar 12 m, volar 24 m
+26 14 24 15 15 22 | Des +7, Sab +7
+hab: Percepción +12, Sigilo +7
+res: fuego
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: común, dracónico, orco
+vd: 15
+$ el draco
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Command* (versión de nivel 2).
+Desgarrar | Rend: @c +13 3: {7d6+8 perforante}.
+Aliento de fuego arrasador (recarga 5-6) | Razing Fire Breath (Recharge 5–6): @s Des 20, cada criatura en un cono de 18 m. Fallo: {20d6 fuego}. ½ Fallo o éxito: las plantas no mágicas del cono quedan calcinadas y vuelven a crecer al triple de su ritmo normal, más abundantes que antes.
+!CONJ Car 19 nomat: A voluntad: *Command* (versión de nivel 2), *Detect Evil and Good* // 1/día: *Flame Strike* (versión de nivel 8)
+
+# Dragón del vuelo rojo | Red Dragonflight Dragon
+Dragón | GH | LG
+21 16 16d20+128 | 12 m, trepar 12 m, volar 24 m
+29 14 27 18 18 25 | Des +9, Sab +11
+hab: Percepción +18, Sigilo +9
+res: fuego
+sen: visión ciega 18 m, visión en la oscuridad 36 m
+id: común, dracónico, orco y otros dos
+vd: 21
+$ el dragón
+[T]
+!RL 4/día
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Command* (versión de nivel 2).
+Desgarrar | Rend: @c +16 4,5: {6d6+9 perforante}.
+Aliento de fuego arrasador (recarga 5-6) | Razing Fire Breath (Recharge 5–6): @s Des 23, cada criatura en un cono de 27 m. Fallo: {20d6 fuego}. ½ Fallo o éxito: las plantas no mágicas del cono quedan calcinadas y vuelven a crecer al triple de su ritmo normal, más abundantes que antes.
+!CONJ Car 22 nomat: A voluntad: *Command* (versión de nivel 2), *Detect Evil and Good*, *Shapechange* (solo forma de bestia o humanoide, sin obtener puntos de golpe temporales y sin necesitar concentración ni puntos de golpe temporales para mantenerlo) // 1/día: *Flame Strike* (versión de nivel 8)
+[L3]
+Rugido atronador | Bellowing Roar: @s Con 23, cada criatura en un cubo de 9 m que se origina en $. Fallo: {5d8 trueno}, y la criatura es empujada 3 m para alejarla de $. Éxito: solo la mitad del daño. Fallo o éxito: %1x
+Abalanzarse | Pounce: $$ se mueve hasta la mitad de su velocidad y hace un ataque de Desgarrar.
+Llama renovadora | Renewing Flame: $$ exhala un chorro de fuego vivificante que no quema. Cada criatura en una línea de 27 m de largo y 3 m de ancho obtiene {6d6} puntos de golpe temporales, y $ pone fin en ellas a uno de estos estados, a su elección: cegado, ensordecido, envenenado o paralizado. %1x
+
+# Sátiro juravil | Felsworn Satyr
+Infernal | M | CE
+15 2 12d8+24 | 9 m
+16 15 14 12 13 15 |
+hab: Sigilo +4
+sen: visión en la oscuridad 18 m
+id: común, darnassiano, eredun, orco
+vd: 4
+$ el sátiro
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques, con Garra o Descarga de fuego vil en cualquier combinación.
+Garra | Claw: @c +5 1,5: {2d6+3 cortante} más {1d6 fuego}.
+Descarga de fuego vil | Fel Firebolt: @d +4 30: {2d12 fuego}.
+Bola de fuego (1/día) | Fireball (1/Day): $$ lanza *Fireball*, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12).
+
+# Sátiro acechasombras | Shadowstalker Satyr
+Infernal | M | CE
+15 5 10d8+10 | 9 m
+12 17 13 11 13 14 | Des +5
+hab: Percepción +3, Sigilo +7
+sen: visión en la oscuridad 18 m
+id: común, darnassiano, eredun, orco
+vd: 2
+$ el sátiro
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Hoja vil.
+Hoja vil | Fel Blade: @x +5 1,5 9: {1d6+3 perforante} más {1d4 necrótico}.
+[B]
+Sigilo sombrío | Shadow Stealth: Mientras está en luz tenue u oscuridad, $ realiza la acción de esconderse.
+
+# Shivarra | Shivarra
+Infernal (demonio) | L | CE
+17 10 19d10+95 | 12 m
+18 20 20 16 20 20 | Sab +10, Car +10
+hab: Percepción +10, Persuasión +10, Religión +13
+res: frío, fuego, relámpago
+inm: veneno; envenenado
+sen: visión verdadera 36 m
+id: eredun; telepatía 36 m
+vd: 16
+$ la shivarra
+[T]
+Recuperación demoníaca | Demonic Restoration: Si $ muere fuera del Vacío Abisal, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo en 2d4 semanas y revive con todos sus puntos de golpe en algún lugar del Vacío Abisal.
+!RM
+Reactiva | Reactive: $$ puede llevar a cabo una reacción en cada turno del combate.
+[A]
+Ataque múltiple | Multiattack: $$ hace seis ataques de Hoja vil.
+Hoja vil | Fel Blade: @c +10 1,5: {2d10+5 cortante} más {2d6 fuego}.
+[B]
+Cántico vil (3/día) | Fel Chant (3/Day): $$ lanza *Bless*, *Dispel Magic*, *Lesser Restoration* o *Silence*, que no requieren componentes materiales y utilizan la Sabiduría como aptitud mágica.
+[R]
+Desviar | Deflect: Detonante: una tirada de ataque cuerpo a cuerpo o a distancia acierta a $ mientras sostiene un arma. Respuesta: $ suma 5 a su CA contra ese ataque, lo que puede hacer que falle.
+
+# Sylvanas Brisaveloz | Sylvanas Windrunner
+Muerto viviente | M | NE
+20 21 50d8+250 | 12 m
+18 24 21 19 24 20 | Des +14, Con +12
+hab: Acrobacias +14, Percepción +14, Sigilo +14
+res: frío, necrótico, psíquico
+inm: asustado, hechizado
+sen: visión en la oscuridad 45 m (la oscuridad mágica no la impide)
+id: común, darnassiano, orco, renegado, taurahe, thalassiano
+vd: 23
+$ Sylvanas
+[T]
+Elusión | Avoidance: Si $ es objetivo de un efecto que le permite hacer una tirada de salvación para recibir solo la mitad del daño, no recibe ningún daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitada.
+!RL 4/día
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques, con Daga de las Sombras o Arco de Brisaveloz en cualquier combinación.
+Daga de las Sombras | Shadow Dagger: @x +14 1,5 6/18: {2d4+7 perforante} más {4d8 necrótico}.
+Arco de Brisaveloz | Windrunner’s Bow: @d +14 45/180: {2d8+7 perforante} más {4d6 necrótico}. Si el objetivo es una criatura que no tiene ya una herida pavorosa, debe superar una tirada de salvación de Constitución (CD 22) o sufrirá una. Mientras la tenga, pierde {3d6} puntos de golpe al principio de cada uno de sus turnos. La herida se cierra tras 1 minuto o cuando un conjuro le devuelve puntos de golpe.
+Lamento de alma en pena (recarga 6) | Banshee Wail (Recharge 6): $$ suelta un lamento desgarrador. @s Con 22, cada criatura a 18 m o menos que pueda oírlo y que no sea un autómata ni un muerto viviente. Fallo: si el objetivo tiene 50 puntos de golpe o menos, se reducen a 0. Si no, recibe {10d8 psíquico}.
+[B]
+Paso de las Sombras | Shadow Step: $$ se teletransporta a un espacio sin ocupar que pueda ver a 9 m o menos.
+[L3]
+Golpear | Strike: $$ hace un ataque de Daga de las Sombras o de Arco de Brisaveloz.
+Velo de oscuridad | Veil of Darkness: $$ conjura una esfera de oscuridad mágica de 6 m de radio en un punto que pueda ver a 18 m o menos, que dura hasta el final de su siguiente turno. @s Con 22, cualquier criatura salvo $ que empiece su turno en la zona o entre en ella por primera vez en un turno. Fallo: {3d6 psíquico}, y la criatura tiene el estado de cegada hasta el final de su siguiente turno. Fallo o éxito: %1x
+
+# Thrall | Thrall
+Humanoide (bárbaro, orco) | M | CG
+19 17 50d8+250 | 9 m
+22 16 20 18 22 20 | Des +10
+hab: Naturaleza +11, Percepción +13, Supervivencia +13
+res: frío, fuego, relámpago
+sen: visión en la oscuridad 36 m
+id: común, kalimag, orco, taurahe
+vd: 22
+$ Thrall
+[T]
+!RL 4/día
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques, con Dra’gora o Ráfaga de lava en cualquier combinación.
+Dra’gora | Dra’gora: @c +13 1,5: {2d10+6 cortante} más {4d8} de daño de frío, fuego o relámpago, a elección de $.
+Ráfaga de lava | Lava Burst: @d +13 36: {9d6 fuego}.
+Cadena de relámpagos (recarga 4-6) | Chain Lightning (Recharge 4–6): @s Des 21, una criatura que $ pueda ver a 27 m o menos. Fallo: {8d8 relámpago}, y dos rayos saltan del objetivo a otras criaturas, hasta un máximo de dos, que elija $ y que estén a 9 m o menos del objetivo. Esas criaturas también hacen la tirada de salvación, pero de ellas no salta ningún rayo más.
+[B]
+Carga | Charge: $$ se mueve hasta su velocidad sin provocar ataques de oportunidad y obtiene 10 puntos de golpe temporales.
+[L3]
+Golpe del lobo espiritual | Spirit Wolf Strike: @s Des 21, una criatura que $ pueda ver a 18 m o menos. Fallo: {8d8 fuerza}, y $ tiene ventaja en las tiradas de ataque contra el objetivo hasta el final de su siguiente turno. Éxito: solo la mitad del daño. Fallo o éxito: %1x
+Golpear | Strike: $$ hace un ataque de Dra’gora o de Ráfaga de lava.
+
+# Abisario | Voidwalker
+Infernal | M | NE
+16 0 7d8+7 | 12 m
+19 11 13 8 12 14 |
+res: veneno
+inm: necrótico; agotado, envenenado
+sen: visión en la oscuridad 36 m
+id: común, eredun, orco
+vd: 1
+$ el abisario
+[T]
+!RM
+Presencia amenazadora | Threatening Presence: Los enemigos que empiecen su turno a 1,5 m o menos de $ tienen desventaja en las tiradas de ataque contra cualquier criatura que no sea un abisario.
+[A]
+Sombras consumidoras | Consuming Shadows: @c +6 1,5: {1d4+4 necrótico}, y $ recupera 3 puntos de golpe.
+
+# Llamador del Vacío | Voidcaller
+Infernal | M | NE
+16 1 9d8+9 | 12 m
+17 12 13 14 12 19 | Sab +3
+res: veneno
+inm: necrótico; agotado, envenenado
+sen: visión en la oscuridad 36 m
+id: común, eredun, orco
+vd: 3
+$ el llamador del Vacío
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Ráfaga del Vacío.
+Ráfaga del Vacío | Void Burst: @x +6 1,5 27: {1d6+4 fuerza}.
+[R]
+Resistencia reactiva (3/día) | Reactive Resistance (3/Day): Detonante: $ recibe daño de ácido, frío, fuego, fuerza, necrótico, psíquico, radiante, relámpago o trueno. Respuesta: $ obtiene inmunidad a ese tipo de daño (también contra el ataque que lo ha detonado) hasta el principio de su siguiente turno.

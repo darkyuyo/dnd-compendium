@@ -1,0 +1,146 @@
+{
+  "id": "monster-gelihast",
+  "slug": "gelihast",
+  "name": {
+    "es": "Gelihast",
+    "en": "Gelihast"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (múrloc)",
+    "en": "Humanoid (Murloc)"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "78 (12d8 + 24)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m, nadar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 18,
+    "con": 14,
+    "int": 7,
+    "wis": 7,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Fue +3, Con +5, Sab +1",
+    "en": ""
+  },
+  "skills": {
+    "es": "Intimidación +4, Juego de manos +7",
+    "en": ""
+  },
+  "gear": {
+    "es": "Cimitarras (2)",
+    "en": ""
+  },
+  "languages": {
+    "es": "Nerglish",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 9 m; Percepción pasiva 8",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "Gelihast puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (1/día)",
+        "en": "Legendary Resistance (1/Day)"
+      },
+      "description": {
+        "es": "Gelihast puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Gelihast hace cuatro ataques de Cimitarra. Puede sustituir dos de ellos por un uso de Red pegajosa.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": "Scimitar"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Red pegajosa",
+        "en": "Sticky Net"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, una criatura Grande o más pequeña que Gelihast pueda ver a 4,5 m o menos. Fallo: el objetivo tiene el estado de apresado hasta que la red sea destruida (CA 10; PG 5; inmunidad al daño contundente, psíquico y de veneno). Una criatura puede usar una acción para hacer una prueba de Fuerza (Atletismo) CD 10 y liberarse, o liberar a otra atrapada a 1,5 m o menos; si la supera, la red queda destruida.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Gelihast puede emplear un uso para llevar a cabo una de las siguientes acciones. Gelihast recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Interceptar",
+        "en": "Intercept"
+      },
+      "description": {
+        "es": "Gelihast se mueve hasta su velocidad sin provocar ataques de oportunidad y después hace un ataque de Cimitarra. Gelihast no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpear",
+        "en": "Strike"
+      },
+      "description": {
+        "es": "Gelihast hace un ataque de Cimitarra.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

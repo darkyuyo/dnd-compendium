@@ -3652,5 +3652,876 @@
       }
     ],
     "source": "eberron"
+  },
+  {
+    "id": "species-dracthyr",
+    "slug": "dracthyr",
+    "name": {
+      "es": "Dracthyr",
+      "en": "Dracthyr"
+    },
+    "creatureType": {
+      "es": "Dragón",
+      "en": "Dragon"
+    },
+    "size": {
+      "es": "Mediano (unos 2,1 m de altura)",
+      "en": "Medium (about 7 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los dracthyr son soldados creados por Neltharion que mezclan la esencia de los dragones con la de los pueblos mortales. Despertaron hace poco, tras miles de años dormidos, y pasan con libertad de su forma natural a su semblante humanoide.\n\nRenombre inicial: 3 con los Garras Oscuras (Horda) o los Guardianes de Obsidiana (Alianza). Si eliges otro escuadrón, 3 con el Pacto de Valdrakken.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Alas planeadoras",
+          "en": "Gliding Wings"
+        },
+        "description": {
+          "es": "Mientras estés en tu forma natural y no estés incapacitado, restas hasta 30 m de la caída al calcular el daño que te causa, y puedes moverte hasta 60 cm en horizontal por cada 30 cm que desciendas.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Armamento natural",
+          "en": "Natural Weaponry"
+        },
+        "description": {
+          "es": "En tu forma natural, como acción adicional, puedes usar las alas o la cola para hacer un ataque sin armas con el que empujar a una criatura.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Semblante",
+          "en": "Visage"
+        },
+        "description": {
+          "es": "Como acción de magia, adoptas una forma humanoide llamada semblante o vuelves a tu forma natural. Al escoger esta especie decides cómo es: colores, altura, peso, pelo y sexo. El cambio no afecta a tu ropa, tu equipo ni tus estadísticas.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Vuelo dracónico",
+          "en": "Draconic Flight"
+        },
+        "description": {
+          "es": "Desde el nivel 5 de personaje, y como acción adicional en tu forma natural, obtienes durante 10 minutos una velocidad volando igual a tu velocidad. No puedes repetirlo hasta que finalices un descanso largo.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-draenei",
+    "slug": "draenei",
+    "name": {
+      "es": "Draenei",
+      "en": "Draenei"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 2,1 y 2,4 m de altura)",
+      "en": "Medium (about 7–8 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los draenei son eredar de Argus que rechazaron la oferta de Sargeras. Guiados por el profeta Velen y por los naaru, huyeron de mundo en mundo hasta Draenor y, después, hasta Azeroth, donde se unieron a la Alianza.\n\nOtros eredar siguieron caminos distintos: los krokul, deformados por la energía vil; los forjados por la Luz, imbuidos de la Luz Sagrada, y los man'ari, demonios de los que unos pocos buscan redimirse.\n\nRenombre inicial: 3 con el Exodar (Alianza) si eliges el linaje draenei o forjado por la Luz.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje eredar",
+          "en": "Eredar Lineage"
+        },
+        "description": {
+          "es": "Elige uno de estos linajes y obtén su beneficio de nivel 1. En los niveles 3 y 5 de personaje aprendes el conjuro indicado: siempre lo tienes preparado, puedes lanzarlo una vez sin gastar un espacio y recuperas ese uso tras finalizar un descanso largo. También puedes lanzarlo con tus espacios del nivel adecuado. Inteligencia, Sabiduría o Carisma (a elegir con el linaje) es tu aptitud mágica para estos conjuros.\n• Draenei. Resistencia al daño necrótico y el truco piedad con los moribundos. Nivel 3: palabra de curación. Nivel 5: plegaria de curación.\n• Krokul. Resistencia al daño de veneno y el truco rociada venenosa. Nivel 3: rayo nauseabundo. Nivel 5: inmovilizar persona.\n• Forjado por la Luz. Resistencia al daño radiante y el truco llama sagrada. Nivel 3: saeta guía. Nivel 5: auxilio.\n• Man'ari. Resistencia al daño de fuego y el truco descarga de fuego. Nivel 3: reprensión infernal. Nivel 5: oscuridad.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Presencia heroica",
+          "en": "Heroic Presence"
+        },
+        "description": {
+          "es": "Cuando lanzas un conjuro de tu linaje eredar y no tienes inspiración heroica, la obtienes. No puedes repetirlo hasta que finalices un descanso corto o largo.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-terraneo",
+    "slug": "terraneo",
+    "name": {
+      "es": "Terráneo",
+      "en": "Earthen"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 1,5 m de altura)",
+      "en": "Medium (about 4–5 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los titanes crearon a los terráneos en la Forja de Voluntades para dar forma al mundo. Parecen enanos de piedra viva, con cristales que les brotan del cuerpo y azerita en su interior. Muchos sufrieron la maldición de la carne y se convirtieron en los primeros enanos.\n\nEn Khaz Algar, los que despiertan ahora pueden elegir su propio destino, y bastantes se han unido a la Alianza o a la Horda.\n\nNo tienen renombre inicial.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Oleada de azerita",
+          "en": "Azerite Surge"
+        },
+        "description": {
+          "es": "Cuando realices la acción de atacar en tu turno, puedes sustituir uno de los ataques por un estallido de azerita en un cono de 4,5 m. Cada criatura que elijas en él recupera 1d10 puntos de golpe. Las demás hacen una tirada de salvación de Destreza (CD 8 más tu modificador por Constitución y tu bonificador por competencia): reciben 1d10 de daño radiante si la fallan, o la mitad si la superan.\n\nEl daño y la curación aumentan en 1d10 en los niveles 5 (2d10), 11 (3d10) y 17 (4d10) de personaje. Puedes usarlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 36 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia terránea",
+          "en": "Earthen Resilience"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño de veneno y ventaja en las tiradas de salvación para evitar el estado de envenenado o ponerle fin.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Ingerir minerales",
+          "en": "Ingest Minerals"
+        },
+        "description": {
+          "es": "No obtienes niveles de agotamiento por desnutrición.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Contemplación tranquila",
+          "en": "Quiet Contemplation"
+        },
+        "description": {
+          "es": "Cuando gastas dados de golpe al finalizar un descanso corto, recuperas 1 punto de golpe adicional por cada dado que gastes.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-elfo-azeroth",
+    "slug": "elfo-azeroth",
+    "name": {
+      "es": "Elfo (Azeroth)",
+      "en": "Elf (Azeroth)"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 1,5 y 1,8 m de altura)",
+      "en": "Medium (about 5–6 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los elfos de Azeroth descienden de los elfos de la noche y se han dividido en pueblos con historias muy distintas: los elfos de la noche, los elfos nobles y los de sangre de Quel'Thalas, los natonocturnos de Suramar y los elfos del Vacío que siguen a Alleria Brisaveloz.\n\nTienen los atributos del elfo del Manual del Jugador, pero con los linajes de abajo. Un elfo noble usa el linaje de alto elfo de ese libro.\n\nRenombre inicial: 3 con Lunargenta (Horda) para los elfos de sangre y natonocturnos; 3 con Darnassus (Alianza) para los elfos de la noche y del Vacío; ninguno para los elfos nobles.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Atributos de elfo",
+          "en": "Elf Traits"
+        },
+        "description": {
+          "es": "Tienes Linaje feérico, Sentidos agudos, Trance y Visión en la oscuridad (18 m), como el elfo del Manual del Jugador.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje élfico de Azeroth",
+          "en": "Azeroth Elven Lineage"
+        },
+        "description": {
+          "es": "Elige uno de estos linajes. Los conjuros de los niveles 3 y 5 de personaje siguen las reglas generales del Linaje élfico: siempre los tienes preparados, puedes lanzar cada uno una vez sin gastar un espacio y recuperas ese uso tras finalizar un descanso largo.\n• Elfo de sangre. Conoces el truco prestidigitación y, tras finalizar un descanso largo, puedes cambiarlo por otro truco de mago. Nivel 3: detectar magia. Nivel 5: vigor arcano.\n• Elfo de la noche. Tienes competencia en Sigilo y, en luz tenue u oscuridad, puedes esconderte como acción adicional. Nivel 3: zancada prodigiosa. Nivel 5: pasar sin rastro.\n• Natonocturno. Tu visión en la oscuridad alcanza 36 m y conoces el truco pulso arcano. Nivel 3: fuego feérico. Nivel 5: oscuridad.\n• Elfo del Vacío. Tu visión en la oscuridad alcanza 36 m y conoces el truco fragmento mental. Nivel 3: abrazo entrópico. Nivel 5: paso brumoso.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-renegado",
+    "slug": "renegado",
+    "name": {
+      "es": "Renegado",
+      "en": "Forsaken"
+    },
+    "creatureType": {
+      "es": "Muerto viviente",
+      "en": "Undead"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 0,6 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los Renegados son muertos vivientes que escaparon de la voluntad del Rey Exánime tras la Tercera Guerra. Bajo el mando de Sylvanas Brisaveloz fundaron Entrañas, bajo las ruinas de Lordaeron, y entraron en la Horda. Hoy los gobierna el Consejo Desolado.\n\nLa mayoría fueron humanos. Unos pasan por vivos y otros están podridos o momificados; apenas sienten dolor, pero la Luz Sagrada los hiere.\n\nRenombre inicial: 3 con Entrañas (Horda).",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Aguante mortuorio",
+          "en": "Deathly Endurance"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño necrótico.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Imperecedero",
+          "en": "Everlasting"
+        },
+        "description": {
+          "es": "No obtienes niveles de agotamiento por deshidratación, desnutrición o asfixia. No necesitas dormir y la magia no puede dormirte. Puedes finalizar un descanso largo en 4 horas si las pasas inactivo e inmóvil, pero consciente.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Toque de la tumba",
+          "en": "Touch of the Grave"
+        },
+        "description": {
+          "es": "Cuando causas daño a una criatura, puedes tirar tantos d4 como tu bonificador por competencia. Le infliges ese total como daño necrótico adicional y recuperas esa misma cantidad de puntos de golpe. No puedes repetirlo hasta que finalices un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Voluntad de los Renegados",
+          "en": "Will of the Forsaken"
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar los estados de asustado o hechizado, o ponerles fin.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-mecagnomo",
+    "slug": "mecagnomo",
+    "name": {
+      "es": "Mecagnomo",
+      "en": "Mechagnome"
+    },
+    "creatureType": {
+      "es": "Autómata",
+      "en": "Construct"
+    },
+    "size": {
+      "es": "Pequeño (unos 1,2 m de altura)",
+      "en": "Small (about 4 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los mecagnomos fueron creados por los titanes como seres de metal y engranajes, y la maldición de la carne convirtió a muchos en los gnomos actuales. Los de hoy combinan carne y máquina.\n\nLos demás gnomos de Azeroth usan los atributos del gnomo del Manual del Jugador, con el linaje de gnomo de las rocas.\n\nRenombre inicial: 3 con Gnomeregan (Alianza).",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Hecho para triunfar",
+          "en": "Built for Success"
+        },
+        "description": {
+          "es": "Puedes sumar 1d4 a una prueba con d20 que hagas, incluso después de tirar, pero antes de resolver sus efectos. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Seguro de emergencia",
+          "en": "Emergency Fail-Safe"
+        },
+        "description": {
+          "es": "Cuando quedas maltrecho, puedes usar una reacción para gastar y tirar un dado de golpe. Recuperas tantos puntos de golpe como el resultado más tu modificador por Constitución (mínimo 1). No puedes repetirlo hasta que finalices un descanso corto o largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Naturaleza mecánica",
+          "en": "Mechanical Nature"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño de veneno y ventaja en las tiradas de salvación para evitar los estados de envenenado o paralizado, o ponerles fin. No obtienes niveles de agotamiento por deshidratación, desnutrición o asfixia.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Descanso del centinela",
+          "en": "Sentry's Rest"
+        },
+        "description": {
+          "es": "No necesitas dormir. Puedes finalizar un descanso largo en 6 horas si las pasas inactivo e inmóvil, pero consciente.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Diseño especializado",
+          "en": "Specialized Design"
+        },
+        "description": {
+          "es": "Obtienes competencia con dos herramientas a tu elección.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-goblin-azeroth",
+    "slug": "goblin-azeroth",
+    "name": {
+      "es": "Goblin (Azeroth)",
+      "en": "Goblin (Azeroth)"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Pequeño (unos 1,2 m de altura)",
+      "en": "Small (about 4 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los goblins de Kezan fueron esclavos de los trols Zandalari hasta que se rebelaron con sus propios explosivos. Desde entonces sus cárteles comercian con todo Azeroth. Cuando el Cataclismo arrasó la isla, el cártel Pantoque se unió a la Horda.\n\nLos otros grandes cárteles son Aguasnegras, Bonvapor y la Ventura y Cía.\n\nRenombre inicial: 3 con el cártel Pantoque (Horda) o con el cártel Bonvapor, si perteneces a uno de ellos.\n\nLa versión de Monstruos del Multiverso se mantiene aparte.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje feérico",
+          "en": "Fey Ancestry"
+        },
+        "description": {
+          "es": "Tienes ventaja en las tiradas de salvación para evitar el estado de hechizado o ponerle fin.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Furia de los pequeños",
+          "en": "Fury of the Small"
+        },
+        "description": {
+          "es": "Cuando causas daño con un ataque o un conjuro a una criatura de tamaño mayor que el tuyo, puedes infligirle daño adicional del mismo tipo igual a tu bonificador por competencia. Puedes hacerlo una vez por turno, tantas veces como tu bonificador por competencia, y recuperas todos los usos tras finalizar un descanso largo.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Huida veloz",
+          "en": "Nimble Escape"
+        },
+        "description": {
+          "es": "Puedes destrabarte o esconderte como acción adicional en cada uno de tus turnos.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-haranir",
+    "slug": "haranir",
+    "name": {
+      "es": "Haranir",
+      "en": "Haranir"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 2,1 y 2,4 m de altura)",
+      "en": "Medium (about 7–8 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los haranir viven ocultos en Harandar, un reino subterráneo donde se entrelazan las raíces de los Árboles del Mundo, que protegen con antiguas tradiciones druídicas. Evitan la superficie y no suelen hablar de sus costumbres con extraños.\n\nRecuerdan a los elfos de la noche y a los trols: tienen colmillos pequeños, orejas de murciélago y piel gris violácea con pelo o púas.\n\nNo tienen renombre inicial.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 36 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Don de los Árboles del Mundo",
+          "en": "Gift of the World Trees"
+        },
+        "description": {
+          "es": "Tienes competencia en Naturaleza y Supervivencia.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Magia haranir",
+          "en": "Haranir Magic"
+        },
+        "description": {
+          "es": "Conoces los trucos saber druídico y látigo de espinas. Desde el nivel 3 de personaje siempre tienes preparado enmarañar, y desde el nivel 5, crecimiento espinoso. Puedes lanzar cada uno una vez sin gastar un espacio y recuperas ese uso tras finalizar un descanso largo; también puedes lanzarlos con tus espacios del nivel adecuado.\n\nInteligencia, Sabiduría o Carisma (a elegir con la especie) es tu aptitud mágica para estos conjuros.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-pandaren",
+    "slug": "pandaren",
+    "name": {
+      "es": "Pandaren",
+      "en": "Pandaren"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 1,8 y 2,1 m de altura)",
+      "en": "Medium (about 6–7 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los pandaren, con aspecto de oso panda, vivieron aislados del mundo en Pandaria durante diez mil años. Aprecian la buena comida, la cerveza, la meditación y las artes marciales.\n\nDos filosofías los han llevado fuera de su tierra: los Huojin, que actúan sin esperar y se unieron a la Horda, y los Tushui, que buscan una vida de principios y se unieron a la Alianza.\n\nRenombre inicial: 3 con los Huojin (Horda) o los Tushui (Alianza).",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Rebotador",
+          "en": "Bouncy"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño contundente por caída.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Paz interior",
+          "en": "Inner Peace"
+        },
+        "description": {
+          "es": "Cuando gastas dados de golpe en un descanso corto, recuperas 1 punto de golpe adicional por cada dado que gastes.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Palma temblorosa",
+          "en": "Quaking Palm"
+        },
+        "description": {
+          "es": "Cuando aciertas a una criatura con un ataque cuerpo a cuerpo en tu turno, tu movimiento no provoca ataques de oportunidad de esa criatura hasta el final del turno.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-tauren",
+    "slug": "tauren",
+    "name": {
+      "es": "Tauren",
+      "en": "Tauren"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 2,4 y 2,7 m de altura)",
+      "en": "Medium (about 8–9 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los tauren descienden de los yaungol, a los que transformó la magia del Pozo de la Eternidad. Veneran a la Madre Tierra y recorrieron durante generaciones las llanuras de los Baldíos, hasta que Cairne Pezuña de Sangre, con ayuda de los orcos, fundó Cima del Trueno en Mulgore.\n\nLos de Monte Alto llevan astas de alce, un regalo de Cenarius. Los taunka se adaptaron al frío de Rasganorte.\n\nRenombre inicial: 3 con Cima del Trueno (Horda).",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Cuernos",
+          "en": "Horns"
+        },
+        "description": {
+          "es": "Cuando aciertas con un ataque sin armas y causas daño, puede ser 1d6 más tu modificador por Fuerza de daño perforante en lugar del normal.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Embestida de cuernos",
+          "en": "Goring Rush"
+        },
+        "description": {
+          "es": "Justo después de correr en tu turno y moverte al menos 6 m, puedes hacer un ataque sin armas como acción adicional.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Cuernos martilleantes",
+          "en": "Hammering Horns"
+        },
+        "description": {
+          "es": "Justo después de acertar a una criatura con un ataque cuerpo a cuerpo de tu acción de atacar, puedes usar una acción adicional para empujarla con un ataque sin armas si está a 1,5 m o menos de ti. Puedes empujarla hasta 3 m en lugar de 1,5 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje tauren",
+          "en": "Tauren Lineage"
+        },
+        "description": {
+          "es": "Elige uno de estos linajes. Si permite una tirada de salvación, su CD es 8 más tu bonificador por competencia y tu modificador por Fuerza, Constitución o Sabiduría (a elegir con el linaje).\n• Tauren de Mulgore. Cuando realices la acción de atacar en tu turno, puedes sustituir uno de los ataques por un pisotón de guerra, salvo que estés derribado, volando, trepando o nadando. Cada criatura que elijas en una emanación de 1,5 m que se origina en ti debe superar una tirada de salvación de Constitución o queda aturdida hasta el final del turno actual.\n• Tauren de Monte Alto. Como acción, te mueves hasta tu velocidad sin provocar ataques de oportunidad y puedes atravesar los espacios de otras criaturas. Cada criatura Mediana o más pequeña en cuyo espacio entres debe superar una tirada de salvación de Fuerza o recibe tanto daño contundente como tu bonificador por competencia más tu modificador por Fuerza y queda derribada. Cada criatura solo puede recibir este daño una vez por turno.\n• Taunka. Tu pelaje te da un +1 a la CA y resistencia al daño de frío.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-trol",
+    "slug": "trol",
+    "name": {
+      "es": "Trol",
+      "en": "Troll"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (unos 2,1 m de altura)",
+      "en": "Medium (about 7 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los trols son uno de los pueblos más antiguos de Azeroth y veneran a los loa, los dioses salvajes. Sus imperios cayeron o se fragmentaron tras la Gran Fractura, aunque Zandalar conserva su esplendor. Son altos y esbeltos, con colmillos, orejas largas y pieles de muchos colores.\n\nLos Lanza Negra fueron los primeros en unirse a la Horda y viven en las Islas del Eco. Los Amani, trols del bosque, acaban de pactar con los elfos de sangre.\n\nRenombre inicial: 3 con la tribu Lanza Negra (Horda) si eliges el linaje Lanza Negra o Zandalari.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Frenesí maltrecho",
+          "en": "Bloodied Frenzy"
+        },
+        "description": {
+          "es": "Mientras estés maltrecho, tienes ventaja en las tiradas de ataque.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Curación trol",
+          "en": "Troll Healing"
+        },
+        "description": {
+          "es": "Cuando gastas dados de golpe en un descanso corto, no los tiras: recuperas el máximo de cada dado más tu modificador por Constitución.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Linaje trol",
+          "en": "Troll Lineage"
+        },
+        "description": {
+          "es": "Elige uno de estos linajes:\n\n• Amani. Cuando gastas inspiración heroica, recuperas 1 dado de golpe gastado.\n• Lanza Negra. Cuando corres, el terreno difícil de hielo, escombros, nieve o maleza no te cuesta movimiento adicional hasta el final del turno.\n• Zandalari. Si sacas un 1 en el d20 de una prueba con d20, obtienes inspiración heroica al final del turno actual.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-vulpera",
+    "slug": "vulpera",
+    "name": {
+      "es": "Vulpera",
+      "en": "Vulpera"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Pequeño (entre 1,2 y 1,5 m de altura)",
+      "en": "Small (about 4–5 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los vulpera son un pueblo de aspecto zorruno de los desiertos de Vol'dun. Viajan en caravanas muy unidas tiradas por alpacas y rebuscan entre las dunas. Son pequeños, pero fieros y astutos.\n\nLos sethrak los aterrorizaron durante mucho tiempo, hasta que la Horda los ayudó en la Cuarta Guerra y ellos pidieron unirse a ella.\n\nRenombre inicial: 3 con Orgrimmar (Horda).",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia al fuego",
+          "en": "Fire Resistance"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño de fuego.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Olfato para los problemas",
+          "en": "Nose for Trouble"
+        },
+        "description": {
+          "es": "La primera vez que recibes daño después de tirar iniciativa, lo reduces en tu nivel (mínimo 0).",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Agilidad vulpera",
+          "en": "Vulpera Nimbleness"
+        },
+        "description": {
+          "es": "Puedes atravesar el espacio de cualquier criatura de un tamaño mayor que el tuyo, pero no detenerte en él.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
+  },
+  {
+    "id": "species-huargen",
+    "slug": "huargen",
+    "name": {
+      "es": "Huargen",
+      "en": "Worgen"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 2,1 m de altura)",
+      "en": "Medium (about 4–7 feet tall)"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "La maldición huargen nació entre unos druidas elfos de la noche y llegó milenios después al reino humano de Gilneas. Gracias al Ritual del Equilibrio, los gilneanos conservan la mente clara cuando se transforman en lobo.\n\nEntraron en la Alianza por la ayuda de los elfos de la noche y su cercanía con los humanos de Ventormenta.\n\nRenombre inicial: 3 con Gilneas (Alianza).",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Vuelo oscuro",
+          "en": "Darkflight"
+        },
+        "description": {
+          "es": "Como acción adicional, adoptas un aspecto más bestial durante 1 minuto o hasta que vuelvas al normal con otra acción adicional. Al transformarte obtienes tantos puntos de golpe temporales como el doble de tu bonificador por competencia. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.\n\nEn tu forma bestial obtienes estos beneficios:\n\n• Más velocidad. Tu velocidad aumenta en 3 m.\n• Movimiento reactivo. Cuando una criatura termine su turno a 1,5 m o menos de ti, puedes usar una reacción para moverte hasta 3 m sin provocar ataques de oportunidad.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia necrótica",
+          "en": "Necrotic Resistance"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño necrótico.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Transformación instintiva",
+          "en": "Instinctual Shift"
+        },
+        "description": {
+          "es": "Cuando tiras iniciativa y te queda algún uso de Vuelo oscuro, puedes transformarte de inmediato sin gastar ninguna acción.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "warcraft"
   }
 ]

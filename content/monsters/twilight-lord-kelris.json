@@ -1,0 +1,120 @@
+{
+  "id": "monster-twilight-lord-kelris",
+  "slug": "twilight-lord-kelris",
+  "name": {
+    "es": "Señor Crepuscular Kelris",
+    "en": "Twilight Lord Kelris"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (orco)",
+    "en": "Humanoid (Orc)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "120 (16d8 + 48)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 16,
+    "con": 17,
+    "int": 9,
+    "wis": 14,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Des +6, Con +6, Sab +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +6, Engaño +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Psíquico",
+    "en": ""
+  },
+  "gear": {
+    "es": "Bastón",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (1/día)",
+        "en": "Legendary Resistance (1/Day)"
+      },
+      "description": {
+        "es": "Kelris puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Kelris hace tres ataques de Explosión mental. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Explosión mental",
+        "en": "Mind Blast"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +8, alcance 1,5 m o 9 m a distancia. Acierto: 16 (2d10 + 5) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Kelris lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 16):\nA voluntad: detectar pensamientos, armadura de mago (incluida en la CA), mano de mago, dormir\n1/día cada uno: volar, escudriñar, recado",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Contrahechizo (2/día)",
+        "en": "Counterspell (2/Day)"
+      },
+      "description": {
+        "es": "Kelris lanza contrahechizo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

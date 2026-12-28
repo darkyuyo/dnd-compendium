@@ -1,0 +1,140 @@
+{
+  "id": "monster-high-inquisitor-sally-whitemane",
+  "slug": "high-inquisitor-sally-whitemane",
+  "name": {
+    "es": "Alta inquisidora Sally Melenablanca",
+    "en": "High Inquisitor Sally Whitemane"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "130 (20d8 + 40)",
+  "initiative": "+9 (19)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 18,
+    "con": 14,
+    "int": 18,
+    "wis": 20,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +9, Con +7, Sab +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +9, Intimidación +14, Religión +14",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Aturdido",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Melenablanca puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resurrección Escarlata (se recarga tras un descanso corto o largo)",
+        "en": "Scarlet Resurrection (Recharges after a Short or Long Rest)"
+      },
+      "description": {
+        "es": "Si los puntos de golpe de Melenablanca fueran a reducirse a 0, vuelven en su lugar a 130, y resucita al comandante Escarlata Mograine con todos sus puntos de golpe. Ambos recuperan los usos gastados de Resistencia legendaria. Los personajes obtienen otros 20 000 PX (40 000 PX en total por los dos) por derrotarlos después.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espíritus guardianes",
+        "en": "Spirit Guardians"
+      },
+      "description": {
+        "es": "Unos espíritus condenados rodean a Melenablanca en una emanación de 9 m mientras no tenga el estado de incapacitado. La emanación es terreno difícil para sus enemigos. Tirada de salvación de Sabiduría: CD 18, cualquier enemigo que empiece su turno en la emanación. Fallo: 18 (4d8) de daño radiante. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Melenablanca hace dos ataques de Bastón sagrado. Puede sustituir un ataque por un uso de Lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón sagrado",
+        "en": "Holy Staff"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +10, alcance 1,5 m o 36 m a distancia. Acierto: 27 (4d10 + 5) de daño radiante. Melenablanca o una criatura que pueda ver a 36 m o menos obtiene tantos puntos de golpe temporales como la mitad del daño radiante causado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Melenablanca lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: libertad de movimiento, zona de la verdad\n2/día: golpe flamígero\n1/día: dominar persona",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Restablecimiento",
+        "en": "Restoration"
+      },
+      "description": {
+        "es": "Melenablanca lanza restablecimiento menor, utilizando la misma aptitud mágica que Lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

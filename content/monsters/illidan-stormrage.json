@@ -1,0 +1,201 @@
+{
+  "id": "monster-illidan-stormrage",
+  "slug": "illidan-stormrage",
+  "name": {
+    "es": "Illidan Tempestira",
+    "en": "Illidan Stormrage"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "430 (41d10 + 205)",
+  "initiative": "+14 (24)",
+  "speed": {
+    "es": "18 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 24,
+    "con": 20,
+    "int": 16,
+    "wis": 24,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +14, Sab +14",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +14, Percepción +14, Sigilo +14",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego, necrótico, psíquico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, darnassiano, eredun, nathrezim, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 24",
+    "en": ""
+  },
+  "challengeRating": "24",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Movimiento ágil",
+        "en": "Agile Movement"
+      },
+      "description": {
+        "es": "Los ataques de oportunidad contra Illidan tienen desventaja.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aura de pavor (solo en forma de demonio)",
+        "en": "Aura of Dread (Demon Form Only)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 22, cualquier criatura que empiece su turno en una emanación de 9 m que se origina en Illidan. Fallo: 19 (3d12) de daño necrótico, y el objetivo no puede recuperar puntos de golpe hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "Illidan puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Illidan tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Illidan hace un ataque de Choque de llamas y dos ataques de Guja de guerra. En su forma de demonio, puede sustituir el ataque de Choque de llamas por un uso de Explosión de las Sombras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Choque de llamas",
+        "en": "Flame Crash"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +14, alcance 3 m o 36 m a distancia. Acierto: 22 (4d10) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Guja de guerra",
+        "en": "Warglaive"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 3 m. Acierto: 18 (2d10 + 7) de daño cortante más 19 (3d12) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Explosión de las Sombras (solo en forma de demonio)",
+        "en": "Shadow Blast (Demon Form Only)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 22, cada criatura en una esfera de 9 m de radio centrada en un punto que Illidan pueda ver a 36 m o menos. Fallo: 28 (8d6) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Forma de demonio (1/día, solo maltrecho)",
+        "en": "Demon Form (1/Day, Bloodied Only)"
+      },
+      "description": {
+        "es": "Illidan recupera 100 puntos de golpe y adopta la forma del demonio interior durante 1 minuto o hasta que muera. Mientras está en esta forma puede usar su atributo Aura de pavor, su acción Explosión de las Sombras y su acción legendaria Extraer alma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Illidan puede emplear un uso para llevar a cabo una de las siguientes acciones. Illidan recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Llamas agónicas",
+        "en": "Agonizing Flames"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 22, una criatura que Illidan pueda ver a 36 m o menos. Fallo: 33 (6d10) de daño de fuego, y el objetivo empieza a arder, pero recibe 6 (1d12) de daño de fuego al principio de cada uno de sus turnos en lugar del daño normal por arder. Éxito: solo la mitad del daño. Fallo o éxito: Illidan no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Extraer alma (solo en forma de demonio)",
+        "en": "Draw Soul (Demon Form Only)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 22, una criatura que Illidan pueda ver a 18 m o menos. Fallo: 45 (10d8) de daño de fuerza, y el objetivo muere si este daño reduce sus puntos de golpe a 0. Fallo o éxito: Illidan no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpear",
+        "en": "Strike"
+      },
+      "description": {
+        "es": "Illidan se mueve hasta la mitad de su velocidad y hace un ataque de Choque de llamas o de Guja de guerra.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

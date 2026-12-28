@@ -1,0 +1,136 @@
+{
+  "id": "monster-king-gordok",
+  "slug": "king-gordok",
+  "name": {
+    "es": "Rey Gordok",
+    "en": "King Gordok"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Gigante (ogro)",
+    "en": "Giant (Ogre)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "189 (18d10 + 90)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 13,
+    "con": 20,
+    "int": 8,
+    "wis": 18,
+    "cha": 9
+  },
+  "savingThrows": {
+    "es": "Fue +12, Con +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +12, Intimidación +9, Supervivencia +9",
+    "en": ""
+  },
+  "gear": {
+    "es": "Espadón, semiplaca",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, ogro, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Gordok puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Gordok hace dos ataques, con Hoja bárbara o Roca en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja bárbara",
+        "en": "Barbarous Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 3 m. Acierto: 21 (4d6 + 7) de daño cortante. Si el objetivo es una criatura que no tiene ya una herida desgarradora, sufre el siguiente efecto. Tirada de salvación de Constitución: CD 20. Fallo: el objetivo recibe una herida desgarradora y pierde 5 (1d10) puntos de golpe al principio de cada uno de sus turnos. La herida se cierra tras 1 minuto, cuando un conjuro le devuelve puntos de golpe o cuando él u otra criatura a 1,5 m o menos usa una acción para taponarla y supera una prueba de Sabiduría (Medicina) CD 20.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Roca",
+        "en": "Boulder"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +12, alcance 18/72 m. Acierto: 20 (2d12 + 7) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Gordok puede emplear un uso para llevar a cabo una de las siguientes acciones. Gordok recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Carga enloquecida",
+        "en": "Berserk Charge"
+      },
+      "description": {
+        "es": "Gordok se mueve hasta su velocidad y hace un ataque de Hoja bárbara.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pisotón de guerra",
+        "en": "War Stomp"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 20, cada criatura en una emanación de 4,5 m que se origina en Gordok. Fallo: 26 (4d12) de daño contundente, y el objetivo tiene el estado de incapacitado hasta el final de su siguiente turno. Éxito: solo la mitad del daño. Fallo o éxito: Gordok no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

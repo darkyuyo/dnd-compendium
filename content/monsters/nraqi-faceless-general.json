@@ -1,0 +1,171 @@
+{
+  "id": "monster-nraqi-faceless-general",
+  "slug": "nraqi-faceless-general",
+  "name": {
+    "es": "N’raqi general sin rostro",
+    "en": "N’raqi Faceless General"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 21,
+  "hitPoints": "325 (26d12 + 156)",
+  "initiative": "+9 (19)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 15,
+    "con": 23,
+    "int": 27,
+    "wis": 25,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Fue +15, Int +15, Sab +14",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +15, Percepción +14, Perspicacia +14, Sigilo +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Psíquico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Agotado, asustado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Shath’yar; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 24",
+    "en": ""
+  },
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "El n’raqi puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El n’raqi tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El n’raqi hace dos ataques de Pinza y usa Explosión mental, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pinza",
+        "en": "Pincer"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +15, alcance 3 m. Acierto: 15 (2d6 + 8) de daño cortante más 18 (4d8) de daño psíquico. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 18 para escapar) por una de sus dos pinzas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Explosión mental (recarga 4-6)",
+        "en": "Mind Blast (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 23, cada criatura en un cono de 18 m. Fallo: 29 (6d6 + 8) de daño psíquico, y el objetivo tiene el estado de aturdido hasta el final del siguiente turno del n’raqi. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El n’raqi lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 23):\nA voluntad: detectar magia, detectar pensamientos, mano de mago (la mano es invisible)\n2/día cada uno: clarividencia, geas, alterar los recuerdos\n1/día cada uno: sugestión en masa, desplazamiento entre planos (solo él mismo)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Borrar conjuro",
+        "en": "Spell Erasure"
+      },
+      "description": {
+        "es": "El n’raqi lanza contrahechizo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros. Si el objetivo falla la tirada de salvación, no puede volver a lanzar ese mismo conjuro hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el n’raqi puede emplear un uso para llevar a cabo una de las siguientes acciones. El n’raqi recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Susurros agotadores",
+        "en": "Draining Whispers"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 23, cada criatura con el estado de aturdida en una emanación de 18 m que se origina en el n’raqi. Fallo: el objetivo obtiene 1 nivel de agotamiento. Fallo o éxito: El n’raqi no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpear",
+        "en": "Strike"
+      },
+      "description": {
+        "es": "El n’raqi se mueve hasta su velocidad y hace un ataque de Pinza.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

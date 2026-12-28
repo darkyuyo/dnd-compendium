@@ -1,0 +1,148 @@
+{
+  "id": "monster-ghamoo-ra",
+  "slug": "ghamoo-ra",
+  "name": {
+    "es": "Ghamoo-Ra",
+    "en": "Ghamoo-Ra"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 17,
+  "hitPoints": "126 (12d12 + 48)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "6 m, nadar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 16,
+    "con": 18,
+    "int": 5,
+    "wis": 7,
+    "cha": 3
+  },
+  "savingThrows": {
+    "es": "Fue +7, Con +7",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 8",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "Ghamoo-Ra puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (1/día)",
+        "en": "Legendary Resistance (1/Day)"
+      },
+      "description": {
+        "es": "Ghamoo-Ra puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Ghamoo-Ra hace dos ataques de Garra y un ataque de Mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 15 (2d10 + 4) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 14 para escapar).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 8 (1d8 + 4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Giro del caparazón (recarga 5-6)",
+        "en": "Shell Spin (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Ghamoo-Ra se mueve hasta su velocidad, se mete en el caparazón y gira. Su CA aumenta a 21 hasta el final de su siguiente turno, y la criatura que tuviera agarrada deja de estarlo y cae derribada en un espacio sin ocupar a 1,5 m o menos. Tirada de salvación de Destreza: CD 14, cada criatura a 1,5 m o menos. Fallo: 21 (6d6) de daño contundente. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Ghamoo-Ra puede emplear un uso para llevar a cabo una de las siguientes acciones. Ghamoo-Ra recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cabezazo",
+        "en": "Headbutt"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 9 (1d10 + 4) de daño contundente, y el objetivo es empujado hasta 3 m en línea recta para alejarlo de Ghamoo-Ra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Perseguir",
+        "en": "Pursue"
+      },
+      "description": {
+        "es": "Ghamoo-Ra se mueve hasta su velocidad y hace un ataque de Garra.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

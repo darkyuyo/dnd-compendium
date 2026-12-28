@@ -1,0 +1,104 @@
+{
+  "id": "monster-green-dragonflight-drake",
+  "slug": "green-dragonflight-drake",
+  "name": {
+    "es": "Draco del vuelo verde",
+    "en": "Green Dragonflight Drake"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 19,
+  "hitPoints": "225 (18d10 + 126)",
+  "initiative": "+10 (20)",
+  "speed": {
+    "es": "12 m, trepar 12 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 14,
+    "con": 24,
+    "int": 15,
+    "wis": 22,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +14, Sigilo +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, veneno",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 24",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El draco hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 3 m. Acierto: 25 (5d6 + 8) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de gas esmeralda (recarga 5-6)",
+        "en": "Emerald Gas Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 19, cada criatura en un cono de 18 m. Fallo: 24 (7d6) de daño de ácido más 24 (7d6) de daño de veneno. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El draco lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: dormir, hablar con los animales, hablar con las plantas\n1/día cada uno: restablecimiento mayor, restablecimiento menor",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

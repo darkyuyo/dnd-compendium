@@ -1,0 +1,95 @@
+{
+  "id": "monster-fel-imp",
+  "slug": "fel-imp",
+  "name": {
+    "es": "Diablillo vil",
+    "en": "Fel Imp"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "21 (6d4 + 6)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 17,
+    "con": 13,
+    "int": 11,
+    "wis": 12,
+    "cha": 14
+  },
+  "skills": {
+    "es": "Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego, veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, eredun, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El diablillo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El diablillo hace dos ataques de Descarga de fuego vil.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga de fuego vil",
+        "en": "Fel Firebolt"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 9 m. Acierto: 7 (2d6) de daño de fuego.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

@@ -1,0 +1,176 @@
+{
+  "id": "monster-hadronox",
+  "slug": "hadronox",
+  "name": {
+    "es": "Hadronox",
+    "en": "Hadronox"
+  },
+  "size": {
+    "es": "Gargantuesco",
+    "en": "Gargantuan"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 20,
+  "hitPoints": "232 (15d20 + 75)",
+  "initiative": "+9 (19)",
+  "speed": {
+    "es": "15 m, trepar 15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 16,
+    "con": 21,
+    "int": 3,
+    "wis": 12,
+    "cha": 9
+  },
+  "savingThrows": {
+    "es": "Int +2, Sab +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agotado, asustado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco, renegado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "18",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Hadronox puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "Hadronox puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Caminar por telarañas",
+        "en": "Web Walker"
+      },
+      "description": {
+        "es": "Hadronox ignora todas las restricciones de movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Hadronox usa Enganche de telaraña y después hace dos ataques de Mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 6 m. Acierto: 19 (2d10 + 8) de daño perforante más 7 (2d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Veneno sanguijuela (recarga 5-6)",
+        "en": "Leech Poison (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 19, cada criatura que elija Hadronox a 9 m o menos. Fallo: el objetivo tiene el estado de envenenado y repite la salvación al final de cada uno de sus turnos, poniendo fin al efecto si la supera. Tras 1 minuto la supera automáticamente. Mientras esté envenenado, el objetivo recibe 14 (4d6) de daño de veneno al principio de su turno, y Hadronox recupera esa misma cantidad de puntos de golpe si tiene al menos 1.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Enganche de telaraña",
+        "en": "Web Grab"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 19, una criatura que Hadronox pueda ver a 18 m o menos. Fallo: 10 (3d6) de daño de fuerza, y Hadronox tira del objetivo hasta 18 m hacia sí. El objetivo tiene el estado de apresado hasta que la telaraña sea destruida (CA 10; PG 30; vulnerabilidad al daño de fuego; inmunidad al daño contundente, psíquico y de veneno).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Hadronox puede emplear un uso para llevar a cabo una de las siguientes acciones. Hadronox recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Nube ácida",
+        "en": "Acid Cloud"
+      },
+      "description": {
+        "es": "Hadronox lanza nube aniquiladora, que no requiere componentes y utiliza la Constitución como aptitud mágica (CD de salvación 19). Hadronox no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Perforar armadura",
+        "en": "Pierce Armor"
+      },
+      "description": {
+        "es": "Hadronox hace un ataque de Mordisco. Si acierta, la armadura del objetivo sufre además una penalización de −1 a la CA que ofrece, y queda destruida si su CA baja a 10. La penalización se elimina lanzando reparar sobre ella o reparándola con las herramientas de artesano adecuadas durante un descanso corto o largo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Escabullirse",
+        "en": "Skitter"
+      },
+      "description": {
+        "es": "Hadronox se mueve hasta su velocidad sin provocar ataques de oportunidad y después usa Enganche de telaraña.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

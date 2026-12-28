@@ -1,0 +1,180 @@
+{
+  "id": "monster-alzzin-the-wildshaper",
+  "slug": "alzzin-the-wildshaper",
+  "name": {
+    "es": "Alzzin el Moldeador Salvaje",
+    "en": "Alzzin the Wildshaper"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (sátiro)",
+    "en": "Fiend (Satyr)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "204 (24d8 + 96)",
+  "initiative": "+12 (22)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 24,
+    "con": 18,
+    "int": 9,
+    "wis": 8,
+    "cha": 22
+  },
+  "savingThrows": {
+    "es": "Fue +7, Sab +4, Car +11",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +4, Engaño +11, Naturaleza +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; asustado, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, darnassiano, druídico, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Sentir vibraciones 90 m; Percepción pasiva 9",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma salvaje vil (2/día)",
+        "en": "Fel Wildshape (2/Day)"
+      },
+      "description": {
+        "es": "Si los puntos de golpe de Alzzin fueran a reducirse a 0, vuelven en su lugar a 200, y recupera los usos gastados de Resistencia legendaria. Además, durante 1 hora puede usar una de las acciones míticas indicadas abajo. La primera vez se transforma en un oso Enorme y la segunda, en un lobo Grande; aparte del tamaño y las acciones míticas, su perfil no cambia. Los personajes obtienen otros 10 000 PX por derrotarlo en cada una de esas formas (30 000 PX en total).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Alzzin puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Alzzin hace dos ataques de Garra vil. Puede sustituir un ataque por un uso de Enervación y el otro por un uso de Marchitar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra vil",
+        "en": "Fel Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 1,5 m. Acierto: 11 (1d8 + 7) de daño cortante más 7 (2d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Enervación",
+        "en": "Enervation"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 19, una criatura a 18 m o menos. Fallo: 18 (4d8) de daño necrótico. Si el objetivo puede lanzar conjuros, no puede usar espacios de conjuro de nivel 1 hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Marchitar",
+        "en": "Wither"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 19, una criatura a 18 m o menos. Fallo: 13 (3d8) de daño necrótico, y hasta el final de su siguiente turno el objetivo tiene desventaja en las pruebas con d20 basadas en Fuerza y resta 1d8 de sus tiradas de daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Alzzin puede emplear un uso para llevar a cabo una de las siguientes acciones. Alzzin recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Alzzin hace un ataque de Garra vil.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Infierno vil",
+        "en": "Fel Inferno"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 19, cada criatura en una emanación de 18 m que se origina en Alzzin. Fallo: 10 (3d6) de daño de fuego. Éxito: la mitad del daño. Fallo o éxito: Alzzin no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ira de Mardum (acción mítica, solo en forma de oso)",
+        "en": "Wrath of Mardum (Mythic Action, Bear Form Only)"
+      },
+      "description": {
+        "es": "Disponible desde la primera activación de Forma salvaje vil. Tirada de salvación de Fuerza: CD 19, una criatura a 1,5 m o menos. Fallo: 9 (2d8) de daño contundente más 5 (1d10) de daño de fuego, y el objetivo es empujado 6 m en línea recta para alejarlo de Alzzin y deja caer, en el espacio del que ha sido empujado, un objeto de su elección que sostenga. Durante 1 minuto, unas llamas verdes envuelven el objeto, y la criatura que lo sostenga tiene desventaja en las tiradas de ataque y de salvación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Presteza de Xoroth (acción mítica, solo en forma de lobo)",
+        "en": "Alacrity of Xoroth (Mythic Action, Wolf Form Only)"
+      },
+      "description": {
+        "es": "Disponible desde la segunda activación de Forma salvaje vil. Alzzin se mueve hasta 18 m sin provocar ataques de oportunidad y puede atravesar los espacios de criaturas Medianas o más pequeñas. Cada criatura sufre el siguiente efecto la primera vez que Alzzin entra en su espacio durante este movimiento. Tirada de salvación de Fuerza: CD 19. Fallo: 10 (3d6) de daño cortante, y la velocidad del objetivo se reduce en 3 m hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

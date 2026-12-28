@@ -1,0 +1,323 @@
+# Illidan Tempestira | Illidan Stormrage
+Infernal | L | NE
+20 14 41d10+205 | 18 m, volar 18 m
+19 24 20 16 24 18 | Des +14, Sab +14
+hab: Acrobacias +14, Percepción +14, Sigilo +14
+res: fuego, necrótico, psíquico
+inm: asustado, hechizado
+sen: visión ciega 36 m
+id: común, darnassiano, eredun, nathrezim, orco
+vd: 24
+$ Illidan
+[T]
+Movimiento ágil | Agile Movement: Los ataques de oportunidad contra $ tienen desventaja.
+Aura de pavor (solo en forma de demonio) | Aura of Dread (Demon Form Only): @s Con 22, cualquier criatura que empiece su turno en una emanación de 9 m que se origina en $. Fallo: {3d12 necrótico}, y el objetivo no puede recuperar puntos de golpe hasta el final de su siguiente turno.
+!RL 4/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace un ataque de Choque de llamas y dos ataques de Guja de guerra. En su forma de demonio, puede sustituir el ataque de Choque de llamas por un uso de Explosión de las Sombras.
+Choque de llamas | Flame Crash: @x +14 3 36: {4d10 fuego}.
+Guja de guerra | Warglaive: @c +14 3: {2d10+7 cortante} más {3d12 fuerza}.
+Explosión de las Sombras (solo en forma de demonio) | Shadow Blast (Demon Form Only): @s Des 22, cada criatura en una esfera de 9 m de radio centrada en un punto que $ pueda ver a 36 m o menos. Fallo: {8d6 necrótico}. ½
+[B]
+Forma de demonio (1/día, solo maltrecho) | Demon Form (1/Day, Bloodied Only): $$ recupera 100 puntos de golpe y adopta la forma del demonio interior durante 1 minuto o hasta que muera. Mientras está en esta forma puede usar su atributo Aura de pavor, su acción Explosión de las Sombras y su acción legendaria Extraer alma.
+[L3]
+Llamas agónicas | Agonizing Flames: @s Des 22, una criatura que $ pueda ver a 36 m o menos. Fallo: {6d10 fuego}, y el objetivo empieza a arder, pero recibe {1d12 fuego} al principio de cada uno de sus turnos en lugar del daño normal por arder. Éxito: solo la mitad del daño. Fallo o éxito: %1x
+Extraer alma (solo en forma de demonio) | Draw Soul (Demon Form Only): @s Con 22, una criatura que $ pueda ver a 18 m o menos. Fallo: {10d8 fuerza}, y el objetivo muere si este daño reduce sus puntos de golpe a 0. Fallo o éxito: %1x
+Golpear | Strike: $$ se mueve hasta la mitad de su velocidad y hace un ataque de Choque de llamas o de Guja de guerra.
+
+# Infernal de fuego vil | Infernal
+Autómata | H | CE
+18 4 17d12+85 | 12 m
+24 10 20 3 8 5 |
+res: frío, relámpago
+inm: fuego, psíquico, veneno; agotado, asustado, envenenado, hechizado, paralizado
+id: entiende eredun y kalimag, pero no puede hablar
+vd: 12
+$ el infernal
+[T]
+Frenesí | Berserk: Cuando $ empieza su turno maltrecho, tira 1d6. Con un 6, entra en frenesí. En cada uno de sus turnos en frenesí usa Ataque múltiple o Lanzar fuego vil (si está disponible) contra la criatura más cercana que pueda ver. Si no hay ninguna lo bastante cerca como para moverse hasta ella y atacarla, ataca un objeto. El frenesí dura hasta que $ es destruido o deja de estar maltrecho.
+Estallido mortal | Death Burst: $$ explota al morir. @s Des 17, cada criatura en una emanación de 4,5 m que se origina en $. Fallo: {3d6 contundente} más {3d6 fuego}. ½
+!INMUT
+!RM
+!ASEDIO
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Golpe.
+Golpe | Slam: @c +11 3: {2d8+7 contundente} más {2d8 fuego}.
+Lanzar fuego vil (recarga 5-6) | Lob Felfire (Recharge 5–6): $$ arroja una bola explosiva de fuego vil. @s Des 19, cada criatura en una esfera de 6 m de radio centrada en un punto que $ pueda ver a 18 m o menos. Fallo: {4d6 fuego} más {4d6 psíquico}. ½
+
+# Jaina Valiente | Jaina Proudmoore
+Humanoide (humano, mago) | M | LG
+17 11 53d8+212 | 9 m
+12 18 19 25 20 17 | Des +11, Con +11, Int +14, Sab +12
+hab: Arcanos +21, Percepción +12, Perspicacia +12
+res: fuego
+inm: frío, psíquico; hechizado (con Mente en blanco)
+eq: bolsita de componentes
+id: común, enano
+vd: 22
+$ Jaina
+[T]
+!RL 4/día
+!RM
+Maestra de la escarcha | Master of Frost: El daño del Báculo de Antonidas, la Esquirla de hielo, la Lanza demoledora y la Nova de escarcha de $ ignora la resistencia al daño de frío.
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques, con Báculo de Antonidas o Esquirla de hielo en cualquier combinación. Puede sustituir un ataque por un uso de Prisión de hielo o de Lanza demoledora, si está disponible.
+Báculo de Antonidas | Staff of Antonidas: @c +14 1,5: {2d6+7 fuerza} más {4d8 frío}.
+Esquirla de hielo | Ice Shard: @d +14 45: {2d6+7 perforante} más {4d6 frío}.
+Prisión de hielo | Ice Prison: @s Des 22, una criatura que $ pueda ver a 18 m o menos. Fallo: el objetivo tiene el estado de petrificado hasta el final del siguiente turno de $, convertido en una estatua de hielo. Si mientras tanto fuera a recibir daño de fuego, no lo recibe, sino que se descongela y el efecto termina.
+Lanza demoledora (recarga 5-6) | Shattering Lance (Recharge 5–6): @s Des 22, una criatura que $ pueda ver a 18 m o menos. Fallo: {8d8 frío}. Si el objetivo está bajo el efecto de Prisión de hielo, ese efecto termina y cada otra criatura en una emanación de 6 m que se origina en el objetivo recibe {4d6 cortante}.
+!CONJ Int 22: A voluntad: *Elementalism*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Message* // 2/día cada uno: *Detect Thoughts*, *Invisibility* // 1/día cada uno: *Mind Blank* (lanzado antes del combate), *Teleport*, *Wall of Force*
+[B]
+!MISTY 3/día
+[R]
+Contrahechizo gélido | Freezing Counterspell: $$ lanza *Counterspell* %resp Si el objetivo falla la tirada de salvación, tiene el estado de apresado hasta el final de su siguiente turno.
+[L3]
+Nova de escarcha | Frost Nova: @s Con 22, cada criatura en una emanación de 6 m que se origina en $. Fallo: {4d6 frío}, y la velocidad del objetivo es 0 hasta el final de su siguiente turno. Éxito: solo la mitad del daño. Fallo o éxito: %1x
+Barrera de hielo | Ice Barrier: $$ obtiene 30 puntos de golpe temporales. %1x
+Golpear | Strike: $$ hace un ataque de Esquirla de hielo.
+
+# Rey Exánime Arthas | Lich King Arthas
+Muerto viviente | L | NE
+20 18 40d10+280 | 9 m
+24 14 25 20 20 24 | Des +10, Sab +13
+hab: Arcanos +13, Percepción +21, Persuasión +23
+res: psíquico, veneno
+inm: frío, necrótico; agotado, asustado, aturdido, hechizado, paralizado, petrificado
+eq: Agonía de Escarcha, Yelmo de dominación (consulta Equipo especial)
+sen: visión verdadera 36 m
+id: todos; telepatía 160 km
+vd: 25
+$ Arthas
+[T]
+!RL 4/día
+!RM
+Mariscal de los muertos | Marshal Undead: Los muertos vivientes que elija $ (salvo él mismo) a 1,5 km o menos de él tienen ventaja en las tiradas de ataque y de salvación mientras $ no tenga el estado de incapacitado.
+Equipo especial | Special Equipment: $$ lleva el Yelmo de dominación (incluido en sus idiomas) y blande Agonía de Escarcha. Mientras los tenga, puede usar las acciones Agonía de Escarcha y Conjuros del yelmo.
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques, con Agonía de Escarcha o Ráfaga de hielo en cualquier combinación. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Finger of Death*.
+Agonía de Escarcha | Frostmourne: @c +18 3: {2d6+10 cortante} más {2d12 frío}. Además, $ crea uno de los siguientes efectos: // • Segador de almas. @s Con 23, el objetivo del ataque. Fallo: {6d6 fuerza}. Si sus puntos de golpe se reducen a 0, el objetivo muere y su alma queda atrapada en Agonía de Escarcha. No puede volver a la vida hasta que su alma sea liberada. // • Oleada de sufrimiento. @s Con 23, cada criatura en un cono de 9 m. Fallo: {3d6 necrótico}.
+Ráfaga de hielo | Ice Burst: @x +15 3 36: {9d8 frío}, y $ empuja al objetivo hasta 3 m en línea recta para alejarlo de sí.
+Conjuros del yelmo | Helm Spellcasting: $$ lanza uno de los siguientes conjuros (CD de salvación de conjuros 18). Algunos gastan cargas: el yelmo tiene 8 y recupera 1d4 + 4 cada día al amanecer. // A voluntad: *Speak with Dead* // 1 carga cada uno: *Clairvoyance*, *Dream* // 4 cargas cada uno: *Telepathy*, *Word of Recall*
+!CONJ Car 23 nocomp: A voluntad: *Animate Dead*, *Create Undead*, *Finger of Death*
+[B]
+Embestida | Rush: $$ se mueve hasta su velocidad sin provocar ataques de oportunidad.
+[R]
+Profanar | Defile: $$ lanza *Counterspell* %resp Si el objetivo falla la tirada de salvación, queda maldito hasta el final de su siguiente turno. Cuando la maldición termina, el objetivo y cada criatura en una emanación de 3 m que se origina en él reciben {2d10 necrótico}.
+[L3]
+Invierno sin remordimientos | Remorseless Winter: @s Con 23, cada criatura en una emanación de 9 m que se origina en $. Fallo: {7d6 frío}, y la criatura obtiene 1 nivel de agotamiento. Éxito: solo la mitad del daño. Fallo o éxito: %1x
+Golpear | Strike: $$ se mueve hasta su velocidad y hace un ataque de Agonía de Escarcha o de Ráfaga de hielo.
+
+# Lechúcico lunar | Moonkin
+Feérico | L | N
+17 5 18d10+54 | 9 m
+20 13 16 15 22 14 | Sab +10
+hab: Arcanos +6, Naturaleza +6, Percepción +10
+sen: visión en la oscuridad 36 m
+id: lechúcico lunar
+vd: 11
+$ el lechúcico
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Garra lunar.
+Garra lunar | Moonlit Claw: @c +9 1,5: {2d12+5 cortante} más {2d6 radiante}.
+!CONJ Sab 18 nomat: A voluntad: *Druidcraft* // 2/día: *Create or Destroy Water* // 1/día cada uno: *Control Water*, *Tree Stride*
+[B]
+Rayo de luna (2/día) | Moonbeam (2/Day): $$ lanza *Moonbeam*, que no requiere componentes materiales y usa la misma aptitud mágica que su lanzamiento de conjuros.
+[R]
+Luz de Elune (2/día) | Elune’s Light (2/Day): Detonante: $ recibe daño. Respuesta: @s Con 18, cada criatura que elija $ en una emanación de 9 m que se origina en él. Fallo: {2d8 radiante}, y el objetivo tiene el estado de cegado hasta el final de su siguiente turno.
+
+# Múrloc recolector | Murloc Forager
+Humanoide | M | N
+13 2 5d8+10 | 9 m, nadar 12 m
+12 14 14 11 16 10 | Des +4, Sab +5
+hab: Naturaleza +2, Supervivencia +5
+res: frío
+sen: visión en la oscuridad 9 m
+id: nerglish
+vd: 1
+$ el múrloc
+[T]
+!ANF
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Hoja dentada.
+Hoja dentada | Jagged Blade: @c +4 1,5: {1d6+2 cortante}.
+Ráfaga fría | Cold Burst: @s Fue 13, una criatura que $ pueda ver a 6 m o menos. Fallo: {2d4+3 frío}. Si el objetivo es una criatura Grande o más pequeña, es empujado 3 m en línea recta para alejarlo de $ y tiene el estado de derribado.
+
+# Múrloc oráculo | Murloc Oracle
+Humanoide | M | N
+15 3 12d8 | 9 m, nadar 12 m
+10 16 11 14 16 12 | Int +4, Sab +5
+hab: Arcanos +4, Naturaleza +4
+inm: relámpago
+sen: visión en la oscuridad 9 m
+id: nerglish
+vd: 3
+$ el múrloc
+[T]
+!ANF
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques, con Báculo de coral o Arrojar relámpago en cualquier combinación.
+Báculo de coral | Coral Staff: @c +5 1,5: {1d6+3 perforante} más {1d6 relámpago}.
+Arrojar relámpago | Hurl Lightning: @d +5 36: {2d6+3 relámpago}.
+!CONJ Sab 13 nomat: A voluntad: *Guidance*, *Mending* // 1/día: *Augury*
+[B]
+Palabra de curación (1/día) | Healing Word (1/Day): $$ lanza *Healing Word* usando la misma aptitud mágica que para su lanzamiento de conjuros.
+[R]
+Reprensión relampagueante | Lightning Rebuke: Detonante: una criatura a 36 m o menos de $ le inflige daño. Respuesta: @s Des 13, la criatura que lo ha detonado. Fallo: {2d6 relámpago}.
+
+# Naga mirmidón | Naga Myrmidon
+Aberración | L | LE
+18 6 15d10+30 | 9 m, nadar 9 m
+19 16 15 12 15 10 | Fue +7
+res: frío
+eq: tridente
+sen: visión en la oscuridad 18 m
+id: darnassiano, nazja
+vd: 5
+$ el naga
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Hoja oceánica o dos ataques de Tridente.
+Hoja oceánica | Ocean Blade: @c +7 1,5: {2d8+4 cortante}.
+Tridente | Trident: @x +7 1,5 6/18: {2d8+4 perforante}. Si el objetivo es una criatura Grande o más pequeña, $ tira de él hasta 4,5 m en línea recta hacia sí, y el objetivo tiene el estado de derribado.
+[R]
+Interponerse | Interpose: Detonante: una tirada de ataque acierta a una criatura a 1,5 m o menos de $. Respuesta: $ y esa criatura intercambian sus posiciones, y el ataque pasa a tener como objetivo a $.
+
+# Naga bruja marina | Naga Sea Witch
+Aberración | M | LE
+14 3 21d8+42 | 9 m, nadar 9 m
+10 10 14 18 16 14 |
+res: frío
+sen: visión en la oscuridad 18 m
+id: común, darnassiano, nazja, orco
+vd: 7
+$ la naga
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Descarga de relámpago.
+Descarga de relámpago | Lightning Blast: @x +7 1,5 18: {5d6 relámpago}.
+[R]
+Reprensión acuosa | Watery Rebuke: Detonante: un enemigo que $ pueda ver entra en un espacio a 1,5 m o menos de ella. Respuesta: @s Fue 15, el enemigo que lo ha detonado. Fallo: {4d6 frío}. Si el objetivo es Grande o más pequeño, un torrente de agua lo empuja hasta 9 m en línea recta para alejarlo de $.
+
+# Naga sirena | Naga Siren
+Aberración | M | LE
+15 7 19d8+38 | 9 m, nadar 9 m
+10 16 14 14 12 20 | Des +7, Sab +5, Car +9
+hab: Arcanos +6, Percepción +5
+res: frío
+sen: visión en la oscuridad 18 m
+id: común, darnassiano, nazja, orco
+vd: 9
+$ la naga
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Descarga de escarcha.
+Descarga de escarcha | Frostbolt: @x +9 1,5 18: {4d6+5 frío}.
+!CONJ Car 17: 1/día cada uno: *Cone of Cold*, *Ice Storm* (versión de nivel 5)
+[B]
+Armadura de Agathys (1/día) | Armor of Agathys (1/Day): $$ lanza *Armor of Agathys* (versión de nivel 5) usando la misma aptitud mágica que para su lanzamiento de conjuros.
+
+# Nerubiano guerrero | Nerubian Warrior
+Aberración | L | N
+17 7 21d10+84 | 9 m, trepar 9 m
+12 24 18 10 16 10 |
+hab: Percepción +7
+vul: fuego
+inm: ácido, veneno; envenenado
+sen: visión en la oscuridad 18 m
+id: común, nerubiano, orco
+vd: 11
+$ el nerubiano
+[T]
+!TREPAR
+!TELA
+[A]
+Ataque múltiple | Multiattack: $$ hace un ataque de Mordisco y dos ataques de Garra. Puede sustituir un ataque de Garra por un uso de Hebra de telaraña.
+Mordisco | Bite: @c +11 1,5: {3d10+7 perforante} más {2d10 veneno}.
+Garra | Claw: @c +11 1,5: {3d10+7 cortante}.
+Hebra de telaraña | Web Strand: @s Des 19, una criatura Grande o más pequeña que $ pueda ver a 18 m o menos. Fallo: {2d10 contundente} más {2d8 ácido}, y el objetivo tiene el estado de apresado hasta que la telaraña sea destruida (CA 10; PG 5; vulnerabilidad al daño de fuego; inmunidad al daño contundente, psíquico y de veneno).
+[B]
+Recoger hebra | Reel: $$ tira de una criatura a 9 m o menos que tenga el estado de apresada por su Hebra de telaraña y la acerca hasta 9 m en línea recta.
+
+# Nerubiano venomante | Nerubian Venomancer
+Aberración | L | N
+18 7 22d10+88 | 12 m, trepar 12 m
+14 24 18 12 22 11 |
+hab: Naturaleza +6, Percepción +11
+vul: fuego
+inm: veneno; envenenado
+sen: visión en la oscuridad 18 m
+id: común, nerubiano, orco
+vd: 14
+$ el nerubiano
+[T]
+!TREPAR
+!TELA
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Garra venenosa.
+Garra venenosa | Venomous Claw: @c +12 1,5: {2d12+7 cortante} más {2d10 veneno}.
+Estallido de telaraña (recarga 5-6) | Web Burst (Recharge 5–6): @s Des 20, cada criatura en una esfera de 6 m de radio centrada en un punto que $ pueda ver a 18 m o menos. Fallo: {6d12 veneno}, y el objetivo tiene el estado de apresado hasta que la telaraña sea destruida (CA 10; PG 5; vulnerabilidad al daño de fuego; inmunidad al daño contundente, psíquico y de veneno).
+[R]
+Salpicadura de veneno | Venomsplash: Detonante: una tirada de ataque acierta a $. Respuesta: $ reduce en 10 el daño total del ataque, y cada criatura a 1,5 m o menos de él recibe {3d6 veneno}.
+
+# Maligno de cripta nerubiano | Nerubian Crypt Fiend
+Muerto viviente | L | LE
+17 7 22d10+66 | 9 m, trepar 9 m
+12 24 16 12 20 10 |
+hab: Percepción +10, Sigilo +12
+inm: necrótico, veneno; agotado, asustado, envenenado
+sen: visión en la oscuridad 36 m
+id: común, nerubiano, orco
+vd: 13
+$ el maligno de cripta
+[T]
+!TREPAR
+!FORT
+!TELA
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Garra. Puede sustituir un ataque por un uso de Telaraña necrótica.
+Garra | Claw: @c +12 3: {4d10+7 cortante} más {2d6 necrótico}.
+Telaraña necrótica | Necrotic Web: @s Des 20, una criatura Grande o más pequeña que $ pueda ver a 36 m o menos. Fallo: {2d10 necrótico}, y el objetivo tiene el estado de apresado hasta que la telaraña sea destruida (CA 10; PG 5; vulnerabilidad al daño de fuego; inmunidad al daño necrótico, psíquico y de veneno). Mientras esté apresado, el objetivo recibe {2d10 necrótico} al principio de cada uno de sus turnos.
+
+# N’raqi sin rostro | N’raqi Faceless One
+Aberración | L | N
+16 6 22d10+88 | 12 m
+24 12 19 25 23 18 | Fue +12, Int +12
+hab: Arcanos +12, Percepción +11, Perspicacia +11, Sigilo +6
+res: psíquico
+sen: visión en la oscuridad 36 m
+id: shath’yar; telepatía 36 m
+vd: 15
+$ el n’raqi
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Tentáculo. Puede sustituir un ataque por un ataque de Brazo descomunal.
+Brazo descomunal | Massive Arm: @c +12 3: {3d10+7 contundente}. %G Mediano 17 y, mientras siga agarrado, también el estado de apresado.
+Tentáculo | Tentacle: @c +12 3: {4d10+7 psíquico}.
+[B]
+Trampa mental (recarga 4-6) | Mind Snare (Recharge 4–6): @s Int 20, cada criatura en un cono de 18 m. Fallo: {4d12 psíquico}, y el objetivo tiene el estado de incapacitado hasta el principio del siguiente turno de $.
+
+# N’raqi general sin rostro | N’raqi Faceless General
+Aberración | H | N
+21 9 26d12+156 | 9 m
+26 15 23 27 25 19 | Fue +15, Int +15, Sab +14
+hab: Arcanos +15, Percepción +14, Perspicacia +14, Sigilo +9
+res: psíquico
+inm: agotado, asustado, hechizado
+sen: visión en la oscuridad 36 m
+id: shath’yar; telepatía 36 m
+vd: 21
+$ el n’raqi
+[T]
+!RL 3/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Pinza y usa Explosión mental, si está disponible.
+Pinza | Pincer: @c +15 3: {2d6+8 cortante} más {4d8 psíquico}. %G Grande 18 por una de sus dos pinzas.
+Explosión mental (recarga 4-6) | Mind Blast (Recharge 4–6): @s Int 23, cada criatura en un cono de 18 m. Fallo: {6d6+8 psíquico}, y el objetivo tiene el estado de aturdido hasta el final del siguiente turno de $. Éxito: solo la mitad del daño.
+!CONJ Int 23 nocomp: A voluntad: *Detect Magic*, *Detect Thoughts*, *Mage Hand* (la mano es invisible) // 2/día cada uno: *Clairvoyance*, *Geas*, *Modify Memory* // 1/día cada uno: *Mass Suggestion*, *Plane Shift* (solo él mismo)
+[R]
+Borrar conjuro | Spell Erasure: $$ lanza *Counterspell* %resp Si el objetivo falla la tirada de salvación, no puede volver a lanzar ese mismo conjuro hasta el final de su siguiente turno.
+[L3]
+Susurros agotadores | Draining Whispers: @s Con 23, cada criatura con el estado de aturdida en una emanación de 18 m que se origina en $. Fallo: el objetivo obtiene 1 nivel de agotamiento. Fallo o éxito: %1x
+Golpear | Strike: $$ se mueve hasta su velocidad y hace un ataque de Pinza.

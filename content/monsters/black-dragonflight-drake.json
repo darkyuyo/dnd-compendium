@@ -1,0 +1,104 @@
+{
+  "id": "monster-black-dragonflight-drake",
+  "slug": "black-dragonflight-drake",
+  "name": {
+    "es": "Draco del vuelo negro",
+    "en": "Black Dragonflight Drake"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "275 (22d10 + 154)",
+  "initiative": "+12 (22)",
+  "speed": {
+    "es": "12 m, trepar 12 m, volar 24 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 14,
+    "con": 24,
+    "int": 15,
+    "wis": 15,
+    "cha": 22
+  },
+  "savingThrows": {
+    "es": "Des +7, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +11, Percepción +12, Sigilo +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 22",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El draco hace tres ataques de Desgarrar. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar calentar metal (versión de nivel 7).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +13, alcance 3 m. Acierto: 32 (7d6 + 8) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de magma (recarga 5-6)",
+        "en": "Magma Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 20, cada criatura en un cono de 18 m. Fallo: 35 (10d6) de daño de fuego más 35 (10d6) de daño contundente. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El draco lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 19):\nA voluntad: calentar metal (versión de nivel 7), moldear la piedra",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

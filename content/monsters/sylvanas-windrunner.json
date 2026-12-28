@@ -1,0 +1,171 @@
+{
+  "id": "monster-sylvanas-windrunner",
+  "slug": "sylvanas-windrunner",
+  "name": {
+    "es": "Sylvanas Brisaveloz",
+    "en": "Sylvanas Windrunner"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "475 (50d8 + 250)",
+  "initiative": "+21 (31)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 24,
+    "con": 21,
+    "int": 19,
+    "wis": 24,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Des +14, Con +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +14, Percepción +14, Sigilo +14",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, necrótico, psíquico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, darnassiano, orco, renegado, taurahe, thalassiano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 45 m (la oscuridad mágica no la impide); Percepción pasiva 24",
+    "en": ""
+  },
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Elusión",
+        "en": "Avoidance"
+      },
+      "description": {
+        "es": "Si Sylvanas es objetivo de un efecto que le permite hacer una tirada de salvación para recibir solo la mitad del daño, no recibe ningún daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "Sylvanas puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Sylvanas hace tres ataques, con Daga de las Sombras o Arco de Brisaveloz en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga de las Sombras",
+        "en": "Shadow Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +14, alcance 1,5 m o 6/18 m a distancia. Acierto: 12 (2d4 + 7) de daño perforante más 18 (4d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco de Brisaveloz",
+        "en": "Windrunner’s Bow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +14, alcance 45/180 m. Acierto: 16 (2d8 + 7) de daño perforante más 14 (4d6) de daño necrótico. Si el objetivo es una criatura que no tiene ya una herida pavorosa, debe superar una tirada de salvación de Constitución (CD 22) o sufrirá una. Mientras la tenga, pierde 10 (3d6) puntos de golpe al principio de cada uno de sus turnos. La herida se cierra tras 1 minuto o cuando un conjuro le devuelve puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lamento de alma en pena (recarga 6)",
+        "en": "Banshee Wail (Recharge 6)"
+      },
+      "description": {
+        "es": "Sylvanas suelta un lamento desgarrador. Tirada de salvación de Constitución: CD 22, cada criatura a 18 m o menos que pueda oírlo y que no sea un autómata ni un muerto viviente. Fallo: si el objetivo tiene 50 puntos de golpe o menos, se reducen a 0. Si no, recibe 45 (10d8) de daño psíquico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso de las Sombras",
+        "en": "Shadow Step"
+      },
+      "description": {
+        "es": "Sylvanas se teletransporta a un espacio sin ocupar que pueda ver a 9 m o menos.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Sylvanas puede emplear un uso para llevar a cabo una de las siguientes acciones. Sylvanas recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpear",
+        "en": "Strike"
+      },
+      "description": {
+        "es": "Sylvanas hace un ataque de Daga de las Sombras o de Arco de Brisaveloz.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Velo de oscuridad",
+        "en": "Veil of Darkness"
+      },
+      "description": {
+        "es": "Sylvanas conjura una esfera de oscuridad mágica de 6 m de radio en un punto que pueda ver a 18 m o menos, que dura hasta el final de su siguiente turno. Tirada de salvación de Constitución: CD 22, cualquier criatura salvo Sylvanas que empiece su turno en la zona o entre en ella por primera vez en un turno. Fallo: 10 (3d6) de daño psíquico, y la criatura tiene el estado de cegada hasta el final de su siguiente turno. Fallo o éxito: Sylvanas no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

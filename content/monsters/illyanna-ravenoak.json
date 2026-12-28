@@ -1,0 +1,165 @@
+{
+  "id": "monster-illyanna-ravenoak",
+  "slug": "illyanna-ravenoak",
+  "name": {
+    "es": "Illyanna Roblecuervo",
+    "en": "Illyanna Ravenoak"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 18,
+  "hitPoints": "127 (17d8 + 51)",
+  "initiative": "+10 (20)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 22,
+    "con": 16,
+    "int": 6,
+    "wis": 16,
+    "cha": 3
+  },
+  "savingThrows": {
+    "es": "Con +7, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +6, Percepción +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Contundente, cortante, frío, perforante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agotado, asustado, envenenado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Arco largo, armadura de cuero tachonado, cimitarra",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, darnassiano, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Illyanna puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Illyanna tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Illyanna hace tres ataques, con Cimitarra o Arco largo en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": "Scimitar"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 1,5 m. Acierto: 9 (1d6 + 6) de daño cortante más 5 (2d4) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": "Longbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +10, alcance 45/180 m. Acierto: 10 (1d8 + 6) de daño perforante más 5 (2d4) de daño necrótico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Orden de matar (recarga 4-6)",
+        "en": "Kill Command (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Un aliado muerto viviente a 18 m o menos de Illyanna puede moverse hasta la mitad de su velocidad y hacer un ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Illyanna puede emplear un uso para llevar a cabo una de las siguientes acciones. Illyanna recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trampa explosiva",
+        "en": "Explosive Trap"
+      },
+      "description": {
+        "es": "Illyanna coloca una trampa invisible e intangible en el suelo, en un punto que pueda ver a 18 m o menos, que dura hasta el final de su siguiente turno. Illyanna no puede volver a realizar esta acción hasta el principio de su siguiente turno. La primera vez que una criatura que no sea Illyanna se acerca a 1,5 m o menos de la trampa, esta explota. Tirada de salvación de Destreza: CD 15, cada criatura en una esfera de 6 m de radio centrada en la trampa. Fallo: 13 (3d8) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpear",
+        "en": "Strike"
+      },
+      "description": {
+        "es": "Illyanna hace un ataque de Cimitarra.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

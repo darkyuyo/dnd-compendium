@@ -1,0 +1,96 @@
+{
+  "id": "monster-felsworn-satyr",
+  "slug": "felsworn-satyr",
+  "name": {
+    "es": "Sátiro juravil",
+    "en": "Felsworn Satyr"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "78 (12d8 + 24)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 15,
+    "con": 14,
+    "int": 12,
+    "wis": 13,
+    "cha": 15
+  },
+  "skills": {
+    "es": "Sigilo +4",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, darnassiano, eredun, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El sátiro hace dos ataques, con Garra o Descarga de fuego vil en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño cortante más 3 (1d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga de fuego vil",
+        "en": "Fel Firebolt"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 30 m. Acierto: 13 (2d12) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bola de fuego (1/día)",
+        "en": "Fireball (1/Day)"
+      },
+      "description": {
+        "es": "El sátiro lanza bola de fuego, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

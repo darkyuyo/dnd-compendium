@@ -1,0 +1,115 @@
+{
+  "id": "monster-furbolg-totemic",
+  "slug": "furbolg-totemic",
+  "name": {
+    "es": "Fúrbolg totémico",
+    "en": "Furbolg Totemic"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "71 (11d8 + 22)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 12,
+    "con": 15,
+    "int": 12,
+    "wis": 15,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Con +4, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Medicina +4, Naturaleza +3, Percepción +4",
+    "en": ""
+  },
+  "gear": {
+    "es": "Bastón",
+    "en": ""
+  },
+  "languages": {
+    "es": "Fúrbolg",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El fúrbolg hace dos ataques de Bastón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón",
+        "en": "Quarterstaff"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño contundente más 5 (1d10) de daño de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El fúrbolg lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 12):\nA voluntad: saber druídico, elementalismo\n1/día: enmarañar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Tótem de curación (1/día)",
+        "en": "Healing Totem (1/Day)"
+      },
+      "description": {
+        "es": "El fúrbolg crea un tótem curativo, un objeto Pequeño con CA 15 y 10 puntos de golpe. Cuando aparece, y al principio de cada turno del fúrbolg hasta que este muera o el tótem sea destruido, el tótem devuelve 7 (2d6) puntos de golpe a una criatura que elija el fúrbolg a 9 m o menos del tótem.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tótem abrasador",
+        "en": "Searing Totem"
+      },
+      "description": {
+        "es": "El fúrbolg crea un tótem abrasador, un objeto Pequeño con CA 15 y 10 puntos de golpe. Cuando aparece, y al principio de cada turno del fúrbolg hasta que este muera o el tótem sea destruido, el tótem lanza una esfera de fuego contra una criatura que elija el fúrbolg. Tirada de ataque a distancia: +4, alcance 9 m. Acierto: 14 (4d6) de daño de fuego.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "monster-abomination",
+  "slug": "abomination",
+  "name": {
+    "es": "Abominación",
+    "en": "Abomination"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "168 (16d12 + 64)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 13,
+    "con": 18,
+    "int": 8,
+    "wis": 12,
+    "cha": 10
+  },
+  "immunities": {
+    "es": "Relámpago, veneno; agotado, asustado, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco, renegado",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Cadáver pestilente",
+        "en": "Reeking Corpse"
+      },
+      "description": {
+        "es": "La abominación desprende un aura de podredumbre tóxica en una emanación de 6 m. Tirada de salvación de Constitución: CD 16, cualquier criatura que empiece su turno en la emanación. Fallo: 14 (4d6) de daño de veneno.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La abominación hace dos ataques de Cuchilla y un ataque de Aplastar. Puede sustituir cualquiera de ellos por un ataque de Arrojar carne.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cuchilla",
+        "en": "Cleaver"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Acierto: 21 (3d10 + 5) de daño cortante más 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aplastar",
+        "en": "Crush"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Acierto: 21 (3d10 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 13 para escapar) por uno de sus dos brazos y, mientras siga agarrado, también el estado de apresado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arrojar carne",
+        "en": "Throw Flesh"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +9, alcance 36 m. Acierto: 14 (2d8 + 5) de daño contundente más 7 (2d6) de daño necrótico. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Consumir vida",
+        "en": "Consume Life"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 16, una criatura agarrada por la abominación. Fallo: 11 (2d10) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico recibido, y la abominación recupera esa misma cantidad de puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

@@ -1,0 +1,271 @@
+# Krik’thir el Vigía de las Puertas | Krik’thir the Gatewatcher
+Muerto viviente | H | NE
+20 14 22d12+88 | 12 m, trepar 18 m
+14 26 19 12 22 11 | Con +10, Int +7
+hab: Historia +7, Percepción +12
+vul: fuego
+inm: necrótico, veneno; agotado, envenenado
+sen: visión en la oscuridad 36 m
+id: común, nerubiano, orco
+vd: 17
+$ Krik’thir
+[T]
+!RL 3/día
+!MANADA
+!TREPAR
+!FORT
+!TELA
+[A]
+Ataque múltiple | Multiattack: $$ hace un ataque de Mordisco y dos ataques de Garra. Puede sustituir un ataque de Garra por un uso de Telaraña mental.
+Mordisco | Bite: @c +14 3: {1d10+8 perforante} más {2d10 veneno}.
+Garra | Claw: @c +14 3: {2d10+8 cortante}.
+Telaraña mental | Mind Web: @s Int 20, una criatura a 18 m o menos. Fallo: {5d10 psíquico}, y el objetivo tiene el estado de aturdido. $$ mantiene la concentración en esta aptitud, y el estado termina cuando la pierde. Éxito: solo la mitad del daño.
+Sacrificio | Sacrifice: $$ elige a un aliado muerto viviente a 18 m o menos, que muere. Si su VD era 10 o más, $ recupera {11d12+44} puntos de golpe y obtiene resistencia a todo el daño hasta el principio de su siguiente turno.
+[L3]
+Retirada cobarde | Craven Retreat: $$ se mueve hasta su velocidad y después usa Sacrificio. %1x
+Maldición de fatiga | Curse of Fatigue: @s Con 20, cada criatura en una emanación de 3 m que se origina en $. Fallo: {4d6 necrótico}, y el objetivo queda maldito hasta que $ muera. Mientras lo esté, solo puede llevar a cabo en su turno una acción o una acción adicional, no ambas, y no puede llevar a cabo reacciones.
+Arremetida | Lunge: $$ se mueve hasta la mitad de su velocidad, hace un ataque de Garra y puede volver a moverse hasta la mitad de su velocidad.
+
+# Hadronox | Hadronox
+Monstruosidad | G | N
+20 9 15d20+75 | 15 m, trepar 15 m
+26 16 21 3 12 9 | Int +2, Sab +7
+res: ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno
+inm: necrótico, veneno; agotado, asustado, hechizado
+sen: visión en la oscuridad 18 m
+id: común, orco, renegado
+vd: 18
+$ Hadronox
+[T]
+!RL 3/día
+!TREPAR
+!TELA
+[A]
+Ataque múltiple | Multiattack: $$ usa Enganche de telaraña y después hace dos ataques de Mordisco.
+Mordisco | Bite: @c +14 6: {2d10+8 perforante} más {2d6 veneno}.
+Veneno sanguijuela (recarga 5-6) | Leech Poison (Recharge 5–6): @s Con 19, cada criatura que elija $ a 9 m o menos. Fallo: el objetivo tiene el estado de envenenado y repite la salvación al final de cada uno de sus turnos, poniendo fin al efecto si la supera. Tras 1 minuto la supera automáticamente. Mientras esté envenenado, el objetivo recibe {4d6 veneno} al principio de su turno, y $ recupera esa misma cantidad de puntos de golpe si tiene al menos 1.
+Enganche de telaraña | Web Grab: @s Fue 19, una criatura que $ pueda ver a 18 m o menos. Fallo: {3d6 fuerza}, y $ tira del objetivo hasta 18 m hacia sí. El objetivo tiene el estado de apresado hasta que la telaraña sea destruida (CA 10; PG 30; vulnerabilidad al daño de fuego; inmunidad al daño contundente, psíquico y de veneno).
+[L3]
+Nube ácida | Acid Cloud: $$ lanza *Cloudkill*, que no requiere componentes y utiliza la Constitución como aptitud mágica (CD de salvación 19). %1x
+Perforar armadura | Pierce Armor: $$ hace un ataque de Mordisco. Si acierta, la armadura del objetivo sufre además una penalización de −1 a la CA que ofrece, y queda destruida si su CA baja a 10. La penalización se elimina lanzando *Mending* sobre ella o reparándola con las herramientas de artesano adecuadas durante un descanso corto o largo.
+Escabullirse | Skitter: $$ se mueve hasta su velocidad sin provocar ataques de oportunidad y después usa Enganche de telaraña.
+
+# Anub’arak, el Rey Traidor | Anub’arak
+Muerto viviente | H | NE
+24 11 16d12+112 | 15 m, excavar 15 m, trepar 15 m, volar 9 m
+26 18 24 16 8 24 | Sab +6
+res: ácido, contundente, cortante, frío, perforante
+inm: necrótico, veneno; agotado, envenenado, hechizado, inconsciente
+sen: visión en la oscuridad 18 m
+id: común, nerubiano, orco
+vd: 22
+$ Anub’arak
+[T]
+!RL 4/día
+Aura de enjambre | Swarm Aura: $$ desprende un enjambre de insectos muertos vivientes en una emanación de 3 m mientras no tenga el estado de incapacitado. Al final de cada uno de sus turnos, cada criatura en la emanación recibe {4d8 necrótico}.
+!FORT
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques, con Garra gélida o Descarga de cripta en cualquier combinación.
+Garra gélida | Icy Claw: @c +15 3: {2d12+8 cortante} más {2d12 frío}.
+Descarga de cripta | Crypt Bolt: @d +14 36: {2d12+7 frío} más {2d12 necrótico}, y la velocidad del objetivo se reduce en 6 m hasta el principio del siguiente turno de $.
+[R]
+Sumergirse (1/día) | Submerge (1/Day): Detonante: $ queda maltrecho o recibe daño estando maltrecho. Respuesta: $ se mueve bajo tierra hasta su velocidad excavando. Mientras está bajo tierra tiene cobertura completa contra ataques y otros efectos de fuera, y recupera 30 puntos de golpe al principio de cada uno de sus turnos. Emerge en su turno cuando alcanza sus puntos de golpe máximos o si mueren todos sus aliados a 36 m o menos.
+[L3]
+Descarga de cripta | Crypt Bolt: $$ hace un ataque de Descarga de cripta.
+Púa de tierra | Earth Spike: @s Des 22, cada criatura en un cilindro de 3 m de radio y 12 m de altura centrado en un punto de una superficie de tierra a 18 m o menos de $. Fallo: {8d6 perforante}, y el objetivo tiene el estado de derribado.
+
+# Ghamoo-Ra | Ghamoo-Ra
+Bestia | H | U
+17 6 12d12+48 | 6 m, nadar 24 m
+19 16 18 5 7 3 | Fue +7, Con +7
+sen: visión en la oscuridad 18 m
+vd: 7
+$ Ghamoo-Ra
+[T]
+!ANF
+!RL 1/día
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Garra y un ataque de Mordisco.
+Mordisco | Bite: @c +7 3: {2d10+4 perforante}. %G Mediano 14.
+Garra | Claw: @c +7 3: {1d8+4 cortante}.
+Giro del caparazón (recarga 5-6) | Shell Spin (Recharge 5–6): $$ se mueve hasta su velocidad, se mete en el caparazón y gira. Su CA aumenta a 21 hasta el final de su siguiente turno, y la criatura que tuviera agarrada deja de estarlo y cae derribada en un espacio sin ocupar a 1,5 m o menos. @s Des 14, cada criatura a 1,5 m o menos. Fallo: {6d6 contundente}. ½
+[L3]
+Cabezazo | Headbutt: @c +7 3: {1d10+4 contundente}, y el objetivo es empujado hasta 3 m en línea recta para alejarlo de $.
+Perseguir | Pursue: $$ se mueve hasta su velocidad y hace un ataque de Garra.
+
+# Lady Sarevess | Lady Sarevess
+Aberración (naga) | M | LE
+16 6 18d8+54 | 9 m, nadar 9 m
+9 16 17 19 15 17 | Des +6, Sab +5
+hab: Arcanos +7, Engaño +6, Religión +7
+res: frío, psíquico
+inm: veneno; agotado, agarrado, apresado, asustado, aturdido, envenenado, paralizado
+sen: visión en la oscuridad 18 m
+id: común, nazja, orco
+vd: 8
+$ Sarevess
+[T]
+Libertad de movimiento | Freedom of Movement: El terreno difícil no afecta al movimiento de $, y los conjuros y otros efectos mágicos no pueden reducir su velocidad.
+!RL 1/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Descarga de relámpago.
+Descarga de relámpago | Lightning Blast: @x +7 1,5 18: {4d6 relámpago}.
+!CONJ Int 15: A voluntad: *Detect Thoughts*, *Mage Hand*
+[R]
+Nova de escarcha (recarga 5-6) | Frost Nova (Recharge 5–6): Detonante: un enemigo que $ pueda ver entra en un espacio a 6 m o menos de ella. Respuesta: @s Con 15, cada criatura en una emanación de 6 m que se origina en $. Fallo: {3d6 frío}, y el objetivo tiene el estado de apresado hasta el final de su siguiente turno.
+
+# Gelihast | Gelihast
+Humanoide (múrloc) | M | CN
+15 7 12d8+24 | 9 m, nadar 12 m
+11 18 14 7 7 12 | Fue +3, Con +5, Sab +1
+hab: Intimidación +4, Juego de manos +7
+eq: cimitarras (2)
+sen: visión en la oscuridad 9 m
+id: nerglish
+vd: 5
+$ Gelihast
+[T]
+!ANF
+!RL 1/día
+[A]
+Ataque múltiple | Multiattack: $$ hace cuatro ataques de Cimitarra. Puede sustituir dos de ellos por un uso de Red pegajosa.
+Cimitarra | Scimitar: @c +7 1,5: {1d6+4 cortante}.
+Red pegajosa | Sticky Net: @s Des 15, una criatura Grande o más pequeña que $ pueda ver a 4,5 m o menos. Fallo: el objetivo tiene el estado de apresado hasta que la red sea destruida (CA 10; PG 5; inmunidad al daño contundente, psíquico y de veneno). Una criatura puede usar una acción para hacer una prueba de Fuerza (Atletismo) CD 10 y liberarse, o liberar a otra atrapada a 1,5 m o menos; si la supera, la red queda destruida.
+[L3]
+Interceptar | Intercept: $$ se mueve hasta su velocidad sin provocar ataques de oportunidad y después hace un ataque de Cimitarra. %1x
+Golpear | Strike: $$ hace un ataque de Cimitarra.
+
+# Señor Crepuscular Kelris | Twilight Lord Kelris
+Humanoide (orco) | M | LE
+16 6 16d8+48 | 9 m
+13 16 17 9 14 20 | Des +6, Con +6, Sab +5
+hab: Acrobacias +6, Engaño +8
+res: psíquico
+eq: bastón
+sen: visión en la oscuridad 18 m
+id: común, orco
+vd: 7
+$ Kelris
+[T]
+!RL 1/día
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Explosión mental. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar *Sleep*.
+Explosión mental | Mind Blast: @x +8 1,5 9: {2d10+5 psíquico}.
+!CONJ Car 16: A voluntad: *Detect Thoughts*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Sleep* // 1/día cada uno: *Fly*, *Scrying*, *Sending*
+[R]
+Contrahechizo (2/día) | Counterspell (2/Day): $$ lanza *Counterspell* %resp
+
+# Aku’mai | Aku’mai
+Aberración | H | CE
+14 6 13d12+65 | 12 m, nadar 12 m
+19 16 20 6 10 13 | Sab +3, Car +4
+hab: Atletismo +7, Intimidación +7, Percepción +3
+res: necrótico, psíquico, veneno
+inm: asustado, aturdido, cegado, ensordecido, hechizado, inconsciente
+sen: visión en la oscuridad 36 m
+id: entiende todos los idiomas, pero no puede hablar
+vd: 8
+$ Aku’mai
+[T]
+Aguantar la respiración | Hold Breath: $$ puede aguantar la respiración durante 1 hora.
+!RL 1/día
+Cabezas reactivas | Reactive Heads: Por cada cabeza de $ a partir de la segunda, obtiene una reacción adicional que solo puede usar para hacer ataques de oportunidad.
+Desgarrar el Vacío (2/día) | Tearing the Void (2/Day): $$ tiene tres cabezas. Si sus puntos de golpe fueran a reducirse a 0, vuelven en su lugar a 149, recarga su Bilis cáustica, recupera los usos gastados de Resistencia legendaria y muere una de las cabezas que le quedan. Además, durante 1 hora puede usar las acciones míticas indicadas abajo. Los personajes obtienen otros 3900 PX por derrotar a $ tras la primera vez que se activa este atributo y otros 3900 PX tras la segunda (11 700 PX en total).
+[A]
+Ataque múltiple | Multiattack: $$ hace tantos ataques de Mordisco como cabezas tenga.
+Mordisco | Bite: @c +7 3: {1d10+4 perforante}.
+Bilis cáustica (recarga 5-6) | Caustic Bile (Recharge 5–6): @s Des 16, cada criatura en una esfera de 6 m de radio centrada en un punto que $ pueda ver a 9 m o menos. Fallo: {2d8 ácido}, y {1d8 ácido} al final de su siguiente turno. Éxito: solo la mitad del daño inicial.
+[L3]
+Mordisco | Bite: $$ hace un ataque de Mordisco.
+Sacudir la caverna | Quake Cavern: $$ hace temblar la tierra y caer rocas. @s Des 16, cada criatura a 9 m o menos de $. Fallo: {2d8 contundente}, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño. Fallo o éxito: %1x
+Cuerpo del Vacío (acción mítica) | Void Body (Mythic Action): Disponible desde la primera activación de Desgarrar el Vacío. Del cuerpo de $ surge un tentáculo espectral. @s Con 16, una criatura que $ pueda ver a 9 m o menos. Fallo: {1d6 necrótico}, y el objetivo obtiene 1 nivel de agotamiento.
+Canción de Ny’alotha (acción mítica) | Song of Ny’alotha (Mythic Action): Disponible desde la segunda activación de Desgarrar el Vacío. @s Sab 12, una criatura que $ pueda ver a 18 m o menos. Fallo: el objetivo tiene el estado de inconsciente hasta el final de su siguiente turno; el efecto termina antes si recibe daño o si una criatura a 1,5 m o menos usa una acción para despertarlo. Fallo o éxito: %1x
+
+# Capataz Rhahk’Zor | Foreman Rhahk’Zor
+Gigante (ogro) | L | LE
+13 3 8d10+32 | 12 m
+19 12 18 5 7 7 | Fue +6, Sab +0
+eq: mazo
+sen: visión en la oscuridad 18 m
+id: común, gigante, orco
+vd: 3
+$ Rhahk’Zor
+[A]
+Puño | Fist: @c +6 1,5: {2d6+4 contundente}. %G Mediano 14 por uno de sus dos puños.
+Lanzar enemigo | Hurl Foe: $$ arroja a una criatura Grande o más pequeña que tenga agarrada a un espacio que pueda ver a 9 m o menos y que no esté en el aire. @s Des 14, la criatura arrojada y cada criatura en el espacio de destino. Fallo: {1d4 contundente}, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño.
+Torbellino de mazo (recarga 5-6) | Whirlwind Maul (Recharge 5–6): @s Des 14, cada criatura en una emanación de 3 m que se origina en $. Fallo: {1d12+4 contundente}, y el objetivo es empujado 3 m y tiene el estado de derribado.
+[R]
+Ni inmutarse (1/día) | No Sell (1/Day): Detonante: una tirada de ataque acierta a $. Respuesta: el daño del ataque se reduce en {2d10}.
+
+# Triturador de Sneed | Sneed’s Shredder
+Autómata | L | U
+16 4 11d10+33 | 9 m
+19 14 17 1 10 1 | Fue +6, Sab +2
+inm: psíquico, veneno; agotado, asustado, aturdido, envenenado
+vd: 4
+$ el triturador
+[T]
+Expulsar al piloto | Eject Pilot: Un humanoide Pequeño puede pilotarlo. Si los puntos de golpe de $ se reducen a 0, queda destruido y Sneed (usa el perfil de jefe goblin) salta a un espacio sin ocupar a 3 m o menos.
+Faros | Headlamps: $$ emite luz brillante en un cono de 6 m y luz tenue 6 m más allá.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Sierra de vapor y usa Aterrorizar, si está disponible.
+Sierra de vapor | Steamsaw: @c +6 1,5: {1d10+4 cortante}.
+Aterrorizar (recarga 5-6) | Terrify (Recharge 5–6): @s Sab 13, una criatura a 6 m o menos. Fallo: el objetivo tiene el estado de asustado hasta el final de su siguiente turno.
+
+# Gilnid | Gilnid
+Humanoide (trasgo) | M | CN
+15 4 12d8+36 | 9 m
+18 14 16 19 7 7 | Con +5, Int +6, Sab +0
+hab: Intimidación +2, Percepción +0, Sigilo +4
+eq: camisa de malla, maza
+sen: visión en la oscuridad 18 m
+id: común, goblin, orco
+vd: 4
+$ Gilnid
+[A]
+Ataque múltiple | Multiattack: $$ hace dos ataques de Maza abrasadora. Puede sustituir un ataque por un uso de Lanzamiento de conjuros.
+Maza abrasadora | Searing Mace: @c +6 1,5: {1d6+4 contundente} más {1d6 fuego}.
+!CONJ Int 14: 1/día cada uno: *Faerie Fire*, *Grease*, *Heat Metal*
+[B]
+Reparar prototipo | Repair Prototype: $$ devuelve {3d8} puntos de golpe a un autómata a 1,5 m o menos.
+[R]
+Redirigir ataque | Redirect Attack: Detonante: una criatura que $ pueda ver hace una tirada de ataque contra él. Respuesta: $ elige a un aliado Pequeño o Mediano a 1,5 m o menos. Ambos intercambian sus posiciones, y el aliado pasa a ser el objetivo del ataque.
+
+# Capitán Verdepel | Captain Greenskin
+Humanoide (trasgo) | S | CN
+16 6 12d6+24 | 9 m
+13 16 14 9 12 16 | Des +6, Con +5
+hab: Acrobacias +6, Engaño +9
+eq: lanza, veneno de serpiente
+sen: visión en la oscuridad 18 m
+id: común, goblin, orco
+vd: 5
+$ Verdepel
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques, con Arpón envenenado o Pistola en cualquier combinación.
+Arpón envenenado | Poisoned Harpoon: @c +6 1,5: {1d8+3 perforante} más {2d6 veneno}.
+Pistola | Pistol: @d +6 9/27: {2d10+4 perforante}, y la velocidad del objetivo se reduce en 3 m hasta el final de su siguiente turno.
+[B]
+!HUIDA
+[R]
+Esquiva asombrosa | Uncanny Dodge: Detonante: una tirada de ataque acierta a $. Respuesta: $ reduce a la mitad (redondeando hacia abajo) el daño que recibe de ese ataque.
+
+# Edwin VanCleef | Edwin VanCleef
+Humanoide (humano) | M | NE
+16 7 17d8+17 | 9 m
+11 19 12 16 16 15 | Con +4, Int +6
+hab: Atletismo +3, Percepción +6, Sigilo +7
+res: veneno
+eq: armadura de cuero tachonado, cimitarras (2)
+id: común, goblin, orco
+vd: 5
+$ Edwin
+[T]
+Evasión | Evasion: Si $ es objetivo de un efecto que le permite hacer una tirada de salvación de Destreza para recibir solo la mitad del daño, no recibe ningún daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.
+[A]
+Ataque múltiple | Multiattack: $$ hace tres ataques de Cimitarra.
+Cimitarra | Scimitar: @c +7 1,5: {1d6+4 cortante}. Si el objetivo es una criatura que no tiene ya una herida desgarradora, sufre el siguiente efecto. @s Con 15. Fallo: el objetivo recibe una herida desgarradora y pierde {2d6} puntos de golpe al principio de cada uno de sus turnos. La herida se cierra tras 1 minuto, cuando un conjuro le devuelve puntos de golpe o cuando él u otra criatura a 1,5 m o menos usa una acción para taponarla y supera una prueba de Sabiduría (Medicina) CD 15.
+[B]
+Paso sombrío | Shadowstep: $$ se teletransporta a un espacio sin ocupar que pueda ver a 18 m o menos. Si aparece a 1,5 m o menos de una criatura, tiene ventaja en su siguiente tirada de ataque cuerpo a cuerpo contra ella.

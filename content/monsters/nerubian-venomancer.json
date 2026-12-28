@@ -1,0 +1,126 @@
+{
+  "id": "monster-nerubian-venomancer",
+  "slug": "nerubian-venomancer",
+  "name": {
+    "es": "Nerubiano venomante",
+    "en": "Nerubian Venomancer"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 18,
+  "hitPoints": "209 (22d10 + 88)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "12 m, trepar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 24,
+    "con": 18,
+    "int": 12,
+    "wis": 22,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Naturaleza +6, Percepción +11",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, nerubiano, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 21",
+    "en": ""
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "El nerubiano puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Caminar por telarañas",
+        "en": "Web Walker"
+      },
+      "description": {
+        "es": "El nerubiano ignora todas las restricciones de movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El nerubiano hace tres ataques de Garra venenosa.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra venenosa",
+        "en": "Venomous Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 1,5 m. Acierto: 20 (2d12 + 7) de daño cortante más 11 (2d10) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido de telaraña (recarga 5-6)",
+        "en": "Web Burst (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 20, cada criatura en una esfera de 6 m de radio centrada en un punto que el nerubiano pueda ver a 18 m o menos. Fallo: 39 (6d12) de daño de veneno, y el objetivo tiene el estado de apresado hasta que la telaraña sea destruida (CA 10; PG 5; vulnerabilidad al daño de fuego; inmunidad al daño contundente, psíquico y de veneno).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Salpicadura de veneno",
+        "en": "Venomsplash"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta al nerubiano. Respuesta: el nerubiano reduce en 10 el daño total del ataque, y cada criatura a 1,5 m o menos de él recibe 10 (3d6) de daño de veneno.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

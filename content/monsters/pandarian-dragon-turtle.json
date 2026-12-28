@@ -1,0 +1,73 @@
+{
+  "id": "monster-pandarian-dragon-turtle",
+  "slug": "pandarian-dragon-turtle",
+  "name": {
+    "es": "Tortuga dragón de Pandaria",
+    "en": "Pandarian Dragon Turtle"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 17,
+  "hitPoints": "30 (4d10 + 8)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m, nadar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 12,
+    "con": 15,
+    "int": 2,
+    "wis": 12,
+    "cha": 9
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "La tortuga puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 13 para escapar).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

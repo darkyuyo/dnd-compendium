@@ -1,0 +1,119 @@
+{
+  "id": "monster-scarlet-commander-mograine",
+  "slug": "scarlet-commander-mograine",
+  "name": {
+    "es": "Comandante Escarlata Mograine",
+    "en": "Scarlet Commander Mograine"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "221 (26d8 + 104)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 13,
+    "con": 18,
+    "int": 16,
+    "wis": 12,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Fue +10, Con +9, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +10, Percepción +6, Religión +13, Supervivencia +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Radiante, veneno",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de placas, escudo",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura consagrada",
+        "en": "Consecrated Aura"
+      },
+      "description": {
+        "es": "Al final de cada uno de los turnos de Mograine, cada criatura en una emanación de 1,5 m que se origina en él recibe 9 (2d8) de daño radiante, siempre que Mograine no tenga el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (2/día)",
+        "en": "Legendary Resistance (2/Day)"
+      },
+      "description": {
+        "es": "Mograine puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Mograine hace dos ataques de Golpe de cruzado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe de cruzado",
+        "en": "Crusader Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +10, alcance 1,5 m o 18 m a distancia. Acierto: 9 (1d8 + 5) de daño contundente más 27 (6d8) de daño radiante, y el objetivo sufre uno de estos efectos a elección de Mograine. Cegado: tiene el estado de cegado hasta el final de su siguiente turno. Tambaleante: hasta el final de su siguiente turno, solo puede llevar a cabo en su turno una acción o una acción adicional, no ambas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpes súbitos (1/día)",
+        "en": "Sudden Strikes (1/Day)"
+      },
+      "description": {
+        "es": "Mograine lanza golpe de viento acerado, utilizando el Carisma como aptitud mágica (+10 a acertar con ataques de conjuro).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

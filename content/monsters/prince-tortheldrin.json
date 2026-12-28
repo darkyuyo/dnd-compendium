@@ -1,0 +1,225 @@
+{
+  "id": "monster-prince-tortheldrin",
+  "slug": "prince-tortheldrin",
+  "name": {
+    "es": "Príncipe Tortheldrin",
+    "en": "Prince Tortheldrin"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (elfo)",
+    "en": "Humanoid (Elf)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "178 (21d8 + 84)",
+  "initiative": "+9 (19)",
+  "speed": {
+    "es": "9 m, volar 18 m (tras Metamorfosis vil)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 18,
+    "con": 19,
+    "int": 20,
+    "wis": 9,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Fue +4, Des +9, Sab +4, Car +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +15, Percepción +4, Religión +10, Sigilo +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Agarrado, apresado, paralizado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado, espadas cortas (2; gujas de guerra)",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, darnassiano, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Invencibilidad demoníaca",
+        "en": "Demonic Invincibility"
+      },
+      "description": {
+        "es": "Tortheldrin tiene inmunidad a todo el daño mientras esté a 90 m o menos de Immol’thar. Este atributo termina si Immol’thar muere.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Metamorfosis vil (se recarga tras un descanso corto o largo)",
+        "en": "Fel Metamorphosis (Recharges after a Short or Long Rest)"
+      },
+      "description": {
+        "es": "Si los puntos de golpe de Tortheldrin fueran a reducirse a 0, vuelven en su lugar a 178, obtiene una velocidad volando de 18 m, recupera los usos gastados de Resistencia legendaria, pasa a ser Grande y su tipo cambia a infernal (demonio). Además, durante 1 hora puede usar la acción mítica indicada abajo. Los personajes obtienen otros 13 000 PX (26 000 PX en total) por derrotarlo después.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Libertad de movimiento",
+        "en": "Freedom of Movement"
+      },
+      "description": {
+        "es": "El terreno difícil no afecta al movimiento de Tortheldrin, y los conjuros y otros efectos mágicos no pueden reducir su velocidad.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Tortheldrin puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Tortheldrin tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Tortheldrin hace tres ataques de Guja de guerra y usa Explosión Arcana.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Guja de guerra",
+        "en": "Warglaive"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño cortante más 10 (3d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Explosión Arcana",
+        "en": "Arcane Blast"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 18, una criatura que Tortheldrin pueda ver a 18 m o menos. Fallo: 28 (8d6) de daño de fuerza, y el objetivo es empujado hasta 9 m en línea recta para alejarlo de Tortheldrin.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Tortheldrin lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: manos ardientes (versión de nivel 2), orden imperiosa (versión de nivel 2), detectar pensamientos, mano de mago",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Contrahechizo (2/día)",
+        "en": "Counterspell (2/Day)"
+      },
+      "description": {
+        "es": "Tortheldrin lanza contrahechizo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Tortheldrin puede emplear un uso para llevar a cabo una de las siguientes acciones. Tortheldrin recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orden imperial",
+        "en": "Imperial Command"
+      },
+      "description": {
+        "es": "Tortheldrin usa Lanzamiento de conjuros para lanzar orden imperiosa (versión de nivel 2). Tortheldrin no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Incinerar",
+        "en": "Incinerate"
+      },
+      "description": {
+        "es": "Tortheldrin usa Lanzamiento de conjuros para lanzar manos ardientes (versión de nivel 2).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpear",
+        "en": "Strike"
+      },
+      "description": {
+        "es": "Tortheldrin hace un ataque de Guja de guerra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Embestida vil (acción mítica)",
+        "en": "Fel Rush (Mythic Action)"
+      },
+      "description": {
+        "es": "Disponible si Metamorfosis vil se ha activado en la última hora. Tortheldrin se mueve hasta su velocidad sin provocar ataques de oportunidad. Cada criatura que quede a 1,5 m o menos de él durante el movimiento sufre una vez el siguiente efecto. Tirada de salvación de Destreza: CD 18. Fallo: 14 (4d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

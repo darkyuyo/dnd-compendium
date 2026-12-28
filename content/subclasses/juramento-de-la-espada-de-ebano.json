@@ -1,0 +1,141 @@
+{
+  "id": "subclass-juramento-de-la-espada-de-ebano",
+  "slug": "juramento-de-la-espada-de-ebano",
+  "name": {
+    "es": "Juramento de la Espada de Ébano",
+    "en": "Oath of the Ebon Blade"
+  },
+  "classSlug": "paladin",
+  "className": {
+    "es": "Paladín",
+    "en": "Paladin"
+  },
+  "description": {
+    "es": "Usa el poder de la muerte contra la Plaga: es la versión para D&D del caballero de la muerte.\n\nEste juramento reúne a los caballeros de la muerte que se libraron del Rey Exánime. Primero sirvieron a su sucesor, Bolvar Fordragon, y hoy se dedican a impedir que la Plaga se extienda.\n\nEs una clase de héroe: lo normal es empezar a nivel 3 o más. Como cambia rasgos del paladín desde el nivel 1, elige esta subclase al crear el personaje.",
+    "en": "Wield the power of death against the Scourge"
+  },
+  "features": [
+    {
+      "level": 1,
+      "name": {
+        "es": "Espiral de la muerte",
+        "en": "Death Coil"
+      },
+      "description": {
+        "es": "Este rasgo sustituye a Imponer las manos. Tu tipo de criatura pasa a ser muerto viviente.\n\nAdemás, manipulas la energía negativa con una reserva de tantos d8 como 1 más tu modificador por Carisma (mínimo un dado). Recuperas todos los dados gastados tras finalizar un descanso largo.\n\nComo acción adicional, elige una criatura que puedas ver a 18 m o menos de ti y gasta dados de la reserva, como máximo tantos como tu modificador por Carisma (mínimo uno). El objetivo hace una tirada de salvación de Constitución. Recibe tanto daño necrótico como el total de los dados si la falla, o la mitad si la supera. Si es un muerto viviente, puedes hacer que recupere esa cantidad de puntos de golpe en lugar de dañarlo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 2,
+      "name": {
+        "es": "Castigo rúnico",
+        "en": "Runic Smite"
+      },
+      "description": {
+        "es": "Este rasgo sustituye a Castigo de paladín. Siempre tienes preparado golpe rúnico. Puedes lanzarlo una vez sin gastar un espacio de conjuro y recuperas ese uso tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del Juramento de la Espada de Ébano",
+        "en": "Oath of the Ebon Blade Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de paladín de la lista, a partir de entonces siempre tienes preparados los conjuros comunes. También tienes los de la runa que lleve grabada tu arma, si la hay.\n\n• Nivel 3 — atracción letal. Sangre: sangre vampírica. Escarcha: cadenas de hielo. Profana: golpe de la Plaga\n• Nivel 5 — muerte y descomposición. Sangre: arma espiritual. Escarcha: guadaña de escarcha. Profana: rayo debilitador\n• Nivel 9 — invocar muerto viviente. Sangre: golpe sanguijuela. Escarcha: invierno despiadado. Profana: imponer maldición\n• Nivel 13 — libertad de movimiento. Sangre: tentáculos negros de Evard. Escarcha: tormenta de hielo. Profana: marchitar\n• Nivel 17 — círculo de poder. Sangre: tormenta de huesos. Escarcha: cono de frío. Profana: contagio",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Forja de runas",
+        "en": "Runeforging"
+      },
+      "description": {
+        "es": "Tras finalizar un descanso largo, puedes grabar una de estas runas en un arma cuerpo a cuerpo que sostengas o pasar la que ya tengas a otra arma. Cada vez que subas de nivel, puedes cambiarla por otra.\n\nSangre. Al grabarla, y cada vez que finalices un descanso largo con ella grabada, obtienes tantos puntos de golpe temporales como tu modificador por Carisma más tu nivel de paladín. Mientras empuñes el arma, también los obtienes cada vez que reduzcas a un enemigo a 0 puntos de golpe.\n\nEscarcha. Mientras empuñes el arma, el daño de tus ataques con armas, conjuros de paladín y rasgos de paladín ignora la resistencia al daño de frío. Cuando hagas el ataque adicional de la propiedad ligera y aciertes, causas 1d4 de daño de frío adicional.\n\nProfana. Mientras empuñes el arma, el daño de tus ataques con armas, conjuros de paladín y rasgos de paladín ignora la resistencia al daño necrótico. Si el arma es pesada, la primera criatura a la que aciertes con ella en cada turno recibe tanto daño necrótico adicional como tu modificador por Carisma (mínimo 1).",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Poder rúnico",
+        "en": "Runic Power"
+      },
+      "description": {
+        "es": "Justo después de lanzar golpe rúnico, puedes gastar un uso de Canalizar divinidad para obtener el beneficio de la runa de tu arma.\n\nSangre. Recuperas tantos puntos de golpe como el daño necrótico causado con ese conjuro.\n\nEscarcha. El objetivo y cada enemigo en una emanación de 3 m que se origina en él reciben 2d6 de daño de frío.\n\nProfana. El objetivo queda maldito hasta el final de tu siguiente turno. La próxima vez que haga una tirada de salvación, resta 1d6 del resultado y la maldición termina.",
+        "en": ""
+      }
+    },
+    {
+      "level": 5,
+      "name": {
+        "es": "Corcel fiel",
+        "en": "Faithful Steed"
+      },
+      "description": {
+        "es": "Además de los beneficios normales de Corcel fiel, el corcel que invoques con hallar corcel puede ser un muerto viviente. En ese caso su golpe causa daño necrótico y tiene esta acción adicional:\n\nZancada fantasmal (se recarga tras finalizar un descanso largo). Durante este turno, el corcel y su jinete pueden atravesar criaturas y objetos como si fueran terreno difícil. Cada uno recibe 5 (1d10) de daño de fuerza si termina su turno dentro de un objeto.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Aura de aguante mortal",
+        "en": "Aura of Deathly Endurance"
+      },
+      "description": {
+        "es": "Tú y tus aliados tenéis resistencia al daño de frío, necrótico y psíquico mientras estéis en tu Aura de protección.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Golpes rúnicos",
+        "en": "Runic Strikes"
+      },
+      "description": {
+        "es": "Este rasgo sustituye a Golpes radiantes. Cuando aciertes a un objetivo con una tirada de ataque con un arma cuerpo a cuerpo o un ataque sin armas, recibe 1d8 de daño necrótico adicional.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Espiral de la muerte mejorada",
+        "en": "Improved Death Coil"
+      },
+      "description": {
+        "es": "Este rasgo sustituye a Toque reparador. Cuando uses Espiral de la muerte para causar daño, el objetivo recibe tanto daño necrótico adicional como tu modificador por Carisma (mínimo 1), supere o no la salvación. Si la usas para curar a un muerto viviente, recupera tantos puntos de golpe adicionales como tu nivel de paladín.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Maestría rúnica",
+        "en": "Runic Mastery"
+      },
+      "description": {
+        "es": "Invocas el poder de la runa de tu arma. Una vez usado este rasgo, no puedes repetirlo hasta que finalices un descanso largo.\n\nSangre. Cuando una criatura acierte con una tirada de ataque a otra que puedas ver a 3 m o menos de ti, puedes usar una reacción para reducir el daño que recibe el objetivo en tu nivel de paladín. Después pierdes tantos puntos de golpe como tu nivel de paladín.\n\nEscarcha. Cuando lleves a cabo la acción de atacar en tu turno, puedes sustituir un ataque por un aliento de escarcha en un cono de 9 m. Cada criatura en la zona hace una tirada de salvación de Destreza contra tu CD de salvación de conjuros. Recibe 8d6 de daño de frío si la falla, o la mitad si la supera.\n\nProfana. Cuando lances invocar muerto viviente, puedes hacer que no requiera concentración. En ese caso dura 1 minuto, y el espíritu aparece con tantos puntos de golpe temporales como tu nivel de paladín más tu modificador por Carisma. Además, la primera vez en cada turno que acierte a una criatura, causa tanto daño necrótico adicional como la mitad de tu nivel de paladín (redondeando hacia arriba).",
+        "en": ""
+      }
+    },
+    {
+      "level": 20,
+      "name": {
+        "es": "Aspecto de los Jinetes",
+        "en": "Aspect of the Horsemen"
+      },
+      "description": {
+        "es": "Como acción adicional, obtienes estos beneficios durante 10 minutos o hasta que los termines (sin acción). Una vez usado este rasgo, no puedes repetirlo hasta que finalices un descanso largo, aunque también puedes recuperar el uso gastando un espacio de conjuro de nivel 5 (sin acción).\n\nGenerar poder rúnico. Puedes recuperar el uso de Maestría rúnica gastando un espacio de conjuro de nivel 4 (sin acción).\n\nForja de runas. Cuando uses Poder rúnico y Maestría rúnica, puedes elegir cualquiera de sus efectos y no solo el de la runa de tu arma.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "warcraft"
+}

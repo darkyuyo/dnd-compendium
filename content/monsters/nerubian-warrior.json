@@ -1,0 +1,136 @@
+{
+  "id": "monster-nerubian-warrior",
+  "slug": "nerubian-warrior",
+  "name": {
+    "es": "Nerubiano guerrero",
+    "en": "Nerubian Warrior"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 17,
+  "hitPoints": "199 (21d10 + 84)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 24,
+    "con": 18,
+    "int": 10,
+    "wis": 16,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Percepción +7",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Ácido, veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, nerubiano, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "El nerubiano puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Caminar por telarañas",
+        "en": "Web Walker"
+      },
+      "description": {
+        "es": "El nerubiano ignora todas las restricciones de movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El nerubiano hace un ataque de Mordisco y dos ataques de Garra. Puede sustituir un ataque de Garra por un uso de Hebra de telaraña.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 1,5 m. Acierto: 23 (3d10 + 7) de daño perforante más 11 (2d10) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 1,5 m. Acierto: 23 (3d10 + 7) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hebra de telaraña",
+        "en": "Web Strand"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 19, una criatura Grande o más pequeña que el nerubiano pueda ver a 18 m o menos. Fallo: 11 (2d10) de daño contundente más 9 (2d8) de daño de ácido, y el objetivo tiene el estado de apresado hasta que la telaraña sea destruida (CA 10; PG 5; vulnerabilidad al daño de fuego; inmunidad al daño contundente, psíquico y de veneno).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Recoger hebra",
+        "en": "Reel"
+      },
+      "description": {
+        "es": "El nerubiano tira de una criatura a 9 m o menos que tenga el estado de apresada por su Hebra de telaraña y la acerca hasta 9 m en línea recta.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

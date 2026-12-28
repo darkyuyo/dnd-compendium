@@ -1,0 +1,116 @@
+{
+  "id": "monster-nraqi-faceless-one",
+  "slug": "nraqi-faceless-one",
+  "name": {
+    "es": "N’raqi sin rostro",
+    "en": "N’raqi Faceless One"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "209 (22d10 + 88)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 12,
+    "con": 19,
+    "int": 25,
+    "wis": 23,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Fue +12, Int +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Arcanos +12, Percepción +11, Perspicacia +11, Sigilo +6",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Psíquico",
+    "en": ""
+  },
+  "languages": {
+    "es": "Shath’yar; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 21",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El n’raqi tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El n’raqi hace tres ataques de Tentáculo. Puede sustituir un ataque por un ataque de Brazo descomunal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Brazo descomunal",
+        "en": "Massive Arm"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 3 m. Acierto: 23 (3d10 + 7) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 17 para escapar) y, mientras siga agarrado, también el estado de apresado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": "Tentacle"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 3 m. Acierto: 29 (4d10 + 7) de daño psíquico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Trampa mental (recarga 4-6)",
+        "en": "Mind Snare (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 20, cada criatura en un cono de 18 m. Fallo: 26 (4d12) de daño psíquico, y el objetivo tiene el estado de incapacitado hasta el principio del siguiente turno del n’raqi.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

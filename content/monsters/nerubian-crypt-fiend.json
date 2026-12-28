@@ -1,0 +1,121 @@
+{
+  "id": "monster-nerubian-crypt-fiend",
+  "slug": "nerubian-crypt-fiend",
+  "name": {
+    "es": "Maligno de cripta nerubiano",
+    "en": "Nerubian Crypt Fiend"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "187 (22d10 + 66)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 24,
+    "con": 16,
+    "int": 12,
+    "wis": 20,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Percepción +10, Sigilo +12",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agotado, asustado, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, nerubiano, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 20",
+    "en": ""
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "El maligno de cripta puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fortaleza de muerto viviente",
+        "en": "Undead Fortitude"
+      },
+      "description": {
+        "es": "Si el daño reduce a 0 los puntos de golpe del maligno de cripta, hará una tirada de salvación de Constitución (CD 5 más el daño sufrido), siempre que el daño no sea radiante o proceda de un crítico. Si la supera, se queda con 1 punto de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Caminar por telarañas",
+        "en": "Web Walker"
+      },
+      "description": {
+        "es": "El maligno de cripta ignora todas las restricciones de movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El maligno de cripta hace tres ataques de Garra. Puede sustituir un ataque por un uso de Telaraña necrótica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 3 m. Acierto: 29 (4d10 + 7) de daño cortante más 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Telaraña necrótica",
+        "en": "Necrotic Web"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 20, una criatura Grande o más pequeña que el maligno de cripta pueda ver a 36 m o menos. Fallo: 11 (2d10) de daño necrótico, y el objetivo tiene el estado de apresado hasta que la telaraña sea destruida (CA 10; PG 5; vulnerabilidad al daño de fuego; inmunidad al daño necrótico, psíquico y de veneno). Mientras esté apresado, el objetivo recibe 11 (2d10) de daño necrótico al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

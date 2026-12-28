@@ -1,0 +1,140 @@
+{
+  "id": "monster-felhound",
+  "slug": "felhound",
+  "name": {
+    "es": "Can manáfago",
+    "en": "Felhound"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "84 (13d8 + 26)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 17,
+    "con": 14,
+    "int": 4,
+    "wis": 14,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Des +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende eredun, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación demoníaca",
+        "en": "Demonic Restoration"
+      },
+      "description": {
+        "es": "Si el can manáfago muere fuera del Vacío Abisal, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo en 2d4 semanas y revive con todos sus puntos de golpe en algún lugar del Vacío Abisal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El can manáfago tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Oler magia",
+        "en": "Smell Magic"
+      },
+      "description": {
+        "es": "El can manáfago percibe la presencia y la ubicación de la magia a 36 m o menos de él. Además, tiene ventaja en las tiradas de ataque contra las criaturas que hayan lanzado un conjuro o llevado a cabo la acción de magia desde el final de su último turno.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El can manáfago hace un ataque de Mordisco y un ataque de Tentáculos apresadores.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 13 (3d6 + 3) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculos apresadores",
+        "en": "Grappling Tentacles"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 12 (2d8 + 3) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 13 para escapar) por ambos tentáculos.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Beber magia",
+        "en": "Drink Magic"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, una criatura Mediana o más pequeña agarrada por el can manáfago. Fallo: 10 (3d6) de daño necrótico, y el objetivo no puede llevar a cabo la acción de magia hasta el principio del siguiente turno del can manáfago.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}

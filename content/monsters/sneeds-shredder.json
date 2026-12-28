@@ -1,0 +1,121 @@
+{
+  "id": "monster-sneeds-shredder",
+  "slug": "sneeds-shredder",
+  "name": {
+    "es": "Triturador de Sneed",
+    "en": "Sneed’s Shredder"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 16,
+  "hitPoints": "93 (11d10 + 33)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 14,
+    "con": 17,
+    "int": 1,
+    "wis": 10,
+    "cha": 1
+  },
+  "savingThrows": {
+    "es": "Fue +6, Sab +2",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; agotado, asustado, aturdido, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Expulsar al piloto",
+        "en": "Eject Pilot"
+      },
+      "description": {
+        "es": "Un humanoide Pequeño puede pilotarlo. Si los puntos de golpe del triturador se reducen a 0, queda destruido y Sneed (usa el perfil de jefe goblin) salta a un espacio sin ocupar a 3 m o menos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Faros",
+        "en": "Headlamps"
+      },
+      "description": {
+        "es": "El triturador emite luz brillante en un cono de 6 m y luz tenue 6 m más allá.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El triturador tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El triturador hace dos ataques de Sierra de vapor y usa Aterrorizar, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sierra de vapor",
+        "en": "Steamsaw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 9 (1d10 + 4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aterrorizar (recarga 5-6)",
+        "en": "Terrify (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 13, una criatura a 6 m o menos. Fallo: el objetivo tiene el estado de asustado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "warcraft"
+}
