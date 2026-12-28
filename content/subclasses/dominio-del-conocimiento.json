@@ -1,0 +1,75 @@
+{
+  "id": "subclass-dominio-del-conocimiento",
+  "slug": "dominio-del-conocimiento",
+  "name": {
+    "es": "Dominio del Conocimiento",
+    "en": "Knowledge Domain"
+  },
+  "classSlug": "clerigo",
+  "className": {
+    "es": "Clérigo",
+    "en": "Cleric"
+  },
+  "description": {
+    "es": "Desentierra secretos y domina la mente.\n\nEste dominio valora aprender y comprender por encima de todo. Sus clérigos reúnen tomos antiguos, exploran lugares secretos y estudian los procesos de la mente. Para ellos, el saber vale más que la riqueza y aprender es un acto de adoración. En Faerûn suelen venerar a dioses como Oghma y Gond.",
+    "en": "Unearth secrets and master the mind"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Bendiciones del conocimiento",
+        "en": "Blessings of Knowledge"
+      },
+      "description": {
+        "es": "Obtienes competencia con un tipo de herramientas de artesano a tu elección y en dos de estas habilidades: Conocimiento arcano, Historia, Naturaleza o Religión. Tienes pericia en esas dos habilidades.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del dominio del conocimiento",
+        "en": "Knowledge Domain Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de clérigo de la lista, a partir de entonces siempre tienes preparados esos conjuros:\n\n• Nivel 3: Orden imperiosa, Entender idiomas, Detectar magia, Detectar pensamientos, Identificar, Clavo mental\n• Nivel 5: Disipar magia, Indetectable, Don de lenguas\n• Nivel 7: Ojo arcano, Destierro, Confusión\n• Nivel 9: Conocer las leyendas, Escudriñar, Estática sináptica",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Magia mental",
+        "en": "Mind Magic"
+      },
+      "description": {
+        "es": "Con una acción de magia, puedes gastar un uso de Canalizar divinidad y elegir un conjuro de adivinación de tu lista del dominio que tengas preparado. Lo lanzas como parte de esa acción, sin gastar un espacio de conjuro ni necesitar componentes materiales.\n\nLos conjuros de adivinación de esa lista son entender idiomas, detectar magia, detectar pensamientos, identificar, clavo mental, don de lenguas, ojo arcano, conocer las leyendas y escudriñar.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Mente sin trabas",
+        "en": "Unfettered Mind"
+      },
+      "description": {
+        "es": "Obtienes telepatía hasta 18 m. Con ella puedes contactar a la vez con tantas criaturas como tu modificador por Sabiduría (mínimo una).\n\nAdemás, obtienes competencia en las tiradas de salvación de Inteligencia. Si ya la tenías, la obtienes en las de otra característica en la que no la tengas.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Presciencia divina",
+        "en": "Divine Foreknowledge"
+      },
+      "description": {
+        "es": "Como acción adicional, expandes tu mente hacia el futuro. Durante 1 hora, tienes ventaja en las pruebas con d20.\n\nNo puedes repetirlo hasta que finalices un descanso largo, pero también recuperas el uso si gastas un espacio de conjuro de nivel 6 o más (no requiere acción).",
+        "en": ""
+      }
+    }
+  ],
+  "source": "heroes"
+}

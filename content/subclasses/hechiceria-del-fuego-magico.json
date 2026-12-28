@@ -1,0 +1,75 @@
+{
+  "id": "subclass-hechiceria-del-fuego-magico",
+  "slug": "hechiceria-del-fuego-magico",
+  "name": {
+    "es": "Hechicería del Fuego Mágico",
+    "en": "Spellfire Sorcery"
+  },
+  "classSlug": "hechicero",
+  "className": {
+    "es": "Hechicero",
+    "en": "Sorcerer"
+  },
+  "description": {
+    "es": "Maneja la magia en estado puro.\n\nTu poder viene de la propia Urdimbre, la fuente de la magia. Se manifiesta como fuego mágico, un don muy raro que cura a los aliados, abrasa a los enemigos y absorbe conjuros. Quienes lo tienen suelen viajar mucho, y los Arpistas, el Culto del Dragón y los Magos Rojos los pretenden allá donde van.",
+    "en": "Wield raw magic"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Estallido de fuego mágico",
+        "en": "Spellfire Burst"
+      },
+      "description": {
+        "es": "Cuando gastes al menos 1 punto de hechicería como parte de una acción de magia o una acción adicional en tu turno, puedes desatar uno de estos efectos, una vez por turno como máximo.\n\nLlamas reforzantes. Tú o una criatura que veas a 9 m o menos de ti obtenéis 1d4 más tu modificador por Carisma puntos de golpe temporales.\n\nFuego radiante. Una criatura que veas a 9 m o menos de ti recibe 1d4 de daño de fuego o radiante, a tu elección.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del fuego mágico",
+        "en": "Spellfire Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de hechicero de la lista, a partir de entonces siempre tienes preparados esos conjuros:\n\n• Nivel 3: Curar heridas, Saeta guía, Restablecimiento menor, Rayo abrasador\n• Nivel 5: Aura de vitalidad, Disipar magia\n• Nivel 7: Escudo de fuego, Muro de fuego\n• Nivel 9: Restablecimiento mayor, Golpe flamígero",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Absorber conjuros",
+        "en": "Absorb Spells"
+      },
+      "description": {
+        "es": "Siempre tienes preparado contrahechizo. Además, cada vez que un objetivo falle la tirada de salvación contra un contrahechizo que lances, recuperas 1d4 puntos de hechicería.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Fuego mágico perfeccionado",
+        "en": "Honed Spellfire"
+      },
+      "description": {
+        "es": "Tu Estallido de fuego mágico mejora. Sumas tu nivel de hechicero a los puntos de golpe temporales de Llamas reforzantes, y el daño de Fuego radiante aumenta a 1d8.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Corona de fuego mágico",
+        "en": "Crown of Spellfire"
+      },
+      "description": {
+        "es": "Cuando uses Hechicería innata, puedes alterarla para obtener estos beneficios mientras esté activa. No puedes repetirlo hasta que finalices un descanso largo, salvo que gastes 5 puntos de hechicería (no requiere acción).\n\nFuerza vital ardiente. Una vez por turno, cuando te acierte una tirada de ataque, puedes gastar tantos dados de golpe como tu modificador por Carisma, como máximo (mínimo uno). Tíralos y reduce el daño de ese ataque en el total.\n\nVuelo. Obtienes una velocidad volando de 18 m y puedes levitar.\n\nEvasión de conjuros. Cuando un conjuro o efecto mágico te permita salvar para recibir solo la mitad del daño, no recibes ninguno si superas la salvación y solo la mitad si la fallas. No puedes usarlo si estás incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "heroes"
+}

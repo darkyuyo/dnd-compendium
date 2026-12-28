@@ -791,6 +791,41 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-armadura-de-muerte",
+    "slug": "armadura-de-muerte",
+    "name": {
+      "es": "Armadura de muerte",
+      "en": "Death Armor"
+    },
+    "level": 2,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Toque",
+      "en": "Touch"
+    },
+    "components": "V, S, M (un ónice que valga al menos 50 po, que el conjuro consume)",
+    "duration": {
+      "es": "1 hora",
+      "en": "1 hour"
+    },
+    "description": {
+      "es": "Un aura negra rodea a una criatura que toques. Tiene ventaja en las tiradas de salvación contra muerte. Además, una vez por turno, cuando una criatura a 1,5 m o menos de ella le acierte con una tirada de ataque cuerpo a cuerpo, el atacante recibe 2d4 de daño necrótico.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-asesino-fantasmal",
     "slug": "asesino-fantasmal",
     "name": {
@@ -2700,6 +2735,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-conjurar-automatas",
+    "slug": "conjurar-automatas",
+    "name": {
+      "es": "Conjurar autómatas",
+      "en": "Conjure Constructs"
+    },
+    "level": 3,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S, M (un engranaje de latón)",
+    "duration": {
+      "es": "Concentración, hasta 10 minutos",
+      "en": "Concentration, up to 10 minutes"
+    },
+    "description": {
+      "es": "Conjuras un grupo de espíritus intangibles y ordenados, con aspecto de grupo Mediano de modrons u otros autómatas, en un espacio libre que puedas ver dentro del alcance.\n\nAl lanzar el conjuro, y con una acción de magia en turnos posteriores, puedes ordenarles que actúen sobre una criatura u objeto que veas a 1,5 m o menos de ellos, con uno de estos efectos:\n\nFuerza mecánica. El objetivo hace una tirada de salvación de Destreza. Recibe 3d6 de daño de fuerza si la falla, o la mitad si la supera.\n\nProtección ordenada. El objetivo obtiene 1d6 más tu modificador por aptitud mágica puntos de golpe temporales.\n\nCuando te muevas en tu turno, también puedes mover a los espíritus hasta 9 m a un espacio libre que puedas ver.\n\nCon un espacio de conjuro de nivel superior. El daño y los puntos de golpe temporales aumentan en 1d6 por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-conjurar-celestial",
     "slug": "conjurar-celestial",
     "name": {
@@ -4256,6 +4325,41 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-destello-de-fuego-magico",
+    "slug": "destello-de-fuego-magico",
+    "name": {
+      "es": "Destello de fuego mágico",
+      "en": "Spellfire Flare"
+    },
+    "level": 1,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Lanzas una ráfaga de fuego brillante contra un objetivo dentro del alcance. Haz un ataque de conjuro a distancia; la cobertura media y la de tres cuartos no lo protegen. Si aciertas, recibe 2d10 de daño radiante.\n\nCon un espacio de conjuro de nivel superior. Creas una ráfaga más por cada nivel del espacio por encima del 1. Puedes dirigirlas al mismo objetivo o a varios, con una tirada de ataque para cada una.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-destierro",
     "slug": "destierro",
     "name": {
@@ -5025,6 +5129,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-elusion-de-elminster",
+    "slug": "elusion-de-elminster",
+    "name": {
+      "es": "Elusión de Elminster",
+      "en": "Elminster's Elusion"
+    },
+    "level": 2,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 10 minutos",
+      "en": "Concentration, up to 10 minutes"
+    },
+    "description": {
+      "es": "Unas protecciones arcanas te defienden de la magia. Tienes ventaja en las tiradas de salvación contra conjuros y efectos mágicos. Además, si superas una de ellas y fueras a recibir la mitad del daño, no recibes ninguno.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-embelesar",
     "slug": "embelesar",
     "name": {
@@ -5164,6 +5302,41 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-endecha",
+    "slug": "endecha",
+    "name": {
+      "es": "Endecha",
+      "en": "Dirge"
+    },
+    "level": 6,
+    "school": {
+      "es": "Encantamiento",
+      "en": "Enchantment"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Un poder mortal llena una emanación de 18 m que se origina en ti. Al lanzarlo, puedes designar criaturas a las que no afecte. Las demás no pueden recuperar puntos de golpe mientras estén en ella.\n\nCuando la emanación entre en el espacio de una criatura, o cuando una criatura entre en ella o termine allí su turno, debe hacer una tirada de salvación de Constitución. Si la falla, recibe 3d10 de daño necrótico y queda derribada. Si la supera, recibe la mitad del daño y su velocidad se reduce a la mitad. Cada criatura hace esta tirada una vez por turno como máximo.\n\nComo conjuro de círculo. Hacen falta al menos dos lanzadores secundarios, y cada uno gasta un espacio de nivel 4 o más; si no, el conjuro falla. La duración pasa a ser concentración, hasta 10 minutos. Quien falle la salvación obtiene además 1 nivel de cansancio y, mientras tenga alguno, los descansos largos no le devuelven puntos de golpe ni le reducen el cansancio.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "cleric"
+    ],
+    "source": "heroes"
   },
   {
     "id": "spell-enervacion",
@@ -5451,6 +5624,42 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-escudo-cacofonico",
+    "slug": "escudo-cacofonico",
+    "name": {
+      "es": "Escudo cacofónico",
+      "en": "Cacophonic Shield"
+    },
+    "level": 3,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 10 minutos",
+      "en": "Concentration, up to 10 minutes"
+    },
+    "description": {
+      "es": "Unas reverberaciones atronadoras llenan una emanación de 3 m que se origina en ti. Cuando la emanación entre en el espacio de una criatura, o cuando una criatura entre en ella o termine allí su turno, debe hacer una tirada de salvación de Constitución. Si la falla, recibe 3d6 de daño de trueno y queda ensordecida hasta el principio de tu siguiente turno. Si la supera, solo recibe la mitad del daño. Cada criatura hace esta tirada una vez por turno como máximo.\n\nAl lanzarlo, puedes designar criaturas a las que no afecte.\n\nAdemás, tienes resistencia al daño de trueno, y las tiradas de ataque a distancia contra ti tienen desventaja.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-escudo-de-fe",
     "slug": "escudo-de-fe",
     "name": {
@@ -5736,6 +5945,42 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-esferas-refulgentes-de-elminster",
+    "slug": "esferas-refulgentes-de-elminster",
+    "name": {
+      "es": "Esferas refulgentes de Elminster",
+      "en": "Elminster's Effulgent Spheres"
+    },
+    "level": 6,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (un ópalo que valga al menos 1000 po)",
+    "duration": {
+      "es": "1 hora",
+      "en": "1 hour"
+    },
+    "description": {
+      "es": "Seis esferas cromáticas orbitan a tu alrededor. Puedes gastarlas para crear estos efectos:\n\nAbsorber energía. Cuando recibas daño de ácido, frío, fuego, relámpago o trueno, puedes usar una reacción y gastar una esfera para tener resistencia a ese tipo de daño hasta el principio de tu siguiente turno.\n\nDescarga de energía. Como acción adicional, lanzas una esfera contra un objetivo a 36 m o menos de ti. Haz un ataque de conjuro a distancia. Si aciertas, recibe 3d6 de daño de ácido, frío, fuego, relámpago o trueno, a tu elección. La esfera se gasta aunque falles.\n\nEl conjuro termina si te quedas sin esferas.\n\nCon un espacio de conjuro de nivel superior. Obtienes una esfera más por cada nivel del espacio por encima del 6.",
+      "en": ""
+    },
+    "classes": [
+      "druid",
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-espada-de-mordenkainen",
     "slug": "espada-de-mordenkainen",
     "name": {
@@ -5984,6 +6229,41 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-estrella-sagrada-de-mystra",
+    "slug": "estrella-sagrada-de-mystra",
+    "name": {
+      "es": "Estrella sagrada de Mystra",
+      "en": "Holy Star of Mystra"
+    },
+    "level": 8,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Creas una mota de energía que flota sobre ti y emite luz brillante en un radio de 1,5 m y luz tenue 1,5 m más allá.\n\nAl lanzar el conjuro, y como acción adicional en turnos posteriores, puedes disparar un rayo desde la mota contra una criatura a 36 m o menos de ti. Haz un ataque de conjuro a distancia. Si aciertas, recibe 4d10 más tu modificador por aptitud mágica de daño de fuerza o radiante, a tu elección.\n\nAdemás, mientras la mota esté presente, tienes cobertura tres cuartos. Si superas una tirada de salvación contra un conjuro de nivel 7 o inferior que solo te tenga a ti como objetivo y no cree un área de efecto, puedes usar una reacción para devolverlo: quien lo lanzó hace la tirada de salvación contra su propio conjuro, con su propia CD.",
+      "en": ""
+    },
+    "classes": [
+      "cleric",
+      "wizard"
+    ],
+    "source": "heroes"
   },
   {
     "id": "spell-excursion-eterea",
@@ -7416,6 +7696,77 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-hoja-del-desastre",
+    "slug": "hoja-del-desastre",
+    "name": {
+      "es": "Hoja del desastre",
+      "en": "Blade of Disaster"
+    },
+    "level": 9,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Creas una grieta planar con forma de hoja de 90 cm en un espacio a tu elección dentro del alcance. Al momento puedes hacer hasta dos ataques de conjuro cuerpo a cuerpo, cada uno contra una criatura u objeto a 1,5 m o menos de la grieta. Si aciertas, causa 10d6 de daño de fuerza. El ataque es crítico con un resultado de 18 o más en el d20.\n\nEn tus turnos posteriores, como acción adicional, puedes mover la grieta hasta 18 m y repetir los dos ataques contra el mismo objetivo o contra otros distintos.\n\nLa hoja atraviesa sin problema cualquier barrera, incluso las creadas por conjuros como muro de fuerza.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
+    "id": "spell-homunculos-serviciales-de-deryan",
+    "slug": "homunculos-serviciales-de-deryan",
+    "name": {
+      "es": "Homúnculos serviciales de Deryan",
+      "en": "Deryan's Helpful Homunculi"
+    },
+    "level": 2,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción o ritual",
+      "en": "Action or Ritual"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (gemas en polvo que valgan al menos 100 po, que el conjuro consume, y unas herramientas de artesano con las que seas competente)",
+    "duration": {
+      "es": "8 horas",
+      "en": "8 hours"
+    },
+    "description": {
+      "es": "Invocas a un grupo de espíritus serviciales con aspecto de homúnculos u otro autómata a tu elección. Son intangibles e invulnerables, y se considera que tienen competencia en Conocimiento arcano y con las herramientas usadas en el lanzamiento.\n\nSi estás fabricando un objeto, actúan como un único ayudante y reducen a la mitad el tiempo de fabricación.",
+      "en": ""
+    },
+    "classes": [
+      "cleric",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-identificar",
     "slug": "identificar",
     "name": {
@@ -7813,6 +8164,42 @@
       "wizard"
     ],
     "source": "arcana"
+  },
+  {
+    "id": "spell-infusion-elemental-de-songal",
+    "slug": "infusion-elemental-de-songal",
+    "name": {
+      "es": "Infusión elemental de Songal",
+      "en": "Songal's Elemental Suffusion"
+    },
+    "level": 5,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (una perla que valga al menos 100 po)",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Te imbuyes del poder elemental de los genios y obtienes estos beneficios:\n\nInmunidad elemental. Al lanzarlo, elige ácido, frío, fuego, relámpago o trueno. Tienes resistencia a ese tipo de daño.\n\nPulso elemental. Al lanzarlo, y al principio de cada uno de tus turnos posteriores, liberas energía en una emanación de 4,5 m que se origina en ti. Cada criatura que elijas en ella hace una tirada de salvación de Destreza. Si la falla, recibe 2d6 de daño de ácido, frío, fuego, relámpago o trueno, a tu elección, y queda derribada. Si la supera, solo recibe la mitad del daño.\n\nVuelo. Obtienes una velocidad volando de 9 m y puedes levitar.\n\nComo conjuro de círculo. El lanzamiento pasa a durar 1 minuto, y la duración, concentración, hasta 10 minutos. Por cada lanzador secundario, otra criatura que elijas recibe también los beneficios, hasta un máximo de nueve. Cada lanzador secundario gasta un espacio de nivel 2 o más; si no, el conjuro falla.",
+      "en": ""
+    },
+    "classes": [
+      "druid",
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "heroes"
   },
   {
     "id": "spell-inmovilizar-monstruo",
@@ -8630,6 +9017,42 @@
     "source": "arcana"
   },
   {
+    "id": "spell-lanza-argentea-de-laeral",
+    "slug": "lanza-argentea-de-laeral",
+    "name": {
+      "es": "Lanza argéntea de Laeral",
+      "en": "Laeral's Silver Lance"
+    },
+    "level": 3,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (un alfiler de plata que valga al menos 250 po)",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Una energía plateada brota de ti en una línea de 36 m de largo y 1,5 m de ancho. Cada criatura que elijas en ella hace una tirada de salvación de Fuerza. Si la falla, recibe 3d10 de daño de fuerza y queda derribada. Si la supera, solo recibe la mitad del daño.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d10 por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "cleric",
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-latigo-de-espinas",
     "slug": "latigo-de-espinas",
     "name": {
@@ -9391,6 +9814,43 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-manto-lunar-de-alustriel",
+    "slug": "manto-lunar-de-alustriel",
+    "name": {
+      "es": "Manto lunar de Alustriel",
+      "en": "Alustriel's Mooncloak"
+    },
+    "level": 5,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (una piedra lunar que valga al menos 50 po)",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "La luz de la luna llena de luz tenue una emanación de 6 m que se origina en ti. Mientras estéis en ella, tú y tus aliados tenéis cobertura media y resistencia al daño de frío, de relámpago y radiante.\n\nMientras dure, puedes usar una de estas opciones, que pone fin al conjuro:\n\nLiberación. Cuando falles una tirada de salvación para evitar o terminar el estado de agarrado, apresado o asustado, puedes usar una reacción para superarla.\n\nRespiro. Con una acción de magia, tú o un aliado en la zona recuperáis 4d10 más tu modificador por aptitud mágica puntos de golpe.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "druid",
+      "ranger",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-marca-del-cazador",
     "slug": "marca-del-cazador",
     "name": {
@@ -9496,6 +9956,42 @@
       "wizard"
     ],
     "source": "arcana"
+  },
+  {
+    "id": "spell-marea-de-perdicion",
+    "slug": "marea-de-perdicion",
+    "name": {
+      "es": "Marea de perdición",
+      "en": "Doomtide"
+    },
+    "level": 4,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S, M (hollín y una anguila seca)",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Creas una esfera de niebla negra de 6 m de radio dentro del alcance. Es oscuridad mágica y dura hasta que termine el conjuro o la disperse un viento fuerte, como el de ráfaga de viento.\n\nCada criatura en la esfera cuando aparece hace una tirada de salvación de Sabiduría. Si la falla, recibe 5d6 de daño psíquico y resta 1d6 a sus tiradas de salvación hasta el final de su siguiente turno. Si la supera, solo recibe la mitad del daño. También hace esta tirada cuando la esfera entra en su espacio, cuando entra en ella o cuando termina allí su turno, una vez por turno como máximo.\n\nLa esfera se aleja 3 m de ti al principio de cada uno de tus turnos.\n\nComo conjuro de círculo. Hacen falta al menos cinco lanzadores secundarios, que gastan cada uno un espacio de nivel 3 o más, y un componente especial que el conjuro consume: un collar de tres perlas negras de Pandemónium. Si no, el conjuro falla. El alcance pasa a ser 1,5 km, y dura hasta que se disipe, sin concentración. Termina antes si alguno de los participantes contribuye a lanzar otra marea de perdición como conjuro de círculo.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "cleric",
+      "warlock"
+    ],
+    "source": "heroes"
   },
   {
     "id": "spell-mastin-fiel-de-mordenkainen",
@@ -12296,6 +12792,43 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-rechazo",
+    "slug": "rechazo",
+    "name": {
+      "es": "Rechazo",
+      "en": "Wardaway"
+    },
+    "level": 1,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S, M (una mano de arcilla en miniatura)",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Lanzas una fuerza mágica que desorienta a una criatura dentro del alcance. Hace una tirada de salvación de Constitución; los autómatas y los muertos vivientes la superan automáticamente.\n\nSi la falla, recibe 2d4 de daño de fuerza, su velocidad se reduce a la mitad hasta el principio de tu siguiente turno y, en su siguiente turno, solo puede realizar una acción o una acción adicional, no ambas. Si la supera, solo recibe la mitad del daño.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 2d4 por cada nivel del espacio por encima del 1.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "cleric",
+      "paladin",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-recluir",
     "slug": "recluir",
     "name": {
@@ -12540,6 +13073,43 @@
       "warlock"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-represalia-arcana",
+    "slug": "represalia-arcana",
+    "name": {
+      "es": "Represalia arcana",
+      "en": "Backlash"
+    },
+    "level": 4,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Reacción, que llevas a cabo en respuesta a recibir daño",
+      "en": "Reaction, which you take in response to taking damage"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Te proteges de la energía destructiva y reduces el daño recibido en 4d6 más tu modificador por aptitud mágica.\n\nSi el daño lo causó una criatura dentro del alcance, puedes obligarla a hacer una tirada de salvación de Constitución. Recibe 4d6 de daño de fuerza si la falla, o la mitad si la supera.\n\nCon un espacio de conjuro de nivel superior. La reducción y el daño de fuerza aumentan en 1d6 por cada nivel del espacio por encima del 4.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "heroes"
   },
   {
     "id": "spell-resistencia",
@@ -13514,6 +14084,41 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-sinostodweomer-de-la-simbul",
+    "slug": "sinostodweomer-de-la-simbul",
+    "name": {
+      "es": "Sinostodweomer de la Simbul",
+      "en": "Simbul's Synostodweomer"
+    },
+    "level": 7,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Toque",
+      "en": "Touch"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "1 hora",
+      "en": "1 hour"
+    },
+    "description": {
+      "es": "Infundes energía curativa a una criatura que toques. Durante la duración, cada vez que lance un conjuro con un espacio, puede tirar al momento tantos dados de golpe sin gastar como el nivel de ese espacio. Recupera el total más tu modificador por aptitud mágica puntos de golpe, y esos dados se gastan.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-sirviente-homunculo",
     "slug": "sirviente-homunculo",
     "name": {
@@ -14405,6 +15010,41 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-tormenta-de-fuego-magico",
+    "slug": "tormenta-de-fuego-magico",
+    "name": {
+      "es": "Tormenta de fuego mágico",
+      "en": "Spellfire Storm"
+    },
+    "level": 4,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Conjuras una columna de fuego mágico en un cilindro de 6 m de radio y 6 m de altura, centrado en un punto dentro del alcance y lleno de luz brillante. Cada criatura en él cuando aparece hace una tirada de salvación de Constitución. Recibe 4d10 de daño radiante si la falla, o la mitad si la supera. También hace esta tirada cuando entra en la zona por primera vez en un turno o termina allí su turno, una vez por turno como máximo.\n\nAdemás, cuando una criatura en el cilindro lance un conjuro, debe hacer una tirada de salvación de Constitución. Si la falla, el conjuro se disipa sin efecto y se pierde la acción, acción adicional o reacción usada. Si se lanzó con un espacio, no se gasta.\n\nAl lanzarlo, puedes designar criaturas a las que no afecte.\n\nComo conjuro de círculo. Hace falta un componente especial que el conjuro consume: un zafiro estrella azul que valga al menos 25 000 po. Cada lanzador secundario gasta un espacio de nivel 3 o más; si no, el conjuro falla. El alcance pasa a ser 1,5 km y ya no requiere concentración. El tamaño y la duración dependen de los lanzadores secundarios, y termina antes si alguno contribuye a lanzar otra tormenta de fuego mágico como conjuro de círculo:\n\n• 1–3 lanzadores: 12 m de radio y 12 m de altura, 1 hora.\n• 4–6 lanzadores: 18 m de radio y 18 m de altura, 8 horas.\n• 7 o más: 30 m de radio y 30 m de altura, 24 horas.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d10 por cada nivel del espacio por encima del 4.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "heroes"
+  },
+  {
     "id": "spell-tormenta-de-hielo",
     "slug": "tormenta-de-hielo",
     "name": {
@@ -14862,6 +15502,41 @@
       "druid"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-vibora-de-sylune",
+    "slug": "vibora-de-sylune",
+    "name": {
+      "es": "Víbora de Syluné",
+      "en": "Syluné's Viper"
+    },
+    "level": 3,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (un colmillo de serpiente)",
+    "duration": {
+      "es": "1 hora",
+      "en": "1 hour"
+    },
+    "description": {
+      "es": "Una serpiente espectral se enrosca en tu cuerpo. Obtienes 15 puntos de golpe temporales, y el conjuro termina si te quedas sin ellos. Mientras dure, tienes estos beneficios:\n\nTrepar. Obtienes una velocidad trepando igual a tu velocidad.\n\nMordisco venenoso. Con una acción de magia, haces con la serpiente un ataque de conjuro a distancia contra una criatura a 15 m o menos. Si aciertas, recibe 1d6 de daño de fuerza y queda envenenada hasta el principio de tu siguiente turno. Mientras esté envenenada, está incapacitada.\n\nCon un espacio de conjuro de nivel superior. Por cada nivel del espacio por encima del 3, los puntos de golpe temporales aumentan en 5 y el daño del mordisco en 1d6.",
+      "en": ""
+    },
+    "classes": [
+      "druid",
+      "wizard"
+    ],
+    "source": "heroes"
   },
   {
     "id": "spell-vigor-arcano",

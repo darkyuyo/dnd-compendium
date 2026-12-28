@@ -2913,5 +2913,687 @@
       "en": ""
     },
     "source": "arcana"
+  },
+  {
+    "id": "feat-iniciado-del-culto-del-dragon",
+    "slug": "iniciado-del-culto-del-dragon",
+    "name": {
+      "es": "Iniciado del Culto del Dragón",
+      "en": "Cult of the Dragon Initiate"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nLengua de dragón. Sabes dracónico. Si ya lo sabías al obtener esta dote, aprendes otro idioma a tu elección.\n\nTerror de dragón. Con una acción de magia, infundes terror a una criatura que puedas ver a 9 m o menos de ti. Debe superar una tirada de salvación de Sabiduría (CD 8 más tu modificador por Sabiduría y tu bonificador por competencia) o quedará asustada hasta el final de tu siguiente turno. Si la supera, o cuando el efecto termina, es inmune a él durante 24 horas.\n\nInspirado por el miedo. Cuando hagas que una criatura quede asustada de ti, puedes obtener inspiración heroica si no la tienes. No puedes repetirlo hasta que finalices un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-novato-del-enclave-esmeralda",
+    "slug": "novato-del-enclave-esmeralda",
+    "name": {
+      "es": "Novato del Enclave Esmeralda",
+      "en": "Emerald Enclave Fledgling"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nHablar con los animales. Siempre tienes preparado hablar con los animales y puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él. Si lo lanzas como ritual, dura 8 horas.\n\nRelevo. Cuando realices la acción de ayudar, puedes intercambiar tu posición con un aliado voluntario a 1,5 m o menos de ti como parte de esa acción. Este movimiento no provoca ataques de oportunidad. No puedes hacerlo si el aliado está incapacitado.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-agente-de-los-arpistas",
+    "slug": "agente-de-los-arpistas",
+    "name": {
+      "es": "Agente de los Arpistas",
+      "en": "Harper Agent"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nJerga de ladrones. Conoces la jerga de ladrones.\n\nFormación musical. Obtienes competencia con un instrumento musical a tu elección.\n\nMelodía de distracción. Cuando realices la acción de ayudar para asistir una tirada de ataque de un aliado, el enemigo al que distraes puede estar a 9 m o menos de ti, en vez de a 1,5 m, siempre que pueda verte u oírte.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-agente-de-la-alianza-de-los-senores",
+    "slug": "agente-de-la-alianza-de-los-senores",
+    "name": {
+      "es": "Agente de la Alianza de los Señores",
+      "en": "Lords' Alliance Agent"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nGolpe inspirador. Una vez por turno, cuando obtengas un crítico contra una criatura, puedes elegir a un aliado a 9 m o menos de ti que pueda verte u oírte y que no tenga inspiración heroica. La obtiene.\n\nDefender el honor. Cuando un enemigo que puedas ver cause daño a un aliado que esté a 1,5 m o menos de ti, tienes ventaja en tu siguiente tirada de ataque contra ese enemigo antes del final de tu siguiente turno.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-novicio-del-dragon-purpura",
+    "slug": "novicio-del-dragon-purpura",
+    "name": {
+      "es": "Novicio del Dragón Púrpura",
+      "en": "Purple Dragon Rook"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nTrato cortés. Obtienes competencia en una de estas habilidades: Interpretación, Perspicacia o Persuasión.\n\nGrito de ánimo. Cuando tires iniciativa y no estés incapacitado, puedes elegir tantas criaturas que veas a 9 m o menos de ti como tu bonificador por competencia. Obtienen inspiración heroica. No puedes repetirlo hasta que finalices un descanso largo.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-chispa-de-fuego-magico",
+    "slug": "chispa-de-fuego-magico",
+    "name": {
+      "es": "Chispa de fuego mágico",
+      "en": "Spellfire Spark"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nAbsorber magia. Una vez por turno, cuando recibas daño de un conjuro o efecto mágico, reduces el daño total en 1d4. No puedes hacerlo si estás incapacitado.\n\nLlama de fuego mágico. Aprendes el truco llama sagrada. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él. También puedes lanzarlo como acción adicional tantas veces como tu bonificador por competencia, y recuperas todos los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-novicio-del-guantelete",
+    "slug": "novicio-del-guantelete",
+    "name": {
+      "es": "Novicio del Guantelete",
+      "en": "Tyro of the Gauntlet"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nFirmes como uno. Cuando un efecto fuera a empujar o arrastrar a un aliado que esté a 1,5 m o menos de ti, puedes usar una reacción para impedirlo. El aliado no puede estar incapacitado.\n\nVigilante. Cuando realices la acción de preparar, la siguiente tirada de ataque contra ti antes del principio de tu siguiente turno tiene desventaja.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-rufian-zhentarim",
+    "slug": "rufian-zhentarim",
+    "name": {
+      "es": "Rufián zhentarim",
+      "en": "Zhentarim Ruffian"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nAprovechar la ocasión. Cuando tires el daño de un ataque de oportunidad, puedes tirar los dados de daño dos veces y usar cualquiera de los dos resultados.\n\nLa familia primero. Si tienes inspiración heroica al tirar iniciativa, puedes gastarla para que tú y tus aliados tengáis ventaja en esa tirada.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-lanzador-gelido",
+    "slug": "lanzador-gelido",
+    "name": {
+      "es": "Lanzador gélido",
+      "en": "Cold Caster"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nTruco. Aprendes rayo de escarcha. Si ya lo conoces, aprendes otro truco de mago a tu elección. Tu aptitud mágica para él es la característica que aumentes con esta dote.\n\nCongelación. Una vez por turno, cuando aciertes a una criatura con una tirada de ataque y le causes daño de frío, resta 1d4 a la siguiente tirada de salvación que haga antes del final de tu siguiente turno.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-marcado-por-el-dragon",
+    "slug": "marcado-por-el-dragon",
+    "name": {
+      "es": "Marcado por el dragón",
+      "en": "Dragonscarred"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Iniciado del Culto del Dragón",
+      "en": "Level 4+, Cult of the Dragon Initiate Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Constitución o Carisma, hasta un máximo de 20.\n\nResistencia al daño. Al obtener esta dote, elige ácido, frío, fuego, relámpago o veneno. Tienes resistencia a ese tipo de daño.\n\nPoder temible. Cuando causes daño a una criatura con la acción de atacar o la de magia en tu turno, puedes usar Terror de dragón, de la dote Iniciado del Culto del Dragón, como acción adicional en ese mismo turno.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-magia-del-enclave",
+    "slug": "magia-del-enclave",
+    "name": {
+      "es": "Magia del Enclave",
+      "en": "Enclave Magic"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Novato del Enclave Esmeralda",
+      "en": "Level 4+, Emerald Enclave Fledgling Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nAmigo de los animales. Tienes ventaja en las pruebas de característica de la acción de influir con las bestias.\n\nDos corazones, una mente. Siempre tienes preparado sentidos de la bestia. Puedes lanzarlo una vez sin espacio de conjuro, y así no requiere concentración; recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios. Tu aptitud mágica para él es la característica que aumentes con esta dote.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-embaucador-de-las-hadas",
+    "slug": "embaucador-de-las-hadas",
+    "name": {
+      "es": "Embaucador de las hadas",
+      "en": "Fairy Trickster"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Destreza o Carisma, hasta un máximo de 20.\n\nPaso feérico. Cuando realices la acción de destrabarse en tu turno, el terreno difícil no te cuesta movimiento adicional durante el resto del turno.\n\nGolpe desconcertante. Cuando aciertes a una criatura con una tirada de ataque, puedes intentar desconcertarla. Debe superar una tirada de salvación de Sabiduría (CD 8 más el modificador de la característica que aumentes con esta dote y tu bonificador por competencia) o tendrá desventaja en las tiradas de salvación hasta el final de tu siguiente turno. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-magia-de-genio",
+    "slug": "magia-de-genio",
+    "name": {
+      "es": "Magia de genio",
+      "en": "Genie Magic"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nMagia de los deseos. Con una acción de magia, puedes lanzar un conjuro de nivel 1 a tu elección de la lista de hechicero cuyo tiempo de lanzamiento sea una acción. No puedes repetirlo hasta que finalices un descanso largo. Tu aptitud mágica para él es la característica que aumentes con esta dote.\n\nEl conjuro se lanza como si usaras un espacio de nivel 2 cuando alcanzas el nivel 11, y de nivel 3 cuando alcanzas el nivel 17.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-trabajo-en-equipo-arpista",
+    "slug": "trabajo-en-equipo-arpista",
+    "name": {
+      "es": "Trabajo en equipo arpista",
+      "en": "Harper Teamwork"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Agente de los Arpistas",
+      "en": "Level 4+, Harper Agent Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Destreza o Carisma, hasta un máximo de 20.\n\nPalabras hirientes. Cuando realices la acción de ayudar para asistir la tirada de ataque de un aliado contra un enemigo, ese enemigo también tiene desventaja en la primera tirada de salvación que haga antes del principio de tu siguiente turno.\n\nVoluntad inspiradora. Si superas una tirada de salvación para dejar de estar asustado o paralizado, puedes elegir a un aliado que veas a 9 m o menos de ti con ese mismo estado. También termina para él.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-determinacion-senorial",
+    "slug": "determinacion-senorial",
+    "name": {
+      "es": "Determinación señorial",
+      "en": "Lordly Resolve"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Agente de la Alianza de los Señores",
+      "en": "Level 4+, Lords' Alliance Agent Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Fuerza o Carisma, hasta un máximo de 20.\n\nAbanderado de la Alianza. Como acción adicional, elige hasta tres criaturas a 18 m o menos de ti que puedan verte. Cada una puede usar inmediatamente una reacción para levantarse y dejar de estar derribada, siempre que su velocidad no sea 0.\n\nAdemás, refuerzas su determinación durante 1 minuto o hasta que quedes incapacitado. Mientras tanto, no pueden ser poseídas ni quedar asustadas o hechizadas. Si ya lo estaban, tienen ventaja en las nuevas tiradas de salvación contra ese efecto.\n\nNo puedes repetirlo hasta que finalices un descanso largo.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-tocado-por-un-mythal",
+    "slug": "tocado-por-un-mythal",
+    "name": {
+      "es": "Tocado por un mythal",
+      "en": "Mythal Touched"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nProtección del mythal. Si te acierta un ataque de conjuro o fallas una tirada de salvación contra un conjuro, puedes usar una reacción para tirar en la tabla siguiente. Si el efecto pide una tirada de salvación, la CD es 8 más el modificador de la característica que aumentes con esta dote y tu bonificador por competencia. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.\n\n• 1–2: tú y cada criatura a 4,5 m o menos de ti hacéis una tirada de salvación de Destreza. Recibís 1d8 de daño de fuerza por cada nivel del conjuro si la falláis, o la mitad si la superáis.\n• 3–7: tú y quien lanzó el conjuro tenéis un vínculo telepático durante 1 hora.\n• 8–10: la gravedad se invierte durante 1 minuto en un cilindro de 4,5 m de radio y 18 m de altura centrado en ti, como con invertir la gravedad.\n• 11–13: tú y quien lanzó el conjuro hacéis una tirada de salvación de Constitución. Quien la falle queda aturdido hasta el final de su siguiente turno.\n• 14–17: obtienes un bonificador de +2 a la CA durante 1 minuto, que puede hacer fallar el ataque de conjuro que lo activó.\n• 18–19: los objetos inflamables no mágicos a 3 m o menos de quien lanzó el conjuro que nadie más lleve puestos o encima se prenden, reciben 1d4 de daño de fuego y arden.\n• 20: el conjuro se disipa sin efecto y se pierde la acción, acción adicional o reacción usada para lanzarlo. Si se lanzó con un espacio, no se gasta.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-resistencia-de-la-orden",
+    "slug": "resistencia-de-la-orden",
+    "name": {
+      "es": "Resistencia de la Orden",
+      "en": "Order's Resilience"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Novicio del Guantelete",
+      "en": "Level 4+, Tyro of the Gauntlet Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Fuerza, Sabiduría o Carisma, hasta un máximo de 20.\n\nResurgir. Cuando estés derribado, puedes levantarte gastando solo 1,5 m de movimiento.\n\nMás fuertes juntos. Si estás a 1,5 m o menos de un aliado que no esté incapacitado, ambos tenéis ventaja en las tiradas de salvación de Fuerza. No puedes usarlo si estás incapacitado.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-comandante-del-dragon-purpura",
+    "slug": "comandante-del-dragon-purpura",
+    "name": {
+      "es": "Comandante del Dragón Púrpura",
+      "en": "Purple Dragon Commandant"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Novicio del Dragón Púrpura o competencia con armas marciales",
+      "en": "Level 4+, Purple Dragon Rook Feat or Martial Weapon Proficiency"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Fuerza o Destreza, hasta un máximo de 20.\n\nAnimar a un aliado. Como acción adicional, refuerzas a un aliado que veas a 9 m o menos de ti. Obtiene 2d6 más el modificador de la característica que aumentes con esta dote puntos de golpe temporales. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.\n\nÚltima resistencia. Tienes ventaja en las tiradas de ataque mientras estés maltrecho.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-adepto-del-fuego-magico",
+    "slug": "adepto-del-fuego-magico",
+    "name": {
+      "es": "Adepto del fuego mágico",
+      "en": "Spellfire Adept"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Chispa de fuego mágico o rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 4+, Spellfire Spark Feat or the Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nFuego mágico avivado. Una vez por turno, cuando un conjuro que lances cause daño radiante, puedes gastar hasta dos dados de golpe, tirarlos y sumar el total a una de las tiradas de daño del conjuro.\n\nFuego mágico abrasador. Cuando hagas una tirada de daño que cause daño radiante, ignora la resistencia a ese daño.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-justicia-callejera",
+    "slug": "justicia-callejera",
+    "name": {
+      "es": "Justicia callejera",
+      "en": "Street Justice"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Fuerza o Destreza, hasta un máximo de 20.\n\nLlave de cabeza. Tus aliados tienen ventaja en las tiradas de ataque contra las criaturas que tengas agarradas.\n\nNudo firme. Cuando uses una cadena, una cuerda o unos grilletes para atar a una criatura, suma tu bonificador por competencia a la CD para escapar o romperlos.\n\nTipo duro. Que una criatura tenga actitud hostil no te impone desventaja en las pruebas de Carisma (Intimidación) para influir en ella.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-tacticas-zhentarim",
+    "slug": "tacticas-zhentarim",
+    "name": {
+      "es": "Tácticas zhentarim",
+      "en": "Zhentarim Tactics"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Rufián zhentarim",
+      "en": "Level 4+, Zhentarim Ruffian Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Destreza o Carisma, hasta un máximo de 20.\n\nRepresalia. Justo después de que una criatura a 1,5 m o menos de ti te acierte con un ataque cuerpo a cuerpo, puedes hacer un ataque de oportunidad contra ella.\n\nMercenario versátil. Cuando finalices un descanso largo, elige una habilidad en la que tengas competencia. Tienes pericia en ella hasta que finalices tu siguiente descanso largo.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-de-la-sangre-derramada",
+    "slug": "don-de-la-sangre-derramada",
+    "name": {
+      "es": "Don de la sangre derramada",
+      "en": "Boon of Bloodshed"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 30.\n\nFortuna del asesino. Cuando un enemigo que puedas ver quede con 0 puntos de golpe, tienes ventaja en la siguiente tirada de ataque que hagas antes del final de tu siguiente turno.\n\nPoder del dolor. Una vez por turno, cuando hagas una tirada de ataque estando maltrecho, puedes causar al objetivo tanto daño adicional como tu bonificador por competencia, del mismo tipo que el ataque.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-de-la-salud-abundante",
+    "slug": "don-de-la-salud-abundante",
+    "name": {
+      "es": "Don de la salud abundante",
+      "en": "Boon of Bountiful Health"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 30.\n\nSalud aumentada. Cuando obtengas puntos de golpe temporales, obtienes 5 más.\n\nRecuperación superior. Cuando gastes uno o más dados de golpe para recuperar puntos de golpe, puedes usar el resultado máximo de cada dado.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-de-la-comunicacion",
+    "slug": "don-de-la-comunicacion",
+    "name": {
+      "es": "Don de la comunicación",
+      "en": "Boon of Communication"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 30.\n\nOrador astuto. No tienes desventaja en las pruebas de característica para influir en criaturas hostiles.\n\nIntérprete dotado. Entiendes el sentido literal de cualquier idioma que oigas, veas en signos o leas.\n\nComunicación mental. Obtienes telepatía con un alcance de 36 m.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-de-la-resistencia-desesperada",
+    "slug": "don-de-la-resistencia-desesperada",
+    "name": {
+      "es": "Don de la resistencia desesperada",
+      "en": "Boon of Desperate Resilience"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Fuerza o Constitución, hasta un máximo de 30.\n\nDefensa de cuerpo y mente. Mientras estés maltrecho, tienes resistencia a todos los tipos de daño excepto el de fuerza.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-del-resplandor-exquisito",
+    "slug": "don-del-resplandor-exquisito",
+    "name": {
+      "es": "Don del resplandor exquisito",
+      "en": "Boon of Exquisite Radiance"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 30.\n\nDescanso eterno. Las criaturas que reduzcas a 0 puntos de golpe no pueden convertirse en muertos vivientes.\n\nResplandor poderoso. Cuando hagas una tirada de daño que cause daño radiante, puedes usar el resultado máximo de cada dado. No puedes repetirlo hasta que finalices un descanso largo.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-de-las-formas-fluidas",
+    "slug": "don-de-las-formas-fluidas",
+    "name": {
+      "es": "Don de las formas fluidas",
+      "en": "Boon of Fluid Forms"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 30.\n\nCambiaformas. Con una acción de magia, adoptas la forma de una bestia, un humanoide o una monstruosidad de VD 10 como máximo. Obtienes tantos puntos de golpe temporales como los puntos de golpe de esa forma. Dura 1 hora, y termina antes si te quedas sin puntos de golpe temporales o usas una acción de magia para volver a tu forma.\n\nUsas el perfil de la forma elegida, pero conservas tu tipo de criatura, alineamiento, personalidad, Inteligencia, Sabiduría, Carisma, puntos de golpe, dados de golpe, competencias y capacidad de comunicarte, además de Lanzamiento de conjuros o Magia del pacto si los tienes. Al transformarte decides si tu equipo cae al suelo o se adapta a la nueva forma.\n\nNo puedes repetirlo hasta que finalices un descanso largo.\n\nTransformación robusta. Los puntos de golpe temporales que obtienes al cambiar de forma aumentan en 20.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-del-favor-de-la-fortuna",
+    "slug": "don-del-favor-de-la-fortuna",
+    "name": {
+      "es": "Don del favor de la fortuna",
+      "en": "Boon of Fortune's Favor"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 30.\n\nRepetir salvación. Cuando falles una tirada de salvación, puedes repetirla, pero debes usar el nuevo resultado. No puedes volver a hacerlo hasta el principio de tu siguiente turno.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-de-la-maestria-con-el-veneno",
+    "slug": "don-de-la-maestria-con-el-veneno",
+    "name": {
+      "es": "Don de la maestría con el veneno",
+      "en": "Boon of Poison Mastery"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 30.\n\nAntitóxico. Tienes inmunidad al daño de veneno y al estado de envenenado.\n\nEnvenenador perfecto. Una vez por turno, cuando tires el daño de veneno que causan tu ataque, conjuro o rasgo, puedes usar el resultado máximo de cada dado.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-del-jolgorio",
+    "slug": "don-del-jolgorio",
+    "name": {
+      "es": "Don del jolgorio",
+      "en": "Boon of Revelry"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 30.\n\nInspirar el baile. Siempre tienes preparado baile irresistible de otto. Puedes lanzarlo una vez sin espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios. No requiere componentes, y recibir daño no rompe tu concentración en él.\n\nA cantar. Mientras una criatura que falló su salvación esté hechizada por ese conjuro, no puede lanzar conjuros con componentes verbales y canta tonterías alegres, si puede cantar.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-del-terror",
+    "slug": "don-del-terror",
+    "name": {
+      "es": "Don del terror",
+      "en": "Boon of Terror"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Carisma, hasta un máximo de 30.\n\nIntrépido. Tienes inmunidad al estado de asustado.\n\n¡Huid, insensatos! Cuando una criatura asustada empiece su turno a 18 m o menos de ti, puedes usar una reacción para avivar su terror, si la ves y no está tras cobertura completa. Debe superar una tirada de salvación de Sabiduría (CD 8 más tu modificador por Carisma y tu bonificador por competencia) o dedicará su turno a alejarse de ti por el medio más rápido. No puedes repetirlo hasta que finalices un descanso corto o largo.\n\nIntimidante. Obtienes competencia en Intimidación, si no la tenías, y pericia en ella.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-del-sol-brillante",
+    "slug": "don-del-sol-brillante",
+    "name": {
+      "es": "Don del sol brillante",
+      "en": "Boon of the Bright Sun"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Constitución, Sabiduría o Carisma, hasta un máximo de 30.\n\nPresencia diurna. Como acción adicional, irradias una emanación de 9 m de luz brillante, que es luz solar. Si parte de ella se solapa con oscuridad creada por un conjuro, ese conjuro se disipa. Dura hasta que la apagues (no requiere acción), mueras o quedes incapacitado.\n\nLuz fortalecedora. Con la presencia activa, al principio de cada uno de tus turnos, tú y los aliados que veas dentro de ella obtenéis 10 puntos de golpe temporales.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-de-la-tormenta-furiosa",
+    "slug": "don-de-la-tormenta-furiosa",
+    "name": {
+      "es": "Don de la tormenta furiosa",
+      "en": "Boon of the Furious Storm"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 19+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 30.\n\nOjo de la tormenta. Tienes resistencia al daño de relámpago y de trueno. Mientras estés maltrecho, tienes inmunidad a ambos.\n\nFuerza de la tormenta. Las criaturas tienen desventaja en las tiradas de salvación contra tus conjuros que causan daño de relámpago o de trueno.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "feat-don-del-bebedor-de-almas",
+    "slug": "don-del-bebedor-de-almas",
+    "name": {
+      "es": "Don del bebedor de almas",
+      "en": "Boon of the Soul Drinker"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 30.\n\nResistencia de la tumba. Tienes resistencia al daño de frío y al necrótico.\n\nAbsorber vida. Cuando un enemigo a 36 m o menos de ti quede con 0 puntos de golpe, puedes usar una reacción para recuperar 50 puntos de golpe. No puedes repetirlo hasta que finalices un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "heroes"
   }
 ]

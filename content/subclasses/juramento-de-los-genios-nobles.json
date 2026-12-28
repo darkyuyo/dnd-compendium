@@ -1,0 +1,86 @@
+{
+  "id": "subclass-juramento-de-los-genios-nobles",
+  "slug": "juramento-de-los-genios-nobles",
+  "name": {
+    "es": "Juramento de los Genios Nobles",
+    "en": "Oath of the Noble Genies"
+  },
+  "classSlug": "paladin",
+  "className": {
+    "es": "Paladín",
+    "en": "Paladin"
+  },
+  "description": {
+    "es": "Blande el esplendor elemental de los genios.\n\nLos paladines de este juramento veneran las fuerzas de los Planos Elementales y obtienen poder de los cuatro tipos de genio: los dao de la tierra, los djinn del aire, los efreet del fuego y los marid del agua. En Faerûn, muchos proceden de Calimshan. Comparten estos principios:\n\n• Siembra las semillas de la creación entre las cenizas de la destrucción.\n• Guía con esplendor y elegancia.\n• Respeta los elementos y teme su ira.",
+    "en": "Brandish the elemental splendor of genies"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Castigo elemental",
+        "en": "Elemental Smite"
+      },
+      "description": {
+        "es": "Justo después de lanzar castigo divino, puedes gastar un uso de Canalizar divinidad para invocar uno de estos efectos.\n\nPresa del dao. La tierra se alza alrededor del objetivo del castigo, que queda agarrado (CD para escapar igual a tu CD de salvación de conjuros). Mientras esté agarrado, también está apresado.\n\nHuida del djinni. Te teletransportas a un espacio libre que veas a 9 m o menos de ti y adoptas una forma semiincorpórea hasta el final de tu siguiente turno. Mientras tanto, tienes resistencia al daño contundente, cortante y perforante, e inmunidad a los estados de agarrado, apresado y derribado.\n\nFuria del efreeti. El objetivo recibe 2d4 de daño de fuego adicional, y el fuego salta a otra criatura que veas a 9 m o menos de ti, que también recibe 2d4 de daño de fuego.\n\nOleada del marid. El objetivo y cada criatura que elijas en una emanación de 3 m que se origina en ti hacen una tirada de salvación de Fuerza contra tu CD de conjuros. Quien la falle es empujado 4,5 m en línea recta y queda derribado.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros de los genios",
+        "en": "Genie Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de paladín de la lista, a partir de entonces siempre tienes preparados esos conjuros:\n\n• Nivel 3: Orbe cromático, Elementalismo, Castigo atronador\n• Nivel 5: Imagen múltiple, Fuerza fantasmal\n• Nivel 9: Volar, Forma gaseosa\n• Nivel 13: Conjurar elementales menores, Invocar elemental\n• Nivel 17: Castigo desterrador, Contactar con otro plano",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Esplendor del genio",
+        "en": "Genie's Splendor"
+      },
+      "description": {
+        "es": "Cuando no lleves armadura, tu clase de armadura base es 10 más tus modificadores por Destreza y Constitución. Puedes usar un escudo sin perder este beneficio.\n\nTambién obtienes competencia en una de estas habilidades: Acrobacias, Interpretación, Intimidación o Persuasión.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Aura de protección elemental",
+        "en": "Aura of Elemental Shielding"
+      },
+      "description": {
+        "es": "Elige ácido, frío, fuego, relámpago o trueno. Tú y tus aliados tenéis resistencia a ese tipo de daño mientras estéis en tu Aura de protección.\n\nAl principio de cada uno de tus turnos, puedes cambiarlo por otro de la lista (no requiere acción).",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Réplica elemental",
+        "en": "Elemental Rebuke"
+      },
+      "description": {
+        "es": "Cuando te acierte una tirada de ataque, puedes usar una reacción para reducir a la mitad el daño que recibes (redondeando hacia abajo) y obligar al atacante a hacer una tirada de salvación de Destreza contra tu CD de conjuros. Recibe 2d10 más tu modificador por Carisma de daño de ácido, frío, fuego, relámpago o trueno, a tu elección, si la falla, o la mitad si la supera.\n\nPuedes usarlo tantas veces como tu modificador por Carisma (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 20,
+      "name": {
+        "es": "Heredero noble",
+        "en": "Noble Scion"
+      },
+      "description": {
+        "es": "Como acción adicional, obtienes estos beneficios durante 10 minutos o hasta que les pongas fin (no requiere acción). No puedes repetirlo hasta que finalices un descanso largo, pero también recuperas el uso si gastas un espacio de conjuro de nivel 5 (no requiere acción).\n\nVuelo. Tienes una velocidad volando de 18 m y puedes levitar.\n\nDeseo menor. Cuando tú o un aliado en tu Aura de protección falléis una prueba con d20, puedes usar una reacción para convertirla en un éxito.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "heroes"
+}

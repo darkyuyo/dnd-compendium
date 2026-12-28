@@ -1,0 +1,86 @@
+{
+  "id": "subclass-abanderado",
+  "slug": "abanderado",
+  "name": {
+    "es": "Abanderado",
+    "en": "Banneret"
+  },
+  "classSlug": "guerrero",
+  "className": {
+    "es": "Guerrero",
+    "en": "Fighter"
+  },
+  "description": {
+    "es": "Anima a otros héroes con tu liderazgo.\n\nLos abanderados son modelos de valor que protegen a los inocentes y reúnen a otros aventureros en torno a causas justas. Muchos son caballeros de Cormyr, las Marcas Argénteas, Damara o Chessenta que viajan como caballeros errantes. En solitario son guerreros hábiles; al frente de un grupo, convierten a cualquier milicia mal equipada en una fuerza temible.",
+    "en": "Rally fellow heroes with inspiring leadership"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Enviado caballeresco",
+        "en": "Knightly Envoy"
+      },
+      "description": {
+        "es": "Comprensión. Puedes lanzar entender idiomas, pero solo como ritual. Carisma es tu aptitud mágica para él.\n\nPolíglota. Aprendes un idioma a tu elección. Cuando finalices un descanso largo, puedes cambiarlo por otro que hayas oído, leído o visto en signos en las últimas 24 horas.\n\nBuen orador. Obtienes competencia en una de estas habilidades: Interpretación, Intimidación, Perspicacia o Persuasión.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Recuperación en grupo",
+        "en": "Group Recovery"
+      },
+      "description": {
+        "es": "Cuando uses Tomar aliento para recuperar puntos de golpe, puedes elegir a tantos aliados en una emanación de 9 m que se origina en ti como tu modificador por Carisma (mínimo uno). Cada uno recupera 1d4 más tu nivel de guerrero puntos de golpe.\n\nNo puedes repetirlo hasta que finalices un descanso corto o largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Tácticas de equipo",
+        "en": "Team Tactics"
+      },
+      "description": {
+        "es": "Cuando uses Recuperación en grupo, cada aliado elegido tiene ventaja en las pruebas con d20 hasta el principio de tu siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Oleada inspiradora",
+        "en": "Rallying Surge"
+      },
+      "description": {
+        "es": "Cuando uses Acción súbita, puedes elegir a tantos aliados en una emanación de 9 m que se origina en ti como tu modificador por Carisma (mínimo uno). Cada uno puede usar al momento una reacción para una de estas opciones.\n\nAtacar. Hace un ataque con un arma o un ataque sin armas.\n\nMoverse. Se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Resistencia compartida",
+        "en": "Shared Resilience"
+      },
+      "description": {
+        "es": "Cuando un aliado que veas a 18 m o menos de ti falle una tirada de salvación, puedes usar una reacción y gastar un uso de Indómito. El aliado repite la tirada con un bonificador igual a tu nivel de guerrero y debe usar el nuevo resultado.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Comandante inspirador",
+        "en": "Inspiring Commander"
+      },
+      "description": {
+        "es": "Ánimo reforzado. La zona de Recuperación en grupo y de Oleada inspiradora pasa a ser una emanación de 18 m.\n\nValentía inquebrantable. Tienes inmunidad a los estados de asustado y hechizado.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "heroes"
+}

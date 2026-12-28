@@ -1,0 +1,75 @@
+{
+  "id": "subclass-vastago-de-los-tres",
+  "slug": "vastago-de-los-tres",
+  "name": {
+    "es": "Vástago de los Tres",
+    "en": "Scion of the Three"
+  },
+  "classSlug": "picaro",
+  "className": {
+    "es": "Pícaro",
+    "en": "Rogue"
+  },
+  "description": {
+    "es": "Conviértete en un macabro agente de la maldad.\n\nLos vástagos obtienen su poder de los Tres Muertos: Bane, dios de la tiranía; Bhaal, dios del asesinato, y Myrkul, dios de la muerte. Unos los sirven con devoción y otros cargan con una maldición. Abundan en Puerta de Baldur, donde los tres dioses vivieron como mortales.",
+    "en": "Become a gruesome agent of malice"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Sed de sangre",
+        "en": "Bloodthirst"
+      },
+      "description": {
+        "es": "Cuando un enemigo que veas a 9 m o menos de ti reciba daño y quede maltrecho, pero no caiga, puedes usar una reacción para teletransportarte a un espacio libre que veas a 1,5 m o menos de él. Después puedes hacer un ataque cuerpo a cuerpo.\n\nPuedes usarlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Lealtad terrible",
+        "en": "Dread Allegiance"
+      },
+      "description": {
+        "es": "Elige a uno de los Tres Muertos. Obtienes resistencia a un tipo de daño y puedes lanzar un truco, con Inteligencia como aptitud mágica. Cuando finalices un descanso largo, puedes cambiar de elección.\n\n• Bane: daño psíquico y ilusión menor.\n• Bhaal: daño de veneno y guardia de cuchillas.\n• Myrkul: daño necrótico y toque helado.",
+        "en": ""
+      }
+    },
+    {
+      "level": 9,
+      "name": {
+        "es": "Infundir miedo",
+        "en": "Strike Fear"
+      },
+      "description": {
+        "es": "Obtienes esta opción de Golpe astuto.\n\nAterrorizar (coste: 1d6). El objetivo debe superar una tirada de salvación de Sabiduría o quedará asustado durante 1 minuto. Mientras lo esté, tienes ventaja en las tiradas de ataque contra él. Repite la salvación al final de cada uno de sus turnos y pone fin al efecto si la supera.",
+        "en": ""
+      }
+    },
+    {
+      "level": 13,
+      "name": {
+        "es": "Aura de malevolencia",
+        "en": "Aura of Malevolence"
+      },
+      "description": {
+        "es": "Cuando uses Sed de sangre y te teletransportes, cada criatura que elijas a 3 m o menos del espacio que dejas o de tu destino (tú decides) recibe tanto daño como tu modificador por Inteligencia. Es del tipo al que te da resistencia Lealtad terrible. El daño de este rasgo ignora la resistencia.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Encarnación del terror",
+        "en": "Dread Incarnate"
+      },
+      "description": {
+        "es": "Degollador. Recuperas un uso gastado de Sed de sangre cuando finalizas un descanso corto.\n\nIntención asesina. Cuando tires el daño de tu Ataque furtivo, puedes tratar los resultados de 1 o 2 en los dados como un 3.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "heroes"
+}

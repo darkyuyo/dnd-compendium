@@ -39,7 +39,7 @@ def src(name):
 
 
 def replace(name, new, key=None):
-    old = [x for x in eb.load(name) if x["source"] != "arcana"]
+    old = [x for x in eb.load(name) if x["source"] != SRC["source"]]
     slugs = [x["slug"] for x in old + new]
     assert len(set(slugs)) == len(slugs), [s for s in slugs if slugs.count(s) > 1]
     eb.save(name, sorted(old + new, key=key) if key else old + new)
@@ -60,7 +60,7 @@ def add_spells():
             body = body[:up.start()] + "//Con un espacio de conjuro de nivel superior. " + up[1]
         out.append({"id": "spell-" + slug, "slug": slug, "name": loc(es, en), "level": int(lv), "school": loc(school, SCHOOL[school]), "castingTime": loc(cast, EN[cast]),
                     "range": loc(rng, EN[rng]), "components": comp, "duration": loc(dur, EN[dur]), "description": loc(body), "classes": classes.split(), **SRC})
-    eb.spells = [s for s in eb.load("spells.json") if s["source"] != "arcana"] + out
+    eb.spells = [s for s in eb.load("spells.json") if s["source"] != SRC["source"]] + out
     eb.names()
     for s in out:
         s["description"]["es"] = text(s["description"]["es"].replace("@aliado", ALLY))
@@ -74,9 +74,9 @@ def monk():
 
 
 def feature_body(t):
-    m = re.match(r"@spells clérigo ([\d ]+): (.+)$", t)
+    m = re.match(r"@spells (\w+) ([\d ]+): (.+)$", t)
     if m:
-        return "Al alcanzar cada nivel de clérigo de la lista, a partir de entonces siempre tienes preparados esos conjuros:\n\n" + eb.levels(m[2], [int(x) for x in m[1].split()])
+        return f"Al alcanzar cada nivel de {m[1]} de la lista, a partir de entonces siempre tienes preparados esos conjuros:\n\n" + eb.levels(m[3], [int(x) for x in m[2].split()])
     m = re.match(r"@savant (.+)$", t)
     if m:
         return (f"Elige dos conjuros de mago de la escuela de {m[1]}, de nivel 2 como máximo, y añádelos gratis a tu libro de conjuros.\n\n"
@@ -99,7 +99,7 @@ def add_subclasses():
             fs.append({"level": int(lv), "name": loc(fes, fen), "description": loc(feature_body(t))})
         path = os.path.join(ROOT, f"subclasses/{slug}.json")
         if os.path.exists(path):
-            assert json.load(open(path, encoding="utf8"))["source"] == "arcana", slug
+            assert json.load(open(path, encoding="utf8"))["source"] == SRC["source"], slug
         eb.save(f"subclasses/{slug}.json", {"id": "subclass-" + slug, "slug": slug, "name": loc(es, en), "classSlug": cls, "className": loc(*CLASS[cls]),
                                             "description": loc(text(intro), tag), "features": fs, **SRC})
         n += 1
@@ -130,7 +130,7 @@ def add_feats():
         cap = 30 if cat == "D" else 20
         asi = {"3": f"Mejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de {cap}.//",
                "1": f"Mejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de {cap}.//",
-               "DC": f"Mejora de característica. Aumenta en 1 tu Destreza o Constitución, hasta un máximo de {cap}.//", "": ""}[inc]
+               "DC": f"Mejora de característica. Aumenta en 1 tu Destreza o Constitución, hasta un máximo de {cap}.//", "": ""}.get(inc, f"Mejora de característica. Aumenta en 1 tu {inc}, hasta un máximo de {cap}.//")
         if cat != "E":
             body = "Obtienes los siguientes beneficios.//" + asi + body
         f = {"id": "feat-" + slug, "slug": slug, "name": loc(es, en), "category": loc(*CAT[cat])}

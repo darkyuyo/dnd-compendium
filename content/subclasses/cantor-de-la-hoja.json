@@ -1,0 +1,75 @@
+{
+  "id": "subclass-cantor-de-la-hoja",
+  "slug": "cantor-de-la-hoja",
+  "name": {
+    "es": "Cantor de la Hoja",
+    "en": "Bladesinger"
+  },
+  "classSlug": "mago",
+  "className": {
+    "es": "Mago",
+    "en": "Wizard"
+  },
+  "description": {
+    "es": "Combina el arma y la magia con elegancia.\n\nLos cantores de la hoja dominan una tradición élfica que une magia, esgrima y danza. En combate se mueven con maniobras elegantes que desvían los golpes y canalizan la magia en ataques devastadores. La mayoría procede de antiguos reinos élficos, como Myth Drannor, o de pueblos que comparten tierra e historia con ellos.",
+    "en": "Wield weapon and wizardry in elegant tandem"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Canción de la hoja",
+        "en": "Bladesong"
+      },
+      "description": {
+        "es": "Como acción adicional, invocas la Canción de la hoja, siempre que no lleves armadura ni uses un escudo. Dura 1 minuto y termina antes si quedas incapacitado, te pones una armadura o un escudo, o usas las dos manos para atacar con un arma. Puedes ponerle fin en cualquier momento (no requiere acción).\n\nPuedes invocarla tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo. También recuperas un uso cuando utilizas Recuperación arcana. Mientras está activa, obtienes estos beneficios.\n\nAgilidad. Sumas a tu CA tu modificador por Inteligencia (mínimo +1), tu velocidad aumenta en 3 m y tienes ventaja en las pruebas de Destreza (Acrobacias).\n\nEsgrima. Cuando ataques con un arma con la que tengas competencia, puedes usar tu modificador por Inteligencia en las tiradas de ataque y daño, en vez de Fuerza o Destreza.\n\nConcentración. Cuando hagas una tirada de salvación de Constitución para mantener la concentración, puedes sumar tu modificador por Inteligencia al total.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Formación en guerra y canción",
+        "en": "Training in War and Song"
+      },
+      "description": {
+        "es": "Obtienes competencia con todas las armas marciales cuerpo a cuerpo que no tengan la propiedad a dos manos ni pesada. Puedes usar un arma cuerpo a cuerpo con la que tengas competencia como canalizador mágico para tus conjuros de mago.\n\nTambién obtienes competencia en una de estas habilidades: Acrobacias, Atletismo, Interpretación o Persuasión.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Ataque adicional",
+        "en": "Extra Attack"
+      },
+      "description": {
+        "es": "Puedes atacar dos veces en lugar de una cuando realices la acción de atacar en tu turno. Además, puedes sustituir uno de esos ataques por el lanzamiento de uno de tus trucos de mago cuyo tiempo de lanzamiento sea una acción.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Canción de defensa",
+        "en": "Song of Defense"
+      },
+      "description": {
+        "es": "Cuando recibas daño con la Canción de la hoja activa, puedes usar una reacción y gastar un espacio de conjuro para reducir ese daño en cinco veces el nivel del espacio.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Canción de victoria",
+        "en": "Song of Victory"
+      },
+      "description": {
+        "es": "Después de lanzar un conjuro cuyo tiempo de lanzamiento sea una acción, puedes hacer un ataque con un arma como acción adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "heroes"
+}

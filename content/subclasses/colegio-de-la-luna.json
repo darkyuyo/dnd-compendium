@@ -1,0 +1,64 @@
+{
+  "id": "subclass-colegio-de-la-luna",
+  "slug": "colegio-de-la-luna",
+  "name": {
+    "es": "Colegio de la Luna",
+    "en": "College of the Moon"
+  },
+  "classSlug": "bardo",
+  "className": {
+    "es": "Bardo",
+    "en": "Bard"
+  },
+  "description": {
+    "es": "Inspira a tus aliados con relatos primigenios.\n\nEl Colegio de la Luna nació en los antiguos círculos druídicos de las islas Moonshae, que confiaron a los primeros bardos de esta tradición la historia de las islas y de su gente. Sus miembros usan la magia feérica y el poder de los pozos lunares para apoyar a sus aliados, proteger la naturaleza e inspirar sus obras.",
+    "en": "Inspire allies with primal tales"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Inspiración de la luna",
+        "en": "Moon's Inspiration"
+      },
+      "description": {
+        "es": "Eclipse inspirado. Cuando uses una acción adicional para dar a una criatura un dado de Inspiración bárdica, como parte de ella puedes volverte invisible y teletransportarte hasta 9 m a un espacio libre que puedas ver. La invisibilidad dura hasta el principio de tu siguiente turno y termina antes, justo después de que hagas una tirada de ataque, causes daño o lances un conjuro.\n\nVitalidad lunar. Una vez por turno, cuando devuelvas puntos de golpe a una criatura con un conjuro, puedes gastar un dado de Inspiración bárdica, tirarlo y sumar el resultado a los puntos de golpe recuperados. La velocidad de esa criatura aumenta además en 3 m hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Saber primigenio",
+        "en": "Primal Lore"
+      },
+      "description": {
+        "es": "Aprendes druídico y un truco de la lista de druida. Para ti cuenta como conjuro de bardo, pero no como uno de tus trucos conocidos. Cada vez que subas un nivel de bardo, puedes cambiarlo por otro truco de druida.\n\nAdemás, obtienes competencia en una de estas habilidades a tu elección: Medicina, Naturaleza, Percepción, Perspicacia, Supervivencia o Trato con animales.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Bendición de la luz lunar",
+        "en": "Blessing of Moonlight"
+      },
+      "description": {
+        "es": "Siempre tienes preparado rayo de luna. Al lanzarlo, puedes modificarlo para brillar mientras dure. Emites luz tenue en un radio de 1,5 m y, cada vez que una criatura falle su tirada de salvación contra ese conjuro, otra criatura que elijas y veas a 18 m o menos de ti recupera 2d4 puntos de golpe.\n\nUna vez modificado un lanzamiento, no puedes repetirlo hasta que finalices un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Esplendor del anochecer",
+        "en": "Eventide's Splendor"
+      },
+      "description": {
+        "es": "Tu Inspiración de la luna mejora.\n\nSombra de la luna nueva. Cuando uses Eclipse inspirado, la criatura que recibe el dado también puede volverse invisible y usar al momento una reacción para teletransportarse hasta 9 m a un espacio libre que pueda ver. Sigue invisible hasta el principio de su siguiente turno.\n\nVigor de la luna llena. Cuando uses Vitalidad lunar, puedes tirar 1d6 y usar ese resultado en vez de gastar un dado de Inspiración bárdica.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "heroes"
+}

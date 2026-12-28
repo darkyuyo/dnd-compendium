@@ -1,0 +1,86 @@
+{
+  "id": "subclass-caminante-invernal",
+  "slug": "caminante-invernal",
+  "name": {
+    "es": "Caminante Invernal",
+    "en": "Winter Walker"
+  },
+  "classSlug": "explorador",
+  "className": {
+    "es": "Explorador",
+    "en": "Ranger"
+  },
+  "description": {
+    "es": "Resiste los horrores de los yermos helados.\n\nLos caminantes invernales se forman en lugares como el Valle del Viento Helado. Cazan a los monstruos del hielo hasta volverse casi tan temibles como ellos. En Diez Ciudades se dice que su poder viene del trato con entidades malignas; muchos nómadas reghed creen que es una maldición de los espíritus de la naturaleza.",
+    "en": "Withstand the horrors of frigid wastelands"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Explorador gélido",
+        "en": "Frigid Explorer"
+      },
+      "description": {
+        "es": "Frío penetrante. El daño de tus ataques con armas, tus conjuros de explorador y tus rasgos de explorador ignora la resistencia al daño de frío.\n\nResistencia a la escarcha. Tienes resistencia al daño de frío.\n\nGolpes polares. Cuando aciertes a una criatura con una tirada de ataque con un arma, puedes causarle 1d4 de daño de frío adicional, que solo puede recibir una vez por turno. El daño aumenta a 1d6 en el nivel 11 de explorador.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Escarcha del cazador",
+        "en": "Hunter's Rime"
+      },
+      "description": {
+        "es": "Cuando lances marca del cazador, obtienes 1d10 más tu nivel de explorador puntos de golpe temporales.\n\nAdemás, la criatura marcada no puede realizar la acción de destrabarse.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del caminante invernal",
+        "en": "Winter Walker Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de explorador de la lista, a partir de entonces siempre tienes preparados esos conjuros:\n\n• Nivel 3: Cuchillo de hielo\n• Nivel 5: Inmovilizar persona\n• Nivel 9: Levantar maldición\n• Nivel 13: Tormenta de hielo\n• Nivel 17: Cono de frío",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Alma fortalecedora",
+        "en": "Fortifying Soul"
+      },
+      "description": {
+        "es": "Con una acción de magia, elige a tantas criaturas que veas como tu modificador por Sabiduría (mínimo una). Cada una recupera 1d10 más tu nivel de explorador puntos de golpe y tiene ventaja durante 1 hora en las tiradas de salvación para evitar o terminar el estado de asustado.\n\nNo puedes repetirlo hasta que finalices un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Represalia escalofriante",
+        "en": "Chilling Retribution"
+      },
+      "description": {
+        "es": "Cuando una criatura te acierte con una tirada de ataque, puedes usar una reacción para obligarla a hacer una tirada de salvación de Sabiduría contra tu CD de conjuros. Si la falla, queda aturdida hasta el final de tu siguiente turno y, mientras tanto, su velocidad es 0.\n\nPuedes usarlo tantas veces como tu modificador por Sabiduría (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Espectro helado",
+        "en": "Frozen Haunt"
+      },
+      "description": {
+        "es": "Cuando lances marca del cazador, puedes adoptar una forma fantasmal y nevada que dura hasta que termine el conjuro. No puedes repetirlo hasta que finalices un descanso largo, salvo que gastes un espacio de conjuro de nivel 4 o más (no requiere acción).\n\nAlma helada. Tienes inmunidad al daño de frío. Al adoptar la forma y al principio de cada uno de tus turnos posteriores, cada criatura que elijas en una emanación de 4,5 m que se origina en ti recibe 2d4 de daño de frío.\n\nParcialmente incorpóreo. Tienes inmunidad a los estados de agarrado, apresado y derribado. Puedes atravesar criaturas y objetos como si fueran terreno difícil, pero recibes 1d10 de daño de fuerza si terminas tu turno dentro de uno. Si la forma termina mientras estás dentro, te desplazas al espacio libre más cercano.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "heroes"
+}
