@@ -947,6 +947,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-anillo-del-aventurero",
+    "slug": "anillo-del-aventurero",
+    "name": {
+      "es": "Anillo del aventurero",
+      "en": "Adventurer's Ring"
+    },
+    "category": "ring",
+    "type": {
+      "es": "Anillo, común",
+      "en": "Ring, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Mientras la tapa de este anillo está abierta, produce una llama que no da calor ni consume combustible. Emite luz brillante en un radio de 6 m y luz tenue 6 m más allá. Puedes cerrar la tapa para apagarla, o volver a abrirla, como acción adicional.\n\nEn Aurora's Whole Realms Catalog cuesta 250 po.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
     "id": "magic-anillo-del-carnero",
     "slug": "anillo-del-carnero",
     "name": {
@@ -8048,6 +8070,28 @@
       "en": "This item symbolizes unrepentant evil. A creature that isn’t a Fiend or an Undead that touches the talisman takes 8d6 Necrotic damage and takes the damage again each time it ends its turn holding or carrying the talisman.\n\nHoly Symbol. You can use the talisman as a Holy Symbol. You gain a +2 bonus to spell attack rolls while you wear or hold it.\n\nUltimate End. The talisman has 6 charges. While wearing or holding the talisman, you can take a Magic action to expend 1 charge and target one creature you can see on the ground within 120 feet of yourself. A flaming fissure opens under the target, and the target makes a DC 20 Dexterity saving throw. If the target is a Celestial, it has Disadvantage on the save. On a failed save, the target falls into the fissure and is destroyed, leaving no remains. On a successful save, the target isn’t cast into the fissure but takes 4d6 Psychic damage from the ordeal. In either case, the fissure then closes, leaving no trace of its existence. When you expend the last charge, the talisman dissolves into foul-smelling slime and is destroyed."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-tatuaje-de-conjuro-thayano",
+    "slug": "tatuaje-de-conjuro-thayano",
+    "name": {
+      "es": "Tatuaje de conjuro thayano",
+      "en": "Thayan Spell Tattoo"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente (requiere sintonización)",
+      "en": "Wondrous Item, Uncommon (Requires Attunement)"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Guarda la esencia de un conjuro de nivel 1 a 3, elegido por quien lo creó.\n\n• Mientras lo llevas en el cuerpo, siempre tienes preparado ese conjuro y puedes lanzarlo con tus espacios del nivel adecuado. Usas tu aptitud mágica si tienes Lanzamiento de conjuros o Magia del pacto; si no, la CD de salvación es 15 y el bonificador de ataque, +5.\n\n• También puedes lanzarlo una vez sin espacio de conjuro ni componentes. Si lo haces, el tatuaje desaparece. También desaparece si termina la sintonización.\n\nSolo los Magos Rojos saben hacerlos: hace falta un renombre de 50 o más con ellos, competencia en Conocimiento arcano y con suministros de calígrafo, y tener el conjuro preparado cada día. Cuesta y tarda lo mismo que un pergamino de conjuro del mismo nivel.",
+      "en": ""
+    },
+    "source": "heroes"
   },
   {
     "id": "magic-tejedor-de-suenos",

@@ -162,6 +162,8 @@ const SOURCE_ICONS = {
   faerun: "M8 1l1.6 5.4L15 8l-5.4 1.6L8 15l-1.6-5.4L1 8l5.4-1.6L8 1Z",
   // open spellbook
   arcana: "M1 3c2.5-.8 4.7-.5 6.4.7v9.6C5.7 12.2 3.5 11.9 1 12.7V3Zm14 0c-2.5-.8-4.7-.5-6.4.7v9.6c1.7-1.1 3.9-1.4 6.4-.6V3Z",
+  // banner with a star
+  heroes: "M3 1h10v14l-5-3.5L3 15V1Zm5 2.2-.9 2.2-2.3.2 1.7 1.5L6 9.4l2-1.2 2 1.2-.5-2.3 1.7-1.5-2.3-.2L8 3.2Z",
 } as const;
 
 /** Banner on detail pages for supplement content (Ravenloft, Multiverso…). */

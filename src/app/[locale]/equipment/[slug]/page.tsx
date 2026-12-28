@@ -2,8 +2,9 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getEquipmentBySlug } from "@/lib/content";
 import { t } from "@/lib/localized";
+import { sourceNotice } from "@/lib/sources";
 import type { Locale } from "@/i18n/routing";
-import { DetailPage, StatGrid } from "@/components/ui";
+import { DetailPage, SourceNotice, StatGrid } from "@/components/ui";
 import { RichText } from "@/components/RichText";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -24,6 +25,7 @@ export default async function EquipmentDetailPage({ params }: Props) {
       title={t(item.name, locale)}
       subtitle={t(item.category, locale)}
     >
+      <SourceNotice source={item.source} text={sourceNotice(messages, item.source)} />
       <StatGrid
         items={[
           { label: messages("equipment.cost"), value: item.cost },

@@ -27,7 +27,7 @@ ABIL = {"Fue": ("Fuerza", "Strength"), "Des": ("Destreza", "Dexterity"), "Con": 
 SKILL = {"Historia": "History", "Intimidación": "Intimidation", "Supervivencia": "Survival", "Investigación": "Investigation", "Persuasión": "Persuasion",
          "Juego de manos": "Sleight of Hand", "Percepción": "Perception", "Perspicacia": "Insight", "Medicina": "Medicine", "Sigilo": "Stealth",
          "Conocimiento arcano": "Arcana", "Acrobacias": "Acrobatics", "Naturaleza": "Nature", "Atletismo": "Athletics", "Engaño": "Deception",
-         "Interpretación": "Performance", "Trato con animales": "Animal Handling"}
+         "Interpretación": "Performance", "Trato con animales": "Animal Handling", "Religión": "Religion"}
 TOOL = {"dis": ("Útiles para disfrazarse", "Disguise Kit"), "car": ("Herramientas de cartógrafo", "Cartographer's Tools"),
         "art": ("Elige un tipo de herramientas de artesano", "Choose one kind of Artisan's Tools"), "jue": ("Elige un tipo de juego", "Choose one kind of Gaming Set"),
         "coc": ("Útiles de cocinero", "Cook's Utensils"), "her": ("Útiles de herborista", "Herbalism Kit"), "lad": ("Herramientas de ladrón", "Thieves' Tools"),
@@ -112,7 +112,7 @@ Perfil del homúnculo
     todo = {n.strip().lower() for n in re.split(r",\s+", ARTIFICER)}
     for s in spells:
         n = s["name"]["en"].replace("’", "'").lower()
-        if s["source"] == "arcana":  # scripts/arcana sets the classes of its own spells
+        if s["source"] in ("arcana", "heroes"):  # those scripts set the classes of their own spells
             continue
         s["classes"] = [c for c in s["classes"] if c != "artificer"] + (["artificer"] if n in todo else [])
         todo.discard(n)

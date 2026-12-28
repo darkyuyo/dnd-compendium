@@ -66,5 +66,13 @@
   {"slug": "conjurador", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 20, "box": [0.561, 0.034, 0.91, 0.675], "width": 900},
   {"slug": "encantador", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 21, "box": [0.092, 0.08, 0.449, 0.715], "width": 900},
   {"slug": "nigromante", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 22, "box": [0.092, 0.167, 0.449, 0.748], "width": 900},
-  {"slug": "transmutador", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 24, "box": [0.553, 0.034, 0.91, 0.651], "width": 900}
+  {"slug": "transmutador", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 24, "box": [0.553, 0.034, 0.91, 0.651], "width": 900},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "colegio-de-la-luna", "page": 20, "width": 700, "box": [0.53, 0.05, 0.9, 0.9]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "dominio-del-conocimiento", "page": 21, "width": 700, "box": [0.08, 0.05, 0.45, 0.885]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "abanderado", "page": 22, "width": 700, "box": [0.53, 0.05, 0.92, 0.9]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "juramento-de-los-genios-nobles", "page": 23, "width": 700, "box": [0.07, 0.05, 0.45, 0.9]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "caminante-invernal", "page": 25, "width": 700, "box": [0.07, 0.05, 0.46, 0.88]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "vastago-de-los-tres", "page": 26, "width": 700, "box": [0.53, 0.05, 0.9, 0.93]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "hechiceria-del-fuego-magico", "page": 27, "width": 700, "box": [0.07, 0.05, 0.45, 0.9]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "cantor-de-la-hoja", "page": 29, "width": 700, "box": [0.07, 0.06, 0.49, 0.9]}
 ]

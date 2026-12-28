@@ -1537,5 +1537,175 @@
       "en": "A tinderbox is a small container holding tinder, a flint, and an ignited wick. With it you can light a torch, lamp, lantern, or candle."
     },
     "source": "phb2024"
+  },
+  {
+    "id": "equipment-capa-fungica-luminosa",
+    "slug": "capa-fungica-luminosa",
+    "name": {
+      "es": "Capa fúngica luminosa",
+      "en": "Bright Fungal Cloak"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "25 po",
+    "weight": "2 kg",
+    "description": {
+      "es": "Una capa tejida con fibras de hongos bioluminiscentes. Mientras la lleves, puedes desplegarla o plegarla como acción adicional. Desplegada, emite luz brillante en un radio de 1,5 m y luz tenue 1,5 m más allá.\n\nLleva cosido medio kilo de hongos comestibles. Si se consumen todos, pasa a ser ropa de viaje corriente.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "equipment-ropa-para-el-desierto",
+    "slug": "ropa-para-el-desierto",
+    "name": {
+      "es": "Ropa para el desierto",
+      "en": "Desert Clothing"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "10 po",
+    "weight": "2 kg",
+    "description": {
+      "es": "Si la llevas puesta y no llevas armadura media ni pesada, superas automáticamente las tiradas de salvación contra los efectos del calor extremo.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "equipment-mascara-de-diablo",
+    "slug": "mascara-de-diablo",
+    "name": {
+      "es": "Máscara de diablo",
+      "en": "Devil Mask"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "25 po",
+    "description": {
+      "es": "Imita el rostro de un infernal de los Nueve Infiernos. Mientras la llevas, las demás criaturas tienen desventaja en las pruebas de Inteligencia (Investigación) y Sabiduría (Perspicacia) para descubrir tu verdadera identidad o tus intenciones.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "equipment-atuendo-de-luz-y-sombra",
+    "slug": "atuendo-de-luz-y-sombra",
+    "name": {
+      "es": "Atuendo de luz y sombra",
+      "en": "Garb of Light and Shadow"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "50 po",
+    "weight": "3 kg",
+    "description": {
+      "es": "Está cortado al gusto de los feéricos de un Dominio del Deleite concreto, como la Corte Sombría o la Corte del Verano. Mientras lo llevas, tienes ventaja en las pruebas de característica para influir en los feéricos ligados a ese dominio.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "equipment-tunica-de-genio",
+    "slug": "tunica-de-genio",
+    "name": {
+      "es": "Túnica de genio",
+      "en": "Genie Robe"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "50 po",
+    "weight": "3 kg",
+    "description": {
+      "es": "Moda calishita que agrada a los elementales de un plano elemental concreto (Agua, Aire, Fuego o Tierra). Mientras la llevas, tienes ventaja en las pruebas de característica para influir en los elementales ligados a ese plano.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "equipment-libro-de-conjuros-con-cerradura",
+    "slug": "libro-de-conjuros-con-cerradura",
+    "name": {
+      "es": "Libro de conjuros con cerradura",
+      "en": "Locking Spellbook"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "35 po",
+    "weight": "1,5 kg",
+    "description": {
+      "es": "Un tomo de cuero de 100 páginas que sirve como libro de conjuros. Se cierra con llave. Con la acción de utilizar y unas herramientas de ladrón, una criatura puede intentar forzar la cerradura con una prueba de Destreza (Juego de manos) con CD 15.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "equipment-camuflaje-de-monstruo",
+    "slug": "camuflaje-de-monstruo",
+    "name": {
+      "es": "Camuflaje de monstruo",
+      "en": "Monster Camouflage"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "50 po",
+    "weight": "3 kg",
+    "description": {
+      "es": "Te hace pasar por una bestia o una monstruosidad, como un oso lechuza. Para descubrir el engaño, una criatura tiene que examinarte con la acción de estudiar y superar una prueba de Inteligencia (Investigación o Naturaleza) con CD 10.\n\nTiene ventaja si está a 9 m o menos de ti, y lo descubre automáticamente si haces algo que ese monstruo no podría hacer.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "equipment-ropa-fungica-calida",
+    "slug": "ropa-fungica-calida",
+    "name": {
+      "es": "Ropa fúngica cálida",
+      "en": "Warm Fungal Clothing"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "15 po",
+    "weight": "2 kg",
+    "description": {
+      "es": "Mientras la lleves, superas automáticamente las tiradas de salvación contra los efectos del frío extremo.\n\nLleva cosido medio kilo de hongos comestibles. Si se consumen todos, pasa a ser ropa de viaje corriente.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "equipment-camuflaje-invernal",
+    "slug": "camuflaje-invernal",
+    "name": {
+      "es": "Camuflaje invernal",
+      "en": "Winter Camouflage"
+    },
+    "category": {
+      "es": "Equipo de aventurero",
+      "en": "Adventuring Gear"
+    },
+    "cost": "50 po",
+    "weight": "2 kg",
+    "description": {
+      "es": "Mientras lo lleves en un entorno apropiado, tienes ventaja en las pruebas de Destreza (Sigilo).",
+      "en": ""
+    },
+    "source": "heroes"
   }
 ]

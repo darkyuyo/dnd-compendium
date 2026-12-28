@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getEquipment } from "@/lib/content";
 import { t } from "@/lib/localized";
+import { sourceBadge } from "@/lib/sources";
 import type { Locale } from "@/i18n/routing";
 import { FilteredList } from "@/components/FilteredList";
 import { PageHeader } from "@/components/ui";
@@ -20,6 +21,7 @@ export default async function EquipmentPage({ params }: Props) {
     subtitle: `${t(item.category, locale)}${item.cost ? ` · ${item.cost}` : ""}`,
     href: `/equipment/${item.slug}`,
     filterValues: { category: t(item.category, locale) },
+    ...sourceBadge(messages, item.source),
   }));
 
   const categories = [

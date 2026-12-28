@@ -41,6 +41,7 @@
     "eberron": "Eberron",
     "faerun": "Faerûn",
     "arcana": "Arcana",
+    "heroes": "Heroes of Faerûn",
     "dmGuide": "DM’s guide",
     "magicItems": "Magic items"
   },
@@ -460,7 +461,10 @@
     "faerunNotice": "Content from Forgotten Realms: Adventures in Faerûn. Long texts are shown in Spanish.",
     "arcana": "Arcana Unleashed",
     "arcanaShort": "Arcana",
-    "arcanaNotice": "Content from Arcana Unleashed. Long texts are shown in Spanish."
+    "arcanaNotice": "Content from Arcana Unleashed. Long texts are shown in Spanish.",
+    "heroes": "Forgotten Realms: Heroes of Faerûn",
+    "heroesShort": "Heroes of Faerûn",
+    "heroesNotice": "Content from Forgotten Realms: Heroes of Faerûn. Long texts are shown in Spanish."
   },
   "ravenloft": {
     "title": "Domains of Dread",
@@ -489,6 +493,11 @@
     "title": "Arcana Unleashed",
     "subtitle": "Magical worlds, patrons, factions and items that grow with their owner.",
     "notice": "Our own summary of Arcana Unleashed. It spoils villains and secrets: it is for the DM. Only available in Spanish."
+  },
+  "heroes": {
+    "title": "Heroes of Faerûn",
+    "subtitle": "The Forgotten Realms for players: history, regions, gods, circle magic, factions and catalog.",
+    "notice": "Our own summary of Forgotten Realms: Heroes of Faerûn, for players. It doesn’t replace the book. Only available in Spanish."
   },
   "magicItems": {
     "title": "Magic items",

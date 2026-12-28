@@ -1549,5 +1549,599 @@
       "en": ""
     },
     "source": "arcana"
+  },
+  {
+    "id": "bg-filibustero-chondathano",
+    "slug": "filibustero-chondathano",
+    "name": {
+      "es": "Filibustero chondathano",
+      "en": "Chondathan Freebooter"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Destreza, Sabiduría",
+      "en": "Strength, Dexterity, Wisdom"
+    },
+    "feat": {
+      "es": "Habilidoso",
+      "en": "Skilled"
+    },
+    "skillProficiencies": {
+      "es": "Atletismo y Juego de manos",
+      "en": "Athletics and Sleight of Hand"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de tejedor",
+      "en": "Weaver's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) daga, herramientas de tejedor, mochila, bolitas de metal, cesta, petate, cubo, raciones (3 días), cuerda, silbato, ropas de viaje y 38 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Dagger, Weaver's Tools, Backpack, Ball Bearings, Basket, Bedroll, Bucket, Rations (3 days' worth), Rope, Signal Whistle, Traveler's Clothes, and 38 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "En Chondath te esperaban cuatro años de servicio militar obligatorio, y preferiste huir. Dejaste atrás tu nación y tu nombre, y te enrolaste en el primer barco que te aceptó. Nunca te has alejado mucho de la costa, pero tienes contactos por toda la Cuenca de Vilhon.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-morador-de-la-magia-muerta",
+    "slug": "morador-de-la-magia-muerta",
+    "name": {
+      "es": "Morador de la magia muerta",
+      "en": "Dead Magic Dweller"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Constitución, Sabiduría",
+      "en": "Strength, Constitution, Wisdom"
+    },
+    "feat": {
+      "es": "Sanador",
+      "en": "Healer"
+    },
+    "skillProficiencies": {
+      "es": "Medicina y Supervivencia",
+      "en": "Medicine and Survival"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de peletero",
+      "en": "Leatherworker's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) garrote grande, herramientas de peletero, petate, manta, útiles de sanador, pértiga, raciones (3 días), tienda de campaña, yesquero, 5 antorchas, ropas de viaje, odre y 32 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Greatclub, Leatherworker's Tools, Bedroll, Blanket, Healer's Kit, Pole, Rations (3 days' worth), Tent, Tinderbox, 5 Torches, Traveler's Clothes, Waterskin, and 32 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Los lanzadores de conjuros evitan las zonas de magia muerta de Anauroch, y por eso te instalaste allí. Quizá te buscaban los Magos Rojos o te enemistaste con un djinni. Tras meses o años en el desierto, sabes curar heridas y sobrevivir donde otros mueren.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-sectario-del-dragon",
+    "slug": "sectario-del-dragon",
+    "name": {
+      "es": "Sectario del Dragón",
+      "en": "Dragon Cultist"
+    },
+    "abilityScores": {
+      "es": "Destreza, Constitución, Inteligencia",
+      "en": "Dexterity, Constitution, Intelligence"
+    },
+    "feat": {
+      "es": "Iniciado del Culto del Dragón",
+      "en": "Cult of the Dragon Initiate"
+    },
+    "skillProficiencies": {
+      "es": "Engaño y Sigilo",
+      "en": "Deception and Stealth"
+    },
+    "toolProficiencies": {
+      "es": "Suministros de calígrafo",
+      "en": "Calligrapher's Supplies"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) suministros de calígrafo, daga, botella de vidrio, lámpara, grilletes, aceite (5 frascos), 2 bolsas, túnica, cuerda y 30 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Calligrapher's Supplies, Dagger, Glass Bottle, Lamp, Manacles, Oil (5 flasks), 2 Pouches, Robe, Rope, and 30 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Entraste en una célula del Culto del Dragón y encajaste bien: sabes mentir, guardar secretos e insistir. A cambio de tu juramento, el culto te dio la compañía de otros devotos de los dragones y recursos para estudiar lo arcano y lo oculto.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-cuidador-del-enclave-esmeralda",
+    "slug": "cuidador-del-enclave-esmeralda",
+    "name": {
+      "es": "Cuidador del Enclave Esmeralda",
+      "en": "Emerald Enclave Caretaker"
+    },
+    "abilityScores": {
+      "es": "Constitución, Inteligencia, Sabiduría",
+      "en": "Constitution, Intelligence, Wisdom"
+    },
+    "feat": {
+      "es": "Novato del Enclave Esmeralda",
+      "en": "Emerald Enclave Fledgling"
+    },
+    "skillProficiencies": {
+      "es": "Naturaleza y Supervivencia",
+      "en": "Nature and Survival"
+    },
+    "toolProficiencies": {
+      "es": "Útiles de herborista",
+      "en": "Herbalism Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) arco corto, 20 flechas, útiles de herborista, petate, manta, bolsa, tienda de campaña, ropas de viaje y 13 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Shortbow, 20 Arrows, Herbalism Kit, Bedroll, Blanket, Pouch, Tent, Traveler's Clothes, and 13 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Cuidas de quienes cuidan del mundo. Con otros miembros del Enclave Esmeralda o en solitario, aprendiste a rastrear, a encontrar hierbas útiles y hasta a predecir el tiempo. Usas todo eso para mantener el equilibrio entre la civilización y lo salvaje.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-mercenario-del-puno-llameante",
+    "slug": "mercenario-del-puno-llameante",
+    "name": {
+      "es": "Mercenario del Puño Llameante",
+      "en": "Flaming Fist Mercenary"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Constitución, Carisma",
+      "en": "Strength, Constitution, Charisma"
+    },
+    "feat": {
+      "es": "Duro",
+      "en": "Tough"
+    },
+    "skillProficiencies": {
+      "es": "Intimidación y Percepción",
+      "en": "Intimidation and Perception"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de herrero",
+      "en": "Smith's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) maza, herramientas de herrero, ropas de calidad, grilletes, ariete portátil y 4 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Mace, Smith's Tools, Fine Clothes, Manacles, Portable Ram, and 4 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Serviste en el Puño Llameante, la compañía de mercenarios que impone el orden en Puerta de Baldur. Allí aprendiste a cortar los problemas con la mirada y a aguantar los golpes cuando la mirada no basta.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-tocado-por-los-genios",
+    "slug": "tocado-por-los-genios",
+    "name": {
+      "es": "Tocado por los genios",
+      "en": "Genie Touched"
+    },
+    "abilityScores": {
+      "es": "Destreza, Sabiduría, Carisma",
+      "en": "Dexterity, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Iniciado en la magia (mago)",
+      "en": "Magic Initiate (Wizard)"
+    },
+    "skillProficiencies": {
+      "es": "Percepción y Persuasión",
+      "en": "Perception and Persuasion"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de soplador de vidrio",
+      "en": "Glassblower's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) martillo ligero, herramientas de soplador de vidrio, ropas de calidad, lámpara, aceite (3 frascos), odre y 2 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Light Hammer, Glassblower's Tools, Fine Clothes, Lamp, Oil (3 flasks), Waterskin, and 2 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Los genios ya no gobiernan Calimshan, pero su magia sigue por todas partes. Puede que invocaras a un djinni por accidente, que una dao te salvara la vida o que negociaras con un efreeti. Te quedó buen ojo, labia y algo de magia.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-arpista",
+    "slug": "arpista",
+    "name": {
+      "es": "Arpista",
+      "en": "Harper"
+    },
+    "abilityScores": {
+      "es": "Destreza, Inteligencia, Carisma",
+      "en": "Dexterity, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Agente de los Arpistas",
+      "en": "Harper Agent"
+    },
+    "skillProficiencies": {
+      "es": "Interpretación y Juego de manos",
+      "en": "Performance and Sleight of Hand"
+    },
+    "toolProficiencies": {
+      "es": "Útiles para disfrazarse",
+      "en": "Disguise Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles para disfrazarse, petate, disfraz, gancho de escalada, cuerda, ropas de viaje y 14 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Disguise Kit, Bedroll, Costume, Grappling Hook, Rope, Traveler's Clothes, and 14 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Los Arpistas te invitaron a unirte a su red de espías y te enseñaron sus secretos: melodías mágicas, contraseñas y trucos de manos. Confían en que los uses para vigilar y desbaratar los planes de quienes abusan de su poder.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-pescador-de-hielo",
+    "slug": "pescador-de-hielo",
+    "name": {
+      "es": "Pescador de hielo",
+      "en": "Ice Fisher"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Destreza, Constitución",
+      "en": "Strength, Dexterity, Constitution"
+    },
+    "feat": {
+      "es": "Alerta",
+      "en": "Alert"
+    },
+    "skillProficiencies": {
+      "es": "Atletismo y Trato con animales",
+      "en": "Animal Handling and Athletics"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de tallista de madera",
+      "en": "Woodcarver's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de tallista de madera, cesta, polipasto, cubo, cadena, trampa de caza, red, pértiga, raciones (3 días), cuerda, ropas de viaje y 32 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Woodcarver's Tools, Basket, Block and Tackle, Bucket, Chain, Hunting Trap, Net, Pole, Rations (3 days' worth), Rope, Traveler's Clothes, and 32 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Vienes de una familia de pescadores de Diez Ciudades, en el Valle del Viento Helado. Has aprendido a notar el menor tirón del sedal y a sacar truchas enormes de lagos helados. Esa vida te curtió para la aventura.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-caballero-del-guantelete",
+    "slug": "caballero-del-guantelete",
+    "name": {
+      "es": "Caballero del Guantelete",
+      "en": "Knight of the Gauntlet"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Inteligencia, Sabiduría",
+      "en": "Strength, Intelligence, Wisdom"
+    },
+    "feat": {
+      "es": "Novicio del Guantelete",
+      "en": "Tyro of the Gauntlet"
+    },
+    "skillProficiencies": {
+      "es": "Atletismo y Medicina",
+      "en": "Athletics and Medicine"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de herrero",
+      "en": "Smith's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) lanza, herramientas de herrero, linterna de ojo de buey, símbolo sagrado, grilletes, aceite (5 frascos), yesquero, ropas de viaje y 9 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Spear, Smith's Tools, Bullseye Lantern, Holy Symbol, Manacles, Oil (5 flasks), Tinderbox, Traveler's Clothes, and 9 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "La fe te llamó, pero no a pasar el día entre libros. Ingresaste en la Orden del Guantelete, que combate el mal de frente, apoya a los suyos y se compadece de quienes sobreviven a la guerra.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-vasallo-de-la-alianza-de-los-senores",
+    "slug": "vasallo-de-la-alianza-de-los-senores",
+    "name": {
+      "es": "Vasallo de la Alianza de los Señores",
+      "en": "Lords' Alliance Vassal"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Inteligencia, Carisma",
+      "en": "Strength, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Agente de la Alianza de los Señores",
+      "en": "Lords' Alliance Agent"
+    },
+    "skillProficiencies": {
+      "es": "Perspicacia y Persuasión",
+      "en": "Insight and Persuasion"
+    },
+    "toolProficiencies": {
+      "es": "Suministros de calígrafo",
+      "en": "Calligrapher's Supplies"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) 2 jabalinas, suministros de calígrafo, ropas de calidad, tinta, 5 plumas, pergamino (9 hojas) y 13 po; o (B) 50 po",
+      "en": "Choose A or B: (A) 2 Javelins, Calligrapher's Supplies, Fine Clothes, Ink, 5 Ink Pens, Parchment (9 sheets), and 13 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Juraste lealtad a una de las ciudades de la Alianza de los Señores. Defiendes la seguridad y el comercio de la Costa de la Espada y das prestigio a la casa de tu señor, tanto con la hoja como con la pluma.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-peregrino-de-los-pozos-lunares",
+    "slug": "peregrino-de-los-pozos-lunares",
+    "name": {
+      "es": "Peregrino de los pozos lunares",
+      "en": "Moonwell Pilgrim"
+    },
+    "abilityScores": {
+      "es": "Constitución, Sabiduría, Carisma",
+      "en": "Constitution, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Iniciado en la magia (druida)",
+      "en": "Magic Initiate (Druid)"
+    },
+    "skillProficiencies": {
+      "es": "Interpretación y Naturaleza",
+      "en": "Nature and Performance"
+    },
+    "toolProficiencies": {
+      "es": "Suministros de pintor",
+      "en": "Painter's Supplies"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) bastón, suministros de pintor, petate, campana, bolsa, túnica, cordel, ropas de viaje, odre y 34 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Quarterstaff, Painter's Supplies, Bedroll, Bell, Pouch, Robe, String, Traveler's Clothes, Waterskin, and 34 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Creciste en las islas Moonshae venerando su tierra, sus dioses y los misteriosos pozos lunares. Saliste a visitarlos todos, y por el camino reuniste canciones, pintaste paisajes y aprendiste un poco de magia primigenia.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-saqueador-de-tumbas-mulhorandi",
+    "slug": "saqueador-de-tumbas-mulhorandi",
+    "name": {
+      "es": "Saqueador de tumbas mulhorandi",
+      "en": "Mulhorandi Tomb Raider"
+    },
+    "abilityScores": {
+      "es": "Destreza, Constitución, Inteligencia",
+      "en": "Dexterity, Constitution, Intelligence"
+    },
+    "feat": {
+      "es": "Afortunado",
+      "en": "Lucky"
+    },
+    "skillProficiencies": {
+      "es": "Investigación y Religión",
+      "en": "Investigation and Religion"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de albañil",
+      "en": "Mason's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) daga, martillo ligero, herramientas de albañil, mochila, petate, palanca, lámpara, pértiga, 2 bolsas, cuerda, cordel, yesquero, 5 antorchas, ropas de viaje, odre y 26 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Dagger, Light Hammer, Mason's Tools, Backpack, Bedroll, Crowbar, Lamp, Pole, 2 Pouches, Rope, String, Tinderbox, 5 Torches, Traveler's Clothes, Waterskin, and 26 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Creciste en una tierra gobernada por dioses vivientes, entre historias de imperios antiguos y ciudades enterradas. Ahora exploras las criptas y pirámides de Mulhorand para recuperar las reliquias de tu pueblo.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-guardian-de-mythales",
+    "slug": "guardian-de-mythales",
+    "name": {
+      "es": "Guardián de mythales",
+      "en": "Mythalkeeper"
+    },
+    "abilityScores": {
+      "es": "Inteligencia, Sabiduría, Carisma",
+      "en": "Intelligence, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Fabricante",
+      "en": "Crafter"
+    },
+    "skillProficiencies": {
+      "es": "Conocimiento arcano e Historia",
+      "en": "Arcana and History"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de joyero",
+      "en": "Jeweler's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) bastón, herramientas de joyero, perfume, bolsa, túnica, pala, cordel, odre y 16 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Quarterstaff, Jeweler's Tools, Perfume, Pouch, Robe, Shovel, String, Waterskin, and 16 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Los mythales son campos mágicos tan poderosos que alteran la Urdimbre o la propia realidad. Conociste el primero en las ruinas de Myth Drannor, y desde entonces recorres Faerûn para estudiarlos o, con suerte, reparar alguno.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-escudero-del-dragon-purpura",
+    "slug": "escudero-del-dragon-purpura",
+    "name": {
+      "es": "Escudero del Dragón Púrpura",
+      "en": "Purple Dragon Squire"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Sabiduría, Carisma",
+      "en": "Strength, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Novicio del Dragón Púrpura",
+      "en": "Purple Dragon Rook"
+    },
+    "skillProficiencies": {
+      "es": "Perspicacia y Trato con animales",
+      "en": "Animal Handling and Insight"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de navegante",
+      "en": "Navigator's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) lanza, herramientas de navegante, ropas de calidad y 9 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Spear, Navigator's Tools, Fine Clothes, and 9 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Aspiras a ingresar en los Caballeros del Dragón Púrpura, la élite de Cormyr. Antes debes servir como escudero de alguien que ya lo sea y demostrar que mereces sus ideales de gloria, honor y fuerza.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-errante-rashemi",
+    "slug": "errante-rashemi",
+    "name": {
+      "es": "Errante rashemi",
+      "en": "Rashemi Wanderer"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Constitución, Carisma",
+      "en": "Strength, Constitution, Charisma"
+    },
+    "feat": {
+      "es": "Duro",
+      "en": "Tough"
+    },
+    "skillProficiencies": {
+      "es": "Intimidación y Percepción",
+      "en": "Intimidation and Perception"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de cartógrafo",
+      "en": "Cartographer's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de cartógrafo, mochila, petate, linterna sorda, aceite (3 frascos), cuerda, yesquero, ropas de viaje, odre y 23 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Cartographer's Tools, Backpack, Bedroll, Hooded Lantern, Oil (3 flasks), Rope, Tinderbox, Traveler's Clothes, Waterskin, and 23 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Pasaste años en las tierras altas de Rashemen, un páramo ventoso con obeliscos que aprisionan infernales y guarida de dragones y gnolls. Allí cuesta hacer amigos, y aprendiste a mantener a los extraños a distancia.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-exiliado-de-los-amos-de-las-sombras",
+    "slug": "exiliado-de-los-amos-de-las-sombras",
+    "name": {
+      "es": "Exiliado de los Amos de las Sombras",
+      "en": "Shadowmasters Exile"
+    },
+    "abilityScores": {
+      "es": "Destreza, Inteligencia, Carisma",
+      "en": "Dexterity, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Atacante salvaje",
+      "en": "Savage Attacker"
+    },
+    "skillProficiencies": {
+      "es": "Acrobacias y Sigilo",
+      "en": "Acrobatics and Stealth"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de ladrón",
+      "en": "Thieves' Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) 2 dagas, herramientas de ladrón, abrojos, disfraz, gancho de escalada, púas de hierro, espejo, 2 bolsas, cuerda, ropas de viaje y 3 po; o (B) 50 po",
+      "en": "Choose A or B: (A) 2 Daggers, Thieves' Tools, Caltrops, Costume, Grappling Hook, Iron Spikes, Mirror, 2 Pouches, Rope, Traveler's Clothes, and 3 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Te entrenaste toda la vida para entrar en los Amos de las Sombras, el gremio de ladrones que gobierna Thesk en secreto. Aprendiste sigilo, reflejos y falta de escrúpulos, pero un error te costó la expulsión.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-iniciado-en-el-fuego-magico",
+    "slug": "iniciado-en-el-fuego-magico",
+    "name": {
+      "es": "Iniciado en el fuego mágico",
+      "en": "Spellfire Initiate"
+    },
+    "abilityScores": {
+      "es": "Constitución, Inteligencia, Carisma",
+      "en": "Constitution, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Chispa de fuego mágico",
+      "en": "Spellfire Spark"
+    },
+    "skillProficiencies": {
+      "es": "Conocimiento arcano y Percepción",
+      "en": "Arcana and Perception"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de juego",
+      "en": "Choose one kind of Gaming Set"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) juego (el mismo), canalizador arcano (cristal o varita), 2 bolsas, ropas de viaje y 36 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Gaming Set (same as above), Arcane Focus (Crystal or Wand), 2 Pouches, Traveler's Clothes, and 36 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Naciste con el don del fuego mágico, una magia muy rara que canaliza el poder puro de la Urdimbre. Agota el cuerpo, así que has entrenado la mente y los músculos para dominarlo.",
+      "en": ""
+    },
+    "source": "heroes"
+  },
+  {
+    "id": "bg-mercenario-zhentarim",
+    "slug": "mercenario-zhentarim",
+    "name": {
+      "es": "Mercenario zhentarim",
+      "en": "Zhentarim Mercenary"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Destreza, Carisma",
+      "en": "Strength, Dexterity, Charisma"
+    },
+    "feat": {
+      "es": "Rufián zhentarim",
+      "en": "Zhentarim Ruffian"
+    },
+    "skillProficiencies": {
+      "es": "Intimidación y Percepción",
+      "en": "Intimidation and Perception"
+    },
+    "toolProficiencies": {
+      "es": "Útiles para falsificar",
+      "en": "Forgery Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) garrote, daga, útiles para falsificar, ropas de calidad, linterna sorda, aceite (3 frascos), 2 bolsas, cordel, yesquero y 11 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Club, Dagger, Forgery Kit, Fine Clothes, Hooded Lantern, Oil (3 flasks), 2 Pouches, String, Tinderbox, and 11 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Quizá necesitabas el dinero, quizá una familia, por dudosa que fuera. Te alistaste con los zhentarim, los mercenarios de peor fama de los Reinos, y has afilado la astucia, los reflejos y la hoja para subir de rango.",
+      "en": ""
+    },
+    "source": "heroes"
   }
 ]

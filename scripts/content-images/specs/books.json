@@ -25,5 +25,11 @@
   {"slug": "arcana-patrocinadores", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 76, "box": [0.144, 0.055, 0.858, 0.412], "width": 1100},
   {"slug": "arcana-facciones", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 85, "box": [0.144, 0.081, 0.858, 0.674], "width": 1100},
   {"slug": "arcana-objetos-evolutivos", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 123, "box": [0.144, 0.081, 0.858, 0.811], "width": 1100},
-  {"slug": "arcana-criaturas-magicas", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 146, "box": [0.144, 0.081, 0.858, 0.718], "width": 1100}
+  {"slug": "arcana-criaturas-magicas", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 146, "box": [0.144, 0.081, 0.858, 0.718], "width": 1100},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-mundo", "page": 47, "width": 1100, "box": [0.05, 0.06, 0.96, 0.58]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-regiones", "page": 82, "width": 1100, "box": [0.01, 0.01, 0.99, 0.43]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-dioses", "page": 97, "width": 1100, "box": [0.06, 0.05, 0.93, 0.58]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-magia", "page": 142, "width": 1100, "box": [0.01, 0.01, 0.915, 0.42]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-facciones", "page": 151, "width": 1100, "box": [0.09, 0.12, 0.93, 0.7]},
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "heroes-catalogo-de-aurora", "page": 134, "width": 1100, "box": [0.01, 0.79, 0.98, 0.99]}
 ]

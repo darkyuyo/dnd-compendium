@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "mundo",
+    "title": {
+      "es": "El mundo y su historia",
+      "en": "The world and its history"
+    },
+    "subtitle": {
+      "es": "Calendario, cronología, monedas y el lugar de cada especie",
+      "en": "Calendar, timeline, coins and the place of each species"
+    }
+  },
+  {
+    "slug": "regiones",
+    "title": {
+      "es": "Regiones de los Reinos",
+      "en": "Regions of the Realms"
+    },
+    "subtitle": {
+      "es": "Diez regiones con sus reinos, amenazas e ideas de aventura",
+      "en": "Ten regions with their realms, threats and adventure ideas"
+    }
+  },
+  {
+    "slug": "dioses",
+    "title": {
+      "es": "Dioses de Faerûn",
+      "en": "Gods of Faerûn"
+    },
+    "subtitle": {
+      "es": "El panteón completo y cómo se vive la fe",
+      "en": "The full pantheon and how people worship"
+    }
+  },
+  {
+    "slug": "magia",
+    "title": {
+      "es": "Magia de Faerûn",
+      "en": "Magic of Faerûn"
+    },
+    "subtitle": {
+      "es": "La Urdimbre, los mythales y las reglas de la magia de círculo",
+      "en": "The Weave, mythals and the circle magic rules"
+    }
+  },
+  {
+    "slug": "facciones",
+    "title": {
+      "es": "Facciones",
+      "en": "Factions"
+    },
+    "subtitle": {
+      "es": "Ocho facciones: relaciones, ventajas, renombre y bastiones",
+      "en": "Eight factions: relations, benefits, renown and bastions"
+    }
+  },
+  {
+    "slug": "catalogo-de-aurora",
+    "title": {
+      "es": "Catálogo de Aurora",
+      "en": "Aurora's catalog"
+    },
+    "subtitle": {
+      "es": "Equipo, animales, instrumentos y transporte con precios",
+      "en": "Gear, animals, instruments and transport with prices"
+    }
+  }
+]

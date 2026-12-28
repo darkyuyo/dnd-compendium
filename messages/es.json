@@ -41,6 +41,7 @@
     "eberron": "Eberron",
     "faerun": "Faerûn",
     "arcana": "Arcana",
+    "heroes": "Héroes de Faerûn",
     "dmGuide": "Guía del DM",
     "magicItems": "Objetos mágicos"
   },
@@ -460,7 +461,10 @@
     "faerunNotice": "Contenido de Forgotten Realms: Adventures in Faerûn. Traducción no oficial al español.",
     "arcana": "Arcana Unleashed",
     "arcanaShort": "Arcana",
-    "arcanaNotice": "Contenido de Arcana Unleashed. Traducción no oficial al español."
+    "arcanaNotice": "Contenido de Arcana Unleashed. Traducción no oficial al español.",
+    "heroes": "Forgotten Realms: Heroes of Faerûn",
+    "heroesShort": "Héroes de Faerûn",
+    "heroesNotice": "Contenido de Forgotten Realms: Heroes of Faerûn. Traducción no oficial al español."
   },
   "ravenloft": {
     "title": "Dominios del Terror",
@@ -489,6 +493,11 @@
     "title": "Arcana Unleashed",
     "subtitle": "Mundos mágicos, patrocinadores, facciones y objetos que crecen con su dueño.",
     "notice": "Resumen propio de Arcana Unleashed. Destripa villanos y secretos: es para el DM."
+  },
+  "heroes": {
+    "title": "Héroes de Faerûn",
+    "subtitle": "Los Reinos Olvidados para jugadores: historia, regiones, dioses, magia de círculo, facciones y catálogo.",
+    "notice": "Resumen propio de Forgotten Realms: Heroes of Faerûn, pensado para jugadores. No sustituye al libro."
   },
   "magicItems": {
     "title": "Objetos mágicos",
