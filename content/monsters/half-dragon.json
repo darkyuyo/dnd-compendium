@@ -1,0 +1,116 @@
+{
+  "id": "monster-half-dragon",
+  "slug": "half-dragon",
+  "name": {
+    "es": "Semidragón",
+    "en": "Half-Dragon"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 18,
+  "hitPoints": "105 (14d8 + 42)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 14,
+    "con": 16,
+    "int": 10,
+    "wis": 15,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +5",
+    "en": "Dex +5, Wis +5"
+  },
+  "skills": {
+    "es": "Atletismo +7, Percepción +5, Sigilo +5",
+    "en": "Athletics +7, Perception +5, Stealth +5"
+  },
+  "resistances": {
+    "es": "Tipo de daño elegido para el atributo Origen dracónico más adelante",
+    "en": "Damage type chosen for the Draconic Origin trait below"
+  },
+  "senses": {
+    "es": "Visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": "Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 15"
+  },
+  "languages": {
+    "es": "Común, dracónico",
+    "en": "Common, Draconic"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Origen dracónico",
+        "en": "Draconic Origin"
+      },
+      "description": {
+        "es": "El semidragón está relacionado con un tipo de dragón asociado con uno de los siguientes tipos de daño (a elección de cada GM): ácido, frío, fuego, relámpago o veneno. Esta elección afecta a otros aspectos del perfil.",
+        "en": "The half-dragon is related to a type of dragon associated with one of the following damage types (GM’s choice): Acid, Cold, Fire, Lightning, or Poison. This choice affects other aspects of the stat block."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El semidragón realiza dos ataques con sus garras.",
+        "en": "The half-dragon makes two Claw attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 6 (1d4 + 4) de daño cortante más 7 (2d6) de daño del tipo elegido para el atributo Origen dracónico.",
+        "en": "Melee Attack Roll: +7, reach 10 ft. Hit: 6 (1d4 + 4) Slashing damage plus 7 (2d6) damage of the type chosen for the Draconic Origin trait."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de dragón (recarga 5–6)",
+        "en": "Dragon’s Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, todas las criaturas en un cono de 9 m. Fallo: 28 (8d6) de daño del tipo elegido para el atributo Origen dracónico. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 14, each creature in a 30-foot Cone. Failure: 28 (8d6) damage of the type chosen for the Draconic Origin trait. Success: Half damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Salto",
+        "en": "Leap"
+      },
+      "description": {
+        "es": "El semidragón gasta 3 m de movimiento para saltar hasta 9 m.",
+        "en": "The half-dragon jumps up to 30 feet by spending 10 feet of movement."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

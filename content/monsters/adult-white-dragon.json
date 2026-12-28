@@ -18,92 +18,139 @@
     "en": "Chaotic Evil"
   },
   "armorClass": 18,
-  "hitPoints": "200 (16dl2 + 95)",
+  "hitPoints": "200 (16d12 + 96)",
+  "initiative": "+10 (20)",
   "speed": {
-    "es": "12 m, excavar 9 m, volar 24 m, nadar 12 m",
+    "es": "12 m, excavar 9 m, nadar 12 m, volar 24 m",
     "en": "40 ft., Burrow 30 ft., Fly 80 ft., Swim 40 ft."
   },
   "abilityScores": {
-    "str": 10,
+    "str": 22,
     "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 22,
+    "int": 8,
+    "wis": 12,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +6",
+    "en": "Dex +5, Wis +6"
   },
   "skills": {
     "es": "Percepción +11, Sigilo +5",
     "en": "Perception +11, Stealth +5"
   },
+  "immunities": {
+    "es": "Frío",
+    "en": "Cold"
+  },
   "senses": {
-    "es": "Vista ciega 15 m, Visión en la oscuridad .36 m;",
-    "en": "Blindsight 50 ft., Darkvision .120 ft.;"
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 21",
+    "en": "Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 21"
   },
   "languages": {
-    "es": "Común, Dracónico",
+    "es": "Común, dracónico",
     "en": "Common, Draconic"
   },
   "challengeRating": "13",
   "proficiencyBonus": "+5",
-  "traits": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Caminar por el hielo",
+        "en": "Ice Walk"
+      },
+      "description": {
+        "es": "El dragón puede moverse y trepar por superficies heladas sin tener que hacer pruebas de característica. Además, desplazarse por terreno difícil compuesto de nieve o hielo no le cuesta movimiento adicional.",
+        "en": "The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, Difficult Terrain composed of ice or snow doesn’t cost it extra movement."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the dragon fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
   "actions": [
     {
       "name": {
-        "es": "expended uses at the start of each of its turns",
-        "en": "expended uses at the start of each of its turns"
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
       },
       "description": {
-        "es": "expended uses at the start of each of its turns.",
-        "en": "expended uses at the start of each of its turns."
+        "es": "El dragón realiza tres ataques de desgarro.",
+        "en": "The dragon makes three Rend attacks."
       }
     },
     {
       "name": {
-        "es": "Freezing Burst",
-        "en": "Freezing Burst"
+        "es": "Desgarro",
+        "en": "Rend"
       },
       "description": {
-        "es": "Freezing Burst. Constitution SavingThrow: DC .14, each",
-        "en": "Freezing Burst. Constitution SavingThrow: DC .14, each"
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 3 m. Acierto: 13 (2d6 + 6) de daño cortante más 4 (1d8) de daño de frío.",
+        "en": "Melee Attack Roll: +11, reach 10 ft. Hit: 13 (2d6 + 6) Slashing damage plus 4 (1d8) Cold damage."
       }
     },
     {
       "name": {
-        "es": "creature in a 30-foot-radius Sphere centered on a",
-        "en": "creature in a 30-foot-radius Sphere centered on a"
+        "es": "Aliento gélido (recarga 5–6)",
+        "en": "Cold Breath (Recharge 5–6)"
       },
       "description": {
-        "es": "creature in a 30-foot-radius Sphere centered on a point",
-        "en": "creature in a 30-foot-radius Sphere centered on a point"
-      }
-    },
-    {
-      "name": {
-        "es": "the dragon can see within",
-        "en": "the dragon can see within"
-      },
-      "description": {
-        "es": "the dragon can see within .120 metros. Failure:7 (2d6) Cold",
-        "en": "the dragon can see within .120 feet. Failure:7 (2d6) Cold"
-      }
-    },
-    {
-      "name": {
-        "es": "damage, and the target's Speed is 0 until the end",
-        "en": "damage, and the target's Speed is 0 until the end"
-      },
-      "description": {
-        "es": "daño, and the target's Velocidad is 0 until the end of the",
-        "en": "damage, and the target's Speed is 0 until the end of the"
+        "es": "Tirada de salvación de Constitución: CD 19, todas las criaturas en un cono de 18 m. Fallo: 54 (12d8) de daño de frío. Éxito: la mitad del daño.",
+        "en": "Constitution Saving Throw: DC 19, each creature in a 60-foot Cone. Failure: 54 (12d8) Cold damage. Success: Half damage."
       }
     }
   ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.329). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.329). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarro.",
+        "en": "The dragon moves up to half its Speed, and it makes one Rend attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido helador",
+        "en": "Freezing Burst"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 14, todas las criaturas en una esfera de 9 m de radio centrada en un punto que el dragón pueda ver a 36 m o menos. Fallo: 7 (2d6) de daño de frío y la velocidad del objetivo será 0 hasta el final de su siguiente turno. Fallo o éxito: el dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "Constitution Saving Throw: DC 14, each creature in a 30-foot-radius Sphere centered on a point the dragon can see within 120 feet. Failure: 7 (2d6) Cold damage, and the target’s Speed is 0 until the end of the target’s next turn. Failure or Success: The dragon can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia aterradora",
+        "en": "Frightful Presence"
+      },
+      "description": {
+        "es": "El dragón lanza terror, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14). El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The dragon casts Fear, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 14). The dragon can’t take this action again until the start of its next turn."
+      }
+    }
+  ],
   "source": "mm"
 }

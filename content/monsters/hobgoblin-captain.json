@@ -2,7 +2,7 @@
   "id": "monster-hobgoblin-captain",
   "slug": "hobgoblin-captain",
   "name": {
-    "es": "Hobgoblin capitán",
+    "es": "Capitán hobgoblin",
     "en": "Hobgoblin Captain"
   },
   "size": {
@@ -11,7 +11,7 @@
   },
   "type": {
     "es": "Feérico (trasgo)",
-    "en": "Fey (Coblinoid)"
+    "en": "Fey (Goblinoid)"
   },
   "alignment": {
     "es": "Legal malvado",
@@ -19,40 +19,79 @@
   },
   "armorClass": 17,
   "hitPoints": "58 (9d8 + 18)",
+  "initiative": "+4 (14)",
   "speed": {
     "es": "9 m",
     "en": "30 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
+    "str": 15,
+    "dex": 14,
+    "con": 14,
+    "int": 12,
     "wis": 10,
-    "cha": 10
+    "cha": 13
   },
-  "skills": {
-    "es": "and rallying others with orders and threats.",
-    "en": "and rallying others with orders and threats."
+  "gear": {
+    "es": "Arco largo, espadón, media armadura",
+    "en": "Greatsword, Half Plate Armor, Longbow"
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
     "en": "Darkvision 60 ft.; Passive Perception 10"
   },
   "languages": {
-    "es": "Común, Coblin",
-    "en": "Common, Coblin"
+    "es": "Común, goblin",
+    "en": "Common, Goblin"
   },
   "challengeRating": "3",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de autoridad",
+        "en": "Aura of Authority"
+      },
+      "description": {
+        "es": "Mientras estén en una emanación de 3 m que se origina en el hobgoblin, este y sus aliados tendrán ventaja en las tiradas de ataque y las tiradas de salvación, siempre que el hobgoblin no tenga el estado de incapacitado.",
+        "en": "While in a 10-foot Emanation originating from the hobgoblin, the hobgoblin and its allies have Advantage on attack rolls and saving throws, provided the hobgoblin doesn’t have the Incapacitated condition."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hobgoblin realiza dos ataques con su arco largo o su espadón en cualquier combinación.",
+        "en": "The hobgoblin makes two attacks, using Greatsword or Longbow in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Espadón",
+        "en": "Greatsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 9 (2d6 + 2) de daño cortante más 3 (1d6) de daño de veneno.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 9 (2d6 + 2) Slashing damage plus 3 (1d6) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": "Longbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 45/180 m. Acierto: 6 (1d8 + 2) de daño perforante más 5 (2d4) de daño de veneno.",
+        "en": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8 + 2) Piercing damage plus 5 (2d4) Poison damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.171). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.171). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

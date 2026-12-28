@@ -1,0 +1,101 @@
+{
+  "id": "monster-githyanki-warrior",
+  "slug": "githyanki-warrior",
+  "name": {
+    "es": "Guerrero githyanki",
+    "en": "Githyanki Warrior"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Aberración (gith)",
+    "en": "Aberration (Gith)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "49 (9d8 + 9)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 14,
+    "con": 12,
+    "int": 13,
+    "wis": 13,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Con +3, Int +3, Sab +3",
+    "en": ""
+  },
+  "gear": {
+    "es": "Media armadura",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, gith",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El githyanki realiza dos ataques de hoja psiónica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja psiónica",
+        "en": "Psi Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 9 (2d6 + 2) de daño cortante más 7 (2d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El githyanki lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 11):\nA voluntad: mano de mago (la mano es invisible)\n2/día: indetectable (solo sobre sí mismo)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso brumoso (2/día)",
+        "en": "Misty Step (2/Day)"
+      },
+      "description": {
+        "es": "El githyanki lanza paso brumoso usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

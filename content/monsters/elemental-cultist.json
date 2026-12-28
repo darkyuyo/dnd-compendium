@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
@@ -15,44 +15,101 @@
   },
   "alignment": {
     "es": "Caótico malvado",
-    "en": "Neutral Evil"
+    "en": "Chaotic Evil"
   },
-  "armorClass": 10,
-  "hitPoints": "127 (lsd8 + 60)",
+  "armorClass": 16,
+  "hitPoints": "135 (18d8 + 54)",
+  "initiative": "+4 (14)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 19,
+    "str": 18,
     "dex": 12,
-    "con": 18,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 16,
+    "int": 14,
+    "wis": 18,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Con +6, Sab +7",
+    "en": ""
   },
   "skills": {
-    "es": "lnsight +6, Percepción +6, Religión +4",
-    "en": "lnsight +6, Perception +6, Religion +4"
+    "es": "Conocimiento arcano +5, Percepción +7, Religión +5",
+    "en": ""
   },
-  "senses": {
-    "es": "Percepción pasiva 16",
-    "en": "Passive Perception 16"
+  "gear": {
+    "es": "Cota de malla",
+    "en": ""
   },
   "languages": {
-    "es": "Común",
-    "en": "Common"
+    "es": "Común, primordial",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 17",
+    "en": ""
   },
   "challengeRating": "8",
   "proficiencyBonus": "+3",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El sectario realiza tres ataques con cualquier combinación de garra elemental y mangual elemental.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra elemental",
+        "en": "Elemental Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 36 m. Acierto: 22 (4d10) de daño de un tipo que elija el sectario: ácido, frío, fuego, relámpago o trueno. Si el objetivo es una criatura Mediana o más pequeña, el sectario la mueve hasta 3 m en línea recta para acercarla o alejarla de sí.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mangual elemental",
+        "en": "Elemental Flail"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 25 (6d6 + 4) de daño de un tipo que elija el sectario: ácido, frío, fuego, relámpago o trueno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El sectario lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: elementalismo, mano de mago",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Absorción elemental (1/día)",
+        "en": "Elemental Absorption (1/Day)"
+      },
+      "description": {
+        "es": "Detonante: el sectario recibe daño de ácido, frío, fuego, relámpago o trueno. Respuesta: el sectario se otorga resistencia contra ese daño y obtiene 10 puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.87). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.87). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

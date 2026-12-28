@@ -2,7 +2,7 @@
   "id": "monster-hobgoblin-warlord",
   "slug": "hobgoblin-warlord",
   "name": {
-    "es": "Hobgoblin señor de la guerra",
+    "es": "Caudillo hobgoblin",
     "en": "Hobgoblin Warlord"
   },
   "size": {
@@ -11,47 +11,102 @@
   },
   "type": {
     "es": "Feérico (trasgo)",
-    "en": "Fey (Coblinoid)"
+    "en": "Fey (Goblinoid)"
   },
   "alignment": {
     "es": "Legal malvado",
     "en": "Lawful Evil"
   },
-  "armorClass": 17,
-  "hitPoints": "58 (9d8 + 18)",
+  "armorClass": 20,
+  "hitPoints": "112 (15d8 + 45)",
+  "initiative": "+5 (15)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 17,
+    "dex": 14,
+    "con": 16,
+    "int": 14,
+    "wis": 11,
+    "cha": 15
   },
-  "skills": {
-    "es": "and rallying others with orders and threats.",
-    "en": "and rallying others with orders and threats."
+  "savingThrows": {
+    "es": "Des +5, Int +5, Sab +3, Car +5",
+    "en": ""
   },
-  "senses": {
-    "es": "—",
-    "en": "—"
+  "gear": {
+    "es": "9 jabalinas, armadura de placas, escudo, espada larga",
+    "en": ""
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Común, goblin",
+    "en": ""
   },
-  "challengeRating": "?",
-  "traits": [],
-  "actions": [],
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de autoridad",
+        "en": "Aura of Authority"
+      },
+      "description": {
+        "es": "El hobgoblin y sus aliados tienen ventaja en las tiradas de ataque y de salvación mientras estén en una emanación de 9 m que se origina en el hobgoblin, siempre que este no tenga el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hobgoblin realiza tres ataques con cualquier combinación de espada larga y jabalina.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina",
+        "en": "Javelin"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 9/36 m a distancia. Acierto: 11 (2d6 + 4) de daño perforante, y la velocidad del objetivo se reduce 3 m hasta el principio del siguiente turno del hobgoblin.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": "Longsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 12 (2d8 + 3) de daño cortante.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": "Parry"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque cuerpo a cuerpo acierta al hobgoblin mientras sostiene un arma. Respuesta: el hobgoblin suma 3 a su CA contra ese ataque, lo que puede hacer que falle.",
+        "en": ""
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.171). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.171). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

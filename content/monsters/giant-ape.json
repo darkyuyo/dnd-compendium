@@ -15,21 +15,22 @@
   },
   "alignment": {
     "es": "Sin alineamiento",
-    "en": "lJnaligned"
+    "en": "Unaligned"
   },
   "armorClass": 12,
-  "hitPoints": "168 ('16dl2 + 6a)",
+  "hitPoints": "168 (16d12 + 64)",
+  "initiative": "+5 (15)",
   "speed": {
-    "es": "12 m, escalar 12 m",
+    "es": "12 m, trepar 12 m",
     "en": "40 ft., Climb 40 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 23,
+    "dex": 14,
+    "con": 18,
+    "int": 5,
+    "wis": 12,
+    "cha": 7
   },
   "skills": {
     "es": "Atletismo +9, Percepción +4, Supervivencia +4",
@@ -40,19 +41,57 @@
     "en": "Passive Perception 14"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
   "challengeRating": "7",
   "proficiencyBonus": "+3",
   "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El simio realiza dos ataques de puñetazo.",
+        "en": "The ape makes two Fist attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Puñetazo",
+        "en": "Fist"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Acierto: 22 (3d10 + 6) de daño contundente.",
+        "en": "Melee Attack Roll: +9, reach 10 ft. Hit: 22 (3d10 + 6) Bludgeoning damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de pedrusco (recarga 6)",
+        "en": "Boulder Toss (Recharge 6)"
+      },
+      "description": {
+        "es": "El simio arroja un pedrusco a un punto que pueda ver a 27 m o menos. Tirada de salvación de Destreza: CD 17, todas las criaturas en una esfera de 1,5 m de radio centrada en ese punto. Fallo: 24 (7d6) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada. Éxito: solo la mitad del daño.",
+        "en": "The ape hurls a boulder at a point it can see within 90 feet. Dexterity Saving Throw: DC 17, each creature in a 5-foot-radius Sphere centered on that point. Failure: 24 (7d6) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition. Success: Half damage only."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Salto",
+        "en": "Leap"
+      },
+      "description": {
+        "es": "El simio gasta 3 m de movimiento para saltar hasta 9 m.",
+        "en": "The ape jumps up to 30 feet by spending 10 feet of movement."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.354). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.354). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

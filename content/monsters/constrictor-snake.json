@@ -1,0 +1,76 @@
+{
+  "id": "monster-constrictor-snake",
+  "slug": "constrictor-snake",
+  "name": {
+    "es": "Serpiente constrictora",
+    "en": "Constrictor Snake"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "13 (2d10 + 2)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": "30 ft., Swim 30 ft."
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 14,
+    "con": 12,
+    "int": 1,
+    "wis": 10,
+    "cha": 3
+  },
+  "skills": {
+    "es": "Percepción +2, Sigilo +4",
+    "en": "Perception +2, Stealth +4"
+  },
+  "senses": {
+    "es": "Visión ciega 3 m; Percepción pasiva 12",
+    "en": "Blindsight 10 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño perforante.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Constreñir",
+        "en": "Constrict"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 12, una criatura Mediana o más pequeña que la serpiente pueda ver a 1,5 m o menos. Fallo: 7 (3d4) de daño contundente y el objetivo tendrá el estado de agarrado (CD 12 para escapar).",
+        "en": "Strength Saving Throw: DC 12, one Medium or smaller creature the snake can see within 5 feet. Failure: 7 (3d4) Bludgeoning damage, and the target has the Grappled condition (escape DC 12)."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

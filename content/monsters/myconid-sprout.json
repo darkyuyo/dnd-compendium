@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Pequeño",
-    "en": "Medium"
+    "en": "Small"
   },
   "type": {
     "es": "Planta",
@@ -18,37 +18,66 @@
     "en": "Lawful Neutral"
   },
   "armorClass": 10,
-  "hitPoints": "16 (3d8 + 3)",
+  "hitPoints": "3 (1d6)",
+  "initiative": "+0 (10)",
   "speed": {
-    "es": "6 m",
-    "en": "20 ft."
+    "es": "3 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
+    "str": 8,
     "dex": 10,
     "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
-  },
-  "senses": {
-    "es": "Visión en la oscuridad .36 m; Percepción pasiva 1i",
-    "en": "Darkvision .120 ft.; Passive Perception 1i"
+    "int": 8,
+    "wis": 11,
+    "cha": 5
   },
   "languages": {
-    "es": "telepatía 240 ft",
-    "en": "Telepathy 240 ft"
+    "es": "Telepatía 72 m",
+    "en": ""
   },
-  "challengeRating": "?",
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "0",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Mal del sol",
+        "en": "Sun Sickness"
+      },
+      "description": {
+        "es": "Mientras esté a la luz del sol, el micónido tiene desventaja en las pruebas con d20. Muere si pasa más de 1 hora a la luz del sol.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +1, alcance 1,5 m. Acierto: 1 (1d4 − 1) de daño contundente más 2 (1d4) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Esporas de comunión",
+        "en": "Rapport Spores"
+      },
+      "description": {
+        "es": "El micónido expulsa esporas en una emanación de 9 m que se origina en él. Las criaturas de esa zona con una puntuación de Inteligencia de 2 o más que no sean autómatas, elementales ni muertos vivientes obtienen telepatía con un alcance de 9 m durante 1 hora.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.222). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.222). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

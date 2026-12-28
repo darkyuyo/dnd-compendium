@@ -1,0 +1,171 @@
+{
+  "id": "monster-ivana-boritsi",
+  "slug": "ivana-boritsi",
+  "name": {
+    "es": "Ivana Boritsi",
+    "en": "Ivana Boritsi"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Neutral malvada",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "104 (16d8 + 32)",
+  "initiative": "+9 (19)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 17,
+    "con": 14,
+    "int": 18,
+    "wis": 15,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Des +6, Con +5",
+    "en": "Dex +6, Con +5"
+  },
+  "skills": {
+    "es": "Engaño +8, Naturaleza +7, Percepción +5",
+    "en": "Deception +8, Nature +7, Perception +5"
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": "Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": "Passive Perception 15"
+  },
+  "languages": {
+    "es": "Común",
+    "en": "Common"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Ivana muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Borca.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (2/día, o 3/día en su dominio)",
+        "en": "Legendary Resistance (2/Day, or 3/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Ivana falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Ivana realiza dos ataques de Toque tóxico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Toque tóxico",
+        "en": "Toxic Touch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Impacto: 8 (1d8 + 4) de daño de veneno. Un Humanoide reducido a 0 puntos de golpe por este daño se alza 24 horas después como un marchito enredadera bajo el control de Ivana, a menos que se lo devuelva a la vida o se destruya su cuerpo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Perfume asfixiante (recarga 5-6)",
+        "en": "Stifling Perfume (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 15, cada criatura en una emanación de 9 m que se origine en Ivana. Fallo: 13 (3d8) de daño de veneno, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Hechizar (recarga 5-6)",
+        "en": "Charm (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Ivana lanza hechizar persona sin requerir componentes y usando la Inteligencia como aptitud mágica (CD de salvación de conjuros 15). El conjuro dura 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Zancada arbórea",
+        "en": "Tree Stride"
+      },
+      "description": {
+        "es": "Si está a 1,5 m o menos de una planta inanimada Grande o mayor, Ivana se teletransporta a un espacio sin ocupar a 1,5 m o menos de una segunda planta inanimada Grande o mayor que esté a 18 m o menos de la primera.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 2 (3 en su dominio)",
+        "en": "Legendary Action Uses: 2 (3 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Ivana puede emplear un uso para llevar a cabo una de las siguientes acciones. Ivana recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Represalia",
+        "en": "Retaliate"
+      },
+      "description": {
+        "es": "Ivana realiza un ataque de Toque tóxico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Oleada de toxinas",
+        "en": "Toxin Wave"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, cada criatura en un cono de 4,5 m. Fallo: el objetivo tiene el estado de envenenado hasta el final de su siguiente turno. Mientras esté envenenado, resta 1d6 de sus tiradas de daño. Fallo o éxito: Ivana no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Perfumista y envenenadora sin rival, comparte con su primo Ivan el señorío oscuro de Borca. Envenenó a su propia familia cuando la apartaron de la herencia, y hoy vive entre el lujo, el tedio y una corte de parientes ineptos.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

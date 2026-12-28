@@ -1,0 +1,183 @@
+{
+  "id": "monster-solar",
+  "slug": "solar",
+  "name": {
+    "es": "Solar",
+    "en": "Solar"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Celestial (ángel)",
+    "en": "Celestial (Angel)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 21,
+  "hitPoints": "297 (22d10 + 176)",
+  "initiative": "+20 (30)",
+  "speed": {
+    "es": "15 m, volar 45 m (levitar)",
+    "en": "50 ft., Fly 150 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 22,
+    "con": 26,
+    "int": 25,
+    "wis": 25,
+    "cha": 30
+  },
+  "skills": {
+    "es": "Percepción +14",
+    "en": "Perception +14"
+  },
+  "immunities": {
+    "es": "Veneno, radiante; asustado, cansancio, envenenado, hechizado",
+    "en": "Poison, Radiant; Charmed, Exhaustion, Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 24",
+    "en": "Truesight 120 ft.; Passive Perception 24"
+  },
+  "languages": {
+    "es": "Todos; telepatía 36 m",
+    "en": "All; telepathy 120 ft."
+  },
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Percepción divina",
+        "en": "Divine Awareness"
+      },
+      "description": {
+        "es": "El solar reconoce cualquier mentira que escuche.",
+        "en": "The solar knows if it hears a lie."
+      }
+    },
+    {
+      "name": {
+        "es": "Recuperación exaltada",
+        "en": "Exalted Restoration"
+      },
+      "description": {
+        "es": "Si el solar muere fuera del Monte Celestia, su cuerpo desaparece, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Monte Celestia.",
+        "en": "If the solar dies outside Mount Celestia, its body disappears, and it gains a new body instantly, reviving with all its Hit Points somewhere in Mount Celestia."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "El solar puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the solar fails a saving throw, it can choose to succeed instead."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El solar tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The solar has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El solar realiza dos ataques con su espada voladora. Puede sustituir un ataque por un uso de su arco asesino.",
+        "en": "The solar makes two Flying Sword attacks. It can replace one attack with a use of Slaying Bow."
+      }
+    },
+    {
+      "name": {
+        "es": "Espada voladora",
+        "en": "Flying Sword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +15, alcance 3 m o 36 m a distancia. Acierto: 22 (4d6 + 8) de daño cortante más 36 (8d8) de daño radiante. Acierto o fallo: la espada regresa mágicamente a la mano del solar o levita a 1,5 m o menos de él inmediatamente después de un ataque a distancia.",
+        "en": "Melee or Ranged Attack Roll: +15, reach 10 ft. or range 120 ft. Hit: 22 (4d6 + 8) Slashing damage plus 36 (8d8) Radiant damage. Hit or Miss: The sword magically returns to the solar’s hand or hovers within 5 feet of the solar immediately after a ranged attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Arco asesino",
+        "en": "Slaying Bow"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 21, una criatura que el solar pueda ver a 180 m o menos. Fallo: si la criatura tiene 100 puntos de golpe o menos, morirá. De lo contrario, sufrirá 24 (4d8 + 6) de daño perforante más 36 (8d8) de daño radiante.",
+        "en": "Dexterity Saving Throw: DC 21, one creature the solar can see within 600 feet. Failure: If the creature has 100 Hit Points or fewer, it dies. It otherwise takes 24 (4d8 + 6) Piercing damage plus 36 (8d8) Radiant damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El solar lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 25):\nA voluntad: detectar el bien y el mal\n1/día cada uno: comunión, controlar el clima, disipar el bien y el mal, resurrección",
+        "en": "The solar casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 25):\nAt Will: Detect Evil and Good\n1/Day Each: Commune, Control Weather, Dispel Evil and Good, Resurrection"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Auxilio divino (3/día)",
+        "en": "Divine Aid (3/Day)"
+      },
+      "description": {
+        "es": "El solar lanza curar heridas (versión de nivel 2), levantar maldición o restablecimiento menor usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The solar casts Cure Wounds (level 2 version), Lesser Restoration, or Remove Curse, using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el solar puede emplear un uso para llevar a cabo una de las siguientes acciones. El solar recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the solar can expend a use to take one of the following actions. The solar regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada cegadora",
+        "en": "Blinding Gaze"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 25, una criatura que el solar pueda ver a 36 m o menos. Fallo: el objetivo tendrá el estado de cegado durante 1 minuto. Fallo o éxito: el solar no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "Constitution Saving Throw: DC 25, one creature the solar can see within 120 feet. Failure: The target has the Blinded condition for 1 minute. Failure or Success: The solar can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte radiante",
+        "en": "Radiant Teleport"
+      },
+      "description": {
+        "es": "El solar se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver. Tirada de salvación de Destreza: CD 25, todas las criaturas en una emanación de 3 m que se origina en el espacio de destino del solar. Fallo: 11 (2d10) de daño radiante. Éxito: la mitad del daño.",
+        "en": "The solar teleports up to 60 feet to an unoccupied space it can see. Dexterity Saving Throw: DC 25, each creature in a 10-foot Emanation originating from the solar at its destination space. Failure: 11 (2d10) Radiant damage. Success: Half damage."
+      }
+    }
+  ],
+  "source": "mm"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "monster-baboon",
+  "slug": "baboon",
+  "name": {
+    "es": "Babuino",
+    "en": "Baboon"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 12,
+  "hitPoints": "3 (1d6)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 14,
+    "con": 11,
+    "int": 4,
+    "wis": 12,
+    "cha": 6
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": "Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El babuino tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del babuino se encuentra a 1,5 m o menos de la criatura y no tiene el estado de incapacitado.",
+        "en": "The baboon has Advantage on an attack roll against a creature if at least one of the baboon’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +1, alcance 1,5 m. Acierto: 1 (1d4 − 1) de daño perforante.",
+        "en": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 (1d4 − 1) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

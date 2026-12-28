@@ -1,0 +1,97 @@
+{
+  "id": "monster-thri-kreen-marauder",
+  "slug": "thri-kreen-marauder",
+  "name": {
+    "es": "Merodeador thri-kreen",
+    "en": "Thri-kreen Marauder"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "33 (6d8 + 6)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 15,
+    "con": 13,
+    "int": 8,
+    "wis": 12,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +4, Supervivencia +3",
+    "en": ""
+  },
+  "languages": {
+    "es": "Thri-kreen; telepatía 18 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El thri-kreen realiza dos ataques con cualquier combinación de chatkcha y gythka.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Gythka",
+        "en": "Gythka"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 5 (1d8 + 1) de daño cortante más 2 (1d4) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Chatkcha",
+        "en": "Chatkcha"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 9/36 m. Acierto: 5 (1d6 + 2) de daño cortante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Salto",
+        "en": "Leap"
+      },
+      "description": {
+        "es": "El thri-kreen salta hasta 4,5 m gastando 1,5 m de movimiento.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Diminuto",
-    "en": "Medium"
+    "en": "Tiny"
   },
   "type": {
     "es": "Bestia",
@@ -18,41 +18,49 @@
     "en": "Unaligned"
   },
   "armorClass": 13,
-  "hitPoints": "11 (2d8 + 2)",
+  "hitPoints": "1 (1d4 − 1)",
+  "initiative": "+3 (13)",
   "speed": {
-    "es": "12 m, escalar 9 m",
-    "en": "40 ft., Climb 30 ft."
+    "es": "3 m, volar 18 m",
+    "en": "10 ft., Fly 60 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 5,
+    "dex": 16,
+    "con": 8,
+    "int": 2,
+    "wis": 14,
+    "cha": 6
   },
   "skills": {
-    "es": "Percepción +3, Sigilo +7",
-    "en": "Perception +3, Stealth +7"
+    "es": "Percepción +6",
+    "en": "Perception +6"
   },
   "senses": {
-    "es": "Vista ciega 3 m, Visión en la oscuridad 18 m;",
-    "en": "Blindsight 10 ft., Darkvision 60 ft.;"
+    "es": "Percepción pasiva 16",
+    "en": "Passive Perception 16"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
   "challengeRating": "0",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Garras",
+        "en": "Talons"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 1 de daño cortante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 1 Slashing damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.362). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.362). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

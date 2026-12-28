@@ -1,0 +1,87 @@
+{
+  "id": "monster-hippogriff",
+  "slug": "hippogriff",
+  "name": {
+    "es": "Hipogrifo",
+    "en": "Hippogriff"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 11,
+  "hitPoints": "26 (4d10 + 4)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "12 m, volar 18 m",
+    "en": "40 ft., Fly 60 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 13,
+    "con": 13,
+    "int": 2,
+    "wis": 12,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": "Perception +5"
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": "Passive Perception 15"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Pasar volando",
+        "en": "Flyby"
+      },
+      "description": {
+        "es": "El hipogrifo no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.",
+        "en": "The hippogriff doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hipogrifo realiza dos ataques de desgarro.",
+        "en": "The hippogriff makes two Rend attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Slashing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

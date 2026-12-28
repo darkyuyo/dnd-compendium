@@ -1,0 +1,76 @@
+{
+  "id": "monster-ankylosaurus",
+  "slug": "ankylosaurus",
+  "name": {
+    "es": "Anquilosaurio",
+    "en": "Ankylosaurus"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Bestia (dinosaurio)",
+    "en": "Beast (Dinosaur)"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 15,
+  "hitPoints": "68 (8d12 + 16)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 11,
+    "con": 15,
+    "int": 2,
+    "wis": 12,
+    "cha": 5
+  },
+  "savingThrows": {
+    "es": "Fue +6",
+    "en": "Str +6"
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": "Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El anquilosaurio realiza dos ataques con su cola.",
+        "en": "The ankylosaurus makes two Tail attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Cola",
+        "en": "Tail"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 9 (1d10 + 4) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +6, reach 10 ft. Hit: 9 (1d10 + 4) Bludgeoning damage. If the target is a Huge or smaller creature, it has the Prone condition."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -11,25 +11,26 @@
   },
   "type": {
     "es": "Aberración",
-    "en": "creature"
+    "en": "Aberration"
   },
   "alignment": {
     "es": "Sin alineamiento",
-    "en": "it has the Grappled condition"
+    "en": "Unaligned"
   },
-  "armorClass": 18,
-  "hitPoints": "54 (r2d8)",
+  "armorClass": 14,
+  "hitPoints": "54 (12d8)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "3o j';;tl:o 'o t' \\r'oD sAvr",
-    "en": "3o j';;tl:o 'o t' \\r'oD sAvr"
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 14,
+    "dex": 14,
+    "con": 11,
+    "int": 3,
+    "wis": 14,
+    "cha": 5
   },
   "skills": {
     "es": "Sigilo +4",
@@ -40,19 +41,46 @@
     "en": "Darkvision 60 ft.; Passive Perception 12"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
   "challengeRating": "2",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El grick realiza un ataque con su pico y uno con sus tentáculos.",
+        "en": "The grick makes one Beak attack and one Tentacles attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Pico",
+        "en": "Beak"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 9 (2d6 + 2) de daño perforante.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 9 (2d6 + 2) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculos",
+        "en": "Tentacles"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 7 (1d10 + 2) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 12 para escapar) por los cuatro tentáculos.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (1d10 + 2) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12) from all four tentacles."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.158). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.158). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

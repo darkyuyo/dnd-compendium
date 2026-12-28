@@ -1,0 +1,202 @@
+{
+  "id": "monster-arch-hag",
+  "slug": "arch-hag",
+  "name": {
+    "es": "Archisaga",
+    "en": "Arch-hag"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "333 (29d10 + 174)",
+  "initiative": "+16 (26)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 15,
+    "con": 23,
+    "int": 19,
+    "wis": 19,
+    "cha": 25
+  },
+  "savingThrows": {
+    "es": "Des +9, Sab +11",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +14, Percepción +11, Persuasión +21",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, psíquico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, cansancio, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Todos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 18 m; Percepción pasiva 21",
+    "en": ""
+  },
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Magia del aquelarre",
+        "en": "Coven Magic"
+      },
+      "description": {
+        "es": "Mientras esté a 9 m o menos de al menos dos aliadas sagas, la saga puede lanzar uno de los siguientes conjuros, que no requiere componentes materiales, usa el tiempo de lanzamiento normal del conjuro y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 19): augurio, encontrar familiar, identificar, localizar objeto, escudriñar o sirviente invisible. La saga debe finalizar un descanso largo antes de volver a usar este atributo para lanzar ese mismo conjuro.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día o 5/día en la guarida)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Lair)"
+      },
+      "description": {
+        "es": "La saga puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "La saga tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Huida rencorosa",
+        "en": "Spiteful Escape"
+      },
+      "description": {
+        "es": "Cuando los puntos de golpe de la saga se reducen a 0, solo muere si está a 9 m o menos de su anatema (aquello que el DM elija como lo que más odia la saga). De lo contrario, se queda con 1 punto de golpe, se teletransporta a un semiplano inofensivo y no puede regresar al plano que abandonó durante 2d6 días. Cuando se teletransporta, todas las criaturas a 18 m o menos del espacio que abandonó quedan malditas. Hasta que termine la maldición, una criatura tiene desventaja en las pruebas de característica y las tiradas de salvación, y la saga conoce su ubicación en cualquier lugar del multiverso.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La saga realiza dos ataques de garra espectral y usa su onda crepitante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra espectral",
+        "en": "Spectral Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +14, alcance 3 m o 18 m a distancia. Acierto: 17 (3d6 + 7) de daño de fuerza. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Onda crepitante",
+        "en": "Crackling Wave"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 22, todas las criaturas en un cono de 18 m. Fallo: 32 (5d12) de daño de relámpago. Éxito: la mitad del daño. Fallo o éxito: el objetivo queda maldito hasta el final del siguiente turno de la saga. No puede llevar a cabo reacciones hasta que termine la maldición.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "La saga lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 22):\nA voluntad: detectar pensamientos, puerta dimensional, disipar magia, patrón hipnótico\n2/día cada uno: sugestión en masa, alterar los recuerdos, desplazamiento entre planos",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Golpe de bruja",
+        "en": "Witch Strike"
+      },
+      "description": {
+        "es": "Todas las criaturas malditas por la saga que estén a 18 m o menos de ella reciben 14 (4d6) de daño de relámpago.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Trabalenguas",
+        "en": "Tongue Twister"
+      },
+      "description": {
+        "es": "La saga lanza contrahechizo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros. Si el objetivo falla su tirada de salvación, queda maldito hasta el final de su siguiente turno. Hasta que termine la maldición, no puede lanzar conjuros con componente verbal y, cuando habla, dice lo contrario de lo que quiere decir.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, la saga puede emplear un uso para llevar a cabo una de las siguientes acciones. La saga recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Magia maliciosa",
+        "en": "Malicious Magic"
+      },
+      "description": {
+        "es": "La saga utiliza su lanzamiento de conjuros para lanzar puerta dimensional o patrón hipnótico. La saga no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Zarpazo de saga",
+        "en": "Hag's Swipe"
+      },
+      "description": {
+        "es": "La saga realiza un ataque de garra espectral.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "mm"
+}

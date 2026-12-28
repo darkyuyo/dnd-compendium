@@ -1,0 +1,130 @@
+{
+  "id": "monster-barlgura",
+  "slug": "barlgura",
+  "name": {
+    "es": "Barlgura",
+    "en": "Barlgura"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "85 (10d10 + 30)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "12 m, trepar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 15,
+    "con": 16,
+    "int": 7,
+    "wis": 14,
+    "cha": 9
+  },
+  "savingThrows": {
+    "es": "Des +5, Con +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación demoníaca",
+        "en": "Demonic Restoration"
+      },
+      "description": {
+        "es": "Si el barlgura muere fuera del Abismo, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Abismo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El barlgura realiza un ataque de mordisco atormentador y dos de vapuleo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco atormentador",
+        "en": "Tormenting Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 11 (2d6 + 4) de daño perforante más 13 (2d12) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vapuleo",
+        "en": "Thrash"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 9 (1d10 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El barlgura lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\n2/día cada uno: disfrazarse, invisibilidad (solo sobre sí mismo)\n1/día cada uno: enmarañar, asesino fantasmal (versión de nivel 6)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Salto",
+        "en": "Leap"
+      },
+      "description": {
+        "es": "El barlgura salta hasta 12 m gastando 3 m de movimiento.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

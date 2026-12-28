@@ -1,0 +1,94 @@
+{
+  "id": "monster-young-blue-dragon",
+  "slug": "young-blue-dragon",
+  "name": {
+    "es": "Dragón azul joven",
+    "en": "Young Blue Dragon"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Dragón (cromático)",
+    "en": "Dragon (Chromatic)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "152 (16d10 + 64)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m, excavar 6 m, volar 24 m",
+    "en": "40 ft., Burrow 20 ft., Fly 80 ft."
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 10,
+    "con": 19,
+    "int": 14,
+    "wis": 13,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +4, Sab +5",
+    "en": "Dex +4, Wis +5"
+  },
+  "skills": {
+    "es": "Percepción +9, Sigilo +4",
+    "en": "Perception +9, Stealth +4"
+  },
+  "immunities": {
+    "es": "Relámpago",
+    "en": "Lightning"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 19",
+    "en": "Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 19"
+  },
+  "languages": {
+    "es": "Común, dracónico",
+    "en": "Common, Draconic"
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro.",
+        "en": "The dragon makes three Rend attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Acierto: 12 (2d6 + 5) de daño cortante más 5 (1d10) de daño de relámpago.",
+        "en": "Melee Attack Roll: +9, reach 10 ft. Hit: 12 (2d6 + 5) Slashing damage plus 5 (1d10) Lightning damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de relámpago (recarga 5–6)",
+        "en": "Lightning Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 16, todas las criaturas en una línea de 18 m de largo y 1,5 m de ancho. Fallo: 55 (10d10) de daño de relámpago. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 16, each creature in a 60-foot-long, 5-foot-wide Line. Failure: 55 (10d10) Lightning damage. Success: Half damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

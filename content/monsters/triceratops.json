@@ -1,0 +1,72 @@
+{
+  "id": "monster-triceratops",
+  "slug": "triceratops",
+  "name": {
+    "es": "Triceratops",
+    "en": "Triceratops"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Bestia (dinosaurio)",
+    "en": "Beast (Dinosaur)"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 14,
+  "hitPoints": "114 (12d12 + 36)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "15 m",
+    "en": "50 ft."
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 9,
+    "con": 17,
+    "int": 2,
+    "wis": 11,
+    "cha": 5
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": "Passive Perception 10"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El triceratops realiza dos ataques de cornada.",
+        "en": "The triceratops makes two Gore attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Cornada",
+        "en": "Gore"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 19 (2d12 + 6) de daño perforante. Si el objetivo es una criatura Enorme o más pequeña y el triceratops recorre al menos 6 m en línea recta hacia ella justo antes de acertarle, esta recibirá 9 (2d8) de daño perforante adicional y tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +9, reach 5 ft. Hit: 19 (2d12 + 6) Piercing damage. If the target is Huge or smaller and the triceratops moved 20+ feet straight toward it immediately before the hit, the target takes an extra 9 (2d8) Piercing damage and has the Prone condition."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

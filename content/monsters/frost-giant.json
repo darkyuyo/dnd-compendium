@@ -1,0 +1,105 @@
+{
+  "id": "monster-frost-giant",
+  "slug": "frost-giant",
+  "name": {
+    "es": "Gigante de escarcha",
+    "en": "Frost Giant"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "149 (13d12 + 65)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 23,
+    "dex": 9,
+    "con": 21,
+    "int": 9,
+    "wis": 10,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Con +8, Sab +3, Car +4",
+    "en": "Con +8, Wis +3, Cha +4"
+  },
+  "skills": {
+    "es": "Atletismo +9, Percepción +3",
+    "en": "Athletics +9, Perception +3"
+  },
+  "immunities": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": "Passive Perception 13"
+  },
+  "languages": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gigante realiza dos ataques con su hacha escarchada o su gran arco en cualquier combinación.",
+        "en": "The giant makes two attacks, using Frost Axe or Great Bow in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha escarchada",
+        "en": "Frost Axe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Acierto: 19 (2d12 + 6) de daño cortante más 9 (2d8) de daño de frío.",
+        "en": "Melee Attack Roll: +9, reach 10 ft. Hit: 19 (2d12 + 6) Slashing damage plus 9 (2d8) Cold damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Gran arco",
+        "en": "Great Bow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +9, alcance 45/180 m. Acierto: 17 (2d10 + 6) de daño perforante más 7 (2d6) de daño de frío y la velocidad del objetivo se reducirá en 3 m hasta el final de su siguiente turno.",
+        "en": "Ranged Attack Roll: +9, range 150/600 ft. Hit: 17 (2d10 + 6) Piercing damage plus 7 (2d6) Cold damage, and the target’s Speed decreases by 10 feet until the end of its next turn."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Grito de guerra (recarga 5–6)",
+        "en": "War Cry (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El gigante o una criatura de su elección que pueda verlo u oírlo obtiene 16 (2d10 + 5) puntos de golpe temporales y ventaja en las tiradas de ataque hasta el principio del siguiente turno del gigante.",
+        "en": "The giant or one creature of its choice that can see or hear it gains 16 (2d10 + 5) Temporary Hit Points and has Advantage on attack rolls until the start of the giant’s next turn."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

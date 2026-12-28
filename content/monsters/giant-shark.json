@@ -17,42 +17,71 @@
     "es": "Sin alineamiento",
     "en": "Unaligned"
   },
-  "armorClass": 14,
+  "armorClass": 13,
   "hitPoints": "92 (8d12 + 40)",
+  "initiative": "+3 (13)",
   "speed": {
-    "es": "5kllI'ot'",
-    "en": "5kllI'ot'"
+    "es": "1,5 m, nadar 18 m",
+    "en": "5 ft., Swim 60 ft."
   },
   "abilityScores": {
-    "str": 16,
-    "dex": 13,
-    "con": 15,
-    "int": 10,
+    "str": 23,
+    "dex": 11,
+    "con": 21,
+    "int": 1,
     "wis": 10,
-    "cha": 10
+    "cha": 5
   },
   "skills": {
     "es": "Percepción +3",
     "en": "Perception +3"
   },
   "senses": {
-    "es": "Vista ciega 18 m; Percepción pasiva 9",
-    "en": "Blindsight 60 ft.; Passive Perception 9"
+    "es": "Visión ciega 18 m; Percepción pasiva 13",
+    "en": "Blindsight 60 ft.; Passive Perception 13"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "3",
-  "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Respirar en el agua",
+        "en": "Water Breathing"
+      },
+      "description": {
+        "es": "El tiburón solo puede respirar bajo el agua.",
+        "en": "The shark can breathe only underwater."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El tiburón realiza dos ataques de mordisco.",
+        "en": "The shark makes two Bite attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9 (con ventaja si el objetivo no tiene todos sus puntos de golpe), alcance 1,5 m. Acierto: 22 (3d10 + 6) de daño perforante.",
+        "en": "Melee Attack Roll: +9 (with Advantage if the target doesn’t have all its Hit Points), reach 5 ft. Hit: 22 (3d10 + 6) Piercing damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.359). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.359). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

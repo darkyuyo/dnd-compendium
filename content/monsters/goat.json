@@ -1,0 +1,70 @@
+{
+  "id": "monster-goat",
+  "slug": "goat",
+  "name": {
+    "es": "Cabra",
+    "en": "Goat"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 10,
+  "hitPoints": "4 (1d8)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "12 m, trepar 9 m",
+    "en": "40 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 10,
+    "con": 11,
+    "int": 2,
+    "wis": 10,
+    "cha": 5
+  },
+  "savingThrows": {
+    "es": "Fue +2",
+    "en": "Str +2"
+  },
+  "skills": {
+    "es": "Percepción +2",
+    "en": "Perception +2"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": "Darkvision 60 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Embestir",
+        "en": "Ram"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 1 de daño contundente o 2 (1d4) de daño contundente si la cabra recorre al menos 6 m en línea recta hacia el objetivo justo antes de acertarle.",
+        "en": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Bludgeoning damage, or 2 (1d4) Bludgeoning damage if the goat moved 20+ feet straight toward the target immediately before the hit."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

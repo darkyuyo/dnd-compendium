@@ -1,0 +1,111 @@
+{
+  "id": "monster-treant",
+  "slug": "treant",
+  "name": {
+    "es": "Ent",
+    "en": "Treant"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Caótico bueno",
+    "en": "Chaotic Good"
+  },
+  "armorClass": 16,
+  "hitPoints": "138 (12d12 + 60)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 23,
+    "dex": 8,
+    "con": 21,
+    "int": 12,
+    "wis": 16,
+    "cha": 12
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "resistances": {
+    "es": "Contundente, perforante",
+    "en": "Bludgeoning, Piercing"
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": "Passive Perception 13"
+  },
+  "languages": {
+    "es": "Común, druídico, elfo, silvano",
+    "en": "Common, Druidic, Elvish, Sylvan"
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "El ent inflige el doble de daño a objetos y estructuras.",
+        "en": "The treant deals double damage to objects and structures."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El ent realiza dos ataques con su golpe.",
+        "en": "The treant makes two Slam attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 1,5 m. Acierto: 16 (3d6 + 6) de daño contundente.",
+        "en": "Melee Attack Roll: +10, reach 5 ft. Hit: 16 (3d6 + 6) Bludgeoning damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lluvia de corteza",
+        "en": "Hail of Bark"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +10, alcance 54 m. Acierto: 28 (4d10 + 6) de daño perforante.",
+        "en": "Ranged Attack Roll: +10, range 180 ft. Hit: 28 (4d10 + 6) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Animar árboles (1/día)",
+        "en": "Animate Trees (1/Day)"
+      },
+      "description": {
+        "es": "El ent anima mágicamente hasta dos árboles que pueda ver a 18 m o menos de él. Cada árbol usa el perfil del ent, salvo que sus puntuaciones de Inteligencia y Carisma son de 1, no puede hablar y no tiene esta acción. El árbol juega su turno justo después del ent en el mismo orden de iniciativa y obedece al ent. Un árbol permanece animado durante 1 día o hasta que muera, hasta que muera el ent o hasta que esté a 36 m o más de distancia de él. Luego, el árbol echa raíces si es posible.",
+        "en": "The treant magically animates up to two trees it can see within 60 feet of itself. Each tree uses the Treant stat block, except it has Intelligence and Charisma scores of 1, it can’t speak, and it lacks this action. The tree takes its turn immediately after the treant on the same Initiative count, and it obeys the treant. A tree remains animate for 1 day or until it dies, the treant dies, or it is more than 120 feet from the treant. The tree then takes root if possible."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

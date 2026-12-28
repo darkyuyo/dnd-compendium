@@ -1,0 +1,73 @@
+{
+  "id": "monster-boar",
+  "slug": "boar",
+  "name": {
+    "es": "Jabalí",
+    "en": "Boar"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 11,
+  "hitPoints": "13 (2d8 + 4)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 11,
+    "con": 14,
+    "int": 2,
+    "wis": 9,
+    "cha": 5
+  },
+  "senses": {
+    "es": "Percepción pasiva 9",
+    "en": "Passive Perception 9"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Furia maltrecha",
+        "en": "Bloodied Fury"
+      },
+      "description": {
+        "es": "Mientras esté maltrecho, el jabalí tiene ventaja en las tiradas de ataque.",
+        "en": "While Bloodied, the boar has Advantage on attack rolls."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Colmillos",
+        "en": "Gore"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 4 (1d6 + 1) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña y el jabalí recorre al menos 6 m en línea recta hacia ella justo antes de acertarle, esta recibirá 3 (1d6) de daño perforante adicional y tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Piercing damage. If the target is a Medium or smaller creature and the boar moved 20+ feet straight toward it immediately before the hit, the target takes an extra 3 (1d6) Piercing damage and has the Prone condition."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

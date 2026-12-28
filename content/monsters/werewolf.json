@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Monstruosidad (licántropo)",
@@ -19,8 +19,9 @@
   },
   "armorClass": 15,
   "hitPoints": "71 (11d8 + 22)",
+  "initiative": "+4 (14)",
   "speed": {
-    "es": "9 m, 12 m (wolf form only)",
+    "es": "9 m, 12 m (solo en forma de lobo)",
     "en": "30 ft., 40 ft. (wolf form only)"
   },
   "abilityScores": {
@@ -28,31 +29,94 @@
     "dex": 14,
     "con": 14,
     "int": 10,
-    "wis": 10,
+    "wis": 11,
     "cha": 10
   },
   "skills": {
     "es": "Percepción +4, Sigilo +4",
     "en": "Perception +4, Stealth +4"
   },
+  "gear": {
+    "es": "Arco largo",
+    "en": "Longbow"
+  },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
     "en": "Darkvision 60 ft.; Passive Perception 14"
   },
   "languages": {
-    "es": "Común (no puede hablar in wolf form)",
-    "en": "Common (can't speak in wolf form)"
+    "es": "Común (no puede hablar en forma de lobo)",
+    "en": "Common (can’t speak in wolf form)"
   },
   "challengeRating": "3",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El hombre lobo tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del hombre lobo se encuentra a 1,5 m o menos de la criatura y no tiene el estado de incapacitado.",
+        "en": "The werewolf has Advantage on an attack roll against a creature if at least one of the werewolf’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hombre lobo realiza dos ataques con su arañazo o su arco largo en cualquier combinación. Puede sustituir uno de ellos por un ataque de mordisco.",
+        "en": "The werewolf makes two attacks, using Scratch or Longbow in any combination. It can replace one attack with a Bite attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Arañazo",
+        "en": "Scratch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo en forma de lobo o híbrida)",
+        "en": "Bite (Wolf or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 12 (2d8 + 3) de daño perforante. Si el objetivo es un humanoide, sufre el siguiente efecto. Tirada de salvación de Constitución: CD 12. Fallo: el objetivo estará maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en vez de ello, se convertirá en un hombre lobo controlado por el GM y tendrá 10 puntos de golpe. Éxito: el objetivo será inmune a la maldición de este hombre lobo durante 24 horas.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3) Piercing damage. If the target is a Humanoid, it is subjected to the following effect. Constitution Saving Throw: DC 12. Failure: The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a Werewolf under the GM’s control and has 10 Hit Points. Success: The target is immune to this werewolf’s curse for 24 hours."
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo (solo en forma humanoide o híbrida)",
+        "en": "Longbow (Humanoid or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 45/180 m. Acierto: 11 (2d8 + 2) de daño perforante.",
+        "en": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 11 (2d8 + 2) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El hombre lobo adopta la forma de un híbrido de lobo-humanoide Grande o de un lobo Mediano, o recupera su verdadera forma humanoide. Su perfil, salvo por el tamaño, es el mismo en todas las formas. Cualquier equipo que vista o lleve no se transformará.",
+        "en": "The werewolf shape-shifts into a Large wolf-humanoid hybrid or a Medium wolf, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn’t transformed."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.327). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.327). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

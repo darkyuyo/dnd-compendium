@@ -1,0 +1,66 @@
+{
+  "id": "monster-giant-weasel",
+  "slug": "giant-weasel",
+  "name": {
+    "es": "Comadreja gigante",
+    "en": "Giant Weasel"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "9 (2d8)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "12 m, trepar 9 m",
+    "en": "40 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 17,
+    "con": 10,
+    "int": 4,
+    "wis": 12,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Acrobacias +5, Percepción +3, Sigilo +5",
+    "en": "Acrobatics +5, Perception +3, Stealth +5"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": "Darkvision 60 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 5 (1d4 + 3) de daño perforante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

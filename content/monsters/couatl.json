@@ -1,0 +1,116 @@
+{
+  "id": "monster-couatl",
+  "slug": "couatl",
+  "name": {
+    "es": "Couatl",
+    "en": "Couatl"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Celestial",
+    "en": "Celestial"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 19,
+  "hitPoints": "60 (8d8 + 24)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m, volar 27 m",
+    "en": "30 ft., Fly 90 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 20,
+    "con": 17,
+    "int": 18,
+    "wis": 20,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Con +5, Sab +7",
+    "en": "Con +5, Wis +7"
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Psíquico, radiante",
+    "en": "Psychic, Radiant"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 15",
+    "en": "Truesight 120 ft.; Passive Perception 15"
+  },
+  "languages": {
+    "es": "Todos; telepatía 36 m",
+    "en": "All; telepathy 120 ft."
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Mente protegida",
+        "en": "Shielded Mind"
+      },
+      "description": {
+        "es": "Los pensamientos del couatl no se pueden leer de ninguna forma y otras criaturas solo pueden comunicarse con él telepáticamente si se lo permite.",
+        "en": "The couatl’s thoughts can’t be read by any means, and other creatures can communicate with it telepathically only if it allows them."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 11 (1d12 + 5) de daño perforante y el objetivo tendrá el estado de envenenado hasta el final del siguiente turno del couatl.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 11 (1d12 + 5) Piercing damage, and the target has the Poisoned condition until the end of the couatl’s next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Constreñir",
+        "en": "Constrict"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 15, una criatura Mediana o más pequeña que el couatl pueda ver a 1,5 m o menos. Fallo: 8 (1d6 + 5) de daño contundente. El objetivo tendrá el estado de agarrado (CD 13 para escapar) y el de apresado hasta que el agarre termine.",
+        "en": "Strength Saving Throw: DC 15, one Medium or smaller creature the couatl can see within 5 feet. Failure: 8 (1d6 + 5) Bludgeoning damage. The target has the Grappled condition (escape DC 13), and it has the Restrained condition until the grapple ends."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El couatl lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: cambiar de forma (solo forma de bestia o humanoide, no se obtienen puntos de golpe temporales del conjuro y no se requieren concentración ni puntos de golpe temporales para mantener el conjuro), detectar el bien y el mal, detectar magia, detectar pensamientos\n1/día cada uno: crear comida y agua, dormir, ensueño, escudriñar, restablecimiento mayor",
+        "en": "The couatl casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability (spell save DC 15):\nAt Will: Detect Evil and Good, Detect Magic, Detect Thoughts, Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n1/Day Each: Create Food and Water, Dream, Greater Restoration, Scrying, Sleep"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Auxilio divino (2/día)",
+        "en": "Divine Aid (2/Day)"
+      },
+      "description": {
+        "es": "El couatl lanza bendición, restablecimiento menor o santuario, que no requieren componentes y utilizan la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The couatl casts Bless, Lesser Restoration, or Sanctuary, requiring no spell components and using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

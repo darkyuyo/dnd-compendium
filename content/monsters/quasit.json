@@ -1,0 +1,115 @@
+{
+  "id": "monster-quasit",
+  "slug": "quasit",
+  "name": {
+    "es": "Quasit",
+    "en": "Quasit"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "25 (10d4)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 5,
+    "dex": 17,
+    "con": 10,
+    "int": 7,
+    "wis": 10,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Sigilo +5",
+    "en": "Stealth +5"
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": "Cold, Fire, Lightning"
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": "Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 10",
+    "en": "Darkvision 120 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Abisal, común",
+    "en": "Abyssal, Common"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El quasit tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The quasit has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 5 (1d4 + 3) de daño cortante y el objetivo tendrá el estado de envenenado hasta el principio del siguiente turno del quasit.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Slashing damage, and the target has the Poisoned condition until the start of the quasit’s next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Asustar (1/día)",
+        "en": "Scare (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 10, una criatura a 6 m o menos. Fallo: el objetivo tendrá el estado de asustado. Al final de cada uno de sus turnos, el objetivo repetirá la tirada de salvación y, si tiene éxito, se librará del efecto. Tras 1 minuto, tendrá éxito automáticamente.",
+        "en": "Wisdom Saving Throw: DC 10, one creature within 20 feet. Failure: The target has the Frightened condition. At the end of each of its turns, the target repeats the save, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+      }
+    },
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El quasit cambia de forma para parecerse a un ciempiés (velocidad 12 m, trepar 12 m), un murciélago (3 m, volar 12 m) o un sapo (12 m, nadar 12 m), o recupera su auténtica forma. Su perfil es el mismo en todas las formas, excepto por su velocidad. Cualquier equipo que vista o lleve no se transformará.",
+        "en": "The quasit shape-shifts to resemble a bat (Speed 10 ft., Fly 40 ft.), a centipede (40 ft., Climb 40 ft.), or a toad (40 ft., Swim 40 ft.), or it returns to its true form. Its game statistics are the same in each form, except for its Speed. Any equipment it is wearing or carrying isn’t transformed."
+      }
+    },
+    {
+      "name": {
+        "es": "Invisibilidad",
+        "en": "Invisibility"
+      },
+      "description": {
+        "es": "El quasit lanza invisibilidad sobre sí mismo sin necesidad de componentes y utiliza el Carisma como aptitud mágica.",
+        "en": "The quasit casts Invisibility on itself, requiring no spell components and using Charisma as the spellcasting ability."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

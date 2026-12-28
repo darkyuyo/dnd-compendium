@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Monstruosidad (licántropo)",
@@ -19,40 +19,93 @@
   },
   "armorClass": 15,
   "hitPoints": "97 (15d8 + 30)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "9 m, 12 m (boar form only)",
+    "es": "9 m, 12 m (solo en forma de jabalí)",
     "en": "30 ft., 40 ft. (boar form only)"
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 16,
-    "con": 2,
+    "str": 17,
+    "dex": 10,
+    "con": 15,
     "int": 10,
-    "wis": 10,
-    "cha": 10
+    "wis": 11,
+    "cha": 8
   },
   "skills": {
-    "es": "Percepción +4, Sigilo +5",
-    "en": "Perception +4, Stealth +5"
+    "es": "Percepción +2",
+    "en": "Perception +2"
+  },
+  "gear": {
+    "es": "Jabalinas (6)",
+    "en": "Javelins (6)"
   },
   "senses": {
-    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
-    "en": "Darkvision 60 ft.; Passive Perception 14"
+    "es": "Percepción pasiva 12",
+    "en": "Passive Perception 12"
   },
   "languages": {
-    "es": "Común (no puede hablar in rat form)",
-    "en": "Common (can't speak in rat form)"
+    "es": "Común (no puede hablar en forma de jabalí)",
+    "en": "Common (can’t speak in boar form)"
   },
-  "challengeRating": "2",
+  "challengeRating": "4",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hombre jabalí realiza dos ataques con sus colmillos o sus jabalinas en cualquier combinación. Puede sustituir uno de ellos por un ataque de mordisco.",
+        "en": "The wereboar makes two attacks, using Javelin or Tusk in any combination. It can replace one attack with a Gore attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Colmillos (solo en forma de jabalí o híbrida)",
+        "en": "Tusk (Boar or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña y el hombre jabalí recorre al menos 6 m en línea recta hacia ella justo antes de acertarle, esta recibirá 7 (2d6) de daño perforante adicional y tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Piercing damage. If the target is a Medium or smaller creature and the wereboar moved 20+ feet straight toward it immediately before the hit, the target takes an extra 7 (2d6) Piercing damage and has the Prone condition."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo en forma de jabalí o híbrida)",
+        "en": "Gore (Boar or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 12 (2d8 + 3) de daño perforante. Si el objetivo es un humanoide, sufre el siguiente efecto. Tirada de salvación de Constitución: CD 12. Fallo: el objetivo estará maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en vez de ello, se convertirá en un hombre jabalí controlado por el GM y tendrá 10 puntos de golpe. Éxito: el objetivo será inmune a la maldición de este hombre jabalí durante 24 horas.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3) Piercing damage. If the target is a Humanoid, it is subjected to the following effect. Constitution Saving Throw: DC 12. Failure: The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a Wereboar under the GM’s control and has 10 Hit Points. Success: The target is immune to this wereboar’s curse for 24 hours."
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina (solo en forma humanoide o híbrida)",
+        "en": "Javelin (Humanoid or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 9/36 m a distancia. Acierto: 13 (3d6 + 3) de daño perforante.",
+        "en": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 30/120 ft. Hit: 13 (3d6 + 3) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El hombre jabalí adopta la forma de un híbrido de jabalí-humanoide Mediano o de un jabalí Pequeño, o recupera su verdadera forma humanoide. Su perfil, salvo por el tamaño, es el mismo en todas las formas. Cualquier equipo que vista o lleve no se transformará.",
+        "en": "The wereboar shape-shifts into a Medium boar-humanoid hybrid or a Small boar, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn’t transformed."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.325). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.325). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

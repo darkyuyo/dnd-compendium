@@ -18,37 +18,110 @@
     "en": "Neutral"
   },
   "armorClass": 9,
-  "hitPoints": "127 (l sd8 + 60)",
+  "hitPoints": "127 (15d8 + 60)",
+  "initiative": "−1 (9)",
   "speed": {
     "es": "9 m",
     "en": "30 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
+    "str": 19,
+    "dex": 9,
+    "con": 18,
+    "int": 6,
     "wis": 10,
-    "cha": 10
+    "cha": 5
+  },
+  "immunities": {
+    "es": "Relámpago, veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": "Lightning, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned"
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
     "en": "Darkvision 60 ft.; Passive Perception 10"
   },
   "languages": {
-    "es": "Entiende Común plus one other",
-    "en": "Understands Common plus one other"
+    "es": "Entiende común y otro idioma, pero no puede hablar",
+    "en": "Understands Common plus one other language but can’t speak"
   },
   "challengeRating": "5",
   "proficiencyBonus": "+3",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Absorción de relámpago",
+        "en": "Lightning Absorption"
+      },
+      "description": {
+        "es": "Siempre que fuese a recibir daño de relámpago, el gólem recupera una cantidad de puntos de golpe igual al daño de relámpago infligido.",
+        "en": ". Whenever the golem is subjected to Lightning damage, it regains a number of Hit Points equal to the Lightning damage dealt."
+      }
+    },
+    {
+      "name": {
+        "es": "Aversión al fuego",
+        "en": "Aversion to Fire"
+      },
+      "description": {
+        "es": "Si el gólem recibe daño de fuego, tendrá desventaja en las tiradas de ataque y las pruebas de característica hasta el final de su siguiente turno.",
+        "en": "If the golem takes Fire damage, it has Disadvantage on attack rolls and ability checks until the end of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Berserk",
+        "en": "Berserk"
+      },
+      "description": {
+        "es": "Siempre que el gólem comience su turno maltrecho, tira 1d6. Si sacas un 6, el gólem se ve poseído por una furia berserk. En cada uno de los turnos que pase en este estado, el gólem atacará a la criatura más cercana que pueda ver. Si no hay ninguna criatura lo bastante próxima como para que se mueva hasta ella y la ataque, el gólem atacará a un objeto. Una vez que el gólem se ve poseído por la furia berserk, continuará así hasta que sea destruido o deje de estar maltrecho.\n\nSi el creador del gólem está a 18 m o menos de este, podrá intentar calmarlo empleando una acción para realizar una prueba de Carisma (Persuasión) con CD 15; el gólem deberá ser capaz de oír a su creador. Si supera la prueba, el gólem dejará de estar en estado berserk hasta el principio de su siguiente turno. En ese momento, volverá a tirar según su atributo Berserk si sigue maltrecho.",
+        "en": "Whenever the golem starts its turn Bloodied, roll 1d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object. Once the golem goes berserk, it remains so until it is destroyed or it is no longer Bloodied. The golem’s creator, if within 60 feet of the berserk golem, can try to calm it by taking an action to make a DC 15 Charisma (Persuasion) check; the golem must be able to hear its creator. If this check succeeds, the golem ceases being berserk until the start of its next turn, at which point it resumes rolling for the Berserk trait again if it is still Bloodied."
+      }
+    },
+    {
+      "name": {
+        "es": "Forma inmutable",
+        "en": "Immutable Form"
+      },
+      "description": {
+        "es": "El gólem no puede cambiar de forma.",
+        "en": "The golem can’t shape-shift."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El gólem tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The golem has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gólem realiza dos ataques con su golpe.",
+        "en": "The golem makes two Slam attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño contundente más 4 (1d8) de daño de relámpago.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage plus 4 (1d8) Lightning damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.121). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.121). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

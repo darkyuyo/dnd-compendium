@@ -15,44 +15,97 @@
   },
   "alignment": {
     "es": "Legal bueno",
-    "en": "Lawful Cood"
+    "en": "Lawful Good"
   },
-  "armorClass": 10,
+  "armorClass": 12,
   "hitPoints": "7 (2d6)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "1,5 m, rly 9 m (levitar)",
-    "en": "5 ft., rly 30 ft. (hover)"
+    "es": "1,5 m, volar 9 m (levitar)",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
+    "str": 6,
+    "dex": 15,
     "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 14,
+    "wis": 14,
+    "cha": 11
   },
   "skills": {
-    "es": "Arcano +4, Historia +4, Religión +4",
-    "en": "Arcana +4, History +4, Religion +4"
+    "es": "Conocimiento arcano +4, Historia +4, Religión +4",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "Psíquico",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende infracomún, pero no puede hablar; telepatía 18 m",
+    "en": ""
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
-    "en": "Darkvision 60 ft.; Passive Perception 12"
+    "en": ""
   },
-  "languages": {
-    "es": "Entiende Infrasombroso pero can't",
-    "en": "Understands Undercommon but can't"
-  },
-  "challengeRating": "?",
+  "challengeRating": "1/8",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Telepatía avanzada",
+        "en": "Advanced Telepathy"
+      },
+      "description": {
+        "es": "El flumph percibe el contenido de cualquier comunicación telepática a 18 m o menos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Deficiencia postural",
+        "en": "Prone Deficiency"
+      },
+      "description": {
+        "es": "Si el flumph sufre el estado de derribado, tira un dado. Con un resultado impar, tendrá el estado de incapacitado. Al final de cada uno de sus turnos, hace una tirada de salvación de Destreza CD 10; si la supera, se libra del estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Velo telepático",
+        "en": "Telepathic Shroud"
+      },
+      "description": {
+        "es": "Los pensamientos del flumph no se pueden leer de ninguna manera, y la magia no puede detectar su ubicación ni observarlo a distancia.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": "Tentacle"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rociada apestosa (1/día)",
+        "en": "Stench Spray (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 10, una criatura que el flumph pueda ver a 4,5 m o menos. Fallo: el objetivo queda cubierto de un líquido hediondo, apesta durante 1d4 horas y tiene el estado de envenenado mientras dure el hedor. Las demás criaturas tienen el estado de envenenadas mientras estén en una emanación de 1,5 m que se origina en el objetivo. Este puede librarse del hedor si se baña durante un descanso corto o largo.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.122). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.122). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

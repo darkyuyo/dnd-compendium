@@ -2,57 +2,89 @@
   "id": "monster-tyrannosaurus-rex",
   "slug": "tyrannosaurus-rex",
   "name": {
-    "es": "Tiranosaurio Rex",
+    "es": "Tiranosaurio rex",
     "en": "Tyrannosaurus Rex"
   },
   "size": {
     "es": "Enorme",
-    "en": "Large"
+    "en": "Huge"
   },
   "type": {
     "es": "Bestia (dinosaurio)",
-    "en": "creature"
+    "en": "Beast (Dinosaur)"
   },
   "alignment": {
     "es": "Sin alineamiento",
-    "en": "it has the Grappled condition"
+    "en": "Unaligned"
   },
-  "armorClass": 10,
-  "hitPoints": "19 (3dI0 + 3)",
+  "armorClass": 13,
+  "hitPoints": "136 (13d12 + 52)",
+  "initiative": "+3 (13)",
   "speed": {
-    "es": "3 m, volar 15 m",
-    "en": "10 ft., Fly 50 ft."
+    "es": "15 m",
+    "en": "50 ft."
   },
   "abilityScores": {
-    "str": 10,
+    "str": 25,
     "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 19,
+    "int": 2,
+    "wis": 12,
+    "cha": 9
+  },
+  "savingThrows": {
+    "es": "Fue +10, Sab +4",
+    "en": "Str +10, Wis +4"
   },
   "skills": {
-    "es": "Percepción +3",
-    "en": "Perception +3"
+    "es": "Percepción +4",
+    "en": "Perception +4"
   },
   "senses": {
-    "es": "Vista ciega 3 m; Percepción pasiva 10",
-    "en": "Blindsight 10 ft.; Passive Perception 10"
+    "es": "Percepción pasiva 14",
+    "en": "Passive Perception 14"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "0",
-  "proficiencyBonus": "+2",
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El tiranosaurio realiza un ataque de mordisco y uno con su cola.",
+        "en": "The tyrannosaurus makes one Bite attack and one Tail attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Cola",
+        "en": "Tail"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 4,5 m. Acierto: 25 (4d8 + 7) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +10, reach 15 ft. Hit: 25 (4d8 + 7) Bludgeoning damage. If the target is a Huge or smaller creature, it has the Prone condition."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Acierto: 33 (4d12 + 7) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 17 para escapar). Mientras esté agarrada, tendrá el estado de apresada y no podrá ser objetivo de la cola del tiranosaurio.",
+        "en": "Melee Attack Roll: +10, reach 10 ft. Hit: 33 (4d12 + 7) Piercing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 17). While Grappled, the target has the Restrained condition and can’t be targeted by the tyrannosaurus’s Tail."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.372). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.372). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

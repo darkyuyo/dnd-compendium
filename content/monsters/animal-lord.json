@@ -1,0 +1,201 @@
+{
+  "id": "monster-animal-lord",
+  "slug": "animal-lord",
+  "name": {
+    "es": "Señor de los animales",
+    "en": "Animal Lord"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Celestial",
+    "en": "Celestial"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 19,
+  "hitPoints": "323 (34d8 + 170)",
+  "initiative": "+19 (29)",
+  "speed": {
+    "es": "18 m, volar 15 m (levitar), nadar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 25,
+    "con": 20,
+    "int": 19,
+    "wis": 23,
+    "cha": 22
+  },
+  "savingThrows": {
+    "es": "Con +11, Sab +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +13, Atletismo +13, Percepción +18, Sigilo +13",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, necrótico, psíquico, radiante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, aturdido, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Todos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 28",
+    "en": ""
+  },
+  "challengeRating": "20",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Señorío animal",
+        "en": "Animal Lordship"
+      },
+      "description": {
+        "es": "Un señor de los animales representa a un cazador, un forrajeador o un sabio (a elección del DM), lo que determina ciertos atributos de este perfil.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "El señor de los animales puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia señorial",
+        "en": "Lordly Presence"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 20, cualquier enemigo que empiece su turno en una emanación de 9 m que se origina en el señor de los animales. Fallo: el objetivo sufre uno de los siguientes efectos:\nCautivado (solo forrajeador). El objetivo tendrá el estado de hechizado hasta el final de su siguiente turno. Mientras esté hechizado, tendrá el estado de incapacitado.\nTemeroso (solo cazador). El objetivo tendrá el estado de asustado hasta el final de su siguiente turno.\nAtascado (solo sabio). El objetivo recibe 10 (3d6) de daño psíquico y queda desconcertado mágicamente hasta el final de su siguiente turno. Mientras esté desconcertado, restará 1d4 a sus tiradas de salvación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El señor de los animales tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El señor de los animales realiza dos ataques con cualquier combinación de desgarro y rayo radiante y usa su espíritu animal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +13, alcance 1,5 m. Acierto: 14 (2d6 + 7) de daño cortante más 7 (2d6) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo radiante",
+        "en": "Radiant Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +12, alcance 36 m. Acierto: 20 (4d6 + 6) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espíritu animal",
+        "en": "Animal Spirit"
+      },
+      "description": {
+        "es": "El señor de los animales conjura un espíritu animal que golpea a una criatura y desaparece. Tirada de salvación de Destreza: CD 20, una criatura que el señor de los animales pueda ver a 36 m o menos. Fallo: 28 (4d10 + 6) de daño radiante. Éxito: la mitad del daño. Fallo o éxito: se produce uno de los siguientes efectos:\nEnjambre molesto (solo sabio). El objetivo tiene desventaja en las tiradas de ataque y las pruebas de característica hasta el final de su siguiente turno.\nFortalecer (solo forrajeador). El señor de los animales obtiene 20 puntos de golpe temporales.\nMarcado como presa (solo cazador). El señor de los animales tiene ventaja en las tiradas de ataque contra el objetivo hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El señor de los animales lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 20):\nA voluntad: encantar animal, mensajero animal, hablar con los animales\n2/día cada uno: despertar, restablecimiento mayor\n1/día cada uno (solo sabio): aspectos animales, explosión solar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El señor de los animales cambia de forma para convertirse en una versión Enorme o más pequeña del animal que representa o en un humanoide Mediano o Pequeño, o recupera su auténtica forma. Su perfil es el mismo en todas las formas, excepto por su tamaño. Cualquier equipo que vista o lleve no se transformará.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el señor de los animales puede emplear un uso para llevar a cabo una de las siguientes acciones. El señor de los animales recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe feroz",
+        "en": "Feral Strike"
+      },
+      "description": {
+        "es": "El señor de los animales se mueve hasta su velocidad sin provocar ataques de oportunidad y realiza un ataque de desgarro.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe radiante",
+        "en": "Radiant Strike"
+      },
+      "description": {
+        "es": "El señor de los animales realiza un ataque de rayo radiante.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "mm"
+}

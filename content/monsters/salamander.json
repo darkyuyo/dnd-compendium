@@ -1,0 +1,101 @@
+{
+  "id": "monster-salamander",
+  "slug": "salamander",
+  "name": {
+    "es": "Salamandra",
+    "en": "Salamander"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "90 (12d10 + 24)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 15,
+    "int": 11,
+    "wis": 10,
+    "cha": 12
+  },
+  "vulnerabilities": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Primordial (ígneo)",
+    "en": "Primordial (Ignan)"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de fuego",
+        "en": "Fire Aura"
+      },
+      "description": {
+        "es": "Al final de cada turno de la salamandra, todas las criaturas a su elección en una emanación de 1,5 m que se origina en ella reciben 7 (2d6) de daño de fuego.",
+        "en": "At the end of each of the salamander’s turns, each creature of the salamander’s choice in a 5-foot Emanation originating from the salamander takes 7 (2d6) Fire damage."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La salamandra realiza dos ataques con su lanza de llamas. Puede sustituir un ataque por una acción de constreñir.",
+        "en": "The salamander makes two Flame Spear attacks. It can replace one attack with a use of Constrict."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza de llamas",
+        "en": "Flame Spear"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 6/18 m a distancia. Acierto: 13 (2d8 + 4) de daño perforante más 7 (2d6) de daño de fuego. Acierto o fallo: la lanza regresa mágicamente a la mano de la salamandra inmediatamente después de un ataque a distancia.",
+        "en": "Melee or Ranged Attack Roll: +7, reach 5 ft. or range 20/60 ft. Hit: 13 (2d8 + 4) Piercing damage plus 7 (2d6) Fire damage. Hit or Miss: The spear magically returns to the salamander’s hand immediately after a ranged attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Constreñir",
+        "en": "Constrict"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 15, una criatura Grande o más pequeña que la salamandra pueda ver a 3 m o menos. Fallo: 11 (2d6 + 4) de daño contundente más 7 (2d6) de daño de fuego. El objetivo tendrá el estado de agarrado (CD 14 para escapar) y el de apresado hasta que el agarre termine.",
+        "en": "Strength Saving Throw: DC 15, one Large or smaller creature the salamander can see within 10 feet. Failure: 11 (2d6 + 4) Bludgeoning damage plus 7 (2d6) Fire damage. The target has the Grappled condition (escape DC 14), and it has the Restrained condition until the grapple ends."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

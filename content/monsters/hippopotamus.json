@@ -1,0 +1,91 @@
+{
+  "id": "monster-hippopotamus",
+  "slug": "hippopotamus",
+  "name": {
+    "es": "Hipopótamo",
+    "en": "Hippopotamus"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 14,
+  "hitPoints": "82 (11d10 + 22)",
+  "initiative": "−2 (8)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": "30 ft., Swim 30 ft."
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 7,
+    "con": 15,
+    "int": 2,
+    "wis": 12,
+    "cha": 4
+  },
+  "savingThrows": {
+    "es": "Fue +7",
+    "en": "Str +7"
+  },
+  "skills": {
+    "es": "Percepción +3",
+    "en": "Perception +3"
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": "Passive Perception 13"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aguantar la respiración",
+        "en": "Hold Breath"
+      },
+      "description": {
+        "es": "El hipopótamo puede aguantar la respiración durante 10 minutos.",
+        "en": "The hippopotamus can hold its breath for 10 minutes."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hipopótamo realiza dos ataques de mordisco.",
+        "en": "The hippopotamus makes two Bite attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 16 (2d10 + 5) de daño perforante.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 16 (2d10 + 5) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

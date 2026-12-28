@@ -7,48 +7,106 @@
   },
   "size": {
     "es": "Grande",
-    "en": "Medium"
+    "en": "Large"
   },
   "type": {
     "es": "Monstruosidad",
-    "en": "Unknown"
+    "en": "Monstrosity"
   },
   "alignment": {
     "es": "Sin alineamiento",
     "en": "Unaligned"
   },
   "armorClass": 15,
-  "hitPoints": "136 (15dl0 + a8)",
+  "hitPoints": "136 (16d10 + 48)",
+  "initiative": "+2 (12)",
   "speed": {
     "es": "9 m, volar 18 m",
-    "en": "30 ft., Fly 60 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 19,
+    "dex": 14,
+    "con": 16,
+    "int": 3,
+    "wis": 16,
+    "cha": 5
   },
-  "senses": {
-    "es": "Visión en la oscuridad .36 m; Percepción pasiva 13",
-    "en": "Darkvision .120 ft.; Passive Perception 13"
+  "savingThrows": {
+    "es": "Sab +6",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Petrificado",
+    "en": ""
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": ""
   },
   "challengeRating": "8",
   "proficiencyBonus": "+3",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Pasar volando",
+        "en": "Flyby"
+      },
+      "description": {
+        "es": "La cocatriz no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La cocatriz realiza un ataque de mordisco petrificador y dos de garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garras",
+        "en": "Talons"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 18 (4d6 + 4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco petrificador",
+        "en": "Petrifying Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño perforante. Si el objetivo es una criatura, sufrirá el siguiente efecto. Tirada de salvación de Constitución: CD 14. Primer fallo: el objetivo tendrá el estado de apresado y, si sigue apresado, repetirá la tirada de salvación al final de su siguiente turno; si la supera, se librará del efecto. Segundo fallo: el objetivo tendrá el estado de petrificado en vez del de apresado.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Contragolpe mágico",
+        "en": "Magical Backlash"
+      },
+      "description": {
+        "es": "Detonante: una criatura a 18 m o menos de la cocatriz le inflige daño. Respuesta: Tirada de salvación de Destreza: CD 14, la criatura que lo ha provocado. Fallo: 13 (3d6 + 3) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.75). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.75). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

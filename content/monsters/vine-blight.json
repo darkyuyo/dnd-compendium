@@ -1,0 +1,80 @@
+{
+  "id": "monster-vine-blight",
+  "slug": "vine-blight",
+  "name": {
+    "es": "Marchito enredadera",
+    "en": "Vine Blight"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "19 (3d8 + 6)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 8,
+    "con": 14,
+    "int": 5,
+    "wis": 10,
+    "cha": 3
+  },
+  "skills": {
+    "es": "Sigilo +1",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Ensordecido",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Enredadera constrictora",
+        "en": "Constricting Vine"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 3 m. Acierto: 6 (1d8 + 2) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 12 para escapar). Hasta que termine el agarre, el objetivo recibe 4 (1d8) de daño contundente al principio de cada uno de sus turnos y el marchito no puede realizar ataques de enredadera constrictora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Plantas enmarañadoras (recarga 5–6)",
+        "en": "Entangling Plants (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El marchito lanza el conjuro enmarañar, utilizando la Constitución como aptitud mágica (CD de salvación de conjuros 12).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

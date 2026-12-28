@@ -2,7 +2,7 @@
   "id": "monster-blob-of-annihilation",
   "slug": "blob-of-annihilation",
   "name": {
-    "es": "Amasijo de aniquilación",
+    "es": "Masa de aniquilación",
     "en": "Blob of Annihilation"
   },
   "size": {
@@ -10,7 +10,7 @@
     "en": "Gargantuan"
   },
   "type": {
-    "es": "Cieno (titan)",
+    "es": "Cieno (titán)",
     "en": "Ooze (Titan)"
   },
   "alignment": {
@@ -19,36 +19,158 @@
   },
   "armorClass": 18,
   "hitPoints": "448 (23d20 + 207)",
+  "initiative": "+16 (26)",
   "speed": {
-    "es": "and can move",
-    "en": "and can move"
+    "es": "9 m, trepar 9 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
+    "str": 27,
+    "dex": 14,
+    "con": 28,
     "int": 10,
-    "wis": 10,
+    "wis": 16,
     "cha": 10
   },
-  "senses": {
-    "es": "Vista ciega .36 m; Percepción pasiva 13",
-    "en": "Blindsight .120 ft.; Passive Perception 13"
+  "savingThrows": {
+    "es": "Des +9, Con +16",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Ácido, necrótico, veneno; agarrado, apresado, asustado, aturdido, cansancio, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": ""
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
+  },
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 13",
+    "en": ""
   },
   "challengeRating": "23",
   "proficiencyBonus": "+7",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Implosión astral",
+        "en": "Astral Implosion"
+      },
+      "description": {
+        "es": "Si los puntos de golpe de la masa se reducen a 0, implosiona y expulsa al Mar Astral a todas las criaturas y objetos que haya absorbido. La propia masa se desvanece y deja una capa de baba sobre todo lo que estuviera a 180 m o menos de ella. Tras 1d20 años, se reconstituye en un mundo al azar del Plano Material.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "La masa puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "La masa tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La masa realiza dos ataques de pseudópodo y usa su acción de absorber. Puede sustituir un ataque por un uso de glóbulo apresador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pseudópodo",
+        "en": "Pseudopod"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +15, alcance 9 m. Acierto: 24 (3d10 + 8) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Absorber",
+        "en": "Engulf"
+      },
+      "description": {
+        "es": "La masa se mueve hasta su velocidad y puede atravesar los espacios de criaturas y objetos Enormes o más pequeños. Tirada de salvación de Fuerza: CD 23, cada criatura u objeto en cuyo espacio entre la masa por primera vez durante este movimiento. Fallo: el objetivo queda absorbido. Mientras esté absorbido, tiene cobertura completa contra los ataques y otros efectos fuera de la masa y se mueve con ella. Un objeto no mágico se destruye tras pasar 1 minuto absorbido. Una criatura absorbida recibe 21 (6d6) de daño de fuerza al principio de cada uno de sus turnos, se asfixia, tiene el estado de apresada y repite la tirada de salvación al final de cada uno de sus turnos. Si sus puntos de golpe se reducen a 0, se disuelve en ceniza que es expulsada al Mar Astral. Éxito: el objetivo escapa y entra en el espacio sin ocupar más cercano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Glóbulo apresador",
+        "en": "Restraining Glob"
+      },
+      "description": {
+        "es": "La masa arroja un glóbulo viscoso a una criatura Grande o más pequeña que pueda ver a 180 m o menos. Tirada de salvación de Destreza: CD 23, la criatura objetivo. Fallo: 18 (3d6 + 8) de daño de ácido. El glóbulo hace rodar al objetivo 18 m en línea recta hacia la masa y el objetivo tendrá el estado de apresado hasta el final de su siguiente turno, momento en el que el glóbulo se disuelve sin causar daño. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.47). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.47). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, la masa puede emplear un uso para llevar a cabo una de las siguientes acciones. La masa recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descomposición",
+        "en": "Decay"
+      },
+      "description": {
+        "es": "La masa inflige 14 (4d6) de daño necrótico a cada criatura que tenga absorbida. La masa no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Glóbulo prensil",
+        "en": "Grasping Glob"
+      },
+      "description": {
+        "es": "La masa usa su glóbulo apresador. La masa no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pringue azotador",
+        "en": "Lashing Goop"
+      },
+      "description": {
+        "es": "La masa realiza un ataque de pseudópodo.",
+        "en": ""
+      }
+    }
+  ],
   "source": "mm"
 }

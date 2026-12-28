@@ -1,0 +1,66 @@
+{
+  "id": "monster-shrieker-fungus",
+  "slug": "shrieker-fungus",
+  "name": {
+    "es": "Hongo chillón",
+    "en": "Shrieker Fungus"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 5,
+  "hitPoints": "13 (3d8)",
+  "initiative": "−5 (5)",
+  "speed": {
+    "es": "1,5 m",
+    "en": "5 ft."
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 1,
+    "con": 10,
+    "int": 1,
+    "wis": 3,
+    "cha": 1
+  },
+  "immunities": {
+    "es": "Asustado, cegado, ensordecido, hechizado",
+    "en": "Blinded, Charmed, Deafened, Frightened"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 6",
+    "en": "Blindsight 30 ft.; Passive Perception 6"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Chillar",
+        "en": "Shriek"
+      },
+      "description": {
+        "es": "Detonante: una criatura o una fuente de luz brillante se acerca a 9 m o menos del chillón. Respuesta: el chillón emite un grito audible a 90 m de él durante 1 minuto o hasta que muera.",
+        "en": "Trigger: A creature or a source of Bright Light moves within 30 feet of the shrieker. Response: The shrieker emits a shriek audible within 300 feet of itself for 1 minute or until the shrieker dies."
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

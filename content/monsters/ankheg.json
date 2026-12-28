@@ -1,0 +1,83 @@
+{
+  "id": "monster-ankheg",
+  "slug": "ankheg",
+  "name": {
+    "es": "Ankheg",
+    "en": "Ankheg"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 14,
+  "hitPoints": "45 (6d10 + 12)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m, excavar 3 m",
+    "en": "30 ft., Burrow 10 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 11,
+    "con": 14,
+    "int": 1,
+    "wis": 13,
+    "cha": 6
+  },
+  "senses": {
+    "es": "Sentir vibraciones 18 m, visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": "Darkvision 60 ft., Tremorsense 60 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Excavador",
+        "en": "Tunneler"
+      },
+      "description": {
+        "es": "El ankheg puede excavar a través de roca sólida a la mitad de su velocidad excavando y deja a su paso un túnel de 3 m de diámetro.",
+        "en": "The ankheg can burrow through solid rock at half its Burrow Speed and leaves a 10-foot-diameter tunnel in its wake."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5 (con ventaja si el ankheg tiene agarrado al objetivo), alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño cortante más 3 (1d6) de daño de ácido. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 13 para escapar).",
+        "en": "Melee Attack Roll: +5 (with Advantage if the target is Grappled by the ankheg), reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage plus 3 (1d6) Acid damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 13)."
+      }
+    },
+    {
+      "name": {
+        "es": "Chorro de ácido (recarga 6)",
+        "en": "Acid Spray (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 12, todas las criaturas en una línea de 9 m de largo y 1,5 m de ancho. Fallo: 14 (4d6) de daño de ácido. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 12, each creature in a 30-foot-long, 5-foot-wide Line. Failure: 14 (4d6) Acid damage. Success: Half damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

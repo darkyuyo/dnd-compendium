@@ -1,0 +1,87 @@
+{
+  "id": "monster-modron-duodrone",
+  "slug": "modron-duodrone",
+  "name": {
+    "es": "Modron duodrón",
+    "en": "Modron Duodrone"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "11 (2d8 + 2)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 13,
+    "con": 12,
+    "int": 6,
+    "wis": 10,
+    "cha": 7
+  },
+  "immunities": {
+    "es": "Hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Modron",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Desintegración",
+        "en": "Disintegration"
+      },
+      "description": {
+        "es": "Si el modron muere, se desintegra en polvo y deja atrás todo lo que vistiera o llevara.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El modron realiza dos ataques de hoja mecánica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja mecánica",
+        "en": "Clockwork Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +3, alcance 1,5 m o 9 m a distancia. Acierto: 4 (1d6 + 1) de daño de fuerza. Acierto o fallo: la hoja vuelve mágicamente a la mano del modron justo después de un ataque a distancia.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

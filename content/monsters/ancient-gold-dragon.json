@@ -1,0 +1,176 @@
+{
+  "id": "monster-ancient-gold-dragon",
+  "slug": "ancient-gold-dragon",
+  "name": {
+    "es": "Dragón de oro anciano",
+    "en": "Ancient Gold Dragon"
+  },
+  "size": {
+    "es": "Gargantuesco",
+    "en": "Gargantuan"
+  },
+  "type": {
+    "es": "Dragón (metálico)",
+    "en": "Dragon (Metallic)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 22,
+  "hitPoints": "546 (28d20 + 252)",
+  "initiative": "+16 (26)",
+  "speed": {
+    "es": "12 m, nadar 12 m, volar 24 m",
+    "en": "40 ft., Fly 80 ft., Swim 40 ft."
+  },
+  "abilityScores": {
+    "str": 30,
+    "dex": 14,
+    "con": 29,
+    "int": 18,
+    "wis": 17,
+    "cha": 28
+  },
+  "savingThrows": {
+    "es": "Des +9, Sab +10",
+    "en": "Dex +9, Wis +10"
+  },
+  "skills": {
+    "es": "Percepción +17, Perspicacia +10, Persuasión +16, Sigilo +9",
+    "en": "Insight +10, Perception +17, Persuasion +16, Stealth +9"
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 27",
+    "en": "Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 27"
+  },
+  "languages": {
+    "es": "Común, dracónico",
+    "en": "Common, Draconic"
+  },
+  "challengeRating": "24",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El dragón puede respirar tanto dentro como fuera del agua.",
+        "en": "The dragon can breathe air and water."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día o 5/día en la guarida)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the dragon fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de (A) su lanzamiento de conjuros para lanzar saeta guía (versión de nivel 4) o de (B) su aliento debilitador.",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of (A) Spellcasting to cast Guiding Bolt (level 4 version) or (B) Weakening Breath."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +17 a acertar, alcance 4,5 m. Acierto: 19 (2d8 + 10) de daño cortante más 9 (2d8) de daño de fuego.",
+        "en": "Melee Attack Roll: +17 to hit, reach 15 ft. Hit: 19 (2d8 + 10) Slashing damage plus 9 (2d8) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego (recarga 5–6)",
+        "en": "Fire Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": ". Tirada de salvación de Destreza: CD 24, todas las criaturas en un cono de 27 m. Fallo: 71 (13d10) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ". Dexterity Saving Throw: DC 24, each creature in a 90-foot Cone. Failure: 71 (13d10) Fire damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento debilitador",
+        "en": "Weakening Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 24, todas las criaturas que no estén afectadas ya por este aliento en un cono de 27 m. Fallo: el objetivo tendrá desventaja en las pruebas con d20 basadas en la Fuerza y restará 5 (1d10) a sus tiradas de daño. Repetirá la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Tras 1 minuto, tendrá éxito automáticamente.",
+        "en": "Strength Saving Throw: DC 24, each creature that isn’t currently affected by this breath in a 90-foot Cone. Failure: The target has Disadvantage on Strength-based D20 Tests and subtracts 5 (1d10) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 24, +16 a acertar con ataques de conjuro):\nA voluntad: cambiar de forma (solo forma de bestia o humanoide, no se obtienen puntos de golpe temporales del conjuro y no se requieren concentración ni puntos de golpe temporales para mantener el conjuro), detectar magia, saeta guía (versión de nivel 4)\n1/día cada uno: golpe flamígero (versión de nivel 6), palabra de regreso, zona de la verdad",
+        "en": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 24, +16 to hit with spell attacks):\nAt Will: Detect Magic, Guiding Bolt (level 4 version), Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n1/Day Each: Flame Strike (level 6 version), Word of Recall, Zone of Truth"
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarro.",
+        "en": "The dragon moves up to half its Speed, and it makes one Rend attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Desterrar",
+        "en": "Banish"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 24, una criatura que el dragón pueda ver a 36 m o menos. Fallo: 24 (7d6) de daño de fuerza y el objetivo tendrá el estado de incapacitado y será transportado a un semiplano inofensivo hasta el principio del siguiente turno del dragón, momento en el que reaparecerá en un espacio sin ocupar a elección del dragón a 36 m o menos de este. Fallo o éxito: el dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "Charisma Saving Throw: DC 24, one creature the dragon can see within 120 feet. Failure: 24 (7d6) Force damage, and the target has the Incapacitated condition and is transported to a harmless demiplane until the start of the dragon’s next turn, at which point it reappears in an unoccupied space of the dragon’s choice within 120 feet of the dragon. Failure or Success: The dragon can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Luz guía",
+        "en": "Guiding Light"
+      },
+      "description": {
+        "es": "El dragón utiliza su lanzamiento de conjuros para lanzar saeta guía (versión de nivel 4).",
+        "en": "The dragon uses Spellcasting to cast Guiding Bolt (level 4 version)."
+      }
+    }
+  ],
+  "source": "mm"
+}

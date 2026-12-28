@@ -2,7 +2,7 @@
   "id": "monster-bullywug-bog-sage",
   "slug": "bullywug-bog-sage",
   "name": {
-    "es": "Bullywug erudito del pantano",
+    "es": "Erudito del pantano bullywug",
     "en": "Bullywug Bog Sage"
   },
   "size": {
@@ -17,42 +17,110 @@
     "es": "Neutral",
     "en": "Neutral"
   },
-  "armorClass": 16,
+  "armorClass": 15,
   "hitPoints": "52 (8d8 + 16)",
+  "initiative": "+3 (13)",
   "speed": {
     "es": "9 m, nadar 9 m",
-    "en": "30 ft., Swim 30 ft."
+    "en": ""
   },
   "abilityScores": {
     "str": 8,
     "dex": 16,
     "con": 14,
     "int": 10,
-    "wis": 10,
-    "cha": 10
+    "wis": 16,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Con +4, Sab +5",
+    "en": ""
   },
   "skills": {
     "es": "Naturaleza +4, Sigilo +5",
-    "en": "Nature +4, Stealth +5"
+    "en": ""
+  },
+  "gear": {
+    "es": "Bolsa de componentes",
+    "en": ""
+  },
+  "languages": {
+    "es": "Bullywug, común, silvano",
+    "en": ""
   },
   "senses": {
     "es": "Percepción pasiva 13",
-    "en": "Passive Perception 13"
-  },
-  "languages": {
-    "es": "Bullywug, Común, Silvano",
-    "en": "Bullywug, Common, Sylvan"
+    "en": ""
   },
   "challengeRating": "4",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El bullywug puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hablar con ranas y sapos",
+        "en": "Speak with Frogs and Toads"
+      },
+      "description": {
+        "es": "El bullywug puede comunicar conceptos sencillos a ranas y sapos cuando habla en bullywug.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El bullywug realiza dos ataques de bastón del pantano. Puede sustituir cualquier ataque por un uso de su lanzamiento de conjuros para lanzar rayo nauseabundo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón del pantano",
+        "en": "Bog Staff"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño contundente más 10 (3d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El bullywug lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13, +5 a acertar con ataques de conjuro):\nA voluntad: luces danzantes, saber druídico, rayo nauseabundo\n1/día cada uno: hablar con las plantas, esfera vitriólica",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Salto",
+        "en": "Leap"
+      },
+      "description": {
+        "es": "El bullywug salta hasta 9 m gastando 3 m de movimiento.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.64). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.64). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

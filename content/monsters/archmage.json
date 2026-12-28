@@ -1,0 +1,131 @@
+{
+  "id": "monster-archmage",
+  "slug": "archmage",
+  "name": {
+    "es": "Archimago",
+    "en": "Archmage"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide (mago)",
+    "en": "Humanoid (Wizard)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 17,
+  "hitPoints": "170 (31d8 + 31)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 12,
+    "int": 20,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Int +9, Sab +6",
+    "en": "Int +9, Wis +6"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +13, Historia +9, Percepción +6",
+    "en": "Arcana +13, History +9, Perception +6"
+  },
+  "immunities": {
+    "es": "Psíquico; hechizado (con mente en blanco)",
+    "en": "Psychic; Charmed (with Mind Blank)"
+  },
+  "gear": {
+    "es": "Varita",
+    "en": "Wand"
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": "Passive Perception 16"
+  },
+  "languages": {
+    "es": "Común y otros cinco idiomas",
+    "en": "Common plus five other languages"
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El archimago tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The archmage has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El archimago realiza cuatro ataques con su estallido arcano.",
+        "en": "The archmage makes four Arcane Burst attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido arcano",
+        "en": "Arcane Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 45 m a distancia. Acierto: 27 (4d10 + 5) de daño de fuerza.",
+        "en": "Melee or Ranged Attack Roll: +9, reach 5 ft. or range 150 ft. Hit: 27 (4d10 + 5) Force damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El archimago lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: armadura de mago (incluido en la CA), detectar magia, detectar pensamientos, disfrazarse, invisibilidad, luz, mano de mago, prestidigitación\n2/día cada uno: relámpago (versión de nivel 7), volar\n1/día cada uno: cono de frío (versión de nivel 9), escudriñar, mente en blanco (lanzado antes del combate), teletransporte",
+        "en": "The archmage casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 17):\nAt Will: Detect Magic, Detect Thoughts, Disguise Self, Invisibility, Light, Mage Armor (included in AC), Mage Hand, Prestidigitation\n2/Day Each: Fly, Lightning Bolt (level 7 version)\n1/Day Each: Cone of Cold (level 9 version), Mind Blank (cast before combat), Scrying, Teleport"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso brumoso (3/día)",
+        "en": "Misty Step (3/Day)"
+      },
+      "description": {
+        "es": "El mago lanza paso brumoso usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The mage casts Misty Step, using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora (3/día)",
+        "en": "Protective Magic (3/Day)"
+      },
+      "description": {
+        "es": "El archimago lanza contrahechizo o escudo en respuesta al desencadenante de esos conjuros, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The archmage casts Counterspell or Shield in response to the spell’s trigger, using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

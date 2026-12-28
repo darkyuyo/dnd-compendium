@@ -1,0 +1,81 @@
+{
+  "id": "monster-goblin-minion",
+  "slug": "goblin-minion",
+  "name": {
+    "es": "Secuaz goblin",
+    "en": "Goblin Minion"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Feérico (trasgo)",
+    "en": "Fey (Goblinoid)"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 12,
+  "hitPoints": "7 (2d6)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 15,
+    "con": 10,
+    "int": 10,
+    "wis": 8,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Sigilo +6",
+    "en": "Stealth +6"
+  },
+  "gear": {
+    "es": "Dagas (3)",
+    "en": "Daggers (3)"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
+    "en": "Darkvision 60 ft.; Passive Perception 9"
+  },
+  "languages": {
+    "es": "Común, goblin",
+    "en": "Common, Goblin"
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +4, alcance 1,5 m o 6/18 m a distancia. Acierto: 4 (1d4 + 2) de daño perforante.",
+        "en": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 20/60 ft. Hit: 4 (1d4 + 2) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Huida veloz",
+        "en": "Nimble Escape"
+      },
+      "description": {
+        "es": "El goblin realiza las acciones de destrabarse o esconderse.",
+        "en": "The goblin takes the Disengage or Hide action."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

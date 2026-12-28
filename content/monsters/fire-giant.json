@@ -1,0 +1,94 @@
+{
+  "id": "monster-fire-giant",
+  "slug": "fire-giant",
+  "name": {
+    "es": "Gigante de fuego",
+    "en": "Fire Giant"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "162 (13d12 + 78)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 25,
+    "dex": 9,
+    "con": 23,
+    "int": 10,
+    "wis": 14,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Des +3, Con +10, Car +5",
+    "en": "Dex +3, Con +10, Cha +5"
+  },
+  "skills": {
+    "es": "Atletismo +11, Percepción +6",
+    "en": "Athletics +11, Perception +6"
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": "Passive Perception 16"
+  },
+  "languages": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gigante realiza dos ataques con su espada flamígera o su lanzamiento de martillo en cualquier combinación.",
+        "en": "The giant makes two attacks, using Flame Sword or Hammer Throw in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Espada flamígera",
+        "en": "Flame Sword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 3 m. Acierto: 21 (4d6 + 7) de daño cortante más 10 (3d6) de daño de fuego.",
+        "en": "Melee Attack Roll: +11, reach 10 ft. Hit: 21 (4d6 + 7) Slashing damage plus 10 (3d6) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de martillo",
+        "en": "Hammer Throw"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +11, alcance 18/72 m. Acierto: 23 (3d10 + 7) de daño contundente más 4 (1d8) de daño de fuego y el objetivo será empujado hasta 4,5 m respecto al gigante en línea recta y tendrá desventaja en la próxima tirada de ataque que haga antes del final de su siguiente turno.",
+        "en": "Ranged Attack Roll: +11, range 60/240 ft. Hit: 23 (3d10 + 7) Bludgeoning damage plus 4 (1d8) Fire damage, and the target is pushed up to 15 feet straight away from the giant and has Disadvantage on the next attack roll it makes before the end of its next turn."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

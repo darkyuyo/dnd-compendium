@@ -1,0 +1,97 @@
+{
+  "id": "monster-nightmare",
+  "slug": "nightmare",
+  "name": {
+    "es": "Pesadilla",
+    "en": "Nightmare"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "68 (8d10 + 24)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "18 m, volar 27 m (levitar)",
+    "en": "60 ft., Fly 90 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 15,
+    "con": 16,
+    "int": 10,
+    "wis": 13,
+    "cha": 15
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": "Passive Perception 11"
+  },
+  "languages": {
+    "es": "Entiende abisal, común e infernal, pero no puede hablar",
+    "en": "Understands Abyssal, Common, and Infernal but can’t speak"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Iluminación",
+        "en": "Illumination"
+      },
+      "description": {
+        "es": "La pesadilla emite luz brillante en un radio de 3 m y luz tenue 3 m más allá.",
+        "en": "The nightmare sheds Bright Light in a 10- foot radius and Dim Light for an additional 10 feet."
+      }
+    },
+    {
+      "name": {
+        "es": "Otorgar resistencia al fuego",
+        "en": "Confer Fire Resistance"
+      },
+      "description": {
+        "es": "La pesadilla puede conferir resistencia al daño de fuego a cualquiera que monte sobre ella.",
+        "en": "The nightmare can grant Resistance to Fire damage to a rider while it is on the nightmare."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cascos",
+        "en": "Hooves"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño contundente más 10 (3d6) de daño de fuego.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage plus 10 (3d6) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Trote etéreo",
+        "en": "Ethereal Stride"
+      },
+      "description": {
+        "es": "La pesadilla y hasta tres criaturas voluntarias situadas a 1,5 m o menos de ella se teletransportan del Plano Etéreo al Plano Material, o viceversa.",
+        "en": "The nightmare and up to three willing creatures within 5 feet of it teleport to the Ethereal Plane from the Material Plane or vice versa."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

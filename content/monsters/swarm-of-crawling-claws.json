@@ -1,0 +1,81 @@
+{
+  "id": "monster-swarm-of-crawling-claws",
+  "slug": "swarm-of-crawling-claws",
+  "name": {
+    "es": "Enjambre de garras reptantes",
+    "en": "Swarm of Crawling Claws"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Enjambre de muertos vivientes Diminutos",
+    "en": "Swarm of Tiny Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "49 (11d8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 14,
+    "con": 11,
+    "int": 5,
+    "wis": 10,
+    "cha": 4
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, apresado, asustado, aturdido, cansancio, derribado, envenenado, hechizado, incapacitado, paralizado, petrificado",
+    "en": "Necrotic, Poison; Charmed, Exhaustion, Frightened, Grappled, Incapacitated, Paralyzed, Petrified, Poisoned, Prone, Restrained, Stunned"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 10",
+    "en": "Blindsight 30 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Entiende común, pero no puede hablar",
+    "en": "Understands Common but can’t speak"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Enjambre",
+        "en": "Swarm"
+      },
+      "description": {
+        "es": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y es capaz de atravesar cualquier abertura por la que quepa una criatura Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.",
+        "en": "The swarm can occupy another creature’s space and vice versa, and the swarm can move through any opening large enough for a Tiny creature. The swarm can’t regain Hit Points or gain Temporary Hit Points."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Enjambre de manos apresadoras",
+        "en": "Swarm of Grasping Hands"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 20 (4d8 + 2) de daño necrótico u 11 (2d8 + 2) de daño necrótico si el enjambre está maltrecho. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 20 (4d8 + 2) Necrotic damage, or 11 (2d8 + 2) Necrotic damage if the swarm is Bloodied. If the target is a Medium or smaller creature, it has the Prone condition."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

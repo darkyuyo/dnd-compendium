@@ -7,52 +7,116 @@
   },
   "size": {
     "es": "Mediano",
-    "en": "Large"
+    "en": "Medium"
   },
   "type": {
     "es": "Elemental",
-    "en": "Beast"
+    "en": "Elemental"
   },
   "alignment": {
     "es": "Neutral",
-    "en": "Unaligned"
+    "en": "Neutral"
   },
-  "armorClass": 12,
-  "hitPoints": "19 (3d10 + 3)",
+  "armorClass": 19,
+  "hitPoints": "84 (8d8 + 48)",
+  "initiative": "+0 (10)",
   "speed": {
-    "es": "4o jt;;tl[o oo t' MoD 'AVE",
-    "en": "4o jt;;tl[o oo t' MoD 'AVE"
+    "es": "6 m, excavar 6 m",
+    "en": "20 ft., Burrow 20 ft."
   },
   "abilityScores": {
-    "str": 15,
-    "dex": 12,
-    "con": 13,
-    "int": 10,
+    "str": 17,
+    "dex": 10,
+    "con": 22,
+    "int": 11,
     "wis": 10,
-    "cha": 10
+    "cha": 11
   },
   "skills": {
     "es": "Percepción +6, Sigilo +6",
     "en": "Perception +6, Stealth +6"
   },
+  "immunities": {
+    "es": "Veneno; envenenado, paralizado, petrificado",
+    "en": "Poison; Paralyzed, Petrified, Poisoned"
+  },
   "senses": {
-    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
-    "en": "Darkvision 60 ft.; Passive Perception 10"
+    "es": "Sentir vibraciones 18 m, visión en la oscuridad 18 m; Percepción pasiva 16",
+    "en": "Darkvision 60 ft., Tremorsense 60 ft.; Passive Perception 16"
   },
   "languages": {
-    "es": "None",
-    "en": "None"
+    "es": "Primordial (terrano)",
+    "en": "Primordial (Terran)"
   },
-  "challengeRating": "?",
-  "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Deslizarse por la tierra",
+        "en": "Earth Glide"
+      },
+      "description": {
+        "es": "El xorn puede excavar a través de la tierra y la piedra que no sean mágicas ni estén trabajadas. Al hacer esto, no desplaza ni perturba la materia a través de la que se mueve.",
+        "en": "The xorn can burrow through nonmagical, unworked earth and stone. While doing so, the xorn doesn’t disturb the material it moves through."
+      }
+    },
+    {
+      "name": {
+        "es": "Sentir tesoros",
+        "en": "Treasure Sense"
+      },
+      "description": {
+        "es": "El xorn puede localizar la ubicación de metales preciosos y piedras a 18 m o menos de él.",
+        "en": "The xorn can pinpoint the location of precious metals and stones within 60 feet of itself."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El xorn realiza un ataque de mordisco y tres con sus garras.",
+        "en": "The xorn makes one Bite attack and three Claw attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 8 (1d10 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 8 (1d10 + 3) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 17 (4d6 + 3) de daño perforante.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 17 (4d6 + 3) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Carga",
+        "en": "Charge"
+      },
+      "description": {
+        "es": "El xorn se mueve hasta su velocidad o hasta su velocidad excavando en línea recta hacia un enemigo que pueda sentir.",
+        "en": "The xorn moves up to its Speed or Burrow Speed straight toward an enemy it can sense."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.358). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.358). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

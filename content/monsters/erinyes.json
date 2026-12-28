@@ -1,0 +1,140 @@
+{
+  "id": "monster-erinyes",
+  "slug": "erinyes",
+  "name": {
+    "es": "Erinia",
+    "en": "Erinyes"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": "Fiend (Devil)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "178 (21d8 + 84)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m, volar 18 m",
+    "en": "30 ft., Fly 60 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 16,
+    "con": 18,
+    "int": 14,
+    "wis": 14,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +8, Car +8",
+    "en": "Dex +7, Con +8, Cha +8"
+  },
+  "skills": {
+    "es": "Percepción +6, Persuasión +8",
+    "en": "Perception +6, Persuasion +8"
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "immunities": {
+    "es": "Fuego, veneno; envenenado",
+    "en": "Fire, Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 16",
+    "en": "Truesight 120 ft.; Passive Perception 16"
+  },
+  "languages": {
+    "es": "Infernal; telepatía 36 m",
+    "en": "Infernal; telepathy 120 ft."
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Cuerda mágica",
+        "en": "Magic Rope"
+      },
+      "description": {
+        "es": "La erinia tiene una cuerda mágica. Mientras la empuñe, puede utilizar la acción de cuerda enmarañadora. La cuerda tiene una CA de 20, 90 pg e inmunidad al daño psíquico y de veneno. La cuerda se convierte en polvo si sus puntos de golpe se reducen a 0, si está a más de 1,5 m de la erinia durante 1 hora o más o si la erinia muere. Si la cuerda sufre daño o se destruye, la erinia puede restaurarla por completo al finalizar un descanso corto o largo.",
+        "en": "The erinyes has a magic rope. While bearing it, the erinyes can use the Entangling Rope action. The rope has AC 20, HP 90, and Immunity to Poison and Psychic damage. The rope turns to dust if reduced to 0 Hit Points, if it is 5+ feet away from the erinyes for 1 hour or more, or if the erinyes dies. If the rope is damaged or destroyed, the erinyes can fully restore it when finishing a Short or Long Rest."
+      }
+    },
+    {
+      "name": {
+        "es": "Recuperación diabólica",
+        "en": "Diabolical Restoration"
+      },
+      "description": {
+        "es": "Si la erinia muere fuera de los Nueve Infiernos, su cuerpo se desvanece en un humo sulfuroso, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.",
+        "en": "If the erinyes dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "La erinia tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The erinyes has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La erinia realiza tres ataques con su espada marchitadora y puede emplear su cuerda enmarañadora.",
+        "en": "The erinyes makes three Withering Sword attacks and can use Entangling Rope."
+      }
+    },
+    {
+      "name": {
+        "es": "Espada marchitadora",
+        "en": "Withering Sword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño cortante más 11 (2d10) de daño necrótico.",
+        "en": "Melee Attack Roll: +8, reach 5 ft. Hit: 13 (2d8 + 4) Slashing damage plus 11 (2d10) Necrotic damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Cuerda enmarañadora (requiere la cuerda mágica)",
+        "en": "Entangling Rope (Requires Magic Rope)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 16, una criatura que la erinia pueda ver a 36 m o menos. Fallo: 14 (4d6) de daño de fuerza y el objetivo tendrá el estado de apresado hasta que se destruya la cuerda, que la erinia use una acción adicional para soltarlo o que vuelva a usar la cuerda enmarañadora.",
+        "en": "Strength Saving Throw: DC 16, one creature the erinyes can see within 120 feet. Failure: 14 (4d6) Force damage, and the target has the Restrained condition until the rope is destroyed, the erinyes uses a Bonus Action to release the target, or the erinyes uses Entangling Rope again."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": "Parry"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque cuerpo a cuerpo acierta a la erinia mientras sostiene un arma. Respuesta: la erinia suma 4 a su CA contra ese ataque, lo que puede hacer que falle.",
+        "en": "Trigger: The erinyes is hit by a melee attack roll while holding a weapon. Response: The erinyes adds 4 to its AC against that attack, possibly causing it to miss."
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

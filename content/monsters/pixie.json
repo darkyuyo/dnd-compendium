@@ -1,0 +1,87 @@
+{
+  "id": "monster-pixie",
+  "slug": "pixie",
+  "name": {
+    "es": "Pixie",
+    "en": "Pixie"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 15,
+  "hitPoints": "9 (6d4 − 6)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "3 m, volar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 2,
+    "dex": 20,
+    "con": 8,
+    "int": 10,
+    "wis": 14,
+    "cha": 15
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +7",
+    "en": ""
+  },
+  "languages": {
+    "es": "Silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El pixie tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Polvo feérico",
+        "en": "Faerie Dust"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +4, alcance 1,5 m o 18 m a distancia. Acierto: 1 de daño radiante, y el objetivo tendrá el estado de envenenado o de hechizado (a elección del pixie) hasta el principio del siguiente turno del pixie.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El pixie lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12):\nA voluntad: luces danzantes, saber druídico, invisibilidad (solo sobre sí mismo)\n1/día cada uno: detectar pensamientos, volar, dormir",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

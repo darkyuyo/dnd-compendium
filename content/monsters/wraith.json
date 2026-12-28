@@ -1,0 +1,101 @@
+{
+  "id": "monster-wraith",
+  "slug": "wraith",
+  "name": {
+    "es": "Aparición",
+    "en": "Wraith"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "67 (9d8 + 27)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "1,5 m, volar 18 m (levitar)",
+    "en": "5 ft., Fly 60 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 16,
+    "con": 16,
+    "int": 12,
+    "wis": 14,
+    "cha": 15
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, frío, fuego, perforante",
+    "en": "Acid, Bludgeoning, Cold, Fire, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, apresado, cansancio, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": "Necrotic, Poison; Charmed, Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": "Darkvision 60 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": "Common plus two other languages"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Movimiento incorpóreo",
+        "en": "Incorporeal Movement"
+      },
+      "description": {
+        "es": "La aparición puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.",
+        "en": "The wraith can move through other creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends its turn inside an object."
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la luz solar",
+        "en": "Sunlight Sensitivity"
+      },
+      "description": {
+        "es": "Bajo la luz del sol, la aparición tiene desventaja en las pruebas de característica y las tiradas de ataque.",
+        "en": "While in sunlight, the wraith has Disadvantage on ability checks and attack rolls."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Consumir vida",
+        "en": "Life Drain"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 21 (4d8 + 3) de daño necrótico. Si el objetivo es una criatura, sus puntos de golpe máximos se reducen en una cantidad igual al daño sufrido.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 21 (4d8 + 3) Necrotic damage. If the target is a creature, its Hit Point maximum decreases by an amount equal to the damage taken."
+      }
+    },
+    {
+      "name": {
+        "es": "Crear espectro",
+        "en": "Create Specter"
+      },
+      "description": {
+        "es": "La aparición hace objetivo a un cadáver de humanoide que esté a 3 m o menos de ella y haya muerto hace 1 minuto como máximo. El espíritu del objetivo se alza como un espectro en el espacio de su cadáver o en el espacio sin ocupar más cercano. El espectro estará bajo el control de la aparición. Esta última no puede tener más de siete espectros bajo su control a la vez.",
+        "en": "The wraith targets a Humanoid corpse within 10 feet of itself that has been dead for no longer than 1 minute. The target’s spirit rises as a Specter in the space of its corpse or in the nearest unoccupied space. The specter is under the wraith’s control. The wraith can have no more than seven specters under its control at a time."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

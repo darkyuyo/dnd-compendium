@@ -1,0 +1,162 @@
+{
+  "id": "monster-elemental-cataclysm",
+  "slug": "elemental-cataclysm",
+  "name": {
+    "es": "Cataclismo elemental",
+    "en": "Elemental Cataclysm"
+  },
+  "size": {
+    "es": "Gargantuesco",
+    "en": "Gargantuan"
+  },
+  "type": {
+    "es": "Elemental (titán)",
+    "en": "Elemental (Titan)"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 20,
+  "hitPoints": "370 (20d20 + 160)",
+  "initiative": "+18 (28)",
+  "speed": {
+    "es": "18 m, excavar 18 m, nadar 24 m, volar 24 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 19,
+    "con": 27,
+    "int": 9,
+    "wis": 14,
+    "cha": 9
+  },
+  "savingThrows": {
+    "es": "Des +11, Con +15, Sab +9, Car +6",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Ácido, frío, fuego, relámpago, trueno, veneno; agarrado, apresado, asustado, aturdido, cansancio, cegado, derribado, ensordecido, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Primordial",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 45 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "22",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Deslizarse por la tierra",
+        "en": "Earth Glide"
+      },
+      "description": {
+        "es": "El cataclismo puede excavar a través de la tierra y la piedra que no sean mágicas ni estén trabajadas. Al hacer esto, no desplaza ni perturba la materia a través de la que se mueve.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "El cataclismo puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "El cataclismo inflige el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El cataclismo realiza dos ataques de estallido elemental.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido elemental",
+        "en": "Elemental Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +15, alcance 9 m o 45 m a distancia. Acierto: 25 (5d6 + 8) de daño de un tipo que elija el cataclismo: ácido, frío, fuego, relámpago o trueno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Suceso cataclísmico (recarga 4–6)",
+        "en": "Cataclysmic Event (Recharge 4–6)"
+      },
+      "description": {
+        "es": "El cataclismo crea al azar uno de los siguientes efectos (tira 1d4):\n1: Llamas adherentes. Tirada de salvación de Destreza: CD 23, todas las criaturas en una esfera de 18 m de radio centrada en un punto que el cataclismo pueda ver a 45 m o menos. Fallo: 45 (13d6) de daño de fuego. Éxito: la mitad del daño. Fallo o éxito: el objetivo empieza a arder.\n2: Olas gélidas. Tirada de salvación de Fuerza: CD 23, todas las criaturas en un cono de 27 m. Fallo: 22 (5d8) de daño contundente más 22 (5d8) de daño de frío, y el objetivo tendrá el estado de derribado. Éxito: la mitad del daño. Fallo o éxito: la velocidad del objetivo se reduce a 0 hasta el final de su siguiente turno.\n3: Tormenta furiosa. Una nube de tormenta llena una esfera de 18 m de radio centrada en un punto que el cataclismo pueda ver a 45 m o menos. Dura 1 minuto o hasta que el cataclismo vuelva a usar esta acción. Las criaturas que estén completamente dentro tienen los estados de cegadas y ensordecidas y no pueden lanzar conjuros con componente verbal. Tirada de salvación de Destreza: CD 23, cada criatura que entre en la nube por primera vez en un turno o que empiece su turno en ella. Fallo: 18 (4d8) de daño de relámpago más 18 (4d8) de daño de trueno. Éxito: la mitad del daño.\n4: Tierra devoradora. Tirada de salvación de Fuerza: CD 23, todas las criaturas en un cubo de 27 m que se origina en un punto del suelo a 45 m o menos. Fallo: 18 (4d8) de daño contundente más 18 (4d8) de daño de ácido, y el objetivo tendrá el estado de derribado y quedará sepultado bajo los escombros. Un objetivo sepultado tiene el estado de apresado y cobertura completa, y se asfixia. Como acción, la criatura sepultada u otra a 1,5 m o menos de ella puede hacer una prueba de Fuerza (Atletismo) CD 18; si la supera, la criatura deja de estar sepultada. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Controlar el clima",
+        "en": "Control Weather"
+      },
+      "description": {
+        "es": "El cataclismo lanza controlar el clima sin necesidad de componentes y usando Constitución como aptitud mágica.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el cataclismo puede emplear un uso para llevar a cabo una de las siguientes acciones. El cataclismo recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Erupción",
+        "en": "Eruption"
+      },
+      "description": {
+        "es": "El cataclismo realiza un ataque de estallido elemental.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Movimiento retumbante",
+        "en": "Rumbling Movement"
+      },
+      "description": {
+        "es": "El cataclismo se mueve hasta su velocidad, su velocidad volando o su velocidad nadando sin provocar ataques de oportunidad. Cada criatura a 1,5 m o menos de él mientras se mueve es objetivo una vez del siguiente efecto. Tirada de salvación de Constitución: CD 23. Fallo: el objetivo tendrá el estado de derribado. Fallo o éxito: El cataclismo no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "mm"
+}

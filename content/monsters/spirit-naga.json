@@ -1,0 +1,111 @@
+{
+  "id": "monster-spirit-naga",
+  "slug": "spirit-naga",
+  "name": {
+    "es": "Naga espiritual",
+    "en": "Spirit Naga"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "135 (18d10 + 36)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 17,
+    "con": 14,
+    "int": 16,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +6, Con +5, Sab +5, Car +6",
+    "en": "Dex +6, Con +5, Wis +5, Cha +6"
+  },
+  "immunities": {
+    "es": "Veneno; envenenado, hechizado",
+    "en": "Poison; Charmed, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": "Darkvision 60 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Abisal, común",
+    "en": "Abyssal, Common"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación infernal",
+        "en": "Fiendish Restoration"
+      },
+      "description": {
+        "es": "Si muere, la naga volverá a la vida tras 1d6 días y recuperará todos sus puntos de golpe. Solo un conjuro deseo puede evitar que este atributo tenga efecto.",
+        "en": "If it dies, the naga returns to life in 1d6 days and regains all its Hit Points. Only a Wish spell can prevent this trait from functioning."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La naga realiza tres ataques de mordisco o rayo necrótico en cualquier combinación.",
+        "en": "The naga makes three attacks, using Bite or Necrotic Ray in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 7 (1d6 + 4) de daño perforante más 14 (4d6) de daño de veneno.",
+        "en": "Melee Attack Roll: +7, reach 10 ft. Hit: 7 (1d6 + 4) Piercing damage plus 14 (4d6) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo necrótico",
+        "en": "Necrotic Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +6, alcance 18 m. Acierto: 21 (6d6) de daño necrótico.",
+        "en": "Ranged Attack Roll: +6, range 60 ft. Hit: 21 (6d6) Necrotic damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "La naga lanza uno de los siguientes conjuros, que no requiere componentes somáticos o materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 14):\nA voluntad: detectar magia, ilusión menor, mano de mago, respirar bajo el agua\n2/día cada uno: detectar pensamientos, inmovilizar persona (versión de nivel 3), puerta dimensional, relámpago (versión de nivel 4)",
+        "en": "The naga casts one of the following spells, requiring no Somatic or Material components and using Intelligence as the spellcasting ability (spell save DC 14):\nAt Will: Detect Magic, Mage Hand, Minor Illusion, Water Breathing\n2/Day Each: Detect Thoughts, Dimension Door, Hold Person (level 3 version), Lightning Bolt (level 4 version)"
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

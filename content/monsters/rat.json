@@ -1,0 +1,77 @@
+{
+  "id": "monster-rat",
+  "slug": "rat",
+  "name": {
+    "es": "Rata",
+    "en": "Rat"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 10,
+  "hitPoints": "1 (1d4 − 1)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "6 m, trepar 6 m",
+    "en": "20 ft., Climb 20 ft."
+  },
+  "abilityScores": {
+    "str": 2,
+    "dex": 11,
+    "con": 9,
+    "int": 2,
+    "wis": 10,
+    "cha": 4
+  },
+  "skills": {
+    "es": "Percepción +2",
+    "en": "Perception +2"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 9 m; Percepción pasiva 12",
+    "en": "Darkvision 30 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Ágil",
+        "en": "Agile"
+      },
+      "description": {
+        "es": "La rata no provoca ataques de oportunidad cuando se mueve para ponerse fuera del alcance de un enemigo.",
+        "en": "The rat doesn’t provoke an Opportunity Attack when it moves out of an enemy’s reach."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 1 de daño perforante.",
+        "en": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "monster-jackalwere",
+  "slug": "jackalwere",
+  "name": {
+    "es": "Hombre chacal",
+    "en": "Jackalwere"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "18 (4d6 + 4)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 15,
+    "con": 12,
+    "int": 13,
+    "wis": 11,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Engaño +4, Percepción +4, Sigilo +4",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 27 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El hombre chacal tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados se encuentra a 1,5 m o menos de la criatura y no tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hombre chacal realiza dos ataques de desgarrar o de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar (solo en forma de chacal o híbrida)",
+        "en": "Rend (Jackal or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe (solo en forma humana o híbrida)",
+        "en": "Slam (Human or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada de sueño (recarga 5–6)",
+        "en": "Sleep Gaze (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 10, una criatura que el hombre chacal pueda ver a 9 m o menos (los autómatas y los muertos vivientes la superan automáticamente). Fallo: el objetivo tendrá el estado de inconsciente durante 10 minutos o hasta que reciba daño o una criatura a 1,5 m o menos lleve a cabo una acción para despertarlo. Éxito: el objetivo es inmune a la mirada de sueño de este hombre chacal durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El hombre chacal se transforma en un humano Mediano o en un híbrido Mediano de chacal y humanoide, o vuelve a su forma auténtica de chacal Pequeño. Su perfil es el mismo en todas las formas, salvo el tamaño. El equipo que vista o lleve no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

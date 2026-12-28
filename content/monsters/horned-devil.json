@@ -1,0 +1,125 @@
+{
+  "id": "monster-horned-devil",
+  "slug": "horned-devil",
+  "name": {
+    "es": "Diablo astado",
+    "en": "Horned Devil"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": "Fiend (Devil)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "199 (19d10 + 95)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m, volar 18 m",
+    "en": "30 ft., Fly 60 ft."
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 17,
+    "con": 21,
+    "int": 12,
+    "wis": 16,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Fue +10, Des +7, Sab +7, Car +8",
+    "en": "Str +10, Dex +7, Wis +7, Cha +8"
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "immunities": {
+    "es": "Fuego, veneno; envenenado",
+    "en": "Fire, Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 45 m (no afectada por la oscuridad mágica); Percepción pasiva 13",
+    "en": "Darkvision 150 ft. (unimpeded by magical Darkness); Passive Perception 13"
+  },
+  "languages": {
+    "es": "Infernal; telepatía 36 m",
+    "en": "Infernal; telepathy 120 ft."
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación diabólica",
+        "en": "Diabolical Restoration"
+      },
+      "description": {
+        "es": "Si el diablo muere fuera de los Nueve Infiernos, su cuerpo se desvanece en un humo sulfuroso, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.",
+        "en": "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The devil has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El diablo realiza tres ataques con su horca abrasadora y su acción de arrojar llama en cualquier combinación. Puede sustituir un ataque por un uso de su cola infernal.",
+        "en": "The devil makes three attacks, using Searing Fork or Hurl Flame in any combination. It can replace one attack with a use of Infernal Tail."
+      }
+    },
+    {
+      "name": {
+        "es": "Horca abrasadora",
+        "en": "Searing Fork"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Acierto: 15 (2d8 + 6) de daño perforante más 9 (2d8) de daño de fuego.",
+        "en": "Melee Attack Roll: +10, reach 10 ft. Hit: 15 (2d8 + 6) Piercing damage plus 9 (2d8) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Arrojar llama",
+        "en": "Hurl Flame"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +8, alcance 45 m. Acierto: 26 (5d8 + 4) de daño de fuego. Si el objetivo es un objeto inflamable que no lleve o vista nadie, empieza a arder.",
+        "en": "Ranged Attack Roll: +8, range 150 ft. Hit: 26 (5d8 + 4) Fire damage. If the target is a flammable object that isn’t being worn or carried, it starts burning."
+      }
+    },
+    {
+      "name": {
+        "es": "Cola infernal",
+        "en": "Infernal Tail"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 17, una criatura que el diablo pueda ver a 3 m o menos. Fallo: 10 (1d8 + 6) de daño necrótico y el objetivo recibirá una herida infernal si no tiene una ya. Mientras esté herido, perderá 10 (3d6) puntos de golpe al principio de cada uno de sus turnos. La herida se cerrará tras 1 minuto, después de que el objetivo recupere puntos de golpe por un conjuro o después de que el objetivo o una criatura a 1,5 m o menos de él lleve a cabo una acción para cerrar la herida, lo que logrará si supera una prueba de Sabiduría (Medicina) con CD 17.",
+        "en": "Dexterity Saving Throw: DC 17, one creature the devil can see within 10 feet. Failure: 10 (1d8 + 6) Necrotic damage, and the target receives an infernal wound if it doesn’t have one. While wounded, the target loses 10 (3d6) Hit Points at the start of each of its turns. The wound closes after 1 minute, after a spell restores Hit Points to the target, or after the target or a creature within 5 feet of it takes an action to stanch the wound, doing so by succeeding on a DC 17 Wisdom (Medicine) check."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

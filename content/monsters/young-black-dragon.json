@@ -15,44 +15,91 @@
   },
   "alignment": {
     "es": "Caótico malvado",
-    "en": "Chaottc Evil"
+    "en": "Chaotic Evil"
   },
   "armorClass": 18,
-  "hitPoints": "127 (15dl0 + a5)",
+  "hitPoints": "127 (15d10 + 45)",
+  "initiative": "+5 (15)",
   "speed": {
-    "es": "12 m'' t]l,lo tr t*'',l\"o,tl;,,",
-    "en": "40 ft'' t]l,lo tr t*'',l\"o,tl;,,"
+    "es": "12 m, nadar 12 m, volar 24 m",
+    "en": "40 ft., Fly 80 ft., Swim 40 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 19,
+    "dex": 14,
+    "con": 17,
+    "int": 12,
+    "wis": 11,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +3",
+    "en": "Dex +5, Wis +3"
   },
   "skills": {
-    "es": "Percepción +4, Sigilo +4",
-    "en": "Perception +4, Stealth +4"
+    "es": "Percepción +6, Sigilo +5",
+    "en": "Perception +6, Stealth +5"
+  },
+  "immunities": {
+    "es": "Ácido",
+    "en": "Acid"
   },
   "senses": {
-    "es": "Vista ciega 3 m, Visión en la oscuridad 18 m;",
-    "en": "Blindsight 10 ft., Darkvision 60 ft.;"
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 16",
+    "en": "Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 16"
   },
   "languages": {
-    "es": "Dracónico",
-    "en": "Draconic"
+    "es": "Común, dracónico",
+    "en": "Common, Draconic"
   },
-  "challengeRating": "2",
-  "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El dragón puede respirar tanto dentro como fuera del agua.",
+        "en": "The dragon can breathe air and water."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro.",
+        "en": "The dragon makes three Rend attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 9 (2d4 + 4) de daño cortante más 3 (1d6) de daño de ácido.",
+        "en": "Melee Attack Roll: +7, reach 10 ft. Hit: 9 (2d4 + 4) Slashing damage plus 3 (1d6) Acid damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento ácido (recarga 5–6)",
+        "en": "Acid Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, todas las criaturas en una línea de 9 m de largo y 1,5 m de ancho. Fallo: 49 (14d6) de daño de ácido. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 14, each creature in a 30-foot-long, 5-foot-wide Line. Failure: 49 (14d6) Acid damage. Success: Half damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.38). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.38). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

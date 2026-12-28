@@ -2,7 +2,7 @@
   "id": "monster-thri-kreen-psion",
   "slug": "thri-kreen-psion",
   "name": {
-    "es": "Thri-kreen psiónico",
+    "es": "Psiónico thri-kreen",
     "en": "Thri-kreen Psion"
   },
   "size": {
@@ -15,44 +15,80 @@
   },
   "alignment": {
     "es": "Neutral",
-    "en": "N eutral"
+    "en": "Neutral"
   },
   "armorClass": 16,
-  "hitPoints": "149 (23d8 + a6)",
+  "hitPoints": "149 (23d8 + 46)",
+  "initiative": "+5 (15)",
   "speed": {
-    "es": "4oil;;1l\"lt t'' (no'\"?o, ,ouu",
-    "en": "4oil;;1l\"lt t'' (no'\"?o, ,ouu"
+    "es": "12 m, volar 6 m (levitar)",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 18,
+    "dex": 15,
+    "con": 14,
+    "int": 19,
+    "wis": 12,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Fue +7, Des +5, Con +5, Int +7",
+    "en": ""
   },
   "skills": {
     "es": "Percepción +4, Sigilo +8",
-    "en": "Perception +4, Stealth +8"
+    "en": ""
   },
-  "senses": {
-    "es": "Visión en la oscuridad 15 m; Percepción pasiva 14",
-    "en": "Darkvision 50 ft.; Passive Perception 14"
+  "resistances": {
+    "es": "Psíquico",
+    "en": ""
   },
   "languages": {
-    "es": "Thri-kreen; telepatía I20 ft.",
-    "en": "Thri-kreen; telepathy I20 ft."
+    "es": "Thri-kreen; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": ""
   },
   "challengeRating": "8",
   "proficiencyBonus": "+3",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El thri-kreen realiza tres ataques de lanza psiónica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza psiónica",
+        "en": "Psionic Lance"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 3 m o 36 m a distancia. Acierto: 18 (4d6 + 4) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El thri-kreen lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: mano de mago (la mano es invisible)\n1/día cada uno: detectar pensamientos, recado, estática sináptica",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.306). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.306). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

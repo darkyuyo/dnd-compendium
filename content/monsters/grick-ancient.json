@@ -1,0 +1,96 @@
+{
+  "id": "monster-grick-ancient",
+  "slug": "grick-ancient",
+  "name": {
+    "es": "Grick anciano",
+    "en": "Grick Ancient"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 18,
+  "hitPoints": "135 (18d10 + 36)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 16,
+    "con": 15,
+    "int": 4,
+    "wis": 14,
+    "cha": 9
+  },
+  "skills": {
+    "es": "Sigilo +6",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El grick realiza un ataque de golpe, uno de pico y uno de tentáculos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pico",
+        "en": "Beak"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 22 (4d8 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 7 (1d6 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculos",
+        "en": "Tentacles"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 15 (2d10 + 4) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 14 para escapar) por los cuatro tentáculos.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

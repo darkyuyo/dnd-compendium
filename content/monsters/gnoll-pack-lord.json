@@ -2,7 +2,7 @@
   "id": "monster-gnoll-pack-lord",
   "slug": "gnoll-pack-lord",
   "name": {
-    "es": "Gnoll líder de manada",
+    "es": "Señor de manada gnoll",
     "en": "Gnoll Pack Lord"
   },
   "size": {
@@ -18,37 +18,86 @@
     "en": "Chaotic Evil"
   },
   "armorClass": 15,
-  "hitPoints": "27 (5d8)",
+  "hitPoints": "49 (9d8 + 9)",
+  "initiative": "+4 (14)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 16,
+    "dex": 14,
+    "con": 13,
+    "int": 8,
+    "wis": 11,
+    "cha": 9
+  },
+  "languages": {
+    "es": "Gnoll",
+    "en": ""
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
-    "en": "Darkvision 60 ft.; Passive Perception 10"
+    "en": ""
   },
-  "languages": {
-    "es": "Cnoll",
-    "en": "Cnoll"
-  },
-  "challengeRating": "?",
+  "challengeRating": "2",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gnoll realiza dos ataques con cualquier combinación de jabalina de hueso y látigo de hueso, y usa incitar el frenesí si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Látigo de hueso",
+        "en": "Bone Whip"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 3 m. Acierto: 8 (2d4 + 3) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina de hueso",
+        "en": "Bone Javelin"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 9/36 m. Acierto: 7 (1d8 + 3) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Incitar el frenesí (recarga 5–6)",
+        "en": "Incite Rampage (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El gnoll elige a otra criatura que pueda ver a 18 m o menos y que tenga la acción adicional Frenesí. El objetivo puede llevar a cabo una reacción para realizar un ataque cuerpo a cuerpo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Frenesí (2/día)",
+        "en": "Rampage (2/Day)"
+      },
+      "description": {
+        "es": "Justo después de infligir daño a una criatura que ya esté maltrecha, el gnoll se mueve hasta la mitad de su velocidad y realiza un ataque de látigo de hueso.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.140). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.140). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

@@ -1,0 +1,98 @@
+{
+  "id": "monster-octopus",
+  "slug": "octopus",
+  "name": {
+    "es": "Pulpo",
+    "en": "Octopus"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 12,
+  "hitPoints": "3 (1d6)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "1,5 m, nadar 9 m",
+    "en": "5 ft., Swim 30 ft."
+  },
+  "abilityScores": {
+    "str": 4,
+    "dex": 15,
+    "con": 11,
+    "int": 3,
+    "wis": 10,
+    "cha": 4
+  },
+  "skills": {
+    "es": "Percepción +2, Sigilo +6",
+    "en": "Perception +2, Stealth +6"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 9 m; Percepción pasiva 12",
+    "en": "Darkvision 30 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Compresión",
+        "en": "Compression"
+      },
+      "description": {
+        "es": "El pulpo puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.",
+        "en": "The octopus can move through a space as narrow as 1 inch without expending extra movement to do so."
+      }
+    },
+    {
+      "name": {
+        "es": "Respirar en el agua",
+        "en": "Water Breathing"
+      },
+      "description": {
+        "es": "El pulpo solo puede respirar bajo el agua.",
+        "en": "The octopus can breathe only underwater."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Tentáculos",
+        "en": "Tentacles"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 1 de daño contundente.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 1 Bludgeoning damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Nube de tinta (1/día)",
+        "en": "Ink Cloud (1/Day)"
+      },
+      "description": {
+        "es": "Detonante: una criatura termina su turno a 1,5 m o menos del pulpo mientras está bajo el agua. Respuesta: el pulpo suelta tinta que llena un cubo de 1,5 m de lado centrado en él y se mueve hasta su velocidad nadando. El cubo está muy oscuro durante 1 minuto o hasta que una corriente fuerte o un efecto similar disperse la tinta.",
+        "en": "Trigger: A creature ends its turn within 5 feet of the octopus while underwater. Response: The octopus releases ink that fills a 5-foot Cube centered on itself, and the octopus moves up to its Swim Speed. The Cube is Heavily Obscured for 1 minute or until a strong current or similar effect disperses the ink."
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

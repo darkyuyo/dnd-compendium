@@ -1,0 +1,105 @@
+{
+  "id": "monster-dust-mephit",
+  "slug": "dust-mephit",
+  "name": {
+    "es": "Mephit de polvo",
+    "en": "Dust Mephit"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "17 (5d6)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, volar 9 m",
+    "en": "30 ft., Fly 30 ft."
+  },
+  "abilityScores": {
+    "str": 5,
+    "dex": 14,
+    "con": 10,
+    "int": 9,
+    "wis": 11,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Percepción +2, Sigilo +4",
+    "en": "Perception +2, Stealth +4"
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado",
+    "en": "Poison; Exhaustion, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": "Darkvision 60 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Primordial (aurano, terrano)",
+    "en": "Primordial (Auran, Terran)"
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Explotar al morir",
+        "en": "Death Burst"
+      },
+      "description": {
+        "es": "El mephit explota cuando muere. Tirada de salvación de Destreza: CD 10, todas las criaturas en una emanación de 1,5 m que se origina en el mephit. Fallo: 5 (2d4) de daño contundente. Éxito: la mitad del daño.",
+        "en": "The mephit explodes when it dies. Dexterity Saving Throw: DC 10, each creature in a 5-foot Emanation originating from the mephit. Failure: 5 (2d4) Bludgeoning damage. Success: Half damage."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño cortante.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento cegador (recarga 6)",
+        "en": "Blinding Breath (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 10, todas las criaturas en un cono de 4,5 m. Fallo: el objetivo tendrá el estado de cegado hasta el final del siguiente turno del mephit.",
+        "en": "Dexterity Saving Throw: DC 10, each creature in a 15-foot Cone. Failure: The target has the Blinded condition until the end of the mephit’s next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Dormir (1/día)",
+        "en": "Sleep (1/Day)"
+      },
+      "description": {
+        "es": "El mephit lanza el conjuro dormir, que no requiere componentes y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 10).",
+        "en": "The mephit casts the Sleep spell, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 10)."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

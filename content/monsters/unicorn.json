@@ -1,0 +1,159 @@
+{
+  "id": "monster-unicorn",
+  "slug": "unicorn",
+  "name": {
+    "es": "Unicornio",
+    "en": "Unicorn"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Celestial",
+    "en": "Celestial"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 12,
+  "hitPoints": "97 (13d10 + 26)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "15 m",
+    "en": "50 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 15,
+    "int": 11,
+    "wis": 17,
+    "cha": 16
+  },
+  "immunities": {
+    "es": "Veneno; envenenado, hechizado, paralizado",
+    "en": "Poison; Charmed, Paralyzed, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": "Darkvision 60 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Celestial, elfo, silvano; telepatía 36 m",
+    "en": "Celestial, Elvish, Sylvan; telepathy 120 ft."
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "El unicornio puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the unicorn fails a saving throw, it can choose to succeed instead."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El unicornio tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ". The unicorn has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El unicornio realiza un ataque con sus cascos y uno con su cuerno radiante.",
+        "en": "The unicorn makes one Hooves attack and one Radiant Horn attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Cascos",
+        "en": "Hooves"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 11 (2d6 + 4) de daño contundente.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 11 (2d6 + 4) Bludgeoning damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Cuerno radiante",
+        "en": "Radiant Horn"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 9 (1d10 + 4) de daño radiante.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 9 (1d10 + 4) Radiant damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El unicornio lanza uno de los siguientes conjuros, que no requiere componentes y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14):\nA voluntad: detectar el bien y el mal, saber druídico\n1/día cada uno: calmar emociones, disipar el bien y el mal, enmarañar, palabra de regreso, pasar sin rastro",
+        "en": "The unicorn casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 14):\nAt Will: Detect Evil and Good, Druidcraft\n1/Day Each: Calm Emotions, Dispel Evil and Good, Entangle, Pass without Trace, Word of Recall"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Bendición de unicornio (3/día)",
+        "en": "Unicorn’s Blessing (3/Day)"
+      },
+      "description": {
+        "es": "El unicornio toca a otra criatura con su cuerno y lanza curar heridas o restablecimiento menor sobre esa criatura usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The unicorn touches another creature with its horn and casts Cure Wounds or Lesser Restoration on that creature, using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el unicornio puede emplear un uso para llevar a cabo una de las siguientes acciones. El unicornio recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the unicorn can expend a use to take one of the following actions. The unicorn regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Cuerno embestidor",
+        "en": "Charging Horn"
+      },
+      "description": {
+        "es": "El unicornio se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad y realiza un ataque con su cuerno radiante.",
+        "en": "The unicorn moves up to half its Speed without provoking Opportunity Attacks, and it makes one Radiant Horn attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Escudo resplandeciente",
+        "en": "Shimmering Shield"
+      },
+      "description": {
+        "es": "El unicornio se hace objetivo a sí mismo o hace objetivo a una criatura que pueda ver a 18 m o menos de él. El objetivo obtiene 10 (3d6) puntos de golpe temporales y su CA aumenta en 2 hasta el final del siguiente turno del unicornio. El unicornio no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The unicorn targets itself or one creature it can see within 60 feet of itself. The target gains 10 (3d6) Temporary Hit Points, and its AC increases by 2 until the end of the unicorn’s next turn. The unicorn can’t take this action again until the start of its next turn."
+      }
+    }
+  ],
+  "source": "mm"
+}

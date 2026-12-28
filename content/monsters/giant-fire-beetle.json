@@ -1,0 +1,77 @@
+{
+  "id": "monster-giant-fire-beetle",
+  "slug": "giant-fire-beetle",
+  "name": {
+    "es": "Escarabajo de fuego gigante",
+    "en": "Giant Fire Beetle"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "4 (1d6 + 1)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 10,
+    "con": 12,
+    "int": 1,
+    "wis": 7,
+    "cha": 3
+  },
+  "resistances": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 8",
+    "en": "Blindsight 30 ft.; Passive Perception 8"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Iluminación",
+        "en": "Illumination"
+      },
+      "description": {
+        "es": "El escarabajo emite luz brillante en un radio de 3 m y luz tenue 3 m más allá.",
+        "en": "The beetle sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +1, alcance 1,5 m. Acierto: 1 de daño de fuego.",
+        "en": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 Fire damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

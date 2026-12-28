@@ -1,0 +1,80 @@
+{
+  "id": "monster-dretch",
+  "slug": "dretch",
+  "name": {
+    "es": "Dretch",
+    "en": "Dretch"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 11,
+  "hitPoints": "18 (4d6 + 4)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "6 m",
+    "en": "20 ft."
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 11,
+    "con": 12,
+    "int": 5,
+    "wis": 8,
+    "cha": 3
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": "Cold, Fire, Lightning"
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": "Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
+    "en": "Darkvision 60 ft.; Passive Perception 9"
+  },
+  "languages": {
+    "es": "Abisal; telepatía 18 m (solo funciona con criaturas que entiendan abisal)",
+    "en": "Abyssal; telepathy 60 ft. (works only with creatures that understand Abyssal)"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 4 (1d6 + 1) de daño cortante.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Nube fétida (1/día)",
+        "en": "Fetid Cloud (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 11, todas las criaturas en una emanación de 3 m que se origina en el dretch. Fallo: el objetivo tendrá el estado de envenenado hasta el final de su siguiente turno. Mientras esté envenenada, la criatura podrá realizar una acción o una acción adicional en su turno, pero no ambas, y no podrá llevar a cabo reacciones.",
+        "en": "Constitution Saving Throw: DC 11, each creature in a 10-foot Emanation originating from the dretch. Failure: The target has the Poisoned condition until the end of its next turn. While Poisoned, the creature can take either an action or a Bonus Action on its turn, not both, and it can’t take Reactions."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

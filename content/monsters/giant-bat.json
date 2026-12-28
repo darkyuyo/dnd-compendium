@@ -1,0 +1,62 @@
+{
+  "id": "monster-giant-bat",
+  "slug": "giant-bat",
+  "name": {
+    "es": "Murciélago gigante",
+    "en": "Giant Bat"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "22 (4d10)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "3 m, volar 18 m",
+    "en": "10 ft., Fly 60 ft."
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 16,
+    "con": 11,
+    "int": 2,
+    "wis": 12,
+    "cha": 6
+  },
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 11",
+    "en": "Blindsight 120 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño perforante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

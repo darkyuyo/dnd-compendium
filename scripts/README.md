@@ -5,10 +5,9 @@
 
 ```bash
 npm run extract:phb
-npm run extract:mm
 ```
 
-Output goes to `raw/phb/` and `raw/mm/` (gitignored): per-page `.txt`, `full.txt`, and `index.json`.
+Output goes to `raw/phb/` (gitignored): per-page `.txt`, `full.txt`, and `index.json`.
 
 3. Search the raw dump (e.g. spell names, monster headings) and build JSON matching the Zod schemas in `src/lib/types.ts`.
 
@@ -30,10 +29,33 @@ Long rule-text descriptions are left on the language already present so the UI c
 
 Tables in rulebook PDFs often extract poorly — hand-edit JSON after merge.
 
+## Monster Manual (503 monsters)
+
+Two sources, both needing Python with PyMuPDF:
+
+```bash
+# 330 monsters from the SRD 5.2.1 PDFs (CC-BY-4.0, English and Spanish)
+python -X utf8 scripts/mm/build_srd.py <SRD_en.pdf> <SRD_es.pdf> --write
+# 173 monsters that are only in the book, transcribed in scripts/mm/extra/*.txt
+python -X utf8 scripts/mm/build_extra.py --check   # checks averages, saves, DCs
+python -X utf8 scripts/mm/build_extra.py
+```
+
+Don't run `extract:mm` or `parse:all`: the old OCR parser overwrites this data.
+The site footer carries the attribution that the SRD licence requires.
+
+## Ravenloft
+
+- `node scripts/ravenloft/ch5-bestiary.mjs` writes the bestiary and the Darklords
+  (`scripts/ravenloft/bestiary/b*.mjs`).
+- `content/ravenloft/index.json` lists the domain and guide pages; the text is in
+  `<slug>.es.md`, written by hand. They are our own summaries, not the book's text.
+  `content:validate` checks their internal links.
+
 ## Coverage checklist
 
 - [ ] Spells
-- [ ] Monsters
+- [x] Monsters
 - [ ] Classes
 - [ ] Species
 - [ ] Backgrounds

@@ -2,7 +2,7 @@
   "id": "monster-bugbear-stalker",
   "slug": "bugbear-stalker",
   "name": {
-    "es": "Osgo acechador",
+    "es": "Acechador osgo",
     "en": "Bugbear Stalker"
   },
   "size": {
@@ -11,48 +11,106 @@
   },
   "type": {
     "es": "Feérico (trasgo)",
-    "en": "Fey (Coblinoid)"
+    "en": "Fey (Goblinoid)"
   },
   "alignment": {
     "es": "Caótico malvado",
     "en": "Chaotic Evil"
   },
   "armorClass": 15,
-  "hitPoints": "33 (6d8 + 6)",
+  "hitPoints": "65 (10d8 + 20)",
+  "initiative": "+2 (12)",
   "speed": {
     "es": "9 m",
     "en": "30 ft."
   },
   "abilityScores": {
-    "str": 15,
+    "str": 17,
     "dex": 14,
-    "con": 13,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 14,
+    "int": 11,
+    "wis": 12,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Con +4, Sab +3",
+    "en": "Con +4, Wis +3"
   },
   "skills": {
     "es": "Sigilo +6, Supervivencia +3",
     "en": "Stealth +6, Survival +3"
+  },
+  "gear": {
+    "es": "Camisa de malla, jabalinas (6), lucero del alba",
+    "en": "Chain Shirt, Javelins (6), Morningstar"
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
     "en": "Darkvision 60 ft.; Passive Perception 11"
   },
   "languages": {
-    "es": "Común, Goblin",
+    "es": "Común, goblin",
     "en": "Common, Goblin"
   },
   "challengeRating": "3",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Rapto",
+        "en": "Abduct"
+      },
+      "description": {
+        "es": "El osgo no necesita gastar movimiento adicional para desplazar a una criatura que tenga agarrada.",
+        "en": "The bugbear needn’t spend extra movement to move a creature it is grappling."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El osgo realiza dos ataques con sus jabalinas o su lucero del alba.",
+        "en": "The bugbear makes two Javelin or Morningstar attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina",
+        "en": "Javelin"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 3 m o 9/36 m a distancia. Acierto: 13 (3d6 + 3) de daño perforante.",
+        "en": "Melee or Ranged Attack Roll: +5, reach 10 ft. or range 30/120 ft. Hit: 13 (3d6 + 3) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lucero del alba",
+        "en": "Morningstar"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5 (con ventaja si el osgo tiene agarrado al objetivo), alcance 3 m. Acierto: 12 (2d8 + 3) de daño perforante.",
+        "en": "Melee Attack Roll: +5 (with Advantage if the target is Grappled by the bugbear), reach 10 ft. Hit: 12 (2d8 + 3) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Agarre rápido",
+        "en": "Quick Grapple"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 13, una criatura Mediana o más pequeña que el osgo pueda ver a 3 m o menos. Fallo: el objetivo tendrá el estado de agarrado (CD 13 para escapar).",
+        "en": "Dexterity Saving Throw: DC 13, one Medium or smaller creature the bugbear can see within 10 feet. Failure: The target has the Grappled condition (escape DC 13)."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.62). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.62). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

@@ -1,0 +1,108 @@
+{
+  "id": "monster-troll",
+  "slug": "troll",
+  "name": {
+    "es": "Troll",
+    "en": "Troll"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "94 (9d10 + 45)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 13,
+    "con": 20,
+    "int": 7,
+    "wis": 9,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": "Perception +5"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": "Darkvision 60 ft.; Passive Perception 15"
+  },
+  "languages": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Miembros repugnantes (4/día)",
+        "en": "Loathsome Limbs (4/Day)"
+      },
+      "description": {
+        "es": "Si el troll termina cualquier turno maltrecho y ha sufrido 15 o más de daño cortante durante ese turno, uno de los miembros del troll será amputado, caerá en el espacio del trol y se convertirá en una extremidad de troll. La extremidad actuará inmediatamente después del turno del troll. El troll tendrá 1 nivel de cansancio por cada extremidad que le falte y le crecerán miembros de repuesto la siguiente vez que recupere puntos de golpe.",
+        "en": "If the troll ends any turn Bloodied and took 15+ Slashing damage during that turn, one of the troll’s limbs is severed, falls into the troll’s space, and becomes a Troll Limb. The limb acts immediately after the troll’s turn. The troll has 1 Exhaustion level for each missing limb, and it grows replacement limbs the next time it regains Hit Points."
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El troll recupera 15 puntos de golpe al principio de cada uno de sus turnos. Si recibe daño de ácido o de fuego, este atributo no funcionará en su siguiente turno. El troll solo morirá si empieza su turno con 0 puntos de golpe y no se regenera.",
+        "en": "The troll regains 15 Hit Points at the start of each of its turns. If the troll takes Acid or Fire damage, this trait doesn’t function on the troll’s next turn. The troll dies only if it starts its turn with 0 Hit Points and doesn’t regenerate."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El troll realiza tres ataques de desgarro.",
+        "en": "The troll makes three Rend attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 11 (2d6 + 4) de daño cortante.",
+        "en": "Melee Attack Roll: +7, reach 10 ft. Hit: 11 (2d6 + 4) Slashing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Carga",
+        "en": "Charge"
+      },
+      "description": {
+        "es": "El troll se mueve hasta la mitad de su velocidad en línea recta hacia un enemigo que pueda ver.",
+        "en": "The troll moves up to half its Speed straight toward an enemy it can see."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

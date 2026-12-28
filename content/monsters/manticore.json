@@ -1,0 +1,82 @@
+{
+  "id": "monster-manticore",
+  "slug": "manticore",
+  "name": {
+    "es": "Mantícora",
+    "en": "Manticore"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "68 (8d10 + 24)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, volar 15 m",
+    "en": "30 ft., Fly 50 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 16,
+    "con": 17,
+    "int": 7,
+    "wis": 12,
+    "cha": 8
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": "Darkvision 60 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Común",
+    "en": "Common"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La mantícora realiza tres ataques de desgarro o con sus púas de cola en cualquier combinación.",
+        "en": "The manticore makes three attacks, using Rend or Tail Spike in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Púas de cola",
+        "en": "Tail Spike"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 30/60 m. Acierto: 7 (1d8 + 3) de daño perforante.",
+        "en": "Ranged Attack Roll: +5, range 100/200 ft. Hit: 7 (1d8 + 3) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

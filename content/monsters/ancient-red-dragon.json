@@ -7,47 +7,150 @@
   },
   "size": {
     "es": "Gargantuesco",
-    "en": "Medium"
+    "en": "Gargantuan"
   },
   "type": {
     "es": "Dragón (cromático)",
-    "en": "Unknown"
+    "en": "Dragon (Chromatic)"
   },
   "alignment": {
     "es": "Caótico malvado",
-    "en": "Unaligned"
+    "en": "Chaotic Evil"
   },
-  "armorClass": 10,
-  "hitPoints": "507 (26d20 + ßa)",
+  "armorClass": 22,
+  "hitPoints": "507 (26d20 + 234)",
+  "initiative": "+14 (24)",
   "speed": {
-    "es": "12 m, :l[o oo n., t'r,t\"l",
-    "en": "40 ft, :l[o oo n., t'r,t\"l"
+    "es": "12 m, trepar 12 m, volar 24 m",
+    "en": "40 ft., Climb 40 ft., Fly 80 ft."
   },
   "abilityScores": {
-    "str": 10,
+    "str": 30,
     "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 29,
+    "int": 18,
+    "wis": 15,
+    "cha": 27
+  },
+  "savingThrows": {
+    "es": "Des +7, Sab +9",
+    "en": "Dex +7, Wis +9"
+  },
+  "skills": {
+    "es": "Percepción +16, Sigilo +7",
+    "en": "Perception +16, Stealth +7"
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
   },
   "senses": {
-    "es": "—",
-    "en": "—"
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 26",
+    "en": "Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 26"
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Común, dracónico",
+    "en": "Common, Draconic"
   },
-  "challengeRating": "?",
-  "traits": [],
-  "actions": [],
+  "challengeRating": "24",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día o 5/día en la guarida)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the dragon fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de su lanzamiento de conjuros para lanzar rayo abrasador (versión de nivel 3).",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Scorching Ray (level 3 version)."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +17, alcance 4,5 m. Acierto: 19 (2d8 + 10) de daño cortante más 10 (3d6) de daño de fuego.",
+        "en": "Melee Attack Roll: +17, reach 15 ft. Hit: 19 (2d8 + 10) Slashing damage plus 10 (3d6) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego (recarga 5–6)",
+        "en": "Fire Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 24, todas las criaturas en un cono de 27 m. Fallo: 91 (26d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 24, each creature in a 90-foot Cone. Failure: 91 (26d6) Fire damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 23, +15 a acertar con ataques de conjuro):\nA voluntad: detectar magia, orden imperiosa (versión de nivel 2), rayo abrasador (versión de nivel 3)\n1/día cada uno: bola de fuego (versión de nivel 6), escudriñar",
+        "en": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 23, +15 to hit with spell attacks):\nAt Will: Command (level 2 version), Detect Magic, Scorching Ray (level 3 version)\n1/Day Each: Fireball (level 6 version), Scrying"
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.256). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.256). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarro.",
+        "en": "The dragon moves up to half its Speed, and it makes one Rend attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia imponente",
+        "en": "Commanding Presence"
+      },
+      "description": {
+        "es": "El dragón utiliza su lanzamiento de conjuros para lanzar orden imperiosa (versión de nivel 2). El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The dragon uses Spellcasting to cast Command (level 2 version). The dragon can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Rayos ardientes",
+        "en": "Fiery Rays"
+      },
+      "description": {
+        "es": "El dragón utiliza su lanzamiento de conjuros para lanzar rayo abrasador (versión de nivel 3). El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The dragon uses Spellcasting to cast Scorching Ray (level 3 version). The dragon can’t take this action again until the start of its next turn."
+      }
+    }
+  ],
   "source": "mm"
 }

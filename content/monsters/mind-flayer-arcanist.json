@@ -2,7 +2,7 @@
   "id": "monster-mind-flayer-arcanist",
   "slug": "mind-flayer-arcanist",
   "name": {
-    "es": "Azotamentes arcanista",
+    "es": "Arcanista azotamentes",
     "en": "Mind Flayer Arcanist"
   },
   "size": {
@@ -19,40 +19,112 @@
   },
   "armorClass": 16,
   "hitPoints": "143 (26d8 + 26)",
+  "initiative": "+6 (16)",
   "speed": {
-    "es": "9 m, volar 4,5 m (levitar)",
-    "en": "30 ft., Fly 15 ft. (hover)"
+    "es": "9 m, volar 9 m (levitar)",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 12,
-    "con": 12,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 11,
+    "dex": 14,
+    "con": 13,
+    "int": 20,
+    "wis": 17,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +6, Int +9, Sab +7, Car +7",
+    "en": ""
   },
   "skills": {
-    "es": "Arcano +7, lnsight +5, Percepción +5, Sigilo +4",
-    "en": "Arcana +7, lnsight +5, Perception +5, Stealth +4"
+    "es": "Conocimiento arcano +13, Percepción +7, Perspicacia +7, Sigilo +6",
+    "en": ""
   },
-  "senses": {
-    "es": "Visión en la oscuridad 36 m; Percepción pasiva 16",
-    "en": "Darkvision 120 ft.; Passive Perception 16"
+  "immunities": {
+    "es": "Psíquico; asustado, hechizado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Coraza",
+    "en": ""
   },
   "languages": {
-    "es": "Profundo Habla, Infrasombroso;",
-    "en": "Deep Speech, Undercommon;"
+    "es": "Habla de las profundidades, infracomún; telepatía 36 m",
+    "en": ""
   },
-  "challengeRating": "7",
-  "proficiencyBonus": "+3",
-  "traits": [],
-  "actions": [],
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El azotamentes tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El azotamentes realiza tres ataques de tentáculos arcanos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculos arcanos",
+        "en": "Arcane Tentacles"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 36 m a distancia. Acierto: 27 (4d10 + 5) de daño psíquico, y el azotamentes puede teletransportar al objetivo hasta 9 m a un espacio sin ocupar que pueda ver, sobre una superficie o un líquido capaz de sostenerlo. Si este daño reduce los puntos de golpe del objetivo a 0, el azotamentes lo mata y devora mágicamente su cerebro.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido mental (recarga 5–6)",
+        "en": "Mind Burst (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Inteligencia: CD 17, todas las criaturas en una emanación de 12 m que se origina en el azotamentes. Fallo: 41 (8d8 + 5) de daño psíquico y el objetivo tendrá el estado de aturdido hasta el final del siguiente turno del azotamentes. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El azotamentes lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: detectar magia, detectar pensamientos, disfrazarse, mano de mago (la mano es invisible)\n1/día cada uno: clarividencia, puerta dimensional, bola de fuego (versión de nivel 5), relámpago (versión de nivel 5), desplazamiento entre planos (solo sobre sí mismo), recado",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Escudo (2/día)",
+        "en": "Shield (2/Day)"
+      },
+      "description": {
+        "es": "El azotamentes lanza escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.214). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.214). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

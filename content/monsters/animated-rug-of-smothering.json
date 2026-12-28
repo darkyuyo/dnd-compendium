@@ -1,0 +1,66 @@
+{
+  "id": "monster-animated-rug-of-smothering",
+  "slug": "animated-rug-of-smothering",
+  "name": {
+    "es": "Alfombra asfixiante animada",
+    "en": "Animated Rug of Smothering"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 12,
+  "hitPoints": "27 (5d10)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "3 m",
+    "en": "10 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 14,
+    "con": 10,
+    "int": 1,
+    "wis": 3,
+    "cha": 1
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; asustado, cansancio, ensordecido, envenenado, hechizado, paralizado, petrificado",
+    "en": "Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned"
+  },
+  "senses": {
+    "es": "Visión ciega 18 m; Percepción pasiva 6",
+    "en": "Blindsight 60 ft.; Passive Perception 6"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ahogar",
+        "en": "Smother"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, la alfombra puede imponerle el estado de agarrada (CD 13 para escapar) en vez de causarle daño. Hasta que el agarre termine, el objetivo tendrá los estados de apresado y cegado, se asfixiará y recibirá 10 (2d6 + 3) de daño contundente al principio de cada uno de sus turnos. La alfombra solo puede ahogar a una criatura a la vez.\n\nMientras esté agarrando al objetivo, la alfombra no podrá realizar esta acción y reducirá a la mitad el daño que reciba (redondeado hacia abajo), y el objetivo recibirá la misma cantidad de daño.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, the rug can give it the Grappled condition (escape DC 13) instead of dealing damage. Until the grapple ends, the target has the Blinded and Restrained conditions, is suffocating, and takes 10 (2d6 + 3) Bludgeoning damage at the start of each of its turns. The rug can smother only one creature at a time. While grappling the target, the rug can’t take this action, the rug halves the damage it takes (round down), and the target takes the same amount of damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

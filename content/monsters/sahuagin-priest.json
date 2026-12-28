@@ -2,7 +2,7 @@
   "id": "monster-sahuagin-priest",
   "slug": "sahuagin-priest",
   "name": {
-    "es": "Sahuagin sacerdote",
+    "es": "Sacerdote sahuagin",
     "en": "Sahuagin Priest"
   },
   "size": {
@@ -19,40 +19,114 @@
   },
   "armorClass": 12,
   "hitPoints": "38 (7d8 + 7)",
+  "initiative": "+0 (10)",
   "speed": {
     "es": "9 m, nadar 12 m",
-    "en": "30 ft., Swim 40 ft."
+    "en": ""
   },
   "abilityScores": {
     "str": 13,
-    "dex": 10,
-    "con": 2,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "dex": 11,
+    "con": 12,
+    "int": 12,
+    "wis": 14,
+    "cha": 13
   },
   "skills": {
     "es": "Percepción +6, Religión +3",
-    "en": "Perception +6, Religion +3"
+    "en": ""
   },
-  "senses": {
-    "es": "Visión en la oscuridad .36 m; Percepción pasiva 16",
-    "en": "Darkvision .120 ft.; Passive Perception 16"
+  "resistances": {
+    "es": "Ácido, frío",
+    "en": ""
   },
   "languages": {
     "es": "Sahuagin",
-    "en": "Sahuagin"
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 16",
+    "en": ""
   },
   "challengeRating": "2",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Frenesí sangriento",
+        "en": "Blood Frenzy"
+      },
+      "description": {
+        "es": "El sahuagin tiene ventaja en las tiradas de ataque contra cualquier criatura que no tenga todos sus puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Anfibio limitado",
+        "en": "Limited Amphibiousness"
+      },
+      "description": {
+        "es": "El sahuagin puede respirar aire y agua, pero debe sumergirse al menos una vez cada 4 horas para no asfixiarse fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Telepatía con tiburones",
+        "en": "Shark Telepathy"
+      },
+      "description": {
+        "es": "El sahuagin puede controlar mágicamente a los tiburones a 36 m o menos mediante una telepatía especial.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El sahuagin realiza dos ataques de fauces espectrales.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fauces espectrales",
+        "en": "Spectral Jaws"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +4, alcance 1,5 m o 36 m a distancia. Acierto: 11 (2d8 + 2) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El sahuagin lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 12):\nA voluntad: taumaturgia\n2/día cada uno: inmovilizar persona, don de lenguas",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Ayuda infernal (2/día)",
+        "en": "Fiendish Aid (2/Day)"
+      },
+      "description": {
+        "es": "El sahuagin lanza bendición o palabra de curación con la misma aptitud mágica que en su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.265). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.265). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

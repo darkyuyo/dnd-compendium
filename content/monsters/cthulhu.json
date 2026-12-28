@@ -1,0 +1,205 @@
+{
+  "id": "monster-cthulhu",
+  "slug": "cthulhu",
+  "name": {
+    "es": "Cthulhu",
+    "en": "Cthulhu"
+  },
+  "size": {
+    "es": "Gargantuesco",
+    "en": "Gargantuan"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "385 (22d20 + 154)",
+  "initiative": "+9 (19)",
+  "speed": {
+    "es": "9 m, trepar 9 m, nadar 18 m",
+    "en": "30 ft., Climb 30 ft., Swim 60 ft."
+  },
+  "abilityScores": {
+    "str": 29,
+    "dex": 12,
+    "con": 25,
+    "int": 28,
+    "wis": 18,
+    "cha": 24
+  },
+  "savingThrows": {
+    "es": "Con +15, Sab +12, Car +15",
+    "en": "Con +15, Wis +12, Cha +15"
+  },
+  "skills": {
+    "es": "Percepción +12, Perspicacia +12, Persuasión +15",
+    "en": "Insight +12, Perception +12, Persuasion +15"
+  },
+  "resistances": {
+    "es": "Ácido, frío, psíquico, relámpago",
+    "en": "Acid, Cold, Lightning, Psychic"
+  },
+  "immunities": {
+    "es": "Asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": "Charmed, Exhaustion, Frightened, Paralyzed, Poisoned"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 22",
+    "en": "Truesight 120 ft.; Passive Perception 22"
+  },
+  "languages": {
+    "es": "Todos; telepatía 36 m",
+    "en": "All; telepathy 120 ft."
+  },
+  "challengeRating": "25",
+  "proficiencyBonus": "+8",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "Cthulhu puede respirar tanto aire como agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Cthulhu muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en el interior de la Cripta de Cthulhu.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Geometría imposible",
+        "en": "Impossible Geometry"
+      },
+      "description": {
+        "es": "El suelo, el aire y el agua en una emanación de 3 m que se origine en Cthulhu son terreno difícil. Una criatura que empiece su turno en la emanación sufre 7 (2d6) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día, o 5/día en su dominio)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Cthulhu falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Cthulhu tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Cthulhu realiza tres ataques de Garra sobrenatural y usa Lanzamiento de conjuros para lanzar ofuscación, si está disponible, o clavo mental (versión de nivel 4). Puede sustituir un ataque de Garra sobrenatural por un uso de Tentáculo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra sobrenatural",
+        "en": "Eldritch Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +17, alcance 3 m. Impacto: 18 (2d8 + 9) de daño cortante más 9 (2d8) de daño de ácido. Si el objetivo es una criatura Grande o más pequeña, tiene el estado de agarrado (CD 19 para escapar) por una de sus dos extremidades.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Cthulhu lanza uno de los siguientes conjuros sin requerir componentes y usando la Inteligencia como aptitud mágica (CD de salvación de conjuros 25):\n\nA voluntad: clavo mental (versión de nivel 4).\n3/día cada uno: ensueño, geas (puede elegir como objetivo a criaturas a través de los sueños).\n1/día cada uno: desplazamiento entre planos (solo él), ofuscación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": "Tentacle"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 25, una criatura agarrada por Cthulhu. Fallo: 21 (6d6) de daño de ácido más 13 (3d8) de daño psíquico. Éxito: la mitad del daño. Fallo o éxito: los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño psíquico sufrido y Cthulhu recupera esa misma cantidad de puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Distorsión",
+        "en": "Warp"
+      },
+      "description": {
+        "es": "Cthulhu se teletransporta a un espacio sin ocupar que pueda ver a 36 m o menos y se lleva consigo a las criaturas que tenga agarradas. Después, cada criatura a 3 m o menos del espacio que abandonó está sujeta al siguiente efecto. Tirada de salvación de Fuerza: CD 25. Fallo: 7 (2d6) de daño contundente más 7 (2d6) de daño de trueno y, si el objetivo es una criatura Grande o más pequeña, tiene el estado de derribado. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Cthulhu puede emplear un uso para llevar a cabo una de las siguientes acciones. Cthulhu recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tenaza",
+        "en": "Clamp"
+      },
+      "description": {
+        "es": "Cthulhu realiza un ataque de Garra sobrenatural.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Plegar el espacio",
+        "en": "Fold Space"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 25, cada criatura y cada objeto que nadie lleve puesto o transporte en una esfera de 3 m de radio centrada en un punto que Cthulhu pueda ver a 18 m o menos. Fallo: 36 (8d8) de daño de fuerza, y el objetivo es teletransportado a un espacio sin ocupar a 18 m o menos de Cthulhu y en horizontal respecto a él. Éxito: solo la mitad del daño. Fallo o éxito: Cthulhu no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Horror de más allá del multiverso, preso en una cripta sumergida bajo las aguas de Innsmouth. No sufre un tormento irónico como otros señores oscuros: simplemente espera, sueña y deja que las sectas de la costa busquen la forma de liberarlo.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

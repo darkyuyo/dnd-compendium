@@ -1,0 +1,111 @@
+{
+  "id": "monster-hydra",
+  "slug": "hydra",
+  "name": {
+    "es": "Hidra",
+    "en": "Hydra"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 15,
+  "hitPoints": "184 (16d12 + 80)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m, nadar 12 m",
+    "en": "40 ft., Swim 40 ft."
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 12,
+    "con": 20,
+    "int": 2,
+    "wis": 10,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Percepción +6",
+    "en": "Perception +6"
+  },
+  "immunities": {
+    "es": "Asustado, aturdido, cegado, ensordecido, hechizado, inconsciente",
+    "en": "Blinded, Charmed, Deafened, Frightened, Stunned, Unconscious"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 16",
+    "en": "Darkvision 60 ft.; Passive Perception 16"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aguantar la respiración",
+        "en": "Hold Breath"
+      },
+      "description": {
+        "es": "La hidra puede aguantar la respiración durante 1 hora.",
+        "en": "The hydra can hold its breath for 1 hour."
+      }
+    },
+    {
+      "name": {
+        "es": "Cabezas reactivas",
+        "en": "Reactive Heads"
+      },
+      "description": {
+        "es": "Por cada cabeza que tenga además de la primera, la hidra obtiene una reacción adicional que solo puede usar para realizar ataques de oportunidad.",
+        "en": "For each head the hydra has beyond one, it gets an extra Reaction that can be used only for Opportunity Attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Múltiples cabezas",
+        "en": "Multiple Heads"
+      },
+      "description": {
+        "es": "La hidra tiene cinco cabezas. Si recibe 25 o más de daño en un solo turno, perderá una de sus cabezas. Si todas sus cabezas mueren, la hidra morirá. Al final de cada uno de sus turnos, mientras tenga al menos una cabeza viva, a la hidra le crecerán dos cabezas por cada cabeza que haya muerto desde su último turno, a menos que haya recibido daño de fuego desde su último turno. Cuando le crecen nuevas cabezas, la hidra recupera 20 puntos de golpe.",
+        "en": "The hydra has five heads. Whenever the hydra takes 25 damage or more on a single turn, one of its heads dies. The hydra dies if all its heads are dead. At the end of each of its turns when it has at least one living head, the hydra grows two heads for each of its heads that died since its last turn, unless it has taken Fire damage since its last turn. The hydra regains 20 Hit Points when it grows new heads."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La hidra realiza un ataque de mordisco por cada cabeza que tenga.",
+        "en": "The hydra makes as many Bite attacks as it has heads."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Acierto: 10 (1d10 + 5) de daño perforante.",
+        "en": "Melee Attack Roll: +8, reach 10 ft. Hit: 10 (1d10 + 5) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

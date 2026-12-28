@@ -1,0 +1,130 @@
+{
+  "id": "monster-deva",
+  "slug": "deva",
+  "name": {
+    "es": "Deva",
+    "en": "Deva"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Celestial (ángel)",
+    "en": "Celestial (Angel)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 17,
+  "hitPoints": "229 (27d8 + 108)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m, volar 27 m (levitar)",
+    "en": "30 ft., Fly 90 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 18,
+    "con": 18,
+    "int": 17,
+    "wis": 20,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Sab +9, Car +9",
+    "en": "Wis +9, Cha +9"
+  },
+  "skills": {
+    "es": "Percepción +9, Perspicacia +9",
+    "en": "Insight +9, Perception +9"
+  },
+  "resistances": {
+    "es": "Radiante",
+    "en": "Radiant"
+  },
+  "immunities": {
+    "es": "Asustado, cansancio, hechizado",
+    "en": "Charmed, Exhaustion, Frightened"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 19",
+    "en": "Darkvision 120 ft.; Passive Perception 19"
+  },
+  "languages": {
+    "es": "Todos; telepatía 36 m",
+    "en": "All; telepathy 120 ft."
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación exaltada",
+        "en": "Exalted Restoration"
+      },
+      "description": {
+        "es": "Si el deva muere fuera del Monte Celestia, su cuerpo desaparece, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Monte Celestia.",
+        "en": "If the deva dies outside Mount Celestia, its body disappears, and it gains a new body instantly, reviving with all its Hit Points somewhere in Mount Celestia."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El deva tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The deva has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El deva realiza dos ataques con su maza sagrada.",
+        "en": "The deva makes two Holy Mace attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Maza sagrada",
+        "en": "Holy Mace"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño contundente más 18 (4d8) de daño radiante.",
+        "en": "Melee Attack Roll: +8, reach 5 ft. Hit: 7 (1d6 + 4) Bludgeoning damage plus 18 (4d8) Radiant damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El deva lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: cambiar de forma (solo forma de bestia o humanoide, no se obtienen puntos de golpe temporales del conjuro y no se requieren concentración ni puntos de golpe temporales para mantener el conjuro), detectar el bien y el mal\n1/día cada uno: alzar a los muertos, comunión",
+        "en": "The deva casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 17):\nAt Will: Detect Evil and Good, Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n1/Day Each: Commune, Raise Dead"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Auxilio divino (2/día)",
+        "en": "Divine Aid (2/Day)"
+      },
+      "description": {
+        "es": "El deva lanza curar heridas, levantar maldición o restablecimiento menor usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The deva casts Cure Wounds, Lesser Restoration, or Remove Curse, using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

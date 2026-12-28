@@ -18,41 +18,105 @@
     "en": "Chaotic Evil"
   },
   "armorClass": 18,
-  "hitPoints": "178 (21d8 + 8a)",
+  "hitPoints": "178 (21d8 + 84)",
+  "initiative": "+10 (20)",
   "speed": {
     "es": "12 m",
-    "en": "40 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
+    "str": 20,
+    "dex": 15,
+    "con": 19,
+    "int": 15,
     "wis": 10,
-    "cha": 10
+    "cha": 19
   },
   "skills": {
-    "es": "Arcano +6, Percepción +8",
-    "en": "Arcana +6, Perception +8"
+    "es": "Conocimiento arcano +6, Percepción +8",
+    "en": ""
   },
-  "senses": {
-    "es": "Vista ciega 18 m, Visión en la oscuridad 15 m;",
-    "en": "Blindsight 60 ft., Darkvision 50 ft.;"
+  "resistances": {
+    "es": "Ácido, frío, fuego, relámpago, trueno",
+    "en": ""
   },
   "languages": {
-    "es": "Común, Slaad; telepatía 60 ft.",
-    "en": "Common, Slaad; telepathy 60 ft."
+    "es": "Común, slaad; telepatía 18 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 18 m; Percepción pasiva 18",
+    "en": ""
   },
   "challengeRating": "10",
   "proficiencyBonus": "+4",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El slaad tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El slaad recupera 10 puntos de golpe al principio de cada uno de sus turnos si tiene al menos 1 punto de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El slaad realiza dos ataques de hoja del caos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja del caos",
+        "en": "Chaos Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Acierto: 11 (1d12 + 5) de daño cortante más 10 (3d6) de daño necrótico. Hasta el principio del siguiente turno del slaad, el objetivo tiene un estado que se determina con 1d4: 1, hechizado; 2, asustado; 3, envenenado; 4, incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El slaad lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 16):\nA voluntad: detectar magia, detectar pensamientos, invisibilidad (solo sobre sí mismo), mano de mago, imagen mayor\n1/día cada uno: marchitar (versión de nivel 8), nube aniquiladora (versión de nivel 6), volar, desplazamiento entre planos, don de lenguas",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El slaad se transforma en un humanoide Mediano o Pequeño, o vuelve a su forma auténtica. Su perfil es el mismo en todas las formas, salvo el tamaño. El equipo que vista o lleve no se transforma.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.287). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.287). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

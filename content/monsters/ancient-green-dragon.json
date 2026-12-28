@@ -7,52 +7,160 @@
   },
   "size": {
     "es": "Gargantuesco",
-    "en": "Medium"
+    "en": "Gargantuan"
   },
   "type": {
     "es": "Dragón (cromático)",
-    "en": "Unknown"
+    "en": "Dragon (Chromatic)"
   },
   "alignment": {
     "es": "Legal malvado",
-    "en": "Unaligned"
+    "en": "Lawful Evil"
   },
-  "armorClass": 10,
-  "hitPoints": "402 (23d20 + 151)",
+  "armorClass": 21,
+  "hitPoints": "402 (23d20 + 161)",
+  "initiative": "+15 (25)",
   "speed": {
-    "es": "12 m, volar 24 m, nadar 12 m",
+    "es": "12 m, nadar 12 m, volar 24 m",
     "en": "40 ft., Fly 80 ft., Swim 40 ft."
   },
   "abilityScores": {
     "str": 27,
     "dex": 12,
     "con": 25,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 20,
+    "wis": 17,
+    "cha": 22
+  },
+  "savingThrows": {
+    "es": "Des +8, Sab +10",
+    "en": "Dex +8, Wis +10"
   },
   "skills": {
-    "es": "Engaño +13, Percepción +.17, Persuasión +.13,",
-    "en": "Deception +13, Perception +.17, Persuasion +.13,"
+    "es": "Engaño +13, Percepción +17, Persuasión +13, Sigilo +8",
+    "en": "Deception +13, Perception +17, Persuasion +13, Stealth +8"
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": "Poison; Poisoned"
   },
   "senses": {
-    "es": "Vista ciega 15 m, Visión en la oscuridad 36 m;",
-    "en": "Blindsight 50 ft., Darkvision 120 ft.;"
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 27",
+    "en": "Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 27"
   },
   "languages": {
-    "es": "Común, Dracónico",
+    "es": "Común, dracónico",
     "en": "Common, Draconic"
   },
   "challengeRating": "22",
   "proficiencyBonus": "+7",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El dragón puede respirar tanto dentro como fuera del agua.",
+        "en": "The dragon can breathe air and water."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día o 5/día en la guarida)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the dragon fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de su lanzamiento de conjuros para lanzar clavo mental (versión de nivel 5).",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Mind Spike (level 5 version)."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +15, alcance 4,5 m. Acierto: 17 (2d8 + 8) de daño cortante más 10 (3d6) de daño de veneno.",
+        "en": "Melee Attack Roll: +15, reach 15 ft. Hit: 17 (2d8 + 8) Slashing damage plus 10 (3d6) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento venenoso (recarga 5–6)",
+        "en": "Poison Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 22, todas las criaturas en un cono de 27 m. Fallo: 77 (22d6) de daño de veneno. Éxito: la mitad del daño.",
+        "en": "Constitution Saving Throw: DC 22, each creature in a 90-foot Cone. Failure: 77 (22d6) Poison damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 21):\nA voluntad: clavo mental (versión de nivel 5), detectar magia\n1/día cada uno: alterar los recuerdos, geas",
+        "en": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21):\nAt Will: Detect Magic, Mind Spike (level 5 version)\n1/Day Each: Geas, Modify Memory"
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.154). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.154). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarro.",
+        "en": "The dragon moves up to half its Speed, and it makes one Rend attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Invasión mental",
+        "en": "Mind Invasion"
+      },
+      "description": {
+        "es": "El dragón utiliza su lanzamiento de conjuros para lanzar clavo mental (versión de nivel 5).",
+        "en": "The dragon uses Spellcasting to cast Mind Spike (level 5 version)."
+      }
+    },
+    {
+      "name": {
+        "es": "Miasma venenoso",
+        "en": "Noxious Miasma"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 21, todas las criaturas en una esfera de 9 m de radio centrada en un punto que el dragón pueda ver a 27 m o menos. Fallo: 17 (5d6) de daño de veneno y el objetivo tendrá un penalizador de −2 a la CA hasta el final de su siguiente turno. Fallo o éxito: el dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "Constitution Saving Throw: DC 21, each creature in a 30-foot-radius Sphere centered on a point the dragon can see within 90 feet. Failure: 17 (5d6) Poison damage, and the target takes a −2 penalty to AC until the end of its next turn. Failure or Success: The dragon can’t take this action again until the start of its next turn."
+      }
+    }
+  ],
   "source": "mm"
 }

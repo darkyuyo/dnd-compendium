@@ -17,42 +17,54 @@
     "es": "Sin alineamiento",
     "en": "Unaligned"
   },
-  "armorClass": 10,
-  "hitPoints": "11 (2d8 + 2)",
+  "armorClass": 12,
+  "hitPoints": "5 (1d8 + 1)",
+  "initiative": "+2 (12)",
   "speed": {
     "es": "12 m",
     "en": "40 ft."
   },
   "abilityScores": {
-    "str": 14,
-    "dex": 10,
-    "con": 13,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 13,
+    "dex": 14,
+    "con": 12,
+    "int": 3,
+    "wis": 12,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Sab +3",
+    "en": "Wis +3"
   },
   "skills": {
     "es": "Percepción +5",
     "en": "Perception +5"
   },
   "senses": {
-    "es": "Percepción pasiva 10",
-    "en": "Passive Perception 10"
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": "Darkvision 60 ft.; Passive Perception 15"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "6",
-  "proficiencyBonus": "+3",
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 4 (1d6 + 1) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Piercing damage. If the target is a Medium or smaller creature, it has the Prone condition."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.365). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.365). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

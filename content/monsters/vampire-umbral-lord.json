@@ -2,53 +2,176 @@
   "id": "monster-vampire-umbral-lord",
   "slug": "vampire-umbral-lord",
   "name": {
-    "es": "Vampiro señor de las sombras",
+    "es": "Señor umbrío vampiro",
     "en": "Vampire Umbral Lord"
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Large"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Muerto viviente",
-    "en": "Fiend (Demon)"
+    "en": "Undead"
   },
   "alignment": {
     "es": "Legal malvado",
-    "en": "Chaotic Evil"
+    "en": "Lawful Evil"
   },
-  "armorClass": 15,
-  "hitPoints": "152 (16dl0 + 6a)",
+  "armorClass": 16,
+  "hitPoints": "187 (22d8 + 88)",
+  "initiative": "+14 (24)",
   "speed": {
-    "es": "40 fr' t]l\"lo tt MoD sAVi",
-    "en": "40 fr' t]l\"lo tt MoD sAVi"
+    "es": "12 m, trepar 12 m, volar 12 m (levitar)",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 20,
+    "dex": 18,
+    "con": 18,
+    "int": 19,
+    "wis": 16,
+    "cha": 21
   },
-  "senses": {
-    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
-    "en": "Darkvision 120 ft.; Passive Perception 11"
+  "savingThrows": {
+    "es": "Fue +10, Des +9, Sab +8, Car +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +9, Percepción +13, Sigilo +9",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Frío, necrótico; cansancio, hechizado",
+    "en": ""
   },
   "languages": {
-    "es": "Abisal; telepatía 120 ft.",
-    "en": "Abyssal; telepathy 120 ft."
+    "es": "Común y otros tres idiomas",
+    "en": ""
   },
-  "challengeRating": "5",
-  "proficiencyBonus": "+3",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 23",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El vampiro puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Huida sombría",
+        "en": "Shadow Escape"
+      },
+      "description": {
+        "es": "Si los puntos de golpe del vampiro se reducen a 0 fuera de su lugar de descanso, se teletransporta a él, a menos que esté en agua corriente o a la luz del sol. Si no puede teletransportarse, es destruido. Una vez en su lugar de descanso, tiene el estado de paralizado durante 1 hora, tras la cual recupera 1 punto de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Debilidades vampíricas",
+        "en": "Vampire Weakness"
+      },
+      "description": {
+        "es": "El vampiro tiene estas debilidades:\nAgua corriente. Recibe 20 de daño de ácido si termina su turno en agua corriente.\nEstaca en el corazón. Si se le clava en el corazón un arma que inflija daño perforante mientras tiene el estado de incapacitado en su lugar de descanso, tendrá el estado de paralizado hasta que se retire el arma.\nLuz solar. Recibe 20 de daño radiante si empieza su turno a la luz del sol. Mientras esté a la luz del sol, tiene desventaja en las tiradas de ataque y las pruebas de característica.\nProhibición. No puede entrar en una residencia sin que lo invite uno de sus ocupantes.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El vampiro realiza dos ataques con cualquier combinación de golpe sepulcral y rayo nauseabundo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe sepulcral",
+        "en": "Grave Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 1,5 m. Acierto: 9 (1d8 + 5) de daño cortante más 13 (3d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo nauseabundo",
+        "en": "Sickening Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +10, alcance 36 m. Acierto: 16 (2d10 + 5) de daño necrótico, y el objetivo tendrá el estado de envenenado hasta el principio del siguiente turno del vampiro.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hambre de Hadar (recarga 5–6)",
+        "en": "Hunger of Hadar (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El vampiro lanza Hambre de Hadar (versión de nivel 5) sin necesidad de componentes y usando Carisma como aptitud mágica (CD 18 de salvación de conjuros).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Drenaje sanguíneo",
+        "en": "Sanguine Drain"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 18, una criatura que el vampiro pueda ver a 9 m o menos y que no sea un autómata ni un muerto viviente. Fallo: 14 (4d6) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño sufrido, y el vampiro recupera la misma cantidad de puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.318). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.318). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el vampiro puede emplear un uso para llevar a cabo una de las siguientes acciones. El vampiro recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Embaucar",
+        "en": "Beguile"
+      },
+      "description": {
+        "es": "El vampiro lanza orden imperiosa sin necesidad de componentes y usando Carisma como aptitud mágica (CD 18 de salvación de conjuros). El vampiro no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe umbrío",
+        "en": "Umbral Strike"
+      },
+      "description": {
+        "es": "El vampiro se mueve hasta la mitad de su velocidad y realiza un ataque de golpe sepulcral o de rayo nauseabundo.",
+        "en": ""
+      }
+    }
+  ],
   "source": "mm"
 }

@@ -1,0 +1,116 @@
+{
+  "id": "monster-pirate-captain",
+  "slug": "pirate-captain",
+  "name": {
+    "es": "Capitán pirata",
+    "en": "Pirate Captain"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 17,
+  "hitPoints": "84 (13d8 + 26)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 18,
+    "con": 14,
+    "int": 10,
+    "wis": 14,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Fue +3, Des +7, Sab +5, Car +6",
+    "en": "Str +3, Dex +7, Wis +5, Cha +6"
+  },
+  "skills": {
+    "es": "Acrobacias +7, Percepción +5",
+    "en": "Acrobatics +7, Perception +5"
+  },
+  "gear": {
+    "es": "Estoque, pistola",
+    "en": "Pistol, Rapier"
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": "Passive Perception 15"
+  },
+  "languages": {
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El pirata realiza tres ataques con su estoque o pistola en cualquier combinación.",
+        "en": "The pirate makes three attacks, using Rapier or Pistol in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Estoque",
+        "en": "Rapier"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño perforante y el pirata tendrá ventaja en la siguiente tirada de ataque que haga antes del final de este turno.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 13 (2d8 + 4) Piercing damage, and the pirate has Advantage on the next attack roll it makes before the end of this turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Pistola",
+        "en": "Pistol"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 9/27 m. Acierto: 15 (2d10 + 4) de daño perforante.",
+        "en": "Ranged Attack Roll: +7, range 30/90 ft. Hit: 15 (2d10 + 4) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Encanto de capitán",
+        "en": "Captain’s Charm"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 14, una criatura que el pirata pueda ver a 9 m o menos. Fallo: el objetivo tendrá el estado de hechizado hasta el principio del siguiente turno del pirata.",
+        "en": "Wisdom Saving Throw: DC 14, one creature the pirate can see within 30 feet. Failure: The target has the Charmed condition until the start of the pirate’s next turn."
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Contraataque",
+        "en": "Riposte"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque cuerpo a cuerpo acierta al pirata mientras sostiene un arma. Respuesta: el pirata suma 3 a su CA contra ese ataque, lo que puede hacer que falle. Si falla, el pirata realiza un ataque con su estoque contra la criatura a la que reacciona si está dentro del alcance.",
+        "en": "Trigger: The pirate is hit by a melee attack roll while holding a weapon. Response: The pirate adds 3 to its AC against that attack, possibly causing it to miss. On a miss, the pirate makes one Rapier attack against the triggering creature if within range."
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

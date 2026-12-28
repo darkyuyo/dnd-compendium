@@ -1,0 +1,113 @@
+{
+  "id": "monster-sea-hag",
+  "slug": "sea-hag",
+  "name": {
+    "es": "Saga de los mares",
+    "en": "Sea Hag"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "52 (7d8 + 21)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m, nadar 12 m",
+    "en": "30 ft., Swim 40 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 13,
+    "con": 16,
+    "int": 12,
+    "wis": 12,
+    "cha": 13
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": "Darkvision 60 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Común, gigante, primordial (acuano)",
+    "en": "Common, Giant, Primordial (Aquan)"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibia",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "La saga puede respirar tanto dentro como fuera del agua.",
+        "en": "The hag can breathe air and water."
+      }
+    },
+    {
+      "name": {
+        "es": "Apariencia vil",
+        "en": "Vile Appearance"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 11, cualquier bestia o humanoide que empiece su turno a 9 m o menos de la saga y pueda verla en su auténtica forma. Fallo: el objetivo tendrá el estado de asustado hasta el principio de su siguiente turno. Éxito: el objetivo será inmune a la Apariencia vil de esta saga durante 24 horas.",
+        "en": "Wisdom Saving Throw: DC 11, any Beast or Humanoid that starts its turn within 30 feet of the hag and can see the hag’s true form. Failure: The target has the Frightened condition until the start of its next turn. Success: The target is immune to this hag’s Vile Appearance for 24 hours."
+      }
+    },
+    {
+      "name": {
+        "es": "Magia del aquelarre",
+        "en": "Coven Magic"
+      },
+      "description": {
+        "es": "Mientras esté a 9 m o menos de un mínimo de dos sagas aliadas, la saga puede lanzar uno de los siguientes conjuros, que no requiere componentes materiales, emplea el tiempo de lanzamiento normal y usa la Inteligencia como aptitud mágica (CD de salvación de conjuros 11): augurio, encontrar familiar, escudriñar, identificar, localizar objeto o sirviente invisible. La saga debe finalizar un descanso largo antes de usar este atributo para lanzar ese conjuro otra vez.",
+        "en": "While within 30 feet of at least two hag allies, the hag can cast one of the following spells, requiring no Material components, using the spell’s normal casting time, and using Intelligence as the spellcasting ability (spell save DC 11): Augury, Find Familiar, Identify, Locate Object, Scrying, or Unseen Servant. The hag must finish a Long Rest before using this trait to cast that spell again."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Apariencia ilusoria",
+        "en": "Illusory Appearance"
+      },
+      "description": {
+        "es": "La saga lanza disfrazarse, que utiliza la Constitución como aptitud mágica (CD de salvación de conjuros 13). El conjuro dura 24 horas.",
+        "en": "The hag casts Disguise Self, using Constitution as the spellcasting ability (spell save DC 13). The spell’s duration is 24 hours."
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada mortal (recarga 5–6)",
+        "en": "Death Glare (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 11, una criatura asustada que la saga pueda ver a 9 m o menos. Fallo: si el objetivo tiene 20 puntos de golpe o menos, estos se reducen a 0. De lo contrario, el objetivo recibe 13 (3d8) de daño psíquico.",
+        "en": "Wisdom Saving Throw: DC 11, one Frightened creature the hag can see within 30 feet. Failure: If the target has 20 Hit Points or fewer, it drops to 0 Hit Points. Otherwise, the target takes 13 (3d8) Psychic damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

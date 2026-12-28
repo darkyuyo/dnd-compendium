@@ -1,0 +1,413 @@
+# Masa de aniquilación | Blob of Annihilation
+Cieno (titán) | G | NE
+18 16 23d20+207 | 9 m, trepar 9 m
+27 14 28 10 16 10 | Des +9, Con +16
+res: contundente, cortante, perforante
+inm: ácido, necrótico, veneno; agarrado, apresado, asustado, aturdido, cansancio, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado
+sen: visión ciega 36 m
+vd: 23
+$ la masa
+[T]
+Implosión astral | Astral Implosion: Si los puntos de golpe de $ se reducen a 0, implosiona y expulsa al Mar Astral a todas las criaturas y objetos que haya absorbido. La propia masa se desvanece y deja una capa de baba sobre todo lo que estuviera a 180 m o menos de ella. Tras 1d20 años, se reconstituye en un mundo al azar del Plano Material.
+!RL 4/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de pseudópodo y usa su acción de absorber. Puede sustituir un ataque por un uso de glóbulo apresador.
+Pseudópodo | Pseudopod: @c +15 9: {3d10+8 fuerza}.
+Absorber | Engulf: $$ se mueve hasta su velocidad y puede atravesar los espacios de criaturas y objetos Enormes o más pequeños. @s Fue 23, cada criatura u objeto en cuyo espacio entre $ por primera vez durante este movimiento. Fallo: el objetivo queda absorbido. Mientras esté absorbido, tiene cobertura completa contra los ataques y otros efectos fuera de $ y se mueve con ella. Un objeto no mágico se destruye tras pasar 1 minuto absorbido. Una criatura absorbida recibe {6d6 fuerza} al principio de cada uno de sus turnos, se asfixia, tiene el estado de apresada y repite la tirada de salvación al final de cada uno de sus turnos. Si sus puntos de golpe se reducen a 0, se disuelve en ceniza que es expulsada al Mar Astral. Éxito: el objetivo escapa y entra en el espacio sin ocupar más cercano.
+Glóbulo apresador | Restraining Glob: $$ arroja un glóbulo viscoso a una criatura Grande o más pequeña que pueda ver a 180 m o menos. @s Des 23, la criatura objetivo. Fallo: {3d6+8 ácido}. El glóbulo hace rodar al objetivo 18 m en línea recta hacia $ y el objetivo tendrá el estado de apresado hasta el final de su siguiente turno, momento en el que el glóbulo se disuelve sin causar daño. ½
+[L3]
+Descomposición | Decay: $$ inflige {4d6 necrótico} a cada criatura que tenga absorbida. %1x
+Glóbulo prensil | Grasping Glob: $$ usa su glóbulo apresador. %1x
+Pringue azotador | Lashing Goop: $$ realiza un ataque de pseudópodo.
+
+# Naga ósea | Bone Naga
+Muerto viviente | L | NE
+15 3 10d10+10 | 12 m
+15 16 12 16 15 15 |
+inm: veneno; cansancio, envenenado, hechizado, paralizado
+sen: visión en la oscuridad 18 m
+id: común y otro idioma
+vd: 4
+$ la naga
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de mordisco. Puede sustituir cualquier ataque por un uso de mirada serpentina.
+Mordisco | Bite: @c +5 3: {2d6+3 perforante} más {2d6 necrótico}.
+Mirada serpentina | Serpentine Gaze: @s Sab 13, una criatura que $ pueda ver a 18 m o menos. Fallo: {3d6+3 psíquico} y el objetivo tendrá el estado de hechizado hasta el principio del siguiente turno de $.
+!CONJ Int 13 nomat: A voluntad: *Mage Hand*, *Thaumaturgy* // 1/día cada uno: *Command*, *Detect Thoughts*, *Lightning Bolt*
+
+# Cachorro de bulette | Bulette Pup
+Monstruosidad | M | U
+15 -1 6d8+18 | 9 m, excavar 6 m
+16 8 17 2 10 4 |
+hab: Percepción +4
+sen: visión en la oscuridad 9 m, sentir vibraciones 18 m
+vd: 2
+$ el bulette
+[A]
+Mordisco | Bite: @c +5 1,5: {2d10+3 perforante}.
+[B]
+Salto | Leap: $$ salta hasta 9 m gastando 3 m de movimiento.
+
+# Erudito del pantano bullywug | Bullywug Bog Sage
+Feérico | M | N
+15 3 8d8+16 | 9 m, nadar 9 m
+8 16 14 10 16 12 | Con +4, Sab +5
+hab: Naturaleza +4, Sigilo +5
+eq: bolsa de componentes
+id: bullywug, común, silvano
+vd: 4
+$ el bullywug
+[T]
+!ANF
+Hablar con ranas y sapos | Speak with Frogs and Toads: $$ puede comunicar conceptos sencillos a ranas y sapos cuando habla en bullywug.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de bastón del pantano. Puede sustituir cualquier ataque por un uso de su lanzamiento de conjuros para lanzar *Ray of Sickness*.
+Bastón del pantano | Bog Staff: @c +5 1,5: {1d8+3 contundente} más {3d6 veneno}.
+!CONJ Sab 13 +5: A voluntad: *Dancing Lights*, *Druidcraft*, *Ray of Sickness* // 1/día cada uno: *Speak with Plants*, *Vitriolic Sphere*
+[B]
+Salto | Leap: $$ salta hasta 9 m gastando 3 m de movimiento.
+
+# Guerrero bullywug | Bullywug Warrior
+Feérico | M | N
+15 2 2d8+2 | 9 m, nadar 9 m
+12 14 13 7 10 7 |
+hab: Sigilo +4
+id: bullywug, común
+vd: 1/4
+$ el bullywug
+[T]
+!ANF
+Hablar con ranas y sapos | Speak with Frogs and Toads: $$ puede comunicar conceptos sencillos a ranas y sapos cuando habla en bullywug.
+[A]
+Estoque insectil | Insectile Rapier: @c +4 1,5: {1d8+2 perforante} más {1d4 veneno}.
+[B]
+Salto | Leap: $$ salta hasta 9 m gastando 3 m de movimiento.
+
+# Cambion | Cambion
+Infernal | M | NE
+19 4 14d8+42 | 9 m, volar 18 m
+18 18 16 14 12 16 | Fue +7, Con +6, Int +5, Car +6
+hab: Engaño +6, Percepción +4, Sigilo +7
+res: frío, fuego, relámpago, veneno
+inm: envenenado
+sen: visión en la oscuridad 36 m
+id: abisal, común, infernal
+vd: 5
+$ el cambion
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de garra y rayo de fuego.
+Garra | Claw: @c +7 1,5: {1d8+4 cortante} más {2d6 fuego}.
+Rayo de fuego | Fire Ray: @d +7 36: {3d6+3 fuego}.
+!CONJ Car 14 nomat: 2/día cada uno: *Alter Self*, *Command* (versión de nivel 3), *Detect Magic* // 1/día cada uno: *Dominate Person* (versión de nivel 8), *Plane Shift* (solo sobre sí mismo)
+
+# Reptador carroñero | Carrion Crawler
+Monstruosidad | L | U
+13 1 6d10+18 | 9 m, trepar 9 m
+14 13 16 1 12 5 |
+hab: Percepción +5
+sen: visión en la oscuridad 18 m
+vd: 2
+$ el reptador
+[T]
+!TREPAR
+[A]
+Ataque múltiple | Multiattack: $$ usa sus tentáculos paralizadores y realiza un ataque de mordisco.
+Mordisco | Bite: @c +4 1,5: {2d4+2 perforante} más {1d6 veneno}.
+Tentáculos paralizadores | Paralyzing Tentacles: @s Des 12, una criatura que $ pueda ver a 3 m o menos. Fallo: el objetivo tendrá el estado de envenenado y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente. Mientras esté envenenado, el objetivo tendrá el estado de paralizado.
+
+# Chasme | Chasme
+Infernal (demonio) | L | CE
+15 5 12d10+12 | 6 m, volar 18 m
+15 15 12 11 14 10 | Des +5, Sab +5
+hab: Percepción +5
+res: frío, fuego, relámpago
+inm: veneno; envenenado
+sen: visión ciega 3 m, visión en la oscuridad 36 m
+id: abisal; telepatía 36 m
+vd: 6
+$ el chasme
+[T]
+!ABISMO
+!RM
+!TREPAR
+[A]
+Probóscide | Proboscis: @c +5 1,5: {4d6+2 perforante} más {6d6 necrótico}. Si el objetivo es una criatura, sus puntos de golpe máximos se reducen en una cantidad igual al daño necrótico sufrido.
+[B]
+Zumbido | Drone: @s Con 12, todas las criaturas en una emanación de 9 m que se origina en $ (los demonios la superan automáticamente). Fallo: el objetivo tendrá el estado de inconsciente y repetirá la tirada de salvación al final de cada uno de sus turnos. La superará automáticamente tras 10 minutos, si recibe daño o si una criatura a 1,5 m o menos lleva a cabo una acción para vaciar un frasco de agua bendita sobre él. Éxito: el objetivo es inmune al zumbido de este chasme durante 24 horas.
+
+# Cocatriz regente | Cockatrice Regent
+Monstruosidad | L | U
+15 2 16d10+48 | 9 m, volar 18 m
+19 14 16 3 16 5 | Sab +6
+inm: petrificado
+sen: visión en la oscuridad 18 m
+vd: 8
+$ la cocatriz
+[T]
+!VOLAR
+[A]
+Ataque múltiple | Multiattack: $$ realiza un ataque de mordisco petrificador y dos de garras.
+Garras | Talons: @c +7 1,5: {4d6+4 cortante}.
+Mordisco petrificador | Petrifying Bite: @c +7 1,5: {2d8+4 perforante}. Si el objetivo es una criatura, sufrirá el siguiente efecto. @s Con 14. Primer fallo: el objetivo tendrá el estado de apresado y, si sigue apresado, repetirá la tirada de salvación al final de su siguiente turno; si la supera, se librará del efecto. Segundo fallo: el objetivo tendrá el estado de petrificado en vez del de apresado.
+[R]
+Contragolpe mágico | Magical Backlash: Detonante: una criatura a 18 m o menos de $ le inflige daño. Respuesta: @s Des 14, la criatura que lo ha provocado. Fallo: {3d6+3 fuerza}.
+
+# Coloso | Colossus
+Autómata (titán) | G | U
+23 16 27d20+270 | 18 m
+30 11 30 3 11 8 | Des +8, Sab +8
+res: necrótico, radiante
+inm: psíquico, veneno; asustado, aturdido, cansancio, envenenado, hechizado, inconsciente, paralizado, petrificado
+sen: visión verdadera 90 m
+id: entiende celestial y común, pero no puede hablar
+vd: 25
+$ el coloso
+[T]
+!INMUT
+!ASEDIO
+!RL 3/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de golpe y rayo radiante.
+Golpe | Slam: @c +18 6: {4d10+10 contundente}, y $ empuja al objetivo hasta 6 m en línea recta para alejarlo de sí.
+Rayo radiante | Radiant Ray: @d +18 90: {4d10 radiante}. %D Grande
+Haz divino (recarga 5–6) | Divine Beam (Recharge 5–6): @s Des 26, todas las criaturas en una línea de 90 m de largo y 3 m de ancho. Fallo: {10d12 radiante}. ½ Fallo o éxito: una criatura cuyos puntos de golpe se reduzcan a 0 por este haz se desintegra en polvo y deja atrás los objetos mágicos que vistiera o llevara.
+[L3]
+Castigar | Smite: $$ realiza un ataque de rayo radiante.
+Pisotón | Stomp: $$ se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad y puede realizar un ataque de golpe en cualquier momento de ese movimiento.
+
+# Garra reptante | Crawling Claw
+Muerto viviente | T | NE
+12 2 1d4 | 6 m, trepar 6 m
+13 14 11 5 10 4 |
+inm: necrótico, veneno; asustado, cansancio, envenenado, hechizado, incapacitado
+sen: visión ciega 9 m
+id: entiende común, pero no puede hablar
+vd: 0
+$ la garra
+[A]
+Golpe | Slam: @c +3 1,5: 2 de daño necrótico.
+
+# Hierofante sectario | Cultist Hierophant
+Humanoide | MS | N
+16 8 17d8+68 | 9 m
+14 18 18 13 16 20 | Sab +7, Car +9
+hab: Percepción +7, Persuasión +9, Religión +5
+eq: coraza, símbolo sagrado
+id: celestial, común
+vd: 10
+$ el sectario
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de cuchilla de pacto y rayo radiante.
+Cuchilla de pacto | Pact Blade: @c +9 1,5: {2d6+5 cortante} más {4d8 radiante}.
+Rayo radiante | Radiant Ray: @d +9 36: {4d12+5 radiante}.
+!CONJ Car 17: A voluntad: *Mage Armor* (incluido en la CA), *Thaumaturgy* // 1/día cada uno: *Jallarzi's Storm of Radiance* (versión de nivel 7), *Mass Suggestion*
+
+# Sectario aberrante | Aberrant Cultist
+Humanoide | MS | NE
+14 7 25d8+25 | 9 m
+10 19 12 16 18 15 | Int +6, Sab +7
+hab: Conocimiento arcano +6, Percepción +7, Religión +6
+sen: visión en la oscuridad 27 m
+id: común, habla de las profundidades; telepatía 9 m
+vd: 8
+$ el sectario
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de latigazo con tentáculo. Puede sustituir cualquier ataque por un uso de putrefacción mental.
+Latigazo con tentáculo | Tentacle Lash: @c +7 3: {1d6+4 cortante} más {4d6 psíquico}. %G Grande 14 por uno de dos tentáculos y tendrá el estado de apresada hasta que termine el agarre.
+Putrefacción mental | Mind Rot: @s Sab 15, una criatura que $ pueda ver a 27 m o menos. Fallo: {6d8 psíquico} y el objetivo tendrá el estado de envenenado hasta el principio del siguiente turno de $. ½
+!CONJ Sab 15: A voluntad: *Detect Thoughts*, *Minor Illusion*
+[R]
+Contrahechizo (2/día) | Counterspell (2/Day): $$ lanza *Counterspell* %resp
+
+# Sectario de la muerte | Death Cultist
+Humanoide | MS | NE
+17 4 15d8+60 | 9 m
+19 12 18 12 16 14 | Con +7, Sab +6
+hab: Percepción +6, Perspicacia +6, Religión +4
+eq: armadura de bandas
+id: común
+vd: 8
+$ el sectario
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de guadaña terrorífica y rayo letal.
+Guadaña terrorífica | Dread Scythe: @c +7 3: {1d10+4 cortante} más {2d10 necrótico}, y el objetivo no puede recuperar puntos de golpe hasta el final de su siguiente turno.
+Rayo letal | Deathly Ray: @d +6 36: {4d10 necrótico}.
+!CONJ Sab 14: A voluntad: *Speak with Dead*, *Thaumaturgy*
+[B]
+Lamento espiritual (recarga 5–6) | Spirit Wail (Recharge 5–6): @s Sab 14, todas las criaturas en una emanación de 6 m que se origina en $. Fallo: {4d6 psíquico} y la criatura tendrá el estado de asustada hasta el final de su siguiente turno. ½
+
+# Sectario elemental | Elemental Cultist
+Humanoide | MS | CE
+16 4 18d8+54 | 9 m
+18 12 16 14 18 12 | Con +6, Sab +7
+hab: Conocimiento arcano +5, Percepción +7, Religión +5
+eq: cota de malla
+id: común, primordial
+vd: 8
+$ el sectario
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de garra elemental y mangual elemental.
+Garra elemental | Elemental Claw: @d +7 36: {4d10} de daño de un tipo que elija $: ácido, frío, fuego, relámpago o trueno. Si el objetivo es una criatura Mediana o más pequeña, $ la mueve hasta 3 m en línea recta para acercarla o alejarla de sí.
+Mangual elemental | Elemental Flail: @c +7 1,5: {6d6+4} de daño de un tipo que elija $: ácido, frío, fuego, relámpago o trueno.
+!CONJ Sab 15: A voluntad: *Elementalism*, *Mage Hand*
+[R]
+Absorción elemental (1/día) | Elemental Absorption (1/Day): Detonante: $ recibe daño de ácido, frío, fuego, relámpago o trueno. Respuesta: $ se otorga resistencia contra ese daño y obtiene 10 puntos de golpe temporales.
+
+# Sectario infernal | Fiend Cultist
+Humanoide | MS | NE
+16 5 17d8+51 | 9 m
+19 15 16 12 18 10 | Con +6, Sab +7
+hab: Percepción +7, Religión +4
+eq: coraza
+sen: visión en la oscuridad 27 m (no afectada por la oscuridad mágica)
+id: abisal, común, infernal
+vd: 8
+$ el sectario
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de hacha de pacto.
+Hacha de pacto | Pact Axe: @c +7 1,5: {1d12+4 cortante} más {3d8 fuego}.
+!CONJ Sab 15 +7: A voluntad: *Scorching Ray* (versión de nivel 5), *Thaumaturgy* // 2/día: *Fireball* (versión de nivel 6)
+[R]
+Reprensión infernal | Hellish Rebuke: $$ lanza *Hellish Rebuke* %resp
+
+# Cíclope oráculo | Cyclops Oracle
+Gigante | H | CN
+16 8 18d12+90 | 12 m
+22 11 20 16 18 10 | Con +9, Sab +8
+hab: Historia +11, Percepción +12
+sen: visión verdadera 9 m
+id: gigante
+vd: 10
+$ el cíclope
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de destello de luz y golpe radiante.
+Destello de luz | Flash of Light: @d +10 36: {2d10+6 radiante}, y el objetivo tiene desventaja en las tiradas de ataque hasta el final del siguiente turno de $.
+Golpe radiante | Radiant Strike: @c +10 3: {3d10+6 radiante}.
+!CONJ Sab 16 nomat: 2/día cada uno: *Arcane Eye*, *Detect Magic*, *Locate Object* // 1/día: *Legend Lore*
+[R]
+Portento (recarga 4–6) | Portent (Recharge 4–6): Detonante: $ o un aliado al que pueda ver hace una prueba con d20. Respuesta: $ tira 1d20 y elige si usa esa tirada en lugar del d20 de la prueba.
+
+# Cíclope centinela | Cyclops Sentry
+Gigante | H | CN
+14 0 12d12+60 | 12 m
+22 11 20 8 6 10 |
+id: gigante
+vd: 6
+$ el cíclope
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de garrote grande y piedra.
+Garrote grande | Greatclub: @c +9 3: {3d6+6 contundente}. %D Enorme
+Piedra | Rock: @d +9 9/36: {3d10+6 contundente}.
+[R]
+Presciencia limitada (recarga 6) | Limited Foresight (Recharge 6): Detonante: una criatura a la que $ pueda ver hace una tirada de ataque contra él. Respuesta: $ impone desventaja a esa tirada y obtiene ventaja en las tiradas de ataque contra el objetivo hasta el final del siguiente turno de $.
+
+# Dao | Dao
+Elemental (genio) | L | N
+18 5 16d10+112 | 9 m, excavar 9 m, volar 9 m (levitar)
+23 12 24 12 13 18 | Des +5, Sab +5
+inm: petrificado
+sen: visión en la oscuridad 36 m
+id: primordial (terrano)
+vd: 11
+$ el dao
+[T]
+Deseos | Wishes: $$ tiene un 30 % de probabilidades de conocer el conjuro *Wish*. Si lo conoce, solo puede lanzarlo en nombre de una criatura que no sea un genio y que le comunique un deseo de una forma que pueda entender. Si lo lanza para esa criatura, $ no sufre la tensión del conjuro. Tras lanzarlo tres veces, no puede volver a hacerlo durante 365 días.
+!TIERRA
+Recuperación elemental | Elemental Restoration: Si $ muere fuera del Plano Elemental de la Tierra, su cuerpo se deshace en tierra, obtiene un cuerpo nuevo tras 1d4 días y revive con todos sus puntos de golpe en algún lugar del Plano de la Tierra.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de mazo de tierra o dos de estallido de tierra.
+Estallido de tierra | Earth Burst: @d +10 36: {2d8+6 contundente}. Acierto o fallo: la tierra explota desde el espacio del objetivo y crea el siguiente efecto. @s Des 16, el objetivo y todas las criaturas en una emanación de 3 m que se origina en él. Fallo: {3d6 trueno}.
+Mazo de tierra | Earthen Maul: @c +10 1,5: {4d6+6 contundente}. %D Grande
+!CONJ Car 16 nomat: A voluntad: *Detect Evil and Good*, *Detect Magic*, *Stone Shape* // 1/día cada uno: *Gaseous Form*, *Invisibility*, *Move Earth*, *Passwall*, *Plane Shift*, *Tongues*, *Wall of Stone*
+
+# Caballero de la muerte | Death Knight
+Muerto viviente | MS | CE
+20 12 21d8+105 | 9 m
+20 11 20 12 16 18 | Des +6, Sab +9
+inm: necrótico, veneno; asustado, cansancio, envenenado
+sen: visión en la oscuridad 36 m
+id: abisal, común
+vd: 17
+$ el caballero de la muerte
+[T]
+Comandar muertos vivientes | Marshal Undead: Los muertos vivientes que elija $ (salvo él mismo) en una emanación de 18 m que se origina en él tienen ventaja en las tiradas de ataque y de salvación. No puede usar este atributo si tiene el estado de incapacitado.
+Recuperación de muerto viviente | Undead Restoration: Si $ es destruido antes de expiar su maldad, obtiene un cuerpo nuevo tras 1d10 días y revive con todos sus puntos de golpe. El nuevo cuerpo aparece en un lugar importante para él.
+!RL 3/día
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de hoja terrorífica.
+Hoja terrorífica | Dread Blade: @c +11 1,5: {2d6+5 cortante} más {3d8 necrótico}.
+Orbe de fuego infernal (recarga 5–6) | Hellfire Orb (Recharge 5–6): @s Des 18, todas las criaturas en una esfera de 6 m de radio centrada en un punto que $ pueda ver a 36 m o menos. Fallo: {10d6 fuego} más {10d6 necrótico}. ½
+!CONJ Car 18 nomat: A voluntad: *Command*, *Phantom Steed* // 2/día cada uno: *Destructive Wave* (necrótico), *Dispel Magic*
+[R]
+!PARADA 6
+[L3]
+Arremeter | Lunge: $$ se mueve hasta la mitad de su velocidad y realiza un ataque de hoja terrorífica.
+Autoridad terrorífica | Dread Authority: $$ utiliza su lanzamiento de conjuros para lanzar *Command*. %1x
+Palabra funesta | Fell Word: @s Con 18, una criatura que $ pueda ver a 36 m o menos. Fallo: {5d6 necrótico} y los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño sufrido. Fallo o éxito: %1x
+
+# Aspirante a caballero de la muerte | Death Knight Aspirant
+Muerto viviente | MS | CE
+20 4 21d8+84 | 9 m
+20 10 18 10 12 16 |
+inm: necrótico, veneno; asustado, cansancio, envenenado
+sen: visión en la oscuridad 36 m
+id: abisal, común
+vd: 11
+$ el aspirante
+[T]
+Comandar muertos vivientes | Marshal Undead: Los muertos vivientes que elija $ (salvo él mismo) en una emanación de 18 m que se origina en él tienen ventaja en las tiradas de ataque y de salvación. No puede usar este atributo si tiene el estado de incapacitado.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de hoja terrorífica.
+Hoja terrorífica | Dread Blade: @c +9 1,5: {2d8+5 cortante} más {3d6 necrótico}.
+Orbe de fuego infernal (recarga 5–6) | Hellfire Orb (Recharge 5–6): @s Des 15, todas las criaturas en una esfera de 6 m de radio centrada en un punto que $ pueda ver a 36 m o menos. Fallo: {6d6 fuego} más {6d6 necrótico}. ½
+!CONJ Car 15: A voluntad: *Phantom Steed* // 1/día cada uno: *Destructive Wave* (necrótico), *Dispel Magic*
+[R]
+!PARADA 4
+
+# Tirano de la muerte | Death Tyrant
+Muerto viviente (contemplador) | L | LE
+19 12 25d10+50 | 1,5 m, volar 12 m (levitar)
+18 14 14 19 15 19 | Con +7, Sab +7
+hab: Percepción +12
+inm: veneno; cansancio, derribado, envenenado, hechizado, paralizado, petrificado
+sen: visión en la oscuridad 36 m
+id: habla de las profundidades, infracomún
+vd: 14
+$ el tirano de la muerte
+[T]
+!RL 3/día o 4/día en la guarida
+[A]
+Ataque múltiple | Multiattack: $$ usa sus rayos oculares tres veces.
+Mordisco | Bite: @c +9 1,5: {2d8+4 perforante}.
+Rayos oculares | Eye Rays: $$ dispara al azar uno de los siguientes rayos mágicos a un objetivo que pueda ver a 36 m o menos de él (tira 1d10; repite la tirada si ya ha usado ese rayo durante este turno): // 1: Rayo hechizador. @s Sab 17. Fallo: {3d8 psíquico} y el objetivo tendrá el estado de hechizado durante 1 hora o hasta que reciba daño. ½ // 2: Rayo paralizador. @s Con 17. Fallo: el objetivo tendrá el estado de paralizado y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente. // 3: Rayo de miedo. @s Sab 17. Fallo: {3d6 psíquico} y el objetivo tendrá el estado de asustado hasta el final de su siguiente turno. ½ // 4: Rayo ralentizador. @s Con 17. Fallo: {4d8 necrótico}. Hasta el final del siguiente turno del objetivo, su velocidad se reduce a la mitad, no puede llevar a cabo reacciones y solo puede realizar una acción o una acción adicional en su turno, no ambas. ½ // 5: Rayo debilitador. @s Con 17. Fallo: {3d10 veneno} y el objetivo tendrá el estado de envenenado hasta el final de su siguiente turno. Mientras esté envenenado, no puede recuperar puntos de golpe. ½ // 6: Rayo telequinético. @s Fue 17 (el objetivo la supera automáticamente si es Gargantuesco). Fallo: $ mueve al objetivo hasta 9 m en cualquier dirección. El objetivo tendrá el estado de apresado hasta el principio del siguiente turno de $ o hasta que este tenga el estado de incapacitado. $$ también puede manipular objetos con precisión con este rayo, como usar una herramienta o abrir una puerta o un recipiente. // 7: Rayo de sueño. @s Sab 17 (el objetivo la supera automáticamente si es un autómata o un muerto viviente). Fallo: el objetivo tendrá el estado de inconsciente durante 1 minuto. El estado termina si el objetivo recibe daño o si una criatura a 1,5 m o menos lleva a cabo una acción para despertarlo. // 8: Rayo petrificador. @s Con 17. Primer fallo: el objetivo tendrá el estado de apresado y, si sigue apresado, repetirá la tirada de salvación al final de su siguiente turno; si la supera, se librará del efecto. Segundo fallo: el objetivo tendrá el estado de petrificado en vez del de apresado. // 9: Rayo desintegrador. @s Des 17. Fallo: {8d8 fuerza}. Si el objetivo es un objeto no mágico o una creación de fuerza mágica, un cubo de 3 m del mismo se desintegra en polvo. ½ Fallo o éxito: si el objetivo es una criatura y este daño reduce sus puntos de golpe a 0, se desintegra en polvo. // 10: Rayo mortal. @s Des 17. Fallo: {10d10 necrótico}. ½ Fallo o éxito: el objetivo muere si el rayo reduce sus puntos de golpe a 0.
+[B]
+Cono de energía negativa | Negative Energy Cone: El ojo central de $ emite una onda mágica imperceptible de energía negativa en un cono de 45 m. Las criaturas en esa área no pueden recuperar puntos de golpe hasta el principio del siguiente turno de $. Un cadáver intacto de humanoide que haya en ella se alza al instante como un zombi bajo el control de $ y actúa justo después de él en el mismo puesto de iniciativa.
+[L3/4]
+Dentellada | Chomp: $$ realiza dos ataques de mordisco.
+Mirar con furia | Glare: $$ usa sus rayos oculares.
+
+# Semiliche | Demilich
+Muerto viviente | T | NE
+20 17 72d4 | 1,5 m, volar 9 m (levitar)
+1 20 10 20 17 20 | Des +11, Con +6, Int +11, Sab +9
+res: contundente, cortante, perforante
+inm: necrótico, psíquico, veneno; asustado, aturdido, cansancio, derribado, ensordecido, envenenado, hechizado, paralizado, petrificado
+sen: visión verdadera 36 m
+vd: 18
+$ el semiliche
+[T]
+Recuperación de muerto viviente | Undead Restoration: Si $ es destruido, vuelve a formarse y recupera todos sus puntos de golpe tras 1d10 días, a menos que se lance el conjuro *Wish* sobre sus restos.
+!RL 3/día o 4/día en la guarida
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de estallido necrótico.
+Estallido necrótico | Necrotic Burst: @x +11 1,5 36: {7d6 necrótico}.
+Aullido (recarga 5–6) | Howl (Recharge 5–6): @s Con 19, todas las criaturas en una emanación de 9 m que se origina en $. Fallo: {20d6 psíquico}. Fallo o éxito: el objetivo tendrá el estado de asustado hasta el principio del siguiente turno de $.
+[L3/4]
+Drenar energía | Energy Drain: @s Con 19, una criatura que $ pueda ver a 36 m o menos. Fallo: los puntos de golpe máximos del objetivo se reducen {4d6}. Fallo o éxito: %1x
+Necrosis | Necrosis: $$ realiza un ataque de estallido necrótico.
+Vuelo de polvo sepulcral | Grave-Dust Flight: $$ vuela hasta su velocidad volando y desprende polvo sepulcral. Cada criatura a 1,5 m o menos de él mientras se mueve es objetivo una vez del siguiente efecto. @s Con 19. Fallo: el objetivo tendrá el estado de cegado hasta el final del siguiente turno de $. Fallo o éxito: %1x

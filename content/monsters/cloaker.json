@@ -1,0 +1,122 @@
+{
+  "id": "monster-cloaker",
+  "slug": "cloaker",
+  "name": {
+    "es": "Manto",
+    "en": "Cloaker"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "91 (14d10 + 14)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "3 m, volar 12 m",
+    "en": "10 ft., Fly 40 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 15,
+    "con": 12,
+    "int": 13,
+    "wis": 14,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Sigilo +5",
+    "en": "Stealth +5"
+  },
+  "immunities": {
+    "es": "Asustado",
+    "en": "Frightened"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 12",
+    "en": "Darkvision 120 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Habla de las profundidades, infracomún",
+    "en": "Deep Speech, Undercommon"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Sensibilidad a la luz",
+        "en": "Light Sensitivity"
+      },
+      "description": {
+        "es": "Bajo la luz brillante, el manto tiene desventaja en las tiradas de ataque.",
+        "en": "While in Bright Light, the cloaker has Disadvantage on attack rolls."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El manto realiza la acción de adherirse y lleva a cabo dos ataques con su cola.",
+        "en": "The cloaker makes one Attach attack and two Tail attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Adherirse",
+        "en": "Attach"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 13 (3d6 + 3) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, el manto se adhiere a ella. Mientras el manto esté adherido, el objetivo tendrá el estado de cegado y el manto no podrá realizar la acción de adherirse contra otros objetivos. Asimismo, el manto reduce a la mitad el daño que reciba (redondeando hacia abajo) y el objetivo sufre la misma cantidad de daño.\n\nEl manto puede usar 1,5 m de movimiento para soltarse. El objetivo o una criatura que esté a 1,5 m o menos de él puede llevar a cabo una acción para tratar de desenganchar al manto, lo que logrará si supera una prueba de Fuerza (Atletismo) con CD 14.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 13 (3d6 + 3) Piercing damage. If the target is a Large or smaller creature, the cloaker attaches to it. While the cloaker is attached, the target has the Blinded condition, and the cloaker can’t make Attach attacks against other targets. In addition, the cloaker halves the damage it takes (round down), and the target takes the same amount of damage. The cloaker can detach itself by spending 5 feet of movement. The target or a creature within 5 feet of it can take an action to try to detach the cloaker, doing so by succeeding on a DC 14 Strength (Athletics) check."
+      }
+    },
+    {
+      "name": {
+        "es": "Cola",
+        "en": "Tail"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 8 (1d10 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +6, reach 10 ft. Hit: 8 (1d10 + 3) Slashing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Fantasmas (se recarga tras un descanso corto o largo)",
+        "en": "Phantasms (Recharge after a Short or Long Rest)"
+      },
+      "description": {
+        "es": "El manto lanza el conjuro imagen múltiple, que no requiere componentes y utiliza la Sabiduría como aptitud mágica. El conjuro termina antes de tiempo si el manto comienza o termina su turno en una zona de luz brillante.",
+        "en": "The cloaker casts the Mirror Image spell, requiring no spell components and using Wisdom as the spellcasting ability. The spell ends early if the cloaker starts or ends its turn in Bright Light."
+      }
+    },
+    {
+      "name": {
+        "es": "Gemido",
+        "en": "Moan"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 13, todas las criaturas en una emanación de 18 m que se origina en el manto. Fallo: el objetivo tendrá el estado de asustado hasta el final del siguiente turno del manto. Éxito: el objetivo será inmune al gemido de este manto durante las siguientes 24 horas.",
+        "en": "Wisdom Saving Throw: DC 13, each creature in a 60-foot Emanation originating from the cloaker. Failure: The target has the Frightened condition until the end of the cloaker’s next turn. Success: The target is immune to this cloaker’s Moan for the next 24 hours."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

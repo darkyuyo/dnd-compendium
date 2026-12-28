@@ -10,7 +10,7 @@
     "en": "Medium"
   },
   "type": {
-    "es": "Enjambre de Bestias Diminutas",
+    "es": "Enjambre de bestias Diminutas",
     "en": "Swarm of Tiny Beasts"
   },
   "alignment": {
@@ -18,41 +18,78 @@
     "en": "Unaligned"
   },
   "armorClass": 12,
-  "hitPoints": "36 (8d8)",
+  "hitPoints": "11 (2d8 + 2)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "1o j';t]l\"lo tt r\\4oD 'AVE",
-    "en": "1o j';t]l\"lo tt r\\4oD 'AVE"
+    "es": "3 m, volar 15 m",
+    "en": "10 ft., Fly 50 ft."
   },
   "abilityScores": {
-    "str": 8,
-    "dex": 18,
-    "con": 5,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 6,
+    "dex": 14,
+    "con": 12,
+    "int": 5,
+    "wis": 12,
+    "cha": 6
   },
   "skills": {
-    "es": "Percepción +3, Sigilo +7",
-    "en": "Perception +3, Stealth +7"
+    "es": "Percepción +5",
+    "en": "Perception +5"
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+    "en": "Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned"
   },
   "senses": {
-    "es": "Vista ciega 3 m; Percepción pasiva 10",
-    "en": "Blindsight 10 ft.; Passive Perception 10"
+    "es": "Percepción pasiva 15",
+    "en": "Passive Perception 15"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "2",
+  "challengeRating": "1/4",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Enjambre",
+        "en": "Swarm"
+      },
+      "description": {
+        "es": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y es capaz de atravesar cualquier abertura por la que quepa un cuervo Diminuto. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.",
+        "en": "The swarm can occupy another creature’s space and vice versa, and the swarm can move through any opening large enough for a Tiny raven. The swarm can’t regain Hit Points or gain Temporary Hit Points."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Picos",
+        "en": "Beaks"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño perforante o 2 (1d4) de daño perforante si el enjambre está maltrecho.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage, or 2 (1d4) Piercing damage if the swarm is Bloodied."
+      }
+    },
+    {
+      "name": {
+        "es": "Cacofonía (recarga 6)",
+        "en": "Cacophony (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 10, una criatura en el espacio del enjambre. Fallo: el objetivo tendrá el estado de ensordecido hasta el principio del siguiente turno del enjambre. Mientras esté ensordecido, el objetivo también tendrá desventaja en las pruebas de característica y las tiradas de ataque.",
+        "en": "Wisdom Saving Throw: DC 10, one creature in the swarm’s space. Failure: The target has the Deafened condition until the start of the swarm’s next turn. While Deafened, the target also has Disadvantage on ability checks and attack rolls."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.371). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.371). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

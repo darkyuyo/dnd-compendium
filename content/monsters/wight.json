@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano",
-    "en": "Tiny"
+    "en": "Medium"
   },
   "type": {
     "es": "Muerto viviente",
@@ -15,39 +15,105 @@
   },
   "alignment": {
     "es": "Neutral malvado",
-    "en": "Chaotic Evil"
+    "en": "Neutral Evil"
   },
-  "armorClass": 19,
-  "hitPoints": "27 (r'rd4)",
+  "armorClass": 14,
+  "hitPoints": "82 (11d8 + 33)",
+  "initiative": "+4 (14)",
   "speed": {
-    "es": "1,5 m, volar 15 m (levitar)",
-    "en": "5 ft., Fly 50 ft. (hover)"
+    "es": "9 m",
+    "en": "30 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
+    "str": 15,
+    "dex": 14,
+    "con": 16,
     "int": 10,
-    "wis": 10,
-    "cha": 10
+    "wis": 13,
+    "cha": 15
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +4",
+    "en": "Perception +3, Stealth +4"
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": "Necrotic"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado",
+    "en": "Poison; Exhaustion, Poisoned"
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado",
+    "en": "Studded Leather Armor"
   },
   "senses": {
-    "es": "—",
-    "en": "—"
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": "Darkvision 60 ft.; Passive Perception 13"
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
   },
-  "challengeRating": "?",
-  "traits": [],
-  "actions": [],
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Sensibilidad a la luz solar",
+        "en": "Sunlight Sensitivity"
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el tumulario tiene desventaja en las pruebas de característica y las tiradas de ataque.",
+        "en": "While in sunlight, the wight has Disadvantage on ability checks and attack rolls."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El tumulario realiza dos ataques con su espada necrótica o su arco necrótico en cualquier combinación. Puede sustituir un ataque por una acción de consumir vida.",
+        "en": "The wight makes two attacks, using Necrotic Sword or Necrotic Bow in any combination. It can replace one attack with a use of Life Drain."
+      }
+    },
+    {
+      "name": {
+        "es": "Espada necrótica",
+        "en": "Necrotic Sword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño cortante más 4 (1d8) de daño necrótico.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage plus 4 (1d8) Necrotic damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Arco necrótico",
+        "en": "Necrotic Bow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 45/180 m. Acierto: 6 (1d8 + 2) de daño perforante más 4 (1d8) de daño necrótico.",
+        "en": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8 + 2) Piercing damage plus 4 (1d8) Necrotic damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Consumir vida",
+        "en": "Life Drain"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, una criatura a 1,5 m o menos. Fallo: 6 (1d8 + 2) de daño necrótico y los puntos de golpe máximos del objetivo se reducirán en una cantidad igual al daño sufrido.\n\nUn humanoide que muera por este ataque se alzará 24 horas después como un zombi bajo el control del tumulario, a menos que se le devuelva a la vida o su cuerpo sea destruido. El tumulario no puede tener más de doce zombis bajo su control a la vez.",
+        "en": "Constitution Saving Throw: DC 13, one creature within 5 feet. Failure: 6 (1d8 + 2) Necrotic damage, and the target’s Hit Point maximum decreases by an amount equal to the damage taken. A Humanoid slain by this attack rises 24 hours later as a Zombie under the wight’s control, unless the Humanoid is restored to life or its body is destroyed. The wight can have no more than twelve zombies under its control at a time."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.332). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.332). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

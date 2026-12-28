@@ -11,48 +11,83 @@
   },
   "type": {
     "es": "Gigante",
-    "en": "Ciant"
+    "en": "Giant"
   },
   "alignment": {
     "es": "Caótico neutral",
     "en": "Chaotic Neutral"
   },
-  "armorClass": 16,
-  "hitPoints": "207 (18d12 + 90)",
+  "armorClass": 14,
+  "hitPoints": "138 (12d12 + 60)",
+  "initiative": "+0 (10)",
   "speed": {
     "es": "12 m",
-    "en": "40 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
+    "str": 22,
+    "dex": 11,
+    "con": 20,
+    "int": 8,
+    "wis": 6,
     "cha": 10
-  },
-  "skills": {
-    "es": "Historia +11, Percepción +12",
-    "en": "History +11, Perception +12"
-  },
-  "senses": {
-    "es": "Visión verdadera 9 m; Percepción pasiva 22",
-    "en": "Truesight 30 ft.; Passive Perception 22"
   },
   "languages": {
     "es": "Gigante",
-    "en": "Giant"
+    "en": ""
   },
-  "challengeRating": "10",
-  "proficiencyBonus": "+4",
+  "senses": {
+    "es": "Percepción pasiva 8",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El cíclope realiza dos ataques con cualquier combinación de garrote grande y piedra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garrote grande",
+        "en": "Greatclub"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Acierto: 16 (3d6 + 6) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Piedra",
+        "en": "Rock"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +9, alcance 9/36 m. Acierto: 22 (3d10 + 6) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Presciencia limitada (recarga 6)",
+        "en": "Limited Foresight (Recharge 6)"
+      },
+      "description": {
+        "es": "Detonante: una criatura a la que el cíclope pueda ver hace una tirada de ataque contra él. Respuesta: el cíclope impone desventaja a esa tirada y obtiene ventaja en las tiradas de ataque contra el objetivo hasta el final del siguiente turno del cíclope.",
+        "en": ""
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.88). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.88). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

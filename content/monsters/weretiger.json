@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Monstruosidad (licántropo)",
@@ -18,9 +18,10 @@
     "en": "Neutral"
   },
   "armorClass": 12,
-  "hitPoints": "120 (16d8 + a8)",
+  "hitPoints": "120 (16d8 + 48)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "9 m, 12 m (tiger form only)",
+    "es": "9 m, 12 m (solo en forma de tigre)",
     "en": "30 ft., 40 ft. (tiger form only)"
   },
   "abilityScores": {
@@ -28,26 +29,93 @@
     "dex": 15,
     "con": 16,
     "int": 10,
-    "wis": 10,
-    "cha": 10
+    "wis": 13,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +4",
+    "en": "Perception +5, Stealth +4"
+  },
+  "gear": {
+    "es": "Arco largo",
+    "en": "Longbow"
   },
   "senses": {
-    "es": "—",
-    "en": "—"
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": "Darkvision 60 ft.; Passive Perception 15"
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Común (no puede hablar en forma de tigre)",
+    "en": "Common (can’t speak in tiger form)"
   },
-  "challengeRating": "?",
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hombre tigre realiza dos ataques con su arañazo o su arco largo en cualquier combinación. Puede sustituir uno de ellos por un ataque de mordisco.",
+        "en": "The weretiger makes two attacks, using Scratch or Longbow in any combination. It can replace one attack with a Bite attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Arañazo",
+        "en": "Scratch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo en forma de tigre o híbrida)",
+        "en": "Bite (Tiger or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 12 (2d8 + 3) de daño perforante. Si el objetivo es un humanoide, sufre el siguiente efecto. Tirada de salvación de Constitución: CD 13. Fallo: el objetivo estará maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en vez de ello, se convertirá en un hombre tigre controlado por el GM y tendrá 10 puntos de golpe. Éxito: el objetivo será inmune a la maldición de este hombre tigre durante 24 horas.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3) Piercing damage. If the target is a Humanoid, it is subjected to the following effect. Constitution Saving Throw: DC 13. Failure: The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a Weretiger under the GM’s control and has 10 Hit Points. Success: The target is immune to this weretiger’s curse for 24 hours."
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo (solo en forma humanoide o híbrida)",
+        "en": "Longbow (Humanoid or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 45/180 m. Acierto: 11 (2d8 + 2) de daño perforante.",
+        "en": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 11 (2d8 + 2) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El hombre tigre adopta la forma de un híbrido de tigre-humanoide Grande o de un tigre Grande, o recupera su verdadera forma humanoide. Su perfil, salvo por el tamaño, es el mismo en todas las formas. Cualquier equipo que vista o lleve no se transformará.",
+        "en": "The weretiger shape-shifts into a Large tiger-humanoid hybrid or a Large tiger, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn’t transformed."
+      }
+    },
+    {
+      "name": {
+        "es": "Merodear (solo en forma de tigre o híbrida)",
+        "en": "Prowl (Tiger or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "El hombre tigre se mueve hasta su velocidad sin provocar ataques de oportunidad. Al final de este movimiento, puede usar la acción de esconderse.",
+        "en": "The weretiger moves up to its Speed without provoking Opportunity Attacks. At the end of this movement, the weretiger can take the Hide action."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.326). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.326). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

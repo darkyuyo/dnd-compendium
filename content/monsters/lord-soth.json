@@ -1,0 +1,187 @@
+{
+  "id": "monster-lord-soth",
+  "slug": "lord-soth",
+  "name": {
+    "es": "Lord Soth de Sithicus",
+    "en": "Lord Soth of Sithicus"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "228 (24d8 + 120)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 11,
+    "con": 20,
+    "int": 12,
+    "wis": 16,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +9, Car +11",
+    "en": "Dex +6, Wis +9, Cha +11"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cansancio, envenenado",
+    "en": "Necrotic, Poison; Exhaustion, Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 13",
+    "en": "Darkvision 120 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Común, infernal",
+    "en": "Common, Infernal"
+  },
+  "challengeRating": "19",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si lord Soth muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Sithicus.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si lord Soth falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Lord Soth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Comandar muertos vivientes",
+        "en": "Marshal Undead"
+      },
+      "description": {
+        "es": "Las criaturas muertas vivientes que lord Soth elija (salvo él mismo) en una emanación de 18 m que se origine en su espacio tienen ventaja en las tiradas de ataque y de salvación. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Lord Soth realiza tres ataques de Marca del condenado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Marca del condenado",
+        "en": "Forsaken Brand"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 1,5 m. Impacto: 10 (1d8 + 6) de daño cortante más 13 (3d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego cataclísmico (recarga 5-6)",
+        "en": "Cataclysmic Fire (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 19, cada criatura en una esfera de 6 m de radio centrada en un punto que lord Soth pueda ver a 36 m o menos. Fallo: 24 (7d6) de daño de fuego más 24 (7d6) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rostro de la muerte (1/día)",
+        "en": "Face of Death (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 19, cada criatura en una emanación de 18 m que se origine en lord Soth. Fallo: 22 (4d10) de daño psíquico, y la criatura tiene el estado de asustado. Éxito: solo la mitad del daño. Fallo o éxito: si este daño reduce al objetivo a 0 puntos de golpe, muere.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Magia imperiosa (3/día)",
+        "en": "Commanding Magic (3/Day)"
+      },
+      "description": {
+        "es": "Lord Soth lanza destierro (versión de nivel 5), disipar magia o inmovilizar persona usando el Carisma como aptitud mágica (CD de salvación de conjuros 19).",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Soth puede emplear un uso para llevar a cabo una de las siguientes acciones. Soth recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Castigo",
+        "en": "Punish"
+      },
+      "description": {
+        "es": "Lord Soth se mueve hasta la mitad de su velocidad y realiza un ataque de Marca del condenado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orden de Soth",
+        "en": "Soth's Command"
+      },
+      "description": {
+        "es": "Lord Soth lanza orden imperiosa (versión de nivel 3) con la misma aptitud mágica que Magia imperiosa. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Caballero de la Muerte de Krynn que pudo evitar el Cataclismo y no lo hizo, cegado por los celos. En Sithicus no encuentra ni rivales ni honor, solo burlas de su deshonra, y rumia su culpa en el trono del alcázar Nedragaard.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

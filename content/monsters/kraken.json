@@ -7,47 +7,170 @@
   },
   "size": {
     "es": "Gargantuesco",
-    "en": "Large"
+    "en": "Gargantuan"
   },
   "type": {
-    "es": "Monstruosidad (titan)",
-    "en": "or smaller"
+    "es": "Monstruosidad (titán)",
+    "en": "Monstrosity (Titan)"
   },
   "alignment": {
     "es": "Caótico malvado",
-    "en": "it is swallowed"
+    "en": "Chaotic Evil"
   },
   "armorClass": 18,
   "hitPoints": "481 (26d20 + 208)",
+  "initiative": "+14 (24)",
   "speed": {
-    "es": "9 m, nadar .36 m",
-    "en": "30 ft., Swim .120 ft."
+    "es": "9 m, nadar 36 m",
+    "en": "30 ft., Swim 120 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 30,
+    "dex": 11,
+    "con": 26,
+    "int": 22,
+    "wis": 18,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Fue +17, Des +7, Con +15, Sab +11",
+    "en": "Str +17, Dex +7, Con +15, Wis +11"
+  },
+  "skills": {
+    "es": "Historia +13, Percepción +11",
+    "en": "History +13, Perception +11"
+  },
+  "immunities": {
+    "es": "Frío, relámpago; agarrado, apresado, asustado, paralizado",
+    "en": "Cold, Lightning; Frightened, Grappled, Paralyzed, Restrained"
   },
   "senses": {
-    "es": "—",
-    "en": "—"
+    "es": "Visión verdadera 36 m; Percepción pasiva 21",
+    "en": "Truesight 120 ft.; Passive Perception 21"
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Entiende abisal, celestial, infernal y primordial, pero no puede hablar; telepatía 36 m",
+    "en": "Understands Abyssal, Celestial, Infernal, and Primordial but can’t speak; telepathy 120 ft."
   },
-  "challengeRating": "?",
-  "traits": [],
-  "actions": [],
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El kraken puede respirar tanto dentro como fuera del agua.",
+        "en": "The kraken can breathe air and water."
+      }
+    },
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "El kraken inflige el doble de daño a objetos y estructuras.",
+        "en": "The kraken deals double damage to objects and structures."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día o 5/día en la guarida)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Lair)"
+      },
+      "description": {
+        "es": "El kraken puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the kraken fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El kraken realiza dos ataques con sus tentáculos y lleva a cabo una acción de engullir, lanzar o relámpago.",
+        "en": "The kraken makes two Tentacle attacks and uses Fling, Lightning Strike, or Swallow."
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": "Tentacle"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +17, alcance 9 m. Acierto: 24 (4d6 + 10) de daño contundente. El objetivo tendrá el estado de agarrado (CD 20 para escapar) por uno de los diez tentáculos y el de apresado hasta que el agarre termine.",
+        "en": "Melee Attack Roll: +17, reach 30 ft. Hit: 24 (4d6 + 10) Bludgeoning damage. The target has the Grappled condition (escape DC 20) from one of ten tentacles, and it has the Restrained condition until the grapple ends."
+      }
+    },
+    {
+      "name": {
+        "es": "Engullir",
+        "en": "Swallow"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 25, una criatura agarrada por el kraken (puede tener hasta cuatro criaturas engullidas a la vez). Fallo: 23 (3d8 + 10) de daño perforante. Si el objetivo es Grande o más pequeño, será engullido y dejará de estar agarrado. Una criatura engullida tendrá el estado de apresada, tendrá cobertura completa contra los ataques y otros efectos fuera del kraken y recibirá 24 (7d6) de daño de ácido al principio de cada uno de sus propios turnos.\n\nSi el kraken sufre 50 o más de daño en un solo turno por parte de una criatura que esté dentro de él, deberá superar una tirada de salvación de Constitución con CD 25 al final de ese turno o regurgitará a todas las criaturas engullidas, que caerán en espacios a 3 m o menos del kraken y tendrán el estado de derribadas. Si el kraken muere, cualquier criatura engullida dejará de tener el estado de apresada y podrá gastar 4,5 m de movimiento para escapar del cadáver, del que saldrá con el estado de derribada.",
+        "en": "Dexterity Saving Throw: DC 25, one creature Grappled by the kraken (it can have up to four creatures swallowed at a time). Failure: 23 (3d8 + 10) Piercing damage. If the target is Large or smaller, it is swallowed and no longer Grappled. A swallowed creature has the Restrained condition, has Total Cover against attacks and other effects outside the kraken, and takes 24 (7d6) Acid damage at the start of each of its turns. If the kraken takes 50 damage or more on a single turn from a creature inside it, the kraken must succeed on a DC 25 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, each of which falls in a space within 10 feet of the kraken with the Prone condition. If the kraken dies, any swallowed creature no longer has the Restrained condition and can escape from the corpse using 15 feet of movement, exiting Prone."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzar",
+        "en": "Fling"
+      },
+      "description": {
+        "es": "El kraken lanza una criatura Grande o más pequeña que tenga agarrada a un espacio que pueda ver a 18 m o menos de él que no esté en el aire. Tirada de salvación de Destreza: CD 25, la criatura lanzada y todas las criaturas en el espacio de destino. Fallo: 18 (4d8) de daño contundente y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño.",
+        "en": "The kraken throws a Large or smaller creature Grappled by it to a space it can see within 60 feet of itself that isn’t in the air. Dexterity Saving Throw: DC 25, the creature thrown and each creature in the destination space. Failure: 18 (4d8) Bludgeoning damage, and the target has the Prone condition. Success: Half damage only."
+      }
+    },
+    {
+      "name": {
+        "es": "Relámpago",
+        "en": "Lightning Strike"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 23, una criatura que el kraken pueda ver a 36 m o menos. Fallo: 33 (6d10) de daño de relámpago. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 23, one creature the kraken can see within 120 feet. Failure: 33 (6d10) Lightning damage. Success: Half damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.187). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.187). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el kraken puede emplear un uso para llevar a cabo una de las siguientes acciones. El kraken recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the kraken can expend a use to take one of the following actions. The kraken regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe de tormenta",
+        "en": "Storm Bolt"
+      },
+      "description": {
+        "es": "El kraken utiliza su relámpago.",
+        "en": "The kraken uses Lightning Strike."
+      }
+    },
+    {
+      "name": {
+        "es": "Tinta tóxica",
+        "en": "Toxic Ink"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 23, todas las criaturas en una emanación de 4,5 m que se origina en el kraken mientras esté bajo el agua. Fallo: el objetivo tendrá los estados de cegado y envenenado hasta el final del siguiente turno del kraken. Después, el kraken se mueve hasta su velocidad. Fallo o éxito: el kraken no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "Constitution Saving Throw: DC 23, each creature in a 15-foot Emanation originating from the kraken while it is underwater. Failure: The target has the Blinded and Poisoned conditions until the end of the kraken’s next turn. The kraken then moves up to its Speed. Failure or Success: The kraken can’t take this action again until the start of its next turn."
+      }
+    }
+  ],
   "source": "mm"
 }

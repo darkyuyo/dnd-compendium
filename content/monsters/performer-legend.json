@@ -1,0 +1,111 @@
+{
+  "id": "monster-performer-legend",
+  "slug": "performer-legend",
+  "name": {
+    "es": "Artista legendario",
+    "en": "Performer Legend"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 20,
+  "hitPoints": "162 (25d8 + 50)",
+  "initiative": "+10 (20)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 20,
+    "con": 14,
+    "int": 15,
+    "wis": 16,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Des +9, Int +6, Sab +7, Car +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +13, Atletismo +5, Interpretación +13, Percepción +7, Sigilo +9",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El artista realiza tres ataques de batuta enjoyada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Batuta enjoyada",
+        "en": "Bejeweled Baton"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 10 (2d4 + 5) de daño contundente más 10 (3d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Canción majestuosa",
+        "en": "Majestic Song"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 17, todas las criaturas en una esfera de 6 m de radio centrada en un punto a 36 m o menos. Fallo: 22 (4d8 + 4) de daño psíquico y el objetivo tendrá el estado de asustado o de hechizado (a elección del artista) hasta el final del siguiente turno del artista. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El artista lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: mano de mago, ilusión menor, prestidigitación\n1/día cada uno: imagen mayor, proyectar imagen",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Encanto protector",
+        "en": "Warding Charm"
+      },
+      "description": {
+        "es": "Detonante: una criatura acierta al artista con una tirada de ataque. Respuesta: Tirada de salvación de Sabiduría: CD 17, la criatura que lo ha provocado. Fallo: el ataque falla y el objetivo tendrá el estado de hechizado hasta el final del siguiente turno del artista.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

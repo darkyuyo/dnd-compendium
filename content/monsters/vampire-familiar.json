@@ -1,0 +1,114 @@
+{
+  "id": "monster-vampire-familiar",
+  "slug": "vampire-familiar",
+  "name": {
+    "es": "Siervo de vampiro",
+    "en": "Vampire Familiar"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "65 (10d8 + 20)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 16,
+    "con": 15,
+    "int": 10,
+    "wis": 10,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +2",
+    "en": "Dex +5, Wis +2"
+  },
+  "skills": {
+    "es": "Percepción +4, Persuasión +4, Sigilo +7",
+    "en": "Perception +4, Persuasion +4, Stealth +7"
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": "Necrotic"
+  },
+  "immunities": {
+    "es": "Hechizado (salvo por parte de su amo vampiro)",
+    "en": "Charmed (except from its vampire master)"
+  },
+  "gear": {
+    "es": "Dagas (10)",
+    "en": "Daggers (10)"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": "Darkvision 60 ft.; Passive Perception 14"
+  },
+  "languages": {
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Conexión vampírica",
+        "en": "Vampiric Connection"
+      },
+      "description": {
+        "es": "Mientras el siervo de vampiro y su amo estén en el mismo plano de existencia, el vampiro puede comunicarse con el siervo telepáticamente y percibir el mundo a través de sus sentidos.",
+        "en": "While the familiar and its vampire master are on the same plane of existence, the vampire can communicate with the familiar telepathically, and the vampire can perceive through the familiar’s senses."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El siervo realiza dos ataques con sus dagas sombrías.",
+        "en": "The familiar makes two Umbral Dagger attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Daga sombría",
+        "en": "Umbral Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 6/18 m a distancia. Acierto: 5 (1d4 + 3) de daño perforante más 7 (3d4) de daño necrótico. Si este ataque reduce a 0 los puntos de golpe del objetivo, pasará a estar estable, pero tendrá el estado de envenenado durante 1 hora. Mientras tenga el estado de envenenado, tendrá también el estado de paralizado.",
+        "en": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 20/60 ft. Hit: 5 (1d4 + 3) Piercing damage plus 7 (3d4) Necrotic damage. If the target is reduced to 0 Hit Points by this attack, the target becomes Stable but has the Poisoned condition for 1 hour. While it has the Poisoned condition, the target has the Paralyzed condition."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Agilidad de inmortal",
+        "en": "Deathless Agility"
+      },
+      "description": {
+        "es": "El siervo realiza las acciones de correr o destrabarse.",
+        "en": "The familiar takes the Dash or Disengage action."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

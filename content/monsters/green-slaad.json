@@ -1,0 +1,122 @@
+{
+  "id": "monster-green-slaad",
+  "slug": "green-slaad",
+  "name": {
+    "es": "Slaad verde",
+    "en": "Green Slaad"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "144 (17d10 + 51)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 15,
+    "con": 16,
+    "int": 11,
+    "wis": 8,
+    "cha": 18
+  },
+  "skills": {
+    "es": "Conocimiento arcano +3, Percepción +2",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, frío, fuego, relámpago, trueno",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, slaad; telepatía 18 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El slaad tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El slaad recupera 10 puntos de golpe al principio de cada uno de sus turnos si tiene al menos 1 punto de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El slaad realiza tres ataques de bastón del caos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón del caos",
+        "en": "Chaos Staff"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 3 m o 18 m a distancia. Acierto: 8 (1d8 + 4) de daño de fuerza. Hasta el principio del siguiente turno del slaad, el objetivo tiene un estado que se determina con 1d4: 1, hechizado; 2, asustado; 3, envenenado; 4, incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El slaad lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14, +6 a acertar con ataques de conjuro):\nA voluntad: detectar magia, detectar pensamientos, mano de mago\n1/día cada uno: bola de fuego, invisibilidad (solo sobre sí mismo)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El slaad se transforma en un humanoide Mediano o Pequeño, o vuelve a su forma auténtica. Su perfil es el mismo en todas las formas, salvo el tamaño. El equipo que vista o lleve no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

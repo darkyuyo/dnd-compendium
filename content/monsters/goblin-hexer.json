@@ -1,0 +1,97 @@
+{
+  "id": "monster-goblin-hexer",
+  "slug": "goblin-hexer",
+  "name": {
+    "es": "Embrujador goblin",
+    "en": "Goblin Hexer"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Feérico (trasgo)",
+    "en": "Fey (Goblinoid)"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "45 (10d6 + 10)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 16,
+    "con": 12,
+    "int": 16,
+    "wis": 10,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Juego de manos +5, Sigilo +7",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, goblin",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El goblin realiza dos ataques de vara de maleficios. Puede sustituir un ataque por un uso de su lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vara de maleficios",
+        "en": "Hex Stick"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 18 m a distancia. Acierto: 12 (2d8 + 3) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El goblin lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: ilusión menor\n1/día cada uno: sordera/ceguera, fuego feérico, grasa",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Gafe",
+        "en": "Jinx"
+      },
+      "description": {
+        "es": "Detonante: una criatura a la que el goblin pueda ver acierta con una tirada de ataque contra él. Respuesta: Tirada de salvación de Sabiduría: CD 13, la criatura que lo ha provocado. Fallo: el ataque falla.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

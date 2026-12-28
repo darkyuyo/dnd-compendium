@@ -15,44 +15,142 @@
   },
   "alignment": {
     "es": "Caótico malvado",
-    "en": "Chaottc Evil"
+    "en": "Chaotic Evil"
   },
   "armorClass": 19,
-  "hitPoints": "256 (19dl2 + 133)",
+  "hitPoints": "256 (19d12 + 133)",
+  "initiative": "+12 (22)",
   "speed": {
-    "es": "12 m, escalar 12 m, volar 24 m",
+    "es": "12 m, trepar 12 m, volar 24 m",
     "en": "40 ft., Climb 40 ft., Fly 80 ft."
   },
   "abilityScores": {
-    "str": 10,
+    "str": 27,
     "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 25,
+    "int": 16,
+    "wis": 13,
+    "cha": 23
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +7",
+    "en": "Dex +6, Wis +7"
   },
   "skills": {
-    "es": "Percepción +.13, Sigilo +5",
-    "en": "Perception +.13, Stealth +5"
+    "es": "Percepción +13, Sigilo +6",
+    "en": "Perception +13, Stealth +6"
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
   },
   "senses": {
-    "es": "Vista ciega 15 m, Visión en la oscuridad .36 m;",
-    "en": "Blindsight 50 ft., Darkvision .120 ft.;"
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 23",
+    "en": "Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 23"
   },
   "languages": {
-    "es": "Común, Dracónico",
+    "es": "Común, dracónico",
     "en": "Common, Draconic"
   },
   "challengeRating": "17",
-  "proficiencyBonus": "+5",
-  "traits": [],
-  "actions": [],
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the dragon fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de su lanzamiento de conjuros para lanzar rayo abrasador.",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Scorching Ray."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 3 m. Acierto: 13 (1d10 + 8) de daño cortante más 5 (2d4) de daño de fuego.",
+        "en": "Melee Attack Roll: +14, reach 10 ft. Hit: 13 (1d10 + 8) Slashing damage plus 5 (2d4) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego (recarga 5–6)",
+        "en": "Fire Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 21, todas las criaturas en un cono de 18 m. Fallo: 59 (17d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 21, each creature in a 60-foot Cone. Failure: 59 (17d6) Fire damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 20, +12 a acertar con ataques de conjuro):\nA voluntad: detectar magia, orden imperiosa (versión de nivel 2), rayo abrasador\n1/día: bola de fuego",
+        "en": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 20, +12 to hit with spell attacks):\nAt Will: Command (level 2 version), Detect Magic, Scorching Ray\n1/Day: Fireball"
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.255). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.255). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarro.",
+        "en": "The dragon moves up to half its Speed, and it makes one Rend attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia imponente",
+        "en": "Commanding Presence"
+      },
+      "description": {
+        "es": "El dragón utiliza su lanzamiento de conjuros para lanzar orden imperiosa (versión de nivel 2). El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The dragon uses Spellcasting to cast Command (level 2 version). The dragon can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Rayos ardientes",
+        "en": "Fiery Rays"
+      },
+      "description": {
+        "es": "El dragón utiliza su lanzamiento de conjuros para lanzar rayo abrasador. El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The dragon uses Spellcasting to cast Scorching Ray. The dragon can’t take this action again until the start of its next turn."
+      }
+    }
+  ],
   "source": "mm"
 }

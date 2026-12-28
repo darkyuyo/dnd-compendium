@@ -1,0 +1,126 @@
+{
+  "id": "monster-chain-devil",
+  "slug": "chain-devil",
+  "name": {
+    "es": "Diablo de las cadenas",
+    "en": "Chain Devil"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": "Fiend (Devil)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "85 (10d8 + 40)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 15,
+    "con": 18,
+    "int": 11,
+    "wis": 12,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Con +7, Sab +4",
+    "en": "Con +7, Wis +4"
+  },
+  "resistances": {
+    "es": "Contundente, cortante, frío, perforante",
+    "en": "Bludgeoning, Cold, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Fuego, veneno; envenenado",
+    "en": "Fire, Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 11",
+    "en": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 11"
+  },
+  "languages": {
+    "es": "Infernal; telepatía 36 m",
+    "en": "Infernal; telepathy 120 ft."
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación diabólica",
+        "en": "Diabolical Restoration"
+      },
+      "description": {
+        "es": "Si el diablo muere fuera de los Nueve Infiernos, su cuerpo se desvanece en un humo sulfuroso, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.",
+        "en": "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The devil has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El diablo realiza dos ataques con sus cadenas y usa la acción de conjurar cadena infernal.",
+        "en": "The devil makes two Chain attacks and uses Conjure Infernal Chain."
+      }
+    },
+    {
+      "name": {
+        "es": "Cadena",
+        "en": "Chain"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 11 (2d6 + 4) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 14 para escapar) por una de las dos cadenas y el de apresada hasta que el agarre termine.",
+        "en": "Melee Attack Roll: +7, reach 10 ft. Hit: 11 (2d6 + 4) Slashing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from one of two chains, and it has the Restrained condition until the grapple ends."
+      }
+    },
+    {
+      "name": {
+        "es": "Conjurar cadena infernal",
+        "en": "Conjure Infernal Chain"
+      },
+      "description": {
+        "es": "El diablo conjura una cadena ardiente para atar a una criatura. Tirada de salvación de Destreza: CD 15, una criatura que el diablo pueda ver a 18 m o menos. Fallo: 9 (2d4 + 4) de daño de fuego y el objetivo tendrá el estado de apresado hasta el final del siguiente turno del diablo, momento en el que la cadena desaparecerá. Si el objetivo es Grande o más pequeño, el diablo lo moverá hasta 9 m en línea recta hacia él. Éxito: la cadena desaparece.",
+        "en": "The devil conjures a fiery chain to bind a creature. Dexterity Saving Throw: DC 15, one creature the devil can see within 60 feet. Failure: 9 (2d4 + 4) Fire damage, and the target has the Restrained condition until the end of the devil’s next turn, at which point the chain disappears. If the target is Large or smaller, the devil moves the target up to 30 feet straight toward itself. Success: The chain disappears."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Mirada inquietante",
+        "en": "Unnerving Gaze"
+      },
+      "description": {
+        "es": "Detonante: una criatura que el diablo pueda ver comienza su turno a 9 m o menos del diablo y puede ver a este. Respuesta; tirada de salvación de Sabiduría: CD 15, la criatura detonante. Fallo: el objetivo tendrá el estado de asustado hasta el final de su turno. Éxito: el objetivo será inmune a la mirada inquietante de este diablo durante 24 horas.",
+        "en": "Trigger: A creature the devil can see starts its turn within 30 feet of the devil and can see the devil. Response—Wisdom Saving Throw: DC 15, the triggering creature. Failure: The target has the Frightened condition until the end of its turn. Success: The target is immune to this devil’s Unnerving Gaze for 24 hours."
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

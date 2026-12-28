@@ -1,0 +1,108 @@
+{
+  "id": "monster-kuo-toa-whip",
+  "slug": "kuo-toa-whip",
+  "name": {
+    "es": "Látigo kuo-toa",
+    "en": "Kuo-toa Whip"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 11,
+  "hitPoints": "45 (7d8 + 14)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 10,
+    "con": 14,
+    "int": 12,
+    "wis": 14,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Percepción +6, Religión +3",
+    "en": ""
+  },
+  "languages": {
+    "es": "Infracomún",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m, visión verdadera 9 m; Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El kuo-toa puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la luz solar",
+        "en": "Sunlight Sensitivity"
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el kuo-toa tiene desventaja en las pruebas de característica y las tiradas de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Bastón pinza",
+        "en": "Pincer Staff"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 3 m. Acierto: 9 (2d6 + 2) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 12 para escapar). Hasta que termine el agarre, el kuo-toa no puede realizar ataques de bastón pinza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Conjurar glóbulo viscoso",
+        "en": "Conjure Slimy Glob"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 18 m. Acierto: 9 (3d4 + 2) de daño de ácido.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Escudo de fe (2/día)",
+        "en": "Shield of Faith (2/Day)"
+      },
+      "description": {
+        "es": "El kuo-toa lanza escudo de fe usando Sabiduría como aptitud mágica.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

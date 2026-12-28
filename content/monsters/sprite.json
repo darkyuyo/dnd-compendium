@@ -1,0 +1,96 @@
+{
+  "id": "monster-sprite",
+  "slug": "sprite",
+  "name": {
+    "es": "Duende",
+    "en": "Sprite"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 15,
+  "hitPoints": "10 (4d4)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "3 m, volar 12 m",
+    "en": "10 ft., Fly 40 ft."
+  },
+  "abilityScores": {
+    "str": 3,
+    "dex": 18,
+    "con": 10,
+    "int": 14,
+    "wis": 13,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +8",
+    "en": "Perception +3, Stealth +8"
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": "Passive Perception 13"
+  },
+  "languages": {
+    "es": "Común, elfo, silvano",
+    "en": "Common, Elvish, Sylvan"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Espada aguja",
+        "en": "Needle Sword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 6 (1d4 + 4) de daño perforante.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 6 (1d4 + 4) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Arco encantador",
+        "en": "Enchanting Bow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +6, alcance 12/48 m. Acierto: 1 de daño perforante y el objetivo tendrá el estado de hechizado hasta el principio del siguiente turno del duende.",
+        "en": "Ranged Attack Roll: +6, range 40/160 ft. Hit: 1 Piercing damage, and the target has the Charmed condition until the start of the sprite’s next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Invisibilidad",
+        "en": "Invisibility"
+      },
+      "description": {
+        "es": "El duende lanza invisibilidad sobre sí mismo sin necesidad de componentes y utiliza el Carisma como aptitud mágica.",
+        "en": "The sprite casts Invisibility on itself, requiring no spell components and using Charisma as the spellcasting ability."
+      }
+    },
+    {
+      "name": {
+        "es": "Visión del corazón",
+        "en": "Heart Sight"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 10, una criatura que el duende pueda ver a 1,5 m o menos (los celestiales, infernales y muertos vivientes fallan automáticamente la tirada). Fallo: el duende descubre las emociones y el alineamiento del objetivo.",
+        "en": "Charisma Saving Throw: DC 10, one creature within 5 feet the sprite can see (Celestials, Fiends, and Undead automatically fail the save). Failure: The sprite knows the target’s emotions and alignment."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -2,7 +2,7 @@
   "id": "monster-aarakocra-aeromancer",
   "slug": "aarakocra-aeromancer",
   "name": {
-    "es": "Aarakocra aeromante",
+    "es": "Aeromante aarakocra",
     "en": "Aarakocra Aeromancer"
   },
   "size": {
@@ -19,40 +19,83 @@
   },
   "armorClass": 16,
   "hitPoints": "66 (12d8 + 12)",
+  "initiative": "+3 (13)",
   "speed": {
     "es": "6 m, volar 15 m",
-    "en": "20 ft., Fly 50 ft."
+    "en": ""
   },
   "abilityScores": {
     "str": 10,
-    "dex": 14,
+    "dex": 16,
     "con": 12,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 13,
+    "wis": 17,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +5",
+    "en": ""
   },
   "skills": {
-    "es": "Arcano +3, Naturaleza +5, Percepción +7",
-    "en": "Arcana +3, Nature +5, Perception +7"
+    "es": "Conocimiento arcano +3, Naturaleza +5, Percepción +7",
+    "en": ""
+  },
+  "languages": {
+    "es": "Aarakocra, primordial (aurano)",
+    "en": ""
   },
   "senses": {
     "es": "Percepción pasiva 17",
-    "en": "Passive Perception 17"
-  },
-  "languages": {
-    "es": "Aarakocra, Primordial (Auran)",
-    "en": "Aarakocra, Primordial (Auran)"
+    "en": ""
   },
   "challengeRating": "4",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El aarakocra realiza dos ataques de bastón de viento y puede usar su lanzamiento de conjuros para lanzar ráfaga de viento.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón de viento",
+        "en": "Wind Staff"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 36 m a distancia. Acierto: 7 (1d8 + 3) de daño contundente más 11 (2d10) de daño de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El aarakocra lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: elementalismo, ráfaga de viento, mano de mago, mensaje\n1/día: relámpago",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Caída de pluma (1/día)",
+        "en": "Feather Fall (1/Day)"
+      },
+      "description": {
+        "es": "El aarakocra lanza caída de pluma en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.10). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.10). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

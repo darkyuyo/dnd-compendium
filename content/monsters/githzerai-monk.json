@@ -1,0 +1,112 @@
+{
+  "id": "monster-githzerai-monk",
+  "slug": "githzerai-monk",
+  "name": {
+    "es": "Monje githzerai",
+    "en": "Githzerai Monk"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Aberración (gith)",
+    "en": "Aberration (Gith)"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "38 (7d8 + 7)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 15,
+    "con": 12,
+    "int": 13,
+    "wis": 14,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Fue +3, Des +4, Int +3, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +4, Perspicacia +4",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, gith",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El githzerai realiza dos ataques de golpe psiónico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe psiónico",
+        "en": "Psi Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño contundente más 9 (2d8) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El githzerai lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 12):\nA voluntad: mano de mago (la mano es invisible)\n1/día: ver invisibilidad",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Salto psiónico (2/día)",
+        "en": "Psi-Powered Leap (2/Day)"
+      },
+      "description": {
+        "es": "El githzerai lanza salto sin necesidad de componentes y con la misma aptitud mágica que en su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Defensa psiónica (2/día)",
+        "en": "Psionic Defense (2/Day)"
+      },
+      "description": {
+        "es": "El githzerai lanza caída de pluma o escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

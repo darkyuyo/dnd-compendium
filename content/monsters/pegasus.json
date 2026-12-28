@@ -7,52 +7,64 @@
   },
   "size": {
     "es": "Grande",
-    "en": "Medium"
+    "en": "Large"
   },
   "type": {
     "es": "Celestial",
-    "en": "Humanoid"
+    "en": "Celestial"
   },
   "alignment": {
     "es": "Caótico bueno",
-    "en": "Neutral"
+    "en": "Chaotic Good"
   },
-  "armorClass": 13,
-  "hitPoints": "27 (5d8 + 5)",
+  "armorClass": 12,
+  "hitPoints": "59 (7d10 + 21)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "9 m",
-    "en": "30 ft."
+    "es": "18 m, volar 27 m",
+    "en": "60 ft., Fly 90 ft."
   },
   "abilityScores": {
-    "str": 12,
-    "dex": 16,
-    "con": 12,
+    "str": 18,
+    "dex": 15,
+    "con": 16,
     "int": 10,
-    "wis": 10,
-    "cha": 10
+    "wis": 15,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Des +4, Con +5, Sab +4, Car +3",
+    "en": "Dex +4, Con +5, Wis +4, Cha +3"
   },
   "skills": {
-    "es": "Acrobacias +5, Atletismo +3, Interpretación +7",
-    "en": "Acrobatics +5, Athletics +3, Performance +7"
+    "es": "Percepción +6",
+    "en": "Perception +6"
   },
   "senses": {
-    "es": "Percepción pasiva 12",
-    "en": "Passive Perception 12"
+    "es": "Percepción pasiva 16",
+    "en": "Passive Perception 16"
   },
   "languages": {
-    "es": "Común plus one other Idioma",
-    "en": "Common plus one other language"
+    "es": "Entiende celestial, común, elfo y silvano, pero no puede hablar",
+    "en": "Understands Celestial, Common, Elvish, and Sylvan but can’t speak"
   },
-  "challengeRating": "?",
+  "challengeRating": "2",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Cascos",
+        "en": "Hooves"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño contundente más 5 (2d4) de daño radiante.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 7 (1d6 + 4) Bludgeoning damage plus 5 (2d4) Radiant damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.235). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.235). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

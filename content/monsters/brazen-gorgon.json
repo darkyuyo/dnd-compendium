@@ -1,0 +1,111 @@
+{
+  "id": "monster-brazen-gorgon",
+  "slug": "brazen-gorgon",
+  "name": {
+    "es": "Gorgon de latón",
+    "en": "Brazen Gorgon"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 19,
+  "hitPoints": "161 (17d10 + 68)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 19,
+    "int": 2,
+    "wis": 14,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Percepción +10",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego; cansancio, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 20",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de llamas",
+        "en": "Flame Aura"
+      },
+      "description": {
+        "es": "Al final de cada uno de los turnos del gorgon, todas las criaturas en una emanación de 1,5 m que se origina en él reciben 13 (3d8) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Iluminación",
+        "en": "Illumination"
+      },
+      "description": {
+        "es": "El gorgon emite luz brillante en un radio de 3 m y luz tenue 3 m más allá.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gorgon realiza dos ataques de cornada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cornada",
+        "en": "Gore"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 11 (2d6 + 4) de daño perforante más 10 (3d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Carga fundidora (recarga 5–6)",
+        "en": "Smelting Charge (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El gorgon se mueve hasta su velocidad sin provocar ataques de oportunidad y puede atravesar los espacios de criaturas Medianas o más pequeñas. Cada vez que entra en el espacio de una criatura por primera vez durante este movimiento, esta sufre el siguiente efecto. Tirada de salvación de Destreza: CD 16. Fallo: 13 (2d8 + 4) de daño perforante más 13 (3d8) de daño de fuego, y el objetivo es arrastrado al espacio del gorgon y tendrá el estado de agarrado (CD 14 para escapar); si el gorgon ya tiene a una criatura agarrada, el objetivo tendrá el estado de derribado en su lugar. Hasta que termine el agarre, el objetivo tendrá el estado de apresado. Cuando el gorgon se mueve, el objetivo agarrado se mueve con él sin costarle movimiento adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

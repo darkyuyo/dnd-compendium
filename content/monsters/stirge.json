@@ -15,10 +15,11 @@
   },
   "alignment": {
     "es": "Sin alineamiento",
-    "en": "U naligned"
+    "en": "Unaligned"
   },
   "armorClass": 13,
-  "hitPoints": "35 (8d8)",
+  "hitPoints": "5 (2d4)",
+  "initiative": "+3 (13)",
   "speed": {
     "es": "3 m, volar 12 m",
     "en": "10 ft., Fly 40 ft."
@@ -26,29 +27,36 @@
   "abilityScores": {
     "str": 4,
     "dex": 16,
-    "con": 2,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 11,
+    "int": 2,
+    "wis": 8,
+    "cha": 6
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
     "en": "Darkvision 60 ft.; Passive Perception 9"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "?",
+  "challengeRating": "1/8",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Probóscide",
+        "en": "Proboscis"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño perforante y la estirge se engancha al objetivo. Mientras esté enganchada, no podrá hacer ataques con su probóscide y el objetivo sufrirá 5 (2d4) de daño necrótico al principio de cada turno de la estirge.\n\nLa estirge puede usar 1,5 m de su movimiento para desengancharse. Como acción, el objetivo o una criatura a 1,5 m o menos de él puede desenganchar a la estirge.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage, and the stirge attaches to the target. While attached, the stirge can’t make Proboscis attacks, and the target takes 5 (2d4) Necrotic damage at the start of each of the stirge’s turns. The stirge can detach itself by spending 5 feet of its movement. The target or a creature within 5 feet of it can detach the stirge as an action."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.299). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.299). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

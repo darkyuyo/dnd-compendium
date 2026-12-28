@@ -1,0 +1,156 @@
+{
+  "id": "monster-demilich",
+  "slug": "demilich",
+  "name": {
+    "es": "Semiliche",
+    "en": "Demilich"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "180 (72d4)",
+  "initiative": "+17 (27)",
+  "speed": {
+    "es": "1,5 m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 20,
+    "con": 10,
+    "int": 20,
+    "wis": 17,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Des +11, Con +6, Int +11, Sab +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, psíquico, veneno; asustado, aturdido, cansancio, derribado, ensordecido, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "18",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación de muerto viviente",
+        "en": "Undead Restoration"
+      },
+      "description": {
+        "es": "Si el semiliche es destruido, vuelve a formarse y recupera todos sus puntos de golpe tras 1d10 días, a menos que se lance el conjuro deseo sobre sus restos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El semiliche puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El semiliche realiza tres ataques de estallido necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido necrótico",
+        "en": "Necrotic Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +11, alcance 1,5 m o 36 m a distancia. Acierto: 24 (7d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aullido (recarga 5–6)",
+        "en": "Howl (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 19, todas las criaturas en una emanación de 9 m que se origina en el semiliche. Fallo: 70 (20d6) de daño psíquico. Fallo o éxito: el objetivo tendrá el estado de asustado hasta el principio del siguiente turno del semiliche.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el semiliche puede emplear un uso para llevar a cabo una de las siguientes acciones. El semiliche recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Drenar energía",
+        "en": "Energy Drain"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 19, una criatura que el semiliche pueda ver a 36 m o menos. Fallo: los puntos de golpe máximos del objetivo se reducen 14 (4d6). Fallo o éxito: El semiliche no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Necrosis",
+        "en": "Necrosis"
+      },
+      "description": {
+        "es": "El semiliche realiza un ataque de estallido necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vuelo de polvo sepulcral",
+        "en": "Grave-Dust Flight"
+      },
+      "description": {
+        "es": "El semiliche vuela hasta su velocidad volando y desprende polvo sepulcral. Cada criatura a 1,5 m o menos de él mientras se mueve es objetivo una vez del siguiente efecto. Tirada de salvación de Constitución: CD 19. Fallo: el objetivo tendrá el estado de cegado hasta el final del siguiente turno del semiliche. Fallo o éxito: El semiliche no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "mm"
+}

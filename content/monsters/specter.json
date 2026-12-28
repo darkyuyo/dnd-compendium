@@ -11,44 +11,81 @@
   },
   "type": {
     "es": "Muerto viviente",
-    "en": "Unknown"
+    "en": "Undead"
   },
   "alignment": {
     "es": "Caótico malvado",
-    "en": "Unaligned"
+    "en": "Chaotic Evil"
   },
   "armorClass": 12,
-  "hitPoints": "22 (sd8)",
+  "hitPoints": "22 (5d8)",
+  "initiative": "+2 (12)",
   "speed": {
     "es": "9 m, volar 15 m (levitar)",
     "en": "30 ft., Fly 50 ft. (hover)"
   },
   "abilityScores": {
-    "str": 5,
+    "str": 1,
     "dex": 14,
-    "con": 10,
+    "con": 11,
     "int": 10,
     "wis": 10,
-    "cha": 10
+    "cha": 11
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno",
+    "en": "Acid, Bludgeoning, Cold, Fire, Lightning, Piercing, Slashing, Thunder"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, apresado, cansancio, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": "Necrotic, Poison; Charmed, Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
     "en": "Darkvision 60 ft.; Passive Perception 10"
   },
   "languages": {
-    "es": "Entiende Común plus one other",
-    "en": "Understands Common plus one other"
+    "es": "Entiende común y otro idioma, pero no puede hablar",
+    "en": "Understands Common plus one other language but can’t speak"
   },
-  "challengeRating": "?",
+  "challengeRating": "1",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Movimiento incorpóreo",
+        "en": "Incorporeal Movement"
+      },
+      "description": {
+        "es": "El espectro puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.",
+        "en": "The specter can move through other creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends its turn inside an object."
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la luz solar",
+        "en": "Sunlight Sensitivity"
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el espectro tiene desventaja en las pruebas de característica y las tiradas de ataque.",
+        "en": "While in sunlight, the specter has Disadvantage on ability checks and attack rolls."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Consumir vida",
+        "en": "Life Drain"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 7 (2d6) de daño necrótico. Si el objetivo es una criatura, sus puntos de golpe máximos se reducen en una cantidad igual al daño sufrido.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d6) Necrotic damage. If the target is a creature, its Hit Point maximum decreases by an amount equal to the damage taken."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.290). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.290). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

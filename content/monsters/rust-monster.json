@@ -11,7 +11,7 @@
   },
   "type": {
     "es": "Monstruosidad",
-    "en": "Unknown"
+    "en": "Monstrosity"
   },
   "alignment": {
     "es": "Sin alineamiento",
@@ -19,6 +19,7 @@
   },
   "armorClass": 14,
   "hitPoints": "33 (6d8 + 6)",
+  "initiative": "+1 (11)",
   "speed": {
     "es": "12 m",
     "en": "40 ft."
@@ -27,28 +28,87 @@
     "str": 13,
     "dex": 12,
     "con": 13,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 2,
+    "wis": 13,
+    "cha": 6
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
     "en": "Darkvision 60 ft.; Passive Perception 11"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "?",
+  "challengeRating": "1/2",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Olfatear hierro",
+        "en": "Iron Scent"
+      },
+      "description": {
+        "es": "El monstruo corrosivo puede identificar con exactitud la ubicación de los metales férricos situados a 9 m o menos de él.",
+        "en": "The rust monster can pinpoint the location of ferrous metal within 30 feet of itself."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El monstruo corrosivo realiza un ataque de mordisco y utiliza sus antenas dos veces.",
+        "en": "The rust monster makes one Bite attack and uses Antennae twice."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 5 (1d8 + 1) de daño perforante.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Antenas",
+        "en": "Antennae"
+      },
+      "description": {
+        "es": "El monstruo corrosivo hace objetivo a un objeto no mágico de metal (un arma o una armadura) que lleve o vista una criatura a 1,5 m o menos de él. Tirada de salvación de Destreza: CD 11, la criatura con el objeto. Fallo: el objeto tendrá un penalizador de −1 a las tiradas de ataque (arma) o a la CA que ofrece (armadura). Un arma se destruirá si el penalizador llega a −5; una armadura, si el penalizador reduce su CA hasta 10. El penalizador se puede eliminar lanzando el conjuro reparar sobre el arma o la armadura.",
+        "en": "The rust monster targets one nonmagical metal object—armor or a weapon—worn or carried by a creature within 5 feet of itself. Dexterity Saving Throw: DC 11, the creature with the object. Failure: The object takes a −1 penalty to the AC it offers (armor) or to its attack rolls (weapon). Armor is destroyed if the penalty reduces its AC to 10, and a weapon is destroyed if its penalty reaches −5. The penalty can be removed by casting the Mending spell on the armor or weapon."
+      }
+    },
+    {
+      "name": {
+        "es": "Destruir metal",
+        "en": "Destroy Metal"
+      },
+      "description": {
+        "es": "El monstruo corrosivo toca un objeto no mágico de metal a 1,5 m o menos de él que no vista o lleve nadie. El contacto destruye un cubo de 30 cm de lado del objeto.",
+        "en": "The rust monster touches a nonmagical metal object within 5 feet of itself that isn’t being worn or carried. The touch destroys a 1-foot Cube of the object."
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Antenas reflexivas",
+        "en": "Reflexive Antennae"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta al monstruo corrosivo. Respuesta: el monstruo corrosivo utiliza sus antenas.",
+        "en": "Trigger: An attack roll hits the rust monster. Response: The rust monster uses Antennae."
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.263). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.263). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

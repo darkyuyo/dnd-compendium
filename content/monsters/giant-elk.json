@@ -1,0 +1,74 @@
+{
+  "id": "monster-giant-elk",
+  "slug": "giant-elk",
+  "name": {
+    "es": "Alce gigante",
+    "en": "Giant Elk"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Celestial",
+    "en": "Celestial"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 14,
+  "hitPoints": "42 (5d12 + 10)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "18 m",
+    "en": "60 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 18,
+    "con": 14,
+    "int": 7,
+    "wis": 14,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Fue +6, Des +6",
+    "en": "Str +6, Dex +6"
+  },
+  "skills": {
+    "es": "Percepción +4",
+    "en": "Perception +4"
+  },
+  "resistances": {
+    "es": "Necrótico, radiante",
+    "en": "Necrotic, Radiant"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 27 m; Percepción pasiva 14",
+    "en": "Darkvision 90 ft.; Passive Perception 14"
+  },
+  "languages": {
+    "es": "Celestial; entiende común, elfo y silvano, pero no puede hablarlos",
+    "en": "Celestial; understands Common, Elvish, and Sylvan but can’t speak them"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Embestir",
+        "en": "Ram"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 11 (2d6 + 4) de daño contundente más 5 (2d4) de daño radiante. Si el objetivo es una criatura Enorme o más pequeña y el alce recorre al menos 6 m en línea recta hacia ella justo antes de acertarle, esta recibirá 5 (2d4) de daño contundente adicional y tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +6, reach 10 ft. Hit: 11 (2d6 + 4) Bludgeoning damage plus 5 (2d4) Radiant damage. If the target is a Huge or smaller creature and the elk moved 20+ feet straight toward it immediately before the hit, the target takes an extra 5 (2d4) Bludgeoning damage and has the Prone condition."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

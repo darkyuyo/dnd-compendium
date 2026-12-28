@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Grande",
-    "en": "Huge"
+    "en": "Large"
   },
   "type": {
     "es": "Bestia",
@@ -17,42 +17,66 @@
     "es": "Sin alineamiento",
     "en": "Unaligned"
   },
-  "armorClass": 14,
-  "hitPoints": "92 (8d12 + 40)",
+  "armorClass": 15,
+  "hitPoints": "52 (7d10 + 14)",
+  "initiative": "+1 (11)",
   "speed": {
-    "es": "5kllI'ot'",
-    "en": "5kllI'ot'"
+    "es": "12 m",
+    "en": "40 ft."
   },
   "abilityScores": {
     "str": 16,
     "dex": 13,
     "con": 15,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
-  },
-  "skills": {
-    "es": "Percepción +3",
-    "en": "Perception +3"
+    "int": 1,
+    "wis": 9,
+    "cha": 3
   },
   "senses": {
-    "es": "Vista ciega 18 m; Percepción pasiva 9",
+    "es": "Visión ciega 18 m; Percepción pasiva 9",
     "en": "Blindsight 60 ft.; Passive Perception 9"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
   "challengeRating": "3",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El escorpión realiza dos ataques con sus pinzas y uno con su aguijón.",
+        "en": "The scorpion makes two Claw attacks and one Sting attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón",
+        "en": "Sting"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño perforante más 11 (2d10) de daño de veneno.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage plus 11 (2d10) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Pinza",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 13 para escapar) por una de las dos pinzas.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 13) from one of two claws."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.359). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.359). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

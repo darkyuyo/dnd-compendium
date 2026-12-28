@@ -43,5 +43,8 @@ To drop one, remove it from the spec and delete its JPEG, then run `manifest.py`
 - **PHB subclasses**: `phb_captions.py` matches the "Subclase de …" caption printed
   on each picture; a few were set by hand.
 
+The monsters added later (173 from the book, many from the SRD, and the Ravenloft
+Darklords) have no crop yet.
+
 Every crop was checked on a contact sheet. Bad or doubtful ones were left out
 rather than kept.

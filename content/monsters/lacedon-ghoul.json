@@ -1,0 +1,101 @@
+{
+  "id": "monster-lacedon-ghoul",
+  "slug": "lacedon-ghoul",
+  "name": {
+    "es": "Gul lacedón",
+    "en": "Lacedon Ghoul"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "22 (5d8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 15,
+    "con": 10,
+    "int": 7,
+    "wis": 10,
+    "cha": 6
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gul realiza dos ataques de mordisco gélido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco gélido",
+        "en": "Icy Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 9 (2d6 + 2) de daño de frío, y la velocidad del objetivo se reduce 1,5 m hasta el principio del siguiente turno del gul.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño cortante. Si el objetivo es una criatura que no sea un muerto viviente ni un elfo, sufrirá el siguiente efecto. Tirada de salvación de Constitución: CD 10. Fallo: el objetivo tendrá el estado de paralizado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Acometida acuática",
+        "en": "Watery Rush"
+      },
+      "description": {
+        "es": "Mientras esté bajo el agua, el gul se mueve hasta la mitad de su velocidad nadando sin provocar ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

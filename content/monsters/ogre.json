@@ -1,0 +1,76 @@
+{
+  "id": "monster-ogre",
+  "slug": "ogre",
+  "name": {
+    "es": "Ogro",
+    "en": "Ogre"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 11,
+  "hitPoints": "68 (8d10 + 24)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 8,
+    "con": 16,
+    "int": 5,
+    "wis": 7,
+    "cha": 7
+  },
+  "gear": {
+    "es": "Garrote grande, jabalinas (3)",
+    "en": "Greatclub, Javelins (3)"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 8",
+    "en": "Darkvision 60 ft.; Passive Perception 8"
+  },
+  "languages": {
+    "es": "Común, gigante",
+    "en": "Common, Giant"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Garrote grande",
+        "en": "Greatclub"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño contundente.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina",
+        "en": "Javelin"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 9/36 m a distancia. Acierto: 11 (2d6 + 4) de daño perforante.",
+        "en": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 30/120 ft. Hit: 11 (2d6 + 4) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

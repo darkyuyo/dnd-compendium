@@ -1,0 +1,66 @@
+{
+  "id": "monster-grimlock",
+  "slug": "grimlock",
+  "name": {
+    "es": "Grimlock",
+    "en": "Grimlock"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 11,
+  "hitPoints": "11 (2d8 + 2)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 12,
+    "con": 12,
+    "int": 9,
+    "wis": 8,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Atletismo +5, Percepción +3, Sigilo +5",
+    "en": "Athletics +5, Perception +3, Stealth +5"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 13",
+    "en": "Blindsight 30 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Garrote óseo",
+        "en": "Bone Cudgel"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño contundente más 2 (1d4) de daño psíquico.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

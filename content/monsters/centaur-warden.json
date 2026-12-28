@@ -1,0 +1,111 @@
+{
+  "id": "monster-centaur-warden",
+  "slug": "centaur-warden",
+  "name": {
+    "es": "Centauro guardián",
+    "en": "Centaur Warden"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 16,
+  "hitPoints": "105 (14d10 + 28)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 14,
+    "int": 9,
+    "wis": 18,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Con +5, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +7, Naturaleza +5, Percepción +7",
+    "en": ""
+  },
+  "languages": {
+    "es": "Druídico, élfico, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El centauro realiza dos ataques con cualquier combinación de bastón del bosque y rayo de sol.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón del bosque",
+        "en": "Forest Staff"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño contundente más 14 (4d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo de sol",
+        "en": "Sun Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 27 m. Acierto: 14 (3d6 + 4) de daño radiante, y el objetivo tendrá el estado de cegado hasta el principio del siguiente turno del centauro.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El centauro lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: saber druídico, hablar con los animales",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Rastro enmarañador (recarga 5–6)",
+        "en": "Entangling Trail (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El centauro se mueve hasta su velocidad sin provocar ataques de oportunidad. Cada criatura a 1,5 m o menos de él mientras se mueve es objetivo una vez del siguiente efecto. Tirada de salvación de Fuerza: CD 15. Fallo: 11 (2d6 + 4) de daño contundente y el objetivo tendrá el estado de apresado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

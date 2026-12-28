@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Enorme",
-    "en": "Medium"
+    "en": "Huge"
   },
   "type": {
     "es": "Bestia",
@@ -17,42 +17,81 @@
     "es": "Sin alineamiento",
     "en": "Unaligned"
   },
-  "armorClass": 15,
+  "armorClass": 14,
   "hitPoints": "85 (9d12 + 27)",
+  "initiative": "−1 (9)",
   "speed": {
-    "es": "9 m, nadar 9 m",
-    "en": "30 ft., Swim 30 ft."
+    "es": "9 m, nadar 15 m",
+    "en": "30 ft., Swim 50 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
+    "str": 21,
+    "dex": 9,
+    "con": 17,
+    "int": 2,
     "wis": 10,
-    "cha": 10
+    "cha": 7
   },
   "skills": {
-    "es": "Sigilo +3",
-    "en": "Stealth +3"
+    "es": "Sigilo +5",
+    "en": "Stealth +5"
   },
   "senses": {
-    "es": "Vista ciega 9 m; Percepción pasiva 9",
-    "en": "Blindsight 30 ft.; Passive Perception 9"
+    "es": "Percepción pasiva 10",
+    "en": "Passive Perception 10"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
   "challengeRating": "5",
-  "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aguantar la respiración",
+        "en": "Hold Breath"
+      },
+      "description": {
+        "es": "El cocodrilo puede aguantar la respiración durante 1 hora.",
+        "en": "The crocodile can hold its breath for 1 hour."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El cocodrilo realiza un ataque de mordisco y uno con su cola.",
+        "en": "The crocodile makes one Bite attack and one Tail attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Cola",
+        "en": "Tail"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Acierto: 18 (3d8 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +8, reach 10 ft. Hit: 18 (3d8 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 21 (3d10 + 5) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 15 para escapar). Mientras esté agarrada, tendrá el estado de apresada y no podrá ser objetivo de la cola del cocodrilo.",
+        "en": "Melee Attack Roll: +8, reach 5 ft. Hit: 21 (3d10 + 5) Piercing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 15). While Grappled, the target has the Restrained condition and can’t be targeted by the crocodile’s Tail."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.356). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.356). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

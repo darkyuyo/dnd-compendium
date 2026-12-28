@@ -1,0 +1,88 @@
+{
+  "id": "monster-kenku",
+  "slug": "kenku",
+  "name": {
+    "es": "Kenku",
+    "en": "Kenku"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "13 (3d8)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 16,
+    "con": 10,
+    "int": 11,
+    "wis": 10,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Engaño +4, Percepción +2, Sigilo +5",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, primordial (aurano)",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Mimetismo",
+        "en": "Mimicry"
+      },
+      "description": {
+        "es": "El kenku puede imitar cualquier sonido que haya oído, incluidas las voces. Una criatura que los oiga puede darse cuenta de que son imitaciones si supera una prueba de Sabiduría (Perspicacia) CD 14.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Hoja de sombra",
+        "en": "Shadow Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 18 m a distancia. Acierto: 6 (1d6 + 3) de daño necrótico. Acierto o fallo: la hoja vuelve mágicamente a la mano del kenku justo después de un ataque a distancia.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Farol sobrenatural (recarga 4–6)",
+        "en": "Eldritch Lantern (Recharge 4–6)"
+      },
+      "description": {
+        "es": "El kenku lanza fuego feérico usando Inteligencia como aptitud mágica (CD 10 de salvación de conjuros).",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

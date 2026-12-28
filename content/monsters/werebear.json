@@ -1,0 +1,111 @@
+{
+  "id": "monster-werebear",
+  "slug": "werebear",
+  "name": {
+    "es": "Hombre oso",
+    "en": "Werebear"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Monstruosidad (licántropo)",
+    "en": "Monstrosity (Lycanthrope)"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 15,
+  "hitPoints": "135 (18d8 + 54)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, 12 m (solo en forma de oso), trepar 9 m (solo en forma de oso)",
+    "en": "30 ft., 40 ft. (bear form only), Climb 30 ft. (bear form only)"
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 10,
+    "con": 17,
+    "int": 11,
+    "wis": 12,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Percepción +7",
+    "en": "Perception +7"
+  },
+  "gear": {
+    "es": "Hachas de mano (4)",
+    "en": "Handaxes (4)"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 17",
+    "en": "Darkvision 60 ft.; Passive Perception 17"
+  },
+  "languages": {
+    "es": "Común (no puede hablar en forma de oso)",
+    "en": "Common (can’t speak in bear form)"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hombre oso realiza dos ataques de desgarro o con sus hachas de mano en cualquier combinación. Puede sustituir uno de ellos por un ataque de mordisco.",
+        "en": "The werebear makes two attacks, using Handaxe or Rend in any combination. It can replace one attack with a Bite attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro (solo en forma de oso o híbrida)",
+        "en": "Rend (Bear or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño cortante.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 13 (2d8 + 4) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha de mano (solo en forma humanoide o híbrida)",
+        "en": "Handaxe (Humanoid or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 6/18 m a distancia. Acierto: 14 (3d6 + 4) de daño cortante.",
+        "en": "Melee or Ranged Attack Roll: +7, reach 5 ft or range 20/60 ft. Hit: 14 (3d6 + 4) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo en forma de oso o híbrida)",
+        "en": "Bite (Bear or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 17 (2d12 + 4) de daño perforante. Si el objetivo es un humanoide, sufre el siguiente efecto. Tirada de salvación de Constitución: CD 14. Fallo: el objetivo estará maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en vez de ello, se convertirá en un hombre oso controlado por el GM y tendrá 10 puntos de golpe. Éxito: el objetivo será inmune a la maldición de este hombre oso durante 24 horas.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 17 (2d12 + 4) Piercing damage. If the target is a Humanoid, it is subjected to the following effect. Constitution Saving Throw: DC 14. Failure: The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a Werebear under the GM’s control and has 10 Hit Points. Success: The target is immune to this werebear’s curse for 24 hours."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El hombre oso adopta la forma de un híbrido de oso-humanoide Grande o de un oso Grande, o recupera su verdadera forma humanoide. Su perfil, salvo por el tamaño, es el mismo en todas las formas. Cualquier equipo que vista o lleve no se transformará.",
+        "en": "The werebear shape-shifts into a Large bear-humanoid hybrid form or a Large bear, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn’t transformed."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

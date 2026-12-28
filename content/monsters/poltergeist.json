@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Muerto viviente",
@@ -18,37 +18,95 @@
     "en": "Chaotic Neutral"
   },
   "armorClass": 12,
-  "hitPoints": "22 (sd8)",
+  "hitPoints": "22 (5d8)",
+  "initiative": "+2 (12)",
   "speed": {
     "es": "1,5 m, volar 15 m (levitar)",
-    "en": "5 ft., Fly 50 ft. (hover)"
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
+    "str": 1,
+    "dex": 14,
+    "con": 11,
     "int": 10,
     "wis": 10,
-    "cha": 10
+    "cha": 14
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, apresado, cansancio, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": ""
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
-    "en": "Darkvision 60 ft.; Passive Perception 10"
-  },
-  "languages": {
-    "es": "Común plus one other Idioma",
-    "en": "Common plus one other language"
+    "en": ""
   },
   "challengeRating": "2",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Movimiento incorpóreo",
+        "en": "Incorporeal Movement"
+      },
+      "description": {
+        "es": "El poltergeist puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El poltergeist realiza un ataque de golpe con objeto y usa empuje telequinético.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe con objeto",
+        "en": "Object Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +4, alcance 1,5 m o 9 m a distancia. Acierto: 7 (2d4 + 2) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Empuje telequinético",
+        "en": "Telekinetic Thrust"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 12, una criatura que el poltergeist pueda ver a 9 m o menos. Fallo: 9 (2d6 + 2) de daño de fuerza y el objetivo es empujado hasta 9 m en línea recta para alejarlo del poltergeist.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Desvanecerse",
+        "en": "Vanish"
+      },
+      "description": {
+        "es": "El poltergeist se otorga el estado de invisible o pone fin a ese estado sobre sí mismo.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.246). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.246). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

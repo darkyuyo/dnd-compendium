@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano",
-    "en": "Large"
+    "en": "Medium"
   },
   "type": {
     "es": "Bestia",
@@ -17,42 +17,61 @@
     "es": "Sin alineamiento",
     "en": "Unaligned"
   },
-  "armorClass": 10,
-  "hitPoints": "15 (2d10 + 4)",
+  "armorClass": 13,
+  "hitPoints": "4 (1d8)",
+  "initiative": "+3 (13)",
   "speed": {
-    "es": "9 m",
-    "en": "30 ft."
+    "es": "15 m",
+    "en": "50 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 11,
+    "dex": 16,
+    "con": 11,
+    "int": 2,
+    "wis": 14,
+    "cha": 5
   },
   "skills": {
-    "es": "Percepción +5, Sigilo +4",
-    "en": "Perception +5, Stealth +4"
+    "es": "Percepción +4",
+    "en": "Perception +4"
   },
   "senses": {
-    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
-    "en": "Darkvision 60 ft.; Passive Perception 15"
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": "Darkvision 60 ft.; Passive Perception 14"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "?",
+  "challengeRating": "0",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Ágil",
+        "en": "Agile"
+      },
+      "description": {
+        "es": "El ciervo no provoca ataques de oportunidad cuando se mueve para ponerse fuera del alcance de un enemigo.",
+        "en": "The deer doesn’t provoke an Opportunity Attack when it moves out of an enemy’s reach."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Embestir",
+        "en": "Ram"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 2 (1d4) de daño contundente.",
+        "en": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Bludgeoning damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.352). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.352). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

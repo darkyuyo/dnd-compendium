@@ -1,0 +1,94 @@
+{
+  "id": "monster-mummy",
+  "slug": "mummy",
+  "name": {
+    "es": "Momia",
+    "en": "Mummy"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 11,
+  "hitPoints": "58 (9d8 + 18)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "6 m",
+    "en": "20 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 8,
+    "con": 15,
+    "int": 6,
+    "wis": 12,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Sab +3",
+    "en": "Wis +3"
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": "Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": "Darkvision 60 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": "Common plus two other languages"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La momia realiza dos ataques con su puño putrefacto y utiliza su mirada espantosa.",
+        "en": "The mummy makes two Rotting Fist attacks and uses Dreadful Glare."
+      }
+    },
+    {
+      "name": {
+        "es": "Puño putrefacto",
+        "en": "Rotting Fist"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 8 (1d10 + 3) de daño contundente más 10 (3d6) de daño necrótico. Si el objetivo es una criatura, quedará maldita. Mientras el objetivo esté maldito, no podrá recuperar puntos de golpe, sus puntos de golpe máximos no volverán a la normalidad cuando termine un descanso largo y estos se reducirán en 10 (3d6) cada 24 horas. Una criatura morirá y se convertirá en polvo si este ataque reduce sus puntos de golpe a 0.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Bludgeoning damage plus 10 (3d6) Necrotic damage. If the target is a creature, it is cursed. While cursed, the target can’t regain Hit Points, its Hit Point maximum doesn’t return to normal when finishing a Long Rest, and its Hit Point maximum decreases by 10 (3d6) every 24 hours that elapse. A creature dies and turns to dust if reduced to 0 Hit Points by this attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada espantosa",
+        "en": "Dreadful Glare"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 11, una criatura que la momia pueda ver a 18 m o menos. Fallo: el objetivo tendrá el estado de asustado hasta el final del siguiente turno de la momia. Éxito: el objetivo será inmune a la mirada espantosa de esta momia durante 24 horas.",
+        "en": "Wisdom Saving Throw: DC 11, one creature the mummy can see within 60 feet. Failure: The target has the Frightened condition until the end of the mummy’s next turn. Success: The target is immune to this mummy’s Dreadful Glare for 24 hours."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

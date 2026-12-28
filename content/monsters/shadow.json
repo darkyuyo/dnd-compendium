@@ -1,0 +1,110 @@
+{
+  "id": "monster-shadow",
+  "slug": "shadow",
+  "name": {
+    "es": "Sombra",
+    "en": "Shadow"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "27 (5d8 + 5)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 14,
+    "con": 13,
+    "int": 6,
+    "wis": 10,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Sigilo +6",
+    "en": "Stealth +6"
+  },
+  "vulnerabilities": {
+    "es": "Radiante",
+    "en": "Radiant"
+  },
+  "resistances": {
+    "es": "Ácido, frío, fuego, relámpago, trueno",
+    "en": "Acid, Cold, Fire, Lightning, Thunder"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, apresado, asustado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+    "en": "Necrotic, Poison; Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Amorfa",
+        "en": "Amorphous"
+      },
+      "description": {
+        "es": "La sombra puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.",
+        "en": "The shadow can move through a space as narrow as 1 inch without expending extra movement to do so."
+      }
+    },
+    {
+      "name": {
+        "es": "Debilidad a la luz solar",
+        "en": "Sunlight Weakness"
+      },
+      "description": {
+        "es": "Bajo la luz del sol, la sombra tiene desventaja en las pruebas con d20.",
+        "en": "While in sunlight, the shadow has Disadvantage on D20 Tests."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Zarpazo debilitador",
+        "en": "Draining Swipe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño necrótico y la puntuación de Fuerza del objetivo se reduce en 1d4. Si su Fuerza se reduce a 0, morirá. Si un humanoide muere a causa de este ataque, una sombra surgirá de su cadáver tras 1d4 horas.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Necrotic damage, and the target’s Strength score decreases by 1d4. The target dies if this reduces that score to 0. If a Humanoid is slain by this attack, a Shadow rises from the corpse 1d4 hours later."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Esconderse en las sombras",
+        "en": "Shadow Stealth"
+      },
+      "description": {
+        "es": "Con luz tenue o en la oscuridad, la sombra realiza la acción de esconderse.",
+        "en": "While in Dim Light or Darkness, the shadow takes the Hide action."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

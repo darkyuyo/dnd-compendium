@@ -7,52 +7,81 @@
   },
   "size": {
     "es": "Enorme",
-    "en": "Medium"
+    "en": "Huge"
   },
   "type": {
     "es": "Bestia",
-    "en": "creature"
+    "en": "Beast"
   },
   "alignment": {
     "es": "Sin alineamiento",
-    "en": "it has the Prone condition"
+    "en": "Unaligned"
   },
-  "armorClass": 12,
-  "hitPoints": "3 (rd6)",
+  "armorClass": 13,
+  "hitPoints": "126 (11d12 + 55)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "12 m",
-    "en": "40 ft."
+    "es": "15 m",
+    "en": "50 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 24,
+    "dex": 9,
+    "con": 21,
+    "int": 3,
+    "wis": 11,
+    "cha": 6
   },
-  "skills": {
-    "es": "Percepción +5",
-    "en": "Perception +5"
+  "savingThrows": {
+    "es": "Fue +10, Con +8",
+    "en": "Str +10, Con +8"
   },
   "senses": {
-    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
-    "en": "Darkvision 60 ft.; Passive Perception 15"
+    "es": "Percepción pasiva 10",
+    "en": "Passive Perception 10"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "?",
-  "proficiencyBonus": "+2",
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
   "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El mamut realiza dos ataques con sus colmillos.",
+        "en": "The mammoth makes two Gore attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Colmillos",
+        "en": "Gore"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Acierto: 18 (2d10 + 7) de daño perforante. Si el objetivo es una criatura Enorme o más pequeña y el mamut recorre al menos 6 m en línea recta hacia ella justo antes de acertarle, tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +10, reach 10 ft. Hit: 18 (2d10 + 7) Piercing damage. If the target is a Huge or smaller creature and the mammoth moved 20+ feet straight toward it immediately before the hit, the target has the Prone condition."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Arrollar",
+        "en": "Trample"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 18, una criatura a 1,5 m o menos que tenga el estado de derribada. Fallo: 29 (4d10 + 7) de daño contundente. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 18, one creature within 5 feet that has the Prone condition. Failure: 29 (4d10 + 7) Bludgeoning damage. Success: Half damage."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.365). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.365). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

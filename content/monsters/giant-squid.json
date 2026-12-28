@@ -11,48 +11,102 @@
   },
   "type": {
     "es": "Bestia",
-    "en": "creature"
+    "en": "Beast"
   },
   "alignment": {
     "es": "Sin alineamiento",
-    "en": "it has the Grappled condition"
+    "en": "Unaligned"
   },
   "armorClass": 12,
-  "hitPoints": "120 (16d12 + '16)",
+  "hitPoints": "120 (16d12 + 16)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "5 tt;;l:^T to t'",
-    "en": "5 tt;;l:^T to t'"
+    "es": "1,5 m, nadar 24 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 15,
-    "dex": 13,
-    "con": 13,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 23,
+    "dex": 14,
+    "con": 12,
+    "int": 5,
+    "wis": 11,
+    "cha": 4
+  },
+  "savingThrows": {
+    "es": "Fue +9, Des +5",
+    "en": ""
   },
   "skills": {
     "es": "Percepción +6",
-    "en": "Perception +6"
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
   },
   "senses": {
     "es": "Visión en la oscuridad 36 m; Percepción pasiva 16",
-    "en": "Darkvision 120 ft.; Passive Perception 16"
+    "en": ""
   },
-  "languages": {
-    "es": "None",
-    "en": "None"
-  },
-  "challengeRating": "5",
+  "challengeRating": "6",
   "proficiencyBonus": "+3",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Respirar en el agua",
+        "en": "Water Breathing"
+      },
+      "description": {
+        "es": "El calamar solo puede respirar bajo el agua.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El calamar realiza un ataque de mordisco y uno de tentáculo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 28 (4d10 + 6) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": "Tentacle"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 4,5 m. Acierto: 19 (3d8 + 6) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, tendrá el estado de agarrada (CD 16 para escapar) por uno de dos tentáculos, y el calamar puede tirar de ella hasta 3 m en línea recta hacia sí.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Nube de tinta (1/día)",
+        "en": "Ink Cloud (1/Day)"
+      },
+      "description": {
+        "es": "Detonante: el calamar recibe daño mientras está bajo el agua. Respuesta: el calamar suelta tinta que llena un cubo de 4,5 m centrado en él y se mueve hasta su velocidad nadando. La zona del cubo es de visibilidad muy reducida durante 1 minuto o hasta que una corriente fuerte o un efecto similar disperse la tinta.",
+        "en": ""
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.360). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.360). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

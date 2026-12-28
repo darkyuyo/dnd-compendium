@@ -1,0 +1,81 @@
+{
+  "id": "monster-cat",
+  "slug": "cat",
+  "name": {
+    "es": "Gato",
+    "en": "Cat"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 12,
+  "hitPoints": "2 (1d4)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "12 m, trepar 12 m",
+    "en": "40 ft., Climb 40 ft."
+  },
+  "abilityScores": {
+    "str": 3,
+    "dex": 15,
+    "con": 10,
+    "int": 3,
+    "wis": 12,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Des +4",
+    "en": "Dex +4"
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +4",
+    "en": "Perception +3, Stealth +4"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": "Darkvision 60 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Saltador",
+        "en": "Jumper"
+      },
+      "description": {
+        "es": "La distancia de salto del gato se determina usando su Destreza en vez de su Fuerza.",
+        "en": "The cat’s jump distance is determined using its Dexterity rather than its Strength."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Arañazo",
+        "en": "Scratch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 1 de daño cortante.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 1 Slashing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "monster-rakshasa",
+  "slug": "rakshasa",
+  "name": {
+    "es": "Rakshasa",
+    "en": "Rakshasa"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "221 (26d8 + 104)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 17,
+    "con": 18,
+    "int": 13,
+    "wis": 16,
+    "cha": 20
+  },
+  "skills": {
+    "es": "Engaño +10, Percepción +8, Perspicacia +8",
+    "en": "Deception +10, Insight +8, Perception +8"
+  },
+  "vulnerabilities": {
+    "es": "Daño perforante de armas empuñadas por criaturas bajo el efecto de un conjuro bendición",
+    "en": "Piercing damage from weapons wielded by creatures under the effect of a Bless spell"
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": "Charmed, Frightened"
+  },
+  "senses": {
+    "es": "Visión verdadera 18 m; Percepción pasiva 18",
+    "en": "Truesight 60 ft.; Passive Perception 18"
+  },
+  "languages": {
+    "es": "Común, infernal",
+    "en": "Common, Infernal"
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación infernal",
+        "en": "Fiendish Restoration"
+      },
+      "description": {
+        "es": "Si el rakshasa muere fuera de los Nueve Infiernos, su cuerpo se convierte en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.",
+        "en": "If the rakshasa dies outside the Nine Hells, its body turns to ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica superior",
+        "en": "Greater Magic Resistance"
+      },
+      "description": {
+        "es": "El rakshasa supera automáticamente las tiradas de salvación contra conjuros y otros efectos mágicos, y las tiradas de ataque de conjuros contra él fallan automáticamente. Sin el permiso del rakshasa, ningún conjuro puede observarlo desde lejos ni detectar sus pensamientos, tipo de criatura o alineamiento.",
+        "en": "The rakshasa automatically succeeds on saving throws against spells and other magical effects, and the attack rolls of spells automatically miss it. Without the rakshasa’s permission, no spell can observe the rakshasa remotely or detect its thoughts, creature type, or alignment."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El rakshasa realiza tres ataques con su toque maldito.",
+        "en": "The rakshasa makes three Cursed Touch attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Toque maldito",
+        "en": "Cursed Touch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 1,5 m. Acierto: 12 (2d6 + 5) de daño cortante más 19 (3d12) de daño necrótico. Si el objetivo es una criatura, quedará maldita. Mientras esté maldita, la criatura no obtendrá beneficio alguno por finalizar un descanso corto o largo.",
+        "en": "Melee Attack Roll: +10, reach 5 ft. Hit: 12 (2d6 + 5) Slashing damage plus 19 (3d12) Necrotic damage. If the target is a creature, it is cursed. While cursed, the target gains no benefit from finishing a Short or Long Rest."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El rakshasa lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: detectar magia, detectar pensamientos, disfrazarse, ilusión menor, mano de mago\n1/día cada uno: desplazamiento entre planos, imagen mayor, invisibilidad, volar",
+        "en": "The rakshasa casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 18):\nAt Will: Detect Magic, Detect Thoughts, Disguise Self, Mage Hand, Minor Illusion\n1/Day Each: Fly, Invisibility, Major Image, Plane Shift"
+      }
+    },
+    {
+      "name": {
+        "es": "Orden siniestra (recarga 5–6)",
+        "en": "Baleful Command (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 18, todos los enemigos en una emanación de 9 m que se origina en el rakshasa. Fallo: 28 (8d6) de daño psíquico y el objetivo tendrá los estados de asustado e incapacitado hasta el principio del siguiente turno del rakshasa.",
+        "en": "Wisdom Saving Throw: DC 18, each enemy in a 30-foot Emanation originating from the rakshasa. Failure: 28 (8d6) Psychic damage, and the target has the Frightened and Incapacitated conditions until the start of the rakshasa’s next turn."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -6,53 +6,181 @@
     "en": "Dracolich"
   },
   "size": {
-    "es": "Enorme o Gargantuesco",
-    "en": "Medium"
+    "es": "Enorme",
+    "en": "Huge"
   },
   "type": {
     "es": "Muerto viviente",
-    "en": "Unknown"
+    "en": "Undead"
   },
   "alignment": {
     "es": "Legal malvado",
-    "en": "Unaligned"
+    "en": "Lawful Evil"
   },
   "armorClass": 20,
-  "hitPoints": "50",
+  "hitPoints": "225 (18d12 + 108)",
+  "initiative": "+12 (22)",
   "speed": {
-    "es": "9 m",
-    "en": "30 ft."
+    "es": "12 m, excavar 9 m, volar 24 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
+    "str": 25,
     "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 23,
+    "int": 19,
+    "wis": 15,
+    "cha": 21
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +8",
+    "en": ""
   },
   "skills": {
-    "es": "Percepción +.14, Sigilo +6",
-    "en": "Perception +.14, Stealth +6"
+    "es": "Percepción +14, Sigilo +6",
+    "en": ""
   },
-  "senses": {
-    "es": "Vista ciega 18 m, Visión en la oscuridad 36 m;",
-    "en": "Blindsight 60 ft., Darkvision 120 ft.;"
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": ""
   },
   "languages": {
-    "es": "Común, Dracónico",
-    "en": "Common, Draconic"
+    "es": "Común, dracónico",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 24",
+    "en": ""
   },
   "challengeRating": "17",
   "proficiencyBonus": "+6",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El dracoliche puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Supresión de vida",
+        "en": "Life Suppression"
+      },
+      "description": {
+        "es": "Las criaturas a 18 m o menos del dracoliche no pueden recuperar puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El dracoliche tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Gema del alma",
+        "en": "Soul Gem"
+      },
+      "description": {
+        "es": "El dracoliche posee una gema mágica. Si es destruido mientras la gema está en el mismo plano de existencia, obtiene un cuerpo nuevo tras 1d20 días, con todos sus puntos de golpe, y aparece a 1,5 m o menos de ella.\nLa gema es un objeto Diminuto con CA 20, 50 PG e inmunidad al daño necrótico, psíquico y de veneno. Recupera todos sus puntos de golpe al final de cada turno, pero se convierte en polvo si se reducen a 0. Si se destruye, el dracoliche puede crear otra con un ritual de 8 horas que consume una gema y materiales valiosos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dracoliche realiza tres ataques de desgarrar. Puede sustituir un ataque por un uso de su lanzamiento de conjuros para lanzar rayo nauseabundo (versión de nivel 2).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +13, alcance 3 m. Acierto: 18 (2d10 + 7) de daño cortante más 4 (1d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento necrótico (recarga 5–6)",
+        "en": "Necrotic Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 20, todas las criaturas en un cono de 18 m. Fallo: 52 (8d12) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dracoliche lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 19, +11 a acertar con ataques de conjuro):\nA voluntad: detectar magia, rayo nauseabundo (versión de nivel 2)\n1/día cada uno: crear muerto viviente (versión de nivel 8), dedo de la muerte",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.102). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.102). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dracoliche puede emplear un uso para llevar a cabo una de las siguientes acciones. El dracoliche recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dracoliche se mueve hasta la mitad de su velocidad y realiza un ataque de desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia aterradora",
+        "en": "Terrifying Presence"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 19, todas las criaturas en una emanación de 9 m que se origina en el dracoliche. Fallo: 11 (2d10) de daño psíquico y el objetivo tendrá el estado de asustado hasta el final de su siguiente turno. Fallo o éxito: El dracoliche no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo nauseabundo",
+        "en": "Sickening Ray"
+      },
+      "description": {
+        "es": "El dracoliche utiliza su lanzamiento de conjuros para lanzar rayo nauseabundo (versión de nivel 2). El dracoliche no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
   "source": "mm"
 }

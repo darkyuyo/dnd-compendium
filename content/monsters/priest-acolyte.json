@@ -1,0 +1,101 @@
+{
+  "id": "monster-priest-acolyte",
+  "slug": "priest-acolyte",
+  "name": {
+    "es": "Sacerdote acólito",
+    "en": "Priest Acolyte"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide (clérigo)",
+    "en": "Humanoid (Cleric)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "11 (2d8 + 2)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 10,
+    "con": 12,
+    "int": 10,
+    "wis": 14,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Medicina +4, Religión +2",
+    "en": "Medicine +4, Religion +2"
+  },
+  "gear": {
+    "es": "Camisa de malla, maza, símbolo sagrado",
+    "en": "Chain Shirt, Holy Symbol, Mace"
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": "Passive Perception 12"
+  },
+  "languages": {
+    "es": "Común",
+    "en": "Common"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Maza",
+        "en": "Mace"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño contundente más 2 (1d4) de daño radiante.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage plus 2 (1d4) Radiant damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Llama radiante",
+        "en": "Radiant Flame"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 18 m. Acierto: 7 (2d6) de daño radiante.",
+        "en": "Ranged Attack Roll: +4, range 60 ft. Hit: 7 (2d6) Radiant damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El sacerdote lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica:\nA voluntad: luz, taumaturgia",
+        "en": "The priest casts one of the following spells, using Wisdom as the spellcasting ability:\nAt Will: Light, Thaumaturgy"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Auxilio divino (1/día)",
+        "en": "Divine Aid (1/Day)"
+      },
+      "description": {
+        "es": "El sacerdote lanza bendición, palabra de curación o santuario usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The priest casts Bless, Healing Word, or Sanctuary, using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

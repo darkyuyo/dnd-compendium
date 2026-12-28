@@ -1,0 +1,101 @@
+{
+  "id": "monster-air-elemental",
+  "slug": "air-elemental",
+  "name": {
+    "es": "Elemental de aire",
+    "en": "Air Elemental"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "90 (12d10 + 24)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "3 m, volar 27 m (levitar)",
+    "en": "10 ft., Fly 90 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 20,
+    "con": 14,
+    "int": 6,
+    "wis": 10,
+    "cha": 6
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante, relámpago",
+    "en": "Bludgeoning, Lightning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Trueno, veneno; agarrado, apresado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+    "en": "Poison, Thunder; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Primordial (aurano)",
+    "en": "Primordial (Auran)"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma de aire",
+        "en": "Air Form"
+      },
+      "description": {
+        "es": "El elemental puede entrar en el espacio de una criatura y detenerse allí. Puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.",
+        "en": "The elemental can enter a creature’s space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El elemental realiza dos ataques con su golpe atronador.",
+        "en": "The elemental makes two Thunderous Slam attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe atronador",
+        "en": "Thunderous Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Acierto: 14 (2d8 + 5) de daño de trueno.",
+        "en": "Melee Attack Roll: +8, reach 10 ft. Hit: 14 (2d8 + 5) Thunder damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Torbellino (recarga 4–6)",
+        "en": "Whirlwind (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 13, una criatura Mediana o más pequeña en el espacio del elemental. Fallo: 24 (4d10 +2) de daño de trueno y el objetivo es empujado hasta 6 m respecto al elemental en línea recta y tiene el estado de derribado. Éxito: solo la mitad del daño.",
+        "en": "Strength Saving Throw: DC 13, one Medium or smaller creature in the elemental’s space. Failure: 24 (4d10 + 2) Thunder damage, and the target is pushed up to 20 feet straight away from the elemental and has the Prone condition. Success: Half damage only."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

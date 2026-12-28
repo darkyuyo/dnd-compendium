@@ -1,0 +1,102 @@
+{
+  "id": "monster-mimic",
+  "slug": "mimic",
+  "name": {
+    "es": "Mimeto",
+    "en": "Mimic"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 12,
+  "hitPoints": "58 (9d8 + 18)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "6 m",
+    "en": "20 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 12,
+    "con": 15,
+    "int": 5,
+    "wis": 13,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Sigilo +5",
+    "en": "Stealth +5"
+  },
+  "immunities": {
+    "es": "Ácido; derribado",
+    "en": "Acid; Prone"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": "Darkvision 60 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Adhesivo (solo con forma de objeto)",
+        "en": "Adhesive (Object Form Only)"
+      },
+      "description": {
+        "es": "El mimeto se adhiere a cualquiera que lo toque. Las criaturas Enormes o más pequeñas a las que se adhiera el mimeto tendrán el estado de agarradas (CD 13 para escapar). Las pruebas de característica para escapar de este agarre tienen desventaja.",
+        "en": "The mimic adheres to anything that touches it. A Huge or smaller creature adhered to the mimic has the Grappled condition (escape DC 13). Ability checks made to escape this grapple have Disadvantage."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5 (con ventaja si el mimeto tiene agarrado al objetivo), alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño perforante o 12 (2d8 + 3) de daño perforante si el mimeto tiene agarrado al objetivo, más 4 (1d8) de daño de ácido.",
+        "en": "Melee Attack Roll: +5 (with Advantage if the target is Grappled by the mimic), reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage—or 12 (2d8 + 3) Piercing damage if the target is Grappled by the mimic—plus 4 (1d8) Acid damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Pseudópodo",
+        "en": "Pseudopod"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño contundente más 4 (1d8) de daño de ácido. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 13 para escapar). Las pruebas de característica para escapar de este agarre tienen desventaja.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Bludgeoning damage plus 4 (1d8) Acid damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 13). Ability checks made to escape this grapple have Disadvantage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El mimeto cambia de forma para parecer un objeto Mediano o Pequeño, pero conservando su perfil, o recupera su auténtica forma de amasijo. Cualquier equipo que vista o lleve no se transformará.",
+        "en": "The mimic shape-shifts to resemble a Medium or Small object while retaining its game statistics, or it returns to its true blob form. Any equipment it is wearing or carrying isn’t transformed."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

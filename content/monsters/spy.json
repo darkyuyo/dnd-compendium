@@ -1,0 +1,91 @@
+{
+  "id": "monster-spy",
+  "slug": "spy",
+  "name": {
+    "es": "Espía",
+    "en": "Spy"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 12,
+  "hitPoints": "27 (6d8)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 15,
+    "con": 10,
+    "int": 12,
+    "wis": 14,
+    "cha": 16
+  },
+  "skills": {
+    "es": "Engaño +5, Investigación +5, Juego de manos +4, Percepción +6, Perspicacia +4, Sigilo +6",
+    "en": "Deception +5, Insight +4, Investigation +5, Perception +6, Sleight of Hand +4, Stealth +6"
+  },
+  "gear": {
+    "es": "Ballesta de mano, espada corta, herramientas de ladrón",
+    "en": "Hand Crossbow, Shortsword, Thieves’ Tools"
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": "Passive Perception 16"
+  },
+  "languages": {
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": "Shortsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño perforante más 7 (2d6) de daño de veneno.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage plus 7 (2d6) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta de mano",
+        "en": "Hand Crossbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 9/36 m. Acierto: 5 (1d6 + 2) de daño perforante más 7 (2d6) de daño de veneno.",
+        "en": "Ranged Attack Roll: +4, range 30/120 ft. Hit: 5 (1d6 + 2) Piercing damage plus 7 (2d6) Poison damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Acción astuta",
+        "en": "Cunning Action"
+      },
+      "description": {
+        "es": "El espía realiza las acciones de correr, destrabarse o esconderse.",
+        "en": "The spy takes the Dash, Disengage, or Hide action."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

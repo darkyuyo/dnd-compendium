@@ -1,0 +1,77 @@
+{
+  "id": "monster-mule",
+  "slug": "mule",
+  "name": {
+    "es": "Mula",
+    "en": "Mule"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 10,
+  "hitPoints": "11 (2d8 + 2)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 10,
+    "con": 13,
+    "int": 2,
+    "wis": 10,
+    "cha": 5
+  },
+  "savingThrows": {
+    "es": "Fue +4",
+    "en": "Str +4"
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": "Passive Perception 10"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Bestia de carga",
+        "en": "Beast of Burden"
+      },
+      "description": {
+        "es": "La mula se considera de un tamaño mayor para determinar su capacidad de carga.",
+        "en": "The mule counts as one size larger for the purpose of determining its carrying capacity."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cascos",
+        "en": "Hooves"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño contundente.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Bludgeoning damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

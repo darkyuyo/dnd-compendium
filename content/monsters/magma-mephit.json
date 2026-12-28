@@ -17,17 +17,18 @@
     "es": "Neutral malvado",
     "en": "Neutral Evil"
   },
-  "armorClass": 10,
-  "hitPoints": "18 (ad6 + a)",
+  "armorClass": 11,
+  "hitPoints": "18 (4d6 + 4)",
+  "initiative": "+1 (11)",
   "speed": {
     "es": "9 m, volar 9 m",
     "en": "30 ft., Fly 30 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
+    "str": 8,
+    "dex": 12,
+    "con": 12,
+    "int": 7,
     "wis": 10,
     "cha": 10
   },
@@ -35,24 +36,60 @@
     "es": "Sigilo +3",
     "en": "Stealth +3"
   },
+  "vulnerabilities": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "immunities": {
+    "es": "Fuego, veneno; cansancio, envenenado",
+    "en": "Fire, Poison; Exhaustion, Poisoned"
+  },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
     "en": "Darkvision 60 ft.; Passive Perception 10"
   },
   "languages": {
-    "es": "Primordial (l gnan, Terran)",
-    "en": "Primordial (l gnan, Terran)"
+    "es": "Primordial (ígneo, terrano)",
+    "en": "Primordial (Ignan, Terran)"
   },
-  "challengeRating": "112",
+  "challengeRating": "1/2",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Explotar al morir",
+        "en": "Death Burst"
+      },
+      "description": {
+        "es": "El mephit explota cuando muere. Tirada de salvación de Destreza: CD 11, todas las criaturas en una emanación de 1,5 m que se origina en el mephit. Fallo: 7 (2d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": "The mephit explodes when it dies. Dexterity Saving Throw: DC 11, each creature in a 5-foot Emanation originating from the mephit. Failure: 7 (2d6) Fire damage. Success: Half damage."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 3 (1d4 + 1) de daño cortante más 3 (1d6) de daño de fuego.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 3 (1d4 + 1) Slashing damage plus 3 (1d6) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego (recarga 6)",
+        "en": "Fire Breath (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 11, todas las criaturas en un cono de 4,5 m. Fallo: 7 (2d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 11, each creature in a 15-foot Cone. Failure: 7 (2d6) Fire damage. Success: Half damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.207). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.207). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

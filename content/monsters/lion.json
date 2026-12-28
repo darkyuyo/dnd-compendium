@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Grande",
-    "en": "Tiny"
+    "en": "Large"
   },
   "type": {
     "es": "Bestia",
@@ -17,38 +17,91 @@
     "es": "Sin alineamiento",
     "en": "Unaligned"
   },
-  "armorClass": 10,
-  "hitPoints": "2 (rd4)",
+  "armorClass": 12,
+  "hitPoints": "22 (4d10)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "6 m, escalar 6 m",
-    "en": "20 ft., Climb 20 ft."
+    "es": "15 m",
+    "en": "50 ft."
   },
   "abilityScores": {
-    "str": 2,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 17,
+    "dex": 15,
+    "con": 11,
+    "int": 3,
+    "wis": 12,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +4",
+    "en": "Perception +3, Stealth +4"
   },
   "senses": {
-    "es": "Visión en la oscuridad 9 m; Percepción pasiva 9",
-    "en": "Darkvision 30 ft.; Passive Perception 9"
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": "Darkvision 60 ft.; Passive Perception 13"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "0",
+  "challengeRating": "1",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El león tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del león se encuentra a 1,5 m o menos de la criatura y no tiene el estado de incapacitado.",
+        "en": "The lion has Advantage on an attack roll against a creature if at least one of the lion’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition."
+      }
+    },
+    {
+      "name": {
+        "es": "Saltar con carrera",
+        "en": "Running Leap"
+      },
+      "description": {
+        "es": "Si se ha movido al menos 3 m justo antes, el león puede realizar un salto de longitud de hasta 7,5 m.",
+        "en": "With a 10-foot running start, the lion can Long Jump up to 25 feet."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El león realiza dos ataques de desgarro. Puede sustituir un ataque por un rugido.",
+        "en": "The lion makes two Rend attacks. It can replace one attack with a use of Roar."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Rugido",
+        "en": "Roar"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 11, una criatura a 4,5 m o menos. Fallo: el objetivo tendrá el estado de asustado hasta el principio del siguiente turno del león.",
+        "en": "Wisdom Saving Throw: DC 11, one creature within 15 feet. Failure: The target has the Frightened condition until the start of the lion’s next turn."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.364). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.364). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

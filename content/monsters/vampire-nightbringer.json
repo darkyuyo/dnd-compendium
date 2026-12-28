@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Muerto viviente",
@@ -17,42 +17,100 @@
     "es": "Neutral malvado",
     "en": "Neutral Evil"
   },
-  "armorClass": 10,
-  "hitPoints": "142 (19d8 + s7)",
+  "armorClass": 16,
+  "hitPoints": "142 (19d8 + 57)",
+  "initiative": "+4 (14)",
   "speed": {
-    "es": "9 m",
-    "en": "30 ft."
+    "es": "9 m, volar 9 m (levitar)",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 16,
+    "dex": 18,
+    "con": 16,
+    "int": 13,
+    "wis": 14,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +7, Sab +5",
+    "en": ""
   },
   "skills": {
     "es": "Percepción +5, Sigilo +7",
-    "en": "Perception +5, Stealth +7"
+    "en": ""
   },
-  "senses": {
-    "es": "Visión en la oscuridad .36 m; Percepción pasiva 15",
-    "en": "Darkvision .120 ft.; Passive Perception 15"
+  "immunities": {
+    "es": "Frío, necrótico; asustado, cansancio, hechizado",
+    "en": ""
   },
   "languages": {
-    "es": "Común plus one other Idioma",
-    "en": "Common plus one other language"
+    "es": "Común y otro idioma",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 15",
+    "en": ""
   },
   "challengeRating": "8",
   "proficiencyBonus": "+3",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Hipersensibilidad a la luz solar",
+        "en": "Sunlight Hypersensitivity"
+      },
+      "description": {
+        "es": "El vampiro recibe 10 de daño radiante si empieza su turno a la luz del sol. Mientras esté a la luz del sol, tiene desventaja en las tiradas de ataque y las pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El vampiro realiza un ataque de golpe de sombra y uno de mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño perforante más 10 (3d6) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico sufrido, y el vampiro recupera la misma cantidad de puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe de sombra",
+        "en": "Shadow Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño cortante más 14 (4d6) de daño de frío.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Sigilo en las sombras",
+        "en": "Shadow Stealth"
+      },
+      "description": {
+        "es": "Si está en luz tenue u oscuridad, el vampiro lleva a cabo la acción de Esconderse.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.316). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.316). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

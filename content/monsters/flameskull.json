@@ -1,0 +1,121 @@
+{
+  "id": "monster-flameskull",
+  "slug": "flameskull",
+  "name": {
+    "es": "Cráneo llameante",
+    "en": "Flameskull"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "40 (9d4 + 18)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "1,5 m, volar 12 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 17,
+    "con": 14,
+    "int": 16,
+    "wis": 10,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Conocimiento arcano +5, Percepción +2",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego, necrótico, veneno; asustado, cansancio, derribado, envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Iluminación",
+        "en": "Illumination"
+      },
+      "description": {
+        "es": "El cráneo emite luz brillante en un radio de 4,5 m y luz tenue 4,5 m más allá.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El cráneo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Recuperación de muerto viviente",
+        "en": "Undead Restoration"
+      },
+      "description": {
+        "es": "Si el cráneo es destruido, recupera todos sus puntos de golpe tras 1 hora, a menos que se rocíen sus restos con agua bendita o se lance sobre ellos el conjuro disipar el bien y el mal.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El cráneo realiza dos ataques de rayo de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo de fuego",
+        "en": "Fire Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 18 m a distancia. Acierto: 13 (3d6 + 3) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El cráneo lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: mano de mago\n2/día: proyectil mágico (versión de nivel 2)\n1/día: bola de fuego",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

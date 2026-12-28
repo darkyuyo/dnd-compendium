@@ -1,0 +1,182 @@
+{
+  "id": "monster-viktra-mordenheim",
+  "slug": "viktra-mordenheim",
+  "name": {
+    "es": "Viktra Mordenheim",
+    "en": "Viktra Mordenheim"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Legal malvada",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "123 (19d8 + 38)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 16,
+    "con": 15,
+    "int": 21,
+    "wis": 10,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Con +5, Car +3",
+    "en": "Con +5, Cha +3"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +8, Investigación +8, Medicina +6",
+    "en": "Arcana +8, Investigation +8, Medicine +6"
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado",
+    "en": "Studded Leather Armor"
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": "Passive Perception 10"
+  },
+  "languages": {
+    "es": "Común, dracónico, élfico, enano, goblin, mediano",
+    "en": "Common, Draconic, Dwarvish, Elvish, Goblin, Halfling"
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Reforzar inventos",
+        "en": "Bolster Inventions"
+      },
+      "description": {
+        "es": "Al final de cada uno de los turnos de Viktra, cada uno de sus aliados Autómatas en una emanación de 1,5 m que se origine en ella obtiene 5 puntos de golpe temporales. Este atributo no funciona si Viktra tiene el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Viktra muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Lamordia.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Viktra falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Viktra realiza dos ataques de Vara de relámpagos. Puede sustituir uno de ellos por un uso de Jeringa.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vara de relámpagos",
+        "en": "Lightning Rod"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 27 m. Impacto: 12 (2d8 + 3) de daño de relámpago, y el objetivo no puede llevar a cabo reacciones hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jeringa",
+        "en": "Syringe"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 16, una criatura que Viktra pueda ver a 1,5 m o menos. Fallo: el objetivo tiene el estado de envenenado durante 1 minuto. Mientras esté envenenado de este modo, sufre uno de los siguientes efectos, a elección de Viktra. El objetivo repite la tirada de salvación al final de cada uno de sus turnos y se libra del efecto si tiene éxito. Tras 1 minuto, tiene éxito automáticamente.\n\nSuero corrosivo. El objetivo sufre 10 (4d4) de daño de ácido al comienzo de cada uno de sus turnos y su velocidad se reduce en 3 m.\nSuero letal. El objetivo sufre 11 (2d10) de daño necrótico al comienzo de cada uno de sus turnos y no puede recuperar puntos de golpe.\nSuero psicotrópico. El objetivo sufre 10 (3d6) de daño psíquico al comienzo de cada uno de sus turnos y tiene desventaja en las tiradas de salvación para mantener la concentración.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Activar autómatas (1/día)",
+        "en": "Activate Constructs (1/Day)"
+      },
+      "description": {
+        "es": "Viktra lanza animar objetos usando la Inteligencia como aptitud mágica.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Desviar ataque",
+        "en": "Redirect Attack"
+      },
+      "description": {
+        "es": "Desencadenante: una criatura que Viktra puede ver realiza una tirada de ataque contra ella. Respuesta: Viktra elige a un aliado Pequeño o Mediano a 1,5 m o menos. Ambos intercambian sus posiciones y el aliado pasa a ser el objetivo del ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Viktra puede emplear un uso para llevar a cabo una de las siguientes acciones. Viktra recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga",
+        "en": "Shocking Prod"
+      },
+      "description": {
+        "es": "Viktra se mueve hasta la mitad de su velocidad y realiza un ataque de Vara de relámpagos. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Explosión estática",
+        "en": "Static Explosion"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 16, cada criatura en una esfera de 3 m de radio centrada en un punto que Viktra pueda ver a 27 m o menos. Fallo: 5 (2d4) de daño de relámpago. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Genio de la anatomía que venció a la muerte una sola vez: con el Corazón Inquebrantable devolvió la vida a su amada Elise, a la que perdió ese mismo día. Desde Schloss Mordenheim intenta repetir el logro o recuperarla, y fracasa siempre.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

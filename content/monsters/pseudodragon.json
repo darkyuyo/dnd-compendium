@@ -1,0 +1,97 @@
+{
+  "id": "monster-pseudodragon",
+  "slug": "pseudodragon",
+  "name": {
+    "es": "Pseudodragón",
+    "en": "Pseudodragon"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 14,
+  "hitPoints": "10 (3d4 + 3)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "4,5 m, volar 18 m",
+    "en": "15 ft., Fly 60 ft."
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 15,
+    "con": 13,
+    "int": 10,
+    "wis": 12,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +4",
+    "en": "Perception +5, Stealth +4"
+  },
+  "senses": {
+    "es": "Visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": "Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 15"
+  },
+  "languages": {
+    "es": "Entiende común y dracónico, pero no puede hablar",
+    "en": "Understands Common and Draconic but can’t speak"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El pseudodragón tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The pseudodragon has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El pseudodragón realiza dos ataques de mordisco.",
+        "en": "The pseudodragon makes two Bite attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño perforante.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón",
+        "en": "Sting"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 12, una criatura que el pseudodragón pueda ver a 1,5 m o menos. Fallo: 5 (2d4) de daño de veneno y el objetivo tendrá el estado de envenenado durante 1 hora. Fallo por 5 o más: mientras esté envenenado, el objetivo también tendrá el estado de inconsciente, que terminará antes si recibe daño o una criatura a 1,5 m o menos de él utiliza una acción para despertarlo.",
+        "en": "Constitution Saving Throw: DC 12, one creature the pseudodragon can see within 5 feet. Failure: 5 (2d4) Poison damage, and the target has the Poisoned condition for 1 hour. Failure by 5 or More: While Poisoned, the target also has the Unconscious condition, which ends early if the target takes damage or a creature within 5 feet of it takes an action to wake it."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

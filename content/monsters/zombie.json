@@ -1,0 +1,81 @@
+{
+  "id": "monster-zombie",
+  "slug": "zombie",
+  "name": {
+    "es": "Zombi",
+    "en": "Zombie"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 8,
+  "hitPoints": "15 (2d8 + 6)",
+  "initiative": "−2 (8)",
+  "speed": {
+    "es": "6 m",
+    "en": "20 ft."
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 6,
+    "con": 16,
+    "int": 3,
+    "wis": 6,
+    "cha": 5
+  },
+  "savingThrows": {
+    "es": "Sab +0",
+    "en": "Wis +0"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado",
+    "en": "Poison; Exhaustion, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 8",
+    "en": "Darkvision 60 ft.; Passive Perception 8"
+  },
+  "languages": {
+    "es": "Entiende común y otro idioma, pero no puede hablar",
+    "en": "Understands Common plus one other language but can’t speak"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Fortaleza de muerto viviente",
+        "en": "Undead Fortitude"
+      },
+      "description": {
+        "es": "Si el daño reduce a 0 los puntos de golpe del zombi, hará una tirada de salvación de Constitución (CD 5 más el daño sufrido), siempre que el daño no sea radiante o proceda de un crítico. Si la supera, el zombi se queda con 1 punto de golpe.",
+        "en": "If damage reduces the zombie to 0 Hit Points, it makes a Constitution saving throw (DC 5 plus the damage taken) unless the damage is Radiant or from a Critical Hit. On a successful save, the zombie drops to 1 Hit Point instead."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 5 (1d8 + 1) de daño contundente.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Bludgeoning damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

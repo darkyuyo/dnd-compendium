@@ -2,12 +2,12 @@
   "id": "monster-guard-captain",
   "slug": "guard-captain",
   "name": {
-    "es": "Guardia capitán",
+    "es": "Capitán de la guardia",
     "en": "Guard Captain"
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
@@ -19,25 +19,30 @@
   },
   "armorClass": 18,
   "hitPoints": "75 (10d8 + 30)",
+  "initiative": "+4 (14)",
   "speed": {
     "es": "9 m",
     "en": "30 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 18,
+    "dex": 14,
+    "con": 16,
+    "int": 12,
+    "wis": 14,
+    "cha": 13
   },
   "skills": {
-    "es": "Percepción +2",
-    "en": "Perception +2"
+    "es": "Atletismo +6, Percepción +4",
+    "en": "Athletics +6, Perception +4"
+  },
+  "gear": {
+    "es": "Coraza, escudo, espada larga, jabalinas (6)",
+    "en": "Breastplate, Javelins (6), Longsword, Shield"
   },
   "senses": {
-    "es": "Percepción pasiva 12",
-    "en": "Passive Perception 12"
+    "es": "Percepción pasiva 14",
+    "en": "Passive Perception 14"
   },
   "languages": {
     "es": "Común",
@@ -46,13 +51,40 @@
   "challengeRating": "4",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El guardia realiza dos ataques con su espada larga o sus jabalinas en cualquier combinación.",
+        "en": "The guard makes two attacks, using Javelin or Longsword in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga",
+        "en": "Longsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 15 (2d10 + 4) de daño cortante.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 15 (2d10 + 4) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina",
+        "en": "Javelin"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 9/36 m a distancia. Acierto: 14 (3d6 + 4) de daño perforante.",
+        "en": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 30/120 ft. Hit: 14 (3d6 + 4) Piercing damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.162). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.162). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

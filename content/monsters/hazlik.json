@@ -1,0 +1,186 @@
+{
+  "id": "monster-hazlik",
+  "slug": "hazlik",
+  "name": {
+    "es": "Hazlik",
+    "en": "Hazlik"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano, mago)",
+    "en": "Humanoid (Human, Wizard)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "154 (28d8 + 28)",
+  "initiative": "+13 (23)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 16,
+    "con": 12,
+    "int": 20,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Int +10, Sab +7",
+    "en": "Int +10, Wis +7"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +10, Historia +10, Percepción +7",
+    "en": "Arcana +10, History +10, Perception +7"
+  },
+  "immunities": {
+    "es": "Psíquico; hechizado (con mente en blanco)",
+    "en": "Psychic; Charmed (with Mind Blank)"
+  },
+  "gear": {
+    "es": "Bastón",
+    "en": "Quarterstaff"
+  },
+  "senses": {
+    "es": "Percepción pasiva 17",
+    "en": "Passive Perception 17"
+  },
+  "languages": {
+    "es": "Abisal, común, dracónico, gigante, infernal, infracomún",
+    "en": "Abyssal, Common, Draconic, Giant, Infernal, Undercommon"
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Hazlik muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Hazlan.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Hazlik falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Hazlik tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Hazlik realiza tres ataques de Estallido arcano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido arcano",
+        "en": "Arcane Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +10, alcance 1,5 m o 45 m. Impacto: 21 (3d10 + 5) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Hazlik lanza uno de los siguientes conjuros usando la Inteligencia como aptitud mágica (CD de salvación de conjuros 18):\n\nA voluntad: armadura de mago (incluida en la CA), detectar magia, detectar pensamientos, disfrazarse, invisibilidad, luz, mano de mago, prestidigitación.\n2/día cada uno: relámpago (versión de nivel 5), volar.\n1/día cada uno: cono de frío, escudriñar, mente en blanco (lanzado antes del combate), teletransporte.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Oleada de magia salvaje",
+        "en": "Wild Magic Surge"
+      },
+      "description": {
+        "es": "Hazlik manifiesta una de las siguientes oleadas mágicas contra una criatura que pueda ver a 36 m o menos. Mientras esté maltrecho, manifiesta dos (tira 1d4 y repite la tirada si ya ha usado esa oleada en este turno):\n\n1: Movimiento brumoso. Hazlik puede teletransportar al objetivo hasta 9 m a un espacio sin ocupar que pueda ver, sobre una superficie o un líquido lo bastante grande para sostenerlo.\n2: Plaga ocular. Tirada de salvación de Constitución: CD 18. Fallo: el objetivo tiene el estado de cegado hasta el final de su siguiente turno.\n3: Fogonazo mental. Tirada de salvación de Inteligencia: CD 18. Fallo: 13 (2d12) de daño psíquico, y el objetivo no puede realizar la acción de Magia hasta el final de su siguiente turno.\n4: Implosión. Tirada de salvación de Destreza: CD 18. Fallo: el objetivo sufre 10 (3d6) de daño de fuerza. Fallo o éxito: cada criatura a 1,5 m o menos del objetivo sufre 10 (3d6) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora (3/día)",
+        "en": "Protective Magic (3/Day)"
+      },
+      "description": {
+        "es": "Hazlik lanza contrahechizo o escudo en respuesta al desencadenante del conjuro, con la misma aptitud mágica que Lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Hazlik puede emplear un uso para llevar a cabo una de las siguientes acciones. Hazlik recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe arcano",
+        "en": "Arcane Strike"
+      },
+      "description": {
+        "es": "Hazlik realiza un ataque de Estallido arcano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte arcano",
+        "en": "Arcane Teleport"
+      },
+      "description": {
+        "es": "Hazlik se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver, y cada criatura a 3 m o menos del espacio que abandona sufre 11 (2d10) de daño de fuerza. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Antiguo Mago Rojo de Thay que transformó a su rival y amante en un portal viviente. En Hazlan su magia es inestable y se desvanece, así que roba el trabajo de sus aprendices, duerme lo menos posible y vigila a todos con sus Ojos.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

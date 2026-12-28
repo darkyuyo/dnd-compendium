@@ -1,0 +1,94 @@
+{
+  "id": "monster-ettin",
+  "slug": "ettin",
+  "name": {
+    "es": "Ettin",
+    "en": "Ettin"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "85 (10d10 + 30)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 8,
+    "con": 17,
+    "int": 6,
+    "wis": 10,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Percepción +4",
+    "en": "Perception +4"
+  },
+  "immunities": {
+    "es": "Asustado, aturdido, cegado, ensordecido, hechizado, inconsciente",
+    "en": "Blinded, Charmed, Deafened, Frightened, Stunned, Unconscious"
+  },
+  "gear": {
+    "es": "Hacha de guerra, lucero del alba",
+    "en": "Battleaxe, Morningstar"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": "Darkvision 60 ft.; Passive Perception 14"
+  },
+  "languages": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El ettin realiza un ataque con su hacha de guerra y uno con su lucero del alba.",
+        "en": "The ettin makes one Battleaxe attack and one Morningstar attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha de guerra",
+        "en": "Battleaxe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 14 (2d8 + 5) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 14 (2d8 + 5) Slashing damage. If the target is a Large or smaller creature, it has the Prone condition."
+      }
+    },
+    {
+      "name": {
+        "es": "Lucero del alba",
+        "en": "Morningstar"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 14 (2d8 + 5) de daño perforante y el objetivo tendrá desventaja en la siguiente tirada de ataque que haga antes del final de su siguiente turno.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 14 (2d8 + 5) Piercing damage, and the target has Disadvantage on the next attack roll it makes before the end of its next turn."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

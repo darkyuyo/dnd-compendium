@@ -18,6 +18,7 @@ type NavKey =
   | "species"
   | "backgrounds"
   | "feats"
+  | "ravenloft"
   | "howToPlay"
   | "characterCreation"
   | "undeadWarlock"
@@ -48,6 +49,7 @@ const nav: NavEntry[] = [
       { href: "/species", key: "species" },
       { href: "/backgrounds", key: "backgrounds" },
       { href: "/feats", key: "feats" },
+      { href: "/ravenloft", key: "ravenloft" },
     ],
   },
   {

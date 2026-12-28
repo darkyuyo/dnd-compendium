@@ -1,0 +1,150 @@
+{
+  "id": "monster-planetar",
+  "slug": "planetar",
+  "name": {
+    "es": "Planetar",
+    "en": "Planetar"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Celestial (ángel)",
+    "en": "Celestial (Angel)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 19,
+  "hitPoints": "262 (21d10 + 147)",
+  "initiative": "+10 (20)",
+  "speed": {
+    "es": "12 m, volar 36 m (levitar)",
+    "en": "40 ft., Fly 120 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 20,
+    "con": 24,
+    "int": 19,
+    "wis": 22,
+    "cha": 25
+  },
+  "savingThrows": {
+    "es": "Fue +12, Con +12, Sab +11, Car +12",
+    "en": "Str +12, Con +12, Wis +11, Cha +12"
+  },
+  "skills": {
+    "es": "Percepción +11",
+    "en": "Perception +11"
+  },
+  "resistances": {
+    "es": "Radiante",
+    "en": "Radiant"
+  },
+  "immunities": {
+    "es": "Asustado, cansancio, hechizado",
+    "en": "Charmed, Exhaustion, Frightened"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 21",
+    "en": "Truesight 120 ft.; Passive Perception 21"
+  },
+  "languages": {
+    "es": "Todos; telepatía 36 m",
+    "en": "All; telepathy 120 ft."
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Percepción divina",
+        "en": "Divine Awareness"
+      },
+      "description": {
+        "es": "El planetar reconoce cualquier mentira que escuche.",
+        "en": "The planetar knows if it hears a lie."
+      }
+    },
+    {
+      "name": {
+        "es": "Recuperación exaltada",
+        "en": "Exalted Restoration"
+      },
+      "description": {
+        "es": "Si el planetar muere fuera del Monte Celestia, su cuerpo desaparece, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Monte Celestia.",
+        "en": "If the planetar dies outside Mount Celestia, its body disappears, and it gains a new body instantly, reviving with all its Hit Points somewhere in Mount Celestia."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El planetar tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The planetar has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El planetar realiza tres ataques con su espada radiante o emplea su estallido sagrado dos veces.",
+        "en": "The planetar makes three Radiant Sword attacks or uses Holy Burst twice."
+      }
+    },
+    {
+      "name": {
+        "es": "Espada radiante",
+        "en": "Radiant Sword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 3 m. Acierto: 14 (2d6 + 7) de daño cortante más 18 (4d8) de daño radiante.",
+        "en": "Melee Attack Roll: +12, reach 10 ft. Hit: 14 (2d6 + 7) Slashing damage plus 18 (4d8) Radiant damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido sagrado",
+        "en": "Holy Burst"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 20, todos los enemigos en una esfera de 6 m de radio centrada en un punto que el planetar pueda ver a 36 m o menos. Fallo: 24 (7d6) de daño radiante. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 20, each enemy in a 20-foot-radius Sphere centered on a point the planetar can see within 120 feet. Failure: 24 (7d6) Radiant damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El planetar lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 20):\nA voluntad: detectar el bien y el mal\n1/día cada uno: alzar a los muertos, comunión, controlar el clima, disipar el bien y el mal",
+        "en": "The planetar casts one of the following spells, requiring no Material components and using Charisma as spellcasting ability (spell save DC 20):\nAt Will: Detect Evil and Good\n1/Day Each: Commune, Control Weather, Dispel Evil and Good, Raise Dead"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Auxilio divino (2/día)",
+        "en": "Divine Aid (2/Day)"
+      },
+      "description": {
+        "es": "El planetar lanza curar heridas, invisibilidad, levantar maldición o restablecimiento menor usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The planetar casts Cure Wounds, Invisibility, Lesser Restoration, or Remove Curse, using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

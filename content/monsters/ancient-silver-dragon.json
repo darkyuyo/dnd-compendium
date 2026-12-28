@@ -7,47 +7,160 @@
   },
   "size": {
     "es": "Gargantuesco",
-    "en": "Medium"
+    "en": "Gargantuan"
   },
   "type": {
     "es": "Dragón (metálico)",
-    "en": "Unknown"
+    "en": "Dragon (Metallic)"
   },
   "alignment": {
     "es": "Legal bueno",
-    "en": "Unaligned"
+    "en": "Lawful Good"
   },
-  "armorClass": 10,
-  "hitPoints": "468",
+  "armorClass": 22,
+  "hitPoints": "468 (24d20 + 216)",
+  "initiative": "+14 (24)",
   "speed": {
-    "es": "4ojt;;t]l,l'tt Mo, 'AVL",
-    "en": "4ojt;;t]l,l'tt Mo, 'AVL"
+    "es": "12 m, volar 24 m",
+    "en": "40 ft., Fly 80 ft."
   },
   "abilityScores": {
-    "str": 10,
+    "str": 30,
     "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 29,
+    "int": 18,
+    "wis": 15,
+    "cha": 26
+  },
+  "savingThrows": {
+    "es": "Des +7, Sab +9",
+    "en": "Dex +7, Wis +9"
+  },
+  "skills": {
+    "es": "Historia +11, Percepción +16, Sigilo +7",
+    "en": "History +11, Perception +16, Stealth +7"
+  },
+  "immunities": {
+    "es": "Frío",
+    "en": "Cold"
   },
   "senses": {
-    "es": "—",
-    "en": "—"
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 26",
+    "en": "Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 26"
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Común, dracónico",
+    "en": "Common, Draconic"
   },
-  "challengeRating": "?",
-  "traits": [],
-  "actions": [],
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día o 5/día en la guarida)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the dragon fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de (A) su aliento paralizante o de (B) su lanzamiento de conjuros para lanzar cuchillo de hielo (versión de nivel 2).",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of (A) Paralyzing Breath or (B) Spellcasting to cast Ice Knife (level 2 version)."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +17, alcance 4,5 m. Acierto: 19 (2d8 + 10) de daño cortante más 9 (2d8) de daño de frío.",
+        "en": "Melee Attack Roll: +17, reach 15 ft. Hit: 19 (2d8 + 10) Slashing damage plus 9 (2d8) Cold damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento gélido (recarga 5–6)",
+        "en": "Cold Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": ". Tirada de salvación de Constitución: CD 24, todas las criaturas en un cono de 27 m. Fallo: 67 (15d8) de daño de frío. Éxito: la mitad del daño.",
+        "en": ". Constitution Saving Throw: DC 24, each creature in a 90-foot Cone. Failure: 67 (15d8) Cold damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento paralizante",
+        "en": "Paralyzing Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 24, todas las criaturas en un cono de 27 m. Primer fallo: el objetivo tendrá el estado de incapacitado hasta el final de su siguiente turno, momento en el que repetirá la tirada de salvación. Segundo fallo: el objetivo tendrá el estado de paralizado y repetirá la tirada de salvación al final de cada uno de sus turnos. Si tiene éxito, se librará del efecto. Tras 1 minuto, tendrá éxito automáticamente.",
+        "en": "Constitution Saving Throw: DC 24, each creature in a 90-foot Cone. First Failure: The target has the Incapacitated condition until the end of its next turn, when it repeats the save. Second Failure: The target has the Paralyzed condition, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 23, +15 a acertar con ataques de conjuro):\nA voluntad: cambiar de forma (solo forma de bestia o humanoide, no se obtienen puntos de golpe temporales del conjuro y no se requieren concentración ni puntos de golpe temporales para mantener el conjuro), cuchillo de hielo (versión de nivel 2), detectar magia, inmovilizar monstruo\n1/día cada uno: controlar el clima, teletransporte, tormenta de hielo (versión de nivel 7), zona de la verdad",
+        "en": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 23, +15 to hit with spell attacks):\nAt Will: Detect Magic, Hold Monster, Ice Knife (level 2 version), Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n1/Day Each: Control Weather, Ice Storm (level 7 version), Teleport, Zone of Truth"
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.280). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.280). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarro.",
+        "en": "The dragon moves up to half its Speed, and it makes one Rend attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Congelar",
+        "en": "Chill"
+      },
+      "description": {
+        "es": "El dragón utiliza su lanzamiento de conjuros para lanzar inmovilizar monstruo. El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The dragon uses Spellcasting to cast Hold Monster. The dragon can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Vendaval helado",
+        "en": "Cold Gale"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 23, todas las criaturas en una línea de 18 m de largo y 3 m de ancho. Fallo: 14 (4d6) de daño de frío y el objetivo es empujado hasta 9 m respecto al dragón en línea recta. Éxito: solo la mitad del daño. Fallo o éxito: el dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "Dexterity Saving Throw: DC 23, each creature in a 60-foot-long, 10-foot-wide Line. Failure: 14 (4d6) Cold damage, and the target is pushed up to 30 feet straight away from the dragon. Success: Half damage only. Failure or Success: The dragon can’t take this action again until the start of its next turn."
+      }
+    }
+  ],
   "source": "mm"
 }

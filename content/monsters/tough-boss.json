@@ -2,53 +2,100 @@
   "id": "monster-tough-boss",
   "slug": "tough-boss",
   "name": {
-    "es": "Pendenciero jefe",
+    "es": "Jefe pendenciero",
     "en": "Tough Boss"
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
     "en": "Humanoid"
   },
   "alignment": {
-    "es": "Cualquier alineamiento",
+    "es": "Neutral",
     "en": "Neutral"
   },
-  "armorClass": 12,
-  "hitPoints": "32 (sd8 + 10)",
+  "armorClass": 16,
+  "hitPoints": "82 (11d8 + 33)",
+  "initiative": "+2 (12)",
   "speed": {
     "es": "9 m",
     "en": "30 ft."
   },
   "abilityScores": {
-    "str": 15,
-    "dex": 12,
-    "con": 14,
-    "int": 10,
+    "str": 17,
+    "dex": 14,
+    "con": 16,
+    "int": 11,
     "wis": 10,
-    "cha": 10
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Fue +5, Con +5, Car +2",
+    "en": "Str +5, Con +5, Cha +2"
+  },
+  "gear": {
+    "es": "Ballesta pesada, cota de malla, martillo de guerra",
+    "en": "Chain Mail, Heavy Crossbow, Warhammer"
   },
   "senses": {
     "es": "Percepción pasiva 10",
     "en": "Passive Perception 10"
   },
   "languages": {
-    "es": "Común",
-    "en": "Common"
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
   },
-  "challengeRating": "112",
+  "challengeRating": "4",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en grupo",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El pendenciero tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del pendenciero se encuentra a 1,5 m de la criatura y no tiene el estado de incapacitado.",
+        "en": "The tough has Advantage on an attack roll against a creature if at least one of the tough’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El pendenciero realiza dos ataques con su martillo de guerra o su ballesta pesada en cualquier combinación.",
+        "en": "The tough makes two attacks, using Warhammer or Heavy Crossbow in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Martillo de guerra",
+        "en": "Warhammer"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 12 (2d8 + 3) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, el pendenciero la empujará hasta 3 m respecto a él en línea recta.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3) Bludgeoning damage. If the target is a Large or smaller creature, the tough pushes the target up to 10 feet straight away from itself."
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta pesada",
+        "en": "Heavy Crossbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 30/120 m. Acierto: 13 (2d10 + 2) de daño perforante.",
+        "en": "Ranged Attack Roll: +4, range 100/400 ft. Hit: 13 (2d10 + 2) Piercing damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.307). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.307). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

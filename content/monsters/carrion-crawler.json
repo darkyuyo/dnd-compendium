@@ -1,0 +1,97 @@
+{
+  "id": "monster-carrion-crawler",
+  "slug": "carrion-crawler",
+  "name": {
+    "es": "Reptador carroñero",
+    "en": "Carrion Crawler"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "51 (6d10 + 18)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 13,
+    "con": 16,
+    "int": 1,
+    "wis": 12,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "El reptador puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El reptador usa sus tentáculos paralizadores y realiza un ataque de mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 7 (2d4 + 2) de daño perforante más 3 (1d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculos paralizadores",
+        "en": "Paralyzing Tentacles"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 12, una criatura que el reptador pueda ver a 3 m o menos. Fallo: el objetivo tendrá el estado de envenenado y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente. Mientras esté envenenado, el objetivo tendrá el estado de paralizado.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

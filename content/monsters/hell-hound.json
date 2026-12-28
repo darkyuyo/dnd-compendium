@@ -1,0 +1,101 @@
+{
+  "id": "monster-hell-hound",
+  "slug": "hell-hound",
+  "name": {
+    "es": "Sabueso infernal",
+    "en": "Hell Hound"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "58 (9d8 + 18)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "15 m",
+    "en": "50 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 12,
+    "con": 14,
+    "int": 6,
+    "wis": 13,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": "Perception +5"
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": "Darkvision 60 ft.; Passive Perception 15"
+  },
+  "languages": {
+    "es": "Entiende infernal, pero no puede hablar",
+    "en": "Understands Infernal but can’t speak"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El sabueso tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del sabueso se encuentra a 1,5 m o menos de la criatura y no tiene el estado de incapacitado.",
+        "en": "The hound has Advantage on an attack roll against a creature if at least one of the hound’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El sabueso realiza dos ataques de mordisco.",
+        "en": "The hound makes two Bite attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño perforante más 3 (1d6) de daño de fuego.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage plus 3 (1d6) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego (recarga 5–6)",
+        "en": "Fire Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 12, todas las criaturas en un cono de 4,5 m. Fallo: 17 (5d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 12, each creature in a 15-foot Cone. Failure: 17 (5d6) Fire damage. Success: Half damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

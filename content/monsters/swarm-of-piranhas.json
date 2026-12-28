@@ -1,0 +1,91 @@
+{
+  "id": "monster-swarm-of-piranhas",
+  "slug": "swarm-of-piranhas",
+  "name": {
+    "es": "Enjambre de pirañas",
+    "en": "Swarm of Piranhas"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Enjambre de bestias Diminutas",
+    "en": "Swarm of Tiny Beasts"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "28 (8d8 − 8)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "1,5 m, nadar 12 m",
+    "en": "5 ft., Swim 40 ft."
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 16,
+    "con": 9,
+    "int": 1,
+    "wis": 7,
+    "cha": 2
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+    "en": "Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 8",
+    "en": "Darkvision 60 ft.; Passive Perception 8"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Enjambre",
+        "en": "Swarm"
+      },
+      "description": {
+        "es": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y es capaz de atravesar cualquier abertura por la que quepa una piraña Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.",
+        "en": "The swarm can occupy another creature’s space and vice versa, and the swarm can move through any opening large enough for a Tiny piranha. The swarm can’t regain Hit Points or gain Temporary Hit Points."
+      }
+    },
+    {
+      "name": {
+        "es": "Respirar en el agua",
+        "en": "Water Breathing"
+      },
+      "description": {
+        "es": "El enjambre solo puede respirar bajo el agua.",
+        "en": "The swarm can breathe only underwater."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordiscos",
+        "en": "Bites"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5 (con ventaja si el objetivo no tiene todos sus puntos de golpe), alcance 1,5 m. Acierto: 8 (2d4 + 3) de daño perforante o 5 (1d4 + 3) de daño perforante si el enjambre está maltrecho.",
+        "en": "Melee Attack Roll: +5 (with Advantage if the target doesn’t have all its Hit Points), reach 5 ft. Hit: 8 (2d4 + 3) Piercing damage, or 5 (1d4 + 3) Piercing damage if the swarm is Bloodied."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -57,8 +57,6 @@ async function searchMonsters(q: string, locale: Locale) {
       imageUrl: contentImage("monsters", m.slug)?.src ?? "",
       size: sizeToCells(m.size.es || m.size.en),
       hp: parseHitPoints(m.hitPoints),
-      /** The Monster Manual was read by OCR and many of its numbers are wrong. */
-      unverified: m.source === "mm",
     }));
 }
 

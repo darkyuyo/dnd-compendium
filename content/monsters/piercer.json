@@ -1,0 +1,87 @@
+{
+  "id": "monster-piercer",
+  "slug": "piercer",
+  "name": {
+    "es": "Perforador",
+    "en": "Piercer"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 15,
+  "hitPoints": "22 (3d8 + 9)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "1,5 m, trepar 4,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 13,
+    "con": 16,
+    "int": 1,
+    "wis": 7,
+    "cha": 3
+  },
+  "skills": {
+    "es": "Sigilo +5",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 18 m; Percepción pasiva 8",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "El perforador puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 5 (1d8 + 1) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Dejarse caer",
+        "en": "Drop"
+      },
+      "description": {
+        "es": "El perforador se deja caer. Tirada de salvación de Destreza: CD 11, una criatura situada justo debajo del perforador. Fallo: 10 (3d6) de daño perforante. Fallo o éxito: el perforador reduce en 20 el daño que recibe por la caída.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

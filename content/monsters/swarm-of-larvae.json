@@ -10,7 +10,7 @@
     "en": "Large"
   },
   "type": {
-    "es": "Enjambre de Infernales Medianos",
+    "es": "Enjambre Grande de infernales Medianos",
     "en": "Swarm of Medium Fiends"
   },
   "alignment": {
@@ -19,36 +19,63 @@
   },
   "armorClass": 13,
   "hitPoints": "22 (3d10 + 6)",
+  "initiative": "+0 (10)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 14,
+    "dex": 11,
+    "con": 14,
+    "int": 6,
+    "wis": 12,
+    "cha": 2
   },
-  "senses": {
-    "es": "Visión en la oscuridad 18 m; Percepción pasiva 1l",
-    "en": "Darkvision 60 ft.; Passive Perception 1l"
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+    "en": ""
   },
   "languages": {
-    "es": "Entiende all pero no puede hablar",
-    "en": "Understands all but can't speak"
+    "es": "Entiende todos, pero no puede hablar",
+    "en": ""
   },
-  "challengeRating": "?",
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "1",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Enjambre",
+        "en": "Swarm"
+      },
+      "description": {
+        "es": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse por cualquier abertura lo bastante grande para una criatura Mediana. No puede recuperar puntos de golpe ni obtener puntos de golpe temporales.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordiscos",
+        "en": "Bites"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 9 (2d6 + 2) de daño necrótico, o 7 (2d4 + 2) de daño necrótico si el enjambre está maltrecho.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.193). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.193). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

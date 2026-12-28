@@ -59,6 +59,7 @@ export default async function LocaleLayout({ children, params }: Props) {
             <span className="font-display tracking-wider">{meta("title")}</span>
             <span className="mx-2 text-[var(--gold)]">◆</span>
             {meta("description")}
+            <p className="mx-auto mt-2 max-w-3xl px-4 text-[0.7rem]">{meta("srdNotice")}</p>
           </footer>
         </NextIntlClientProvider>
       </body>

@@ -1,0 +1,84 @@
+{
+  "id": "monster-giant-seahorse",
+  "slug": "giant-seahorse",
+  "name": {
+    "es": "Caballito de mar gigante",
+    "en": "Giant Seahorse"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 14,
+  "hitPoints": "16 (3d10)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "1,5 m, nadar 12 m",
+    "en": "5 ft., Swim 40 ft."
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 12,
+    "con": 11,
+    "int": 2,
+    "wis": 12,
+    "cha": 5
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": "Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Respirar en el agua",
+        "en": "Water Breathing"
+      },
+      "description": {
+        "es": "El caballito de mar solo puede respirar bajo el agua.",
+        "en": "The seahorse can breathe only underwater."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Embestir",
+        "en": "Ram"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 9 (2d6 + 2) de daño contundente u 11 (2d8 + 2) de daño contundente si el caballito de mar recorre al menos 6 m en línea recta hacia el objetivo justo antes de acertarle.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 9 (2d6 + 2) Bludgeoning damage, or 11 (2d8 + 2) Bludgeoning damage if the seahorse moved 20+ feet straight toward the target immediately before the hit."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Carrera burbujeante",
+        "en": "Bubble Dash"
+      },
+      "description": {
+        "es": "Mientras está bajo el agua, el caballito de mar se mueve hasta la mitad de su velocidad nadando sin provocar ataques de oportunidad.",
+        "en": "While underwater, the seahorse moves up to half its Swim Speed without provoking Opportunity Attacks."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

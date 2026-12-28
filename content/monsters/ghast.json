@@ -17,38 +17,79 @@
     "es": "Caótico malvado",
     "en": "Chaotic Evil"
   },
-  "armorClass": 16,
-  "hitPoints": "97 (15d8 + 30)",
+  "armorClass": 13,
+  "hitPoints": "36 (8d8)",
+  "initiative": "+3 (13)",
   "speed": {
     "es": "9 m",
     "en": "30 ft."
   },
   "abilityScores": {
-    "str": 15,
+    "str": 16,
     "dex": 17,
-    "con": 14,
-    "int": 10,
+    "con": 10,
+    "int": 11,
     "wis": 10,
-    "cha": 10
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Sab +2",
+    "en": "Wis +2"
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": "Necrotic"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado, hechizado",
+    "en": "Poison; Charmed, Exhaustion, Poisoned"
   },
   "senses": {
-    "es": "Visión en la oscuridad .36 m; Percepción pasiva 12",
-    "en": "Darkvision .120 ft.; Passive Perception 12"
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
   },
   "languages": {
-    "es": "Abisal, Común",
-    "en": "Abyssal, Common"
+    "es": "Común",
+    "en": "Common"
   },
-  "challengeRating": "6",
-  "proficiencyBonus": "+3",
-  "traits": [],
-  "actions": [],
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Hedor",
+        "en": "Stench"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 10, cualquier criatura que empiece su turno en una emanación de 1,5 m que se origina en el ghast. Fallo: el objetivo tendrá el estado de envenenado hasta el principio de su siguiente turno. Éxito: el objetivo será inmune al hedor de este ghast durante 24 horas.",
+        "en": "Constitution Saving Throw: DC 10, any creature that starts its turn in a 5-foot Emanation originating from the ghast. Failure: The target has the Poisoned condition until the start of its next turn. Success: The target is immune to this ghast’s Stench for 24 hours."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño cortante. Si el objetivo es una criatura que no sea un muerto viviente, sufre el siguiente efecto. Tirada de salvación de Constitución: CD 10. Fallo: el objetivo tendrá el estado de paralizado hasta el final de su siguiente turno.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage. If the target is a non-Undead creature, it is subjected to the following effect. Constitution Saving Throw: DC 10. Failure: The target has the Paralyzed condition until the end of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño perforante más 9 (2d8) de daño necrótico.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage plus 9 (2d8) Necrotic damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.130). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.130). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

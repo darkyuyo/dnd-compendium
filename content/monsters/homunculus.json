@@ -1,0 +1,81 @@
+{
+  "id": "monster-homunculus",
+  "slug": "homunculus",
+  "name": {
+    "es": "Homúnculo",
+    "en": "Homunculus"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "4 (1d4 + 2)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "6 m, volar 12 m",
+    "en": "20 ft., Fly 40 ft."
+  },
+  "abilityScores": {
+    "str": 4,
+    "dex": 15,
+    "con": 14,
+    "int": 10,
+    "wis": 10,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Sab +2, Car +0",
+    "en": "Wis +2, Cha +0"
+  },
+  "immunities": {
+    "es": "Veneno; envenenado, hechizado",
+    "en": "Poison; Charmed, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Entiende común y otro idioma, pero no puede hablar",
+    "en": "Understands Common plus one other language but can’t speak"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Enlace telepático",
+        "en": "Telepathic Bond"
+      },
+      "description": {
+        "es": "Mientras el homúnculo se encuentre en el mismo plano de existencia que su amo, los dos pueden comunicarse telepáticamente entre sí.",
+        "en": "While the homunculus is on the same plane of existence as its master, the two of them can communicate telepathically with each other."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 1 de daño perforante y el objetivo sufrirá el siguiente efecto. Tirada de salvación de Constitución: CD 12. Fallo: el objetivo tendrá el estado de envenenado hasta el final del siguiente turno del homúnculo. Fallo por 5 o más: el objetivo tendrá el estado de envenenado durante 1 minuto. Mientras esté envenenado, tendrá el estado de inconsciente, que terminará antes si recibe cualquier daño.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 1 Piercing damage, and the target is subjected to the following effect. Constitution Saving Throw: DC 12. Failure: The target has the Poisoned condition until the end of the homunculus’s next turn. Failure by 5 or More: The target has the Poisoned condition for 1 minute. While Poisoned, the target has the Unconscious condition, which ends early if the target takes any damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "monster-shadow-demon",
+  "slug": "shadow-demon",
+  "name": {
+    "es": "Demonio de las sombras",
+    "en": "Shadow Demon"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "66 (12d8 + 12)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 17,
+    "con": 12,
+    "int": 14,
+    "wis": 13,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Des +5, Car +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Sigilo +7",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "Radiante",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, apresado, cansancio, derribado, envenenado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación demoníaca",
+        "en": "Demonic Restoration"
+      },
+      "description": {
+        "es": "Si el demonio muere fuera del Abismo, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Abismo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Movimiento incorpóreo",
+        "en": "Incorporeal Movement"
+      },
+      "description": {
+        "es": "El demonio puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la luz",
+        "en": "Light Sensitivity"
+      },
+      "description": {
+        "es": "Mientras esté en luz brillante, el demonio tiene desventaja en las pruebas de característica y las tiradas de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra umbría",
+        "en": "Umbral Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 16 (3d8 + 3) de daño psíquico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Sigilo en las sombras",
+        "en": "Shadow Stealth"
+      },
+      "description": {
+        "es": "Si está en luz tenue u oscuridad, el demonio lleva a cabo la acción de Esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

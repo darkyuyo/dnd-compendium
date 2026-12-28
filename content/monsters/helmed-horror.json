@@ -2,7 +2,7 @@
   "id": "monster-helmed-horror",
   "slug": "helmed-horror",
   "name": {
-    "es": "Horror acorazado",
+    "es": "Horror con yelmo",
     "en": "Helmed Horror"
   },
   "size": {
@@ -19,40 +19,87 @@
   },
   "armorClass": 20,
   "hitPoints": "67 (9d8 + 27)",
+  "initiative": "+3 (13)",
   "speed": {
     "es": "9 m, volar 9 m (levitar)",
-    "en": "30 ft., Fly 30 ft. (hover)"
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
+    "str": 18,
+    "dex": 13,
+    "con": 16,
     "int": 10,
     "wis": 10,
     "cha": 10
   },
   "skills": {
     "es": "Percepción +4",
-    "en": "Perception +4"
+    "en": ""
   },
-  "senses": {
-    "es": "Vista ciega 18 m; Percepción pasiva 14",
-    "en": "Blindsight 60 ft.; Passive Perception 14"
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, aturdido, cansancio, cegado, ensordecido, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Escudo",
+    "en": ""
   },
   "languages": {
-    "es": "Entiende Común plus one other",
-    "en": "Understands Common plus one other"
+    "es": "Entiende común y otro idioma, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m; Percepción pasiva 14",
+    "en": ""
   },
   "challengeRating": "4",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El horror tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Inmunidad a conjuros",
+        "en": "Spell Immunity"
+      },
+      "description": {
+        "es": "El horror es inmune a tres conjuros que eligió su creador. Algunos habituales son calentar metal, relámpago y proyectil mágico.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El horror realiza dos ataques de espada arcana.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada arcana",
+        "en": "Arcane Sword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 8 (1d8 + 4) de daño cortante más 5 (1d10) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.166). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.166). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

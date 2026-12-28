@@ -7,52 +7,60 @@
   },
   "size": {
     "es": "Mediano",
-    "en": "Large"
+    "en": "Medium"
   },
   "type": {
     "es": "Bestia",
-    "en": "Monstrosity"
+    "en": "Beast"
   },
   "alignment": {
     "es": "Sin alineamiento",
-    "en": "Neutral Evil"
+    "en": "Unaligned"
   },
   "armorClass": 14,
   "hitPoints": "11 (2d8 + 2)",
+  "initiative": "+4 (14)",
   "speed": {
-    "es": "12 m, nadar +0 m",
-    "en": "40 ft., Swim +0 ft."
+    "es": "12 m, nadar 12 m",
+    "en": "40 ft., Swim 40 ft."
   },
   "abilityScores": {
     "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
+    "dex": 18,
+    "con": 13,
+    "int": 2,
     "wis": 10,
-    "cha": 10
+    "cha": 3
   },
   "skills": {
     "es": "Percepción +2",
     "en": "Perception +2"
   },
   "senses": {
-    "es": "Percepción pasiva 10",
-    "en": "Passive Perception 10"
+    "es": "Visión ciega 3 m; Percepción pasiva 12",
+    "en": "Blindsight 10 ft.; Passive Perception 12"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "?",
+  "challengeRating": "1/4",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 6 (1d4 + 4) de daño perforante más 4 (1d8) de daño de veneno.",
+        "en": "Melee Attack Roll: +6, reach 10 ft. Hit: 6 (1d4 + 4) Piercing damage plus 4 (1d8) Poison damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.361). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.361). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

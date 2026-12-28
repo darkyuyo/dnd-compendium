@@ -1,0 +1,140 @@
+{
+  "id": "monster-goristro",
+  "slug": "goristro",
+  "name": {
+    "es": "Goristro",
+    "en": "Goristro"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "310 (23d12 + 161)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 25,
+    "dex": 11,
+    "con": 25,
+    "int": 6,
+    "wis": 13,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Fue +13, Des +6, Con +13, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +7, Supervivencia +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "17",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación demoníaca",
+        "en": "Demonic Restoration"
+      },
+      "description": {
+        "es": "Si el goristro muere fuera del Abismo, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Abismo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El goristro tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "El goristro inflige el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El goristro realiza un ataque de cornada brutal y dos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cornada brutal",
+        "en": "Brutal Gore"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +13, alcance 3 m. Acierto: 40 (6d10 + 7) de daño perforante. Si el objetivo es una criatura Enorme o más pequeña, es empujado hasta 6 m en línea recta para alejarlo del goristro y tendrá el estado de derribado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +13, alcance 3 m. Acierto: 29 (4d10 + 7) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Carga",
+        "en": "Charge"
+      },
+      "description": {
+        "es": "El goristro se mueve hasta la mitad de su velocidad en línea recta hacia un enemigo que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

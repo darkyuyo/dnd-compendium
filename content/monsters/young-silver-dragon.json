@@ -1,0 +1,104 @@
+{
+  "id": "monster-young-silver-dragon",
+  "slug": "young-silver-dragon",
+  "name": {
+    "es": "Dragón de plata joven",
+    "en": "Young Silver Dragon"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Dragón (metálico)",
+    "en": "Dragon (Metallic)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 18,
+  "hitPoints": "168 (16d10 + 80)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m, volar 24 m",
+    "en": "40 ft., Fly 80 ft."
+  },
+  "abilityScores": {
+    "str": 23,
+    "dex": 10,
+    "con": 21,
+    "int": 14,
+    "wis": 11,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Des +4, Sab +4",
+    "en": "Dex +4, Wis +4"
+  },
+  "skills": {
+    "es": "Historia +6, Percepción +8, Sigilo +4",
+    "en": "History +6, Perception +8, Stealth +4"
+  },
+  "immunities": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 18",
+    "en": "Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 18"
+  },
+  "languages": {
+    "es": "Común, dracónico",
+    "en": "Common, Draconic"
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de su aliento paralizante.",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of Paralyzing Breath."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Acierto: 15 (2d8 + 6) de daño cortante.",
+        "en": "Melee Attack Roll: +10, reach 10 ft. Hit: 15 (2d8 + 6) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento gélido (recarga 5–6)",
+        "en": "Cold Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": ". Tirada de salvación de Constitución: CD 17, todas las criaturas en un cono de 9 m. Fallo: 49 (11d8) de daño de frío. Éxito: la mitad del daño.",
+        "en": ". Constitution Saving Throw: DC 17, each creature in a 30-foot Cone. Failure: 49 (11d8) Cold damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento paralizante",
+        "en": "Paralyzing Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 17, todas las criaturas en un cono de 9 m. Primer fallo: el objetivo tendrá el estado de incapacitado hasta el final de su siguiente turno, momento en el que repetirá la tirada de salvación. Segundo fallo: el objetivo tendrá el estado de paralizado y repetirá la tirada de salvación al final de cada uno de sus turnos. Si tiene éxito, se librará del efecto. Tras 1 minuto, tendrá éxito automáticamente.",
+        "en": "Constitution Saving Throw: DC 17, each creature in a 30-foot Cone. First Failure: The target has the Incapacitated condition until the end of its next turn, when it repeats the save. Second Failure: The target has the Paralyzed condition, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

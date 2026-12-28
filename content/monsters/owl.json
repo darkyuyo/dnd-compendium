@@ -1,0 +1,77 @@
+{
+  "id": "monster-owl",
+  "slug": "owl",
+  "name": {
+    "es": "Búho",
+    "en": "Owl"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 11,
+  "hitPoints": "1 (1d4 − 1)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "1,5 m, volar 18 m",
+    "en": "5 ft., Fly 60 ft."
+  },
+  "abilityScores": {
+    "str": 3,
+    "dex": 13,
+    "con": 8,
+    "int": 2,
+    "wis": 12,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +5",
+    "en": "Perception +5, Stealth +5"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 15",
+    "en": "Darkvision 120 ft.; Passive Perception 15"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Pasar volando",
+        "en": "Flyby"
+      },
+      "description": {
+        "es": "El búho no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.",
+        "en": "The owl doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garras",
+        "en": "Talons"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 1 de daño cortante.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 1 Slashing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

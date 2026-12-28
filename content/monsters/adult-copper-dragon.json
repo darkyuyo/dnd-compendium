@@ -11,70 +11,100 @@
   },
   "type": {
     "es": "Dragón (metálico)",
-    "en": "Dragon (Metallb)"
+    "en": "Dragon (Metallic)"
   },
   "alignment": {
     "es": "Caótico bueno",
-    "en": "Chaotic Cood"
+    "en": "Chaotic Good"
   },
   "armorClass": 18,
-  "hitPoints": "184 (15dl2 + 80)",
+  "hitPoints": "184 (16d12 + 80)",
+  "initiative": "+11 (21)",
   "speed": {
-    "es": "40 j,;.,[t oo n., t,r,t\":",
-    "en": "40 j,;.,[t oo n., t,r,t\":"
+    "es": "12 m, trepar 12 m, volar 24 m",
+    "en": "40 ft., Climb 40 ft., Fly 80 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 23,
+    "dex": 12,
+    "con": 21,
+    "int": 18,
+    "wis": 15,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +7",
+    "en": "Dex +6, Wis +7"
   },
   "skills": {
-    "es": "Engaño +9, Percepción +.12, Sigilo +6",
-    "en": "Deception +9, Perception +.12, Stealth +6"
+    "es": "Engaño +9, Percepción +12, Sigilo +6",
+    "en": "Deception +9, Perception +12, Stealth +6"
+  },
+  "immunities": {
+    "es": "Ácido",
+    "en": "Acid"
   },
   "senses": {
-    "es": "Vista ciega 18 m, Visión en la oscuridad .36 m;",
-    "en": "Blindsight 60 ft., Darkvision .120 ft.;"
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 22",
+    "en": "Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 22"
   },
   "languages": {
-    "es": "Común, Dracónico",
+    "es": "Común, dracónico",
     "en": "Common, Draconic"
   },
   "challengeRating": "14",
   "proficiencyBonus": "+5",
-  "traits": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the dragon fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
   "actions": [
     {
       "name": {
-        "es": "; its Speed is halved; and it can take either",
-        "en": "; its Speed is halved; and it can take either"
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
       },
       "description": {
-        "es": "; its Velocidad is halved; and it can take either",
-        "en": "; its Speed is halved; and it can take either"
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de (A) su aliento ralentizador o de (B) su lanzamiento de conjuros para lanzar clavo mental (versión de nivel 4).",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of (A) Slowing Breath or (B) Spellcasting to cast Mind Spike (level 4 version)."
       }
     },
     {
       "name": {
-        "es": "an action or a Bonus Action on its turn, not both",
-        "en": "an action or a Bonus Action on its turn, not both"
+        "es": "Desgarro",
+        "en": "Rend"
       },
       "description": {
-        "es": "an action or a Bonus Action on its turn, not both. This",
-        "en": "an action or a Bonus Action on its turn, not both. This"
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 3 m. Acierto: 17 (2d10 + 6) de daño cortante más 4 (1d8) de daño de ácido.",
+        "en": "Melee Attack Roll: +11, reach 10 ft. Hit: 17 (2d10 + 6) Slashing damage plus 4 (1d8) Acid damage."
       }
     },
     {
       "name": {
-        "es": "effect lasts until the end ofits next turn",
-        "en": "effect lasts until the end ofits next turn"
+        "es": "Aliento ácido (recarga 5–6)",
+        "en": "Acid Breath (Recharge 5–6)"
       },
       "description": {
-        "es": "effect lasts until the end ofits next turn.",
-        "en": "effect lasts until the end ofits next turn."
+        "es": ". Tirada de salvación de Destreza: CD 18, todas las criaturas en una línea de 18 m de largo y 1,5 m de ancho. Fallo: 54 (12d8) de daño de ácido. Éxito: la mitad del daño.",
+        "en": ". Dexterity Saving Throw: DC 18, each creature in an 60-foot-long, 5-foot-wide Line. Failure: 54 (12d8) Acid damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento ralentizador",
+        "en": "Slowing Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 18, todas las criaturas en un cono de 18 m. Fallo: el objetivo no podrá llevar a cabo reacciones, su velocidad se reducirá a la mitad y podrá realizar una acción o una acción adicional en su turno, pero no ambas. Este efecto durará hasta el final de su siguiente turno.",
+        "en": "Constitution Saving Throw: DC 18, each creature in a 60-foot Cone. Failure: The target can’t take Reactions; its Speed is halved; and it can take either an action or a Bonus Action on its turn, not both. This effect lasts until the end of its next turn."
       }
     },
     {
@@ -83,27 +113,54 @@
         "en": "Spellcasting"
       },
       "description": {
-        "es": "Spellcasting. The dragon casts one of the following",
-        "en": "Spellcasting. The dragon casts one of the following"
-      }
-    },
-    {
-      "name": {
-        "es": "spells, requiring no Material components and using",
-        "en": "spells, requiring no Material components and using"
-      },
-      "description": {
-        "es": "spells, requiring no Material components and using",
-        "en": "spells, requiring no Material components and using"
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: cambiar de forma (solo forma de bestia o humanoide, no se obtienen puntos de golpe temporales del conjuro y no se requieren concentración ni puntos de golpe temporales para mantener el conjuro), clavo mental (versión de nivel 4), detectar magia, ilusión menor\n1/día cada uno: imagen mayor, restablecimiento mayor",
+        "en": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 17):\nAt Will: Detect Magic, Mind Spike (level 4 version), Minor Illusion, Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n1/Day Each: Greater Restoration, Major Image"
       }
     }
   ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.79). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.79). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarro.",
+        "en": "The dragon moves up to half its Speed, and it makes one Rend attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Magia de la risa",
+        "en": "Giggling Magic"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 17, una criatura que el dragón pueda ver a 27 m o menos. Fallo: 24 (7d6) de daño psíquico. Hasta el final de su siguiente turno, el objetivo tirará 1d6 cada vez que haga una prueba de característica o tirada de ataque y restará el resultado a la prueba con d20. Fallo o éxito: el dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "Charisma Saving Throw: DC 17, one creature the dragon can see within 90 feet. Failure: 24 (7d6) Psychic damage. Until the end of its next turn, the target rolls 1d6 whenever it makes an ability check or attack roll and subtracts the number rolled from the D20 Test. Failure or Success: The dragon can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Sacudida mental",
+        "en": "Mind Jolt"
+      },
+      "description": {
+        "es": "El dragón utiliza su lanzamiento de conjuros para lanzar clavo mental (versión de nivel 4). El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The dragon uses Spellcasting to cast Mind Spike (level 4 version). The dragon can’t take this action again until the start of its next turn."
+      }
+    }
+  ],
   "source": "mm"
 }

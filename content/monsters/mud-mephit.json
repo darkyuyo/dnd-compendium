@@ -17,42 +17,75 @@
     "es": "Neutral malvado",
     "en": "Neutral Evil"
   },
-  "armorClass": 10,
-  "hitPoints": "18 (ad6 + a)",
+  "armorClass": 11,
+  "hitPoints": "13 (3d6 + 3)",
+  "initiative": "+1 (11)",
   "speed": {
-    "es": "9 m, volar 9 m",
-    "en": "30 ft., Fly 30 ft."
+    "es": "6 m, nadar 6 m, volar 6 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 8,
+    "dex": 12,
+    "con": 12,
+    "int": 9,
+    "wis": 11,
+    "cha": 7
   },
   "skills": {
     "es": "Sigilo +3",
-    "en": "Stealth +3"
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Primordial (acuano, terrano)",
+    "en": ""
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
-    "en": "Darkvision 60 ft.; Passive Perception 10"
+    "en": ""
   },
-  "languages": {
-    "es": "Primordial (l gnan, Terran)",
-    "en": "Primordial (l gnan, Terran)"
-  },
-  "challengeRating": "112",
+  "challengeRating": "1/4",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Estallido mortal",
+        "en": "Death Burst"
+      },
+      "description": {
+        "es": "El mephit explota al morir. Tirada de salvación de Destreza: CD 11, todas las criaturas en una emanación de 1,5 m que se origina en el mephit. Fallo: el objetivo tendrá el estado de apresado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 4 (1d6 + 1) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de barro (recarga 6)",
+        "en": "Mud Breath (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 11, una criatura que el mephit pueda ver a 4,5 m o menos. Fallo: el objetivo tendrá el estado de apresado hasta el final del siguiente turno del mephit.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.207). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.207). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

@@ -1,0 +1,95 @@
+{
+  "id": "monster-gray-ooze",
+  "slug": "gray-ooze",
+  "name": {
+    "es": "Cieno gris",
+    "en": "Gray Ooze"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Cieno",
+    "en": "Ooze"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 9,
+  "hitPoints": "22 (3d8 + 9)",
+  "initiative": "−2 (13)",
+  "speed": {
+    "es": "3 m, trepar 3 m",
+    "en": "10 ft., Climb 10 ft."
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 6,
+    "con": 16,
+    "int": 1,
+    "wis": 6,
+    "cha": 2
+  },
+  "skills": {
+    "es": "Sigilo +2",
+    "en": "Stealth +2"
+  },
+  "resistances": {
+    "es": "Ácido, frío, fuego",
+    "en": "Acid, Cold, Fire"
+  },
+  "immunities": {
+    "es": "Agarrado, apresado, asustado, cansancio, cegado, derribado, ensordecido, hechizado",
+    "en": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Prone, Restrained"
+  },
+  "senses": {
+    "es": "Visión ciega 18 m; Percepción pasiva 8",
+    "en": "Blindsight 60 ft.; Passive Perception 8"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Amorfo",
+        "en": "Amorphous"
+      },
+      "description": {
+        "es": "El cieno puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.",
+        "en": "The ooze can move through a space as narrow as 1 inch without expending extra movement to do so."
+      }
+    },
+    {
+      "name": {
+        "es": "Forma corrosiva",
+        "en": "Corrosive Form"
+      },
+      "description": {
+        "es": "La munición no mágica se destruirá de inmediato tras impactar en el cieno y causarle daño. Cualquier arma no mágica recibirá un penalizador acumulativo de −1 a las tiradas de ataque inmediatamente después de causar daño al cieno y entrar en contacto con él. Si el penalizador llega a −5, el arma se destruirá. El penalizador se puede eliminar lanzando el conjuro reparar sobre el arma.\n\nEl cieno es capaz de devorar 5 cm de madera o metal no mágicos en 1 asalto.",
+        "en": "Nonmagical ammunition is destroyed immediately after hitting the ooze and dealing any damage. Any nonmagical weapon takes a cumulative −1 penalty to attack rolls immediately after dealing damage to the ooze and coming into contact with it. The weapon is destroyed if the penalty reaches −5. The penalty can be removed by casting the Mending spell on the weapon. The ooze can eat through 2-inch-thick, nonmagical metal or wood in 1 round."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Pseudópodo",
+        "en": "Pseudopod"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 10 (2d8 + 1) de daño de ácido. La armadura no mágica que lleve el objetivo recibirá un penalizador de −1 a la CA que ofrece. La armadura se destruirá si el penalizador reduce su CA hasta 10. El penalizador se puede eliminar lanzando el conjuro reparar sobre la armadura.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 10 (2d8 + 1) Acid damage. Nonmagical armor worn by the target takes a −1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the Mending spell on the armor."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

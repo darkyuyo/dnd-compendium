@@ -1,0 +1,150 @@
+{
+  "id": "monster-balor",
+  "slug": "balor",
+  "name": {
+    "es": "Balor",
+    "en": "Balor"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "287 (23d12 + 138)",
+  "initiative": "+14 (24)",
+  "speed": {
+    "es": "12 m, volar 24 m",
+    "en": "40 ft., Fly 80 ft."
+  },
+  "abilityScores": {
+    "str": 26,
+    "dex": 15,
+    "con": 22,
+    "int": 20,
+    "wis": 16,
+    "cha": 22
+  },
+  "savingThrows": {
+    "es": "Con +12, Sab +9",
+    "en": "Con +12, Wis +9"
+  },
+  "skills": {
+    "es": "Percepción +9",
+    "en": "Perception +9"
+  },
+  "resistances": {
+    "es": "Frío, relámpago",
+    "en": "Cold, Lightning"
+  },
+  "immunities": {
+    "es": "Fuego, veneno; asustado, envenenado, hechizado",
+    "en": "Fire, Poison; Charmed, Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 19",
+    "en": "Truesight 120 ft.; Passive Perception 19"
+  },
+  "languages": {
+    "es": "Abisal; telepatía 36 m",
+    "en": "Abyssal; telepathy 120 ft."
+  },
+  "challengeRating": "19",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de fuego",
+        "en": "Fire Aura"
+      },
+      "description": {
+        "es": "Al final de cada turno del balor, todas las criaturas en una emanación de 1,5 m que se origina en él reciben 13 (3d8) de daño de fuego.",
+        "en": "At the end of each of the balor’s turns, each creature in a 5-foot Emanation originating from the balor takes 13 (3d8) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "El balor puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the balor fails a saving throw, it can choose to succeed instead."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El balor tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The balor has Advantage on saving throws against spells and other magical effects."
+      }
+    },
+    {
+      "name": {
+        "es": "Últimos estertores",
+        "en": "Death Throes"
+      },
+      "description": {
+        "es": "El balor explota cuando muere. Tirada de salvación de Destreza: CD 20, todas las criaturas en una emanación de 9 m que se origina en el balor. Fallo: 31 (9d6) de daño de fuego más 31 (9d6) de daño de fuerza. Éxito: la mitad del daño. Fallo o éxito: si el balor muere fuera del Abismo, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Abismo.",
+        "en": "The balor explodes when it dies. Dexterity Saving Throw: DC 20, each creature in a 30-foot Emanation originating from the balor. Failure: 31 (9d6) Fire damage plus 31 (9d6) Force damage. Success: Half damage. Failure or Success: If the balor dies outside the Abyss, it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El balor realiza un ataque con su látigo de llamas y un ataque con su hoja de relámpago.",
+        "en": "The balor makes one Flame Whip attack and one Lightning Blade attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja de relámpago",
+        "en": "Lightning Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 3 m. Acierto: 21 (3d8 + 8) de daño de fuerza más 22 (4d10) de daño de relámpago y el objetivo no puede llevar a cabo reacciones hasta el principio del siguiente turno del balor.",
+        "en": "Melee Attack Roll: +14, reach 10 ft. Hit: 21 (3d8 + 8) Force damage plus 22 (4d10) Lightning damage, and the target can’t take Reactions until the start of the balor’s next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Látigo de llamas",
+        "en": "Flame Whip"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 9 m. Acierto: 18 (3d6 + 8) de daño de fuerza más 17 (5d6) de daño de fuego. Si el objetivo es una criatura Enorme o más pequeña, el balor la atrae hasta 7,5 m en línea recta hacia él y dicho objetivo tiene el estado de derribado.",
+        "en": "Melee Attack Roll: +14, reach 30 ft. Hit: 18 (3d6 + 8) Force damage plus 17 (5d6) Fire damage. If the target is a Huge or smaller creature, the balor pulls the target up to 25 feet straight toward itself, and the target has the Prone condition."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": "Teleport"
+      },
+      "description": {
+        "es": "El balor se teletransporta a sí mismo o a un demonio voluntario que esté a 3 m o menos de él hasta 18 m a un espacio sin ocupar que el balor pueda ver.",
+        "en": "The balor teleports itself or a willing demon within 10 feet of itself up to 60 feet to an unoccupied space the balor can see."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

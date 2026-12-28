@@ -7,48 +7,77 @@
   },
   "size": {
     "es": "Pequeño",
-    "en": "Medium"
+    "en": "Small"
   },
   "type": {
     "es": "Gigante",
-    "en": "Unknown"
+    "en": "Giant"
   },
   "alignment": {
     "es": "Caótico malvado",
-    "en": "Unaligned"
+    "en": "Chaotic Evil"
   },
   "armorClass": 13,
-  "hitPoints": "14 (4d5)",
+  "hitPoints": "14 (4d6)",
+  "initiative": "+1 (11)",
   "speed": {
-    "es": "straight",
-    "en": "straight"
+    "es": "6 m",
+    "en": "20 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
+    "str": 18,
+    "dex": 12,
     "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 1,
+    "wis": 9,
+    "cha": 1
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
     "en": "Darkvision 60 ft.; Passive Perception 9"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "112",
+  "challengeRating": "1/2",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Engendro de troll",
+        "en": "Troll Spawn"
+      },
+      "description": {
+        "es": "Asombrosamente, la extremidad tiene los mismos sentidos que un troll entero. Si la extremidad no se destruye en 24 horas, tira 1d12. Si el resultado es 12, la extremidad se convierte en un troll. Si no, la extremidad se atrofia y muere.",
+        "en": "The limb uncannily has the same senses as a whole troll. If the limb isn’t destroyed within 24 hours, roll 1d12. On a 12, the limb turns into a Troll. Otherwise, the limb withers away."
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "La extremidad recupera 5 puntos de golpe al principio de cada uno de sus turnos. Si recibe daño de ácido o de fuego, este atributo no funcionará en su siguiente turno. La extremidad solo morirá si empieza su turno con 0 puntos de golpe y no se regenera.",
+        "en": "The limb regains 5 Hit Points at the start of each of its turns. If the limb takes Acid or Fire damage, this trait doesn’t function on the limb’s next turn. The limb dies only if it starts its turn with 0 Hit Points and doesn’t regenerate."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 9 (2d4 + 4) de daño cortante.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 9 (2d4 + 4) Slashing damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.310). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.310). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

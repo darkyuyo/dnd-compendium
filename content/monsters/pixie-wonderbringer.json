@@ -1,0 +1,108 @@
+{
+  "id": "monster-pixie-wonderbringer",
+  "slug": "pixie-wonderbringer",
+  "name": {
+    "es": "Pixie portamaravillas",
+    "en": "Pixie Wonderbringer"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 15,
+  "hitPoints": "60 (24d4)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "3 m, volar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 2,
+    "dex": 20,
+    "con": 10,
+    "int": 11,
+    "wis": 14,
+    "cha": 18
+  },
+  "skills": {
+    "es": "Conocimiento arcano +3, Percepción +5, Sigilo +8",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, élfico, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El pixie tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El pixie realiza dos ataques de polvo feérico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Polvo feérico",
+        "en": "Faerie Dust"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 18 m a distancia. Acierto: 15 (2d10 + 4) de daño radiante, y el objetivo tendrá el estado de envenenado o de hechizado (a elección del pixie) hasta el principio del siguiente turno del pixie.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El pixie lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: luces danzantes, saber druídico, invisibilidad (solo sobre sí mismo)\n1/día cada uno: detectar pensamientos, volar, imagen mayor",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Estallido de maravillas (recarga 5–6)",
+        "en": "Burst of Wonder (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El pixie lanza enmarañar, polimorfar o risa horrible de Tasha sin necesidad de componentes materiales y con la misma aptitud mágica que en su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "monster-arcanaloth",
+  "slug": "arcanaloth",
+  "name": {
+    "es": "Arcanaloth",
+    "en": "Arcanaloth"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (yugoloth)",
+    "en": "Fiend (Yugoloth)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "175 (27d8 + 54)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 12,
+    "con": 14,
+    "int": 20,
+    "wis": 16,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +5, Con +6, Int +9, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +9, Engaño +7, Percepción +7, Perspicacia +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Ácido, veneno; envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Todos; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación infernal",
+        "en": "Fiendish Restoration"
+      },
+      "description": {
+        "es": "Si el arcanaloth muere fuera de Gehenna, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en Gehenna.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El arcanaloth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tomo de almas",
+        "en": "Soul Tome"
+      },
+      "description": {
+        "es": "El arcanaloth tiene un tomo mágico. Mientras lo sostenga o lleve consigo, puede usar su acción de garra desterradora.\nEl tomo tiene una CA de 17, 35 pg e inmunidad al daño necrótico, psíquico y de veneno. Recupera todos sus puntos de golpe al final de cada turno, pero se convierte en polvo si se reducen a 0 o si el arcanaloth muere. Si el tomo se destruye, el arcanaloth puede crear uno nuevo al finalizar un descanso corto o largo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El arcanaloth realiza tres ataques de estallido infernal. Puede sustituir un ataque por otro de garra desterradora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido infernal",
+        "en": "Fiendish Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 36 m a distancia. Acierto: 31 (4d12 + 5) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra desterradora (requiere el tomo de almas)",
+        "en": "Banishing Claw (Requires Soul Tome)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 10 (2d4 + 5) de daño cortante más 19 (3d12) de daño psíquico. Si el objetivo es una criatura, sufrirá el siguiente efecto. Tirada de salvación de Carisma: CD 17. Fallo: el objetivo queda atrapado en un semiplano dentro del tomo de almas. Mientras esté atrapado allí, tendrá el estado de incapacitado. Al final de cada uno de sus turnos, repetirá la tirada de salvación y escapará del tomo si la supera. Cuando escape, aparecerá en el espacio que abandonó o, si está ocupado, en el espacio sin ocupar más cercano.\nSi el objetivo falla tres de estas tiradas de salvación mientras está en el semiplano, quedará vinculado al tomo y solo podrá escapar si los puntos de golpe del tomo se reducen a 0.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El arcanaloth lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: alterar el propio aspecto, detectar magia, identificar, mano de mago, prestidigitación\n1/día cada uno: contactar con otro plano, detectar pensamientos, puerta dimensional, mente en blanco",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": "Teleport"
+      },
+      "description": {
+        "es": "El arcanaloth se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Contrahechizo",
+        "en": "Counterspell"
+      },
+      "description": {
+        "es": "El arcanaloth lanza contrahechizo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

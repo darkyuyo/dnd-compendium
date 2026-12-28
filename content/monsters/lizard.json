@@ -1,0 +1,73 @@
+{
+  "id": "monster-lizard",
+  "slug": "lizard",
+  "name": {
+    "es": "Lagarto",
+    "en": "Lizard"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 10,
+  "hitPoints": "2 (1d4)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "6 m, trepar 6 m",
+    "en": "20 ft., Climb 20 ft."
+  },
+  "abilityScores": {
+    "str": 2,
+    "dex": 11,
+    "con": 10,
+    "int": 1,
+    "wis": 8,
+    "cha": 3
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 9 m; Percepción pasiva 9",
+    "en": "Darkvision 30 ft.; Passive Perception 9"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "El lagarto puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": "The lizard can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 1 de daño perforante.",
+        "en": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

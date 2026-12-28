@@ -2,12 +2,12 @@
   "id": "monster-questing-knight",
   "slug": "questing-knight",
   "name": {
-    "es": "Caballero andante",
+    "es": "Caballero errante",
     "en": "Questing Knight"
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
@@ -18,41 +18,102 @@
     "en": "Neutral"
   },
   "armorClass": 18,
-  "hitPoints": "202 (27d8 + 8l)",
+  "hitPoints": "202 (27d8 + 81)",
+  "initiative": "+7 (17)",
   "speed": {
-    "es": "3o:t;,",
-    "en": "3o:t;,"
+    "es": "9 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 20,
+    "dex": 16,
+    "con": 16,
+    "int": 11,
+    "wis": 12,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Fue +9, Con +7, Sab +5, Car +8",
+    "en": ""
   },
   "skills": {
     "es": "Atletismo +9, Percepción +5, Persuasión +8",
-    "en": "Athletics +9, Perception +5, Persuasion +8"
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Arco largo, armadura de placas, espadón",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": ""
   },
   "senses": {
     "es": "Percepción pasiva 15",
-    "en": "Passive Perception 15"
-  },
-  "languages": {
-    "es": "Común plus one other Idioma",
-    "en": "Common plus one other language"
+    "en": ""
   },
   "challengeRating": "12",
   "proficiencyBonus": "+4",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de valentía",
+        "en": "Aura of Bravery"
+      },
+      "description": {
+        "es": "Las criaturas que elija el caballero en una emanación de 9 m que se origina en él tienen inmunidad a los estados de asustadas y hechizadas mientras estén en ella.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El caballero realiza tres ataques con cualquier combinación de arco largo y espadón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espadón",
+        "en": "Greatsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 12 (2d6 + 5) de daño cortante más 22 (5d8) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": "Longbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 45/180 m. Acierto: 12 (2d8 + 3) de daño perforante más 22 (5d8) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El caballero lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 16):\n1/día cada uno: luz del día, disipar el bien y el mal, restablecimiento mayor, corcel fantasma",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.184). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.184). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

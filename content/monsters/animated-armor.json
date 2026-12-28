@@ -1,0 +1,76 @@
+{
+  "id": "monster-animated-armor",
+  "slug": "animated-armor",
+  "name": {
+    "es": "Armadura animada",
+    "en": "Animated Armor"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 18,
+  "hitPoints": "33 (6d8 + 6)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "7,5 m",
+    "en": "25 ft."
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 11,
+    "con": 13,
+    "int": 1,
+    "wis": 3,
+    "cha": 1
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; asustado, cansancio, ensordecido, envenenado, hechizado, paralizado, petrificado",
+    "en": "Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned"
+  },
+  "senses": {
+    "es": "Visión ciega 18 m; Percepción pasiva 6",
+    "en": "Blindsight 60 ft.; Passive Perception 6"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La armadura realiza dos ataques con su golpe.",
+        "en": "The armor makes two Slam attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño contundente.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

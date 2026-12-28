@@ -2,57 +2,119 @@
   "id": "monster-berserker-commander",
   "slug": "berserker-commander",
   "name": {
-    "es": "Berserker comandante",
+    "es": "Comandante berserker",
     "en": "Berserker Commander"
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
-    "en": "Dragon (Metallic)"
+    "en": "Humanoid"
   },
   "alignment": {
     "es": "Neutral",
-    "en": "Lawful Cood"
+    "en": "Neutral"
   },
-  "armorClass": 20,
-  "hitPoints": "332 (19d20 + 133)",
+  "armorClass": 15,
+  "hitPoints": "136 (16d8 + 64)",
+  "initiative": "+5 (15)",
   "speed": {
-    "es": "40 fr, til:\"- oo t , t).3111:",
-    "en": "40 fr, til:\"- oo t , t).3111:"
+    "es": "12 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 27,
-    "dex": 10,
-    "con": 25,
+    "str": 19,
+    "dex": 14,
+    "con": 19,
     "int": 10,
-    "wis": 10,
-    "cha": 10
+    "wis": 14,
+    "cha": 9
+  },
+  "savingThrows": {
+    "es": "Fue +7, Con +7",
+    "en": ""
   },
   "skills": {
-    "es": "Historia +9, Percepción +14, Persuasión +12,",
-    "en": "History +9, Perception +14, Persuasion +12,"
+    "es": "Atletismo +7, Percepción +5",
+    "en": ""
   },
-  "senses": {
-    "es": "Vista ciega 18 m, Visión en la oscuridad .36 m;",
-    "en": "Blindsight 60 ft., Darkvision .120 ft.;"
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Hacha a dos manos, jabalinas (5)",
+    "en": ""
   },
   "languages": {
-    "es": "Común, Dracónico",
-    "en": "Common, Draconic"
+    "es": "Común",
+    "en": ""
   },
-  "challengeRating": "20",
-  "proficiencyBonus": "+6",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Frenesí maltrecho",
+        "en": "Bloodied Frenzy"
+      },
+      "description": {
+        "es": "Mientras esté maltrecho, el berserker tiene ventaja en las tiradas de ataque y de salvación.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El berserker realiza tres ataques con cualquier combinación de hacha a dos manos y jabalina.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha a dos manos",
+        "en": "Greataxe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 10 (1d12 + 4) de daño cortante más 10 (3d6) de daño de trueno al objetivo o a otra criatura a 1,5 m o menos de él.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina",
+        "en": "Javelin"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 9/36 m a distancia. Acierto: 18 (4d6 + 4) de daño perforante, y la velocidad del objetivo se reduce 1,5 m hasta el principio del siguiente turno del berserker.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Acometida frenética",
+        "en": "Frenzied Rush"
+      },
+      "description": {
+        "es": "Cada aliado a 9 m o menos del berserker puede usar una reacción para moverse hasta la mitad de su velocidad sin provocar ataques de oportunidad. El berserker también puede moverse hasta la mitad de su velocidad sin provocar ataques de oportunidad.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.57). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.57). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

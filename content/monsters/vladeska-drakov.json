@@ -1,0 +1,185 @@
+{
+  "id": "monster-vladeska-drakov",
+  "slug": "vladeska-drakov",
+  "name": {
+    "es": "Vladeska Drakov",
+    "en": "Vladeska Drakov"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Legal malvada",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "170 (20d8 + 80)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 15,
+    "con": 18,
+    "int": 14,
+    "wis": 13,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Con +8, Car +7",
+    "en": "Con +8, Cha +7"
+  },
+  "skills": {
+    "es": "Atletismo +8, Percepción +5",
+    "en": "Athletics +8, Perception +5"
+  },
+  "immunities": {
+    "es": "Asustado",
+    "en": "Frightened"
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado, 6 lanzas, pica",
+    "en": "Pike, Spears (6), Studded Leather Armor"
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": "Passive Perception 15"
+  },
+  "languages": {
+    "es": "Común, gigante, orco",
+    "en": "Common, Giant, Orc"
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Vladeska muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Falkovnia.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Vladeska falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Vladeska realiza dos ataques de Pica. Puede sustituir uno de ellos por un ataque de Lanza empaladora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza empaladora",
+        "en": "Impaling Spear"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +8, alcance 1,5 m o 6/18 m. Impacto: 13 (2d8 + 4) de daño perforante, y el objetivo queda empalado en la lanza. Mientras esté empalada, la criatura tiene el estado de apresado y sufre 3 (1d6) de daño perforante al comienzo de cada uno de sus turnos. El objetivo o una criatura a 1,5 m o menos de él puede emplear una acción para sacarlo de la lanza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pica",
+        "en": "Pike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Impacto: 15 (2d10 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego de artillería (1/día)",
+        "en": "Artillery Fire (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, cada criatura en un cilindro de 6 m de radio y 18 m de altura centrado en un punto que Vladeska pueda ver a 90 m o menos. Fallo: 13 (3d8) de daño contundente más 13 (3d8) de daño de fuego, y el objetivo tiene el estado de derribado. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Desviar ataque",
+        "en": "Redirect Attack"
+      },
+      "description": {
+        "es": "Desencadenante: una criatura que Vladeska puede ver realiza una tirada de ataque contra ella. Respuesta: Vladeska elige a un aliado Pequeño o Mediano a 1,5 m o menos. Ambos intercambian sus posiciones y el aliado pasa a ser el objetivo del ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Vladeska puede emplear un uso para llevar a cabo una de las siguientes acciones. Vladeska recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Avance",
+        "en": "Advance"
+      },
+      "description": {
+        "es": "Vladeska se mueve hasta la mitad de su velocidad y realiza un ataque de Pica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Empalamiento espantoso",
+        "en": "Dreadful Impaling"
+      },
+      "description": {
+        "es": "Vladeska realiza un ataque de Lanza empaladora. Si impacta y el objetivo es una criatura, cada aliado de este a 9 m o menos está sujeto al siguiente efecto. Tirada de salvación de Sabiduría: CD 15. Fallo: el objetivo tiene el estado de asustado hasta el final de su siguiente turno. Fallo o éxito: Vladeska no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ordenar balista",
+        "en": "Order Ballista"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, una criatura que Vladeska pueda ver a 36 m o menos. Fallo: 14 (4d6 + 3) de daño perforante, y la velocidad del objetivo se reduce a la mitad hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Antigua jefa de mercenarios convertida en general de una Falkovnia que no puede ganar su guerra. Cada luna nueva los muertos asedian sus ciudades, con los rostros de aquellos a quienes ella mandó matar.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

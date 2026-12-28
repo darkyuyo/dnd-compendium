@@ -1,0 +1,77 @@
+{
+  "id": "monster-berserker",
+  "slug": "berserker",
+  "name": {
+    "es": "Berserker",
+    "en": "Berserker"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "67 (9d8 + 27)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 12,
+    "con": 17,
+    "int": 9,
+    "wis": 11,
+    "cha": 9
+  },
+  "gear": {
+    "es": "Armadura de pieles, hacha a dos manos",
+    "en": "Greataxe, Hide Armor"
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": "Passive Perception 10"
+  },
+  "languages": {
+    "es": "Común",
+    "en": "Common"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Frenesí maltrecho",
+        "en": "Bloodied Frenzy"
+      },
+      "description": {
+        "es": "Mientras esté maltrecho, el berserker tiene ventaja en las tiradas de ataque y las tiradas de salvación.",
+        "en": "While Bloodied, the berserker has Advantage on attack rolls and saving throws."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Hacha a dos manos",
+        "en": "Greataxe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 9 (1d12 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 9 (1d12 + 3) Slashing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

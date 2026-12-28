@@ -1,0 +1,80 @@
+{
+  "id": "monster-giant-eagle",
+  "slug": "giant-eagle",
+  "name": {
+    "es": "Águila gigante",
+    "en": "Giant Eagle"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Celestial",
+    "en": "Celestial"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 13,
+  "hitPoints": "26 (4d10 + 4)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "3 m, volar 24 m",
+    "en": "10 ft., Fly 80 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 17,
+    "con": 13,
+    "int": 8,
+    "wis": 14,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Percepción +6",
+    "en": "Perception +6"
+  },
+  "resistances": {
+    "es": "Necrótico, radiante",
+    "en": "Necrotic, Radiant"
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": "Passive Perception 16"
+  },
+  "languages": {
+    "es": "Celestial; entiende común y primordial (aurano), pero no puede hablarlos",
+    "en": "Celestial; understands Common and Primordial (Auran) but can’t speak them"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El águila realiza dos ataques de desgarro.",
+        "en": "The eagle makes two Rend attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 5 (1d4 + 3) de daño cortante más 3 (1d6) de daño radiante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Slashing damage plus 3 (1d6) Radiant damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

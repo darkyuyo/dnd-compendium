@@ -1,0 +1,115 @@
+{
+  "id": "monster-guardian-naga",
+  "slug": "guardian-naga",
+  "name": {
+    "es": "Naga guardiana",
+    "en": "Guardian Naga"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Celestial",
+    "en": "Celestial"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 18,
+  "hitPoints": "136 (16d10 + 48)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m, nadar 12 m, trepar 12 m",
+    "en": "40 ft., Climb 40 ft., Swim 40 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 18,
+    "con": 16,
+    "int": 16,
+    "wis": 19,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +8, Con +7, Int +7, Sab +8, Car +8",
+    "en": "Dex +8, Con +7, Int +7, Wis +8, Cha +8"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +11, Historia +11, Religión +11",
+    "en": "Arcana +11, History +11, Religion +11"
+  },
+  "immunities": {
+    "es": "Veneno; apresado, envenenado, hechizado, paralizado",
+    "en": "Poison; Charmed, Paralyzed, Poisoned, Restrained"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": "Darkvision 60 ft.; Passive Perception 14"
+  },
+  "languages": {
+    "es": "Celestial, común",
+    "en": "Celestial, Common"
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación celestial",
+        "en": "Celestial Restoration"
+      },
+      "description": {
+        "es": "Si la naga muere, regresará a la vida tras 1d6 días y recuperará todos sus puntos de golpe salvo que se lance el conjuro disipar el bien y el mal sobre sus restos.",
+        "en": "If the naga dies, it returns to life in 1d6 days and regains all its Hit Points unless Dispel Evil and Good is cast on its remains."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La naga realiza dos ataques de mordisco. Puede sustituir cualquier ataque por un uso de su saliva venenosa.",
+        "en": "The naga makes two Bite attacks. It can replace any attack with a use of Poisonous Spittle."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Acierto: 17 (2d12 + 4) de daño perforante más 22 (4d10) de daño de veneno.",
+        "en": "Melee Attack Roll: +8, reach 10 ft. Hit: 17 (2d12 + 4) Piercing damage plus 22 (4d10) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "La naga lanza uno de los siguientes conjuros, que no requiere componentes somáticos o materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 16):\nA voluntad: taumaturgia\n1/día cada uno: clarividencia, curar heridas (versión de nivel 6), geas, golpe flamígero (versión de nivel 6), visión veraz",
+        "en": "The naga casts one of the following spells, requiring no Somatic or Material components and using Wisdom as the spellcasting ability (spell save DC 16):\nAt Will: Thaumaturgy\n1/Day Each: Clairvoyance, Cure Wounds (level 6 version), Flame Strike (level 6 version), Geas, True Seeing"
+      }
+    },
+    {
+      "name": {
+        "es": "Saliva venenosa",
+        "en": "Poisonous Spittle"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 16, una criatura que la naga pueda ver a 18 m o menos. Fallo: 31 (7d8) de daño de veneno y el objetivo tendrá el estado de cegado hasta el principio del siguiente turno de la naga. Éxito: solo la mitad del daño.",
+        "en": "Constitution Saving Throw: DC 16, one creature the naga can see within 60 feet. Failure: 31 (7d8) Poison damage, and the target has the Blinded condition until the start of the naga’s next turn. Success: Half damage only."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

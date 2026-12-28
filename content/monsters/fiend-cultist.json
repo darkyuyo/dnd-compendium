@@ -1,0 +1,105 @@
+{
+  "id": "monster-fiend-cultist",
+  "slug": "fiend-cultist",
+  "name": {
+    "es": "Sectario infernal",
+    "en": "Fiend Cultist"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "127 (17d8 + 51)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 15,
+    "con": 16,
+    "int": 12,
+    "wis": 18,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Con +6, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +7, Religión +4",
+    "en": ""
+  },
+  "gear": {
+    "es": "Coraza",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, común, infernal",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 27 m (no afectada por la oscuridad mágica); Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El sectario realiza tres ataques de hacha de pacto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha de pacto",
+        "en": "Pact Axe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 10 (1d12 + 4) de daño cortante más 13 (3d8) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El sectario lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 15, +7 a acertar con ataques de conjuro):\nA voluntad: rayo abrasador (versión de nivel 5), taumaturgia\n2/día: bola de fuego (versión de nivel 6)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Reprensión infernal",
+        "en": "Hellish Rebuke"
+      },
+      "description": {
+        "es": "El sectario lanza reprensión infernal en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

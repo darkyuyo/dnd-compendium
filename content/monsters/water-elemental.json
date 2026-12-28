@@ -1,0 +1,111 @@
+{
+  "id": "monster-water-elemental",
+  "slug": "water-elemental",
+  "name": {
+    "es": "Elemental de agua",
+    "en": "Water Elemental"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "114 (12d10 + 48)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, nadar 27 m",
+    "en": "30 ft., Swim 90 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 18,
+    "int": 5,
+    "wis": 10,
+    "cha": 8
+  },
+  "resistances": {
+    "es": "Ácido, fuego",
+    "en": "Acid, Fire"
+  },
+  "immunities": {
+    "es": "Veneno; agarrado, apresado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+    "en": "Poison; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Primordial (acuano)",
+    "en": "Primordial (Aquan)"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Congelarse",
+        "en": "Freeze"
+      },
+      "description": {
+        "es": "Si el elemental recibe daño de frío, su velocidad se reducirá en 6 m hasta el final de su siguiente turno.",
+        "en": "If the elemental takes Cold damage, its Speed decreases by 20 feet until the end of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Forma de agua",
+        "en": "Water Form"
+      },
+      "description": {
+        "es": "El elemental puede entrar en el espacio de un enemigo y detenerse allí. Puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.",
+        "en": "The elemental can enter an enemy’s space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El elemental realiza dos ataques con su golpe.",
+        "en": "The elemental makes two Slam attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Prone condition."
+      }
+    },
+    {
+      "name": {
+        "es": "Anegar (recarga 4–6)",
+        "en": "Whelm (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 15, todas las criaturas en el espacio del elemental. Fallo: 22 (4d8 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 14 para escapar). Hasta que el agarre termine, el objetivo tendrá el estado de apresado, sufrirá asfixia salvo que pueda respirar en el agua y recibirá 9 (2d8) de daño contundente al principio de cada turno del elemental. El elemental puede agarrar a una criatura Grande o hasta a dos criaturas Medianas o más pequeñas al mismo tiempo con la acción de anegar. Como acción, una criatura a 1,5 m o menos del elemental puede sacar a una criatura de él si supera una prueba de Fuerza (Atletismo) con CD 14. Éxito: solo la mitad del daño.",
+        "en": "Strength Saving Throw: DC 15, each creature in the elemental’s space. Failure: 22 (4d8 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14). Until the grapple ends, the target has the Restrained condition, is suffocating unless it can breathe water, and takes 9 (2d8) Bludgeoning damage at the start of each of the elemental’s turns. The elemental can grapple one Large creature or up to two Medium or smaller creatures at a time with Whelm. As an action, a creature within 5 feet of the elemental can pull a creature out of it by succeeding on a DC 14 Strength (Athletics) check. Success: Half damage only."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

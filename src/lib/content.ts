@@ -17,6 +17,7 @@ import {
   EquipmentItemSchema,
   FeatSchema,
   MonsterSchema,
+  RavenloftPageSchema,
   SpeciesSchema,
   SpellSchema,
   SubclassSchema,
@@ -27,6 +28,7 @@ import {
   type EquipmentItem,
   type Feat,
   type Monster,
+  type RavenloftPage,
   type Species,
   type Spell,
   type Subclass,
@@ -186,4 +188,26 @@ export async function getGuideMarkdown(
     `${guide}.${locale}.mdx`,
   );
   return fs.readFile(filePath, "utf-8");
+}
+
+export async function getRavenloftPages(): Promise<RavenloftPage[]> {
+  return readJsonArray(
+    path.join(contentRoot, "ravenloft", "index.json"),
+    RavenloftPageSchema,
+  );
+}
+
+/** Spanish-only summaries; the internal links are rewritten to the current locale. */
+export async function getRavenloftPage(
+  slug: string,
+  locale: "es" | "en",
+): Promise<{ page: RavenloftPage; markdown: string } | undefined> {
+  const pages = await getRavenloftPages();
+  const page = pages.find((p) => p.slug === decodeSlug(slug));
+  if (!page) return undefined;
+  const markdown = await fs.readFile(
+    path.join(contentRoot, "ravenloft", `${page.slug}.es.md`),
+    "utf-8",
+  );
+  return { page, markdown: markdown.replaceAll("](/es/", `](/${locale}/`) };
 }

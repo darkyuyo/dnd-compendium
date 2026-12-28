@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
@@ -18,41 +18,64 @@
     "en": "Neutral"
   },
   "armorClass": 15,
-  "hitPoints": "148 (27d8 + 27)",
+  "hitPoints": "9 (2d8)",
+  "initiative": "+1 (11)",
   "speed": {
-    "es": "3o,lo,",
-    "en": "3o,lo,"
+    "es": "9 m",
+    "en": "30 ft."
   },
   "abilityScores": {
-    "str": 8,
-    "dex": 15,
-    "con": 12,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 11,
+    "dex": 12,
+    "con": 11,
+    "int": 12,
+    "wis": 14,
+    "cha": 16
   },
   "skills": {
-    "es": "Percepción +6, Persuasión +8",
-    "en": "Perception +6, Persuasion +8"
+    "es": "Engaño +5, Perspicacia +4, Persuasión +5",
+    "en": "Deception +5, Insight +4, Persuasion +5"
+  },
+  "gear": {
+    "es": "Coraza, estoque",
+    "en": "Breastplate, Rapier"
   },
   "senses": {
-    "es": "Percepción pasiva 15",
-    "en": "Passive Perception 15"
+    "es": "Percepción pasiva 12",
+    "en": "Passive Perception 12"
   },
   "languages": {
-    "es": "Común plus two other Idiomas",
+    "es": "Común y otros dos idiomas",
     "en": "Common plus two other languages"
   },
-  "challengeRating": "10",
-  "proficiencyBonus": "+4",
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Estoque",
+        "en": "Rapier"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 5 (1d8 + 1) de daño perforante.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Piercing damage."
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": "Parry"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque cuerpo a cuerpo acierta al noble mientras sostiene un arma. Respuesta: el noble suma 2 a su CA contra ese ataque, lo que puede hacer que falle.",
+        "en": "Trigger: The noble is hit by a melee attack roll while holding a weapon. Response: The noble adds 2 to its AC against that attack, possibly causing it to miss."
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.227). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.227). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

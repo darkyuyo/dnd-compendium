@@ -25,7 +25,6 @@ type MonsterItem = {
   imageUrl: string;
   size: number;
   hp: number;
-  unverified: boolean;
 };
 
 const field =
@@ -171,11 +170,6 @@ export function AddToken({
               className={`${field} max-w-24 text-center`}
             />
           </label>
-          {monster?.unverified ? (
-            <p className="rounded-lg border border-amber-700 bg-amber-950 p-2 text-xs text-amber-200">
-              {t("unverifiedHp")}
-            </p>
-          ) : null}
           <p className="text-xs text-[var(--muted)]">
             {kind === "enemy" ? t("hpSecret") : t("shownToPlayers")}
           </p>

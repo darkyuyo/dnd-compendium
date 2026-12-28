@@ -1,0 +1,105 @@
+{
+  "id": "monster-bearded-devil",
+  "slug": "bearded-devil",
+  "name": {
+    "es": "Diablo barbado",
+    "en": "Bearded Devil"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": "Fiend (Devil)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "58 (9d8 + 18)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 15,
+    "con": 15,
+    "int": 9,
+    "wis": 11,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Fue +5, Con +4, Car +4",
+    "en": "Str +5, Con +4, Cha +4"
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "immunities": {
+    "es": "Fuego, veneno; asustado, envenenado",
+    "en": "Fire, Poison; Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 10",
+    "en": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 10"
+  },
+  "languages": {
+    "es": "Infernal; telepatía 36 m",
+    "en": "Infernal; telepathy 120 ft."
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The devil has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El diablo realiza un ataque con su barba y uno con su guja infernal.",
+        "en": "The devil makes one Beard attack and one Infernal Glaive attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Barba",
+        "en": "Beard"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño perforante y el objetivo tendrá el estado de envenenado hasta el principio del siguiente turno del diablo. Hasta que termine el efecto de este veneno, el objetivo no podrá recuperar puntos de golpe.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage, and the target has the Poisoned condition until the start of the devil’s next turn. Until this poison ends, the target can’t regain Hit Points."
+      }
+    },
+    {
+      "name": {
+        "es": "Guja infernal",
+        "en": "Infernal Glaive"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 3 m. Acierto: 8 (1d10 + 3) de daño cortante. Si el objetivo es una criatura y no tiene ya una herida de Constitución: CD 12. Fallo: el objetivo recibe infernal, sufre el siguiente efecto. Tirada de salvación una herida infernal. Mientras esté herido, perderá 5 (1d10) puntos de golpe al principio de cada uno de sus turnos. La herida se cerrará tras 1 minuto, después de que el objetivo recupere puntos de golpe por un conjuro o después de que el objetivo o una criatura a 1,5 m o menos de él lleve a cabo una acción para cerrar la herida, lo que logrará si supera una prueba de Sabiduría (Medicina) con CD 12.",
+        "en": "Melee Attack Roll: +5, reach 10 ft. Hit: 8 (1d10 + 3) Slashing damage. If the target is a creature and doesn’t already have an infernal wound, it is subjected to the following effect. Constitution Saving Throw: DC 12. Failure: The target receives an infernal wound. While wounded, the target loses 5 (1d10) Hit Points at the start of each of its turns. The wound closes after 1 minute, after a spell restores Hit Points to the target, or after the target or a creature within 5 feet of it takes an action to stanch the wound, doing so by succeeding on a DC 12 Wisdom (Medicine) check."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

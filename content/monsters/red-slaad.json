@@ -19,35 +19,83 @@
   },
   "armorClass": 14,
   "hitPoints": "93 (11d10 + 33)",
+  "initiative": "+1 (11)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 16,
+    "dex": 12,
+    "con": 16,
+    "int": 6,
+    "wis": 6,
+    "cha": 7
   },
-  "senses": {
-    "es": "—",
-    "en": "—"
+  "skills": {
+    "es": "Percepción +1",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, frío, fuego, relámpago, trueno",
+    "en": ""
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Slaad; telepatía 18 m",
+    "en": ""
   },
-  "challengeRating": "?",
-  "traits": [],
-  "actions": [],
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El slaad tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El slaad recupera 10 puntos de golpe al principio de cada uno de sus turnos si tiene al menos 1 punto de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El slaad realiza tres ataques de garra inyectora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra inyectora",
+        "en": "Injecting Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 10 (2d6 + 3) de daño perforante. Si el objetivo es un humanoide que no esté maldito por un slaad, sufrirá el siguiente efecto. Tirada de salvación de Constitución: CD 14. Fallo: el objetivo queda maldito sin darse cuenta y se le implanta un minúsculo huevo de slaad. Eliminar la maldición destruye el huevo.\nEl huevo se gesta durante 2d4 × 10 días. En las últimas 24 horas, el objetivo se siente mal: su velocidad se reduce a la mitad y tiene desventaja en las pruebas con d20. Al terminar ese tiempo, el huevo se convierte en un renacuajo slaad que sale del huésped a mordiscos y lo mata.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.285). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.285). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

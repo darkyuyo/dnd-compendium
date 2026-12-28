@@ -1,0 +1,137 @@
+{
+  "id": "monster-nalfeshnee",
+  "slug": "nalfeshnee",
+  "name": {
+    "es": "Nalfeshnee",
+    "en": "Nalfeshnee"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "184 (16d10 + 96)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "6 m, volar 9 m",
+    "en": "20 ft., Fly 30 ft."
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 10,
+    "con": 22,
+    "int": 19,
+    "wis": 12,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Con +11, Int +9, Sab +6, Car +7",
+    "en": "Con +11, Int +9, Wis +6, Cha +7"
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": "Cold, Fire, Lightning"
+  },
+  "immunities": {
+    "es": "Veneno; asustado, envenenado",
+    "en": "Poison; Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 11",
+    "en": "Truesight 120 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Abisal; telepatía 36 m",
+    "en": "Abyssal; telepathy 120 ft."
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación demoníaca",
+        "en": "Demonic Restoration"
+      },
+      "description": {
+        "es": "Si el nalfeshnee muere fuera del Abismo, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Abismo.",
+        "en": "If the nalfeshnee dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El nalfeshnee tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The nalfeshnee has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El nalfeshnee realiza tres ataques de desgarro.",
+        "en": "The nalfeshnee makes three Rend attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Acierto: 16 (2d10 + 5) de daño cortante más 11 (2d10) de daño de fuerza.",
+        "en": "Melee Attack Roll: +10, reach 10 ft. Hit: 16 (2d10 + 5) Slashing damage plus 11 (2d10) Force damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": "Teleport"
+      },
+      "description": {
+        "es": "El nalfeshnee se teletransporta hasta 36 m a un espacio sin ocupar que pueda ver.",
+        "en": "The nalfeshnee teleports up to 120 feet to an unoccupied space it can see."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Nimbo horrible (recarga 5–6)",
+        "en": "Horror Nimbus (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 15, todas las criaturas en una emanación de 4,5 m que se origina en el nalfeshnee. Fallo: 28 (8d6) de daño psíquico y el objetivo tendrá el estado de asustado durante 1 minuto, hasta que reciba daño o termine su turno con el nalfeshnee fuera de su línea de visión. Éxito: el objetivo será inmune al nimbo horrible de este nalfeshnee durante 24 horas.",
+        "en": "Wisdom Saving Throw: DC 15, each creature in a 15-foot Emanation originating from the nalfeshnee. Failure: 28 (8d6) Psychic damage, and the target has the Frightened condition for 1 minute, until it takes damage, or until it ends its turn with the nalfeshnee out of line of sight. Success: The target is immune to this nalfeshnee’s Horror Nimbus for 24 hours."
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Persecución",
+        "en": "Pursuit"
+      },
+      "description": {
+        "es": "Detonante: otra criatura que el nalfeshnee pueda ver termina su movimiento a 36 m o menos de él. Respuesta: el nalfeshnee utiliza su teletransporte, pero el espacio de destino debe estar a 3 m o menos de la criatura detonante.",
+        "en": "Trigger: Another creature the nalfeshnee can see ends its move within 120 feet of the nalfeshnee. Response: The nalfeshnee uses Teleport, but its destination space must be within 10 feet of the triggering creature."
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -15,44 +15,101 @@
   },
   "alignment": {
     "es": "Legal bueno",
-    "en": "Lawful Cood"
+    "en": "Lawful Good"
   },
   "armorClass": 18,
   "hitPoints": "178 (17d10 + 85)",
+  "initiative": "+6 (16)",
   "speed": {
-    "es": "12 m, volar 24 m, nadar +0 m",
-    "en": "40 ft., Fly 80 ft., Swim +0 ft."
+    "es": "12 m, nadar 12 m, volar 24 m",
+    "en": "40 ft., Fly 80 ft., Swim 40 ft."
   },
   "abilityScores": {
     "str": 23,
     "dex": 14,
-    "con": 2,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 21,
+    "int": 16,
+    "wis": 13,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +5",
+    "en": "Dex +6, Wis +5"
   },
   "skills": {
-    "es": "lnsight +5, Percepción +9, Persuasión +9,",
-    "en": "lnsight +5, Perception +9, Persuasion +9,"
+    "es": "Percepción +9, Perspicacia +5, Persuasión +9, Sigilo +6",
+    "en": "Insight +5, Perception +9, Persuasion +9, Stealth +6"
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
   },
   "senses": {
-    "es": "Vista ciega 9 m, Visión en la oscuridad 36 m;",
-    "en": "Blindsight 30 ft., Darkvision 120 ft.;"
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 19",
+    "en": "Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 19"
   },
   "languages": {
-    "es": "Común, Dracónico",
+    "es": "Común, dracónico",
     "en": "Common, Draconic"
   },
   "challengeRating": "10",
   "proficiencyBonus": "+4",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El dragón puede respirar tanto dentro como fuera del agua.",
+        "en": "The dragon can breathe air and water."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de su aliento debilitador.",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of Weakening Breath."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Acierto: 17 (2d10 + 6) de daño cortante.",
+        "en": "Melee Attack Roll: +10, reach 10 ft. Hit: 17 (2d10 + 6) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego (recarga 5–6)",
+        "en": "Fire Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": ". Tirada de salvación de Destreza: CD 17, todas las criaturas en un cono de 9 m. Fallo: 55 (10d10) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ". Dexterity Saving Throw: DC 17, each creature in a 30-foot Cone. Failure: 55 (10d10) Fire damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento debilitador",
+        "en": "Weakening Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 17, todas las criaturas que no estén afectadas ya por este aliento en un cono de 9 m. Fallo: el objetivo tendrá desventaja en las pruebas con d20 basadas en la Fuerza y restará 3 (1d6) a sus tiradas de daño. Repetirá la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Tras 1 minuto, tendrá éxito automáticamente.",
+        "en": "Strength Saving Throw: DC 17, each creature that isn’t currently affected by this breath in a 30-foot Cone. Failure: The target has Disadvantage on Strength-based D20 Tests and subtracts 3 (1d6) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.144). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.144). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

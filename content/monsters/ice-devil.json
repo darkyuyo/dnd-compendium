@@ -1,0 +1,125 @@
+{
+  "id": "monster-ice-devil",
+  "slug": "ice-devil",
+  "name": {
+    "es": "Diablo gélido",
+    "en": "Ice Devil"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": "Fiend (Devil)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "228 (24d10 + 96)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 14,
+    "con": 18,
+    "int": 18,
+    "wis": 15,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +9, Sab +7, Car +9",
+    "en": "Dex +7, Con +9, Wis +7, Cha +9"
+  },
+  "skills": {
+    "es": "Percepción +7, Perspicacia +7, Persuasión +9",
+    "en": "Insight +7, Perception +7, Persuasion +9"
+  },
+  "immunities": {
+    "es": "Frío, fuego, veneno; envenenado",
+    "en": "Cold, Fire, Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 17",
+    "en": "Blindsight 120 ft.; Passive Perception 17"
+  },
+  "languages": {
+    "es": "Infernal; telepatía 36 m",
+    "en": "Infernal; telepathy 120 ft."
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación diabólica",
+        "en": "Diabolical Restoration"
+      },
+      "description": {
+        "es": "Si el diablo muere fuera de los Nueve Infiernos, su cuerpo se desvanece en un humo sulfuroso, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.",
+        "en": "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The devil has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El diablo realiza tres ataques con su lanza de hielo. Puede sustituir uno de ellos por un ataque con su cola.",
+        "en": "The devil makes three Ice Spear attacks. It can replace one attack with a Tail attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Cola",
+        "en": "Tail"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 3 m. Acierto: 15 (3d6 + 5) de daño contundente más 18 (4d8) de daño de frío.",
+        "en": "Melee Attack Roll: +10, reach 10 ft. Hit: 15 (3d6 + 5) Bludgeoning damage plus 18 (4d8) Cold damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza de hielo",
+        "en": "Ice Spear"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +10, alcance 1,5 m o 9/36 m a distancia. Acierto: 14 (2d8 + 5) de daño perforante más 10 (3d6) de daño de frío. Hasta el final de su siguiente turno, el objetivo no podrá usar una acción adicional ni llevar a cabo una reacción, su velocidad se reducirá en 3 m y en su turno podrá moverse o realizar una acción, pero no ambas cosas. Acierto o fallo: la lanza regresa mágicamente a la mano del diablo inmediatamente después de un ataque a distancia.",
+        "en": "Melee or Ranged Attack Roll: +10, reach 5 ft. or range 30/120 ft. Hit: 14 (2d8 + 5) Piercing damage plus 10 (3d6) Cold damage. Until the end of its next turn, the target can’t take a Bonus Action or Reaction, its Speed decreases by 10 feet, and it can move or take one action on its turn, not both. Hit or Miss: The spear magically returns to the devil’s hand immediately after a ranged attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Muro gélido (recarga 6)",
+        "en": "Ice Wall (Recharge 6)"
+      },
+      "description": {
+        "es": "El diablo lanza muro de hielo (versión de nivel 8), que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 17).",
+        "en": "The devil casts Wall of Ice (level 8 version), requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 17)."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

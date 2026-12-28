@@ -17,37 +17,77 @@
     "es": "Legal neutral",
     "en": "Lawful Neutral"
   },
-  "armorClass": 10,
+  "armorClass": 12,
   "hitPoints": "16 (3d8 + 3)",
+  "initiative": "+0 (10)",
   "speed": {
     "es": "6 m",
-    "en": "20 ft."
+    "en": ""
   },
   "abilityScores": {
     "str": 10,
     "dex": 10,
-    "con": 10,
+    "con": 12,
     "int": 10,
-    "wis": 10,
-    "cha": 10
-  },
-  "senses": {
-    "es": "—",
-    "en": "—"
+    "wis": 13,
+    "cha": 7
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Telepatía 72 m",
+    "en": ""
   },
-  "challengeRating": "?",
-  "traits": [],
-  "actions": [],
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Mal del sol",
+        "en": "Sun Sickness"
+      },
+      "description": {
+        "es": "Mientras esté a la luz del sol, el micónido tiene desventaja en las pruebas con d20. Muere si pasa más de 1 hora a la luz del sol.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 4 (1d8) de daño contundente más 3 (1d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Esporas pacificadoras (1/día)",
+        "en": "Pacifying Spores (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 11, una criatura que el micónido pueda ver a 3 m o menos. Fallo: el objetivo tendrá el estado de aturdido y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Esporas de comunión",
+        "en": "Rapport Spores"
+      },
+      "description": {
+        "es": "El micónido expulsa esporas en una emanación de 9 m que se origina en él. Las criaturas de esa zona con una puntuación de Inteligencia de 2 o más que no sean autómatas, elementales ni muertos vivientes obtienen telepatía con un alcance de 9 m durante 1 hora.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.223). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.223). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

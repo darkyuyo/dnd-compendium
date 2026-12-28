@@ -1,0 +1,122 @@
+{
+  "id": "monster-will-o-wisp",
+  "slug": "will-o-wisp",
+  "name": {
+    "es": "Fuego fatuo",
+    "en": "Will-o'-Wisp"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "27 (11d4)",
+  "initiative": "+9 (19)",
+  "speed": {
+    "es": "1,5 m, volar 15 m (levitar)",
+    "en": "5 ft., Fly 50 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 28,
+    "con": 10,
+    "int": 13,
+    "wis": 14,
+    "cha": 11
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, frío, fuego, necrótico, perforante",
+    "en": "Acid, Bludgeoning, Cold, Fire, Necrotic, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Relámpago, veneno; agarrado, apresado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+    "en": "Lightning, Poison; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 12",
+    "en": "Darkvision 120 ft.; Passive Perception 12"
+  },
+  "languages": {
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Efímero",
+        "en": "Ephemeral"
+      },
+      "description": {
+        "es": "El fuego fatuo no puede llevar puesto ni transportar nada.",
+        "en": "The wisp can’t wear or carry anything."
+      }
+    },
+    {
+      "name": {
+        "es": "Iluminación",
+        "en": "Illumination"
+      },
+      "description": {
+        "es": "El fuego fatuo emite luz brillante en un radio de 6 m y luz tenue 6 m más allá.",
+        "en": "The wisp sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet."
+      }
+    },
+    {
+      "name": {
+        "es": "Movimiento incorpóreo",
+        "en": "Incorporeal Movement"
+      },
+      "description": {
+        "es": "El fuego fatuo puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.",
+        "en": "The wisp can move through other creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends its turn inside an object."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Descarga",
+        "en": "Shock"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 11 (2d8 + 2) de daño de relámpago.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 11 (2d8 + 2) Lightning damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Desvanecerse",
+        "en": "Vanish"
+      },
+      "description": {
+        "es": "El fuego fatuo y su luz tienen el estado de invisibles hasta que el fuego fatuo deje de concentrarse en este efecto, que terminará antes de tiempo inmediatamente después de que el fuego fatuo haga una tirada de ataque o use su acción de devorar vida.",
+        "en": "The wisp and its light have the Invisible condition until the wisp’s Concentration ends on this effect, which ends early immediately after the wisp makes an attack roll or uses Consume Life."
+      }
+    },
+    {
+      "name": {
+        "es": "Devorar vida",
+        "en": "Consume Life"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 10, una criatura viva que el fuego fatuo pueda ver a 1,5 m o menos y tenga 0 puntos de golpe. Fallo: el objetivo muere y el fuego fatuo recupera 10 (3d6) puntos de golpe.",
+        "en": "Constitution Saving Throw: DC 10, one living creature the wisp can see within 5 feet that has 0 Hit Points. Failure: The target dies, and the wisp regains 10 (3d6) Hit Points."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

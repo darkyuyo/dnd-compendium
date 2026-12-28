@@ -1,0 +1,115 @@
+{
+  "id": "monster-gulthias-blight",
+  "slug": "gulthias-blight",
+  "name": {
+    "es": "Marchito de Gulthias",
+    "en": "Gulthias Blight"
+  },
+  "size": {
+    "es": "Gargantuesco",
+    "en": "Gargantuan"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "264 (16d20 + 96)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "15 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 25,
+    "dex": 10,
+    "con": 22,
+    "int": 10,
+    "wis": 18,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Percepción +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego, necrótico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Ensordecido",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, druídico",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 36 m; Percepción pasiva 19",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Semillas marchitas",
+        "en": "Blight Seeds"
+      },
+      "description": {
+        "es": "Cuando finaliza un descanso largo, el marchito expulsa 1d6 semillas a espacios sin ocupar del suelo a 9 m o menos de él. Tras 24 horas, las semillas se convierten en criaturas bajo su control. Tira 1d8 por cada semilla para determinar en qué se convierte: con 1–4, un marchito ramita; con 5–6, un marchito aguja; con 7–8, un marchito enredadera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El marchito realiza dos ataques con cualquier combinación de golpe y descarga de espinas. También usa su raíz consumidora de vida.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 3 m. Acierto: 25 (4d8 + 7) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga de espinas",
+        "en": "Thorn Volley"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +12, alcance 18/54 m. Acierto: 20 (3d8 + 7) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Raíz consumidora de vida",
+        "en": "Life-Draining Root"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 20, una criatura Enorme o más pequeña que el marchito pueda ver a 3 m o menos. Fallo: 14 (2d6 + 7) de daño necrótico y el objetivo tendrá el estado de agarrado (CD 17 para escapar) por una de seis raíces. Hasta que termine el agarre, el objetivo tendrá el estado de apresado y recibirá 14 (4d6) de daño necrótico al principio de cada uno de sus turnos. Sus puntos de golpe máximos se reducen en una cantidad igual al daño necrótico sufrido y el marchito recupera esa misma cantidad de puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

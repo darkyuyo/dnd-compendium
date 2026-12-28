@@ -7,52 +7,160 @@
   },
   "size": {
     "es": "Gargantuesco",
-    "en": "Medium"
+    "en": "Gargantuan"
   },
   "type": {
     "es": "Dragón (metálico)",
-    "en": "Unknown"
+    "en": "Dragon (Metallic)"
   },
   "alignment": {
     "es": "Caótico bueno",
-    "en": "Unaligned"
+    "en": "Chaotic Good"
   },
   "armorClass": 20,
   "hitPoints": "332 (19d20 + 133)",
+  "initiative": "+12 (22)",
   "speed": {
-    "es": "40 fr, til:\"- oo t , t).3111:",
-    "en": "40 fr, til:\"- oo t , t).3111:"
+    "es": "12 m, excavar 12 m, volar 24 m",
+    "en": "40 ft., Burrow 40 ft., Fly 80 ft."
   },
   "abilityScores": {
     "str": 27,
     "dex": 10,
     "con": 25,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 16,
+    "wis": 15,
+    "cha": 22
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +8",
+    "en": "Dex +6, Wis +8"
   },
   "skills": {
-    "es": "Historia +9, Percepción +14, Persuasión +12,",
-    "en": "History +9, Perception +14, Persuasion +12,"
+    "es": "Historia +9, Percepción +14, Persuasión +12, Sigilo +6",
+    "en": "History +9, Perception +14, Persuasion +12, Stealth +6"
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
   },
   "senses": {
-    "es": "Vista ciega 18 m, Visión en la oscuridad .36 m;",
-    "en": "Blindsight 60 ft., Darkvision .120 ft.;"
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 24",
+    "en": "Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 24"
   },
   "languages": {
-    "es": "Común, Dracónico",
+    "es": "Común, dracónico",
     "en": "Common, Draconic"
   },
   "challengeRating": "20",
   "proficiencyBonus": "+6",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día o 5/día en la guarida)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the dragon fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de (A) su aliento somnífero o de (B) su lanzamiento de conjuros para lanzar rayo abrasador (versión de nivel 3).",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of (A) Sleep Breath or (B) Spellcasting to cast Scorching Ray (level 3 version)."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 4,5 m. Acierto: 19 (2d10 + 8) de daño cortante más 7 (2d6) de daño de fuego.",
+        "en": "Melee Attack Roll: +14, reach 15 ft. Hit: 19 (2d10 + 8) Slashing damage plus 7 (2d6) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego (recarga 5–6)",
+        "en": "Fire Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": ". Tirada de salvación de Destreza: CD 21, todas las criaturas en una línea de 27 m de largo y 1,5 m de ancho. Fallo: 58 (13d8) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ". Dexterity Saving Throw: DC 21, each creature in a 90-foot-long, 5-foot-wide Line. Failure: 58 (13d8) Fire damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento somnífero",
+        "en": "Sleep Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 21, todas las criaturas en un cono de 27 m. Fallo: el objetivo tendrá el estado de incapacitado hasta el final de su siguiente turno, momento en el que repetirá la tirada de salvación. Segundo fallo: el objetivo tendrá el estado de inconsciente durante 10 minutos. Este efecto acabará si el objetivo sufre daño o si una criatura que se encuentre a 1,5 m o menos de él lleva a cabo una acción para despertarlo.",
+        "en": "Constitution Saving Throw: DC 21, each creature in a 90-foot Cone. Failure: The target has the Incapacitated condition until the end of its next turn, at which point it repeats the save. Second Failure: The target has the Unconscious condition for 10 minutes. This effect ends for the target if it takes damage or a creature within 5 feet of it takes an action to wake it."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 20):\nA voluntad: cambiar de forma (solo forma de bestia o humanoide, no se obtienen puntos de golpe temporales del conjuro y no se requieren concentración ni puntos de golpe temporales para mantener el conjuro), detectar magia, hablar con los animales, ilusión menor, rayo abrasador (versión de nivel 3)\n1/día cada uno: controlar el clima, detectar pensamientos",
+        "en": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 20):\nAt Will: Detect Magic, Minor Illusion, Scorching Ray (level 3 version), Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell), Speak with Animals\n1/Day Each: Control Weather, Detect Thoughts"
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.56). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.56). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarro.",
+        "en": "The dragon moves up to half its Speed, and it makes one Rend attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Arena abrasante",
+        "en": "Scorching Sands"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 20, una criatura que el dragón pueda ver a 36 m o menos. Fallo: 36 (8d8) de daño de fuego y la velocidad del objetivo se reducirá a la mitad hasta el final de su siguiente turno. Fallo o éxito: el dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "Dexterity Saving Throw: DC 20, one creature the dragon can see within 120 feet. Failure: 36 (8d8) Fire damage, and the target’s Speed is halved until the end of its next turn. Failure or Success: The dragon can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Luz calcinadora",
+        "en": "Blazing Light"
+      },
+      "description": {
+        "es": "El dragón utiliza su lanzamiento de conjuros para lanzar rayo abrasador (versión de nivel 3).",
+        "en": "The dragon uses Spellcasting to cast Scorching Ray (level 3 version)."
+      }
+    }
+  ],
   "source": "mm"
 }

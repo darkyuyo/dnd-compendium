@@ -1,0 +1,177 @@
+{
+  "id": "monster-madre-lorinda",
+  "slug": "madre-lorinda",
+  "name": {
+    "es": "Madre Lorinda",
+    "en": "Mother Lorinda"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral malvada",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "105 (14d8 + 42)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": "30 ft., Swim 30 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 13,
+    "con": 16,
+    "int": 13,
+    "wis": 17,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Fue +7, Des +4, Con +6, Sab +6",
+    "en": "Str +7, Dex +4, Con +6, Wis +6"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +7, Engaño +5, Percepción +6, Sigilo +4",
+    "en": "Arcana +7, Deception +5, Perception +6, Stealth +4"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 16",
+    "en": "Darkvision 60 ft.; Passive Perception 16"
+  },
+  "languages": {
+    "es": "Común, élfico, silvano",
+    "en": "Common, Elvish, Sylvan"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibia",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "Lorinda puede respirar tanto aire como agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Lorinda muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Tepest.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Lorinda falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mímica",
+        "en": "Mimicry"
+      },
+      "description": {
+        "es": "Lorinda puede imitar ruidos y sonidos de animales. Una criatura que oiga la imitación solo se da cuenta de que lo es si supera una prueba de Sabiduría (Perspicacia) con CD 15.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Lorinda realiza dos ataques de Marca de Madre.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Marca de Madre",
+        "en": "Mother's Brand"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Impacto: 8 (1d8 + 4) de daño contundente más 5 (1d10) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Lorinda lanza uno de los siguientes conjuros sin requerir componentes materiales y usando la Sabiduría como aptitud mágica (CD de salvación de conjuros 14, +6 a impactar con ataques de conjuro):\n\nA voluntad: disfrazarse (dura 24 horas), hechizar persona, ilusión menor, invisibilidad (solo ella, y no deja huellas mientras sea invisible), luces danzantes, rayo nauseabundo (versión de nivel 3).\n1/día cada uno: augurio, crecimiento vegetal, escudriñar, marchitar, sirviente invisible.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Semblante de Madre (1/día)",
+        "en": "Mother's Visage (1/Day)"
+      },
+      "description": {
+        "es": "Lorinda se transforma durante 8 horas en Madre, una deidad venerada por el pueblo de Tepest. Su perfil es el mismo en ambas formas. El equipo que lleve puesto o transporte no se transforma.\n\nMientras tenga la forma de Madre, puede usar Lanzamiento de conjuros para lanzar hechizar persona como acción adicional.\n\nRecupera su verdadera forma si sus puntos de golpe se reducen a 50 o menos. Cuando eso ocurre, cada criatura en una emanación de 9 m que se origine en Lorinda está sujeta al siguiente efecto. Tirada de salvación de Sabiduría: CD 14 (el objetivo tiene éxito automáticamente si es un Autómata o un Muerto viviente). Fallo: el objetivo tiene el estado de asustado durante 1 minuto. Mientras esté asustado, tiene desventaja en las tiradas de salvación.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Lorinda puede emplear un uso para llevar a cabo una de las siguientes acciones. Lorinda recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Marcar",
+        "en": "Brand"
+      },
+      "description": {
+        "es": "Lorinda se teletransporta a un espacio sin ocupar que pueda ver a 9 m o menos y puede realizar un ataque de Marca de Madre.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia abrumadora",
+        "en": "Overwhelming Presence"
+      },
+      "description": {
+        "es": "Lorinda lanza ralentizar con la misma aptitud mágica que Lanzamiento de conjuros. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Saga cetrina obsesionada con tener una familia, aunque destruye todas las que toca. Los aldeanos de Tepest la adoran como a una diosa de la fertilidad y le entregan sacrificios con los que ella intenta, sin éxito, crear vida.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

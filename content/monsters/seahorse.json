@@ -1,0 +1,77 @@
+{
+  "id": "monster-seahorse",
+  "slug": "seahorse",
+  "name": {
+    "es": "Caballito de mar",
+    "en": "Seahorse"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 12,
+  "hitPoints": "1 (1d4 − 1)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "1,5 m, nadar 6 m",
+    "en": "5 ft., Swim 20 ft."
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 12,
+    "con": 8,
+    "int": 1,
+    "wis": 10,
+    "cha": 2
+  },
+  "skills": {
+    "es": "Percepción +2, Sigilo +5",
+    "en": "Perception +2, Stealth +5"
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": "Passive Perception 12"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Respirar en el agua",
+        "en": "Water Breathing"
+      },
+      "description": {
+        "es": "El caballito de mar solo puede respirar bajo el agua.",
+        "en": "The seahorse can breathe only underwater."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Carrera burbujeante",
+        "en": "Bubble Dash"
+      },
+      "description": {
+        "es": "Mientras está bajo el agua, el caballito de mar se mueve hasta su velocidad nadando sin provocar ataques de oportunidad.",
+        "en": "While underwater, the seahorse moves up to its Swim Speed without provoking Opportunity Attacks."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "monster-galeb-duhr",
+  "slug": "galeb-duhr",
+  "name": {
+    "es": "Galeb duhr",
+    "en": "Galeb Duhr"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "123 (13d8 + 65)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "4,5 m (9 m rodando, 18 m rodando cuesta abajo)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 14,
+    "con": 20,
+    "int": 11,
+    "wis": 12,
+    "cha": 11
+  },
+  "immunities": {
+    "es": "Veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Primordial (terrano)",
+    "en": ""
+  },
+  "senses": {
+    "es": "Sentir vibraciones 18 m, visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe de avalancha",
+        "en": "Avalanche Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 12 (2d6 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña y el galeb duhr se ha movido 6 m o más en línea recta hacia ella justo antes de acertar, el objetivo recibe 7 (2d6) de daño contundente adicional y tendrá el estado de derribado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Animar rocas (1/día)",
+        "en": "Animate Boulders (1/Day)"
+      },
+      "description": {
+        "es": "El galeb duhr anima mágicamente una o dos rocas que pueda ver a 18 m o menos. Cada roca usa el perfil del galeb duhr, pero tiene Inteligencia 1 y Carisma 1 y carece de esta acción. Actúa justo después del galeb duhr en el mismo puesto de iniciativa y lo obedece. Permanece animada durante 1 minuto o hasta que ella o el galeb duhr mueran.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

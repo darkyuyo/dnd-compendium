@@ -1,0 +1,344 @@
+# Aeromante aarakocra | Aarakocra Aeromancer
+Elemental | M | N
+16 3 12d8+12 | 6 m, volar 15 m
+10 16 12 13 17 12 | Des +5, Sab +5
+hab: Conocimiento arcano +3, Naturaleza +5, Percepción +7
+id: aarakocra, primordial (aurano)
+vd: 4
+$ el aarakocra
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de bastón de viento y puede usar su lanzamiento de conjuros para lanzar *Gust of Wind*.
+Bastón de viento | Wind Staff: @x +5 1,5 36: {1d8+3 contundente} más {2d10 relámpago}.
+!CONJ Sab 13 nomat: A voluntad: *Elementalism*, *Gust of Wind*, *Mage Hand*, *Message* // 1/día: *Lightning Bolt*
+[R]
+Caída de pluma (1/día) | Feather Fall (1/Day): $$ lanza *Feather Fall* %resp
+
+# Experto en escaramuzas aarakocra | Aarakocra Skirmisher
+Elemental | M | N
+12 2 2d8+2 | 6 m, volar 15 m
+10 14 12 11 12 11 |
+hab: Percepción +5
+id: aarakocra, primordial (aurano)
+vd: 1/4
+$ el aarakocra
+[A]
+Garras | Talons: @c +4 1,5: {1d4+2 cortante}, o {3d4+2 cortante} si $ se ha movido 9 m o más en línea recta hacia el objetivo justo antes de acertar.
+Jabalina de viento | Wind Javelin: @x +4 1,5 9/36: {1d6+2 perforante} más {1d4 trueno}. Acierto o fallo: la jabalina regresa mágicamente a la mano de $ justo después de un ataque a distancia.
+
+# Señor de los animales | Animal Lord
+Celestial | M | N
+19 19 34d8+170 | 18 m, volar 15 m (levitar), nadar 18 m
+24 25 20 19 23 22 | Con +11, Sab +12
+hab: Acrobacias +13, Atletismo +13, Percepción +18, Sigilo +13
+res: frío, fuego, necrótico, psíquico, radiante
+inm: asustado, aturdido, hechizado
+sen: visión verdadera 36 m
+id: todos
+vd: 20
+$ el señor de los animales
+[T]
+Señorío animal | Animal Lordship: Un señor de los animales representa a un cazador, un forrajeador o un sabio (a elección del DM), lo que determina ciertos atributos de este perfil.
+!RL 4/día
+Presencia señorial | Lordly Presence: @s Sab 20, cualquier enemigo que empiece su turno en una emanación de 9 m que se origina en $. Fallo: el objetivo sufre uno de los siguientes efectos: // Cautivado (solo forrajeador). El objetivo tendrá el estado de hechizado hasta el final de su siguiente turno. Mientras esté hechizado, tendrá el estado de incapacitado. // Temeroso (solo cazador). El objetivo tendrá el estado de asustado hasta el final de su siguiente turno. // Atascado (solo sabio). El objetivo recibe {3d6 psíquico} y queda desconcertado mágicamente hasta el final de su siguiente turno. Mientras esté desconcertado, restará 1d4 a sus tiradas de salvación.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de desgarro y rayo radiante y usa su espíritu animal.
+Desgarro | Rend: @c +13 1,5: {2d6+7 cortante} más {2d6 fuerza}.
+Rayo radiante | Radiant Ray: @d +12 36: {4d6+6 radiante}.
+Espíritu animal | Animal Spirit: $$ conjura un espíritu animal que golpea a una criatura y desaparece. @s Des 20, una criatura que $ pueda ver a 36 m o menos. Fallo: {4d10+6 radiante}. ½ Fallo o éxito: se produce uno de los siguientes efectos: // Enjambre molesto (solo sabio). El objetivo tiene desventaja en las tiradas de ataque y las pruebas de característica hasta el final de su siguiente turno. // Fortalecer (solo forrajeador). $$ obtiene 20 puntos de golpe temporales. // Marcado como presa (solo cazador). $$ tiene ventaja en las tiradas de ataque contra el objetivo hasta el principio de su siguiente turno.
+!CONJ Sab 20 nomat: A voluntad: *Animal Friendship*, *Animal Messenger*, *Speak with Animals* // 2/día cada uno: *Awaken*, *Greater Restoration* // 1/día cada uno (solo sabio): *Animal Shapes*, *Sunburst*
+[B]
+Cambio de forma | Shape-Shift: $$ cambia de forma para convertirse en una versión Enorme o más pequeña del animal que representa o en un humanoide Mediano o Pequeño, o recupera su auténtica forma. Su perfil es el mismo en todas las formas, excepto por su tamaño. Cualquier equipo que vista o lleve no se transformará.
+[L3]
+Golpe feroz | Feral Strike: $$ se mueve hasta su velocidad sin provocar ataques de oportunidad y realiza un ataque de desgarro.
+Golpe radiante | Radiant Strike: $$ realiza un ataque de rayo radiante.
+
+# Escoba animada | Animated Broom
+Autómata | S | U
+15 5 4d6 | 1,5 m, volar 15 m (levitar)
+10 17 10 1 5 1 |
+inm: psíquico, veneno; asustado, cansancio, ensordecido, envenenado, hechizado, paralizado, petrificado
+sen: visión ciega 18 m
+vd: 1/4
+$ la escoba
+[T]
+!VOLAR
+[A]
+Golpe | Slam: @c +5 1,5: {1d4+3 contundente}.
+
+# Arcanaloth | Arcanaloth
+Infernal (yugoloth) | M | NE
+17 5 27d8+54 | 9 m, volar 9 m (levitar)
+17 12 14 20 16 17 | Des +5, Con +6, Int +9, Sab +7
+hab: Conocimiento arcano +9, Engaño +7, Percepción +7, Perspicacia +7
+res: frío, fuego, relámpago
+inm: ácido, veneno; envenenado, hechizado
+sen: visión verdadera 36 m
+id: todos; telepatía 36 m
+vd: 12
+$ el arcanaloth
+[T]
+Recuperación infernal | Fiendish Restoration: Si $ muere fuera de Gehenna, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en Gehenna.
+!RM
+Tomo de almas | Soul Tome: $$ tiene un tomo mágico. Mientras lo sostenga o lleve consigo, puede usar su acción de garra desterradora. // El tomo tiene una CA de 17, 35 pg e inmunidad al daño necrótico, psíquico y de veneno. Recupera todos sus puntos de golpe al final de cada turno, pero se convierte en polvo si se reducen a 0 o si $ muere. Si el tomo se destruye, $ puede crear uno nuevo al finalizar un descanso corto o largo.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de estallido infernal. Puede sustituir un ataque por otro de garra desterradora.
+Estallido infernal | Fiendish Burst: @x +9 1,5 36: {4d12+5 necrótico}.
+Garra desterradora (requiere el tomo de almas) | Banishing Claw (Requires Soul Tome): @c +9 1,5: {2d4+5 cortante} más {3d12 psíquico}. Si el objetivo es una criatura, sufrirá el siguiente efecto. @s Car 17. Fallo: el objetivo queda atrapado en un semiplano dentro del tomo de almas. Mientras esté atrapado allí, tendrá el estado de incapacitado. Al final de cada uno de sus turnos, repetirá la tirada de salvación y escapará del tomo si la supera. Cuando escape, aparecerá en el espacio que abandonó o, si está ocupado, en el espacio sin ocupar más cercano. // Si el objetivo falla tres de estas tiradas de salvación mientras está en el semiplano, quedará vinculado al tomo y solo podrá escapar si los puntos de golpe del tomo se reducen a 0.
+!CONJ Int 17 nomat: A voluntad: *Alter Self*, *Detect Magic*, *Identify*, *Mage Hand*, *Prestidigitation* // 1/día cada uno: *Contact Other Plane*, *Detect Thoughts*, *Dimension Door*, *Mind Blank*
+[B]
+Teletransporte | Teleport: $$ se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver.
+[R]
+Contrahechizo | Counterspell: $$ lanza *Counterspell* %resp
+
+# Archisaga | Arch-hag
+Feérico | L | NE
+20 16 29d10+174 | 12 m
+24 15 23 19 19 25 | Des +9, Sab +11
+hab: Engaño +14, Percepción +11, Persuasión +21
+res: frío, fuego, psíquico
+inm: asustado, cansancio, hechizado
+sen: visión verdadera 18 m
+id: todos
+vd: 21
+$ la saga
+[T]
+Magia del aquelarre | Coven Magic: Mientras esté a 9 m o menos de al menos dos aliadas sagas, $ puede lanzar uno de los siguientes conjuros, que no requiere componentes materiales, usa el tiempo de lanzamiento normal del conjuro y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 19): *Augury*, *Find Familiar*, *Identify*, *Locate Object*, *Scrying* o *Unseen Servant*. $$ debe finalizar un descanso largo antes de volver a usar este atributo para lanzar ese mismo conjuro.
+!RL 4/día o 5/día en la guarida
+!RM
+Huida rencorosa | Spiteful Escape: Cuando los puntos de golpe de $ se reducen a 0, solo muere si está a 9 m o menos de su anatema (aquello que el DM elija como lo que más odia la saga). De lo contrario, se queda con 1 punto de golpe, se teletransporta a un semiplano inofensivo y no puede regresar al plano que abandonó durante 2d6 días. Cuando se teletransporta, todas las criaturas a 18 m o menos del espacio que abandonó quedan malditas. Hasta que termine la maldición, una criatura tiene desventaja en las pruebas de característica y las tiradas de salvación, y $ conoce su ubicación en cualquier lugar del multiverso.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de garra espectral y usa su onda crepitante.
+Garra espectral | Spectral Claw: @x +14 3 18: {3d6+7 fuerza}. %D Grande
+Onda crepitante | Crackling Wave: @s Des 22, todas las criaturas en un cono de 18 m. Fallo: {5d12 relámpago}. ½ Fallo o éxito: el objetivo queda maldito hasta el final del siguiente turno de $. No puede llevar a cabo reacciones hasta que termine la maldición.
+!CONJ Car 22 nomat: A voluntad: *Detect Thoughts*, *Dimension Door*, *Dispel Magic*, *Hypnotic Pattern* // 2/día cada uno: *Mass Suggestion*, *Modify Memory*, *Plane Shift*
+[B]
+Golpe de bruja | Witch Strike: Todas las criaturas malditas por $ que estén a 18 m o menos de ella reciben {4d6 relámpago}.
+[R]
+Trabalenguas | Tongue Twister: $$ lanza *Counterspell* %resp Si el objetivo falla su tirada de salvación, queda maldito hasta el final de su siguiente turno. Hasta que termine la maldición, no puede lanzar conjuros con componente verbal y, cuando habla, dice lo contrario de lo que quiere decir.
+[L3/4]
+Magia maliciosa | Malicious Magic: $$ utiliza su lanzamiento de conjuros para lanzar *Dimension Door* o *Hypnotic Pattern*. %1x
+Zarpazo de saga | Hag's Swipe: $$ realiza un ataque de garra espectral.
+
+# Pico de hacha gigante | Giant Axe Beak
+Monstruosidad | H | U
+15 5 8d12+32 | 15 m
+21 14 19 3 12 5 |
+hab: Percepción +4
+vd: 5
+$ el pico de hacha
+[A]
+Ataque múltiple | Multiattack: $$ realiza un ataque de pico afilado y uno de garras.
+Garras | Talons: @c +8 1,5: {2d8+5 perforante}. %D Grande
+Pico afilado | Sharpened Beak: @c +8 3: {2d12+5 cortante}, y una criatura a 1,5 m o menos del objetivo (a elección de $) recibe {1d12 cortante}.
+
+# Piromante azer | Azer Pyromancer
+Elemental | M | LN
+18 2 13d8+39 | 9 m
+15 14 16 12 18 13 | Con +6, Sab +7
+hab: Conocimiento arcano +4, Percepción +7
+inm: fuego, veneno; envenenado
+id: primordial (ígneo)
+vd: 6
+$ el azer
+[T]
+Aura de fuego | Fire Aura: Al final de cada uno de los turnos de $, todas las criaturas que elija en una emanación de 1,5 m que se origina en él reciben {2d10 fuego}, a menos que $ tenga el estado de incapacitado.
+Iluminación | Illumination: $$ emite luz brillante en un radio de 3 m y luz tenue otros 3 m más allá.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de estallido de llamas.
+Estallido de llamas | Flame Burst: @x +7 1,5 36: {2d10+4 fuego}.
+!CONJ Sab 15 nomat: A voluntad: *Elementalism*, *Mage Hand* // 1/día: *Fireball*
+[R]
+Reprensión infernal (2/día) | Hellish Rebuke (2/Day): $$ lanza *Hellish Rebuke* %resp
+
+# Bandido embaucador | Bandit Deceiver
+Humanoide | MS | N
+16 6 20d8+40 | 9 m
+8 16 14 17 12 16 | Des +6
+hab: Acrobacias +6, Percepción +4, Sigilo +9
+eq: dagas (6), varita
+id: común, jerga de ladrones
+vd: 7
+$ el bandido
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de daga.
+Daga | Dagger: @x +6 1,5 6/18: {2d4+3 perforante} más {3d6 veneno}.
+Fogonazo cegador (recarga 4–6) | Blinding Flash (Recharge 4–6): @s Con 14, todas las criaturas en una esfera de 3 m de radio centrada en un punto que $ pueda ver a 36 m o menos. Fallo: {3d6+3 radiante} y el objetivo tendrá el estado de cegado hasta el principio del siguiente turno de $. ½
+!CONJ Int 14: A voluntad: *Disguise Self*, *Mage Hand*, *Minor Illusion* // 1/día cada uno: *Hold Person* (versión de nivel 4), *Mage Armor* (incluido en la CA), *Major Image*
+
+# Bandido señor del crimen | Bandit Crime Lord
+Humanoide | MS | N
+17 9 26d8+52 | 9 m
+10 20 14 18 14 15 | Des +9, Con +6
+hab: Acrobacias +9, Percepción +10, Sigilo +13
+eq: armadura de cuero tachonado, cimitarra, pistolas (2)
+id: común, jerga de ladrones
+vd: 11
+$ el bandido
+[T]
+Evasión | Evasion: Si $ se ve sometido a un efecto que le permite hacer una tirada de salvación de Destreza para sufrir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de cimitarra y pistola.
+Cimitarra | Scimitar: @c +9 1,5: {2d6+5 cortante} más {4d6 veneno}.
+Pistola | Pistol: @d +9 9/27: {1d10+5 perforante} más {4d6 veneno}.
+[B]
+Puntería letal | Deadly Aim: $$ se otorga ventaja en la siguiente tirada de ataque que haga durante el turno actual. Si ese ataque acierta, el objetivo recibe {8d6 veneno} adicional.
+
+# Banshee | Banshee
+Muerto viviente | M | CE
+12 2 12d8 | 1,5 m, volar 12 m (levitar)
+1 14 10 12 11 17 | Sab +2
+res: ácido, contundente, cortante, fuego, perforante, relámpago, trueno
+inm: frío, necrótico, veneno; agarrado, apresado, asustado, cansancio, derribado, envenenado, hechizado, paralizado, petrificado
+sen: visión en la oscuridad 18 m
+id: común, elfo
+vd: 4
+$ la banshee
+[T]
+Detectar vida | Detect Life: $$ percibe mágicamente la dirección en la que se encuentran las criaturas a 1,5 km o menos que no sean autómatas ni muertos vivientes.
+!INC
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de toque corruptor y usa su acción de horrorizar.
+Toque corruptor | Corrupting Touch: @c +5 1,5: {1d8+3 necrótico}.
+Horrorizar | Horrify: @s Sab 13, una criatura que $ pueda ver a 18 m o menos y que pueda verla a ella. Fallo: el objetivo tendrá el estado de asustado hasta el principio del siguiente turno de $. Éxito: el objetivo es inmune a la acción de horrorizar de esta banshee durante 24 horas.
+Gemido letal (1/día) | Deathly Wail (1/Day): $$ emite un lúgubre gemido si no está bajo la luz del sol. @s Con 13, todas las criaturas a 9 m o menos que puedan oír el gemido y no sean autómatas ni muertos vivientes. Fallo: si el objetivo tiene 25 puntos de golpe o menos, se reducen a 0. De lo contrario, recibe {3d6 psíquico}.
+
+# Barlgura | Barlgura
+Infernal (demonio) | L | CE
+15 2 10d10+30 | 12 m, trepar 12 m
+18 15 16 7 14 9 | Des +5, Con +6
+hab: Percepción +5, Sigilo +5
+res: frío, fuego, relámpago
+inm: veneno; envenenado
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: abisal; telepatía 36 m
+vd: 5
+$ el barlgura
+[T]
+!ABISMO
+[A]
+Ataque múltiple | Multiattack: $$ realiza un ataque de mordisco atormentador y dos de vapuleo.
+Mordisco atormentador | Tormenting Bite: @c +7 1,5: {2d6+4 perforante} más {2d12 psíquico}.
+Vapuleo | Thrash: @c +7 1,5: {1d10+4 contundente}. %D Grande
+!CONJ Sab 13 nomat: 2/día cada uno: *Disguise Self*, *Invisibility* (solo sobre sí mismo) // 1/día cada uno: *Entangle*, *Phantasmal Killer* (versión de nivel 6)
+[B]
+Salto | Leap: $$ salta hasta 12 m gastando 3 m de movimiento.
+
+# Contemplador | Beholder
+Aberración | L | LE
+18 12 20d10+80 | 1,5 m, volar 12 m (levitar)
+16 14 18 17 15 17 | Con +9, Sab +7
+hab: Percepción +12
+inm: derribado
+sen: visión en la oscuridad 36 m
+id: habla de las profundidades, infracomún
+vd: 13
+$ el contemplador
+[T]
+!RL 3/día o 4/día en la guarida
+[A]
+Ataque múltiple | Multiattack: $$ usa sus rayos oculares tres veces.
+Mordisco | Bite: @c +8 1,5: {3d6+3 perforante}.
+Rayos oculares | Eye Rays: $$ dispara al azar uno de los siguientes rayos mágicos a un objetivo que pueda ver a 36 m o menos de él (tira 1d10; repite la tirada si ya ha usado ese rayo durante este turno): // 1: Rayo hechizador. @s Sab 16. Fallo: {3d8 psíquico} y el objetivo tendrá el estado de hechizado durante 1 hora o hasta que reciba daño. ½ // 2: Rayo paralizador. @s Con 16. Fallo: el objetivo tendrá el estado de paralizado y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente. // 3: Rayo de miedo. @s Sab 16. Fallo: {4d6 psíquico} y el objetivo tendrá el estado de asustado hasta el final de su siguiente turno. ½ // 4: Rayo ralentizador. @s Con 16. Fallo: {4d8 necrótico}. Hasta el final del siguiente turno del objetivo, su velocidad se reduce a la mitad, no puede llevar a cabo reacciones y solo puede realizar una acción o una acción adicional en su turno, no ambas. ½ // 5: Rayo debilitador. @s Con 16. Fallo: {3d8 veneno} y el objetivo tendrá el estado de envenenado hasta el final de su siguiente turno. Mientras esté envenenado, no puede recuperar puntos de golpe. ½ // 6: Rayo telequinético. @s Fue 16 (el objetivo la supera automáticamente si es Gargantuesco). Fallo: $ mueve al objetivo hasta 9 m en cualquier dirección. El objetivo tendrá el estado de apresado hasta el principio del siguiente turno de $ o hasta que este tenga el estado de incapacitado. $$ también puede manipular objetos con precisión con este rayo, como usar una herramienta o abrir una puerta o un recipiente. // 7: Rayo de sueño. @s Sab 16 (el objetivo la supera automáticamente si es un autómata o un muerto viviente). Fallo: el objetivo tendrá el estado de inconsciente durante 1 minuto. El estado termina si el objetivo recibe daño o si una criatura a 1,5 m o menos lleva a cabo una acción para despertarlo. // 8: Rayo petrificador. @s Con 16. Primer fallo: el objetivo tendrá el estado de apresado y, si sigue apresado, repetirá la tirada de salvación al final de su siguiente turno; si la supera, se librará del efecto. Segundo fallo: el objetivo tendrá el estado de petrificado en vez del de apresado. // 9: Rayo desintegrador. @s Des 16. Fallo: {8d8 fuerza}. Si el objetivo es un objeto no mágico o una creación de fuerza mágica, un cubo de 3 m del mismo se desintegra en polvo. ½ Fallo o éxito: si el objetivo es una criatura y este daño reduce sus puntos de golpe a 0, se desintegra en polvo. // 10: Rayo mortal. @s Des 16. Fallo: {10d10 necrótico}. ½ Fallo o éxito: el objetivo muere si el rayo reduce sus puntos de golpe a 0.
+[B]
+Cono antimagia | Antimagic Cone: El ojo central de $ emite una onda antimagia en un cono de 45 m. Hasta el principio de su siguiente turno, esa área actúa como el conjuro *Antimagic Field* y también afecta a los propios rayos oculares de $.
+[L3/4]
+Dentellada | Chomp: $$ realiza dos ataques de mordisco.
+Mirar con furia | Glare: $$ usa sus rayos oculares.
+
+# Comandante berserker | Berserker Commander
+Humanoide | MS | N
+15 5 16d8+64 | 12 m
+19 14 19 10 14 9 | Fue +7, Con +7
+hab: Atletismo +7, Percepción +5
+inm: asustado, hechizado
+eq: hacha a dos manos, jabalinas (5)
+id: común
+vd: 8
+$ el berserker
+[T]
+Frenesí maltrecho | Bloodied Frenzy: Mientras esté maltrecho, $ tiene ventaja en las tiradas de ataque y de salvación.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de hacha a dos manos y jabalina.
+Hacha a dos manos | Greataxe: @c +7 1,5: {1d12+4 cortante} más {3d6 trueno} al objetivo o a otra criatura a 1,5 m o menos de él.
+Jabalina | Javelin: @x +7 1,5 9/36: {4d6+4 perforante}, y la velocidad del objetivo se reduce 1,5 m hasta el principio del siguiente turno de $.
+[B]
+Acometida frenética | Frenzied Rush: Cada aliado a 9 m o menos de $ puede usar una reacción para moverse hasta la mitad de su velocidad sin provocar ataques de oportunidad. $$ también puede moverse hasta la mitad de su velocidad sin provocar ataques de oportunidad.
+
+# Marchito ramita | Twig Blight
+Planta | S | NE
+14 2 2d6 | 6 m
+6 14 11 4 8 3 |
+hab: Sigilo +4
+vul: fuego
+inm: ensordecido
+sen: visión ciega 18 m
+id: entiende común, pero no puede hablar
+vd: 1/8
+$ el marchito
+[T]
+!MANADA
+[A]
+Garra | Claw: @c +4 1,5: {1d4+2 cortante}.
+
+# Marchito aguja | Needle Blight
+Planta | M | NE
+12 1 3d8+3 | 9 m
+12 12 13 4 8 3 |
+inm: ensordecido
+sen: visión ciega 18 m
+id: entiende común, pero no puede hablar
+vd: 1/4
+$ el marchito
+[A]
+Garra | Claw: @c +3 1,5: {2d4+1 cortante}.
+Agujas | Needles: @d +3 9/18: {2d4+1 perforante}.
+
+# Marchito enredadera | Vine Blight
+Planta | M | NE
+12 -1 3d8+6 | 6 m
+15 8 14 5 10 3 |
+hab: Sigilo +1
+inm: ensordecido
+sen: visión ciega 18 m
+id: común
+vd: 1/2
+$ el marchito
+[A]
+Enredadera constrictora | Constricting Vine: @c +4 3: {1d8+2 contundente}. %G Grande 12. Hasta que termine el agarre, el objetivo recibe {1d8 contundente} al principio de cada uno de sus turnos y $ no puede realizar ataques de enredadera constrictora.
+Plantas enmarañadoras (recarga 5–6) | Entangling Plants (Recharge 5–6): $$ lanza el conjuro *Entangle*, utilizando la Constitución como aptitud mágica (CD de salvación de conjuros 12).
+
+# Marchito árbol | Tree Blight
+Planta | H | NE
+15 3 10d12+50 | 9 m
+23 10 20 6 10 3 |
+inm: ensordecido
+sen: visión ciega 18 m
+id: entiende común y druídico, pero no puede hablar
+vd: 7
+$ el marchito
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de rama y usa su raíz apresadora.
+Rama | Branch: @c +9 4,5: {3d6+6 contundente}.
+Raíz apresadora | Grasping Root: @s Fue 17, una criatura Grande o más pequeña que $ pueda ver a 4,5 m o menos. Fallo: el objetivo es atraído hasta 3 m en línea recta hacia $ y tendrá el estado de agarrado (CD 16 para escapar) por una de seis raíces. Hasta que termine el agarre, el objetivo recibe {2d6+6 contundente} al principio de cada uno de sus turnos.
+[B]
+Rechinar | Gnash: @s Des 17, una criatura agarrada por $. Fallo: {3d8+6 perforante}. ½
+
+# Marchito de Gulthias | Gulthias Blight
+Planta | G | NE
+20 5 16d20+96 | 15 m
+25 10 22 10 18 12 |
+hab: Percepción +9
+res: fuego, necrótico
+inm: ensordecido
+sen: visión ciega 36 m
+id: común, druídico
+vd: 16
+$ el marchito
+[T]
+Semillas marchitas | Blight Seeds: Cuando finaliza un descanso largo, $ expulsa 1d6 semillas a espacios sin ocupar del suelo a 9 m o menos de él. Tras 24 horas, las semillas se convierten en criaturas bajo su control. Tira 1d8 por cada semilla para determinar en qué se convierte: con 1–4, un marchito ramita; con 5–6, un marchito aguja; con 7–8, un marchito enredadera.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de golpe y descarga de espinas. También usa su raíz consumidora de vida.
+Golpe | Slam: @c +12 3: {4d8+7 contundente}.
+Descarga de espinas | Thorn Volley: @d +12 18/54: {3d8+7 perforante}.
+Raíz consumidora de vida | Life-Draining Root: @s Con 20, una criatura Enorme o más pequeña que $ pueda ver a 3 m o menos. Fallo: {2d6+7 necrótico} y el objetivo tendrá el estado de agarrado (CD 17 para escapar) por una de seis raíces. Hasta que termine el agarre, el objetivo tendrá el estado de apresado y recibirá {4d6 necrótico} al principio de cada uno de sus turnos. Sus puntos de golpe máximos se reducen en una cantidad igual al daño necrótico sufrido y $ recupera esa misma cantidad de puntos de golpe.

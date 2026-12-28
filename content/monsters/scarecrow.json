@@ -17,38 +17,64 @@
     "es": "Caótico malvado",
     "en": "Chaotic Evil"
   },
-  "armorClass": 10,
+  "armorClass": 11,
   "hitPoints": "27 (6d8)",
+  "initiative": "+3 (13)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
+    "str": 11,
     "dex": 13,
-    "con": 10,
+    "con": 11,
     "int": 10,
     "wis": 10,
-    "cha": 10
+    "cha": 13
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; asustado, cansancio, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": ""
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
-    "en": "Darkvision 60 ft.; Passive Perception 10"
+    "en": ""
   },
-  "languages": {
-    "es": "Común plus one other Idioma",
-    "en": "Common plus one other language"
-  },
-  "challengeRating": "?",
+  "challengeRating": "1",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra temible",
+        "en": "Fearsome Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 6 (2d4 + 1) de daño cortante, y el objetivo tendrá el estado de asustado hasta el final del siguiente turno del espantapájaros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada aterradora",
+        "en": "Terrifying Glare"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 11, una criatura que el espantapájaros pueda ver a 9 m o menos. Fallo: el objetivo tendrá el estado de asustado hasta el final del siguiente turno del espantapájaros. Mientras esté asustado, tendrá el estado de paralizado.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.269). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.269). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

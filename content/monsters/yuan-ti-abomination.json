@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Grande",
-    "en": "Medium"
+    "en": "Large"
   },
   "type": {
     "es": "Monstruosidad",
@@ -17,42 +17,116 @@
     "es": "Neutral malvado",
     "en": "Neutral Evil"
   },
-  "armorClass": 12,
-  "hitPoints": "65 (12d8 + '12)",
+  "armorClass": 15,
+  "hitPoints": "127 (15d10 + 45)",
+  "initiative": "+6 (16)",
   "speed": {
-    "es": "9 m, escalar 9 m",
-    "en": "30 ft., Climb 30 ft."
+    "es": "12 m, trepar 9 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 19,
+    "dex": 16,
+    "con": 17,
+    "int": 17,
+    "wis": 18,
+    "cha": 15
   },
   "skills": {
-    "es": "Sigilo +4 (+6 while in snake form)",
-    "en": "Stealth +4 (+6 while in snake form)"
+    "es": "Percepción +7, Sigilo +6",
+    "en": ""
   },
-  "senses": {
-    "es": "Visión en la oscuridad 18 m; Percepción pasiva I3",
-    "en": "Darkvision 60 ft.; Passive Perception I3"
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": ""
   },
   "languages": {
-    "es": "Abisal, Común, Dracónico",
-    "en": "Abyssal, Common, Draconic"
+    "es": "Abisal, común, dracónico",
+    "en": ""
   },
-  "challengeRating": "3",
-  "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El yuan-ti tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El yuan-ti realiza dos ataques de mordisco y puede usar su lanzamiento de conjuros para lanzar sugestión, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 11 (2d6 + 4) de daño perforante más 10 (3d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Constreñir",
+        "en": "Constrict"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 15, una criatura Grande o más pequeña a 1,5 m o menos. Fallo: 28 (7d6 + 4) de daño contundente. El objetivo tendrá el estado de agarrado (CD 14 para escapar) y el de apresado hasta que termine el agarre. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rociada venenosa (recarga 5–6)",
+        "en": "Poison Spray (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 14, todas las criaturas en un cono de 9 m. Fallo: 21 (6d6) de daño de veneno y el objetivo tendrá el estado de envenenado hasta el final del siguiente turno del yuan-ti. Mientras esté envenenado, tiene el estado de cegado. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El yuan-ti lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: encantar animal (solo serpientes)\n3/día: sugestión\nSolo en forma de yuan-ti.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El yuan-ti se transforma en una serpiente Grande o vuelve a su forma auténtica. Si muere, permanece en la forma que tuviera. Su perfil es el mismo en todas las formas, salvo donde se indique. El equipo que vista o lleve no se transforma.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.345). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.345). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

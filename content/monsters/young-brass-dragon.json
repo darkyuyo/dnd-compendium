@@ -1,0 +1,104 @@
+{
+  "id": "monster-young-brass-dragon",
+  "slug": "young-brass-dragon",
+  "name": {
+    "es": "Dragón de oropel joven",
+    "en": "Young Brass Dragon"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Dragón (metálico)",
+    "en": "Dragon (Metallic)"
+  },
+  "alignment": {
+    "es": "Caótico bueno",
+    "en": "Chaotic Good"
+  },
+  "armorClass": 17,
+  "hitPoints": "110 (13d10 + 39)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "12 m, excavar 6 m, volar 24 m",
+    "en": "40 ft., Burrow 20 ft., Fly 80 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 10,
+    "con": 17,
+    "int": 12,
+    "wis": 11,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +3, Sab +3",
+    "en": "Dex +3, Wis +3"
+  },
+  "skills": {
+    "es": "Percepción +6, Persuasión +5, Sigilo +3",
+    "en": "Perception +6, Persuasion +5, Stealth +3"
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 16",
+    "en": "Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 16"
+  },
+  "languages": {
+    "es": "Común, dracónico",
+    "en": "Common, Draconic"
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir dos ataques por un uso de su aliento somnífero.",
+        "en": "The dragon makes three Rend attacks. It can replace two attacks with a use of Sleep Breath."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 15 (2d10 + 4) de daño cortante.",
+        "en": "Melee Attack Roll: +7, reach 10 ft. Hit: 15 (2d10 + 4) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego (recarga 5–6)",
+        "en": "Fire Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": ". Tirada de salvación de Destreza: CD 14, todas las criaturas en una línea de 12 m de largo y 1,5 m de ancho. Fallo: 38 (11d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ". Dexterity Saving Throw: DC 14, each creature in a 40-foot-long, 5-foot-wide Line. Failure: 38 (11d6) Fire damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento somnífero",
+        "en": "Sleep Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 14, todas las criaturas en un cono de 9 m. Fallo: el objetivo tendrá el estado de incapacitado hasta el final de su siguiente turno, momento en el que repetirá la tirada de salvación. Segundo fallo: el objetivo tendrá el estado de inconsciente durante 1 minuto. Este efecto acabará si el objetivo sufre daño o si una criatura que se encuentre a 1,5 m o menos de él lleva a cabo una acción para despertarlo.",
+        "en": "Constitution Saving Throw: DC 14, each creature in a 30-foot Cone. Failure: The target has the Incapacitated condition until the end of its next turn, at which point it repeats the save. Second Failure: The target has the Unconscious condition for 1 minute. This effect ends for the target if it takes damage or a creature within 5 feet of it takes an action to wake it."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

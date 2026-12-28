@@ -1,0 +1,90 @@
+{
+  "id": "monster-scout",
+  "slug": "scout",
+  "name": {
+    "es": "Batidor",
+    "en": "Scout"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "16 (3d8 + 3)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 14,
+    "con": 12,
+    "int": 11,
+    "wis": 13,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Naturaleza +4, Percepción +5, Sigilo +6, Supervivencia +5",
+    "en": "Nature +4, Perception +5, Stealth +6, Survival +5"
+  },
+  "gear": {
+    "es": "Arco largo, armadura de cuero, espada corta",
+    "en": "Leather Armor, Longbow, Shortsword"
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": "Passive Perception 15"
+  },
+  "languages": {
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El batidor realiza dos ataques con su arco largo o su espada corta en cualquier combinación.",
+        "en": "The scout makes two attacks, using Shortsword and Longbow in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": "Shortsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño perforante.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": "Longbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 45/180 m. Acierto: 6 (1d8 + 2) de daño perforante.",
+        "en": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8 + 2) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

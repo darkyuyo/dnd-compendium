@@ -1,0 +1,185 @@
+{
+  "id": "monster-ebonbane",
+  "slug": "ebonbane",
+  "name": {
+    "es": "Ebonbane",
+    "en": "Ebonbane"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "130 (29d6 + 29)",
+  "initiative": "+14 (24)",
+  "speed": {
+    "es": "1,5 m, volar 15 m (levitar)",
+    "en": "5 ft., Fly 50 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 18,
+    "con": 13,
+    "int": 17,
+    "wis": 14,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Con +6, Sab +7",
+    "en": "Con +6, Wis +7"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +8, Historia +8, Percepción +7",
+    "en": "Arcana +8, History +8, Perception +7"
+  },
+  "resistances": {
+    "es": "Contundente, cortante, fuego, perforante, psíquico",
+    "en": "Bludgeoning, Fire, Piercing, Psychic, Slashing"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cansancio, ensordecido, envenenado, hechizado, paralizado, petrificado",
+    "en": "Necrotic, Poison; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 17",
+    "en": "Truesight 120 ft.; Passive Perception 17"
+  },
+  "languages": {
+    "es": "Común; telepatía 3 m",
+    "en": "Common; telepathy 10 ft."
+  },
+  "challengeRating": "13",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Ebonbane muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas y se teletransporta a algún lugar de la Mansión Shadowborn. Hasta entonces, funciona como una espada larga +3 cuando la empuña una criatura.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Ebonbane falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Ebonbane tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Ebonbane realiza tres ataques de Tajo de llama oscura. Puede sustituir uno de ellos por un uso de Poseer cadáver, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tajo de llama oscura",
+        "en": "Darkflame Slash"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 27 m. Impacto: 9 (1d10 + 4) de daño cortante más 10 (3d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Poseer cadáver (recarga 5-6)",
+        "en": "Possess Dead (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Ebonbane alza el cadáver de un Humanoide Mediano o Pequeño a 1,5 m o menos y lo posee. El cadáver empuña a Ebonbane y está bajo su control. Ebonbane obtiene 50 puntos de golpe temporales y su perfil es el mismo, salvo que su velocidad aumenta a 9 m y puede hablar a través del cadáver en cualquier idioma que este conociera en vida.\n\nLa posesión dura hasta que Ebonbane se quede con 0 puntos de golpe o le ponga fin como acción adicional. Una vez terminada, Ebonbane no puede volver a poseer ese cadáver, que se deshace en polvo 24 horas después.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Portador digno",
+        "en": "Worthy Wielder"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 17, un Humanoide voluntario a 1,5 m o menos. Fallo: 36 (8d8) de daño de fuerza. Si este daño reduce al objetivo a 0 puntos de golpe, Ebonbane devora su alma. Una criatura cuya alma haya sido devorada solo puede volver a la vida mediante un conjuro de deseo. Éxito: el objetivo se sintoniza con Ebonbane y puede empuñar la espada como objeto mágico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": "Parry"
+      },
+      "description": {
+        "es": "Desencadenante: una tirada de ataque cuerpo a cuerpo impacta a Ebonbane. Respuesta: Ebonbane suma 5 a su CA contra ese ataque, lo que puede hacer que falle.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Ebonbane puede emplear un uso para llevar a cabo una de las siguientes acciones. Ebonbane recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Represalia",
+        "en": "Retaliate"
+      },
+      "description": {
+        "es": "Ebonbane se mueve hasta la mitad de su velocidad y realiza un ataque de Tajo de llama oscura.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fulgor rúnico",
+        "en": "Runic Flare"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 17, cada criatura que Ebonbane elija en una emanación de 9 m que se origine en la espada. Fallo: el objetivo tiene el estado de cegado y repite la tirada de salvación al final de cada uno de sus turnos. Tras 1 minuto, tiene éxito automáticamente. Fallo o éxito: Ebonbane no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Espada viviente que alberga un odio más antiguo que las Tierras Sombrías. Mató a la paladina Kateri Shadowborn y quedó atada a su mansión. Solo dentro de ella se mueve por sí misma; fuera necesita a alguien que la empuñe.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "monster-nycaloth",
+  "slug": "nycaloth",
+  "name": {
+    "es": "Nycaloth",
+    "en": "Nycaloth"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal (yugoloth)",
+    "en": "Fiend (Yugoloth)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "152 (16d10 + 64)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 11,
+    "con": 19,
+    "int": 12,
+    "wis": 10,
+    "cha": 15
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +4",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Ácido, veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, infernal; telepatía 18 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación infernal",
+        "en": "Fiendish Restoration"
+      },
+      "description": {
+        "es": "Si el nycaloth muere fuera de Gehenna, su cuerpo se disuelve en icor, obtiene al instante un cuerpo nuevo y revive con todos sus puntos de golpe en algún lugar de Gehenna.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El nycaloth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El nycaloth realiza dos ataques de hacha mercurial.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hacha mercurial",
+        "en": "Mercurial Axe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 3 m o 9/27 m a distancia. Acierto: 18 (2d12 + 5) de daño cortante más 10 (3d6) de daño de fuerza. Acierto o fallo: el hacha vuelve mágicamente a la mano del nycaloth justo después de un ataque a distancia.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Teletransporte sombrío",
+        "en": "Shadowy Teleport"
+      },
+      "description": {
+        "es": "El nycaloth obtiene el estado de invisible durante 1 minuto y se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver. El estado termina antes si inflige daño.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

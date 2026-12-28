@@ -19,6 +19,7 @@ import {
   EquipmentItemSchema,
   FeatSchema,
   MonsterSchema,
+  RavenloftPageSchema,
   SpeciesSchema,
   SubclassSchema,
   SpellSchema,
@@ -140,6 +141,24 @@ async function validateAll() {
     }
     console.log(`OK ${section}/ (${files.length} files)`);
   }
+
+  // Ravenloft pages: every page has its text and every internal link resolves.
+  const ravenloft = path.join(content, "ravenloft");
+  const pages = z.array(RavenloftPageSchema).parse(await readJson(path.join(ravenloft, "index.json")));
+  const monsters = new Set((await fs.readdir(path.join(content, "monsters"))).map((f) => f.replace(".json", "")));
+  const slugs = new Set(pages.map((p) => p.slug));
+  for (const page of pages) {
+    const text = await fs.readFile(path.join(ravenloft, `${page.slug}.es.md`), "utf-8");
+    const links = [
+      ...page.darklords.map((s) => ["monsters", s]),
+      ...[...text.matchAll(/\]\(\/es\/([^/)]+)\/([^)]+)\)/g)].map((m) => [m[1], m[2]]),
+    ];
+    for (const [section, slug] of links) {
+      const known = section === "monsters" ? monsters : section === "ravenloft" ? slugs : undefined;
+      if (!known?.has(slug)) throw new Error(`ravenloft/${page.slug}: broken link ${section}/${slug}`);
+    }
+  }
+  console.log(`OK ravenloft/ (${pages.length} pages)`);
   console.log("All content validated.");
 }
 

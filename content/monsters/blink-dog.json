@@ -1,0 +1,77 @@
+{
+  "id": "monster-blink-dog",
+  "slug": "blink-dog",
+  "name": {
+    "es": "Perro intermitente",
+    "en": "Blink Dog"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 13,
+  "hitPoints": "22 (4d8 + 4)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 17,
+    "con": 12,
+    "int": 10,
+    "wis": 13,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Percepción +5, Sigilo +5",
+    "en": "Perception +5, Stealth +5"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": "Darkvision 60 ft.; Passive Perception 15"
+  },
+  "languages": {
+    "es": "Perro intermitente; entiende el elfo y el silvano, pero no puede hablarlos",
+    "en": "Blink Dog; understands Elvish and Sylvan but can’t speak them"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 5 (1d4 + 3) de daño perforante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Teletransporte (recarga 4–6)",
+        "en": "Teleport (Recharge 4–6)"
+      },
+      "description": {
+        "es": "El perro se teletransporta hasta 12 m a un espacio sin ocupar que pueda ver.",
+        "en": "The dog teleports up to 40 feet to an unoccupied space it can see."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

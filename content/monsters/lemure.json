@@ -1,0 +1,81 @@
+{
+  "id": "monster-lemure",
+  "slug": "lemure",
+  "name": {
+    "es": "Lémur",
+    "en": "Lemure"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": "Fiend (Devil)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 9,
+  "hitPoints": "9 (2d8)",
+  "initiative": "−3 (7)",
+  "speed": {
+    "es": "6 m",
+    "en": "20 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 5,
+    "con": 11,
+    "int": 1,
+    "wis": 11,
+    "cha": 3
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "immunities": {
+    "es": "Fuego, veneno; asustado, envenenado, hechizado",
+    "en": "Fire, Poison; Charmed, Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 10",
+    "en": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 10"
+  },
+  "languages": {
+    "es": "Entiende infernal, pero no puede hablar",
+    "en": "Understands Infernal but can’t speak"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación en los Infiernos",
+        "en": "Hellish Restoration"
+      },
+      "description": {
+        "es": "Si el lémur muere en los Nueve Infiernos, revive con todos sus puntos de golpe al cabo de 1d10 días salvo si lo mata una criatura bajo los efectos de un conjuro bendición o si se rocían sus restos con agua bendita.",
+        "en": "If the lemure dies in the Nine Hells, it revives with all its Hit Points in 1d10 days unless it is killed by a creature under the effects of a Bless spell or its remains are sprinkled with Holy Water."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Baba repulsiva",
+        "en": "Vile Slime"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 2 (1d4) de daño de veneno.",
+        "en": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Poison damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

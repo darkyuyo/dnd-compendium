@@ -7,48 +7,102 @@
   },
   "size": {
     "es": "Gargantuesco",
-    "en": "Large"
+    "en": "Gargantuan"
   },
   "type": {
     "es": "Monstruosidad",
-    "en": "creature"
+    "en": "Monstrosity"
   },
   "alignment": {
     "es": "Sin alineamiento",
-    "en": "it has the Crappled condition"
+    "en": "Unaligned"
   },
   "armorClass": 18,
   "hitPoints": "247 (15d20 + 90)",
+  "initiative": "+3 (13)",
   "speed": {
     "es": "15 m, excavar 15 m",
     "en": "50 ft., Burrow 50 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 28,
+    "dex": 7,
+    "con": 22,
+    "int": 1,
+    "wis": 8,
+    "cha": 4
+  },
+  "savingThrows": {
+    "es": "Con +11, Sab +4",
+    "en": "Con +11, Wis +4"
   },
   "senses": {
-    "es": "Vista ciega 9 m, Sentido sísmico 15 m;",
-    "en": "Blindsight 30 ft., Tremorsense 50 ft.;"
+    "es": "Sentir vibraciones 18 m, visión ciega 9 m; Percepción pasiva 9",
+    "en": "Blindsight 30 ft., Tremorsense 60 ft.; Passive Perception 9"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
   "challengeRating": "15",
   "proficiencyBonus": "+5",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Excavador",
+        "en": "Tunneler"
+      },
+      "description": {
+        "es": "El gusano puede excavar a través de roca sólida a la mitad de su velocidad excavando y deja a su paso un túnel de 3 m de diámetro.",
+        "en": "The worm can burrow through solid rock at half its Burrow Speed and leaves a 10-foot-diameter tunnel in its wake."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gusano realiza un ataque de mordisco y uno con su aguijón de la cola.",
+        "en": "The worm makes one Bite attack and one Tail Stinger attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón de la cola",
+        "en": "Tail Stinger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 3 m. Acierto: 16 (2d6 + 9) de daño perforante más 35 (10d6) de daño de veneno.",
+        "en": "Melee Attack Roll: +14, reach 10 ft. Hit: 16 (2d6 + 9) Piercing damage plus 35 (10d6) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 3 m. Acierto: 22 (3d8 + 9) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 19 para escapar) y el de apresada hasta que el agarre termine.",
+        "en": "Melee Attack Roll: +14, reach 10 ft. Hit: 22 (3d8 + 9) Piercing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 19), and it has the Restrained condition until the grapple ends."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Engullir",
+        "en": "Swallow"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 19, una criatura Grande o más pequeña agarrada por el gusano (puede tener hasta tres criaturas engullidas a la vez). Fallo: el objetivo será engullido por el gusano y se pondrá fin al estado de agarrado. Una criatura engullida tendrá los estados de apresada y cegada, tendrá cobertura completa contra los ataques y otros efectos fuera del gusano y recibirá 17 (5d6) de daño de ácido al principio de cada turno del gusano.\n\nSi el gusano sufre 30 o más de daño en un solo turno por parte de una criatura que esté dentro de él, deberá superar una tirada de salvación de Constitución con CD 21 al final de ese turno o regurgitará a todas las criaturas engullidas, que caerán en espacios a 1,5 m o menos del gusano y tendrán el estado de derribadas. Si el gusano muere, cualquier criatura engullida dejará de tener el estado de apresada y podrá gastar 6 m de movimiento para escapar del cadáver, del que saldrá con el estado de derribada.",
+        "en": "Strength Saving Throw: DC 19, one Large or smaller creature Grappled by the worm (it can have up to three creatures swallowed at a time). Failure: The target is swallowed by the worm, and the Grappled condition ends. A swallowed creature has the Blinded and Restrained conditions, has Total Cover against attacks and other effects outside the worm, and takes 17 (5d6) Acid damage at the start of each of the worm’s turns. If the worm takes 30 damage or more on a single turn from a creature inside it, the worm must succeed on a DC 21 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, each of which falls in a space within 5 feet of the worm and has the Prone condition. If the worm dies, any swallowed creature no longer has the Restrained condition and can escape from the corpse using 20 feet of movement, exiting Prone."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.250). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.250). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

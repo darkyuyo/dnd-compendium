@@ -1,0 +1,128 @@
+{
+  "id": "monster-drider",
+  "slug": "drider",
+  "name": {
+    "es": "Draña",
+    "en": "Drider"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "123 (13d10 + 52)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 19,
+    "con": 18,
+    "int": 13,
+    "wis": 16,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Percepción +6, Sigilo +10",
+    "en": "Perception +6, Stealth +10"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 16",
+    "en": "Darkvision 120 ft.; Passive Perception 16"
+  },
+  "languages": {
+    "es": "Elfo, infracomún",
+    "en": "Elvish, Undercommon"
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Caminar por telarañas",
+        "en": "Web Walker"
+      },
+      "description": {
+        "es": "La draña ignora todas las restricciones de movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": "The drider ignores movement restrictions caused by webs, and the drider knows the location of any other creature in contact with the same web."
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la luz solar",
+        "en": "Sunlight Sensitivity"
+      },
+      "description": {
+        "es": "Bajo la luz del sol, la draña tiene desventaja en las pruebas de característica y las tiradas de ataque.",
+        "en": "While in sunlight, the drider has Disadvantage on ability checks and attack rolls."
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "La draña puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": "The drider can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La draña realiza tres ataques con sus patas delanteras o su estallido venenoso en cualquier combinación.",
+        "en": "The drider makes three attacks, using Foreleg or Poison Burst in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido venenoso",
+        "en": "Poison Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +6, alcance 36 m. Acierto: 13 (3d6 + 3) de daño de veneno.",
+        "en": "Ranged Attack Roll: +6, range 120 ft. Hit: 13 (3d6 + 3) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Pata delantera",
+        "en": "Foreleg"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 13 (2d8 + 4) de daño perforante.",
+        "en": "Melee Attack Roll: +7, reach 10 ft. Hit: 13 (2d8 + 4) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Magia de la Reina Araña (recarga 5–6)",
+        "en": "Magic of the Spider Queen (Recharge 5–6)"
+      },
+      "description": {
+        "es": "La draña lanza fuego feérico, oscuridad o telaraña, que no requieren componentes materiales y utilizan la Sabiduría como aptitud mágica (CD de salvación de conjuros 14).",
+        "en": "The drider casts Darkness, Faerie Fire, or Web, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 14)."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

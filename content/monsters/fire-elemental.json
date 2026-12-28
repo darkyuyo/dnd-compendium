@@ -1,0 +1,121 @@
+{
+  "id": "monster-fire-elemental",
+  "slug": "fire-elemental",
+  "name": {
+    "es": "Elemental de fuego",
+    "en": "Fire Elemental"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "93 (11d10 + 33)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "15 m",
+    "en": "50 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 17,
+    "con": 16,
+    "int": 6,
+    "wis": 10,
+    "cha": 7
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Fuego, veneno; agarrado, apresado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+    "en": "Fire, Poison; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Primordial (ígneo)",
+    "en": "Primordial (Ignan)"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de fuego",
+        "en": "Fire Aura"
+      },
+      "description": {
+        "es": "Al final de cada turno del elemental, todas las criaturas en una emanación de 3 m que se origina en él reciben 5 (1d10) de daño de fuego y las criaturas y objetos inflamables en ella empiezan a arder.",
+        "en": "At the end of each of the elemental’s turns, each creature in a 10-foot Emanation originating from the elemental takes 5 (1d10) Fire damage. Creatures and flammable objects in the Emanation start burning."
+      }
+    },
+    {
+      "name": {
+        "es": "Forma de fuego",
+        "en": "Fire Form"
+      },
+      "description": {
+        "es": "El elemental puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo y puede entrar en el espacio de una criatura y detenerse allí. La primera vez que entre en el espacio de una criatura durante un turno, la criatura recibirá 5 (1d10) de daño de fuego.",
+        "en": "The elemental can move through a space as narrow as 1 inch without expending extra movement to do so, and it can enter a creature’s space and stop there. The first time it enters a creature’s space on a turn, that creature takes 5 (1d10) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Iluminación",
+        "en": "Illumination"
+      },
+      "description": {
+        "es": "El elemental emite luz brillante en un radio de 9 m y luz tenue 9 m más allá.",
+        "en": "The elemental sheds Bright Light in a 30- foot radius and Dim Light for an additional 30 feet."
+      }
+    },
+    {
+      "name": {
+        "es": "Susceptibilidad al agua",
+        "en": "Water Susceptibility"
+      },
+      "description": {
+        "es": "El elemental sufre 3 (1d6) de daño de frío por cada 1,5 m que se mueva en el agua o por cada 4 litros de agua que se viertan sobre él.",
+        "en": "The elemental takes 3 (1d6) Cold damage for every 5 feet the elemental moves in water or for every gallon of water splashed on it."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El elemental realiza dos ataques de quemadura.",
+        "en": "The elemental makes two Burn attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Quemadura",
+        "en": "Burn"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño de fuego. Si el objetivo es una criatura o un objeto inflamable, empezará a arder.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 10 (2d6 + 3) Fire damage. If the target is a creature or a flammable object, it starts burning."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

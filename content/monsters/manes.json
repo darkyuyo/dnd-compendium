@@ -1,0 +1,70 @@
+{
+  "id": "monster-manes",
+  "slug": "manes",
+  "name": {
+    "es": "Manes",
+    "en": "Manes"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 9,
+  "hitPoints": "9 (2d6 + 2)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 9,
+    "con": 13,
+    "int": 3,
+    "wis": 8,
+    "cha": 4
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; asustado, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende abisal, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
+    "en": ""
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 5 (2d4) de daño cortante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

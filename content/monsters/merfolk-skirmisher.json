@@ -2,7 +2,7 @@
   "id": "monster-merfolk-skirmisher",
   "slug": "merfolk-skirmisher",
   "name": {
-    "es": "Sirénido experto en escaramuzas",
+    "es": "Experto en escaramuzas sirénido",
     "en": "Merfolk Skirmisher"
   },
   "size": {
@@ -17,42 +17,57 @@
     "es": "Neutral",
     "en": "Neutral"
   },
-  "armorClass": 14,
-  "hitPoints": "97 ('15d8 + 30)",
+  "armorClass": 11,
+  "hitPoints": "11 (2d8 + 2)",
+  "initiative": "+1 (11)",
   "speed": {
     "es": "3 m, nadar 12 m",
     "en": "10 ft., Swim 40 ft."
   },
   "abilityScores": {
     "str": 10,
-    "dex": 18,
-    "con": 14,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
-  },
-  "skills": {
-    "es": "Percepción +7",
-    "en": "Perception +7"
+    "dex": 13,
+    "con": 12,
+    "int": 11,
+    "wis": 14,
+    "cha": 12
   },
   "senses": {
-    "es": "Percepción pasiva 17",
-    "en": "Passive Perception 17"
+    "es": "Percepción pasiva 12",
+    "en": "Passive Perception 12"
   },
   "languages": {
-    "es": "Común, Primordial (Aquan)",
+    "es": "Común, primordial (acuano)",
     "en": "Common, Primordial (Aquan)"
   },
-  "challengeRating": "6",
-  "proficiencyBonus": "+3",
-  "traits": [],
-  "actions": [],
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El sirénido puede respirar tanto dentro como fuera del agua.",
+        "en": "The merfolk can breathe air and water."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Lanza marina",
+        "en": "Ocean Spear"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +2, alcance 1,5 m o 6/18 m a distancia. Acierto: 3 (1d6) de daño perforante más 2 (1d4) de daño de frío. Si el objetivo es una criatura, su velocidad se reducirá en 3 m hasta el final de su siguiente turno. Acierto o fallo: la lanza regresa mágicamente a la mano del sirénido inmediatamente después de un ataque a distancia.",
+        "en": "Melee or Ranged Attack Roll: +2, reach 5 ft. or range 20/60 ft. Hit: 3 (1d6) Piercing damage plus 2 (1d4) Cold damage. If the target is a creature, its Speed decreases by 10 feet until the end of its next turn. Hit or Miss: The spear magically returns to the merfolk’s hand immediately after a ranged attack."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.209). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.209). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

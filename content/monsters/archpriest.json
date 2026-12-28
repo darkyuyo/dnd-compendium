@@ -1,0 +1,115 @@
+{
+  "id": "monster-archpriest",
+  "slug": "archpriest",
+  "name": {
+    "es": "Archisacerdote",
+    "en": "Archpriest"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide (clérigo)",
+    "en": "Humanoid (Cleric)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "240 (32d8 + 96)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 12,
+    "con": 17,
+    "int": 14,
+    "wis": 21,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Fue +7, Con +7, Int +6, Sab +9",
+    "en": ""
+  },
+  "skills": {
+    "es": "Medicina +9, Percepción +9, Perspicacia +9, Religión +10",
+    "en": ""
+  },
+  "gear": {
+    "es": "Cota de malla, símbolo sagrado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otros dos idiomas",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 19",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El archisacerdote realiza tres ataques de estallido radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido radiante",
+        "en": "Radiant Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +9, alcance 1,5 m o 18 m a distancia. Acierto: 27 (4d10 + 5) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Palabra sagrada (recarga 4–6)",
+        "en": "Holy Word (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 17, todos los enemigos en una emanación de 6 m que se origina en el archisacerdote. Fallo: 21 (6d6) de daño radiante y el objetivo tendrá el estado de aturdido hasta el final del siguiente turno del archisacerdote. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El archisacerdote lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: luz, taumaturgia\n1/día cada uno: golpe flamígero (versión de nivel 6), restablecimiento mayor, alzar a los muertos, zona de la verdad",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Ayuda divina (3/día)",
+        "en": "Divine Aid (3/Day)"
+      },
+      "description": {
+        "es": "El archisacerdote lanza bendición, disipar magia, palabra de curación o restablecimiento menor con la misma aptitud mágica que en su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

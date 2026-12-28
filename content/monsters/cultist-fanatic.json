@@ -1,0 +1,95 @@
+{
+  "id": "monster-cultist-fanatic",
+  "slug": "cultist-fanatic",
+  "name": {
+    "es": "Fanático sectario",
+    "en": "Cultist Fanatic"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "44 (8d8 + 8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 14,
+    "con": 12,
+    "int": 10,
+    "wis": 14,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Sab +4",
+    "en": "Wis +4"
+  },
+  "skills": {
+    "es": "Engaño +3, Persuasión +3, Religión +2",
+    "en": "Deception +3, Persuasion +3, Religion +2"
+  },
+  "gear": {
+    "es": "Armadura de cuero, símbolo sagrado",
+    "en": "Holy Symbol, Leather Armor"
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": "Passive Perception 12"
+  },
+  "languages": {
+    "es": "Común",
+    "en": "Common"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Cuchilla de pacto",
+        "en": "Pact Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño cortante más 7 (2d6) de daño necrótico.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage plus 7 (2d6) Necrotic damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El sectario lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 12, +4 a acertar con ataques de conjuro):\nA voluntad: luz, taumaturgia\n2/día: orden imperiosa\n1/día: inmovilizar persona",
+        "en": "The cultist casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 12, +4 to hit with spell attacks):\nAt Will: Light, Thaumaturgy\n2/Day: Command\n1/Day: Hold Person"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Arma espiritual (2/día)",
+        "en": "Spiritual Weapon (2/Day)"
+      },
+      "description": {
+        "es": "El sectario lanza el conjuro arma espiritual usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The cultist casts the Spiritual Weapon spell, using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

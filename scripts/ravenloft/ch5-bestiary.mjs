@@ -1,4 +1,5 @@
-// Ravenloft: The Horrors Within — Chapter 5 (Denizens of the Mists), Spanish translation.
+// Ravenloft: The Horrors Within — Chapter 5 (Denizens of the Mists, b1–b14) and the
+// Chapter 2 Darklords (b15–b16), Spanish translation.
 // Writes one file per monster to content/monsters/, source "ravenloft". Idempotent.
 // Run: node scripts/ravenloft/ch5-bestiary.mjs
 import fs from "fs";
@@ -8,7 +9,7 @@ const root = path.resolve(import.meta.dirname, "../..");
 const dir = path.join(root, "content", "monsters");
 
 const monsters = [];
-for (let i = 1; i <= 14; i++) {
+for (let i = 1; i <= 16; i++) {
   const mod = await import(`./bestiary/b${i}.mjs`);
   monsters.push(...mod.default);
 }
@@ -32,4 +33,4 @@ for (const m of monsters) {
   fs.writeFileSync(file, JSON.stringify(m, null, 2) + "\n");
 }
 
-console.log(`Ravenloft cap. 5: ${monsters.length} monstruos`);
+console.log(`Ravenloft: ${monsters.length} monstruos`);

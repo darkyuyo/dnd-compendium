@@ -1,0 +1,136 @@
+{
+  "id": "monster-oni",
+  "slug": "oni",
+  "name": {
+    "es": "Oni",
+    "en": "Oni"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "119 (14d10 + 42)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m, volar 9 m (levitar)",
+    "en": "30 ft., Fly 30 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 11,
+    "con": 16,
+    "int": 14,
+    "wis": 12,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +3, Con +6, Sab +4, Car +5",
+    "en": "Dex +3, Con +6, Wis +4, Cha +5"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +5, Engaño +8, Percepción +4",
+    "en": "Arcana +5, Deception +8, Perception +4"
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": "Darkvision 60 ft.; Passive Perception 14"
+  },
+  "languages": {
+    "es": "Común, gigante",
+    "en": "Common, Giant"
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El oni recupera 10 puntos de golpe al principio de cada uno de sus turnos si tiene al menos 1 punto de golpe.",
+        "en": "The oni regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El oni realiza dos ataques con sus garras o su rayo de pesadilla. Puede sustituir un ataque por un uso de su lanzamiento de conjuros.",
+        "en": "The oni makes two Claw or Nightmare Ray attacks. It can replace one attack with a use of Spellcasting."
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 10 (1d12 + 4) de daño cortante más 9 (2d8) de daño necrótico.",
+        "en": "Melee Attack Roll: +7, reach 10 ft. Hit: 10 (1d12 + 4) Slashing damage plus 9 (2d8) Necrotic damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo de pesadilla",
+        "en": "Nightmare Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 18 m. Acierto: 9 (2d6 + 2) de daño psíquico y el objetivo tendrá el estado de asustado hasta el principio del siguiente turno del oni.",
+        "en": "Ranged Attack Roll: +5, range 60 ft. Hit: 9 (2d6 + 2) Psychic damage, and the target has the Frightened condition until the start of the oni’s next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El oni se convierte en un humanoide Pequeño o Mediano, un gigante Grande o recupera su auténtica forma. Su perfil, salvo por el tamaño, es el mismo en todas las formas. Cualquier equipo que vista o lleve no se transformará.",
+        "en": "The oni shape-shifts into a Small or Medium Humanoid or a Large Giant, or it returns to its true form. Other than its size, its game statistics are the same in each form. Any equipment it is wearing or carrying isn’t transformed."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El oni lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13):\n1/día cada uno: dormir, forma gaseosa, hechizar persona (versión de nivel 2), oscuridad",
+        "en": "The oni casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 13):\n1/Day Each: Charm Person (level 2 version), Darkness, Gaseous Form, Sleep"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Invisibilidad",
+        "en": "Invisibility"
+      },
+      "description": {
+        "es": "El oni lanza invisibilidad sobre sí mismo, que no requiere componentes y utiliza la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The oni casts Invisibility on itself, requiring no spell components and using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

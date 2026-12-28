@@ -18,41 +18,80 @@
     "en": "Neutral Evil"
   },
   "armorClass": 15,
-  "hitPoints": "19 (3d8 + 5)",
+  "hitPoints": "115 (10d12 + 50)",
+  "initiative": "+3 (13)",
   "speed": {
-    "es": "6 m",
-    "en": "20 ft."
+    "es": "9 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
+    "str": 23,
     "dex": 10,
-    "con": 10,
-    "int": 10,
+    "con": 20,
+    "int": 6,
     "wis": 10,
-    "cha": 10
+    "cha": 3
   },
-  "skills": {
-    "es": "Sigilo +l",
-    "en": "Stealth +l"
-  },
-  "senses": {
-    "es": "Vista ciega 18 m; Percepción pasiva 10",
-    "en": "Blindsight 60 ft.; Passive Perception 10"
+  "immunities": {
+    "es": "Ensordecido",
+    "en": ""
   },
   "languages": {
-    "es": "Común",
-    "en": "Common"
+    "es": "Entiende común y druídico, pero no puede hablar",
+    "en": ""
   },
-  "challengeRating": "112",
-  "proficiencyBonus": "+2",
+  "senses": {
+    "es": "Visión ciega 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
   "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El marchito realiza dos ataques de rama y usa su raíz apresadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rama",
+        "en": "Branch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 4,5 m. Acierto: 16 (3d6 + 6) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Raíz apresadora",
+        "en": "Grasping Root"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 17, una criatura Grande o más pequeña que el marchito pueda ver a 4,5 m o menos. Fallo: el objetivo es atraído hasta 3 m en línea recta hacia el marchito y tendrá el estado de agarrado (CD 16 para escapar) por una de seis raíces. Hasta que termine el agarre, el objetivo recibe 13 (2d6 + 6) de daño contundente al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Rechinar",
+        "en": "Gnash"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 17, una criatura agarrada por el marchito. Fallo: 19 (3d8 + 6) de daño perforante. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.44). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.44). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

@@ -1,0 +1,77 @@
+{
+  "id": "monster-pteranodon",
+  "slug": "pteranodon",
+  "name": {
+    "es": "Pteranodon",
+    "en": "Pteranodon"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Bestia (dinosaurio)",
+    "en": "Beast (Dinosaur)"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "13 (3d8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "3 m, volar 18 m",
+    "en": "10 ft., Fly 60 ft."
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 15,
+    "con": 10,
+    "int": 2,
+    "wis": 9,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Percepción +1",
+    "en": "Perception +1"
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": "Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Pasar volando",
+        "en": "Flyby"
+      },
+      "description": {
+        "es": "El pteranodon no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.",
+        "en": "The pteranodon doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño perforante.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

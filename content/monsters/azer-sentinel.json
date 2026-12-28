@@ -1,0 +1,91 @@
+{
+  "id": "monster-azer-sentinel",
+  "slug": "azer-sentinel",
+  "name": {
+    "es": "Centinela azer",
+    "en": "Azer Sentinel"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 17,
+  "hitPoints": "39 (6d8 + 12)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 12,
+    "con": 15,
+    "int": 12,
+    "wis": 13,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Con +4",
+    "en": "Con +4"
+  },
+  "immunities": {
+    "es": "Fuego, veneno; envenenado",
+    "en": "Fire, Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": "Passive Perception 11"
+  },
+  "languages": {
+    "es": "Primordial (ígneo)",
+    "en": "Primordial (Ignan)"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de fuego",
+        "en": "Fire Aura"
+      },
+      "description": {
+        "es": "Al final de cada turno del azer, todas las criaturas a elección del azer en una emanación de 1,5 m que se origina en él recibirán 5 (1d10) de daño de fuego, a menos que el azer tenga el estado de incapacitado.",
+        "en": "At the end of each of the azer’s turns, each creature of the azer’s choice in a 5-foot Emanation originating from the azer takes 5 (1d10) Fire damage unless the azer has the Incapacitated condition."
+      }
+    },
+    {
+      "name": {
+        "es": "Iluminación",
+        "en": "Illumination"
+      },
+      "description": {
+        "es": "El azer emite luz brillante en un radio de 3 m y luz tenue 3 m más allá.",
+        "en": "The azer sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Martillo ardiente",
+        "en": "Burning Hammer"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 8 (1d10 + 3) de daño contundente más 3 (1d6) de daño de fuego.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Bludgeoning damage plus 3 (1d6) Fire damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

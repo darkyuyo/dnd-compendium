@@ -1,0 +1,102 @@
+{
+  "id": "monster-manes-vaporspawn",
+  "slug": "manes-vaporspawn",
+  "name": {
+    "es": "Manes vaporoso",
+    "en": "Manes Vaporspawn"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "19 (3d8 + 6)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 12,
+    "con": 15,
+    "int": 5,
+    "wis": 8,
+    "cha": 3
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; agarrado, apresado, asustado, cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende abisal, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Contorsionista",
+        "en": "Contortionist"
+      },
+      "description": {
+        "es": "El manes puede moverse por espacios de tan solo 2,5 cm de ancho sin gastar movimiento adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vapores nauseabundos",
+        "en": "Sickening Vapors"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 12, todas las criaturas en una emanación de 1,5 m que se origina en el manes al final del turno de este. Fallo: el objetivo tendrá el estado de incapacitado hasta el final de su siguiente turno. Éxito: el objetivo es inmune a los vapores nauseabundos de este manes durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño cortante más 5 (2d4) de daño necrótico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Sigilo en las sombras",
+        "en": "Shadow Stealth"
+      },
+      "description": {
+        "es": "Si está en luz tenue u oscuridad, el manes lleva a cabo la acción de Esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "monster-green-dragon-wyrmling",
+  "slug": "green-dragon-wyrmling",
+  "name": {
+    "es": "Cría de dragón verde",
+    "en": "Green Dragon Wyrmling"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Dragón (cromático)",
+    "en": "Dragon (Chromatic)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "38 (7d8 + 7)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, nadar 9 m, volar 18 m",
+    "en": "30 ft., Fly 60 ft., Swim 30 ft."
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 12,
+    "con": 13,
+    "int": 14,
+    "wis": 11,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Des +3, Sab +2",
+    "en": "Dex +3, Wis +2"
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +3",
+    "en": "Perception +4, Stealth +3"
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": "Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": "Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 14"
+  },
+  "languages": {
+    "es": "Dracónico",
+    "en": "Draconic"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El dragón puede respirar tanto dentro como fuera del agua.",
+        "en": "The dragon can breathe air and water."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza dos ataques de desgarro.",
+        "en": "The dragon makes two Rend attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 7 (1d10 + 2) de daño cortante más 3 (1d6) de daño de veneno.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (1d10 + 2) Slashing damage plus 3 (1d6) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento venenoso (recarga 5–6)",
+        "en": "Poison Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 11, todas las criaturas en un cono de 4,5 m. Fallo: 21 (6d6) de daño de veneno. Éxito: la mitad del daño.",
+        "en": "Constitution Saving Throw: DC 11, each creature in a 15-foot Cone. Failure: 21 (6d6) Poison damage. Success: Half damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -10,44 +10,92 @@
     "en": "Medium"
   },
   "type": {
-    "es": "Aberración (beholder)",
-    "en": "Unknown"
+    "es": "Aberración (contemplador)",
+    "en": "Aberration (Beholder)"
   },
   "alignment": {
     "es": "Legal neutral",
-    "en": "Unaligned"
+    "en": "Lawful Neutral"
   },
-  "armorClass": 12,
-  "hitPoints": "22 (sd8)",
+  "armorClass": 14,
+  "hitPoints": "45 (7d8 + 14)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "9 m, volar 15 m (levitar)",
-    "en": "30 ft., Fly 50 ft. (hover)"
+    "es": "1,5 m, volar 9 m (levitar)",
+    "en": ""
   },
   "abilityScores": {
-    "str": 5,
+    "str": 8,
     "dex": 14,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 14,
+    "int": 13,
+    "wis": 14,
+    "cha": 11
   },
-  "senses": {
-    "es": "—",
-    "en": "—"
+  "skills": {
+    "es": "Percepción +6",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Cansancio, derribado",
+    "en": ""
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Habla de las profundidades, infracomún; telepatía 36 m",
+    "en": ""
   },
-  "challengeRating": "?",
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El espectador usa sus rayos oculares dos veces.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayos oculares",
+        "en": "Eye Rays"
+      },
+      "description": {
+        "es": "El espectador dispara al azar uno de los siguientes rayos mágicos a un objetivo que pueda ver a 27 m o menos de él (tira 1d4; repite la tirada si ya ha usado ese rayo durante este turno):\n1: Rayo de confusión. Tirada de salvación de Sabiduría: CD 12. Fallo: 5 (2d4) de daño psíquico y el objetivo no puede llevar a cabo reacciones hasta el final de su siguiente turno. En ese turno, no puede moverse y usa su acción para realizar un ataque cuerpo a cuerpo o a distancia contra una criatura al azar que tenga dentro del alcance. Si no puede atacar, no hace nada.\n2: Rayo paralizador. Tirada de salvación de Constitución: CD 12. Fallo: el objetivo tendrá el estado de paralizado y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente.\n3: Rayo de miedo. Tirada de salvación de Sabiduría: CD 12. Fallo: 5 (2d4) de daño psíquico y el objetivo tendrá el estado de asustado hasta el final de su siguiente turno.\n4: Rayo hiriente. Tirada de salvación de Constitución: CD 12. Fallo: 16 (3d10) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Reflejar conjuro",
+        "en": "Spell Reflection"
+      },
+      "description": {
+        "es": "Detonante: el espectador supera una tirada de salvación contra un conjuro, o la tirada de ataque de un conjuro falla contra él. Respuesta: Tirada de salvación de Destreza: CD 12, una criatura que el espectador pueda ver a 36 m o menos. Fallo: 10 (3d6) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.289). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.289). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

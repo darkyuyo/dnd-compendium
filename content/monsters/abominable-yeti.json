@@ -7,52 +7,115 @@
   },
   "size": {
     "es": "Enorme",
-    "en": "Medium"
+    "en": "Huge"
   },
   "type": {
     "es": "Monstruosidad",
-    "en": "Unknown"
+    "en": "Monstrosity"
   },
   "alignment": {
     "es": "Caótico malvado",
-    "en": "Unaligned"
+    "en": "Chaotic Evil"
   },
   "armorClass": 15,
-  "hitPoints": "137 (lldl2 + 66)",
+  "hitPoints": "137 (11d12 + 66)",
+  "initiative": "+4 (14)",
   "speed": {
-    "es": "12 m, escalar 12 m",
-    "en": "40 ft., Climb 40 ft."
+    "es": "12 m, trepar 12 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
+    "str": 24,
     "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 22,
+    "int": 9,
+    "wis": 13,
+    "cha": 9
   },
   "skills": {
     "es": "Percepción +9, Sigilo +8",
-    "en": "Perception +9, Stealth +8"
+    "en": ""
   },
-  "senses": {
-    "es": "Visión en la oscuridad 18 m; Percepción pasiva 19",
-    "en": "Darkvision 60 ft.; Passive Perception 19"
+  "immunities": {
+    "es": "Frío",
+    "en": ""
   },
   "languages": {
     "es": "Yeti",
-    "en": "Yeti"
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 19",
+    "en": ""
   },
   "challengeRating": "9",
   "proficiencyBonus": "+4",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Miedo al fuego",
+        "en": "Fear of Fire"
+      },
+      "description": {
+        "es": "Si el yeti recibe daño de fuego, tiene desventaja en las tiradas de ataque y las pruebas de característica hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El yeti puede usar su mirada gélida y realiza dos ataques con cualquier combinación de garra y lanzar hielo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 1,5 m. Acierto: 14 (2d6 + 7) de daño cortante más 7 (2d6) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzar hielo",
+        "en": "Ice Throw"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +11, alcance 18/72 m. Acierto: 12 (2d4 + 7) de daño contundente más 7 (2d6) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada gélida",
+        "en": "Chilling Gaze"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 18, una criatura que el yeti pueda ver a 9 m o menos. Fallo: 21 (6d6) de daño de frío y el objetivo tendrá el estado de paralizado hasta el principio del siguiente turno del yeti, a menos que tenga inmunidad al daño de frío. Éxito: el objetivo es inmune a la mirada gélida de este yeti durante 1 hora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de frío (recarga 6)",
+        "en": "Cold Breath (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 18, todas las criaturas en un cono de 9 m. Fallo: 45 (10d8) de daño de frío. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.340). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.340). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

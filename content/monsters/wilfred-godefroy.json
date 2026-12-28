@@ -1,0 +1,191 @@
+{
+  "id": "monster-wilfred-godefroy",
+  "slug": "wilfred-godefroy",
+  "name": {
+    "es": "Wilfred Godefroy",
+    "en": "Wilfred Godefroy"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "72 (16d8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, volar 9 m",
+    "en": "30 ft., Fly 30 ft."
+  },
+  "abilityScores": {
+    "str": 8,
+    "dex": 14,
+    "con": 10,
+    "int": 13,
+    "wis": 14,
+    "cha": 17
+  },
+  "skills": {
+    "es": "Intimidación +6, Percepción +5",
+    "en": "Intimidation +6, Perception +5"
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno",
+    "en": "Acid, Bludgeoning, Cold, Fire, Lightning, Piercing, Slashing, Thunder"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; agarrado, apresado, cansancio, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": "Necrotic, Poison; Charmed, Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 15",
+    "en": "Darkvision 120 ft.; Passive Perception 15"
+  },
+  "languages": {
+    "es": "Común",
+    "en": "Common"
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Wilfred muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Mordent.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Movimiento incorpóreo",
+        "en": "Incorporeal Movement"
+      },
+      "description": {
+        "es": "Wilfred puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Sufre 5 (1d10) de daño de fuerza si termina su turno dentro de un objeto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Wilfred falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aura posesiva",
+        "en": "Possessive Aura"
+      },
+      "description": {
+        "es": "Unos sirvientes fantasmales que intentan aferrarse a todo rodean a Wilfred en una emanación de 1,5 m que se origina en él. Una criatura que termine su turno en la zona está sujeta al siguiente efecto. Tirada de salvación de Carisma: CD 14. Fallo: el objetivo tiene el estado de hechizado. Mientras esté hechizado de este modo, su velocidad se reduce a 0. El objetivo repite la tirada de salvación al final de cada uno de sus turnos y se libra del efecto si tiene éxito. Tras 1 minuto, tiene éxito automáticamente.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Wilfred realiza dos ataques, usando Golpe con objeto o Rifle de caza en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe con objeto",
+        "en": "Object Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Impacto: 10 (2d6 + 3) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rifle de caza",
+        "en": "Hunting Rifle"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +6, alcance 12/36 m. Impacto: 9 (1d12 + 3) de daño necrótico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Desviar ataque",
+        "en": "Redirect Attack"
+      },
+      "description": {
+        "es": "Desencadenante: una criatura que Wilfred puede ver realiza una tirada de ataque contra él. Respuesta: Wilfred elige a una criatura Pequeña o Mediana a 1,5 m o menos que tenga el estado de hechizado. Ambos intercambian sus posiciones y la criatura pasa a ser el objetivo del ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Wilfred puede emplear un uso para llevar a cabo una de las siguientes acciones. Wilfred recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Paso escalofriante",
+        "en": "Bone-Chilling Step"
+      },
+      "description": {
+        "es": "Wilfred se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver, y cada criatura a 3 m o menos del espacio que abandona sufre 4 (1d8) de daño necrótico. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bala del destino",
+        "en": "Fated Bullet"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, una criatura que Wilfred pueda ver a 36 m o menos. Fallo: 16 (2d12 + 3) de daño necrótico, y el objetivo no puede recuperar puntos de golpe hasta el comienzo de su siguiente turno. Fallo o éxito: Wilfred no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Wilfred realiza un ataque de Golpe con objeto.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Fantasma de un aristócrata mezquino que mató a su padre por la herencia. Su esposa y su hija murieron con él en una noche de sangre, y lo culpan sin descanso en la Casa de la Colina del Grifo, desde donde él tiraniza a los espíritus de Mordent.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

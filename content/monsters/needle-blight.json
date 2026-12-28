@@ -1,0 +1,76 @@
+{
+  "id": "monster-needle-blight",
+  "slug": "needle-blight",
+  "name": {
+    "es": "Marchito aguja",
+    "en": "Needle Blight"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "16 (3d8 + 3)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 12,
+    "con": 13,
+    "int": 4,
+    "wis": 8,
+    "cha": 3
+  },
+  "immunities": {
+    "es": "Ensordecido",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende común, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m; Percepción pasiva 9",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 6 (2d4 + 1) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Agujas",
+        "en": "Needles"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +3, alcance 9/18 m. Acierto: 6 (2d4 + 1) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

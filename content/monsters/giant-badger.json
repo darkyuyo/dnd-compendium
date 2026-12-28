@@ -1,0 +1,70 @@
+{
+  "id": "monster-giant-badger",
+  "slug": "giant-badger",
+  "name": {
+    "es": "Tejón gigante",
+    "en": "Giant Badger"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "15 (2d8 + 6)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m, excavar 3 m",
+    "en": "30 ft., Burrow 10 ft."
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 10,
+    "con": 17,
+    "int": 2,
+    "wis": 12,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Percepción +3",
+    "en": "Perception +3"
+  },
+  "resistances": {
+    "es": "Veneno",
+    "en": "Poison"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": "Darkvision 60 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 6 (2d4 + 1) de daño perforante.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 6 (2d4 + 1) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

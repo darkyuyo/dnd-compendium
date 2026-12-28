@@ -1,0 +1,116 @@
+{
+  "id": "monster-empyrean-iota",
+  "slug": "empyrean-iota",
+  "name": {
+    "es": "Iota de empíreo",
+    "en": "Empyrean Iota"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Celestial o infernal (titán)",
+    "en": "Celestial or Fiend (Titan)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "22 (5d8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "1,5 m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 14,
+    "con": 10,
+    "int": 15,
+    "wis": 16,
+    "cha": 16
+  },
+  "skills": {
+    "es": "Historia +4, Percepción +5, Perspicacia +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Derribado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Todos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 9 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Movimiento incorpóreo",
+        "en": "Incorporeal Movement"
+      },
+      "description": {
+        "es": "El empíreo puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El empíreo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe de otro mundo",
+        "en": "Otherworldly Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 9 m a distancia. Acierto: 7 (1d8 + 3) de daño necrótico o radiante, a elección del empíreo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El empíreo lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\n1/día cada uno: bendición, restablecimiento menor (como acción)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Palabra de curación (1/día)",
+        "en": "Healing Word (1/Day)"
+      },
+      "description": {
+        "es": "El empíreo lanza palabra de curación con la misma aptitud mágica que en su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

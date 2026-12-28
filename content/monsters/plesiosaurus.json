@@ -1,0 +1,77 @@
+{
+  "id": "monster-plesiosaurus",
+  "slug": "plesiosaurus",
+  "name": {
+    "es": "Plesiosaurio",
+    "en": "Plesiosaurus"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Bestia (dinosaurio)",
+    "en": "Beast (Dinosaur)"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "68 (8d10 + 24)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "6 m, nadar 12 m",
+    "en": "20 ft., Swim 40 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 15,
+    "con": 16,
+    "int": 2,
+    "wis": 12,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +4",
+    "en": "Perception +3, Stealth +4"
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": "Passive Perception 13"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Aguantar la respiración",
+        "en": "Hold Breath"
+      },
+      "description": {
+        "es": "El plesiosaurio puede aguantar la respiración durante 1 hora.",
+        "en": "The plesiosaurus can hold its breath for 1 hour."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 11 (2d6 + 4) de daño perforante.",
+        "en": "Melee Attack Roll: +6, reach 10 ft. Hit: 11 (2d6 + 4) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

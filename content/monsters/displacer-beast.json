@@ -1,0 +1,103 @@
+{
+  "id": "monster-displacer-beast",
+  "slug": "displacer-beast",
+  "name": {
+    "es": "Bestia trémula",
+    "en": "Displacer Beast"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "76 (9d10 + 27)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 15,
+    "con": 16,
+    "int": 6,
+    "wis": 12,
+    "cha": 8
+  },
+  "languages": {
+    "es": "Entiende silvano, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Evitación",
+        "en": "Avoidance"
+      },
+      "description": {
+        "es": "Si la bestia sufre un efecto que le permita hacer una tirada de salvación para recibir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desplazamiento",
+        "en": "Displacement"
+      },
+      "description": {
+        "es": "Las tiradas de ataque contra la bestia tienen desventaja, ya que proyecta una ilusión que hace que parezca estar cerca de su posición real. Este atributo se suprime mientras la bestia tenga el estado de incapacitada.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La bestia realiza un ataque de desgarrar y uno de tentáculo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 9 (1d10 + 4) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculo",
+        "en": "Tentacle"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 11 (2d6 + 4) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

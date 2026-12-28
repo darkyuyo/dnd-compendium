@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
@@ -19,40 +19,83 @@
   },
   "armorClass": 17,
   "hitPoints": "65 (10d8 + 20)",
+  "initiative": "+3 (13)",
   "speed": {
     "es": "9 m",
     "en": "30 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
+    "str": 16,
+    "dex": 13,
+    "con": 14,
     "int": 10,
-    "wis": 10,
+    "wis": 11,
     "cha": 10
   },
   "skills": {
-    "es": "and clever tactics.",
-    "en": "and clever tactics."
+    "es": "Atletismo +5, Percepción +2",
+    "en": "Athletics +5, Perception +2"
+  },
+  "gear": {
+    "es": "Armadura de bandas, ballesta pesada, espadón",
+    "en": "Greatsword, Heavy Crossbow, Splint Armor"
   },
   "senses": {
-    "es": "Percepción pasiva 10",
-    "en": "Passive Perception 10"
+    "es": "Percepción pasiva 12",
+    "en": "Passive Perception 12"
   },
   "languages": {
-    "es": "Común",
-    "en": "Common"
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
   },
-  "challengeRating": "1",
+  "challengeRating": "3",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El guerrero realiza dos ataques con su espadón o su ballesta pesada.",
+        "en": "The warrior makes two Greatsword or Heavy Crossbow attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Espadón",
+        "en": "Greatsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta pesada",
+        "en": "Heavy Crossbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +3, alcance 30/120 m. Acierto: 12 (2d10 + 1) de daño perforante.",
+        "en": "Ranged Attack Roll: +3, range 100/400 ft. Hit: 12 (2d10 + 1) Piercing damage."
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": "Parry"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque cuerpo a cuerpo acierta al guerrero mientras sostiene un arma. Respuesta: el guerrero suma 2 a su CA contra ese ataque, lo que puede hacer que falle.",
+        "en": "Trigger: The warrior is hit by a melee attack roll while holding a weapon. Response: The warrior adds 2 to its AC against that attack, possibly causing it to miss."
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.320). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.320). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

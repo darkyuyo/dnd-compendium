@@ -17,42 +17,71 @@
     "es": "Caótico malvado",
     "en": "Chaotic Evil"
   },
-  "armorClass": 10,
-  "hitPoints": "13 (2d8 + a)",
+  "armorClass": 11,
+  "hitPoints": "13 (2d8 + 4)",
+  "initiative": "+0 (10)",
   "speed": {
-    "es": "9 m, escalar 9 m",
-    "en": "30 ft., Climb 30 ft."
+    "es": "9 m, trepar 9 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
+    "str": 14,
     "dex": 10,
-    "con": 10,
-    "int": 10,
+    "con": 14,
+    "int": 6,
     "wis": 10,
-    "cha": 10
+    "cha": 6
   },
   "skills": {
     "es": "Sigilo +4",
-    "en": "Stealth +4"
-  },
-  "senses": {
-    "es": "Visión en la oscuridad 15 m; Percepción pasiva 10",
-    "en": "Darkvision 50 ft.; Passive Perception 10"
+    "en": ""
   },
   "languages": {
-    "es": "Troglodyte",
-    "en": "Troglodyte"
+    "es": "Troglodita",
+    "en": ""
   },
-  "challengeRating": "?",
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1/4",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Hedor",
+        "en": "Stench"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 12, cualquier criatura (salvo los trogloditas) que empiece su turno en una emanación de 1,5 m que se origina en el troglodita. Fallo: el objetivo tendrá el estado de envenenado hasta el principio de su siguiente turno. Éxito: el objetivo es inmune al hedor de todos los trogloditas durante 1 hora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la luz solar",
+        "en": "Sunlight Sensitivity"
+      },
+      "description": {
+        "es": "Bajo la luz del sol, el troglodita tiene desventaja en las pruebas de característica y las tiradas de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño cortante.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.309). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.309). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

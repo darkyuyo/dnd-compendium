@@ -1,0 +1,111 @@
+{
+  "id": "monster-modron-pentadrone",
+  "slug": "modron-pentadrone",
+  "name": {
+    "es": "Modron pentadrón",
+    "en": "Modron Pentadrone"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "32 (5d10 + 5)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 14,
+    "con": 12,
+    "int": 10,
+    "wis": 10,
+    "cha": 13
+  },
+  "skills": {
+    "es": "Percepción +4",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Modron",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Desintegración",
+        "en": "Disintegration"
+      },
+      "description": {
+        "es": "Si el modron muere, se desintegra en polvo y deja atrás todo lo que vistiera o llevara.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El modron realiza cinco ataques de golpe o cinco de descarga eléctrica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Descarga eléctrica",
+        "en": "Electrical Discharge"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 36 m. Acierto: 5 (1d6 + 2) de daño de relámpago.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Gas paralizante (recarga 5–6)",
+        "en": "Paralysis Gas (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 11, todas las criaturas en un cono de 9 m. Fallo: el objetivo tendrá el estado de paralizado y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

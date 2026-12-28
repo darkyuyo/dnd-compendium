@@ -1,0 +1,126 @@
+{
+  "id": "monster-salamander-inferno-master",
+  "slug": "salamander-inferno-master",
+  "name": {
+    "es": "Maestro del averno salamandra",
+    "en": "Salamander Inferno Master"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "256 (27d10 + 108)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "12 m, trepar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 24,
+    "dex": 16,
+    "con": 18,
+    "int": 14,
+    "wis": 10,
+    "cha": 20
+  },
+  "savingThrows": {
+    "es": "Des +8, Sab +5",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "Frío",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "languages": {
+    "es": "Primordial (ígneo)",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de fuego",
+        "en": "Fire Aura"
+      },
+      "description": {
+        "es": "Al final de cada uno de los turnos de la salamandra, todas las criaturas que esta elija en una emanación de 3 m que se origina en ella reciben 10 (3d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "La salamandra tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La salamandra realiza dos ataques de tridente de llamas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tridente de llamas",
+        "en": "Flame Trident"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +12, alcance 1,5 m o 9/27 m a distancia. Acierto: 16 (2d8 + 7) de daño perforante más 14 (4d6) de daño de fuego. Acierto o fallo: el tridente vuelve mágicamente a la mano de la salamandra justo después de un ataque a distancia.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido infernal (recarga 5–6)",
+        "en": "Inferno Blast (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 18, todas las criaturas en una esfera de 9 m de radio centrada en un punto que la salamandra pueda ver a 36 m o menos. Fallo: 35 (10d6) de daño de fuego y el objetivo empieza a arder, pero recibe 5 (1d10) de daño de fuego al principio de cada uno de sus turnos en lugar del daño normal por arder. El objetivo obtiene 1 nivel de cansancio cada vez que recibe este daño por arder. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Movimiento abrasador",
+        "en": "Blazing Movement"
+      },
+      "description": {
+        "es": "La salamandra se mueve hasta su velocidad sin provocar ataques de oportunidad. Durante este movimiento, el fuego llena una emanación de 1,5 m que se origina en ella. Cuando la emanación entra en el espacio de una criatura, esta recibe 7 (2d6) de daño de fuego. Una criatura solo puede recibir este daño una vez por turno.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

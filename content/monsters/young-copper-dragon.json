@@ -1,0 +1,104 @@
+{
+  "id": "monster-young-copper-dragon",
+  "slug": "young-copper-dragon",
+  "name": {
+    "es": "Dragón de cobre joven",
+    "en": "Young Copper Dragon"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Dragón (metálico)",
+    "en": "Dragon (Metallic)"
+  },
+  "alignment": {
+    "es": "Caótico bueno",
+    "en": "Chaotic Good"
+  },
+  "armorClass": 17,
+  "hitPoints": "119 (14d10 + 42)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m, trepar 12 m, volar 24 m",
+    "en": "40 ft., Climb 40 ft., Fly 80 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 12,
+    "con": 17,
+    "int": 16,
+    "wis": 13,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +4, Sab +4",
+    "en": "Dex +4, Wis +4"
+  },
+  "skills": {
+    "es": "Engaño +5, Percepción +7, Sigilo +4",
+    "en": "Deception +5, Perception +7, Stealth +4"
+  },
+  "immunities": {
+    "es": "Ácido",
+    "en": "Acid"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 17",
+    "en": "Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 17"
+  },
+  "languages": {
+    "es": "Común, dracónico",
+    "en": "Common, Draconic"
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de su aliento ralentizador.",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of Slowing Breath."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 15 (2d10 + 4) de daño cortante.",
+        "en": "Melee Attack Roll: +7, reach 10 ft. Hit: 15 (2d10 + 4) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento ácido (recarga 5–6)",
+        "en": "Acid Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, todas las criaturas en una línea de 12 m de largo y 1,5 m de ancho. Fallo: 40 (9d8) de daño de ácido. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 14, each creature in a 40-foot-long, 5-foot-wide Line. Failure: 40 (9d8) Acid damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento ralentizador",
+        "en": "Slowing Breath"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 14, todas las criaturas en un cono de 9 m. Fallo: el objetivo no podrá llevar a cabo reacciones, su velocidad se reducirá a la mitad y podrá realizar una acción o una acción adicional en su turno, pero no ambas. Este efecto durará hasta el final de su siguiente turno.",
+        "en": "Constitution Saving Throw: DC 14, each creature in a 30-foot Cone. Failure: The target can’t take Reactions; its Speed is halved; and it can take either an action or a Bonus Action on its turn, not both. This effect lasts until the end of its next turn."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

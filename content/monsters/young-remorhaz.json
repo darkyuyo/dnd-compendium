@@ -1,0 +1,77 @@
+{
+  "id": "monster-young-remorhaz",
+  "slug": "young-remorhaz",
+  "name": {
+    "es": "Remorhaz joven",
+    "en": "Young Remorhaz"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 14,
+  "hitPoints": "93 (11d10 + 33)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m, excavar 6 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 13,
+    "con": 17,
+    "int": 3,
+    "wis": 10,
+    "cha": 4
+  },
+  "immunities": {
+    "es": "Frío, fuego",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Sentir vibraciones 18 m, visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de calor",
+        "en": "Heat Aura"
+      },
+      "description": {
+        "es": "Al final de cada uno de los turnos del remorhaz, todas las criaturas en una emanación de 1,5 m que se origina en él reciben 11 (2d10) de daño de fuego.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 15 (2d10 + 4) de daño perforante más 13 (3d8) de daño de fuego.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

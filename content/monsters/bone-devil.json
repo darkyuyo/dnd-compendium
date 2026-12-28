@@ -1,0 +1,119 @@
+{
+  "id": "monster-bone-devil",
+  "slug": "bone-devil",
+  "name": {
+    "es": "Diablo óseo",
+    "en": "Bone Devil"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": "Fiend (Devil)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "161 (17d10 + 68)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "12 m, volar 12 m",
+    "en": "40 ft., Fly 40 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 16,
+    "con": 18,
+    "int": 13,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Fue +8, Int +5, Sab +6, Car +7",
+    "en": "Str +8, Int +5, Wis +6, Cha +7"
+  },
+  "skills": {
+    "es": "Engaño +7, Perspicacia +6",
+    "en": "Deception +7, Insight +6"
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "immunities": {
+    "es": "Fuego, veneno; envenenado",
+    "en": "Fire, Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 12",
+    "en": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 12"
+  },
+  "languages": {
+    "es": "Infernal; telepatía 36 m",
+    "en": "Infernal; telepathy 120 ft."
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación diabólica",
+        "en": "Diabolical Restoration"
+      },
+      "description": {
+        "es": "Si el diablo muere fuera de los Nueve Infiernos, su cuerpo se desvanece en un humo sulfuroso, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.",
+        "en": "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The devil has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El diablo realiza dos ataques con sus garras y uno con su aguijón infernal.",
+        "en": "The devil makes two Claw attacks and one Infernal Sting attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón infernal",
+        "en": "Infernal Sting"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Acierto: 15 (2d10 + 4) de daño perforante más 18 (4d8) de daño de veneno y el objetivo tendrá el estado de envenenado hasta el principio del siguiente turno del diablo. Mientras esté envenenado, el objetivo no podrá recuperar puntos de golpe.",
+        "en": "Melee Attack Roll: +8, reach 10 ft. Hit: 15 (2d10 + 4) Piercing damage plus 18 (4d8) Poison damage, and the target has the Poisoned condition until the start of the devil’s next turn. While Poisoned, the target can’t regain Hit Points."
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Acierto: 13 (2d8 + 4) de daño cortante.",
+        "en": "Melee Attack Roll: +8, reach 10 ft. Hit: 13 (2d8 + 4) Slashing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

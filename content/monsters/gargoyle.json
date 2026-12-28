@@ -1,0 +1,91 @@
+{
+  "id": "monster-gargoyle",
+  "slug": "gargoyle",
+  "name": {
+    "es": "Gárgola",
+    "en": "Gargoyle"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "67 (9d8 + 27)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, volar 18 m",
+    "en": "30 ft., Fly 60 ft."
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 11,
+    "con": 16,
+    "int": 6,
+    "wis": 11,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Sigilo +4",
+    "en": "Stealth +4"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado, petrificado",
+    "en": "Poison; Exhaustion, Petrified, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Primordial (terrano)",
+    "en": "Primordial (Terran)"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Pasar volando",
+        "en": "Flyby"
+      },
+      "description": {
+        "es": "La gárgola no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.",
+        "en": "The gargoyle doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La gárgola realiza dos ataques con sus garras.",
+        "en": "The gargoyle makes two Claw attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 7 (2d4 + 2) de daño cortante.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Slashing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Grande",
-    "en": "Huge"
+    "en": "Large"
   },
   "type": {
     "es": "Bestia",
@@ -18,41 +18,80 @@
     "en": "Unaligned"
   },
   "armorClass": 14,
-  "hitPoints": "92 (8d12 + 40)",
+  "hitPoints": "26 (4d10 + 4)",
+  "initiative": "+3 (13)",
   "speed": {
-    "es": "5kllI'ot'",
-    "en": "5kllI'ot'"
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
   },
   "abilityScores": {
-    "str": 16,
-    "dex": 13,
-    "con": 15,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 14,
+    "dex": 16,
+    "con": 12,
+    "int": 2,
+    "wis": 11,
+    "cha": 4
   },
   "skills": {
-    "es": "Percepción +3",
-    "en": "Perception +3"
+    "es": "Percepción +4, Sigilo +7",
+    "en": "Perception +4, Stealth +7"
   },
   "senses": {
-    "es": "Vista ciega 18 m; Percepción pasiva 9",
-    "en": "Blindsight 60 ft.; Passive Perception 9"
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": "Darkvision 60 ft.; Passive Perception 14"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "3",
+  "challengeRating": "1",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Caminar por telarañas",
+        "en": "Web Walker"
+      },
+      "description": {
+        "es": "La araña ignora todas las restricciones de movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": "The spider ignores movement restrictions caused by webs, and it knows the location of any other creature in contact with the same web."
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "La araña puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": "The spider can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño perforante más 7 (2d6) de daño de veneno.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage plus 7 (2d6) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Telaraña (recarga 5–6)",
+        "en": "Web (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 13, una criatura que la araña pueda ver a 18 m o menos. Fallo: el objetivo tendrá el estado de apresado hasta que se destruya la telaraña (CA 10, 5 pg, vulnerabilidad a daño de fuego e inmunidad a daño psíquico y de veneno).",
+        "en": "Dexterity Saving Throw: DC 13, one creature the spider can see within 60 feet. Failure: The target has the Restrained condition until the web is destroyed (AC 10; HP 5; Vulnerability to Fire damage; Immunity to Poison and Psychic damage)."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.359). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.359). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

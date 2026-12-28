@@ -7,48 +7,112 @@
   },
   "size": {
     "es": "Grande",
-    "en": "Medium"
+    "en": "Large"
   },
   "type": {
     "es": "Autómata",
-    "en": "Unknown"
+    "en": "Construct"
   },
   "alignment": {
     "es": "Sin alineamiento",
     "en": "Unaligned"
   },
   "armorClass": 18,
-  "hitPoints": "220 (2ldl0 + 10s)",
+  "hitPoints": "220 (21d10 + 105)",
+  "initiative": "+3 (13)",
   "speed": {
-    "es": "30,::,",
-    "en": "30,::,"
+    "es": "9 m",
+    "en": "30 ft."
   },
   "abilityScores": {
     "str": 22,
     "dex": 9,
     "con": 20,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 3,
+    "wis": 11,
+    "cha": 1
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": "Poison, Psychic; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned"
   },
   "senses": {
-    "es": "Visión en la oscuridad .36 m; Percepción pasiva 10",
-    "en": "Darkvision .120 ft.; Passive Perception 10"
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 10",
+    "en": "Darkvision 120 ft.; Passive Perception 10"
   },
   "languages": {
-    "es": "Entiende Común plus two other",
-    "en": "Understands Common plus two other"
+    "es": "Entiende común y otros dos idiomas, pero no puede hablar",
+    "en": "Understands Common plus two other languages but can’t speak"
   },
   "challengeRating": "10",
   "proficiencyBonus": "+4",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Forma inmutable",
+        "en": "Immutable Form"
+      },
+      "description": {
+        "es": "El gólem no puede cambiar de forma.",
+        "en": "The golem can’t shape-shift."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El gólem tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The golem has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gólem realiza dos ataques con su golpe o su rayo de fuerza en cualquier combinación.",
+        "en": "The golem makes two attacks, using Slam or Force Bolt in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 1,5 m. Acierto: 15 (2d8 + 6) de daño contundente más 9 (2d8) de daño de fuerza.",
+        "en": "Melee Attack Roll: +10, reach 5 ft. Hit: 15 (2d8 + 6) Bludgeoning damage plus 9 (2d8) Force damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo de fuerza",
+        "en": "Force Bolt"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +9, alcance 36 m. Acierto: 22 (4d10) de daño de fuerza.",
+        "en": "Ranged Attack Roll: +9, range 120 ft. Hit: 22 (4d10) Force damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Ralentizar (recarga 5–6)",
+        "en": "Slow (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El gólem lanza el conjuro ralentizar, que no requiere componentes y utiliza la Constitución como aptitud mágica (CD de salvación de conjuros 17).",
+        "en": "The golem casts the Slow spell, requiring no spell components and using Constitution as the spellcasting ability (spell save DC 17)."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.301). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.301). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

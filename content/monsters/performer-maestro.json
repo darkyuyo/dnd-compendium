@@ -2,108 +2,103 @@
   "id": "monster-performer-maestro",
   "slug": "performer-maestro",
   "name": {
-    "es": "Artista virtuoso",
+    "es": "Maestro artista",
     "en": "Performer Maestro"
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Large"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
-    "en": "creature"
+    "en": "Humanoid"
   },
   "alignment": {
     "es": "Neutral",
-    "en": "it has the Grappled"
+    "en": "Neutral"
   },
-  "armorClass": 17,
-  "hitPoints": "507 (26d20 + ßa)",
+  "armorClass": 18,
+  "hitPoints": "110 (17d8 + 34)",
+  "initiative": "+8 (18)",
   "speed": {
-    "es": "12 m, :l[o oo n., t'r,t\"l",
-    "en": "40 ft, :l[o oo n., t'r,t\"l"
+    "es": "9 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 12,
+    "dex": 18,
+    "con": 14,
+    "int": 13,
+    "wis": 14,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Des +7, Car +7",
+    "en": ""
   },
   "skills": {
-    "es": "Percepción +15, Sigilo +7",
-    "en": "Perception +15, Stealth +7"
+    "es": "Acrobacias +10, Atletismo +4, Interpretación +10, Percepción +5, Sigilo +7",
+    "en": ""
   },
-  "senses": {
-    "es": "Vista ciega 15 m, Visión en la oscuridad 36 m;",
-    "en": "Blindsight 50 ft., Darkvision 120 ft.;"
+  "gear": {
+    "es": "Estoque",
+    "en": ""
   },
   "languages": {
-    "es": "Común, Dracónico",
-    "en": "Common, Draconic"
+    "es": "Común y otro idioma",
+    "en": ""
   },
-  "challengeRating": "24",
-  "proficiencyBonus": "+7",
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
   "traits": [],
   "actions": [
     {
       "name": {
-        "es": "expended'utrt ät the stärt ofeach ofits tirns",
-        "en": "expended'utrt ät the stärt ofeach ofits tirns"
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
       },
       "description": {
-        "es": "expended'utrt ät the stärt ofeach ofits tirns. \"",
-        "en": "expended'utrt ät the stärt ofeach ofits tirns. \""
+        "es": "El artista realiza tres ataques de estoque.",
+        "en": ""
       }
     },
     {
       "name": {
-        "es": "Commanding Presence",
-        "en": "Commanding Presence"
+        "es": "Estoque",
+        "en": "Rapier"
       },
       "description": {
-        "es": "Commanding Presence. The dragon uses Spellcasting",
-        "en": "Commanding Presence. The dragon uses Spellcasting"
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 8 (1d8 + 4) de daño perforante más 7 (2d6) de daño psíquico.",
+        "en": ""
       }
     },
     {
       "name": {
-        "es": "to cast Command (level 2 version)",
-        "en": "to cast Command (level 2 version)"
+        "es": "Canción cautivadora",
+        "en": "Beguiling Song"
       },
       "description": {
-        "es": "to cast Command (level 2 version). The dragon can't",
-        "en": "to cast Command (level 2 version). The dragon can't"
+        "es": "Tirada de salvación de Sabiduría: CD 15, todas las criaturas en una esfera de 6 m de radio centrada en un punto a 36 m o menos. Fallo: 20 (3d10 + 4) de daño psíquico y el objetivo tendrá el estado de hechizado hasta el final del siguiente turno del artista. Éxito: la mitad del daño.",
+        "en": ""
       }
     },
     {
       "name": {
-        "es": "take this action again until the start of its next",
-        "en": "take this action again until the start of its next"
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
       },
       "description": {
-        "es": "take this action again until the start of its next turn.",
-        "en": "take this action again until the start of its next turn."
-      }
-    },
-    {
-      "name": {
-        "es": "Fiery Roys",
-        "en": "Fiery Roys"
-      },
-      "description": {
-        "es": "Fiery Roys. The dragon uses Spellcasting to cast ScOrcoh-",
-        "en": "Fiery Roys. The dragon uses Spellcasting to cast Scorch-"
+        "es": "El artista lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: ilusión menor, prestidigitación\n1/día: risa horrible de Tasha (versión de nivel 3)",
+        "en": ""
       }
     }
   ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.257). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.257). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

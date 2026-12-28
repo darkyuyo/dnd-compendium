@@ -1,0 +1,116 @@
+{
+  "id": "monster-scout-captain",
+  "slug": "scout-captain",
+  "name": {
+    "es": "Capitán explorador",
+    "en": "Scout Captain"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "66 (12d8 + 12)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 16,
+    "con": 12,
+    "int": 14,
+    "wis": 15,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Des +5, Int +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +6, Sigilo +7, Supervivencia +6",
+    "en": ""
+  },
+  "gear": {
+    "es": "Arco largo, armadura de cuero tachonado, espada corta",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El explorador realiza dos ataques con cualquier combinación de arco largo y espada corta.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": "Shortsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño perforante, más 10 (3d6) de daño perforante si el ataque se realizó con ventaja.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": "Longbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 45/180 m. Acierto: 7 (1d8 + 3) de daño perforante, más 10 (3d6) de daño perforante si el ataque se realizó con ventaja.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Apuntar",
+        "en": "Aim"
+      },
+      "description": {
+        "es": "El explorador tiene ventaja en la siguiente tirada de ataque que haga durante el turno actual.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Esquiva asombrosa",
+        "en": "Uncanny Dodge"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta al explorador. Respuesta: el explorador reduce a la mitad (redondeando hacia abajo) el daño que recibe de ese ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

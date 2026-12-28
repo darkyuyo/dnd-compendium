@@ -11,48 +11,119 @@
   },
   "type": {
     "es": "Gigante",
-    "en": "Ctant"
+    "en": "Giant"
   },
   "alignment": {
     "es": "Caótico bueno",
-    "en": "Chaotic Cood"
+    "en": "Chaotic Good"
   },
   "armorClass": 16,
   "hitPoints": "230 (20d12 + 100)",
+  "initiative": "+7 (17)",
   "speed": {
-    "es": "15 m,volar7,5 m (levitar), nadar 15 m",
-    "en": "50 ft.,Fly25 ft. (hover), Swim 50ft."
+    "es": "15 m, nadar 15 m, volar 7,5 m (levitar)",
+    "en": "50 ft., Fly 25 ft. (hover), Swim 50 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 29,
+    "dex": 14,
+    "con": 20,
+    "int": 16,
+    "wis": 20,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Fue +14, Con +10, Sab +10, Car +9",
+    "en": "Str +14, Con +10, Wis +10, Cha +9"
   },
   "skills": {
-    "es": "Arcano +8, Atletismo +14, Historia +8, Percepción +10",
+    "es": "Atletismo +14, Conocimiento arcano +8, Historia +8, Percepción +10",
     "en": "Arcana +8, Athletics +14, History +8, Perception +10"
   },
+  "resistances": {
+    "es": "Frío",
+    "en": "Cold"
+  },
+  "immunities": {
+    "es": "Relámpago, trueno",
+    "en": "Lightning, Thunder"
+  },
   "senses": {
-    "es": "Visión en la oscuridad .36 m, Visión verdadera 9 m;",
-    "en": "Darkvision .120 ft., Truesight 30 ft.;"
+    "es": "Visión en la oscuridad 36 m, visión verdadera 9 m; Percepción pasiva 20",
+    "en": "Darkvision 120 ft., Truesight 30 ft.; Passive Perception 20"
   },
   "languages": {
-    "es": "Común, Ciant",
-    "en": "Common, Ciant"
+    "es": "Común, gigante",
+    "en": "Common, Giant"
   },
   "challengeRating": "13",
   "proficiencyBonus": "+5",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El gigante puede respirar tanto dentro como fuera del agua.",
+        "en": "The giant can breathe air and water."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gigante realiza dos ataques con su espada tormentosa o su rayo en cualquier combinación.",
+        "en": "The giant makes two attacks, using Storm Sword or Thunderbolt in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Espada tormentosa",
+        "en": "Storm Sword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +14, alcance 3 m. Acierto: 23 (4d6 + 9) de daño cortante más 13 (3d8) de daño de relámpago.",
+        "en": "Melee Attack Roll: +14, reach 10 ft. Hit: 23 (4d6 + 9) Slashing damage plus 13 (3d8) Lightning damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo",
+        "en": "Thunderbolt"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +14, alcance 150 m. Acierto: 22 (2d12 + 9) de daño de relámpago y el objetivo tendrá los estados de cegado y ensordecido hasta el principio del siguiente turno del gigante.",
+        "en": "Ranged Attack Roll: +14, range 500 ft. Hit: 22 (2d12 + 9) Lightning damage, and the target has the Blinded and Deafened conditions until the start of the giant’s next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El gigante lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: detectar magia, luz\n1/día: controlar el clima",
+        "en": "The giant casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 18):\nAt Will: Detect Magic, Light\n1/Day: Control Weather"
+      }
+    },
+    {
+      "name": {
+        "es": "Tormenta de relámpagos (recarga 5–6)",
+        "en": "Lightning Storm (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 18, todas las criaturas en un cilindro de 3 m de radio y 12 m de alto que se origina en un punto que el gigante pueda ver a 150 m o menos. Fallo: 55 (10d10) de daño de relámpago. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 18, each creature in a 10-foot-radius, 40-foot-high Cylinder originating from a point the giant can see within 500 feet. Failure: 55 (10d10) Lightning damage. Success: Half damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.302). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.302). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

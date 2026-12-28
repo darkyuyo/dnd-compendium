@@ -1,0 +1,212 @@
+{
+  "id": "monster-ramya-vasavadan",
+  "slug": "ramya-vasavadan",
+  "name": {
+    "es": "Ramya Vasavadan",
+    "en": "Ramya Vasavadan"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótica malvada",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "190 (20d8 + 100)",
+  "initiative": "+15 (25)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 20,
+    "con": 20,
+    "int": 12,
+    "wis": 16,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Fue +7, Sab +8",
+    "en": "Str +7, Wis +8"
+  },
+  "skills": {
+    "es": "Percepción +8, Persuasión +9",
+    "en": "Perception +8, Persuasion +9"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cansancio, envenenado",
+    "en": "Necrotic, Poison; Exhaustion, Frightened, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 18",
+    "en": "Darkvision 120 ft.; Passive Perception 18"
+  },
+  "languages": {
+    "es": "Abisal, común",
+    "en": "Abyssal, Common"
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Ramya muere, su cuerpo se disuelve en niebla y obtiene uno nuevo al cabo de 1d10 semanas, con lo que revive con todos sus puntos de golpe en algún lugar de Kalakeri.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Ramya falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Ramya tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Comandar muertos vivientes",
+        "en": "Marshal Undead"
+      },
+      "description": {
+        "es": "Las criaturas muertas vivientes que Ramya elija (salvo ella misma) en una emanación de 18 m que se origine en su espacio tienen ventaja en las tiradas de ataque y de salvación. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Ramya realiza tres ataques de Hoja pavorosa.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja pavorosa",
+        "en": "Dread Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 1,5 m. Impacto: 12 (2d6 + 5) de daño cortante más 9 (2d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego vengativo (recarga 5-6)",
+        "en": "Vengeful Fire (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 17, cada criatura en una esfera de 6 m de radio centrada en un punto que Ramya pueda ver a 36 m o menos. Fallo: 28 (8d6) de daño de fuego más 28 (8d6) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Ramya lanza uno de los siguientes conjuros sin requerir componentes materiales y usando el Carisma como aptitud mágica (CD de salvación de conjuros 17):\n\nA voluntad: corcel fantasma.\n1/día: crear muerto viviente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Disfraz ilusorio",
+        "en": "Illusory Disguise"
+      },
+      "description": {
+        "es": "Ramya lanza disfrazarse con la misma aptitud mágica que Lanzamiento de conjuros. El conjuro dura hasta que sus puntos de golpe se reduzcan a 80 o menos o hasta que use Fuego vengativo. Las pruebas de Inteligencia (Investigación) para descubrir su verdadero aspecto se realizan con desventaja.\n\nCuando el disfraz termina, cada criatura en una emanación de 9 m que se origine en Ramya está sujeta al siguiente efecto. Tirada de salvación de Sabiduría: CD 17 (el objetivo tiene éxito automáticamente si es un Autómata o un Muerto viviente). Fallo: el objetivo tiene el estado de asustado durante 1 minuto. Mientras esté asustado, tiene desventaja en las tiradas de salvación.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": "Parry"
+      },
+      "description": {
+        "es": "Desencadenante: una tirada de ataque cuerpo a cuerpo impacta a Ramya mientras empuña un arma. Respuesta: Ramya suma 5 a su CA contra ese ataque, lo que puede hacer que falle.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Ramya puede emplear un uso para llevar a cabo una de las siguientes acciones. Ramya recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Autoridad pavorosa",
+        "en": "Dread Authority"
+      },
+      "description": {
+        "es": "Ramya lanza orden imperiosa con la misma aptitud mágica que Lanzamiento de conjuros. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estocada",
+        "en": "Lunge"
+      },
+      "description": {
+        "es": "Ramya se mueve hasta la mitad de su velocidad y realiza un ataque de Hoja pavorosa.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Palabras de silencio",
+        "en": "Words of Silence"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 17, una criatura que Ramya pueda ver a 36 m o menos. Fallo: 21 (6d6) de daño psíquico, y el objetivo queda maldito hasta el final de su siguiente turno. Hasta que la maldición termine, no puede hablar ni lanzar conjuros con componente verbal. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Maharaní de Kalakeri, estrangulada por sus propios hermanos y alzada de entre los muertos para vengarse. Atrapada en un ciclo de conquista y derrota contra Arijani y Reeva, oculta bajo ilusiones su cuerpo de guerrera muerta.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

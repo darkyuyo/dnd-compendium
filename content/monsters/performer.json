@@ -1,0 +1,85 @@
+{
+  "id": "monster-performer",
+  "slug": "performer",
+  "name": {
+    "es": "Artista",
+    "en": "Performer"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "27 (5d8 + 5)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 16,
+    "con": 12,
+    "int": 13,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +5, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +5, Atletismo +3, Interpretación +7",
+    "en": ""
+  },
+  "gear": {
+    "es": "Espada corta",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": "Shortsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Esquiva asombrosa",
+        "en": "Uncanny Dodge"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta al artista. Respuesta: el artista reduce a la mitad (redondeando hacia abajo) el daño que recibe de ese ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

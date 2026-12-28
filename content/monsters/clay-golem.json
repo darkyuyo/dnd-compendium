@@ -1,0 +1,132 @@
+{
+  "id": "monster-clay-golem",
+  "slug": "clay-golem",
+  "name": {
+    "es": "Gólem de arcilla",
+    "en": "Clay Golem"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 14,
+  "hitPoints": "123 (13d10 + 52)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 9,
+    "con": 18,
+    "int": 3,
+    "wis": 8,
+    "cha": 1
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": "Bludgeoning, Piercing, Slashing"
+  },
+  "immunities": {
+    "es": "Ácido, psíquico, veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": "Acid, Poison, Psychic; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
+    "en": "Darkvision 60 ft.; Passive Perception 9"
+  },
+  "languages": {
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Absorción de ácido",
+        "en": "Acid Absorption"
+      },
+      "description": {
+        "es": "Siempre que fuese a recibir daño de ácido, el gólem no sufre ese daño y recupera una cantidad de puntos de golpe igual al daño de ácido infligido.",
+        "en": "Whenever the golem is subjected to Acid damage, it takes no damage and instead regains a number of Hit Points equal to the Acid damage dealt."
+      }
+    },
+    {
+      "name": {
+        "es": "Berserk",
+        "en": "Berserk"
+      },
+      "description": {
+        "es": "Siempre que el gólem comience su turno maltrecho, tira 1d6. Si sacas un 6, el gólem se ve poseído por una furia berserk. En cada uno de los turnos que pase en este estado, el gólem atacará a la criatura más cercana que pueda ver. Si no hay ninguna criatura lo bastante próxima como para que se mueva hasta ella y la ataque, el gólem atacará a un objeto. Una vez que el gólem se ve poseído por la furia berserk, continuará así hasta que sea destruido o deje de estar maltrecho.",
+        "en": "Whenever the golem starts its turn Bloodied, roll 1d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object. Once the golem goes berserk, it continues to be berserk until it is destroyed or it is no longer Bloodied."
+      }
+    },
+    {
+      "name": {
+        "es": "Forma inmutable",
+        "en": "Immutable Form"
+      },
+      "description": {
+        "es": "El gólem no puede cambiar de forma.",
+        "en": "The golem can’t shape-shift."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El gólem tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The golem has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gólem realiza dos ataques con su golpe o tres si ha utilizado la acción adicional de prisa en este turno.",
+        "en": "The golem makes two Slam attacks, or it makes three Slam attacks if it used Hasten this turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 10 (1d10 + 5) de daño contundente más 6 (1d12) de daño de ácido y los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño de ácido sufrido.",
+        "en": "Melee Attack Roll: +9, reach 5 ft. Hit: 10 (1d10 + 5) Bludgeoning damage plus 6 (1d12) Acid damage, and the target’s Hit Point maximum decreases by an amount equal to the Acid damage taken."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Prisa (recarga 5–6)",
+        "en": "Hasten (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El gólem realiza las acciones de correr y destrabarse.",
+        "en": "The golem takes the Dash and Disengage actions."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

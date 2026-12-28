@@ -1,0 +1,77 @@
+{
+  "id": "monster-crab",
+  "slug": "crab",
+  "name": {
+    "es": "Cangrejo",
+    "en": "Crab"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 11,
+  "hitPoints": "3 (1d4 + 1)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "6 m, nadar 6 m",
+    "en": "20 ft., Swim 20 ft."
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 11,
+    "con": 12,
+    "int": 1,
+    "wis": 8,
+    "cha": 2
+  },
+  "skills": {
+    "es": "Sigilo +2",
+    "en": "Stealth +2"
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 9",
+    "en": "Blindsight 30 ft.; Passive Perception 9"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El cangrejo puede respirar tanto dentro como fuera del agua.",
+        "en": "The crab can breathe air and water."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Pinza",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 1 de daño contundente.",
+        "en": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Bludgeoning damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

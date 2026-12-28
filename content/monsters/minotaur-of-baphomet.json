@@ -18,18 +18,19 @@
     "en": "Chaotic Evil"
   },
   "armorClass": 14,
-  "hitPoints": "85 (10d 10 + 30)",
+  "hitPoints": "85 (10d10 + 30)",
+  "initiative": "+0 (10)",
   "speed": {
-    "es": "9 m",
-    "en": "30 ft."
+    "es": "12 m",
+    "en": "40 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 18,
+    "dex": 11,
+    "con": 16,
+    "int": 6,
+    "wis": 16,
+    "cha": 9
   },
   "skills": {
     "es": "Percepción +7, Supervivencia +7",
@@ -46,13 +47,30 @@
   "challengeRating": "3",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Guja abisal",
+        "en": "Abyssal Glaive"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 10 (1d12 + 4) de daño cortante más 10 (3d6) de daño necrótico.",
+        "en": "Melee Attack Roll: +6, reach 10 ft. Hit: 10 (1d12 + 4) Slashing damage plus 10 (3d6) Necrotic damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Cornada (recarga 5–6)",
+        "en": "Gore (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 18 (4d6 + 4) de daño perforante. Si el objetivo es una criatura Grande o más pequeña y el minotauro recorre al menos 3 m en línea recta hacia ella justo antes de acertarle, esta recibirá 10 (3d6) de daño perforante adicional y tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 18 (4d6 + 4) Piercing damage. If the target is a Large or smaller creature and the minotaur moved 10+ feet straight toward it immediately before the hit, the target takes an extra 10 (3d6) Piercing damage and has the Prone condition."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.215). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.215). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

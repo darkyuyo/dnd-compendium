@@ -1,0 +1,80 @@
+{
+  "id": "monster-hook-horror",
+  "slug": "hook-horror",
+  "name": {
+    "es": "Horror ganchudo",
+    "en": "Hook Horror"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "75 (10d10 + 20)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 10,
+    "con": 15,
+    "int": 6,
+    "wis": 12,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Con +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": ""
+  },
+  "languages": {
+    "es": "Horror ganchudo",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El horror realiza dos ataques de gancho.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Gancho",
+        "en": "Hook"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 11 (2d6 + 4) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, el horror la mueve 1,5 m en línea recta para acercarla o alejarla de sí.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

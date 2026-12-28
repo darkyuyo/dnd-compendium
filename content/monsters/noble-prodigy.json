@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
@@ -17,42 +17,85 @@
     "es": "Neutral",
     "en": "Neutral"
   },
-  "armorClass": 15,
+  "armorClass": 16,
   "hitPoints": "148 (27d8 + 27)",
+  "initiative": "+7 (17)",
   "speed": {
-    "es": "3o,lo,",
-    "en": "3o,lo,"
+    "es": "9 m",
+    "en": ""
   },
   "abilityScores": {
     "str": 8,
-    "dex": 15,
+    "dex": 16,
     "con": 12,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 15,
+    "wis": 14,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Des +7, Con +5, Sab +6, Car +8",
+    "en": ""
   },
   "skills": {
     "es": "Percepción +6, Persuasión +8",
-    "en": "Perception +6, Persuasion +8"
-  },
-  "senses": {
-    "es": "Percepción pasiva 15",
-    "en": "Passive Perception 15"
+    "en": ""
   },
   "languages": {
-    "es": "Común plus two other Idiomas",
-    "en": "Common plus two other languages"
+    "es": "Común y otros dos idiomas",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": ""
   },
   "challengeRating": "10",
   "proficiencyBonus": "+4",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El noble realiza tres ataques de golpe cautivador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe cautivador",
+        "en": "Beguiling Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +8, alcance 1,5 m o 18 m a distancia. Acierto: 18 (4d6 + 4) de daño psíquico, y el objetivo tendrá el estado de hechizado hasta el principio del siguiente turno del noble.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El noble lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 16):\nA voluntad: armadura de mago (incluido en la CA), mano de mago, ilusión menor\n1/día cada uno: ofuscación, detectar pensamientos, volar, escudriñar, hacer añicos (versión de nivel 7)",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Escudo (2/día)",
+        "en": "Shield (2/Day)"
+      },
+      "description": {
+        "es": "El noble lanza escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.227). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.227). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

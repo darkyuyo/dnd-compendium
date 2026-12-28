@@ -1,0 +1,111 @@
+{
+  "id": "monster-cloud-giant",
+  "slug": "cloud-giant",
+  "name": {
+    "es": "Gigante de las nubes",
+    "en": "Cloud Giant"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "200 (16d12 + 96)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "12 m, volar 6 m (levitar)",
+    "en": "40 ft., Fly 20 ft. (hover)"
+  },
+  "abilityScores": {
+    "str": 27,
+    "dex": 10,
+    "con": 22,
+    "int": 12,
+    "wis": 16,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Con +10, Sab +7",
+    "en": "Con +10, Wis +7"
+  },
+  "skills": {
+    "es": "Percepción +11, Perspicacia +7",
+    "en": "Insight +7, Perception +11"
+  },
+  "senses": {
+    "es": "Percepción pasiva 21",
+    "en": "Passive Perception 21"
+  },
+  "languages": {
+    "es": "Común, gigante",
+    "en": "Common, Giant"
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gigante realiza dos ataques con su maza atronadora o su nube de tormenta en cualquier combinación. Puede sustituir un ataque por un uso de su lanzamiento de conjuros para lanzar nube de oscurecimiento.",
+        "en": "The giant makes two attacks, using Thunderous Mace or Thundercloud in any combination. It can replace one attack with a use of Spellcasting to cast Fog Cloud."
+      }
+    },
+    {
+      "name": {
+        "es": "Maza atronadora",
+        "en": "Thunderous Mace"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 3 m. Acierto: 21 (3d8 + 8) de daño contundente más 7 (2d6) de daño de trueno.",
+        "en": "Melee Attack Roll: +12, reach 10 ft. Hit: 21 (3d8 + 8) Bludgeoning damage plus 7 (2d6) Thunder damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Nube de tormenta",
+        "en": "Thundercloud"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +12, alcance 72 m. Acierto: 18 (3d6 + 8) de daño de trueno y el objetivo tendrá el estado de incapacitado hasta el final de su siguiente turno.",
+        "en": "Ranged Attack Roll: +12, range 240 ft. Hit: 18 (3d6 + 8) Thunder damage, and the target has the Incapacitated condition until the end of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El gigante lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: detectar magia, luz, nube de oscurecimiento\n1/día cada uno: controlar el clima, forma gaseosa, telequinesis",
+        "en": "The giant casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 15):\nAt Will: Detect Magic, Fog Cloud, Light\n1/Day Each: Control Weather, Gaseous Form, Telekinesis"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso brumoso",
+        "en": "Misty Step"
+      },
+      "description": {
+        "es": "El gigante lanza el conjuro paso brumoso usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The giant casts the Misty Step spell, using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

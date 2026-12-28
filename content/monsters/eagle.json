@@ -1,0 +1,66 @@
+{
+  "id": "monster-eagle",
+  "slug": "eagle",
+  "name": {
+    "es": "Águila",
+    "en": "Eagle"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 12,
+  "hitPoints": "4 (1d6 + 1)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "3 m, volar 18 m",
+    "en": "10 ft., Fly 60 ft."
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 15,
+    "con": 12,
+    "int": 2,
+    "wis": 14,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Percepción +6",
+    "en": "Perception +6"
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": "Passive Perception 16"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Garras",
+        "en": "Talons"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño cortante.",
+        "en": "Melee Attack Roll: +4, reach 5 feet. Hit: 4 (1d4 + 2) Slashing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

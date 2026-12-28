@@ -1,0 +1,146 @@
+{
+  "id": "monster-ivan-dilisnya",
+  "slug": "ivan-dilisnya",
+  "name": {
+    "es": "Ivan Dilisnya",
+    "en": "Ivan Dilisnya"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "90 (12d8 + 36)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "12 m, trepar 12 m",
+    "en": "40 ft., Climb 40 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 16,
+    "int": 19,
+    "wis": 12,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +5, Sab +4",
+    "en": "Dex +5, Wis +4"
+  },
+  "skills": {
+    "es": "Historia +7, Investigación +7, Percepción +7",
+    "en": "History +7, Investigation +7, Perception +7"
+  },
+  "senses": {
+    "es": "Percepción pasiva 17",
+    "en": "Passive Perception 17"
+  },
+  "languages": {
+    "es": "Común",
+    "en": "Common"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Ivan muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Borca.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (2/día, o 3/día en su dominio)",
+        "en": "Legendary Resistance (2/Day, or 3/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Ivan falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Ivan realiza dos ataques de Pata delantera. Puede sustituir un ataque por un uso de Artilugio mortal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pata delantera",
+        "en": "Foreleg"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Impacto: 11 (2d6 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Artilugio mortal",
+        "en": "Deadly Contraption"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, una criatura que Ivan pueda ver a 9 m o menos. Fallo: 13 (3d8) de daño cortante. Fallo o éxito: un artilugio mecánico que se agita sin control se adhiere al objetivo hasta el comienzo del siguiente turno de Ivan. Si el objetivo se mueve voluntariamente 1,5 m o más antes de ese momento, sufre 4 (1d8) de daño cortante.\n\nAl comienzo del siguiente turno de Ivan, el aparato se deshace en polvo y desaparece.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 2 (3 en su dominio)",
+        "en": "Legendary Action Uses: 2 (3 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Ivan puede emplear un uso para llevar a cabo una de las siguientes acciones. Ivan recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Represalia",
+        "en": "Retaliate"
+      },
+      "description": {
+        "es": "Ivan realiza un ataque de Pata delantera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Terreno con trampas",
+        "en": "Trapped Ground"
+      },
+      "description": {
+        "es": "Ivan esparce abrojos especiales que cubren un cuadrado de 6 m de lado situado a 1,5 m o menos de él. Los abrojos se disuelven al final del siguiente turno de Ivan. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.\n\nCuando aparecen los abrojos, cada criatura en la zona está sujeta al siguiente efecto; también lo está una criatura que entre en los abrojos por primera vez en un turno o que termine su turno en ellos. Tirada de salvación de Destreza: CD 15 (cada criatura la realiza solo una vez por turno). Fallo: 9 (2d8) de daño perforante, y la velocidad del objetivo se reduce a 0 hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Heredero mimado y cruel que nunca quiso crecer. Comparte Borca con su prima Ivana, a la que culpa de su cuerpo envejecido, y se rodea de juguetes mecánicos letales mientras manipula a sus víctimas por carta.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

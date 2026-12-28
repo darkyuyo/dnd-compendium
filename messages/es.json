@@ -1,7 +1,8 @@
 {
   "meta": {
     "title": "Compendio D&D",
-    "description": "Referencia privada para tu mesa de Dungeons & Dragons"
+    "description": "Referencia privada para tu mesa de Dungeons & Dragons",
+    "srdNotice": "Las estadísticas de monstruos del Manual de Monstruos 2024 proceden en gran parte del System Reference Document 5.2.1 («SRD 5.2.1») de Wizards of the Coast LLC, disponible en https://www.dndbeyond.com/srd y con licencia Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Se han adaptado al formato de este sitio."
   },
   "nav": {
     "home": "Inicio",
@@ -18,6 +19,7 @@
     "species": "Especies",
     "backgrounds": "Orígenes",
     "feats": "Dotes",
+    "ravenloft": "Ravenloft",
     "howToPlay": "Cómo jugar",
     "characterCreation": "Crear personaje",
     "undeadWarlock": "Brujo no muerto",
@@ -275,7 +277,6 @@
     "searchHint": "Al elegir uno se rellenan su imagen, tamaño y puntos de golpe.",
     "noResults": "Ningún monstruo se llama así.",
     "clearMonster": "Quitar monstruo",
-    "unverifiedHp": "Los datos del Manual de Monstruos se leyeron del PDF y muchos están mal. Comprueba los puntos de golpe.",
     "hp": "Puntos de golpe",
     "hpMax": "Máximos",
     "hpCurrent": "Actuales",
@@ -445,5 +446,13 @@
     "ravenloftNotice": "Contenido de Ravenloft: The Horrors Within (horror gótico). Traducción no oficial al español.",
     "multiversoShort": "Multiverso",
     "multiversoNotice": "Contenido de Monstruos del Multiverso (Mordenkainen presenta). Texto de la edición en español, extraído del PDF."
+  },
+  "ravenloft": {
+    "title": "Dominios del Terror",
+    "subtitle": "Las tierras de Ravenloft, sus señores oscuros y herramientas para dirigir el juego.",
+    "spoiler": "Esta sección es para el DM: destripa villanos, secretos y aventuras.",
+    "domains": "Dominios",
+    "guides": "Guías para el DM",
+    "notice": "Resumen propio de Ravenloft: The Horrors Within. Para dirigir las aventuras necesitas el libro."
   }
 }

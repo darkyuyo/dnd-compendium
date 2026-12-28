@@ -1,0 +1,176 @@
+{
+  "id": "monster-colossus",
+  "slug": "colossus",
+  "name": {
+    "es": "Coloso",
+    "en": "Colossus"
+  },
+  "size": {
+    "es": "Gargantuesco",
+    "en": "Gargantuan"
+  },
+  "type": {
+    "es": "Autómata (titán)",
+    "en": "Construct (Titan)"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 23,
+  "hitPoints": "553 (27d20 + 270)",
+  "initiative": "+16 (26)",
+  "speed": {
+    "es": "18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 30,
+    "dex": 11,
+    "con": 30,
+    "int": 3,
+    "wis": 11,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Des +8, Sab +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico, radiante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; asustado, aturdido, cansancio, envenenado, hechizado, inconsciente, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende celestial y común, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 90 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "25",
+  "proficiencyBonus": "+8",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma inmutable",
+        "en": "Immutable Form"
+      },
+      "description": {
+        "es": "El coloso no puede cambiar de forma.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "El coloso inflige el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "El coloso puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El coloso tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El coloso realiza tres ataques con cualquier combinación de golpe y rayo radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +18, alcance 6 m. Acierto: 32 (4d10 + 10) de daño contundente, y el coloso empuja al objetivo hasta 6 m en línea recta para alejarlo de sí.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo radiante",
+        "en": "Radiant Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +18, alcance 90 m. Acierto: 22 (4d10) de daño radiante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Haz divino (recarga 5–6)",
+        "en": "Divine Beam (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 26, todas las criaturas en una línea de 90 m de largo y 3 m de ancho. Fallo: 65 (10d12) de daño radiante. Éxito: la mitad del daño. Fallo o éxito: una criatura cuyos puntos de golpe se reduzcan a 0 por este haz se desintegra en polvo y deja atrás los objetos mágicos que vistiera o llevara.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el coloso puede emplear un uso para llevar a cabo una de las siguientes acciones. El coloso recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Castigar",
+        "en": "Smite"
+      },
+      "description": {
+        "es": "El coloso realiza un ataque de rayo radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pisotón",
+        "en": "Stomp"
+      },
+      "description": {
+        "es": "El coloso se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad y puede realizar un ataque de golpe en cualquier momento de ese movimiento.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "mm"
+}

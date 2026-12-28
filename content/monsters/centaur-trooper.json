@@ -1,0 +1,101 @@
+{
+  "id": "monster-centaur-trooper",
+  "slug": "centaur-trooper",
+  "name": {
+    "es": "Soldado centauro",
+    "en": "Centaur Trooper"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 16,
+  "hitPoints": "45 (6d10 + 12)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "15 m",
+    "en": "50 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 14,
+    "int": 9,
+    "wis": 13,
+    "cha": 11
+  },
+  "skills": {
+    "es": "Atletismo +6, Percepción +3",
+    "en": "Athletics +6, Perception +3"
+  },
+  "gear": {
+    "es": "Arco largo, coraza, pica",
+    "en": "Breastplate, Longbow, Pike"
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": "Passive Perception 13"
+  },
+  "languages": {
+    "es": "Elfo, silvano",
+    "en": "Elvish, Sylvan"
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El centauro realiza dos ataques con su pica o su arco largo en cualquier combinación.",
+        "en": "The centaur makes two attacks, using Pike or Longbow in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Pica",
+        "en": "Pike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 9 (1d10 + 4) de daño perforante.",
+        "en": "Melee Attack Roll: +6, reach 10 ft. Hit: 9 (1d10 + 4) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo",
+        "en": "Longbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 45/180 m. Acierto: 6 (1d8 + 2) de daño perforante.",
+        "en": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8 + 2) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Carga pisoteadora (recarga 5–6)",
+        "en": "Trampling Charge (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El centauro se mueve hasta su velocidad sin provocar ataques de oportunidad y puede atravesar los espacios de criaturas Medianas o más pequeñas. Todas las criaturas en cuyo espacio entre el centauro se convertirán una vez en objetivos del siguiente efecto. Tirada de salvación de Fuerza: CD 14. Fallo: 7 (1d6 + 4) de daño contundente y el objetivo tiene el estado de derribado.",
+        "en": "The centaur moves up to its Speed without provoking Opportunity Attacks and can move through the spaces of Medium or smaller creatures. Each creature whose space the centaur enters is targeted once by the following effect. Strength Saving Throw: DC 14. Failure: 7 (1d6 + 4) Bludgeoning damage, and the target has the Prone condition."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

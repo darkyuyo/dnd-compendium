@@ -1,0 +1,111 @@
+{
+  "id": "monster-doppelganger",
+  "slug": "doppelganger",
+  "name": {
+    "es": "Doppelganger",
+    "en": "Doppelganger"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "52 (8d8 + 16)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 18,
+    "con": 14,
+    "int": 11,
+    "wis": 12,
+    "cha": 14
+  },
+  "skills": {
+    "es": "Engaño +6, Perspicacia +3",
+    "en": "Deception +6, Insight +3"
+  },
+  "immunities": {
+    "es": "Hechizado",
+    "en": "Charmed"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": "Darkvision 60 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Común y otros tres idiomas",
+    "en": "Common plus three other languages"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El doppelganger realiza dos ataques con su golpe y usa su acción de rostro inquietante si está disponible.",
+        "en": "The doppelganger makes two Slam attacks and uses Unsettling Visage if available."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6 (con ventaja durante el primer asalto de cada combate), alcance 1,5 m. Acierto: 11 (2d6 + 4) de daño contundente.",
+        "en": "Melee Attack Roll: +6 (with Advantage during the first round of each combat), reach 5 ft. Hit: 11 (2d6 + 4) Bludgeoning damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Leer pensamientos",
+        "en": "Read Thoughts"
+      },
+      "description": {
+        "es": "El doppelganger lanza detectar pensamientos, que no requiere componentes y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12).",
+        "en": "The doppelganger casts Detect Thoughts, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 12)."
+      }
+    },
+    {
+      "name": {
+        "es": "Rostro inquietante (recarga 6)",
+        "en": "Unsettling Visage (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 12, todas las criaturas en una emanación de 4,5 m que se origina en el doppelganger que puedan verlo. Fallo: el objetivo tendrá el estado de asustado y repetirá la tirada de salvación al final de cada uno de sus turnos. Si tiene éxito, se librará del efecto. Tras 1 minuto, tendrá éxito automáticamente.",
+        "en": "Wisdom Saving Throw: DC 12, each creature in a 15-foot Emanation originating from the doppelganger that can see the doppelganger. Failure: The target has the Frightened condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El doppelganger adopta la forma de un humanoide Mediano o Pequeño, o recupera su verdadera forma. Su perfil, salvo por el tamaño, es el mismo en todas las formas. Cualquier equipo que vista o lleve no se transformará.",
+        "en": "The doppelganger shape-shifts into a Medium or Small Humanoid, or it returns to its true form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn’t transformed."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

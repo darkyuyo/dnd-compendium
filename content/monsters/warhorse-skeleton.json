@@ -17,38 +17,54 @@
     "es": "Legal malvado",
     "en": "Lawful Evil"
   },
-  "armorClass": 10,
-  "hitPoints": "22 (3d10 + 5)",
+  "armorClass": 13,
+  "hitPoints": "22 (3d10 + 6)",
+  "initiative": "+1 (11)",
   "speed": {
-    "es": "and might than smaller",
-    "en": "and might than smaller"
+    "es": "18 m",
+    "en": "60 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 18,
+    "dex": 12,
+    "con": 15,
+    "int": 2,
+    "wis": 8,
+    "cha": 5
+  },
+  "vulnerabilities": {
+    "es": "Contundente",
+    "en": "Bludgeoning"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado",
+    "en": "Poison; Exhaustion, Poisoned"
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
     "en": "Darkvision 60 ft.; Passive Perception 9"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "112",
+  "challengeRating": "1/2",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Cascos",
+        "en": "Hooves"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña y el esqueleto recorre al menos 6 m en línea recta hacia ella justo antes de acertarle, tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 7 (1d6 + 4) Bludgeoning damage. If the target is a Large or smaller creature and the skeleton moved 20+ feet straight toward it immediately before the hit, the target has the Prone condition."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.282). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.282). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

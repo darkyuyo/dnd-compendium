@@ -1,0 +1,128 @@
+{
+  "id": "monster-death-knight-aspirant",
+  "slug": "death-knight-aspirant",
+  "name": {
+    "es": "Aspirante a caballero de la muerte",
+    "en": "Death Knight Aspirant"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 20,
+  "hitPoints": "178 (21d8 + 84)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 10,
+    "con": 18,
+    "int": 10,
+    "wis": 12,
+    "cha": 16
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cansancio, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Comandar muertos vivientes",
+        "en": "Marshal Undead"
+      },
+      "description": {
+        "es": "Los muertos vivientes que elija el aspirante (salvo él mismo) en una emanación de 18 m que se origina en él tienen ventaja en las tiradas de ataque y de salvación. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El aspirante tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El aspirante realiza tres ataques de hoja terrorífica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja terrorífica",
+        "en": "Dread Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 14 (2d8 + 5) de daño cortante más 10 (3d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orbe de fuego infernal (recarga 5–6)",
+        "en": "Hellfire Orb (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, todas las criaturas en una esfera de 6 m de radio centrada en un punto que el aspirante pueda ver a 36 m o menos. Fallo: 21 (6d6) de daño de fuego más 21 (6d6) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El aspirante lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: corcel fantasma\n1/día cada uno: ola destructora (necrótico), disipar magia",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": "Parry"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque cuerpo a cuerpo acierta al aspirante mientras sostiene un arma. Respuesta: el aspirante suma 4 a su CA contra ese ataque, lo que puede hacer que falle.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -7,47 +7,106 @@
   },
   "size": {
     "es": "Mediano",
-    "en": "Tiny"
+    "en": "Medium"
   },
   "type": {
     "es": "Infernal",
-    "en": "Aberration"
+    "en": "Fiend"
   },
   "alignment": {
     "es": "Neutral malvado",
-    "en": "Lawful Evil"
+    "en": "Neutral Evil"
   },
-  "armorClass": 12,
-  "hitPoints": "28 (8da + 8)",
+  "armorClass": 15,
+  "hitPoints": "66 (12d8 + 12)",
+  "initiative": "+3 (13)",
   "speed": {
-    "es": "12 m",
-    "en": "40 ft."
+    "es": "9 m, volar 18 m",
+    "en": "30 ft., Fly 60 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 8,
+    "dex": 17,
+    "con": 13,
+    "int": 15,
+    "wis": 12,
+    "cha": 20
+  },
+  "skills": {
+    "es": "Engaño +9, Percepción +5, Perspicacia +5, Persuasión +9, Sigilo +7",
+    "en": "Deception +9, Insight +5, Perception +5, Persuasion +9, Stealth +7"
+  },
+  "resistances": {
+    "es": "Frío, fuego, psíquico, veneno",
+    "en": "Cold, Fire, Poison, Psychic"
   },
   "senses": {
-    "es": "—",
-    "en": "—"
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": "Darkvision 60 ft.; Passive Perception 15"
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Abisal, común, infernal; telepatía 18 m",
+    "en": "Abyssal, Common, Infernal; telepathy 60 ft."
   },
-  "challengeRating": "?",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Forma de súcubo",
+        "en": "Succubus Form"
+      },
+      "description": {
+        "es": "Cuando el íncubo finaliza un descanso largo, puede adoptar la forma de un súcubo y pasar a utilizar ese perfil en lugar de este. Cualquier equipo que vista o lleve no se transformará.",
+        "en": "When the incubus finishes a Long Rest, it can shape-shift into a Succubus, using that stat block instead of this one. Any equipment it is wearing or carrying isn’t transformed."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El íncubo realiza dos ataques con su toque inquietante.",
+        "en": "The incubus makes two Restless Touch attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Toque inquietante",
+        "en": "Restless Touch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 15 (3d6 + 5) de daño psíquico y el objetivo estará maldito durante 24 horas o hasta que el íncubo muera. Hasta que la maldición termine, el objetivo no obtendrá ningún beneficio al finalizar descansos cortos.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 15 (3d6 + 5) Psychic damage, and the target is cursed for 24 hours or until the incubus dies. Until the curse ends, the target gains no benefit from finishing Short Rests."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El íncubo lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: disfrazarse, excursión etérea\n1/día cada uno: ensueño, patrón hipnótico",
+        "en": "The incubus casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 15):\nAt Will: Disguise Self, Etherealness\n1/Day Each: Dream, Hypnotic Pattern"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Pesadilla (recarga 6)",
+        "en": "Nightmare (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 15, una criatura que el íncubo pueda ver a 18 m o menos. Fallo: si el objetivo tiene 20 puntos de golpe o menos, tendrá el estado de inconsciente durante 1 hora, hasta que reciba daño o hasta que una criatura a 1,5 m o menos lleve a cabo una acción para despertarlo. De lo contrario, el objetivo recibe 18 (4d8) de daño psíquico.",
+        "en": "Wisdom Saving Throw: DC 15, one creature the incubus can see within 60 feet. Failure: If the target has 20 Hit Points or fewer, it has the Unconscious condition for 1 hour, until it takes damage, or until a creature within 5 feet of it takes an action to wake it. Otherwise, the target takes 18 (4d8) Psychic damage."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.178). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.178). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

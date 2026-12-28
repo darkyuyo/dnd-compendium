@@ -13,13 +13,13 @@ OFFSET = 3
 ALIAS = {
     "bandit-crime-lord": "Bandit Deceiver", "bugbear-stalker": "Bugbear Warrior",
     "thri-kreen-psion": "Thri-kreen Marauder", "warrior-infantry": "Warrior Veteran",
-    "aarakocra-skirmisher": "Aarakocra Aeromancer", "owi": "Owl", "tro": "Troll Limb",
-    "of-smothering": "Animated Rug of Smothering", "mummy-lord": "Mummy",
+    "aarakocra-skirmisher": "Aarakocra Aeromancer", "owl": "Owl", "troll": "Troll Limb",
+    "animated-rug-of-smothering": "Animated Rug of Smothering", "mummy-lord": "Mummy",
     "cockatrice": "Cockatrice Regent", "ancient-white-dragon": "Adult White Dragon",
     "ancient-silver-dragon": "Adult Silver Dragon", "ancient-bronze-dragon": "Adult Bronze Dragon",
     "ancient-blue-dragon": "Adult Blue Dragon", "ancient-red-dragon": "Adult Red Dragon",
-    "gre": "Grell", "hobgoblin-warlord": "Hobgoblin Captain",
-    "inoex-or-srer-brocks-dust-mephit": "Dust Mephit",
+    "grell": "Grell", "hobgoblin-warlord": "Hobgoblin Captain",
+    "dust-mephit": "Dust Mephit",
 }
 NONE = {"pegasus", "blood-hawk", "efreeti", "black-bear", "hyena", "panther", "kraken",
         "wight", "winter-wolf", "giant-frog", "giant-rat", "red-slaad", "magma-mephit"}
@@ -33,7 +33,11 @@ if __name__ == "__main__":
         m = json.load(open(os.path.join(C, f), encoding="utf8"))
         if m["source"] != "mm":
             continue
-        cpage = int(re.search(r"p\.(\d+)", m["description"]["es"]).group(1)) + OFFSET
+        # Only the old OCR entries carry a "libro p.N" note.
+        ref = re.search(r"libro p\.\s*(\d+)", (m.get("description") or {}).get("es", ""))
+        if not ref and m["slug"] in NONE:
+            continue
+        cpage = int(ref.group(1)) + OFFSET if ref else 0
         if m["slug"] in NONE:
             out.append({"slug": m["slug"], "page": cpage, "x": None, "y": None, "heading": None}); continue
         want = norm(ALIAS.get(m["slug"], m["name"]["en"]))

@@ -1,0 +1,716 @@
+# Caudillo hobgoblin | Hobgoblin Warlord
+Feérico (trasgo) | M | LE
+20 5 15d8+45 | 9 m
+17 14 16 14 11 15 | Des +5, Int +5, Sab +3, Car +5
+eq: 9 jabalinas, armadura de placas, escudo, espada larga
+sen: visión en la oscuridad 18 m
+id: común, goblin
+vd: 6
+$ el hobgoblin
+[T]
+Aura de autoridad | Aura of Authority: $$ y sus aliados tienen ventaja en las tiradas de ataque y de salvación mientras estén en una emanación de 9 m que se origina en $, siempre que este no tenga el estado de incapacitado.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de espada larga y jabalina.
+Jabalina | Javelin: @x +6 1,5 9/36: {2d6+4 perforante}, y la velocidad del objetivo se reduce 3 m hasta el principio del siguiente turno de $.
+Espada larga | Longsword: @c +6 1,5: {2d8+3 cortante}.
+[R]
+!PARADA 3
+
+# Horror ganchudo | Hook Horror
+Monstruosidad | L | N
+15 0 10d10+20 | 9 m, trepar 9 m
+18 10 15 6 12 7 | Con +4
+hab: Percepción +5
+sen: visión ciega 18 m, visión en la oscuridad 36 m
+id: horror ganchudo
+vd: 3
+$ el horror
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de gancho.
+Gancho | Hook: @c +6 3: {2d6+4 perforante}. Si el objetivo es una criatura Grande o más pequeña, $ la mueve 1,5 m en línea recta para acercarla o alejarla de sí.
+
+# Devorador de intelecto | Intellect Devourer
+Aberración | T | LE
+12 2 8d4+8 | 12 m
+6 14 13 14 11 10 |
+hab: Percepción +2, Sigilo +4
+res: psíquico
+sen: visión ciega 18 m
+id: entiende habla de las profundidades, pero no puede hablar; telepatía 18 m
+vd: 2
+$ el devorador
+[T]
+Detectar inteligencia | Detect Intelligence: $$ percibe mágicamente la ubicación de cualquier criatura a 90 m o menos que tenga una puntuación de Inteligencia de 3 o más, sin importar las barreras que haya entre ambos.
+[A]
+Ataque múltiple | Multiattack: $$ realiza un ataque de garra y usa devorar intelecto.
+Garra | Claw: @c +4 1,5: {2d4+2 cortante}.
+Devorar intelecto | Devour Intellect: @s Int 12, una criatura que $ pueda ver a 1,5 m o menos. Fallo: {2d10 psíquico} y el objetivo tendrá el estado de aturdido hasta el final del siguiente turno de $.
+Robar cuerpo | Steal Body: @s Int 12, un humanoide o bestia Pequeño o Mediano a 1,5 m o menos que tenga el estado de incapacitado y 10 puntos de golpe o menos. Fallo: $ posee al objetivo, consume su cerebro y se teletransporta al interior de su cráneo. Mientras esté ahí, tiene cobertura completa contra los ataques y otros efectos que se originen fuera del huésped. Conserva sus puntuaciones de Inteligencia, Sabiduría y Carisma, su comprensión del habla de las profundidades, su telepatía y su atributo Detectar inteligencia. Por lo demás, adopta el perfil del objetivo y sabe todo lo que este sabía, incluidos conjuros e idiomas. // Si el cuerpo huésped muere, $ debe abandonarlo. También es expulsado si el objetivo recupera su cerebro mediante el conjuro *Wish*. Puede abandonar el cuerpo voluntariamente gastando 1,5 m de movimiento y teletransportándose al espacio sin ocupar más cercano a 1,5 m o menos. En ese caso, el cuerpo muere a menos que se restaure su cerebro antes del final del siguiente turno de $.
+
+# Hombre chacal | Jackalwere
+Infernal | S | CE
+12 2 4d6+4 | 12 m
+11 15 12 13 11 10 |
+hab: Engaño +4, Percepción +4, Sigilo +4
+sen: visión en la oscuridad 27 m
+id: común
+vd: 1/2
+$ el hombre chacal
+[T]
+!MANADA
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de desgarrar o de golpe.
+Desgarrar (solo en forma de chacal o híbrida) | Rend (Jackal or Hybrid Form Only): @c +4 1,5: {1d6+2 perforante}.
+Golpe (solo en forma humana o híbrida) | Slam (Human or Hybrid Form Only): @c +4 1,5: {1d4+2 contundente}.
+Mirada de sueño (recarga 5–6) | Sleep Gaze (Recharge 5–6): @s Sab 10, una criatura que $ pueda ver a 9 m o menos (los autómatas y los muertos vivientes la superan automáticamente). Fallo: el objetivo tendrá el estado de inconsciente durante 10 minutos o hasta que reciba daño o una criatura a 1,5 m o menos lleve a cabo una acción para despertarlo. Éxito: el objetivo es inmune a la mirada de sueño de este hombre chacal durante 24 horas.
+[B]
+Cambio de forma | Shape-Shift: $$ se transforma en un humano Mediano o en un híbrido Mediano de chacal y humanoide, o vuelve a su forma auténtica de chacal Pequeño. Su perfil es el mismo en todas las formas, salvo el tamaño. El equipo que vista o lleve no se transforma.
+
+# Kenku | Kenku
+Monstruosidad | M | N
+13 3 3d8 | 9 m
+10 16 10 11 10 10 |
+hab: Engaño +4, Percepción +2, Sigilo +5
+sen: visión en la oscuridad 18 m
+id: común, primordial (aurano)
+vd: 1/4
+$ el kenku
+[T]
+Mimetismo | Mimicry: $$ puede imitar cualquier sonido que haya oído, incluidas las voces. Una criatura que los oiga puede darse cuenta de que son imitaciones si supera una prueba de Sabiduría (Perspicacia) CD 14.
+[A]
+Hoja de sombra | Shadow Blade: @x +5 1,5 18: {1d6+3 necrótico}. Acierto o fallo: la hoja vuelve mágicamente a la mano de $ justo después de un ataque a distancia.
+[B]
+Farol sobrenatural (recarga 4–6) | Eldritch Lantern (Recharge 4–6): $$ lanza *Faerie Fire* usando Inteligencia como aptitud mágica (CD 10 de salvación de conjuros).
+
+# Caballero errante | Questing Knight
+Humanoide | MS | N
+18 7 27d8+81 | 9 m
+20 16 16 11 12 18 | Fue +9, Con +7, Sab +5, Car +8
+hab: Atletismo +9, Percepción +5, Persuasión +8
+inm: asustado, hechizado
+eq: arco largo, armadura de placas, espadón
+id: común y otro idioma
+vd: 12
+$ el caballero
+[T]
+Aura de valentía | Aura of Bravery: Las criaturas que elija $ en una emanación de 9 m que se origina en él tienen inmunidad a los estados de asustadas y hechizadas mientras estén en ella.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con cualquier combinación de arco largo y espadón.
+Espadón | Greatsword: @c +9 1,5: {2d6+5 cortante} más {5d8 radiante}.
+Arco largo | Longbow: @d +7 45/180: {2d8+3 perforante} más {5d8 radiante}.
+!CONJ Car 16: 1/día cada uno: *Daylight*, *Dispel Evil and Good*, *Greater Restoration*, *Phantom Steed*
+
+# Kobold alado | Winged Kobold
+Dragón | S | N
+15 3 4d6-4 | 9 m, volar 9 m
+7 16 9 8 7 8 |
+sen: visión en la oscuridad 18 m
+id: común, dracónico
+vd: 1/4
+$ el kobold
+[T]
+!MANADA
+!SOL
+[A]
+Hoja de diente de dragón | Dragon-Tooth Blade: @c +5 1,5: {1d6+3 perforante}.
+Escupitajo cromático | Chromatic Spittle: @d +5 9: {1d6+3} de daño de un tipo que elija $: ácido, frío, fuego, relámpago o veneno.
+
+# Kuo-toa | Kuo-toa
+Aberración | M | NE
+13 0 4d8 | 9 m, nadar 9 m
+13 10 11 11 10 8 |
+hab: Percepción +4
+eq: lanza
+sen: visión en la oscuridad 36 m, visión verdadera 9 m
+id: infracomún
+vd: 1/4
+$ el kuo-toa
+[T]
+!ANF
+!SOL
+[A]
+Lanza | Spear: @x +3 1,5 6/18: {1d8+1 perforante}.
+Red pegajosa (1/día) | Sticky Net (1/Day): @s Des 10, una criatura Grande o más pequeña que $ pueda ver a 4,5 m o menos. Fallo: el objetivo tendrá el estado de apresado hasta que se destruya la red (CA 10; 5 PG; inmunidad al daño contundente, psíquico y de veneno). Una criatura puede llevar a cabo una acción para hacer una prueba de Fuerza (Atletismo) CD 10 y liberarse o liberar a otra a 1,5 m o menos; si la supera, la red se destruye.
+[R]
+Escudo pegajoso | Sticky Shield: Detonante: una criatura falla una tirada de ataque cuerpo a cuerpo con un arma contra $. Respuesta: @s Fue 11, la criatura que lo ha provocado. Fallo: el arma se queda pegada al escudo de $. Si el objetivo no la suelta, tendrá el estado de agarrado mientras el arma siga pegada (CD 11 para escapar). Mientras esté pegada, el arma no se puede usar. El objetivo puede llevar a cabo una acción para hacer una prueba de Fuerza (Atletismo) CD 11 y liberarla si la supera.
+
+# Látigo kuo-toa | Kuo-toa Whip
+Aberración | M | NE
+11 0 7d8+14 | 9 m, nadar 9 m
+14 10 14 12 14 11 |
+hab: Percepción +6, Religión +3
+sen: visión en la oscuridad 36 m, visión verdadera 9 m
+id: infracomún
+vd: 1
+$ el kuo-toa
+[T]
+!ANF
+!SOL
+[A]
+Bastón pinza | Pincer Staff: @c +4 3: {2d6+2 perforante}. %G Mediana 12. Hasta que termine el agarre, $ no puede realizar ataques de bastón pinza.
+Conjurar glóbulo viscoso | Conjure Slimy Glob: @d +4 18: {3d4+2 ácido}.
+[B]
+Escudo de fe (2/día) | Shield of Faith (2/Day): $$ lanza *Shield of Faith* usando Sabiduría como aptitud mágica.
+
+# Supervisor kuo-toa | Kuo-toa Monitor
+Aberración | M | NE
+13 0 10d8+20 | 9 m, nadar 9 m
+16 10 14 12 14 11 |
+hab: Percepción +6, Religión +3
+sen: visión en la oscuridad 36 m, visión verdadera 9 m
+id: infracomún
+vd: 3
+$ el kuo-toa
+[T]
+!ANF
+!SOL
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de látigo de hueso.
+Látigo de hueso | Bone Whip: @c +5 3: {1d6+3 cortante} más {2d6 relámpago}, y el objetivo no puede realizar ataques de oportunidad hasta el principio del siguiente turno de $.
+
+# Archisacerdote kuo-toa | Kuo-toa Archpriest
+Aberración | M | NE
+13 2 14d8+42 | 9 m, nadar 9 m
+16 14 16 13 16 14 |
+hab: Percepción +9, Religión +4
+sen: visión en la oscuridad 36 m, visión verdadera 9 m
+id: infracomún
+vd: 6
+$ el kuo-toa
+[T]
+!ANF
+!SOL
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de cetro extraño.
+Cetro extraño | Strange Scepter: @x +6 1,5 36: {5d6+3 relámpago}.
+!CONJ Sab 14 nomat: A voluntad: *Detect Magic*, *Thaumaturgy* // 1/día cada uno: *Destructive Wave*, *Divination*, *Hold Monster* (versión de nivel 6), *Scrying*, *Tongues*
+[B]
+Escudo de fe (2/día) | Shield of Faith (2/Day): $$ lanza *Shield of Faith* con la misma aptitud mágica que en su lanzamiento de conjuros.
+
+# Larva | Larva
+Infernal | M | NE
+9 -1 2d8 | 6 m
+9 9 10 6 10 2 |
+sen: visión en la oscuridad 18 m
+id: entiende común y otro idioma, pero no puede hablar
+vd: 0
+$ la larva
+[A]
+Mordisco | Bite: @c +1 1,5: {1d4-1 necrótico}.
+
+# Enjambre de larvas | Swarm of Larvae
+Enjambre Grande de infernales Medianos | L | NE
+13 0 3d10+6 | 9 m
+14 11 14 6 12 2 |
+res: contundente, cortante, perforante
+inm: agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado
+sen: visión en la oscuridad 18 m
+id: entiende todos, pero no puede hablar
+vd: 1
+$ el enjambre
+[T]
+Enjambre | Swarm: $$ puede ocupar el espacio de otra criatura y viceversa, y puede moverse por cualquier abertura lo bastante grande para una criatura Mediana. No puede recuperar puntos de golpe ni obtener puntos de golpe temporales.
+[A]
+Mordiscos | Bites: @c +4 1,5: {2d6+2 necrótico}, o {2d4+2 necrótico} si $ está maltrecho.
+
+# Enjambre de lémures | Swarm of Lemures
+Enjambre Grande de infernales Medianos (diablo) | L | LE
+12 -2 6d10+12 | 12 m
+14 6 14 1 12 3 |
+res: contundente, cortante, frío, perforante
+inm: fuego, veneno; agarrado, apresado, asustado, aturdido, derribado, envenenado, hechizado, paralizado, petrificado
+sen: visión en la oscuridad 36 m (no afectada por la oscuridad mágica)
+id: entiende infernal, pero no puede hablar
+vd: 3
+$ el enjambre
+[T]
+Recuperación infernal | Hellish Restoration: Si $ muere en los Nueve Infiernos, revive con todos sus puntos de golpe tras 1d10 días, a menos que lo mate una criatura bajo los efectos del conjuro *Bless* o se rocíen sus restos con agua bendita.
+Enjambre | Swarm: $$ puede ocupar el espacio de otra criatura y viceversa, y puede moverse por cualquier abertura lo bastante grande para una criatura Pequeña. No puede recuperar puntos de golpe ni obtener puntos de golpe temporales.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de baba vil.
+Baba vil | Vile Slime: @c +4 1,5: {2d8+2 veneno}, o {2d6+2 veneno} si $ está maltrecho.
+
+# Geomante hombre lagarto | Lizardfolk Geomancer
+Elemental | M | N
+13 0 6d8+6 | 9 m, excavar 6 m, nadar 9 m
+15 10 13 10 15 8 |
+hab: Naturaleza +2, Percepción +4, Sigilo +4
+id: dracónico, primordial (terrano)
+vd: 2
+$ el hombre lagarto
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de estallido de tierra.
+Estallido de tierra | Earth Burst: @x +4 1,5 18: {2d6+2 contundente}.
+Granizada de piedras (recarga 5–6) | Hail of Stone (Recharge 5–6): @s Con 12, todas las criaturas en un cilindro de 6 m de radio y 12 m de alto centrado en un punto que $ pueda ver a 18 m o menos. Fallo: {6d4 contundente} y el objetivo tendrá el estado de derribado. ½
+!CONJ Sab 12 nomat: A voluntad: *Elementalism* // 1/día cada uno: *Meld into Stone*, *Speak with Plants*, *Spike Growth*
+
+# Soberano hombre lagarto | Lizardfolk Sovereign
+Elemental | M | N
+15 1 12d8+24 | 9 m, excavar 6 m, nadar 9 m
+17 12 15 11 11 15 | Con +4, Sab +2
+hab: Percepción +4, Sigilo +5
+inm: asustado
+sen: visión en la oscuridad 18 m
+id: dracónico, primordial (terrano)
+vd: 4
+$ el hombre lagarto
+[A]
+Ataque múltiple | Multiattack: $$ realiza un ataque de mordisco y uno de mazo de tierra.
+Mordisco | Bite: @c +5 1,5: {1d10+3 perforante}. Si el objetivo es una criatura que no sea un autómata ni un muerto viviente, $ obtiene tantos puntos de golpe temporales como el daño infligido.
+Mazo de tierra | Earthen Maul: @c +5 1,5: {2d6+3 contundente}. %D Mediana
+[B]
+Carga | Charge: $$ se mueve hasta su velocidad o su velocidad nadando en línea recta hacia un enemigo que pueda ver.
+
+# Mago aprendiz | Mage Apprentice
+Humanoide (mago) | MS | N
+15 2 9d8+9 | 9 m
+8 14 12 16 13 10 | Int +5, Sab +3
+hab: Conocimiento arcano +5, Percepción +3
+eq: bolsa de componentes
+id: común y otro idioma
+vd: 2
+$ el mago
+[A]
+Estallido arcano | Arcane Burst: @x +5 1,5 36: {2d10+3 fuerza}.
+!CONJ Int 13 +5: A voluntad: *Mage Hand*, *Prestidigitation* // 1/día cada uno: *Disguise Self*, *Ice Knife*, *Mage Armor* (incluido en la CA), *Thunderwave*
+
+# Manes | Manes
+Infernal (demonio) | S | CE
+9 -1 2d6+2 | 6 m
+10 9 13 3 8 4 |
+res: frío, fuego, relámpago
+inm: veneno; asustado, envenenado, hechizado
+sen: visión en la oscuridad 18 m
+id: entiende abisal, pero no puede hablar
+vd: 1/8
+$ el manes
+[A]
+Garra | Claw: @c +2 1,5: {2d4 cortante}.
+
+# Manes vaporoso | Manes Vaporspawn
+Infernal (demonio) | M | CE
+13 1 3d8+6 | 9 m
+14 12 15 5 8 3 |
+res: frío, fuego, relámpago
+inm: veneno; agarrado, apresado, asustado, cansancio, envenenado, hechizado
+sen: visión en la oscuridad 18 m
+id: entiende abisal, pero no puede hablar
+vd: 1
+$ el manes
+[T]
+Contorsionista | Contortionist: $$ puede moverse por espacios de tan solo 2,5 cm de ancho sin gastar movimiento adicional.
+Vapores nauseabundos | Sickening Vapors: @s Con 12, todas las criaturas en una emanación de 1,5 m que se origina en $ al final del turno de este. Fallo: el objetivo tendrá el estado de incapacitado hasta el final de su siguiente turno. Éxito: el objetivo es inmune a los vapores nauseabundos de este manes durante 24 horas.
+[A]
+Garra | Claw: @c +4 1,5: {1d6+2 cortante} más {2d4 necrótico}.
+[B]
+Sigilo en las sombras | Shadow Stealth: Si está en luz tenue u oscuridad, $ lleva a cabo la acción de Esconderse.
+
+# Marid | Marid
+Elemental (genio) | L | CN
+17 5 17d10+136 | 9 m, nadar 27 m, volar 18 m
+22 12 26 18 17 18 | Des +5, Car +8
+res: ácido, frío, relámpago
+sen: visión ciega 9 m, visión en la oscuridad 36 m
+id: primordial (acuano)
+vd: 11
+$ el marid
+[T]
+!ANF
+Deseos | Wishes: $$ tiene un 30 % de probabilidades de conocer el conjuro *Wish*. Si lo conoce, solo puede lanzarlo en nombre de una criatura que no sea un genio y que le comunique un deseo de una forma que pueda entender. Si lo lanza para esa criatura, $ no sufre la tensión del conjuro. Tras lanzarlo tres veces, no puede volver a hacerlo durante 365 días.
+Recuperación elemental | Elemental Restoration: Si $ muere fuera del Plano Elemental del Agua, su cuerpo se disuelve en salmuera, obtiene un cuerpo nuevo tras 1d4 días y revive con todos sus puntos de golpe en algún lugar del Plano del Agua.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de latigazo acuático.
+Latigazo acuático | Aquatic Lash: @c +10 4,5: {2d8+6 cortante} más {2d8 frío}.
+Chorro de agua | Water Jet: @s Des 18, todas las criaturas en una línea de 18 m de largo y 3 m de ancho. Fallo: {9d6 frío}. Si el objetivo es una criatura Enorme o más pequeña, es empujado hasta 6 m en línea recta para alejarlo de $ y tendrá el estado de derribado. ½
+!CONJ Car 16 nomat: A voluntad: *Create or Destroy Water*, *Detect Evil and Good*, *Detect Magic*, *Purify Food and Drink* // 1/día cada uno: *Control Water*, *Gaseous Form*, *Invisibility*, *Plane Shift*, *Tongues*
+[B]
+Velo de bruma (recarga 5–6) | Misty Veil (Recharge 5–6): $$ lanza *Fog Cloud* con la misma aptitud mágica que en su lanzamiento de conjuros.
+
+# Mephit de barro | Mud Mephit
+Elemental | S | NE
+11 1 3d6+3 | 6 m, nadar 6 m, volar 6 m
+8 12 12 9 11 7 |
+hab: Sigilo +3
+inm: veneno; cansancio, envenenado
+sen: visión en la oscuridad 18 m
+id: primordial (acuano, terrano)
+vd: 1/4
+$ el mephit
+[T]
+Estallido mortal | Death Burst: $$ explota al morir. @s Des 11, todas las criaturas en una emanación de 1,5 m que se origina en $. Fallo: el objetivo tendrá el estado de apresado hasta el final de su siguiente turno.
+[A]
+Golpe | Slam: @c +3 1,5: {1d6+1 contundente}.
+Aliento de barro (recarga 6) | Mud Breath (Recharge 6): @s Des 11, una criatura que $ pueda ver a 4,5 m o menos. Fallo: el objetivo tendrá el estado de apresado hasta el final del siguiente turno de $.
+
+# Mephit de humo | Smoke Mephit
+Elemental | S | NE
+12 2 3d6+3 | 9 m, volar 9 m
+6 14 12 10 10 11 |
+hab: Percepción +2, Sigilo +4
+inm: fuego, veneno; cansancio, envenenado
+sen: visión en la oscuridad 18 m
+id: primordial (aurano, ígneo)
+vd: 1/4
+$ el mephit
+[T]
+Estallido mortal | Death Burst: $$ explota al morir. @s Con 11, todas las criaturas en una emanación de 1,5 m que se origina en $. Fallo: el objetivo tendrá el estado de envenenado hasta el final de su siguiente turno.
+[A]
+Garra | Claw: @c +4 1,5: {1d4+2 cortante}.
+Aliento de cenizas (recarga 6) | Cinder Breath (Recharge 6): @s Des 11, una criatura que $ pueda ver a 4,5 m o menos. Fallo: el objetivo tendrá el estado de cegado hasta el final del siguiente turno de $.
+
+# Moldeaolas sirénido | Merfolk Wavebender
+Elemental | M | N
+14 4 15d8+30 | 3 m, nadar 12 m
+10 18 14 13 19 15 | Des +7, Con +5, Sab +7, Car +5
+hab: Percepción +7
+res: frío
+id: común, primordial (acuano)
+vd: 6
+$ el sirénido
+[T]
+!ANF
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de estallido acuático.
+Estallido acuático | Aquatic Burst: @x +7 1,5 18: {3d10+4 frío}. %D Grande
+!CONJ Sab 15 nomat: A voluntad: *Elementalism*, *Light* // 1/día cada uno: *Control Water*, *Create or Destroy Water*
+[R]
+Reprensión acuática | Watery Rebuke: Detonante: un enemigo al que $ pueda ver entra en un espacio a 1,5 m o menos de él. Respuesta: @s Fue 15, el enemigo que lo ha provocado. Fallo: {4d6 frío}. Si el objetivo es Grande o más pequeño, un chorro de agua conjurada lo empuja hasta 9 m en línea recta para alejarlo de $.
+
+# Mezzoloth | Mezzoloth
+Infernal (yugoloth) | M | NE
+18 3 10d8+30 | 12 m
+18 11 16 7 14 10 |
+hab: Percepción +5
+res: frío, fuego, relámpago
+inm: ácido, veneno; envenenado
+sen: visión ciega 18 m, visión en la oscuridad 18 m
+id: abisal, infernal; telepatía 18 m
+vd: 5
+$ el mezzoloth
+[T]
+Recuperación infernal | Fiendish Restoration: Si $ muere fuera de Gehenna, su cuerpo se disuelve en icor, obtiene al instante un cuerpo nuevo y revive con todos sus puntos de golpe en algún lugar de Gehenna.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con cualquier combinación de garras y tridente mercurial.
+Garras | Claws: @c +7 1,5: {2d4+4 cortante}. %G Grande 14 por dos de cuatro garras y tendrá el estado de apresada hasta que termine el agarre.
+Tridente mercurial | Mercurial Trident: @x +7 1,5 6/18: {1d8+4 perforante} más {3d6 fuerza}. Acierto o fallo: el tridente vuelve mágicamente a la garra de $ justo después de un ataque a distancia.
+!CONJ Sab 13 nomat: 1/día cada uno: *Cloudkill*, *Darkness*, *Dispel Magic*
+[B]
+Teletransporte (recarga 5–6) | Teleport (Recharge 5–6): $$ se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver. Puede teletransportar a una criatura a la que esté agarrando a un espacio sin ocupar a 1,5 m o menos de su destino.
+
+# Arcanista azotamentes | Mind Flayer Arcanist
+Aberración | M | LE
+16 6 26d8+26 | 9 m, volar 9 m (levitar)
+11 14 13 20 17 17 | Des +6, Int +9, Sab +7, Car +7
+hab: Conocimiento arcano +13, Percepción +7, Perspicacia +7, Sigilo +6
+inm: psíquico; asustado, hechizado
+eq: coraza
+sen: visión en la oscuridad 36 m
+id: habla de las profundidades, infracomún; telepatía 36 m
+vd: 11
+$ el azotamentes
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de tentáculos arcanos.
+Tentáculos arcanos | Arcane Tentacles: @x +9 1,5 36: {4d10+5 psíquico}, y $ puede teletransportar al objetivo hasta 9 m a un espacio sin ocupar que pueda ver, sobre una superficie o un líquido capaz de sostenerlo. Si este daño reduce los puntos de golpe del objetivo a 0, $ lo mata y devora mágicamente su cerebro.
+Estallido mental (recarga 5–6) | Mind Burst (Recharge 5–6): @s Int 17, todas las criaturas en una emanación de 12 m que se origina en $. Fallo: {8d8+5 psíquico} y el objetivo tendrá el estado de aturdido hasta el final del siguiente turno de $. ½
+!CONJ Int 17 nocomp: A voluntad: *Detect Magic*, *Detect Thoughts*, *Disguise Self*, *Mage Hand* (la mano es invisible) // 1/día cada uno: *Clairvoyance*, *Dimension Door*, *Fireball* (versión de nivel 5), *Lightning Bolt* (versión de nivel 5), *Plane Shift* (solo sobre sí mismo), *Sending*
+[R]
+Escudo (2/día) | Shield (2/Day): $$ lanza *Shield* %resp
+
+# Modron monodrón | Modron Monodrone
+Autómata | M | LN
+15 2 1d8+1 | 9 m, volar 9 m
+10 14 12 4 10 5 |
+inm: hechizado
+sen: visión verdadera 36 m
+id: modron
+vd: 1/8
+$ el modron
+[T]
+Desintegración | Disintegration: Si $ muere, se desintegra en polvo y deja atrás todo lo que vistiera o llevara.
+[A]
+Engranaje | Gear: @c +4 1,5: {1d8+2 fuerza}.
+Lanzaengranajes | Gear Flinger: @d +4 36: {1d8+2 fuerza}.
+
+# Modron duodrón | Modron Duodrone
+Autómata | M | LN
+15 1 2d8+2 | 9 m
+11 13 12 6 10 7 |
+inm: hechizado
+sen: visión verdadera 36 m
+id: modron
+vd: 1/4
+$ el modron
+[T]
+Desintegración | Disintegration: Si $ muere, se desintegra en polvo y deja atrás todo lo que vistiera o llevara.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de hoja mecánica.
+Hoja mecánica | Clockwork Blade: @x +3 1,5 9: {1d6+1 fuerza}. Acierto o fallo: la hoja vuelve mágicamente a la mano de $ justo después de un ataque a distancia.
+
+# Modron tridrón | Modron Tridrone
+Autómata | M | LN
+15 1 3d8+3 | 9 m
+12 13 12 9 10 9 |
+inm: hechizado
+sen: visión verdadera 36 m
+id: modron
+vd: 1/2
+$ el modron
+[T]
+Desintegración | Disintegration: Si $ muere, se desintegra en polvo y deja atrás todo lo que vistiera o llevara.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de lanza mecánica.
+Lanza mecánica | Clockwork Spear: @x +3 1,5 36: {1d6+1 fuerza}. Acierto o fallo: la lanza vuelve mágicamente a la mano de $ justo después de un ataque a distancia.
+
+# Modron cuadrón | Modron Quadrone
+Autómata | M | LN
+15 2 4d8+4 | 9 m, volar 9 m
+12 14 12 10 10 11 |
+hab: Percepción +2
+inm: hechizado
+sen: visión verdadera 36 m
+id: modron
+vd: 1
+$ el modron
+[T]
+Desintegración | Disintegration: Si $ muere, se desintegra en polvo y deja atrás todo lo que vistiera o llevara.
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques de golpe o cuatro de lanzador de engranajes.
+Golpe | Slam: @c +4 1,5: {1d4+2 fuerza}.
+Lanzador de engranajes | Gears Launcher: @d +4 96: {1d4+2 fuerza}.
+
+# Modron pentadrón | Modron Pentadrone
+Autómata | L | LN
+15 2 5d10+5 | 12 m
+15 14 12 10 10 13 |
+hab: Percepción +4
+inm: hechizado
+sen: visión verdadera 36 m
+id: modron
+vd: 2
+$ el modron
+[T]
+Desintegración | Disintegration: Si $ muere, se desintegra en polvo y deja atrás todo lo que vistiera o llevara.
+[A]
+Ataque múltiple | Multiattack: $$ realiza cinco ataques de golpe o cinco de descarga eléctrica.
+Golpe | Slam: @c +4 1,5: {1d6+2 fuerza}.
+Descarga eléctrica | Electrical Discharge: @d +4 36: {1d6+2 relámpago}.
+Gas paralizante (recarga 5–6) | Paralysis Gas (Recharge 5–6): @s Con 11, todas las criaturas en un cono de 9 m. Fallo: el objetivo tendrá el estado de paralizado y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente.
+
+# Micónido brote | Myconid Sprout
+Planta | S | LN
+10 0 1d6 | 3 m
+8 10 10 8 11 5 |
+sen: visión en la oscuridad 36 m
+id: telepatía 72 m
+vd: 0
+$ el micónido
+[T]
+Mal del sol | Sun Sickness: Mientras esté a la luz del sol, $ tiene desventaja en las pruebas con d20. Muere si pasa más de 1 hora a la luz del sol.
+[A]
+Golpe | Slam: @c +1 1,5: {1d4-1 contundente} más {1d4 veneno}.
+Esporas de comunión | Rapport Spores: $$ expulsa esporas en una emanación de 9 m que se origina en él. Las criaturas de esa zona con una puntuación de Inteligencia de 2 o más que no sean autómatas, elementales ni muertos vivientes obtienen telepatía con un alcance de 9 m durante 1 hora.
+
+# Micónido adulto | Myconid Adult
+Planta | M | LN
+12 0 3d8+3 | 6 m
+10 10 12 10 13 7 |
+sen: visión en la oscuridad 36 m
+id: telepatía 72 m
+vd: 1/2
+$ el micónido
+[T]
+Mal del sol | Sun Sickness: Mientras esté a la luz del sol, $ tiene desventaja en las pruebas con d20. Muere si pasa más de 1 hora a la luz del sol.
+[A]
+Golpe | Slam: @c +2 1,5: {1d8 contundente} más {1d6 veneno}.
+Esporas pacificadoras (1/día) | Pacifying Spores (1/Day): @s Con 11, una criatura que $ pueda ver a 3 m o menos. Fallo: el objetivo tendrá el estado de aturdido y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente.
+Esporas de comunión | Rapport Spores: $$ expulsa esporas en una emanación de 9 m que se origina en él. Las criaturas de esa zona con una puntuación de Inteligencia de 2 o más que no sean autómatas, elementales ni muertos vivientes obtienen telepatía con un alcance de 9 m durante 1 hora.
+
+# Siervo de esporas micónido | Myconid Spore Servant
+Planta | MS | U
+13 1 5d8+15 | 6 m
+16 12 16 2 6 1 |
+inm: veneno; asustado, cegado, envenenado, hechizado, paralizado
+sen: visión ciega 9 m
+id: telepatía 9 m
+vd: 1
+$ el siervo de esporas
+[A]
+Golpe | Slam: @c +5 1,5: {1d6+3 contundente} más {1d4 veneno}.
+
+# Soberano micónido | Myconid Sovereign
+Planta | L | LN
+13 0 6d10+12 | 9 m
+12 10 14 13 15 10 |
+sen: visión en la oscuridad 36 m
+id: telepatía 72 m
+vd: 2
+$ el micónido
+[T]
+Mal del sol | Sun Sickness: Mientras esté a la luz del sol, $ tiene desventaja en las pruebas con d20. Muere si pasa más de 1 hora a la luz del sol.
+[A]
+Ataque múltiple | Multiattack: $$ realiza un ataque de golpe y usa esporas pacificadoras.
+Golpe | Slam: @c +3 1,5: {2d4+1 contundente} más {2d4 veneno}.
+Esporas animadoras (3/día) | Animating Spores (3/Day): $$ libera esporas sobre un cadáver Mediano o Pequeño a 1,5 m o menos que no fuera un autómata ni un muerto viviente. Tras 24 horas, el cadáver se alza como un siervo de esporas micónido. Permanece animado durante 1d4 + 1 semanas o hasta que sea destruido, y no se puede volver a animar de esta forma.
+Esporas pacificadoras | Pacifying Spores: @s Con 12, una criatura que $ pueda ver a 3 m o menos. Fallo: el objetivo tendrá el estado de aturdido y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente.
+Esporas de comunión | Rapport Spores: $$ expulsa esporas en una emanación de 9 m que se origina en él. Las criaturas de esa zona con una puntuación de Inteligencia de 2 o más que no sean autómatas, elementales ni muertos vivientes obtienen telepatía con un alcance de 9 m durante 1 hora.
+
+# Noble prodigio | Noble Prodigy
+Humanoide | MS | N
+16 7 27d8+27 | 9 m
+8 16 12 15 14 19 | Des +7, Con +5, Sab +6, Car +8
+hab: Percepción +6, Persuasión +8
+id: común y otros dos idiomas
+vd: 10
+$ el noble
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de golpe cautivador.
+Golpe cautivador | Beguiling Strike: @x +8 1,5 18: {4d6+4 psíquico}, y el objetivo tendrá el estado de hechizado hasta el principio del siguiente turno de $.
+!CONJ Car 16 nomat: A voluntad: *Mage Armor* (incluido en la CA), *Mage Hand*, *Minor Illusion* // 1/día cada uno: *Befuddlement*, *Detect Thoughts*, *Fly*, *Scrying*, *Shatter* (versión de nivel 7)
+[R]
+Escudo (2/día) | Shield (2/Day): $$ lanza *Shield* %resp
+
+# Nothic | Nothic
+Aberración | M | NE
+15 3 6d8+18 | 9 m
+14 16 16 13 10 8 |
+hab: Conocimiento arcano +3, Percepción +4, Perspicacia +4, Sigilo +5
+sen: visión verdadera 36 m
+id: infracomún
+vd: 2
+$ el nothic
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de garra.
+Garra | Claw: @c +5 1,5: {1d10+3 cortante}.
+Mirada putrefacta | Rotting Gaze: @s Con 13, una criatura que $ pueda ver a 36 m o menos. Fallo: {5d6 necrótico}. ½
+[B]
+Percepción extraña (recarga 6) | Weird Insight (Recharge 6): @s Sab 14, una criatura que $ pueda ver a 36 m o menos. Fallo: $ descubre mágicamente un dato o secreto sobre el objetivo.
+
+# Nycaloth | Nycaloth
+Infernal (yugoloth) | L | NE
+18 4 16d10+64 | 12 m, volar 18 m
+20 11 19 12 10 15 |
+hab: Percepción +4, Sigilo +4
+res: frío, fuego, relámpago
+inm: ácido, veneno; envenenado
+sen: visión ciega 18 m
+id: abisal, infernal; telepatía 18 m
+vd: 9
+$ el nycaloth
+[T]
+Recuperación infernal | Fiendish Restoration: Si $ muere fuera de Gehenna, su cuerpo se disuelve en icor, obtiene al instante un cuerpo nuevo y revive con todos sus puntos de golpe en algún lugar de Gehenna.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de hacha mercurial.
+Hacha mercurial | Mercurial Axe: @x +9 3 9/27: {2d12+5 cortante} más {3d6 fuerza}. Acierto o fallo: el hacha vuelve mágicamente a la mano de $ justo después de un ataque a distancia.
+[B]
+Teletransporte sombrío | Shadowy Teleport: $$ obtiene el estado de invisible durante 1 minuto y se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver. El estado termina antes si inflige daño.
+
+# Ogro ogrillón | Ogrillon Ogre
+Gigante | L | CE
+12 0 7d10+14 | 9 m
+17 10 14 7 9 10 |
+eq: 3 jabalinas, hacha de batalla
+sen: visión en la oscuridad 18 m
+id: común, gigante
+vd: 1
+$ el ogro
+[A]
+Hacha de batalla | Battleaxe: @c +5 1,5: {1d8+3 cortante}.
+Jabalina | Javelin: @x +5 1,5 9/36: {1d6+3 perforante}.
+
+# Oso lechuza primigenio | Primeval Owlbear
+Monstruosidad | H | U
+16 5 12d12+48 | 12 m, trepar 12 m, volar 1,5 m
+22 14 19 8 15 7 | Con +7, Sab +5
+hab: Percepción +8
+sen: visión en la oscuridad 36 m
+vd: 7
+$ el oso lechuza
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de devastar.
+Devastar | Ravage: @c +9 1,5: {2d8+6 cortante}. Si el objetivo es una criatura Enorme o más pequeña y $ se ha movido 6 m o más en línea recta hacia ella justo antes de acertar, el objetivo recibe {2d8 cortante} adicional y tendrá el estado de derribado.
+Chillido (recarga 5–6) | Screech (Recharge 5–6): @s Con 15, todas las criaturas en una emanación de 9 m que se origina en $. Fallo: {6d8 trueno} y el objetivo tendrá el estado de incapacitado hasta el final de su siguiente turno. ½
+
+# Artista | Performer
+Humanoide | MS | N
+13 3 5d8+5 | 9 m
+12 16 12 13 14 16 | Des +5, Car +5
+hab: Acrobacias +5, Atletismo +3, Interpretación +7
+eq: espada corta
+id: común y otro idioma
+vd: 1/2
+$ el artista
+[A]
+Espada corta | Shortsword: @c +5 1,5: {1d6+3 perforante}.
+[R]
+Esquiva asombrosa | Uncanny Dodge: Detonante: una tirada de ataque acierta a $. Respuesta: $ reduce a la mitad (redondeando hacia abajo) el daño que recibe de ese ataque.
+
+# Maestro artista | Performer Maestro
+Humanoide | MS | N
+18 8 17d8+34 | 9 m
+12 18 14 13 14 19 | Des +7, Car +7
+hab: Acrobacias +10, Atletismo +4, Interpretación +10, Percepción +5, Sigilo +7
+eq: estoque
+id: común y otro idioma
+vd: 6
+$ el artista
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de estoque.
+Estoque | Rapier: @c +7 1,5: {1d8+4 perforante} más {2d6 psíquico}.
+Canción cautivadora | Beguiling Song: @s Sab 15, todas las criaturas en una esfera de 6 m de radio centrada en un punto a 36 m o menos. Fallo: {3d10+4 psíquico} y el objetivo tendrá el estado de hechizado hasta el final del siguiente turno de $. ½
+!CONJ Car 15 nomat: A voluntad: *Minor Illusion*, *Prestidigitation* // 1/día: *Tasha's Hideous Laughter* (versión de nivel 3)
+
+# Artista legendario | Performer Legend
+Humanoide | MS | N
+20 10 25d8+50 | 9 m
+12 20 14 15 16 20 | Des +9, Int +6, Sab +7, Car +9
+hab: Acrobacias +13, Atletismo +5, Interpretación +13, Percepción +7, Sigilo +9
+id: común y otros dos idiomas
+vd: 10
+$ el artista
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de batuta enjoyada.
+Batuta enjoyada | Bejeweled Baton: @c +9 1,5: {2d4+5 contundente} más {3d6 psíquico}.
+Canción majestuosa | Majestic Song: @s Sab 17, todas las criaturas en una esfera de 6 m de radio centrada en un punto a 36 m o menos. Fallo: {4d8+4 psíquico} y el objetivo tendrá el estado de asustado o de hechizado (a elección de $) hasta el final del siguiente turno de $. ½
+!CONJ Car 17 nomat: A voluntad: *Mage Hand*, *Minor Illusion*, *Prestidigitation* // 1/día cada uno: *Major Image*, *Project Image*
+[R]
+Encanto protector | Warding Charm: Detonante: una criatura acierta a $ con una tirada de ataque. Respuesta: @s Sab 17, la criatura que lo ha provocado. Fallo: el ataque falla y el objetivo tendrá el estado de hechizado hasta el final del siguiente turno de $.
+
+# Peryton | Peryton
+Monstruosidad | M | CE
+13 3 6d8+6 | 6 m, volar 18 m
+16 12 13 9 12 10 |
+hab: Percepción +5, Sigilo +3
+id: entiende común y élfico, pero no puede hablar
+vd: 2
+$ el peryton
+[T]
+Vuelo rasante | Flyby: $$ no provoca ataques de oportunidad cuando sale volando del alcance de un enemigo.
+[A]
+Ataque múltiple | Multiattack: $$ realiza un ataque de cornada y uno de garras.
+Cornada | Gore: @c +5 1,5: {1d8+3 perforante}. Si $ se ha movido 9 m o más en línea recta hacia el objetivo justo antes de acertar, este recibe {2d8 perforante} adicional.
+Garras | Talons: @c +5 1,5: {2d4+3 perforante}. Si el ataque reduce a 0 los puntos de golpe de un humanoide, $ lo mata arrancándole el corazón.
+
+# Azotamentes | Mind Flayer
+Aberración | M | LE
+15 4 18d8+18 | 9 m, volar 4,5 m (levitar)
+11 12 12 19 17 17 | Des +4, Int +7, Sab +6, Car +6
+hab: Conocimiento arcano +7, Percepción +6, Perspicacia +6, Sigilo +4
+res: psíquico
+eq: coraza
+sen: visión en la oscuridad 36 m
+id: habla de las profundidades, infracomún; telepatía 36 m
+vd: 7
+$ el azotamentes
+[T]
+!RM
+[A]
+Tentáculos | Tentacles: @c +7 1,5: {4d8+4 psíquico}. %G Mediana 14 por todos los tentáculos de $ y tendrá el estado de aturdida hasta que termine el agarre.
+Extraer cerebro | Extract Brain: @s Con 15, una criatura agarrada por los tentáculos de $. Fallo: {10d10 perforante}. ½ Fallo o éxito: si este daño reduce los puntos de golpe del objetivo a 0, $ lo mata y devora su cerebro.
+Estallido mental (recarga 5–6) | Mind Blast (Recharge 5–6): @s Int 15, todas las criaturas en un cono de 18 m. Fallo: {6d8+4 psíquico} y el objetivo tendrá el estado de aturdido hasta el final del siguiente turno de $. ½
+!CONJ Int 15 nocomp: A voluntad: *Detect Thoughts* // 1/día cada uno: *Dominate Monster*, *Plane Shift* (solo sobre sí mismo)

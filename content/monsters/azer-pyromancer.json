@@ -1,0 +1,126 @@
+{
+  "id": "monster-azer-pyromancer",
+  "slug": "azer-pyromancer",
+  "name": {
+    "es": "Piromante azer",
+    "en": "Azer Pyromancer"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 18,
+  "hitPoints": "97 (13d8 + 39)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 14,
+    "con": 16,
+    "int": 12,
+    "wis": 18,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Con +6, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +4, Percepción +7",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego, veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Primordial (ígneo)",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Aura de fuego",
+        "en": "Fire Aura"
+      },
+      "description": {
+        "es": "Al final de cada uno de los turnos del azer, todas las criaturas que elija en una emanación de 1,5 m que se origina en él reciben 11 (2d10) de daño de fuego, a menos que el azer tenga el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Iluminación",
+        "en": "Illumination"
+      },
+      "description": {
+        "es": "El azer emite luz brillante en un radio de 3 m y luz tenue otros 3 m más allá.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El azer realiza dos ataques de estallido de llamas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido de llamas",
+        "en": "Flame Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 36 m a distancia. Acierto: 15 (2d10 + 4) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El azer lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: elementalismo, mano de mago\n1/día: bola de fuego",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Reprensión infernal (2/día)",
+        "en": "Hellish Rebuke (2/Day)"
+      },
+      "description": {
+        "es": "El azer lanza reprensión infernal en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

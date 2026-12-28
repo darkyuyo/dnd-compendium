@@ -2,12 +2,12 @@
   "id": "monster-red-dragon-wyrmling",
   "slug": "red-dragon-wyrmling",
   "name": {
-    "es": "Dragón rojo cría",
+    "es": "Cría de dragón rojo",
     "en": "Red Dragon Wyrmling"
   },
   "size": {
     "es": "Mediano",
-    "en": "Large"
+    "en": "Medium"
   },
   "type": {
     "es": "Dragón (cromático)",
@@ -17,27 +17,36 @@
     "es": "Caótico malvado",
     "en": "Chaotic Evil"
   },
-  "armorClass": 18,
-  "hitPoints": "178 (17d10 + 85)",
+  "armorClass": 17,
+  "hitPoints": "75 (10d8 + 30)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "12 m, escalar 12 m, volar 24 m",
-    "en": "40 ft., Climb 40 ft., Fly 80 ft."
+    "es": "9 m, trepar 9 m, volar 18 m",
+    "en": "30 ft., Climb 30 ft., Fly 60 ft."
   },
   "abilityScores": {
-    "str": 23,
+    "str": 19,
     "dex": 10,
-    "con": 2,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 17,
+    "int": 12,
+    "wis": 11,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +2, Sab +2",
+    "en": "Dex +2, Wis +2"
   },
   "skills": {
     "es": "Percepción +4, Sigilo +2",
     "en": "Perception +4, Stealth +2"
   },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
   "senses": {
-    "es": "Vista ciega 3 m, Visión en la oscuridad 18 m;",
-    "en": "Blindsight 10 ft., Darkvision 60 ft.;"
+    "es": "Visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": "Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 14"
   },
   "languages": {
     "es": "Dracónico",
@@ -46,13 +55,40 @@
   "challengeRating": "4",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El dragón realiza dos ataques de desgarro.",
+        "en": "The dragon makes two Rend attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 9 (1d10 + 4) de daño cortante más 3 (1d6) de daño de fuego.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 9 (1d10 + 4) Slashing damage plus 3 (1d6) Fire damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de fuego (recarga 5–6)",
+        "en": "Fire Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 13, todas las criaturas en un cono de 4,5 m. Fallo: 24 (7d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 13, each creature in a 15-foot Cone. Failure: 24 (7d6) Fire damage. Success: Half damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.254). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.254). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

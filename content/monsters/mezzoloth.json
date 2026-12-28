@@ -1,0 +1,136 @@
+{
+  "id": "monster-mezzoloth",
+  "slug": "mezzoloth",
+  "name": {
+    "es": "Mezzoloth",
+    "en": "Mezzoloth"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (yugoloth)",
+    "en": "Fiend (Yugoloth)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "75 (10d8 + 30)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 11,
+    "con": 16,
+    "int": 7,
+    "wis": 14,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Percepción +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Ácido, veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, infernal; telepatía 18 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 18 m, visión en la oscuridad 18 m; Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación infernal",
+        "en": "Fiendish Restoration"
+      },
+      "description": {
+        "es": "Si el mezzoloth muere fuera de Gehenna, su cuerpo se disuelve en icor, obtiene al instante un cuerpo nuevo y revive con todos sus puntos de golpe en algún lugar de Gehenna.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El mezzoloth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El mezzoloth realiza dos ataques con cualquier combinación de garras y tridente mercurial.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garras",
+        "en": "Claws"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 9 (2d4 + 4) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 14 para escapar) por dos de cuatro garras y tendrá el estado de apresada hasta que termine el agarre.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tridente mercurial",
+        "en": "Mercurial Trident"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 6/18 m a distancia. Acierto: 8 (1d8 + 4) de daño perforante más 10 (3d6) de daño de fuerza. Acierto o fallo: el tridente vuelve mágicamente a la garra del mezzoloth justo después de un ataque a distancia.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El mezzoloth lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\n1/día cada uno: nube aniquiladora, oscuridad, disipar magia",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Teletransporte (recarga 5–6)",
+        "en": "Teleport (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El mezzoloth se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver. Puede teletransportar a una criatura a la que esté agarrando a un espacio sin ocupar a 1,5 m o menos de su destino.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

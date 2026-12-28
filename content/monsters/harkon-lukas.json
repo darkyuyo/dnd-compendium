@@ -1,0 +1,205 @@
+{
+  "id": "monster-harkon-lukas",
+  "slug": "harkon-lukas",
+  "name": {
+    "es": "Harkon Lukas",
+    "en": "Harkon Lukas"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad (licántropo)",
+    "en": "Monstrosity (Lycanthrope)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "187 (22d8 + 88)",
+  "initiative": "+14 (24)",
+  "speed": {
+    "es": "9 m, 12 m (solo en forma híbrida), 15 m (solo en forma de lobo terrible)",
+    "en": "30 ft., 40 ft. (hybrid form only), 50 ft. (dire wolf form only)"
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 18,
+    "con": 19,
+    "int": 14,
+    "wis": 16,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Con +9, Sab +8",
+    "en": "Con +9, Wis +8"
+  },
+  "skills": {
+    "es": "Interpretación +9, Percepción +8, Sigilo +9",
+    "en": "Perception +8, Performance +9, Stealth +9"
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": "Charmed, Frightened"
+  },
+  "gear": {
+    "es": "Violín",
+    "en": "Violin"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 18",
+    "en": "Darkvision 120 ft.; Passive Perception 18"
+  },
+  "languages": {
+    "es": "Común (no puede hablar en forma de lobo terrible)",
+    "en": "Common (can't speak in dire wolf form)"
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Frenesí de sangre",
+        "en": "Blood Frenzy"
+      },
+      "description": {
+        "es": "Harkon tiene ventaja en las tiradas de ataque contra cualquier criatura que no tenga todos sus puntos de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Harkon muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Kartakass.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Harkon falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "Harkon recupera 10 puntos de golpe al comienzo de cada uno de sus turnos si tiene al menos 1 punto de golpe. Si sufre daño radiante, este atributo no funciona al comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Harkon realiza dos ataques de Zarpazo. Puede sustituir uno de ellos por (A) Mordisco o (B) Actuación cautivadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo en forma de lobo terrible o híbrida)",
+        "en": "Bite (Dire Wolf or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 1,5 m. Impacto: 14 (2d8 + 5) de daño perforante más 14 (4d6) de daño necrótico. Si el objetivo es un Humanoide, está sujeto al siguiente efecto. Tirada de salvación de Constitución: CD 17. Fallo: el objetivo queda maldito. Si el objetivo maldito se reduce a 0 puntos de golpe, se convierte en un hombre lobo bajo el control del DM con 50 puntos de golpe. La maldición no puede eliminarse hasta que Harkon muera. Éxito: el objetivo es inmune a la maldición de Harkon durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Zarpazo (solo en forma de lobo terrible o híbrida)",
+        "en": "Swipe (Dire Wolf or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 1,5 m. Impacto: 16 (2d10 + 5) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, tiene el estado de derribado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Actuación cautivadora (solo en forma humanoide)",
+        "en": "Enthralling Performance (Humanoid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 17, cada criatura en una emanación de 9 m que se origine en Harkon. Fallo: el objetivo tiene el estado de hechizado durante 1 hora o hasta que sufra daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "Harkon se transforma en un híbrido Grande de humanoide y lobo terrible o en un lobo terrible Grande, o vuelve a su verdadera forma humanoide. Su perfil, salvo el tamaño, es el mismo en todas las formas. El equipo que lleve puesto o transporte no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Harkon puede emplear un uso para llevar a cabo una de las siguientes acciones. Harkon recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Insulto demoledor",
+        "en": "Crushing Insult"
+      },
+      "description": {
+        "es": "Harkon usa Cambio de forma para volver a su forma humanoide y después usa el siguiente efecto. Tirada de salvación de Sabiduría: CD 17, cada criatura que Harkon elija y pueda ver a 9 m o menos (las criaturas hechizadas por él fallan automáticamente). Fallo: 16 (3d10) de daño psíquico. Fallo o éxito: Harkon no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "Harkon se mueve hasta la mitad de su velocidad y realiza un ataque de Zarpazo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco sorpresa",
+        "en": "Surprise Bite"
+      },
+      "description": {
+        "es": "Harkon usa Cambio de forma para adoptar su forma híbrida o de lobo terrible y después realiza un ataque de Mordisco. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Bardo encantador y hombre lobo narcisista. Anhela una fama que Kartakass le niega: en cuanto abandona un pueblo, todos lo olvidan. Por eso colecciona talentos jóvenes, les roba las canciones y los ata a él con una maldición.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

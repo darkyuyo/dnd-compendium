@@ -1,0 +1,128 @@
+{
+  "id": "monster-dryad",
+  "slug": "dryad",
+  "name": {
+    "es": "Dríade",
+    "en": "Dryad"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "22 (5d8)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 12,
+    "con": 11,
+    "int": 14,
+    "wis": 15,
+    "cha": 18
+  },
+  "skills": {
+    "es": "Percepción +4, Sigilo +5",
+    "en": "Perception +4, Stealth +5"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": "Darkvision 60 ft.; Passive Perception 14"
+  },
+  "languages": {
+    "es": "Elfo, silvano",
+    "en": "Elvish, Sylvan"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Hablar con las bestias y las plantas",
+        "en": "Speak with Beasts and Plants"
+      },
+      "description": {
+        "es": "La dríade puede comunicarse con bestias y plantas como si tuvieran un idioma en común.",
+        "en": "The dryad can communicate with Beasts and Plants as if they shared a language."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "La dríade tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The dryad has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La dríade realiza un ataque con su latigazo de enredadera o su estallido de espinas y puede utilizar su lanzamiento de conjuros para lanzar hechizar monstruo.",
+        "en": "The dryad makes one Vine Lash or Thorn Burst attack, and it can use Spellcasting to cast Charm Monster."
+      }
+    },
+    {
+      "name": {
+        "es": "Latigazo de enredadera",
+        "en": "Vine Lash"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 8 (1d8 + 4) de daño cortante.",
+        "en": "Melee Attack Roll: +6, reach 10 ft. Hit: 8 (1d8 + 4) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido de espinas",
+        "en": "Thorn Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +6, alcance 18 m. Acierto: 7 (1d6 + 4) de daño perforante.",
+        "en": "Ranged Attack Roll: +6, range 60 ft. Hit: 7 (1d6 + 4) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "La dríade lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14):\nA voluntad: encantar animal, hechizar monstruo (dura 24 horas; termina antes de tiempo si la dríade vuelve a lanzarlo), saber druídico\n1/día cada uno: enmarañar, pasar sin rastro",
+        "en": "The dryad casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 14):\nAt Will: Animal Friendship, Charm Monster (lasts 24 hours; ends early if the dryad casts the spell again), Druidcraft\n1/Day Each: Entangle, Pass without Trace"
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso arbóreo",
+        "en": "Tree Stride"
+      },
+      "description": {
+        "es": "Si se encuentra a 1,5 m o menos de un árbol Grande o de mayor tamaño, la dríade se teletransporta a un espacio sin ocupar a 1,5 m o menos de un segundo árbol Grande o de mayor tamaño que esté a 18 m o menos del otro.",
+        "en": "If within 5 feet of a Large or bigger tree, the dryad teleports to an unoccupied space within 5 feet of a second Large or bigger tree that is within 60 feet of the previous tree."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

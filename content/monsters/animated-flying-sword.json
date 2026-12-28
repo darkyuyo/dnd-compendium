@@ -7,48 +7,64 @@
   },
   "size": {
     "es": "Pequeño",
-    "en": "Medium"
+    "en": "Small"
   },
   "type": {
     "es": "Autómata",
-    "en": "Unknown"
+    "en": "Construct"
   },
   "alignment": {
     "es": "Sin alineamiento",
     "en": "Unaligned"
   },
-  "armorClass": 15,
+  "armorClass": 17,
   "hitPoints": "14 (4d6)",
+  "initiative": "+4 (14)",
   "speed": {
-    "es": "1,5 m, volar 15 m (hoveQ",
-    "en": "5 ft., Fly 50 ft. (hoveQ"
+    "es": "1,5 m, volar 15 m (levitar)",
+    "en": "5 ft., Fly 50 ft. (hover)"
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 12,
+    "dex": 15,
+    "con": 11,
+    "int": 1,
+    "wis": 5,
+    "cha": 1
+  },
+  "savingThrows": {
+    "es": "Des +4",
+    "en": "Dex +4"
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; asustado, cansancio, ensordecido, envenenado, hechizado, paralizado, petrificado",
+    "en": "Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned"
   },
   "senses": {
-    "es": "Vista ciega 18 m; Percepción pasiva 7",
+    "es": "Visión ciega 18 m; Percepción pasiva 7",
     "en": "Blindsight 60 ft.; Passive Perception 7"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "?",
+  "challengeRating": "1/4",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Corte",
+        "en": "Slash"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño cortante.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.17). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.17). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

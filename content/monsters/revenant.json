@@ -1,0 +1,126 @@
+{
+  "id": "monster-revenant",
+  "slug": "revenant",
+  "name": {
+    "es": "Aparecido",
+    "en": "Revenant"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "127 (15d8 + 60)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 14,
+    "con": 18,
+    "int": 13,
+    "wis": 16,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Fue +7, Con +7, Sab +6, Car +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico, psíquico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; asustado, aturdido, cansancio, envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El aparecido recupera 10 puntos de golpe al principio de cada uno de sus turnos. Si recibe daño de fuego o radiante, este atributo no funciona al principio de su siguiente turno. Su cuerpo solo se destruye si empieza su turno con 0 puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Recuperación de muerto viviente",
+        "en": "Undead Restoration"
+      },
+      "description": {
+        "es": "Si el aparecido muere, revive 24 horas después en un cuerpo distinto, a menos que se lance disipar el bien y el mal sobre su cadáver. Al revivir, anima un cadáver humanoide en otro lugar del mismo plano de existencia; su aspecto cambia, pero usa el mismo perfil y regresa con todos sus puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El aparecido usa mirada vengativa y realiza dos ataques de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 11 (2d6 + 4) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada vengativa",
+        "en": "Vengeful Glare"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 15, una criatura que el aparecido pueda ver a 9 m o menos. Fallo: el objetivo tendrá el estado de asustado y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente. Si el objetivo asustado está maldito por el aparecido (consulta Juramento de venganza), también tendrá el estado de paralizado mientras dure el efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Juramento de venganza (1/día)",
+        "en": "Vow of Revenge (1/Day)"
+      },
+      "description": {
+        "es": "El aparecido maldice a una criatura que pueda ver a 9 m o menos. Conoce la distancia y la dirección hasta el objetivo maldito, aunque esté en otro plano de existencia. La maldición termina si el aparecido usa esta acción adicional sobre otra criatura.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

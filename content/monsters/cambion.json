@@ -1,0 +1,108 @@
+{
+  "id": "monster-cambion",
+  "slug": "cambion",
+  "name": {
+    "es": "Cambion",
+    "en": "Cambion"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "105 (14d8 + 42)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 18,
+    "con": 16,
+    "int": 14,
+    "wis": 12,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Fue +7, Con +6, Int +5, Car +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +6, Percepción +4, Sigilo +7",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, común, infernal",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El cambion realiza dos ataques con cualquier combinación de garra y rayo de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 8 (1d8 + 4) de daño cortante más 7 (2d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo de fuego",
+        "en": "Fire Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 36 m. Acierto: 13 (3d6 + 3) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El cambion lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14):\n2/día cada uno: alterar el propio aspecto, orden imperiosa (versión de nivel 3), detectar magia\n1/día cada uno: dominar persona (versión de nivel 8), desplazamiento entre planos (solo sobre sí mismo)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

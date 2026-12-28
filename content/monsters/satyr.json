@@ -18,7 +18,8 @@
     "en": "Chaotic Neutral"
   },
   "armorClass": 13,
-  "hitPoints": "82 (15d8 + 15)",
+  "hitPoints": "31 (7d8)",
+  "initiative": "+3 (13)",
   "speed": {
     "es": "12 m",
     "en": "40 ft."
@@ -26,33 +27,61 @@
   "abilityScores": {
     "str": 12,
     "dex": 16,
-    "con": 10,
-    "int": 10,
+    "con": 11,
+    "int": 12,
     "wis": 10,
-    "cha": 10
+    "cha": 14
   },
   "skills": {
-    "es": "Percepción +2, Interpretación +5, Sigilo +5",
-    "en": "Perception +2, Performance +5, Stealth +5"
+    "es": "Interpretación +6, Percepción +2, Sigilo +5",
+    "en": "Perception +2, Performance +6, Stealth +5"
   },
   "senses": {
     "es": "Percepción pasiva 12",
     "en": "Passive Perception 12"
   },
   "languages": {
-    "es": "Común, Élfico, Silvano",
+    "es": "Común, elfo, silvano",
     "en": "Common, Elvish, Sylvan"
   },
-  "challengeRating": "6",
+  "challengeRating": "1/2",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El sátiro tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The satyr has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cascos",
+        "en": "Hooves"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 5 (1d4 + 3) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, el sátiro la empujará hasta 3 m respecto a él en línea recta.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, the satyr pushes the target up to 10 feet straight away from itself."
+      }
+    },
+    {
+      "name": {
+        "es": "Burla",
+        "en": "Mockery"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 12, una criatura que el sátiro pueda ver a 27 m o menos. Fallo: 5 (1d6 + 2) de daño psíquico.",
+        "en": "Wisdom Saving Throw: DC 12, one creature the satyr can see within 90 feet. Failure: 5 (1d6 + 2) Psychic damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.268). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.268). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

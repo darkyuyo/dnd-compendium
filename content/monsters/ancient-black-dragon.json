@@ -7,98 +7,160 @@
   },
   "size": {
     "es": "Gargantuesco",
-    "en": "Medium"
+    "en": "Gargantuan"
   },
   "type": {
     "es": "Dragón (cromático)",
-    "en": "Unknown"
+    "en": "Dragon (Chromatic)"
   },
   "alignment": {
     "es": "Caótico malvado",
-    "en": "Unaligned"
+    "en": "Chaotic Evil"
   },
   "armorClass": 22,
-  "hitPoints": "367 (21d20 + M7)",
+  "hitPoints": "367 (21d20 + 147)",
+  "initiative": "+16 (26)",
   "speed": {
-    "es": "9 m",
-    "en": "30 ft."
+    "es": "12 m, nadar 12 m, volar 24 m",
+    "en": "40 ft., Fly 80 ft., Swim 40 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 27,
+    "dex": 14,
+    "con": 25,
+    "int": 16,
+    "wis": 15,
+    "cha": 22
+  },
+  "savingThrows": {
+    "es": "Des +9, Sab +9",
+    "en": "Dex +9, Wis +9"
+  },
+  "skills": {
+    "es": "Percepción +16, Sigilo +9",
+    "en": "Perception +16, Stealth +9"
+  },
+  "immunities": {
+    "es": "Ácido",
+    "en": "Acid"
   },
   "senses": {
-    "es": "—",
-    "en": "—"
+    "es": "Visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 26",
+    "en": "Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 26"
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Común, dracónico",
+    "en": "Common, Draconic"
   },
-  "challengeRating": "?",
-  "traits": [],
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El dragón puede respirar tanto dentro como fuera del agua.",
+        "en": "The dragon can breathe air and water."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día o 5/día en la guarida)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Lair)"
+      },
+      "description": {
+        "es": "El dragón puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the dragon fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
   "actions": [
     {
       "name": {
-        "es": "expended uses at the start of each of its turns",
-        "en": "expended uses at the start of each of its turns"
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
       },
       "description": {
-        "es": "expended uses at the start of each of its turns.",
-        "en": "expended uses at the start of each of its turns."
+        "es": "El dragón realiza tres ataques de desgarro. Puede sustituir un ataque por un uso de su lanzamiento de conjuros para lanzar flecha ácida (versión de nivel 4).",
+        "en": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Acid Arrow (level 4 version)."
       }
     },
     {
       "name": {
-        "es": "Cloud of lnsects",
-        "en": "Cloud of lnsects"
+        "es": "Desgarro",
+        "en": "Rend"
       },
       "description": {
-        "es": "Cloud of lnsects. Dexterity SavingThrow: DC 21, one",
-        "en": "Cloud of lnsects. Dexterity SavingThrow: DC 21, one"
+        "es": "Tirada de ataque cuerpo a cuerpo: +15, alcance 4,5 m. Acierto: 17 (2d8 + 8) de daño cortante más 9 (2d8) de daño de ácido.",
+        "en": "Melee Attack Roll: +15, reach 15 ft. Hit: 17 (2d8 + 8) Slashing damage plus 9 (2d8) Acid damage."
       }
     },
     {
       "name": {
-        "es": "creature the dragon can see within",
-        "en": "creature the dragon can see within"
+        "es": "Aliento ácido (recarga 5–6)",
+        "en": "Acid Breath (Recharge 5–6)"
       },
       "description": {
-        "es": "creature the dragon can see within .120 metros. Failure:",
-        "en": "creature the dragon can see within .120 feet. Failure:"
+        "es": "Tirada de salvación de Destreza: CD 22, todas las criaturas en una línea de 27 m de largo y 3 m de ancho. Fallo: 67 (15d8) de daño de ácido. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 22, each creature in a 90-foot-long, 10-foot-wide Line. Failure: 67 (15d8) Acid damage. Success: Half damage."
       }
     },
     {
       "name": {
-        "es": "33 (6d10) Poison damage, and the target has Disad-",
-        "en": "33 (6d10) Poison damage, and the target has Disad-"
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
       },
       "description": {
-        "es": "33 (6d10) Poison daño, and the target has Disad-",
-        "en": "33 (6d10) Poison damage, and the target has Disad-"
-      }
-    },
-    {
-      "name": {
-        "es": "vantage on saving throws to maintain Concentration",
-        "en": "vantage on saving throws to maintain Concentration"
-      },
-      "description": {
-        "es": "vantage on Tirada de salvacións to maintain Concentration",
-        "en": "vantage on saving throws to maintain Concentration"
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 21, +13 a acertar con ataques de conjuro):\nA voluntad: detectar magia, flecha ácida (versión de nivel 4), terror\n1/día cada uno: crear muerto viviente, esfera vitriólica (versión de nivel 5), hablar con los muertos",
+        "en": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21, +13 to hit with spell attacks):\nAt Will: Acid Arrow (level 4 version), Detect Magic, Fear\n1/Day Each: Create Undead, Speak with Dead, Vitriolic Sphere (level 5 version)"
       }
     }
   ],
   "bonusActions": [],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.40). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.40). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el dragón puede emplear un uso para llevar a cabo una de las siguientes acciones. El dragón recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarro.",
+        "en": "The dragon moves up to half its Speed, and it makes one Rend attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Nubarrón de insectos",
+        "en": "Cloud of Insects"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 21, una criatura que el dragón pueda ver a 36 m o menos. Fallo: 33 (6d10) de daño de veneno y el objetivo tendrá desventaja en las tiradas de salvación para mantener la concentración hasta el final de su siguiente turno. Fallo o éxito: el dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "Dexterity Saving Throw: DC 21, one creature the dragon can see within 120 feet. Failure: 33 (6d10) Poison damage, and the target has Disadvantage on saving throws to maintain Concentration until the end of its next turn. Failure or Success: The dragon can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Presencia aterradora",
+        "en": "Frightful Presence"
+      },
+      "description": {
+        "es": "El dragón utiliza su lanzamiento de conjuros para lanzar terror. El dragón no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The dragon uses Spellcasting to cast Fear. The dragon can’t take this action again until the start of its next turn."
+      }
+    }
+  ],
   "source": "mm"
 }

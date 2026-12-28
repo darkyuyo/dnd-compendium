@@ -1,0 +1,129 @@
+{
+  "id": "monster-glabrezu",
+  "slug": "glabrezu",
+  "name": {
+    "es": "Glabrezu",
+    "en": "Glabrezu"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "189 (18d10 + 90)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 15,
+    "con": 21,
+    "int": 19,
+    "wis": 17,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Fue +9, Con +9, Sab +7, Car +7",
+    "en": "Str +9, Con +9, Wis +7, Cha +7"
+  },
+  "skills": {
+    "es": "Engaño +7, Percepción +7",
+    "en": "Deception +7, Perception +7"
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": "Cold, Fire, Lightning"
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": "Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 17",
+    "en": "Truesight 120 ft.; Passive Perception 17"
+  },
+  "languages": {
+    "es": "Abisal; telepatía 36 m",
+    "en": "Abyssal; telepathy 120 ft."
+  },
+  "challengeRating": "9",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación demoníaca",
+        "en": "Demonic Restoration"
+      },
+      "description": {
+        "es": "Si el glabrezu muere fuera del Abismo, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Abismo.",
+        "en": "If the glabrezu dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El glabrezu tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The glabrezu has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El glabrezu realiza dos ataques con sus tenazas y usa su acción de aporrear o de lanzamiento de conjuros.",
+        "en": "The glabrezu makes two Pincer attacks and uses Pummel or Spellcasting."
+      }
+    },
+    {
+      "name": {
+        "es": "Tenaza",
+        "en": "Pincer"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Acierto: 16 (2d10 + 5) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 15 para escapar) por una de las dos tenazas.",
+        "en": "Melee Attack Roll: +9, reach 10 ft. Hit: 16 (2d10 + 5) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 15) from one of two pincers."
+      }
+    },
+    {
+      "name": {
+        "es": "Aporrear",
+        "en": "Pummel"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 17, una criatura agarrada por el glabrezu. Fallo: 15 (3d6 + 5) de daño contundente. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 17, one creature Grappled by the glabrezu. Failure: 15 (3d6 + 5) Bludgeoning damage. Success: Half damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El glabrezu lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 16):\nA voluntad: detectar magia, disipar magia, oscuridad\n1/día cada uno: confusión, palabra de poder: aturdir, volar",
+        "en": "The glabrezu casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 16):\nAt Will: Darkness, Detect Magic, Dispel Magic\n1/Day Each: Confusion, Fly, Power Word Stun"
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

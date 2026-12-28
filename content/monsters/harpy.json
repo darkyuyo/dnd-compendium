@@ -17,19 +17,20 @@
     "es": "Caótico malvado",
     "en": "Chaotic Evil"
   },
-  "armorClass": 10,
+  "armorClass": 11,
   "hitPoints": "38 (7d8 + 7)",
+  "initiative": "+1 (11)",
   "speed": {
-    "es": "20i:;1l\"l\"r MoD 'AVE",
-    "en": "20i:;1l\"l\"r MoD 'AVE"
+    "es": "6 m, volar 12 m",
+    "en": "20 ft., Fly 40 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
+    "str": 12,
+    "dex": 13,
+    "con": 12,
+    "int": 7,
     "wis": 10,
-    "cha": 10
+    "cha": 13
   },
   "senses": {
     "es": "Percepción pasiva 10",
@@ -39,16 +40,33 @@
     "es": "Común",
     "en": "Common"
   },
-  "challengeRating": "?",
+  "challengeRating": "1",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 6 (2d4 + 1) de daño cortante.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 6 (2d4 + 1) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Canción tentadora",
+        "en": "Luring Song"
+      },
+      "description": {
+        "es": "La arpía canta una melodía mágica, que dura hasta que la arpía deja de concentrarse en ella. Tirada de salvación de Sabiduría: CD 11, todos los humanoides y gigantes en una emanación de 90 m que se origina en la arpía cuando empieza la canción. Fallo: el objetivo tendrá el estado de hechizado hasta que termine la canción y repetirá la tirada de salvación al final de cada uno de sus turnos. Mientras esté hechizado, tendrá el estado de incapacitado e ignorará la canción tentadora de otras arpías. Si el objetivo se encuentra a más de 1,5 m de la arpía, deberá moverse durante su turno hacia ella por el camino más corto para intentar situarse a 1,5 m o menos de ella. No evitará provocar ataques de oportunidad; sin embargo, antes de moverse a un terreno que le causaría daño (como lava o un pozo) y cada vez que sufra daño de una fuente distinta a la arpía, repetirá la tirada de salvación. Éxito: el objetivo será inmune a la canción tentadora de esta arpía durante 24 horas.",
+        "en": "The harpy sings a magical melody, which lasts until the harpy’s Concentration ends on it. Wisdom Saving Throw: DC 11, each Humanoid and Giant in a 300-foot Emanation originating from the harpy when the song starts. Failure: The target has the Charmed condition until the song ends and repeats the save at the end of each of its turns. While Charmed, the target has the Incapacitated condition and ignores the Luring Song of other harpies. If the target is more than 5 feet from the harpy, the target moves on its turn toward the harpy by the most direct route, trying to get within 5 feet of the harpy. It doesn’t avoid Opportunity Attacks; however, before moving into damaging terrain (such as lava or a pit) and whenever it takes damage from a source other than the harpy, the target repeats the save. Success: The target is immune to this harpy’s Luring Song for 24 hours."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.164). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.164). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

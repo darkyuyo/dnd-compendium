@@ -1,0 +1,111 @@
+{
+  "id": "monster-githyanki-dracomancer",
+  "slug": "githyanki-dracomancer",
+  "name": {
+    "es": "Dracomante githyanki",
+    "en": "Githyanki Dracomancer"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Aberración (gith)",
+    "en": "Aberration (Gith)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "255 (30d8 + 120)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 16,
+    "con": 18,
+    "int": 20,
+    "wis": 16,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +8, Con +9, Int +10, Sab +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +10, Percepción +8",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, gith",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "16",
+  "proficiencyBonus": "+5",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El githyanki realiza tres ataques de golpe dracónico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe dracónico",
+        "en": "Draconic Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +10, alcance 3 m o 36 m a distancia. Acierto: 12 (2d6 + 5) de daño cortante más 17 (5d6) de daño de fuego, y el objetivo tendrá el estado de asustado hasta el principio del siguiente turno del githyanki.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de dragón conjurado (recarga 5–6)",
+        "en": "Conjured Dragon's Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 18, todas las criaturas en un cono de 27 m. Fallo: 27 (6d8) de daño de fuego más 27 (6d8) de daño de fuerza. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El githyanki lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 18, +10 a acertar con ataques de conjuro):\nA voluntad: mano de mago (la mano es invisible)\n2/día cada uno: indetectable (solo sobre sí mismo), desplazamiento entre planos, don de lenguas",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso brumoso (3/día)",
+        "en": "Misty Step (3/Day)"
+      },
+      "description": {
+        "es": "El githyanki lanza paso brumoso usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

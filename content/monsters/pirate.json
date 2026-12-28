@@ -1,0 +1,90 @@
+{
+  "id": "monster-pirate",
+  "slug": "pirate",
+  "name": {
+    "es": "Pirata",
+    "en": "Pirate"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "33 (6d8 + 6)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 16,
+    "con": 12,
+    "int": 8,
+    "wis": 12,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Des +5, Car +4",
+    "en": "Dex +5, Cha +4"
+  },
+  "gear": {
+    "es": "Armadura de cuero, dagas (6)",
+    "en": "Daggers (6), Leather Armor"
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": "Passive Perception 11"
+  },
+  "languages": {
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El pirata realiza dos ataques con sus dagas. Puede sustituir un ataque por un uso de su garbo cautivador.",
+        "en": "The pirate makes two Dagger attacks. It can replace one attack with a use of Enthralling Panache."
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 6/18 m a distancia. Acierto: 5 (1d4 + 3) de daño perforante.",
+        "en": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 20/60 ft. Hit: 5 (1d4 + 3) Piercing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Garbo cautivador",
+        "en": "Enthralling Panache"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 12, una criatura que el pirata pueda ver a 9 m o menos. Fallo: el objetivo tendrá el estado de hechizado hasta el principio del siguiente turno del pirata.",
+        "en": "Wisdom Saving Throw: DC 12, one creature the pirate can see within 30 feet. Failure: The target has the Charmed condition until the start of the pirate’s next turn."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

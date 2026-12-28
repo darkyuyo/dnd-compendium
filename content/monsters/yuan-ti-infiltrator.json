@@ -1,0 +1,111 @@
+{
+  "id": "monster-yuan-ti-infiltrator",
+  "slug": "yuan-ti-infiltrator",
+  "name": {
+    "es": "Yuan-ti infiltrador",
+    "en": "Yuan-ti Infiltrator"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 11,
+  "hitPoints": "40 (9d8)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 12,
+    "con": 11,
+    "int": 13,
+    "wis": 14,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Engaño +5, Percepción +4, Sigilo +3",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, común, dracónico",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El yuan-ti tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El yuan-ti realiza dos ataques de cimitarra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": "Scimitar"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 4 (1d6 + 1) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo venenoso",
+        "en": "Poison Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 36 m. Acierto: 9 (2d6 + 2) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El yuan-ti lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 12):\nA voluntad: encantar animal (solo serpientes)\n2/día: sugestión",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

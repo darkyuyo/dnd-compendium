@@ -7,11 +7,11 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Muerto viviente (clérigo)",
-    "en": "LJndead (Cleric)"
+    "en": "Undead (Cleric)"
   },
   "alignment": {
     "es": "Legal malvado",
@@ -19,40 +19,183 @@
   },
   "armorClass": 17,
   "hitPoints": "187 (25d8 + 75)",
+  "initiative": "+10 (20)",
   "speed": {
     "es": "9 m",
     "en": "30 ft."
   },
   "abilityScores": {
-    "str": 10,
+    "str": 18,
     "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 17,
+    "int": 11,
+    "wis": 19,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Int +5, Sab +9",
+    "en": "Int +5, Wis +9"
   },
   "skills": {
     "es": "Historia +5, Percepción +9, Religión +5",
     "en": "History +5, Perception +9, Religion +5"
   },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": "Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned"
+  },
   "senses": {
-    "es": "Visión verdadera 15 m; Percepción pasiva 19",
-    "en": "Truesight 50 ft.; Passive Perception 19"
+    "es": "Visión verdadera 18 m; Percepción pasiva 19",
+    "en": "Truesight 60 ft.; Passive Perception 19"
   },
   "languages": {
-    "es": "Común plus three other Idiomas",
+    "es": "Común y otros tres idiomas",
     "en": "Common plus three other languages"
   },
   "challengeRating": "15",
   "proficiencyBonus": "+5",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación de muerto viviente",
+        "en": "Undead Restoration"
+      },
+      "description": {
+        "es": "Si la destruyen, la momia obtendrá un cuerpo nuevo al cabo de 24 horas si su corazón permanece intacto y revivirá con todos sus puntos de golpe. El nuevo cuerpo aparecerá en un espacio sin ocupar en la guarida de la momia. El corazón es un objeto Diminuto con una CA de 17, 10 pg e inmunidad a todo el daño excepto al de fuego.",
+        "en": "If destroyed, the mummy gains a new body in 24 hours if its heart is intact, reviving with all its Hit Points. The new body appears in an unoccupied space within the mummy’s lair. The heart is a Tiny object that has AC 17, HP 10, and Immunity to all damage except Fire."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "La momia puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the mummy fails a saving throw, it can choose to succeed instead."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "La momia tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The mummy has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La momia realiza un ataque con su puño putrefacto o de canalizar energía negativa y utiliza su mirada espantosa.",
+        "en": "The mummy makes one Rotting Fist or Channel Negative Energy attack, and it uses Dreadful Glare."
+      }
+    },
+    {
+      "name": {
+        "es": "Puño putrefacto",
+        "en": "Rotting Fist"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 15 (2d10 + 4) de daño contundente más 10 (3d6) de daño necrótico. Si el objetivo es una criatura, quedará maldita. Mientras el objetivo esté maldito, no podrá recuperar puntos de golpe, no obtendrá beneficio alguno por finalizar un descanso largo y sus puntos de golpe máximos se reducirán en 10 (3d6) cada 24 horas. Una criatura morirá y se convertirá en polvo si este ataque reduce sus puntos de golpe a 0.",
+        "en": "Melee Attack Roll: +9, reach 5 ft. Hit: 15 (2d10 + 4) Bludgeoning damage plus 10 (3d6) Necrotic damage. If the target is a creature, it is cursed. While cursed, the target can’t regain Hit Points, it gains no benefit from finishing a Long Rest, and its Hit Point maximum decreases by 10 (3d6) every 24 hours that elapse. A creature dies and turns to dust if reduced to 0 Hit Points by this attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Canalizar energía negativa",
+        "en": "Channel Negative Energy"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +9, alcance 18 m. Acierto: 25 (6d6 + 4) de daño necrótico.",
+        "en": "Ranged Attack Roll: +9, range 60 ft. Hit: 25 (6d6 + 4) Necrotic damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "La momia lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 17, +9 a acertar con ataques de conjuro):\nA voluntad: disipar magia, taumaturgia\n1/día cada uno: animar a los muertos, dañar, plaga de insectos (versión de nivel 7)",
+        "en": "The mummy casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 17, +9 to hit with spell attacks):\nAt Will: Dispel Magic, Thaumaturgy\n1/Day Each: Animate Dead, Harm, Insect Plague (level 7 version)"
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada espantosa",
+        "en": "Dreadful Glare"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 17, una criatura que la momia pueda ver a 18 m o menos. Fallo: 25 (6d6 + 4) de daño psíquico y el objetivo tendrá el estado de paralizado hasta el final del siguiente turno de la momia.",
+        "en": "Wisdom Saving Throw: DC 17, one creature the mummy can see within 60 feet. Failure: 25 (6d6 + 4) Psychic damage, and the target has the Paralyzed condition until the end of the mummy’s next turn."
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.221). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.221). Stats OCR-extracted; verify vs PDF."
-  },
+  "reactions": [
+    {
+      "name": {
+        "es": "Torbellino de arena",
+        "en": "Whirlwind of Sand"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta a la momia. Respuesta: la momia suma 2 a su CA contra ese ataque, lo que puede hacer que falle. Además, la momia se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver. Todas las criaturas de su elección que pueda ver a 1,5 m o menos de su espacio de destino tendrán el estado de cegadas hasta el final del siguiente turno de la momia.",
+        "en": "Trigger: The mummy is hit by an attack roll. Response: The mummy adds 2 to its AC against the attack, possibly causing the attack to miss, and the mummy teleports up to 60 feet to an unoccupied space it can see. Each creature of its choice that it can see within 5 feet of its destination space has the Blinded condition until the end of the mummy’s next turn."
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, la momia puede emplear un uso para llevar a cabo una de las siguientes acciones. La momia recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the mummy can expend a use to take one of the following actions. The mummy regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe necrótico",
+        "en": "Necrotic Strike"
+      },
+      "description": {
+        "es": "La momia realiza un ataque con su puño putrefacto o de canalizar energía negativa.",
+        "en": "The mummy makes one Rotting Fist or Channel Negative Energy attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Mirar con furia",
+        "en": "Glare"
+      },
+      "description": {
+        "es": "La momia utiliza su mirada espantosa. La momia no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The mummy uses Dreadful Glare. The mummy can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Orden terrorífica",
+        "en": "Dread Command"
+      },
+      "description": {
+        "es": "La momia lanza orden imperiosa (versión de nivel 2) usando la misma aptitud mágica que para su lanzamiento de conjuros. La momia no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The mummy casts Command (level 2 version), using the same spellcasting ability as Spellcasting. The mummy can’t take this action again until the start of its next turn."
+      }
+    }
+  ],
   "source": "mm"
 }

@@ -1,0 +1,97 @@
+{
+  "id": "monster-gnoll-fang-of-yeenoghu",
+  "slug": "gnoll-fang-of-yeenoghu",
+  "name": {
+    "es": "Colmillo de Yeenoghu gnoll",
+    "en": "Gnoll Fang of Yeenoghu"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "71 (11d8 + 22)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 15,
+    "con": 15,
+    "int": 10,
+    "wis": 11,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Con +4, Sab +2, Car +3",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, gnoll",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gnoll realiza un ataque de mordisco y dos de mangual de hueso.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño perforante más 7 (2d6) de daño de veneno, y el objetivo tendrá el estado de envenenado hasta el principio del siguiente turno del gnoll.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mangual de hueso",
+        "en": "Bone Flail"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 3 m. Acierto: 7 (1d8 + 3) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Frenesí (2/día)",
+        "en": "Rampage (2/Day)"
+      },
+      "description": {
+        "es": "Justo después de infligir daño a una criatura que ya esté maltrecha, el gnoll se mueve hasta la mitad de su velocidad y realiza un ataque de mordisco.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "monster-frog",
+  "slug": "frog",
+  "name": {
+    "es": "Rana",
+    "en": "Frog"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 11,
+  "hitPoints": "1 (1d4 − 1)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "6 m, nadar 6 m",
+    "en": "20 ft., Swim 20 ft."
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 13,
+    "con": 8,
+    "int": 1,
+    "wis": 8,
+    "cha": 3
+  },
+  "skills": {
+    "es": "Percepción +1, Sigilo +3",
+    "en": "Perception +1, Stealth +3"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 9 m; Percepción pasiva 11",
+    "en": "Darkvision 30 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibia",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "La rana puede respirar tanto dentro como fuera del agua.",
+        "en": "The frog can breathe air and water."
+      }
+    },
+    {
+      "name": {
+        "es": "Saltar sin carrera",
+        "en": "Standing Leap"
+      },
+      "description": {
+        "es": "La rana puede hacer un salto de longitud de hasta 3 m o un salto de altura de hasta 1,5 m, tanto si ha cogido carrerilla como si no.",
+        "en": "The frog’s Long Jump is up to 10 feet and its High Jump is up to 5 feet with or without a running start."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 1 de daño perforante.",
+        "en": "Melee Attack Roll: +3, reach 5 ft. Hit: 1 Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

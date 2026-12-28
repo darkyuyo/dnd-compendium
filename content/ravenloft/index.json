@@ -1,0 +1,334 @@
+[
+  {
+    "slug": "las-nieblas",
+    "kind": "guide",
+    "title": {
+      "es": "Las Brumas",
+      "en": "The Mists"
+    },
+    "subtitle": {
+      "es": "Cómo funcionan los dominios, los viajes y la magia",
+      "en": "How the domains, travel and magic work"
+    },
+    "darklords": []
+  },
+  {
+    "slug": "senores-oscuros",
+    "kind": "guide",
+    "title": {
+      "es": "Señores oscuros",
+      "en": "Darklords"
+    },
+    "subtitle": {
+      "es": "Cómo son y cómo usarlos en la mesa",
+      "en": "What they are and how to run them"
+    },
+    "darklords": []
+  },
+  {
+    "slug": "campana",
+    "kind": "guide",
+    "title": {
+      "es": "Dirigir la campaña",
+      "en": "Running a campaign"
+    },
+    "subtitle": {
+      "es": "Modelos, aliados, grupos y ambiente",
+      "en": "Models, allies, groups and mood"
+    },
+    "darklords": []
+  },
+  {
+    "slug": "bastiones",
+    "kind": "guide",
+    "title": {
+      "es": "Bastiones encantados",
+      "en": "Haunted bastions"
+    },
+    "subtitle": {
+      "es": "Sucesos e instalaciones nuevas",
+      "en": "Hauntings and new facilities"
+    },
+    "darklords": []
+  },
+  {
+    "slug": "crear-dominios",
+    "kind": "guide",
+    "title": {
+      "es": "Crear un dominio",
+      "en": "Creating a domain"
+    },
+    "subtitle": {
+      "es": "Del villano a la tierra, y los géneros de terror",
+      "en": "From villain to land, plus horror genres"
+    },
+    "darklords": []
+  },
+  {
+    "slug": "tarokka",
+    "kind": "guide",
+    "title": {
+      "es": "El tarokka",
+      "en": "The tarokka"
+    },
+    "subtitle": {
+      "es": "Lecturas y significado de las 54 cartas",
+      "en": "Readings and the meaning of all 54 cards"
+    },
+    "darklords": []
+  },
+  {
+    "slug": "otros-dominios",
+    "kind": "guide",
+    "title": {
+      "es": "Otros dominios",
+      "en": "Other domains"
+    },
+    "subtitle": {
+      "es": "26 dominios más y una tabla al azar",
+      "en": "26 more domains and a random table"
+    },
+    "darklords": []
+  },
+  {
+    "slug": "barovia",
+    "kind": "domain",
+    "title": {
+      "es": "Barovia",
+      "en": "Barovia"
+    },
+    "subtitle": {
+      "es": "Un valle entre nieblas bajo el castillo de un vampiro",
+      "en": "A misty valley under a vampire's castle"
+    },
+    "darklords": [
+      "strahd-von-zarovich"
+    ]
+  },
+  {
+    "slug": "borca",
+    "kind": "domain",
+    "title": {
+      "es": "Borca",
+      "en": "Borca"
+    },
+    "subtitle": {
+      "es": "Venenos, nobles y sonrisas falsas",
+      "en": "Poison, nobles and false smiles"
+    },
+    "darklords": [
+      "ivana-boritsi",
+      "ivan-dilisnya"
+    ]
+  },
+  {
+    "slug": "darkon",
+    "kind": "domain",
+    "title": {
+      "es": "Darkon",
+      "en": "Darkon"
+    },
+    "subtitle": {
+      "es": "Un reino que se deshace en las Brumas",
+      "en": "A kingdom dissolving in the Mists"
+    },
+    "darklords": [
+      "azalin-rex"
+    ]
+  },
+  {
+    "slug": "dementlieu",
+    "kind": "domain",
+    "title": {
+      "es": "Dementlieu",
+      "en": "Dementlieu"
+    },
+    "subtitle": {
+      "es": "Un baile de máscaras que nadie se atreve a dejar",
+      "en": "A masquerade no one dares to leave"
+    },
+    "darklords": [
+      "saidra-dhonaire"
+    ]
+  },
+  {
+    "slug": "falkovnia",
+    "kind": "domain",
+    "title": {
+      "es": "Falkovnia",
+      "en": "Falkovnia"
+    },
+    "subtitle": {
+      "es": "Una guerra sin fin contra los muertos",
+      "en": "An endless war against the dead"
+    },
+    "darklords": [
+      "vladeska-drakov"
+    ]
+  },
+  {
+    "slug": "harakir",
+    "kind": "domain",
+    "title": {
+      "es": "Har'Akir",
+      "en": "Har'Akir"
+    },
+    "subtitle": {
+      "es": "El desierto de una momia que quiere morir",
+      "en": "A desert ruled by a mummy who wants to die"
+    },
+    "darklords": [
+      "ankhtepot"
+    ]
+  },
+  {
+    "slug": "hazlan",
+    "kind": "domain",
+    "title": {
+      "es": "Hazlan",
+      "en": "Hazlan"
+    },
+    "subtitle": {
+      "es": "Donde la magia rompe la tierra",
+      "en": "Where magic breaks the land"
+    },
+    "darklords": [
+      "hazlik"
+    ]
+  },
+  {
+    "slug": "innsmouth",
+    "kind": "domain",
+    "title": {
+      "es": "Innsmouth",
+      "en": "Innsmouth"
+    },
+    "subtitle": {
+      "es": "Una isla en ruinas sobre un horror dormido",
+      "en": "A ruined island above a sleeping horror"
+    },
+    "darklords": [
+      "cthulhu"
+    ]
+  },
+  {
+    "slug": "kalakeri",
+    "kind": "domain",
+    "title": {
+      "es": "Kalakeri",
+      "en": "Kalakeri"
+    },
+    "subtitle": {
+      "es": "Tres hermanos en guerra más allá de la muerte",
+      "en": "Three siblings at war beyond death"
+    },
+    "darklords": [
+      "ramya-vasavadan"
+    ]
+  },
+  {
+    "slug": "kartakass",
+    "kind": "domain",
+    "title": {
+      "es": "Kartakass",
+      "en": "Kartakass"
+    },
+    "subtitle": {
+      "es": "Canciones, fama y lobos",
+      "en": "Songs, fame and wolves"
+    },
+    "darklords": [
+      "harkon-lukas"
+    ]
+  },
+  {
+    "slug": "lamordia",
+    "kind": "domain",
+    "title": {
+      "es": "Lamordia",
+      "en": "Lamordia"
+    },
+    "subtitle": {
+      "es": "Hielo, relámpagos y ciencia sin escrúpulos",
+      "en": "Ice, lightning and ruthless science"
+    },
+    "darklords": [
+      "viktra-mordenheim"
+    ]
+  },
+  {
+    "slug": "mordent",
+    "kind": "domain",
+    "title": {
+      "es": "Mordent",
+      "en": "Mordent"
+    },
+    "subtitle": {
+      "es": "Páramos, mansiones y fantasmas",
+      "en": "Moors, manors and ghosts"
+    },
+    "darklords": [
+      "wilfred-godefroy"
+    ]
+  },
+  {
+    "slug": "tierras-sombrias",
+    "kind": "domain",
+    "title": {
+      "es": "Tierras Sombrías",
+      "en": "The Shadowlands"
+    },
+    "subtitle": {
+      "es": "Caballeros nobles y una espada asesina",
+      "en": "Noble knights and a murderous sword"
+    },
+    "darklords": [
+      "ebonbane"
+    ]
+  },
+  {
+    "slug": "sithicus",
+    "kind": "domain",
+    "title": {
+      "es": "Sithicus",
+      "en": "Sithicus"
+    },
+    "subtitle": {
+      "es": "Un bosque élfico en llamas y un caballero caído",
+      "en": "A burning elven forest and a fallen knight"
+    },
+    "darklords": [
+      "lord-soth"
+    ]
+  },
+  {
+    "slug": "tepest",
+    "kind": "domain",
+    "title": {
+      "es": "Tepest",
+      "en": "Tepest"
+    },
+    "subtitle": {
+      "es": "Una diosa amable que cobra sus deudas",
+      "en": "A kindly goddess who collects her due"
+    },
+    "darklords": [
+      "madre-lorinda"
+    ]
+  },
+  {
+    "slug": "valachan",
+    "kind": "domain",
+    "title": {
+      "es": "Valachan",
+      "en": "Valachan"
+    },
+    "subtitle": {
+      "es": "Una selva en la que la presa eres tú",
+      "en": "A jungle where you are the prey"
+    },
+    "darklords": [
+      "chakuna"
+    ]
+  }
+]

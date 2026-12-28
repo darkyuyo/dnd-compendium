@@ -2,7 +2,7 @@
   "id": "monster-yuan-ti-malison-type-3",
   "slug": "yuan-ti-malison-type-3",
   "name": {
-    "es": "Yuan-ti corrupto (tipo 3)",
+    "es": "Yuan-ti malison (tipo 3)",
     "en": "Yuan-ti Malison (Type 3)"
   },
   "size": {
@@ -18,41 +18,105 @@
     "en": "Neutral Evil"
   },
   "armorClass": 12,
-  "hitPoints": "65 (12d8 + '12)",
+  "hitPoints": "66 (12d8 + 12)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "9 m, escalar 9 m",
-    "en": "30 ft., Climb 30 ft."
+    "es": "9 m, trepar 9 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 16,
+    "dex": 14,
+    "con": 13,
+    "int": 14,
+    "wis": 16,
+    "cha": 12
   },
   "skills": {
-    "es": "Sigilo +4 (+6 while in snake form)",
-    "en": "Stealth +4 (+6 while in snake form)"
+    "es": "Sigilo +4 (+6 en forma de serpiente)",
+    "en": ""
   },
-  "senses": {
-    "es": "Visión en la oscuridad 18 m; Percepción pasiva I3",
-    "en": "Darkvision 60 ft.; Passive Perception I3"
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": ""
   },
   "languages": {
-    "es": "Abisal, Común, Dracónico",
-    "en": "Abyssal, Common, Draconic"
+    "es": "Abisal, común, dracónico",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": ""
   },
   "challengeRating": "3",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El yuan-ti tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El yuan-ti realiza dos ataques de estallido venenoso y puede usar su lanzamiento de conjuros para lanzar sugestión, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido venenoso (solo en forma de yuan-ti)",
+        "en": "Poison Burst (Yuan-ti Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 36 m a distancia. Acierto: 12 (2d8 + 3) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Constreñir",
+        "en": "Constrict"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 13, una criatura Mediana o más pequeña a 1,5 m o menos. Fallo: 21 (4d8 + 3) de daño contundente. El objetivo tendrá el estado de agarrado (CD 13 para escapar) y el de apresado hasta que termine el agarre.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El yuan-ti lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: encantar animal (solo serpientes)\n2/día: sugestión\nSolo en forma de yuan-ti.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "El yuan-ti se transforma en una serpiente Mediana o vuelve a su forma auténtica. Si muere, permanece en la forma que tuviera. Su perfil es el mismo en todas las formas, salvo donde se indique. El equipo que vista o lleve no se transforma.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.344). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.344). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

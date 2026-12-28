@@ -1,0 +1,197 @@
+{
+  "id": "monster-chakuna",
+  "slug": "chakuna",
+  "name": {
+    "es": "Chakuna",
+    "en": "Chakuna"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad (licántropo)",
+    "en": "Monstrosity (Lycanthrope)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "210 (28d8 + 84)",
+  "initiative": "+12 (22)",
+  "speed": {
+    "es": "9 m, 15 m (solo en forma de pantera), trepar 12 m (solo en forma de pantera)",
+    "en": "30 ft., 50 ft. (panther form only), Climb 40 ft. (panther form only)"
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 18,
+    "con": 16,
+    "int": 10,
+    "wis": 15,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Con +7, Sab +6",
+    "en": "Con +7, Wis +6"
+  },
+  "skills": {
+    "es": "Percepción +10, Sigilo +12",
+    "en": "Perception +10, Stealth +12"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 45 m; Percepción pasiva 20",
+    "en": "Darkvision 150 ft.; Passive Perception 20"
+  },
+  "languages": {
+    "es": "Común (no puede hablar en forma de pantera)",
+    "en": "Common (can't speak in panther form)"
+  },
+  "challengeRating": "11",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Chakuna muere y su corazón sigue intacto, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Valachan. Su corazón es un objeto Diminuto con CA 17, 10 PG e inmunidad a todo el daño excepto el de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cazadora experta",
+        "en": "Experienced Hunter"
+      },
+      "description": {
+        "es": "El terreno difícil formado por maleza no le cuesta a Chakuna movimiento adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Chakuna falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Chakuna realiza tres ataques, usando Arañazo o Lanza dentada en cualquier combinación. Puede sustituir uno de ellos por un ataque de Mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo en forma de pantera o híbrida)",
+        "en": "Bite (Panther or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Impacto: 20 (3d10 + 4) de daño perforante. Si el objetivo es un Humanoide, está sujeto al siguiente efecto. Tirada de salvación de Constitución: CD 15. Fallo: el objetivo queda maldito. Si el objetivo maldito se reduce a 0 puntos de golpe, se convierte en un hombre pantera bajo el control del DM con 10 puntos de golpe (usa el perfil del hombre tigre). Éxito: el objetivo es inmune a la maldición de Chakuna durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arañazo",
+        "en": "Scratch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Impacto: 13 (2d8 + 4) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanza dentada (solo en forma humanoide o híbrida)",
+        "en": "Barbed Spear (Humanoid or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +8, alcance 1,5 m o 9/36 m. Impacto: 8 (1d8 + 4) de daño perforante, y el objetivo recibe una herida atroz si no tiene ya una. Mientras esté herido, su velocidad se reduce en 3 m y pierde 5 (1d10) puntos de golpe al comienzo de cada uno de sus turnos. La herida se cierra tras 1 minuto, cuando un conjuro restaura puntos de golpe al objetivo o cuando este o una criatura a 1,5 m o menos emplea una acción para contener la hemorragia y supera una prueba de Sabiduría (Medicina) con CD 15. Impacto o fallo: la lanza vuelve mágicamente a la mano de Chakuna justo después de un ataque a distancia.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Acechar (solo en forma de pantera o híbrida)",
+        "en": "Prowl (Panther or Hybrid Form Only)"
+      },
+      "description": {
+        "es": "Chakuna se mueve hasta su velocidad sin provocar ataques de oportunidad. Al final de este movimiento, puede realizar la acción de Esconderse.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "Chakuna se transforma en un híbrido Grande de humanoide y pantera o en una pantera Grande, o vuelve a su verdadera forma humanoide. Su perfil, salvo el tamaño, es el mismo en todas las formas. El equipo que lleve puesto o transporte no se transforma.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Chakuna puede emplear un uso para llevar a cabo una de las siguientes acciones. Chakuna recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Abalanzarse",
+        "en": "Pounce"
+      },
+      "description": {
+        "es": "Chakuna se mueve hasta la mitad de su velocidad y realiza un ataque de Arañazo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe desde las sombras",
+        "en": "Strike from Shadows"
+      },
+      "description": {
+        "es": "Chakuna realiza un ataque de Lanza dentada. Si tiene el estado de invisible por la acción de Esconderse, este ataque no le pone fin. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco repentino",
+        "en": "Sudden Bite"
+      },
+      "description": {
+        "es": "Chakuna usa Cambio de forma para adoptar su forma híbrida o de pantera y después realiza un ataque de Mordisco. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Cazadora que venció al anterior señor de Valachan, Urik von Kharkov, y se arrancó el corazón para ocupar su lugar. Debe alimentar la tierra con la Prueba de los Corazones, así que caza a los forasteros para proteger a los suyos.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

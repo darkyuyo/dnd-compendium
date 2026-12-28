@@ -1,0 +1,116 @@
+{
+  "id": "monster-pirate-admiral",
+  "slug": "pirate-admiral",
+  "name": {
+    "es": "Almirante pirata",
+    "en": "Pirate Admiral"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 20,
+  "hitPoints": "182 (28d8 + 56)",
+  "initiative": "+10 (20)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 22,
+    "con": 14,
+    "int": 12,
+    "wis": 14,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Fue +6, Des +10, Sab +6, Car +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +10, Atletismo +6, Percepción +6",
+    "en": ""
+  },
+  "gear": {
+    "es": "Cimitarra, pistola",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otro idioma",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El pirata realiza tres ataques con cualquier combinación de cimitarra y pistola.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": "Scimitar"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +10, alcance 1,5 m. Acierto: 16 (3d6 + 6) de daño cortante más 7 (2d6) de daño de veneno, y el objetivo sufre uno de los siguientes efectos a elección del pirata:\nSobrecogido. El objetivo tendrá el estado de hechizado hasta el principio del siguiente turno del pirata.\nVeneno. El objetivo tendrá el estado de envenenado hasta el principio del siguiente turno del pirata.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pistola",
+        "en": "Pistol"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +10, alcance 9/27 m. Acierto: 28 (4d10 + 6) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Arengar (1/día)",
+        "en": "Rally (1/Day)"
+      },
+      "description": {
+        "es": "El pirata elige hasta otras tres criaturas que pueda ver a 9 m o menos. Hasta el principio del siguiente turno del pirata, los objetivos tienen ventaja en las tiradas de ataque y de salvación.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Postura defensiva",
+        "en": "Defensive Stance"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque cuerpo a cuerpo acierta al pirata mientras empuña un arma. Respuesta: el pirata suma 4 a su CA contra las tiradas de ataque cuerpo a cuerpo (incluida la que lo ha provocado) hasta el principio de su siguiente turno, lo que podría hacer que los ataques fallen.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -11,48 +11,175 @@
   },
   "type": {
     "es": "Muerto viviente (mago)",
-    "en": "Elemental"
+    "en": "Undead (Wizard)"
   },
   "alignment": {
     "es": "Neutral malvado",
-    "en": "Neutral"
+    "en": "Neutral Evil"
   },
-  "armorClass": 13,
-  "hitPoints": "33 (5d8 + 6)",
+  "armorClass": 20,
+  "hitPoints": "315 (42d8 + 126)",
+  "initiative": "+17 (27)",
   "speed": {
-    "es": "9 m, excavar 6 m, nadar 9 m",
-    "en": "30 ft., Burrow 20 ft., Swim 30 ft."
+    "es": "9 m",
+    "en": "30 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 11,
+    "dex": 16,
+    "con": 16,
+    "int": 21,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +10, Con +10, Int +12, Sab +9",
+    "en": "Dex +10, Con +10, Int +12, Wis +9"
   },
   "skills": {
-    "es": "Naturaleza +2, Percepción +4, Sigilo +4",
-    "en": "Nature +2, Perception +4, Stealth +4"
+    "es": "Conocimiento arcano +19, Historia +12, Percepción +9, Perspicacia +9",
+    "en": "Arcana +19, History +12, Insight +9, Perception +9"
+  },
+  "resistances": {
+    "es": "Frío, relámpago",
+    "en": "Cold, Lightning"
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": "Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned"
+  },
+  "gear": {
+    "es": "Saquito de componentes",
+    "en": "Component Pouch"
   },
   "senses": {
-    "es": "Percepción pasiva 14",
-    "en": "Passive Perception 14"
+    "es": "Visión verdadera 36 m; Percepción pasiva 19",
+    "en": "Truesight 120 ft.; Passive Perception 19"
   },
   "languages": {
-    "es": "Dracónico, Primordial (Terran)",
-    "en": "Draconic, Primordial (Terran)"
+    "es": "Todos",
+    "en": "All"
   },
-  "challengeRating": "2",
-  "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "challengeRating": "21",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Recipiente espiritual",
+        "en": "Spirit Jar"
+      },
+      "description": {
+        "es": "Si lo destruyen, el liche se recompondrá al cabo de 1d10 días si tiene un recipiente espiritual y revivirá con todos sus puntos de golpe. El nuevo cuerpo aparecerá en un espacio sin ocupar en la guarida del liche.",
+        "en": "If destroyed, the lich reforms in 1d10 days if it has a spirit jar, reviving with all its Hit Points. The new body appears in an unoccupied space within the lich’s lair."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día o 5/día en la guarida)",
+        "en": "Legendary Resistance (4/Day, or 5/Day in Lair)"
+      },
+      "description": {
+        "es": "El liche puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": "If the lich fails a saving throw, it can choose to succeed instead."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El liche realiza tres ataques con su estallido sobrenatural o su toque paralizante en cualquier combinación.",
+        "en": "The lich makes three attacks, using Eldritch Burst or Paralyzing Touch in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido sobrenatural",
+        "en": "Eldritch Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +12, alcance 1,5 m o 36 m a distancia. Acierto: 31 (4d12 + 5) de daño de fuerza.",
+        "en": "Melee or Ranged Attack Roll: +12, reach 5 ft. or range 120 ft. Hit: 31 (4d12 + 5) Force damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Toque paralizante",
+        "en": "Paralyzing Touch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +12, alcance 1,5 m. Acierto: 15 (3d6 + 5) de daño de frío y el objetivo tendrá el estado de paralizado hasta el principio del siguiente turno del liche.",
+        "en": "Melee Attack Roll: +12, reach 5 ft. Hit: 15 (3d6 + 5) Cold damage, and the target has the Paralyzed condition until the start of the lich’s next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El liche lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 20):\nA voluntad: bola de fuego (versión de nivel 5), detectar magia, detectar pensamientos, disipar magia, invisibilidad, mano de mago, prestidigitación, relámpago (versión de nivel 5)\n2/día cada uno: animar a los muertos, desplazamiento entre planos, puerta dimensional\n1/día cada uno: dedo de la muerte, escudriñar, palabra de poder: matar, relámpago en cadena",
+        "en": "The lich casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 20):\nAt Will: Detect Magic, Detect Thoughts, Dispel Magic, Fireball (level 5 version), Invisibility, Lightning Bolt (level 5 version), Mage Hand, Prestidigitation\n2/Day Each: Animate Dead, Dimension Door, Plane Shift\n1/Day Each: Chain Lightning, Finger of Death, Power Word Kill, Scrying"
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.196). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.196). Stats OCR-extracted; verify vs PDF."
-  },
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora",
+        "en": "Protective Magic"
+      },
+      "description": {
+        "es": "El liche lanza contrahechizo o escudo en respuesta al desencadenante de esos conjuros, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": "The lich casts Counterspell or Shield in response to the spell’s trigger, using the same spellcasting ability as Spellcasting."
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el liche puede emplear un uso para llevar a cabo una de las siguientes acciones. El liche recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": "Immediately after another creature’s turn, the lich can expend a use to take one of the following actions. The lich regains all expended uses at the start of each of its turns."
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada aterradora",
+        "en": "Frightening Gaze"
+      },
+      "description": {
+        "es": "El liche lanza terror usando la misma aptitud mágica que para su lanzamiento de conjuros. el liche no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "The lich casts Fear, using the same spellcasting ability as Spellcasting. The lich can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Perturbar vida",
+        "en": "Disrupt Life"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 20, todas las criaturas que no sean muertos vivientes en una emanación de 6 m que se origina en el liche. Fallo: 31 (9d6) de daño necrótico. Éxito: la mitad del daño. Fallo o éxito: el liche no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": "Constitution Saving Throw: DC 20, each creature that isn’t an Undead in a 20-foot Emanation originating from the lich. Failure: 31 (9d6) Necrotic damage. Success: Half damage. Failure or Success: The lich can’t take this action again until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte letal",
+        "en": "Deathly Teleport"
+      },
+      "description": {
+        "es": "El liche se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver y todas las criaturas a 3 m o menos del espacio que abandonó reciben 11 (2d10) de daño necrótico.",
+        "en": "The lich teleports up to 60 feet to an unoccupied space it can see, and each creature within 10 feet of the space it left takes 11 (2d10) Necrotic damage."
+      }
+    }
+  ],
   "source": "mm"
 }

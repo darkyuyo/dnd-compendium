@@ -140,7 +140,7 @@ export async function StatBlock({ monster, locale }: Props) {
               </h2>
               <ul className="space-y-2.5 font-serif text-[1.02rem] leading-relaxed">
                 {section.items.map((item, i) => (
-                  <li key={`${section.key}-${i}`}>
+                  <li key={`${section.key}-${i}`} className="whitespace-pre-line">
                     <strong className="italic text-[var(--stat-name)]">{t(item.name, locale)}.</strong>{" "}
                     {t(item.description, locale)}
                   </li>

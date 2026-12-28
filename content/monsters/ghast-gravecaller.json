@@ -1,0 +1,111 @@
+{
+  "id": "monster-ghast-gravecaller",
+  "slug": "ghast-gravecaller",
+  "name": {
+    "es": "Necrario invocatumbas",
+    "en": "Ghast Gravecaller"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "97 (15d8 + 30)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 17,
+    "con": 14,
+    "int": 18,
+    "wis": 14,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Con +5, Sab +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; cansancio, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Hedor",
+        "en": "Stench"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, cualquier criatura que empiece su turno en una emanación de 1,5 m que se origina en el necrario. Fallo: el objetivo tendrá el estado de envenenado hasta el principio de su siguiente turno. Éxito: el objetivo es inmune al hedor de este necrario durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El necrario realiza dos ataques de necrosis horripilante. Puede sustituir un ataque por uno de garra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 13 (3d6 + 3) de daño cortante. Si el objetivo no es un muerto viviente, tendrá el estado de paralizado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Necrosis horripilante",
+        "en": "Horrific Necrosis"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 36 m a distancia. Acierto: 15 (2d10 + 4) de daño necrótico, y el objetivo tendrá el estado de asustado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El necrario lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: hablar con los muertos, taumaturgia",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

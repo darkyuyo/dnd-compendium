@@ -17,8 +17,9 @@
     "es": "Legal malvado",
     "en": "Lawful Evil"
   },
-  "armorClass": 10,
-  "hitPoints": "127 (17d8 + 5l)",
+  "armorClass": 15,
+  "hitPoints": "127 (17d8 + 51)",
+  "initiative": "+6 (16)",
   "speed": {
     "es": "9 m",
     "en": "30 ft."
@@ -27,32 +28,84 @@
     "str": 10,
     "dex": 17,
     "con": 16,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 12,
+    "wis": 13,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Sab +4",
+    "en": "Wis +4"
   },
   "skills": {
     "es": "Engaño +5, Percepción +4, Sigilo +6",
     "en": "Deception +5, Perception +4, Stealth +6"
   },
   "senses": {
-    "es": "Visión en la oscuridad .45 m; Percepción pasiva 14",
-    "en": "Darkvision .150 ft.; Passive Perception 14"
+    "es": "Visión en la oscuridad 45 m; Percepción pasiva 14",
+    "en": "Darkvision 150 ft.; Passive Perception 14"
   },
   "languages": {
-    "es": "Común plus one other Idioma",
+    "es": "Común y otro cualquiera",
     "en": "Common plus one other language"
   },
   "challengeRating": "6",
   "proficiencyBonus": "+3",
   "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La medusa realiza dos ataques con sus garras y uno con su pelo de serpientes, o realiza tres con su rayo venenoso.",
+        "en": "The medusa makes two Claw attacks and one Snake Hair attack, or it makes three Poison Ray attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 10 (2d6 + 3) de daño cortante.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Pelo de serpientes",
+        "en": "Snake Hair"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 5 (1d4 + 3) de daño perforante más 14 (4d6) de daño de veneno.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 5 (1d4 + 3) Piercing damage plus 14 (4d6) Poison damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo venenoso",
+        "en": "Poison Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 45 m. Acierto: 11 (2d8 + 2) de daño de veneno.",
+        "en": "Ranged Attack Roll: +5, range 150 ft. Hit: 11 (2d8 + 2) Poison damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Mirada petrificadora (recarga 5–6)",
+        "en": "Petrifying Gaze (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, todas las criaturas en un cono de 9 m. Si la medusa ve su reflejo en alguna parte del cono, deberá hacer esta tirada. Primer fallo: el objetivo tendrá el estado de apresado. Si al final de su siguiente turno sigue apresado, repetirá la tirada de salvación y se librará del efecto si la supera. Segundo fallo: el objetivo tendrá el estado de petrificado en vez del de apresado.",
+        "en": "Constitution Saving Throw: DC 13, each creature in a 30-foot Cone. If the medusa sees its reflection in the Cone, the medusa must make this save. First Failure: The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. Second Failure: The target has the Petrified condition instead of the Restrained condition."
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.205). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.205). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

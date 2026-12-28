@@ -1,0 +1,125 @@
+{
+  "id": "monster-banshee",
+  "slug": "banshee",
+  "name": {
+    "es": "Banshee",
+    "en": "Banshee"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "54 (12d8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "1,5 m, volar 12 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 14,
+    "con": 10,
+    "int": 12,
+    "wis": 11,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Sab +2",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, contundente, cortante, fuego, perforante, relámpago, trueno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Frío, necrótico, veneno; agarrado, apresado, asustado, cansancio, derribado, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, elfo",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Detectar vida",
+        "en": "Detect Life"
+      },
+      "description": {
+        "es": "La banshee percibe mágicamente la dirección en la que se encuentran las criaturas a 1,5 km o menos que no sean autómatas ni muertos vivientes.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Movimiento incorpóreo",
+        "en": "Incorporeal Movement"
+      },
+      "description": {
+        "es": "La banshee puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La banshee realiza dos ataques de toque corruptor y usa su acción de horrorizar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Toque corruptor",
+        "en": "Corrupting Touch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Horrorizar",
+        "en": "Horrify"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 13, una criatura que la banshee pueda ver a 18 m o menos y que pueda verla a ella. Fallo: el objetivo tendrá el estado de asustado hasta el principio del siguiente turno de la banshee. Éxito: el objetivo es inmune a la acción de horrorizar de esta banshee durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Gemido letal (1/día)",
+        "en": "Deathly Wail (1/Day)"
+      },
+      "description": {
+        "es": "La banshee emite un lúgubre gemido si no está bajo la luz del sol. Tirada de salvación de Constitución: CD 13, todas las criaturas a 9 m o menos que puedan oír el gemido y no sean autómatas ni muertos vivientes. Fallo: si el objetivo tiene 25 puntos de golpe o menos, se reducen a 0. De lo contrario, recibe 10 (3d6) de daño psíquico.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -1,0 +1,170 @@
+{
+  "id": "monster-empyrean",
+  "slug": "empyrean",
+  "name": {
+    "es": "Empíreo",
+    "en": "Empyrean"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Celestial o infernal (titán)",
+    "en": "Celestial or Fiend (Titan)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 22,
+  "hitPoints": "346 (21d12 + 210)",
+  "initiative": "+19 (29)",
+  "speed": {
+    "es": "15 m, nadar 15 m, volar 15 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 30,
+    "dex": 21,
+    "con": 30,
+    "int": 21,
+    "wis": 22,
+    "cha": 27
+  },
+  "savingThrows": {
+    "es": "Fue +17, Sab +13",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +13, Perspicacia +13",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Contundente, cortante, perforante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, radiante",
+    "en": ""
+  },
+  "languages": {
+    "es": "Todos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 23",
+    "en": ""
+  },
+  "challengeRating": "23",
+  "proficiencyBonus": "+7",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "El empíreo puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El empíreo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El empíreo realiza dos ataques con cualquier combinación de arma sagrada y rayo divino.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arma sagrada",
+        "en": "Sacred Weapon"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +17, alcance 3 m. Acierto: 31 (6d6 + 10) de daño de fuerza, y el objetivo tendrá el estado de aturdido hasta el principio del siguiente turno del empíreo. El objetivo puede elegir no quedar aturdido; en ese caso, recibe 21 de daño de fuerza adicional que ignora la resistencia y la inmunidad.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo divino",
+        "en": "Divine Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +15, alcance 180 m. Acierto: 35 (6d8 + 8) de daño necrótico o radiante, a elección del empíreo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El empíreo lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 23):\nA voluntad: calmar emociones, restablecimiento mayor, pasar sin rastro, respirar bajo el agua\n1/día cada uno: comunión, disipar el bien y el mal, desplazamiento entre planos",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el empíreo puede emplear un uso para llevar a cabo una de las siguientes acciones. El empíreo recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Castigar",
+        "en": "Smite"
+      },
+      "description": {
+        "es": "El empíreo realiza un ataque de rayo divino.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fortalecer",
+        "en": "Bolster"
+      },
+      "description": {
+        "es": "El empíreo obtiene 10 puntos de golpe temporales, y tanto él como cada aliado a 9 m o menos obtienen ventaja en las pruebas con d20 hasta el final del siguiente turno del empíreo. El empíreo no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Onda de gloria",
+        "en": "Shockwave of Glory"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 23, todas las criaturas en una emanación de 9 m que se origina en el empíreo. Fallo: 27 (6d8) de daño de fuerza y el objetivo tendrá el estado de derribado. Éxito: la mitad del daño. Fallo o éxito: El empíreo no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "mm"
+}

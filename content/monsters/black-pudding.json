@@ -18,37 +18,91 @@
     "en": "Unaligned"
   },
   "armorClass": 7,
-  "hitPoints": "68 (8d10 + 2a)",
+  "hitPoints": "68 (8d10 + 24)",
+  "initiative": "−3 (7)",
   "speed": {
-    "es": "6 m, escalar 6 m",
+    "es": "6 m, trepar 6 m",
     "en": "20 ft., Climb 20 ft."
   },
   "abilityScores": {
     "str": 16,
     "dex": 5,
     "con": 16,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 1,
+    "wis": 6,
+    "cha": 1
+  },
+  "immunities": {
+    "es": "Ácido, cortante, frío, relámpago; agarrado, apresado, asustado, cansancio, derribado, ensordecido, hechizado",
+    "en": "Acid, Cold, Lightning, Slashing; Charmed, Deafened, Exhaustion, Frightened, Grappled, Prone, Restrained"
   },
   "senses": {
-    "es": "Vista ciega 15 m; Percepción pasiva 8",
-    "en": "Blindsight 50 ft.; Passive Perception 8"
+    "es": "Visión ciega 18 m; Percepción pasiva 8",
+    "en": "Blindsight 60 ft.; Passive Perception 8"
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
   "challengeRating": "4",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Amorfo",
+        "en": "Amorphous"
+      },
+      "description": {
+        "es": "El pudin puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.",
+        "en": "The pudding can move through a space as narrow as 1 inch without expending extra movement to do so."
+      }
+    },
+    {
+      "name": {
+        "es": "Forma corrosiva",
+        "en": "Corrosive Form"
+      },
+      "description": {
+        "es": "Una criatura que acierte al pudin con una tirada de ataque cuerpo a cuerpo recibirá 4 (1d8) de daño de ácido. La munición no mágica se destruirá de inmediato tras impactar en el pudin y causarle daño. Cualquier arma no mágica recibirá un penalizador acumulativo de −1 a las tiradas de ataque inmediatamente después de causar daño al pudin y entrar en contacto con él. Si el penalizador llega a −5, el arma se destruirá. El penalizador se puede eliminar lanzando el conjuro reparar sobre el arma.\n\nEn 1 minuto, el pudin puede devorar y atravesar 60 cm de madera o metal no mágicos.",
+        "en": "A creature that hits the pudding with a melee attack roll takes 4 (1d8) Acid damage. Nonmagical ammunition is destroyed immediately after hitting the pudding and dealing any damage. Any nonmagical weapon takes a cumulative −1 penalty to attack rolls immediately after dealing damage to the pudding and coming into contact with it. The weapon is destroyed if the penalty reaches −5. The penalty can be removed by casting the Mending spell on the weapon. In 1 minute, the pudding can eat through 2 feet of nonmagical wood or metal."
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "El pudin puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": "The pudding can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Pseudópodo disolvente",
+        "en": "Dissolving Pseudopod"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 3 m. Acierto: 17 (4d6 + 3) de daño de ácido. La armadura no mágica que lleve el objetivo recibirá un penalizador de −1 a la CA que ofrece. La armadura se destruirá si el penalizador reduce su CA hasta 10. El penalizador se puede eliminar lanzando el conjuro reparar sobre la armadura.",
+        "en": "Melee Attack Roll: +5, reach 10 ft. Hit: 17 (4d6 + 3) Acid damage. Nonmagical armor worn by the target takes a −1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the Mending spell on the armor."
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Dividirse",
+        "en": "Split"
+      },
+      "description": {
+        "es": "Detonante: mientras sea Grande o Mediano y tenga 10 o más puntos de golpe, el pudin pasa a estar maltrecho o recibe daño cortante o de relámpago. Respuesta: el pudin se divide en dos nuevos púdines negros. Cada nuevo pudin tiene un tamaño inferior al del pudin original y actúa en su orden de iniciativa. Los puntos de golpe del pudin original se dividen a partes iguales entre los nuevos púdines (redondeados hacia abajo).",
+        "en": "Trigger: While the pudding is Large or Medium and has 10+ Hit Points, it becomes Bloodied or is subjected to Lightning or Slashing damage. Response: The pudding splits into two new Black Puddings. Each new pudding is one size smaller than the original pudding and acts on its Initiative. The original pudding’s Hit Points are divided evenly between the new puddings (round down)."
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.42). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.42). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

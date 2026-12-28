@@ -195,3 +195,14 @@ export const ArmorSchema = z.object({
   source: SourceSchema,
 });
 export type Armor = z.infer<typeof ArmorSchema>;
+
+/** Entry of content/ravenloft/index.json; the text is in <slug>.es.md. */
+export const RavenloftPageSchema = z.object({
+  slug: z.string(),
+  kind: z.enum(["domain", "guide"]),
+  title: LocalizedStringSchema,
+  subtitle: LocalizedStringSchema,
+  /** Monster slugs. */
+  darklords: z.array(z.string()),
+});
+export type RavenloftPage = z.infer<typeof RavenloftPageSchema>;

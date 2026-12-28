@@ -1,0 +1,111 @@
+{
+  "id": "monster-chuul",
+  "slug": "chuul",
+  "name": {
+    "es": "Chuul",
+    "en": "Chuul"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "76 (9d10 + 27)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": "30 ft., Swim 30 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 10,
+    "con": 16,
+    "int": 5,
+    "wis": 11,
+    "cha": 5
+  },
+  "skills": {
+    "es": "Percepción +4",
+    "en": "Perception +4"
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": "Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 14",
+    "en": "Darkvision 60 ft.; Passive Perception 14"
+  },
+  "languages": {
+    "es": "Entiende habla de las profundidades, pero no puede hablar",
+    "en": "Understands Deep Speech but can’t speak"
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El chuul puede respirar tanto dentro como fuera del agua.",
+        "en": "The chuul can breathe air and water."
+      }
+    },
+    {
+      "name": {
+        "es": "Sentir magia",
+        "en": "Sense Magic"
+      },
+      "description": {
+        "es": "El chuul percibe la magia en un radio de 36 m. Este atributo funciona, en todos los demás aspectos, igual que el conjuro detectar magia, pero no es mágico en sí mismo.",
+        "en": "The chuul senses magic within 120 feet of itself. This trait otherwise works like the Detect Magic spell but isn’t itself magical."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El chuul realiza dos ataques con sus tenazas y utiliza sus tentáculos paralizadores.",
+        "en": "The chuul makes two Pincer attacks and uses Paralyzing Tentacles."
+      }
+    },
+    {
+      "name": {
+        "es": "Tenaza",
+        "en": "Pincer"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 3 m. Acierto: 9 (1d10 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 14 para escapar) por una de las dos tenazas.",
+        "en": "Melee Attack Roll: +6, reach 10 ft. Hit: 9 (1d10 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from one of two pincers."
+      }
+    },
+    {
+      "name": {
+        "es": "Tentáculos paralizadores",
+        "en": "Paralyzing Tentacles"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, una criatura agarrada por el chuul. Fallo: el objetivo tendrá el estado de envenenado y repetirá la tirada de salvación al final de cada uno de sus turnos. Si tiene éxito, se librará del efecto. Tras 1 minuto, tendrá éxito automáticamente. Mientras esté envenenado, tendrá el estado de paralizado.",
+        "en": "Constitution Saving Throw: DC 13, one creature Grappled by the chuul. Failure: The target has the Poisoned condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. While Poisoned, the target has the Paralyzed condition."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

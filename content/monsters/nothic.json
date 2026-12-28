@@ -1,0 +1,97 @@
+{
+  "id": "monster-nothic",
+  "slug": "nothic",
+  "name": {
+    "es": "Nothic",
+    "en": "Nothic"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "45 (6d8 + 18)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 16,
+    "con": 16,
+    "int": 13,
+    "wis": 10,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Conocimiento arcano +3, Percepción +4, Perspicacia +4, Sigilo +5",
+    "en": ""
+  },
+  "languages": {
+    "es": "Infracomún",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El nothic realiza dos ataques de garra.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 8 (1d10 + 3) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada putrefacta",
+        "en": "Rotting Gaze"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, una criatura que el nothic pueda ver a 36 m o menos. Fallo: 17 (5d6) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Percepción extraña (recarga 6)",
+        "en": "Weird Insight (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 14, una criatura que el nothic pueda ver a 36 m o menos. Fallo: el nothic descubre mágicamente un dato o secreto sobre el objetivo.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

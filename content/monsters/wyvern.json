@@ -1,0 +1,86 @@
+{
+  "id": "monster-wyvern",
+  "slug": "wyvern",
+  "name": {
+    "es": "Guiverno",
+    "en": "Wyvern"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 14,
+  "hitPoints": "127 (15d10 + 45)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m, volar 24 m",
+    "en": "30 ft., Fly 80 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 10,
+    "con": 16,
+    "int": 5,
+    "wis": 12,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Percepción +4",
+    "en": "Perception +4"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 14",
+    "en": "Darkvision 120 ft.; Passive Perception 14"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El guiverno realiza un ataque de mordisco y uno con su aguijón.",
+        "en": "The wyvern makes one Bite attack and one Sting attack."
+      }
+    },
+    {
+      "name": {
+        "es": "Aguijón",
+        "en": "Sting"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 11 (2d6 + 4) de daño perforante más 24 (7d6) de daño de veneno y el objetivo tendrá el estado de envenenado hasta el principio del siguiente turno del guiverno.",
+        "en": "Melee Attack Roll: +7, reach 10 ft. Hit: 11 (2d6 + 4) Piercing damage plus 24 (7d6) Poison damage, and the target has the Poisoned condition until the start of the wyvern’s next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño perforante.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 13 (2d8 + 4) Piercing damage."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

@@ -2,7 +2,7 @@
   "id": "monster-violet-fungus-necrohulk",
   "slug": "violet-fungus-necrohulk",
   "name": {
-    "es": "Necromole de hongos violetas",
+    "es": "Necromole de hongo violeta",
     "en": "Violet Fungus Necrohulk"
   },
   "size": {
@@ -18,37 +18,80 @@
     "en": "Neutral Evil"
   },
   "armorClass": 17,
-  "hitPoints": "123 (13d'10 + 52)",
+  "hitPoints": "123 (13d10 + 52)",
+  "initiative": "+4 (14)",
   "speed": {
     "es": "12 m",
-    "en": "40 ft."
+    "en": ""
   },
   "abilityScores": {
     "str": 19,
     "dex": 12,
     "con": 18,
-    "int": 10,
-    "wis": 10,
+    "int": 7,
+    "wis": 14,
     "cha": 10
   },
-  "senses": {
-    "es": "Vista ciega 18 m; Percepción pasiva 12",
-    "en": "Blindsight 60 ft.; Passive Perception 12"
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cegado, ensordecido, envenenado, hechizado",
+    "en": ""
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
+  },
+  "senses": {
+    "es": "Visión ciega 18 m; Percepción pasiva 12",
+    "en": ""
   },
   "challengeRating": "7",
   "proficiencyBonus": "+3",
   "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El necromole realiza dos ataques de golpe putrefacto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe putrefacto",
+        "en": "Rotting Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 9 (1d10 + 4) de daño contundente más 7 (2d6) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bomba de esporas (recarga 5–6)",
+        "en": "Spore Bomb (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 15, todas las criaturas en una esfera de 6 m de radio centrada en un punto que el necromole pueda ver a 18 m o menos. Fallo: 28 (8d6) de daño necrótico y el objetivo tendrá el estado de envenenado hasta el principio del siguiente turno del necromole. Mientras esté envenenado, no puede recuperar puntos de golpe. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Absorber cuerpo",
+        "en": "Absorb Body"
+      },
+      "description": {
+        "es": "Tirada de salvación de Fuerza: CD 15, una criatura Mediana o Pequeña que el necromole pueda ver a 1,5 m o menos. Fallo: el objetivo es arrastrado al espacio del necromole y queda injertado en su cuerpo. Solo puede tener un objetivo injertado a la vez.\nMientras esté injertado, el objetivo tiene el estado de apresado y desventaja en las tiradas de salvación de Constitución, y se mueve con el necromole. Si muere mientras está injertado, su cuerpo se destruye y el necromole recupera 10 puntos de golpe.\nEl objetivo injertado o una criatura a 1,5 m o menos del necromole puede llevar a cabo una acción para hacer una prueba de Fuerza (Atletismo) CD 15. Si la supera, el objetivo deja de estar injertado y se mueve a un espacio sin ocupar a 1,5 m o menos del necromole.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.126). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.126). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

@@ -2,7 +2,7 @@
   "id": "monster-gas-spore-fungus",
   "slug": "gas-spore-fungus",
   "name": {
-    "es": "Hongo espora de gas",
+    "es": "Hongo de esporas gaseosas",
     "en": "Gas Spore Fungus"
   },
   "size": {
@@ -18,37 +18,60 @@
     "en": "Unaligned"
   },
   "armorClass": 8,
-  "hitPoints": "13 (3d8)",
+  "hitPoints": "13 (9d10 − 36)",
+  "initiative": "−5 (5)",
   "speed": {
-    "es": "1,5 m",
-    "en": "5 ft."
+    "es": "1,5 m, volar 3 m (levitar)",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 5,
+    "dex": 1,
+    "con": 3,
+    "int": 1,
+    "wis": 1,
+    "cha": 1
   },
-  "senses": {
-    "es": "Vista ciega 9 m; Percepción pasiva 5",
-    "en": "Blindsight 30 ft; Passive Perception 5"
+  "immunities": {
+    "es": "Veneno; asustado, cegado, derribado, ensordecido, envenenado, hechizado, paralizado",
+    "en": ""
   },
   "languages": {
-    "es": "None",
+    "es": "Ninguno",
     "en": "None"
   },
-  "challengeRating": "?",
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 5",
+    "en": ""
+  },
+  "challengeRating": "1/2",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Estallido mortal",
+        "en": "Death Burst"
+      },
+      "description": {
+        "es": "El hongo revienta al morir. Tirada de salvación de Constitución: CD 10, todas las criaturas en una emanación de 6 m que se origina en el hongo. Fallo: 10 (3d6) de daño de veneno y el objetivo tendrá el estado de envenenado durante 1d12 horas. Si no se elimina ese estado, el objetivo muere al terminar ese tiempo y de él brotan 2d4 hongos de esporas gaseosas Diminutos (cada uno con 1 punto de golpe). Tras 2d6 días, se vuelven Grandes y tienen 13 puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Zarcillo",
+        "en": "Tendril"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +0, alcance 1,5 m. Acierto: 3 (1d6) de daño de veneno, y el objetivo tendrá el estado de envenenado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.125). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.125). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

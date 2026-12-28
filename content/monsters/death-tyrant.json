@@ -2,7 +2,7 @@
   "id": "monster-death-tyrant",
   "slug": "death-tyrant",
   "name": {
-    "es": "Tirano sepulcral",
+    "es": "Tirano de la muerte",
     "en": "Death Tyrant"
   },
   "size": {
@@ -10,44 +10,138 @@
     "en": "Large"
   },
   "type": {
-    "es": "Muerto viviente (beholder)",
-    "en": "lJndead (BeholdeQ"
+    "es": "Muerto viviente (contemplador)",
+    "en": "Undead (Beholder)"
   },
   "alignment": {
     "es": "Legal malvado",
     "en": "Lawful Evil"
   },
   "armorClass": 19,
-  "hitPoints": "195 (25d10 + 52)",
+  "hitPoints": "187 (25d10 + 50)",
+  "initiative": "+12 (22)",
   "speed": {
-    "es": "5 -;:5i,i3tt' tno'\"\",oo ,ou,",
-    "en": "5 -;:5i,i3tt' tno'\"\",oo ,ou,"
+    "es": "1,5 m, volar 12 m (levitar)",
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 18,
+    "dex": 14,
+    "con": 14,
+    "int": 19,
+    "wis": 15,
+    "cha": 19
   },
-  "senses": {
-    "es": "—",
-    "en": "—"
+  "savingThrows": {
+    "es": "Con +7, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +12",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, derribado, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Habla de las profundidades, infracomún",
+    "en": ""
   },
-  "challengeRating": "?",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 22",
+    "en": ""
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El tirano de la muerte puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El tirano de la muerte usa sus rayos oculares tres veces.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayos oculares",
+        "en": "Eye Rays"
+      },
+      "description": {
+        "es": "El tirano de la muerte dispara al azar uno de los siguientes rayos mágicos a un objetivo que pueda ver a 36 m o menos de él (tira 1d10; repite la tirada si ya ha usado ese rayo durante este turno):\n1: Rayo hechizador. Tirada de salvación de Sabiduría: CD 17. Fallo: 13 (3d8) de daño psíquico y el objetivo tendrá el estado de hechizado durante 1 hora o hasta que reciba daño. Éxito: la mitad del daño.\n2: Rayo paralizador. Tirada de salvación de Constitución: CD 17. Fallo: el objetivo tendrá el estado de paralizado y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente.\n3: Rayo de miedo. Tirada de salvación de Sabiduría: CD 17. Fallo: 10 (3d6) de daño psíquico y el objetivo tendrá el estado de asustado hasta el final de su siguiente turno. Éxito: la mitad del daño.\n4: Rayo ralentizador. Tirada de salvación de Constitución: CD 17. Fallo: 18 (4d8) de daño necrótico. Hasta el final del siguiente turno del objetivo, su velocidad se reduce a la mitad, no puede llevar a cabo reacciones y solo puede realizar una acción o una acción adicional en su turno, no ambas. Éxito: la mitad del daño.\n5: Rayo debilitador. Tirada de salvación de Constitución: CD 17. Fallo: 16 (3d10) de daño de veneno y el objetivo tendrá el estado de envenenado hasta el final de su siguiente turno. Mientras esté envenenado, no puede recuperar puntos de golpe. Éxito: la mitad del daño.\n6: Rayo telequinético. Tirada de salvación de Fuerza: CD 17 (el objetivo la supera automáticamente si es Gargantuesco). Fallo: el tirano de la muerte mueve al objetivo hasta 9 m en cualquier dirección. El objetivo tendrá el estado de apresado hasta el principio del siguiente turno del tirano de la muerte o hasta que este tenga el estado de incapacitado. El tirano de la muerte también puede manipular objetos con precisión con este rayo, como usar una herramienta o abrir una puerta o un recipiente.\n7: Rayo de sueño. Tirada de salvación de Sabiduría: CD 17 (el objetivo la supera automáticamente si es un autómata o un muerto viviente). Fallo: el objetivo tendrá el estado de inconsciente durante 1 minuto. El estado termina si el objetivo recibe daño o si una criatura a 1,5 m o menos lleva a cabo una acción para despertarlo.\n8: Rayo petrificador. Tirada de salvación de Constitución: CD 17. Primer fallo: el objetivo tendrá el estado de apresado y, si sigue apresado, repetirá la tirada de salvación al final de su siguiente turno; si la supera, se librará del efecto. Segundo fallo: el objetivo tendrá el estado de petrificado en vez del de apresado.\n9: Rayo desintegrador. Tirada de salvación de Destreza: CD 17. Fallo: 36 (8d8) de daño de fuerza. Si el objetivo es un objeto no mágico o una creación de fuerza mágica, un cubo de 3 m del mismo se desintegra en polvo. Éxito: la mitad del daño. Fallo o éxito: si el objetivo es una criatura y este daño reduce sus puntos de golpe a 0, se desintegra en polvo.\n10: Rayo mortal. Tirada de salvación de Destreza: CD 17. Fallo: 55 (10d10) de daño necrótico. Éxito: la mitad del daño. Fallo o éxito: el objetivo muere si el rayo reduce sus puntos de golpe a 0.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cono de energía negativa",
+        "en": "Negative Energy Cone"
+      },
+      "description": {
+        "es": "El ojo central del tirano de la muerte emite una onda mágica imperceptible de energía negativa en un cono de 45 m. Las criaturas en esa área no pueden recuperar puntos de golpe hasta el principio del siguiente turno del tirano de la muerte. Un cadáver intacto de humanoide que haya en ella se alza al instante como un zombi bajo el control del tirano de la muerte y actúa justo después de él en el mismo puesto de iniciativa.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.95). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.95). Stats OCR-extracted; verify vs PDF."
-  },
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el tirano de la muerte puede emplear un uso para llevar a cabo una de las siguientes acciones. El tirano de la muerte recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Dentellada",
+        "en": "Chomp"
+      },
+      "description": {
+        "es": "El tirano de la muerte realiza dos ataques de mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirar con furia",
+        "en": "Glare"
+      },
+      "description": {
+        "es": "El tirano de la muerte usa sus rayos oculares.",
+        "en": ""
+      }
+    }
+  ],
   "source": "mm"
 }

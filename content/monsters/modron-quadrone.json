@@ -2,7 +2,7 @@
   "id": "monster-modron-quadrone",
   "slug": "modron-quadrone",
   "name": {
-    "es": "Modron Quadrone",
+    "es": "Modron cuadrón",
     "en": "Modron Quadrone"
   },
   "size": {
@@ -14,45 +14,88 @@
     "en": "Construct"
   },
   "alignment": {
-    "es": "Legal Neutral",
+    "es": "Legal neutral",
     "en": "Lawful Neutral"
   },
   "armorClass": 15,
   "hitPoints": "22 (4d8 + 4)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "12 m",
-    "en": "40 ft."
+    "es": "9 m, volar 9 m",
+    "en": ""
   },
   "abilityScores": {
-    "str": 15,
+    "str": 12,
     "dex": 14,
     "con": 12,
     "int": 10,
     "wis": 10,
-    "cha": 10
+    "cha": 11
   },
   "skills": {
-    "es": "Percepción +4",
-    "en": "Perception +4"
+    "es": "Percepción +2",
+    "en": ""
   },
-  "senses": {
-    "es": "Visión verdadera 36 m; Percepción pasiva 14",
-    "en": "Truesight 120 ft.; Passive Perception 14"
+  "immunities": {
+    "es": "Hechizado",
+    "en": ""
   },
   "languages": {
     "es": "Modron",
-    "en": "Modron"
+    "en": ""
   },
-  "challengeRating": "2",
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "1",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Desintegración",
+        "en": "Disintegration"
+      },
+      "description": {
+        "es": "Si el modron muere, se desintegra en polvo y deja atrás todo lo que vistiera o llevara.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El modron realiza cuatro ataques de golpe o cuatro de lanzador de engranajes.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzador de engranajes",
+        "en": "Gears Launcher"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 96 m. Acierto: 4 (1d4 + 2) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.218). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.218). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

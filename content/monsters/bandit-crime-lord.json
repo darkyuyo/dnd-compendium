@@ -7,103 +7,110 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
-    "en": "Unknown"
+    "en": "Humanoid"
   },
   "alignment": {
     "es": "Neutral",
-    "en": "Unaligned"
+    "en": "Neutral"
   },
-  "armorClass": 10,
-  "hitPoints": "169 (25d8 + 52)",
+  "armorClass": 17,
+  "hitPoints": "169 (26d8 + 52)",
+  "initiative": "+9 (19)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
     "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "dex": 20,
+    "con": 14,
+    "int": 18,
+    "wis": 14,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Des +9, Con +6",
+    "en": ""
   },
   "skills": {
-    "es": "Acrobacias +9, Percepción +10, Sigilo +.13",
-    "en": "Acrobatics +9, Perception +10, Stealth +.13"
+    "es": "Acrobacias +9, Percepción +10, Sigilo +13",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado, cimitarra, pistolas (2)",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, jerga de ladrones",
+    "en": ""
   },
   "senses": {
     "es": "Percepción pasiva 20",
-    "en": "Passive Perception 20"
+    "en": ""
   },
-  "languages": {
-    "es": "Común, Thieves' Cant",
-    "en": "Common, Thieves' Cant"
-  },
-  "challengeRating": "?",
+  "challengeRating": "11",
   "proficiencyBonus": "+4",
-  "traits": [],
-  "actions": [
+  "traits": [
     {
       "name": {
-        "es": "Bandit crime lords manipulate shadowy organi-",
-        "en": "Bandit crime lords manipulate shadowy organi-"
+        "es": "Evasión",
+        "en": "Evasion"
       },
       "description": {
-        "es": "Bandit crime lords manipulate shadowy organi-",
-        "en": "Bandit crime lords manipulate shadowy organi-"
-      }
-    },
-    {
-      "name": {
-        "es": "zations and prioritize their own survival over any",
-        "en": "zations and prioritize their own survival over any"
-      },
-      "description": {
-        "es": "zations and prioritize their own survival over any",
-        "en": "zations and prioritize their own survival over any"
-      }
-    },
-    {
-      "name": {
-        "es": "Srn 10 +0 +0 Dex 20 +5 +9 Cott 14 +2",
-        "en": "Srn 10 +0 +0 Dex 20 +5 +9 Cott 14 +2"
-      },
-      "description": {
-        "es": "Srn 10 +0 +0 Dex 20 +5 +9 Cott 14 +2",
-        "en": "Srn 10 +0 +0 Dex 20 +5 +9 Cott 14 +2"
-      }
-    },
-    {
-      "name": {
-        "es": "lrr 18 +4 +4 Wts 14 +2 +2 Cxr15 +2",
-        "en": "lrr 18 +4 +4 Wts 14 +2 +2 Cxr15 +2"
-      },
-      "description": {
-        "es": "lrr 18 +4 +4 Wts 14 +2 +2 Cxr15 +2",
-        "en": "lrr 18 +4 +4 Wts 14 +2 +2 Cxr15 +2"
-      }
-    },
-    {
-      "name": {
-        "es": "Skills Acrobatics +9, Perception +10, Stealth +",
-        "en": "Skills Acrobatics +9, Perception +10, Stealth +"
-      },
-      "description": {
-        "es": "Skills Acrobatics +9, Perception +10, Stealth +.13",
-        "en": "Skills Acrobatics +9, Perception +10, Stealth +.13"
+        "es": "Si el bandido se ve sometido a un efecto que le permite hacer una tirada de salvación de Destreza para sufrir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
       }
     }
   ],
-  "bonusActions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El bandido realiza tres ataques con cualquier combinación de cimitarra y pistola.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cimitarra",
+        "en": "Scimitar"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 12 (2d6 + 5) de daño cortante más 14 (4d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pistola",
+        "en": "Pistol"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +9, alcance 9/27 m. Acierto: 10 (1d10 + 5) de daño perforante más 14 (4d6) de daño de veneno.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Puntería letal",
+        "en": "Deadly Aim"
+      },
+      "description": {
+        "es": "El bandido se otorga ventaja en la siguiente tirada de ataque que haga durante el turno actual. Si ese ataque acierta, el objetivo recibe 28 (8d6) de daño de veneno adicional.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.28). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.28). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

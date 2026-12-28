@@ -18,41 +18,91 @@
     "en": "Chaotic Good"
   },
   "armorClass": 15,
-  "hitPoints": "35 (lOda + 10)",
+  "hitPoints": "35 (10d4 + 10)",
+  "initiative": "+5 (15)",
   "speed": {
-    "es": "3 m, volar 15 m",
-    "en": "10 ft., Fly 50 ft."
+    "es": "3 m, volar 18 m",
+    "en": ""
   },
   "abilityScores": {
     "str": 3,
     "dex": 20,
-    "con": 3,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "con": 13,
+    "int": 14,
+    "wis": 12,
+    "cha": 16
   },
   "skills": {
-    "es": "Arcano +4, Percepción +3, Sigilo +7",
-    "en": "Arcana +4, Perception +3, Stealth +7"
+    "es": "Conocimiento arcano +4, Percepción +3, Sigilo +7",
+    "en": ""
+  },
+  "languages": {
+    "es": "Dracónico, silvano; telepatía 18 m (solo con dragones feéricos)",
+    "en": ""
   },
   "senses": {
     "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
-    "en": "Darkvision 60 ft.; Passive Perception 13"
-  },
-  "languages": {
-    "es": "Dracónico, Silvano; telepatía 50 ft. (faerie",
-    "en": "Draconic, Sylvan; telepathy 50 ft. (faerie"
+    "en": ""
   },
   "challengeRating": "2",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
-  "bonusActions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El dragón tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 7 (1d4 + 5) de daño perforante más 3 (1d6) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de euforia (recarga 5–6)",
+        "en": "Euphoria Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 13, todas las criaturas en un cono de 4,5 m. Fallo: el objetivo tendrá el estado de incapacitado y repetirá la tirada de salvación al final de cada uno de sus turnos; si la supera, se librará del efecto. Tras 1 minuto, la superará automáticamente. Mientras esté incapacitado, gasta todo su movimiento en cada uno de sus turnos en moverse en una dirección al azar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: luces danzantes, mano de mago, ilusión menor\n1/día cada uno: terreno alucinatorio, polimorfar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Invisibilidad superior",
+        "en": "Superior Invisibility"
+      },
+      "description": {
+        "es": "El dragón lanza invisibilidad mejorada sobre sí mismo sin necesidad de componentes y con la misma aptitud mágica que en su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.117). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.117). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

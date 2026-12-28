@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
@@ -15,44 +15,97 @@
   },
   "alignment": {
     "es": "Neutral malvado",
-    "en": "Neutral Evrl"
+    "en": "Neutral Evil"
   },
   "armorClass": 14,
-  "hitPoints": "137 (2sd8 + 25)",
+  "hitPoints": "137 (25d8 + 25)",
+  "initiative": "+7 (17)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
     "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "dex": 19,
+    "con": 12,
+    "int": 16,
+    "wis": 18,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Int +6, Sab +7",
+    "en": ""
   },
   "skills": {
-    "es": "Arcano +5, Percepción +7, Religión +5",
-    "en": "Arcana +5, Perception +7, Religion +5"
+    "es": "Conocimiento arcano +6, Percepción +7, Religión +6",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, habla de las profundidades; telepatía 9 m",
+    "en": ""
   },
   "senses": {
     "es": "Visión en la oscuridad 27 m; Percepción pasiva 17",
-    "en": "Darkvision 90 ft.; Passive Perception 17"
-  },
-  "languages": {
-    "es": "Común, Profundo Habla; telepatía 30 ft.",
-    "en": "Common, Deep Speech; telepathy 30 ft."
+    "en": ""
   },
   "challengeRating": "8",
   "proficiencyBonus": "+3",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El sectario realiza dos ataques de latigazo con tentáculo. Puede sustituir cualquier ataque por un uso de putrefacción mental.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Latigazo con tentáculo",
+        "en": "Tentacle Lash"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 7 (1d6 + 4) de daño cortante más 14 (4d6) de daño psíquico. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 14 para escapar) por uno de dos tentáculos y tendrá el estado de apresada hasta que termine el agarre.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Putrefacción mental",
+        "en": "Mind Rot"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 15, una criatura que el sectario pueda ver a 27 m o menos. Fallo: 27 (6d8) de daño psíquico y el objetivo tendrá el estado de envenenado hasta el principio del siguiente turno del sectario. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El sectario lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 15):\nA voluntad: detectar pensamientos, ilusión menor",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Contrahechizo (2/día)",
+        "en": "Counterspell (2/Day)"
+      },
+      "description": {
+        "es": "El sectario lanza contrahechizo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.86). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.86). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

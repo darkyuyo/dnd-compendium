@@ -2,108 +2,103 @@
   "id": "monster-bandit-deceiver",
   "slug": "bandit-deceiver",
   "name": {
-    "es": "Embaucador bandido",
+    "es": "Bandido embaucador",
     "en": "Bandit Deceiver"
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Humanoide",
-    "en": "Unknown"
+    "en": "Humanoid"
   },
   "alignment": {
     "es": "Neutral",
-    "en": "Unaligned"
+    "en": "Neutral"
   },
-  "armorClass": 10,
-  "hitPoints": "169 (25d8 + 52)",
+  "armorClass": 16,
+  "hitPoints": "130 (20d8 + 40)",
+  "initiative": "+6 (16)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 8,
+    "dex": 16,
+    "con": 14,
+    "int": 17,
+    "wis": 12,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +6",
+    "en": ""
   },
   "skills": {
-    "es": "Acrobacias +9, Percepción +10, Sigilo +.13",
-    "en": "Acrobatics +9, Perception +10, Stealth +.13"
+    "es": "Acrobacias +6, Percepción +4, Sigilo +9",
+    "en": ""
   },
-  "senses": {
-    "es": "Percepción pasiva 20",
-    "en": "Passive Perception 20"
+  "gear": {
+    "es": "Dagas (6), varita",
+    "en": ""
   },
   "languages": {
-    "es": "Común, Thieves' Cant",
-    "en": "Common, Thieves' Cant"
+    "es": "Común, jerga de ladrones",
+    "en": ""
   },
-  "challengeRating": "?",
-  "proficiencyBonus": "+4",
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
   "traits": [],
   "actions": [
     {
       "name": {
-        "es": "Bandit crime lords manipulate shadowy organi-",
-        "en": "Bandit crime lords manipulate shadowy organi-"
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
       },
       "description": {
-        "es": "Bandit crime lords manipulate shadowy organi-",
-        "en": "Bandit crime lords manipulate shadowy organi-"
+        "es": "El bandido realiza tres ataques de daga.",
+        "en": ""
       }
     },
     {
       "name": {
-        "es": "zations and prioritize their own survival over any",
-        "en": "zations and prioritize their own survival over any"
+        "es": "Daga",
+        "en": "Dagger"
       },
       "description": {
-        "es": "zations and prioritize their own survival over any",
-        "en": "zations and prioritize their own survival over any"
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 6/18 m a distancia. Acierto: 8 (2d4 + 3) de daño perforante más 10 (3d6) de daño de veneno.",
+        "en": ""
       }
     },
     {
       "name": {
-        "es": "Srn 10 +0 +0 Dex 20 +5 +9 Cott 14 +2",
-        "en": "Srn 10 +0 +0 Dex 20 +5 +9 Cott 14 +2"
+        "es": "Fogonazo cegador (recarga 4–6)",
+        "en": "Blinding Flash (Recharge 4–6)"
       },
       "description": {
-        "es": "Srn 10 +0 +0 Dex 20 +5 +9 Cott 14 +2",
-        "en": "Srn 10 +0 +0 Dex 20 +5 +9 Cott 14 +2"
+        "es": "Tirada de salvación de Constitución: CD 14, todas las criaturas en una esfera de 3 m de radio centrada en un punto que el bandido pueda ver a 36 m o menos. Fallo: 13 (3d6 + 3) de daño radiante y el objetivo tendrá el estado de cegado hasta el principio del siguiente turno del bandido. Éxito: la mitad del daño.",
+        "en": ""
       }
     },
     {
       "name": {
-        "es": "lrr 18 +4 +4 Wts 14 +2 +2 Cxr15 +2",
-        "en": "lrr 18 +4 +4 Wts 14 +2 +2 Cxr15 +2"
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
       },
       "description": {
-        "es": "lrr 18 +4 +4 Wts 14 +2 +2 Cxr15 +2",
-        "en": "lrr 18 +4 +4 Wts 14 +2 +2 Cxr15 +2"
-      }
-    },
-    {
-      "name": {
-        "es": "Skills Acrobatics +9, Perception +10, Stealth +",
-        "en": "Skills Acrobatics +9, Perception +10, Stealth +"
-      },
-      "description": {
-        "es": "Skills Acrobatics +9, Perception +10, Stealth +.13",
-        "en": "Skills Acrobatics +9, Perception +10, Stealth +.13"
+        "es": "El bandido lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 14):\nA voluntad: disfrazarse, mano de mago, ilusión menor\n1/día cada uno: inmovilizar persona (versión de nivel 4), armadura de mago (incluido en la CA), imagen mayor",
+        "en": ""
       }
     }
   ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.28). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.28). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

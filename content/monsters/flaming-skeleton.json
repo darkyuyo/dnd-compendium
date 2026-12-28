@@ -11,44 +11,101 @@
   },
   "type": {
     "es": "Muerto viviente",
-    "en": "lJndead"
+    "en": "Undead"
   },
   "alignment": {
     "es": "Legal malvado",
     "en": "Lawful Evil"
   },
-  "armorClass": 10,
+  "armorClass": 15,
   "hitPoints": "65 (10d8 + 20)",
+  "initiative": "+2 (12)",
   "speed": {
-    "es": "3o::, ,^\", MoD sAVr MOD SAVE",
-    "en": "3o::, ,^\", MoD sAVr MOD SAVE"
+    "es": "9 m",
+    "en": ""
   },
   "abilityScores": {
     "str": 10,
-    "dex": 10,
-    "con": 10,
+    "dex": 14,
+    "con": 15,
     "int": 10,
-    "wis": 10,
-    "cha": 10
+    "wis": 15,
+    "cha": 8
   },
-  "senses": {
-    "es": "Visión en la oscuridad 18 m; Percepción pasiva 9",
-    "en": "Darkvision 60 ft.; Passive Perception 9"
+  "vulnerabilities": {
+    "es": "Contundente",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego, veneno; cansancio, envenenado",
+    "en": ""
   },
   "languages": {
-    "es": "Entiende Abisal pero no puede hablar",
-    "en": "Understands Abyssal but can't speak"
+    "es": "Entiende común y otro idioma, pero no puede hablar",
+    "en": ""
   },
-  "challengeRating": "2",
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "3",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Estallido mortal",
+        "en": "Death Burst"
+      },
+      "description": {
+        "es": "El esqueleto explota al morir. Tirada de salvación de Destreza: CD 12, todas las criaturas en una emanación de 3 m que se origina en el esqueleto. Fallo: 14 (4d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Iluminación",
+        "en": "Illumination"
+      },
+      "description": {
+        "es": "El esqueleto emite luz brillante en un radio de 4,5 m y luz tenue 4,5 m más allá.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El esqueleto realiza dos ataques con cualquier combinación de arrojar llama y cetro de llamas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cetro de llamas",
+        "en": "Flame Scepter"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño contundente más 3 (1d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arrojar llama",
+        "en": "Hurl Flame"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 18 m. Acierto: 7 (1d10 + 2) de daño de fuego.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.283). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.283). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

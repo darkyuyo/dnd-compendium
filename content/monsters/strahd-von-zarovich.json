@@ -1,0 +1,211 @@
+{
+  "id": "monster-strahd-von-zarovich",
+  "slug": "strahd-von-zarovich",
+  "name": {
+    "es": "Strahd von Zarovich",
+    "en": "Strahd von Zarovich"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente (vampiro)",
+    "en": "Undead (Vampire)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "204 (24d8 + 96)",
+  "initiative": "+9 (19)",
+  "speed": {
+    "es": "12 m, trepar 12 m",
+    "en": "40 ft., Climb 40 ft."
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 18,
+    "con": 18,
+    "int": 20,
+    "wis": 15,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +9, Sab +7, Car +9",
+    "en": "Dex +9, Wis +7, Cha +9"
+  },
+  "skills": {
+    "es": "Conocimiento arcano +15, Percepción +12, Religión +10, Sigilo +14",
+    "en": "Arcana +15, Perception +12, Religion +10, Stealth +14"
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": "Necrotic"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 22",
+    "en": "Darkvision 120 ft.; Passive Perception 22"
+  },
+  "languages": {
+    "es": "Abisal, común, dracónico, élfico, gigante, infernal",
+    "en": "Abyssal, Common, Draconic, Elvish, Giant, Infernal"
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Restauración de señor oscuro",
+        "en": "Darklord Restoration"
+      },
+      "description": {
+        "es": "Si Strahd muere, revive con todos sus puntos de golpe al cabo de 1d10 semanas en algún lugar de Barovia.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día, o 4/día en su dominio)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Domain)"
+      },
+      "description": {
+        "es": "Si Strahd falla una tirada de salvación, puede elegir tener éxito en su lugar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Escape brumoso",
+        "en": "Misty Escape"
+      },
+      "description": {
+        "es": "Si los puntos de golpe de Strahd se reducen a 0 fuera de su lugar de descanso, usa Cambio de forma para convertirse en niebla (no requiere acción). Si no puede usar Cambio de forma, es destruido.\n\nMientras tenga 0 puntos de golpe en forma de niebla, no puede volver a su forma de vampiro y debe llegar a su lugar de descanso en 2 horas o es destruido. Una vez allí, recupera la forma de vampiro y tiene el estado de paralizado hasta que recupere algún punto de golpe; recupera 1 punto de golpe tras pasar 1 hora allí.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "Strahd puede trepar por superficies difíciles, incluidos los techos, sin tener que realizar pruebas de característica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Debilidad vampírica",
+        "en": "Vampire Weakness"
+      },
+      "description": {
+        "es": "Strahd tiene estas debilidades:\n\nProhibición. No puede entrar en una residencia sin la invitación de un ocupante.\n\nAgua corriente. Sufre 20 de daño de ácido si termina su turno en agua corriente.\n\nEstaca en el corazón. Si se le clava en el corazón un arma que cause daño perforante mientras tiene el estado de incapacitado en su lugar de descanso, tiene el estado de paralizado hasta que se retire el arma.\n\nLuz solar. Sufre 20 de daño radiante si empieza su turno bajo la luz solar. Mientras esté bajo ella, tiene desventaja en las tiradas de ataque y las pruebas de característica.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Strahd realiza dos ataques de Golpe mortal. Puede sustituir uno de ellos por un uso de (A) Mordisco o (B) Lanzamiento de conjuros para lanzar bola de fuego, si está disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe mortal",
+        "en": "Death Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Impacto: 8 (1d8 + 4) de daño cortante más 14 (4d6) de daño necrótico. Si el objetivo es una criatura Grande o más pequeña, tiene el estado de agarrado (CD 14 para escapar) por una de sus dos manos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo en forma de murciélago o vampiro)",
+        "en": "Bite (Bat or Vampire Form Only)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 17, una criatura a 1,5 m o menos que lo acepte voluntariamente o que tenga el estado de agarrado, apresado o incapacitado. Fallo: 7 (1d6 + 4) de daño perforante más 10 (3d6) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico sufrido y Strahd recupera esa misma cantidad de puntos de golpe. Un Humanoide reducido a 0 puntos de golpe por este daño se alza la noche siguiente como un engendro vampírico bajo el control de Strahd, a menos que se lo devuelva a la vida o se destruya su cuerpo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Strahd lanza uno de los siguientes conjuros usando la Inteligencia como aptitud mágica (CD de salvación de conjuros 18):\n\nA voluntad: detectar pensamientos, mano de mago, nube de oscurecimiento.\n2/día cada uno: animar a los muertos, bola de fuego, imagen múltiple, indetectable, ráfaga de viento.\n1/día cada uno: escudriñar, invisibilidad mejorada, polimorfar.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Hechizar",
+        "en": "Charm"
+      },
+      "description": {
+        "es": "Strahd lanza hechizar persona sin requerir componentes y con la misma aptitud mágica que Lanzamiento de conjuros. Lanzado así, el conjuro dura 24 horas y el objetivo hechizado es un receptor voluntario del Mordisco de Strahd, cuyo daño no pone fin al conjuro. Cuando el conjuro termina, el objetivo no sabe que Strahd lo ha hechizado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "Si Strahd no está bajo la luz solar ni en agua corriente, adopta la forma de un murciélago Diminuto (velocidad 1,5 m, volar 9 m), un lobo Mediano (velocidad 12 m) o una nube de niebla Mediana (velocidad 1,5 m, volar 6 m [levitar]), o vuelve a su forma de vampiro. Todo lo que lleve puesto se transforma con él.\n\nEn forma de murciélago o lobo no puede hablar. Su perfil no cambia, salvo el tamaño y la velocidad.\n\nEn forma de niebla no puede realizar acciones, hablar ni manipular objetos. No pesa nada y puede entrar en el espacio de un enemigo y detenerse allí. Puede atravesar cualquier espacio por el que pase el aire, pero no los líquidos. Tiene resistencia a todo el daño, salvo el que sufre por la luz solar.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en su dominio)",
+        "en": "Legendary Action Uses: 3 (4 in Domain)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Strahd puede emplear un uso para llevar a cabo una de las siguientes acciones. Strahd recupera todos los usos al comienzo de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orden del conde",
+        "en": "Count's Command"
+      },
+      "description": {
+        "es": "Strahd lanza orden imperiosa (versión de nivel 2) sin requerir componentes y con la misma aptitud mágica que Lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe en movimiento",
+        "en": "Striding Strike"
+      },
+      "description": {
+        "es": "Strahd se mueve hasta la mitad de su velocidad y realiza un ataque de Golpe mortal.",
+        "en": ""
+      }
+    }
+  ],
+  "description": {
+    "es": "Primer vampiro y señor oscuro de Barovia. Asesinó a su hermano Sergei por amor a Tatyana, que prefirió morir antes que ser suya. Desde entonces la busca en cada una de sus reencarnaciones, y siempre la pierde.",
+    "en": ""
+  },
+  "source": "ravenloft"
+}

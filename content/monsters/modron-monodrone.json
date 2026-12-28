@@ -1,0 +1,87 @@
+{
+  "id": "monster-modron-monodrone",
+  "slug": "modron-monodrone",
+  "name": {
+    "es": "Modron monodrón",
+    "en": "Modron Monodrone"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "5 (1d8 + 1)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, volar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 12,
+    "int": 4,
+    "wis": 10,
+    "cha": 5
+  },
+  "immunities": {
+    "es": "Hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Modron",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 36 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Desintegración",
+        "en": "Disintegration"
+      },
+      "description": {
+        "es": "Si el modron muere, se desintegra en polvo y deja atrás todo lo que vistiera o llevara.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Engranaje",
+        "en": "Gear"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzaengranajes",
+        "en": "Gear Flinger"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 36 m. Acierto: 6 (1d8 + 2) de daño de fuerza.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

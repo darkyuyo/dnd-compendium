@@ -1,0 +1,126 @@
+{
+  "id": "monster-hezrou",
+  "slug": "hezrou",
+  "name": {
+    "es": "Hezrou",
+    "en": "Hezrou"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal (demonio)",
+    "en": "Fiend (Demon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "157 (15d10 + 75)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 17,
+    "con": 20,
+    "int": 5,
+    "wis": 12,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Fue +7, Con +8, Sab +4",
+    "en": "Str +7, Con +8, Wis +4"
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago",
+    "en": "Cold, Fire, Lightning"
+  },
+  "immunities": {
+    "es": "Veneno; envenenado",
+    "en": "Poison; Poisoned"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": "Darkvision 120 ft.; Passive Perception 11"
+  },
+  "languages": {
+    "es": "Abisal; telepatía 36 m",
+    "en": "Abyssal; telepathy 120 ft."
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Hedor",
+        "en": "Stench"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 16, cualquier criatura que empiece su turno en una emanación de 3 m que se origina en el hezrou. Fallo: el objetivo tendrá el estado de envenenado hasta el principio de su siguiente turno.",
+        "en": "Constitution Saving Throw: DC 16, any creature that starts its turn in a 10-foot Emanation originating from the hezrou. Failure: The target has the Poisoned condition until the start of its next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Recuperación demoníaca",
+        "en": "Demonic Restoration"
+      },
+      "description": {
+        "es": "Si el hezrou muere fuera del Abismo, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Abismo.",
+        "en": "If the hezrou dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss."
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El hezrou tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The hezrou has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El hezrou hace tres ataques de desgarro.",
+        "en": "The hezrou makes three Rend attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 6 (1d4 + 4) de daño cortante más 9 (2d8) de daño de veneno.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 6 (1d4 + 4) Slashing damage plus 9 (2d8) Poison damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Salto",
+        "en": "Leap"
+      },
+      "description": {
+        "es": "El hezrou gasta 3 m de movimiento para saltar hasta 9 m.",
+        "en": "The hezrou jumps up to 30 feet by spending 10 feet of movement."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

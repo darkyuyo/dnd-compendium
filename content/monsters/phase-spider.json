@@ -1,0 +1,118 @@
+{
+  "id": "monster-phase-spider",
+  "slug": "phase-spider",
+  "name": {
+    "es": "Araña de fase",
+    "en": "Phase Spider"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 14,
+  "hitPoints": "45 (7d10 + 7)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m, trepar 9 m",
+    "en": "30 ft., Climb 30 ft."
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 16,
+    "con": 12,
+    "int": 6,
+    "wis": 10,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Sigilo +7",
+    "en": "Stealth +7"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Caminar por telarañas",
+        "en": "Web Walker"
+      },
+      "description": {
+        "es": "La araña ignora todas las restricciones de movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura que esté en contacto con la misma telaraña.",
+        "en": "The spider ignores movement restrictions caused by webs, and the spider knows the location of any other creature in contact with the same web."
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "La araña puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": "The spider can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+      }
+    },
+    {
+      "name": {
+        "es": "Visión etérea",
+        "en": "Ethereal Sight"
+      },
+      "description": {
+        "es": "La araña puede ver a 18 m de distancia en el Plano Etéreo cuando se encuentra en el Plano Material y viceversa.",
+        "en": "The spider can see 60 feet into the Ethereal Plane while on the Material Plane and vice versa."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La araña realiza dos ataques de mordisco.",
+        "en": "The spider makes two Bite attacks."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 8 (1d10 + 3) de daño perforante más 9 (2d8) de daño de veneno. Si este daño reduce a 0 los puntos de golpe del objetivo, pasará a estar estable y tendrá el estado de envenenado durante 1 hora. Mientras esté envenenado, también tendrá el estado de paralizado.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Piercing damage plus 9 (2d8) Poison damage. If this damage reduces the target to 0 Hit Points, the target becomes Stable, and it has the Poisoned condition for 1 hour. While Poisoned, the target also has the Paralyzed condition."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Salto etéreo",
+        "en": "Ethereal Jaunt"
+      },
+      "description": {
+        "es": "La araña se teletransporta del Plano Material al Plano Etéreo o viceversa.",
+        "en": "The spider teleports from the Material Plane to the Ethereal Plane or vice versa."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

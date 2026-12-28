@@ -1,0 +1,108 @@
+{
+  "id": "monster-faerie-dragon-youth",
+  "slug": "faerie-dragon-youth",
+  "name": {
+    "es": "Dragón feérico joven",
+    "en": "Faerie Dragon Youth"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Dragón",
+    "en": "Dragon"
+  },
+  "alignment": {
+    "es": "Caótico bueno",
+    "en": "Chaotic Good"
+  },
+  "armorClass": 13,
+  "hitPoints": "21 (6d4 + 6)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "3 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 3,
+    "dex": 16,
+    "con": 12,
+    "int": 12,
+    "wis": 12,
+    "cha": 14
+  },
+  "skills": {
+    "es": "Conocimiento arcano +3, Percepción +3, Sigilo +5",
+    "en": ""
+  },
+  "languages": {
+    "es": "Dracónico, silvano; telepatía 18 m (solo con dragones feéricos)",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El dragón tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 5 (1d4 + 3) de daño perforante más 2 (1d4) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento de euforia (recarga 5–6)",
+        "en": "Euphoria Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 12, todas las criaturas en un cono de 4,5 m. Fallo: el objetivo tendrá el estado de incapacitado hasta el final de su siguiente turno y gasta todo su movimiento en ese turno en moverse en una dirección al azar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El dragón lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 12):\nA voluntad: luces danzantes, mano de mago, ilusión menor",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Invisibilidad superior",
+        "en": "Superior Invisibility"
+      },
+      "description": {
+        "es": "El dragón lanza invisibilidad mejorada sobre sí mismo sin necesidad de componentes y con la misma aptitud mágica que en su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

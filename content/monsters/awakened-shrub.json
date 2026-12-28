@@ -17,38 +17,54 @@
     "es": "Neutral",
     "en": "Neutral"
   },
-  "armorClass": 10,
-  "hitPoints": "59 (7d12 + la)",
+  "armorClass": 9,
+  "hitPoints": "10 (3d6)",
+  "initiative": "−1 (9)",
   "speed": {
     "es": "6 m",
     "en": "20 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
+    "str": 3,
+    "dex": 8,
+    "con": 11,
     "int": 10,
     "wis": 10,
-    "cha": 10
+    "cha": 6
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "resistances": {
+    "es": "Perforante",
+    "en": "Piercing"
   },
   "senses": {
     "es": "Percepción pasiva 10",
     "en": "Passive Perception 10"
   },
   "languages": {
-    "es": "Común plus one other Idioma",
+    "es": "Común y otro cualquiera",
     "en": "Common plus one other language"
   },
   "challengeRating": "0",
   "proficiencyBonus": "+2",
   "traits": [],
-  "actions": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rake"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +1, alcance 1,5 m. Acierto: 1 de daño cortante.",
+        "en": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 Slashing damage."
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.23). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.23). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

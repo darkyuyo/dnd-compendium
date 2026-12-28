@@ -1,0 +1,91 @@
+{
+  "id": "monster-water-weird",
+  "slug": "water-weird",
+  "name": {
+    "es": "Ser del agua",
+    "en": "Water Weird"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "65 (10d10 + 10)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "1,5 m, nadar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 16,
+    "con": 13,
+    "int": 11,
+    "wis": 10,
+    "cha": 10
+  },
+  "resistances": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; agarrado, apresado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende primordial, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión ciega 9 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Invisible en el agua",
+        "en": "Invisible in Water"
+      },
+      "description": {
+        "es": "El ser del agua tiene el estado de invisible mientras esté totalmente sumergido en agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ligado al agua",
+        "en": "Water Bound"
+      },
+      "description": {
+        "es": "El ser del agua muere si abandona el agua a la que está ligado o si esa agua se destruye.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Oleada",
+        "en": "Surge"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 3 m. Acierto: 13 (3d6 + 3) de daño de frío. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 13 para escapar) y tendrá el estado de apresada hasta que termine el agarre.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

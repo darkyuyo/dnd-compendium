@@ -15,44 +15,78 @@
   },
   "alignment": {
     "es": "Legal bueno",
-    "en": "Lawful Cood"
+    "en": "Lawful Good"
   },
   "armorClass": 13,
-  "hitPoints": "24",
+  "hitPoints": "24 (7d4 + 7)",
+  "initiative": "+3 (13)",
   "speed": {
     "es": "6 m, volar 12 m",
     "en": "20 ft., Fly 40 ft."
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 6,
+    "dex": 17,
+    "con": 13,
+    "int": 15,
+    "wis": 12,
+    "cha": 11
   },
   "skills": {
-    "es": "Arcano +4, Religión +4, Sigilo +5",
+    "es": "Conocimiento arcano +4, Religión +4, Sigilo +5",
     "en": "Arcana +4, Religion +4, Stealth +5"
   },
+  "resistances": {
+    "es": "Necrótico, psíquico, radiante",
+    "en": "Necrotic, Psychic, Radiant"
+  },
   "senses": {
-    "es": "Visión en la oscuridad 15 m; Percepción pasiva 11",
-    "en": "Darkvision 50 ft.; Passive Perception 11"
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": "Darkvision 60 ft.; Passive Perception 11"
   },
   "languages": {
-    "es": "Celestial, Común",
+    "es": "Celestial, común",
     "en": "Celestial, Common"
   },
-  "challengeRating": "?",
+  "challengeRating": "1",
   "proficiencyBonus": "+2",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "La esfinge tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": "The sphinx has Advantage on saving throws against spells and other magical effects."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Desgarro",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 5 (1d4 + 3) de daño cortante más 7 (2d6) de daño radiante.",
+        "en": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Slashing damage plus 7 (2d6) Radiant damage."
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Arranque de ingenio (2/día)",
+        "en": "Burst of Ingenuity (2/Day)"
+      },
+      "description": {
+        "es": "Detonante: la esfinge u otra criatura a 9 m o menos hace una prueba de característica o una tirada de salvación. Respuesta: la esfinge suma 2 a la tirada.",
+        "en": "Trigger: The sphinx or another creature within 30 feet makes an ability check or a saving throw. Response: The sphinx adds 2 to the roll."
+      }
+    }
+  ],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.291). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.291). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }

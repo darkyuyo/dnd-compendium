@@ -1,0 +1,111 @@
+{
+  "id": "monster-earth-elemental",
+  "slug": "earth-elemental",
+  "name": {
+    "es": "Elemental de tierra",
+    "en": "Earth Elemental"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 17,
+  "hitPoints": "147 (14d10 + 70)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "9 m, excavar 9 m",
+    "en": "30 ft., Burrow 30 ft."
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 8,
+    "con": 20,
+    "int": 5,
+    "wis": 10,
+    "cha": 5
+  },
+  "vulnerabilities": {
+    "es": "Trueno",
+    "en": "Thunder"
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado, inconsciente, paralizado, petrificado",
+    "en": "Poison; Exhaustion, Paralyzed, Petrified, Poisoned, Unconscious"
+  },
+  "senses": {
+    "es": "Sentir vibraciones 18 m, visión en la oscuridad 18 m; \n Percepción pasiva 10",
+    "en": "Darkvision 60 ft., Tremorsense 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Primordial (terrano)",
+    "en": "Primordial (Terran)"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Deslizarse por la tierra",
+        "en": "Earth Glide"
+      },
+      "description": {
+        "es": "El elemental puede excavar a través de la tierra y la piedra que no sean mágicas ni estén trabajadas. Al hacer esto, no desplaza ni perturba la materia a través de la que se mueve.",
+        "en": "The elemental can burrow through nonmagical, unworked earth and stone. While doing so, the elemental doesn’t disturb the material it moves through."
+      }
+    },
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "El elemental inflige el doble de daño a objetos y estructuras.",
+        "en": "The elemental deals double damage to objects and structures."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El elemental realiza dos ataques con su golpe o su lanzamiento de rocas en cualquier combinación.",
+        "en": "The elemental makes two attacks, using Slam or Rock Launch in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Acierto: 14 (2d8 + 5) de daño contundente.",
+        "en": "Melee Attack Roll: +8, reach 10 ft. Hit: 14 (2d8 + 5) Bludgeoning damage."
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de rocas",
+        "en": "Rock Launch"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +8, alcance 18 m. Acierto: 8 (1d6 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": "Ranged Attack Roll: +8, range 60 ft. Hit: 8 (1d6 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

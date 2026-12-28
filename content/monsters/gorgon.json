@@ -1,0 +1,91 @@
+{
+  "id": "monster-gorgon",
+  "slug": "gorgon",
+  "name": {
+    "es": "Gorgon",
+    "en": "Gorgon"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 19,
+  "hitPoints": "114 (12d10 + 48)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "12 m",
+    "en": "40 ft."
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 11,
+    "con": 18,
+    "int": 2,
+    "wis": 12,
+    "cha": 7
+  },
+  "skills": {
+    "es": "Percepción +7",
+    "en": "Perception +7"
+  },
+  "immunities": {
+    "es": "Cansancio, petrificado",
+    "en": "Exhaustion, Petrified"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 17",
+    "en": "Darkvision 60 ft.; Passive Perception 17"
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Cornada",
+        "en": "Gore"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 18 (2d12 + 5) de daño perforante. Si el objetivo es una criatura Grande o más pequeña y el gorgon recorre al menos 6 m en línea recta hacia ella justo antes de acertarle, tendrá el estado de derribada.",
+        "en": "Melee Attack Roll: +8, reach 5 ft. Hit: 18 (2d12 + 5) Piercing damage. If the target is a Large or smaller creature and the gorgon moved 20+ feet straight toward it immediately before the hit, the target has the Prone condition."
+      }
+    },
+    {
+      "name": {
+        "es": "Aliento petrificador (recarga 5–6)",
+        "en": "Petrifying Breath (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 15, todas las criaturas en un cono de 9 m. Primer fallo: el objetivo tendrá el estado de apresado. Si al final de su siguiente turno sigue apresado, repetirá la tirada de salvación y se librará del efecto si la supera. Segundo fallo: el objetivo tendrá el estado de petrificado en vez del de apresado.",
+        "en": "Constitution Saving Throw: DC 15, each creature in a 30-foot Cone. First Failure: The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. Second Failure: The target has the Petrified condition instead of the Restrained condition."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Arrollar",
+        "en": "Trample"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 16, una criatura a 1,5 m o menos que tenga el estado de derribada. Fallo: 16 (2d10 + 5) de daño contundente. Éxito: la mitad del daño.",
+        "en": "Dexterity Saving Throw: DC 16, one creature within 5 feet that has the Prone condition. Failure: 16 (2d10 + 5) Bludgeoning damage. Success: Half damage."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

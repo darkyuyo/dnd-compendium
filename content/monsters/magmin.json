@@ -1,0 +1,88 @@
+{
+  "id": "monster-magmin",
+  "slug": "magmin",
+  "name": {
+    "es": "Magmin",
+    "en": "Magmin"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Elemental",
+    "en": "Elemental"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "13 (3d6 + 3)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 7,
+    "dex": 15,
+    "con": 12,
+    "int": 8,
+    "wis": 11,
+    "cha": 10
+  },
+  "immunities": {
+    "es": "Fuego",
+    "en": "Fire"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": "Darkvision 60 ft.; Passive Perception 10"
+  },
+  "languages": {
+    "es": "Primordial (ígneo)",
+    "en": "Primordial (Ignan)"
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Explotar al morir",
+        "en": "Death Burst"
+      },
+      "description": {
+        "es": "El magmin explota cuando muere. Tirada de salvación de Destreza: CD 11, todas las criaturas en una emanación de 3 m que se origina en el magmin. Fallo: 7 (2d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": "The magmin explodes when it dies. Dexterity Saving Throw: DC 11, each creature in a 10-foot Emanation originating from the magmin. Failure: 7 (2d6) Fire damage. Success: Half damage."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Toque",
+        "en": "Touch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 7 (2d4 + 2) de daño de fuego. Si el objetivo es una criatura u objeto inflamable que no lleve o vista nadie, empieza a arder.",
+        "en": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Fire damage. If the target is a creature or a flammable object that isn’t being worn or carried, it starts burning."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Iluminación ardiente",
+        "en": "Ignited Illumination"
+      },
+      "description": {
+        "es": "El magmin se prende fuego o extingue sus llamas. Mientras esté ardiendo, emitirá luz brillante en un radio de 3 m y luz tenue 3 m más allá.",
+        "en": "The magmin sets itself ablaze or extinguishes its flames. While ablaze, the magmin sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

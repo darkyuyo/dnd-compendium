@@ -7,7 +7,7 @@
   },
   "size": {
     "es": "Mediano o Pequeño",
-    "en": "Medium"
+    "en": "Medium or Small"
   },
   "type": {
     "es": "Muerto viviente",
@@ -19,36 +19,175 @@
   },
   "armorClass": 20,
   "hitPoints": "199 (21d8 + 105)",
+  "initiative": "+12 (22)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "str": 20,
+    "dex": 11,
+    "con": 20,
+    "int": 12,
+    "wis": 16,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +9",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cansancio, envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, común",
+    "en": ""
   },
   "senses": {
     "es": "Visión en la oscuridad 36 m; Percepción pasiva 13",
-    "en": "Darkvision 120ft.; Passive Perception 13"
-  },
-  "languages": {
-    "es": "Abisal, Común",
-    "en": "Abyssal, Common"
+    "en": ""
   },
   "challengeRating": "17",
   "proficiencyBonus": "+6",
-  "traits": [],
-  "actions": [],
+  "traits": [
+    {
+      "name": {
+        "es": "Comandar muertos vivientes",
+        "en": "Marshal Undead"
+      },
+      "description": {
+        "es": "Los muertos vivientes que elija el caballero de la muerte (salvo él mismo) en una emanación de 18 m que se origina en él tienen ventaja en las tiradas de ataque y de salvación. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Recuperación de muerto viviente",
+        "en": "Undead Restoration"
+      },
+      "description": {
+        "es": "Si el caballero de la muerte es destruido antes de expiar su maldad, obtiene un cuerpo nuevo tras 1d10 días y revive con todos sus puntos de golpe. El nuevo cuerpo aparece en un lugar importante para él.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "El caballero de la muerte puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El caballero de la muerte tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El caballero de la muerte realiza tres ataques de hoja terrorífica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja terrorífica",
+        "en": "Dread Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 1,5 m. Acierto: 12 (2d6 + 5) de daño cortante más 13 (3d8) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orbe de fuego infernal (recarga 5–6)",
+        "en": "Hellfire Orb (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 18, todas las criaturas en una esfera de 6 m de radio centrada en un punto que el caballero de la muerte pueda ver a 36 m o menos. Fallo: 35 (10d6) de daño de fuego más 35 (10d6) de daño necrótico. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El caballero de la muerte lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: orden imperiosa, corcel fantasma\n2/día cada uno: ola destructora (necrótico), disipar magia",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
-  "reactions": [],
-  "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.92). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.92). Stats OCR-extracted; verify vs PDF."
-  },
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": "Parry"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque cuerpo a cuerpo acierta al caballero de la muerte mientras sostiene un arma. Respuesta: el caballero de la muerte suma 6 a su CA contra ese ataque, lo que puede hacer que falle.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el caballero de la muerte puede emplear un uso para llevar a cabo una de las siguientes acciones. El caballero de la muerte recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arremeter",
+        "en": "Lunge"
+      },
+      "description": {
+        "es": "El caballero de la muerte se mueve hasta la mitad de su velocidad y realiza un ataque de hoja terrorífica.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Autoridad terrorífica",
+        "en": "Dread Authority"
+      },
+      "description": {
+        "es": "El caballero de la muerte utiliza su lanzamiento de conjuros para lanzar orden imperiosa. El caballero de la muerte no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Palabra funesta",
+        "en": "Fell Word"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 18, una criatura que el caballero de la muerte pueda ver a 36 m o menos. Fallo: 17 (5d6) de daño necrótico y los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño sufrido. Fallo o éxito: El caballero de la muerte no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
   "source": "mm"
 }

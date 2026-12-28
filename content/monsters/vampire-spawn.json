@@ -1,0 +1,126 @@
+{
+  "id": "monster-vampire-spawn",
+  "slug": "vampire-spawn",
+  "name": {
+    "es": "Engendro vampírico",
+    "en": "Vampire Spawn"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "90 (12d8 + 36)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 16,
+    "con": 16,
+    "int": 11,
+    "wis": 10,
+    "cha": 12
+  },
+  "savingThrows": {
+    "es": "Des +6, Sab +3",
+    "en": "Dex +6, Wis +3"
+  },
+  "skills": {
+    "es": "Percepción +3, Sigilo +6",
+    "en": "Perception +3, Stealth +6"
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": "Necrotic"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": "Darkvision 60 ft.; Passive Perception 13"
+  },
+  "languages": {
+    "es": "Común y otro cualquiera",
+    "en": "Common plus one other language"
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Debilidad vampírica",
+        "en": "Vampire Weakness"
+      },
+      "description": {
+        "es": "El vampiro tiene estas debilidades: Agua corriente. El vampiro sufre 20 de daño de ácido si termina su turno en agua corriente. Estaca en el corazón. El vampiro es destruido si se le clava en el corazón un arma que cause daño perforante mientras tiene el estado de incapacitado. Luz solar. El vampiro sufre 20 de daño radiante si empieza su turno bajo la luz solar. Además, tiene desventaja en las tiradas de ataque y las pruebas de característica hechas bajo la luz del sol. Prohibición. El vampiro no puede entrar en una residencia sin invitación de un habitante.",
+        "en": "The vampire has these weaknesses: Forbiddance. The vampire can’t enter a residence without an invitation from an occupant. Running Water. The vampire takes 20 Acid damage if it ends its turn in running water. Stake to the Heart. The vampire is destroyed if a weapon that deals Piercing damage is driven into the vampire’s heart while the vampire has the Incapacitated condition. Sunlight. The vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks."
+      }
+    },
+    {
+      "name": {
+        "es": "Trepar cual arácnido",
+        "en": "Spider Climb"
+      },
+      "description": {
+        "es": "El vampiro puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.",
+        "en": "The vampire can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El vampiro realiza dos ataques con sus garras y uno de mordisco.",
+        "en": "The vampire makes two Claw attacks and uses Bite."
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 8 (2d4 + 3) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 13 para escapar) por una de las dos garras.",
+        "en": "Melee Attack Roll: +6, reach 5 ft. Hit: 8 (2d4 + 3) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13) from one of two claws."
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 14, una criatura voluntaria a 1,5 m o menos o que tenga los estados de agarrada, apresada o incapacitada. Fallo: 5 (1d4 + 3) de daño perforante más 10 (3d6) de daño necrótico. Los puntos de golpe máximos del objetivo se reducirán en una cantidad igual al daño necrótico recibido y el vampiro recuperará esa misma cantidad de puntos de golpe.",
+        "en": "Constitution Saving Throw: DC 14, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 5 (1d4 + 3) Piercing damage plus 10 (3d6) Necrotic damage. The target’s Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Agilidad de inmortal",
+        "en": "Deathless Agility"
+      },
+      "description": {
+        "es": "El vampiro realiza las acciones de correr o destrabarse.",
+        "en": "The vampire takes the Dash or Disengage action."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

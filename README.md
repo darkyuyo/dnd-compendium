@@ -2,14 +2,15 @@
 
 Compendio privado de referencia para tu mesa de **Dungeons & Dragons** (reglas 2024).
 
-App en **Next.js + TypeScript** con interfaz en **español e inglés**. El contenido sale de tus PDFs del Manual del Jugador y el Manual de Monstruos.
+App en **Next.js + TypeScript** con interfaz en **español e inglés**. El contenido sale de tus PDFs (Manual del Jugador, Manual de Monstruos, Ravenloft y Monstruos del Multiverso) y del SRD 5.2.1.
 
 
 ## Qué incluye
 
 | Sección | Descripción |
 |---------|-------------|
-| Monstruos | Stat blocks con búsqueda y filtro por tipo |
+| Monstruos | Stat blocks con búsqueda y filtro por tipo. Incluye los 503 del Manual de Monstruos |
+| Ravenloft | Resúmenes para el DM: 16 dominios, sus señores oscuros y guías (bastiones, tarokka, crear dominios…) |
 | Conjuros | Listado completo con filtros (nivel, escuela) |
 | Clases | 12 clases con rasgos por nivel |
 | Especies | Atributos y rasgos raciales |
@@ -89,24 +90,25 @@ Si falta un idioma, la UI muestra el otro y marca “Sin traducir”.
 
    ```bash
    npm run extract:phb
-   npm run extract:mm
    ```
 
-   Sale en `raw/phb/` y `raw/mm/` (ignorado por git).
+   Sale en `raw/phb/` (ignorado por git).
 
-3. Parsea a JSON tipado:
+3. Genera el JSON con los scripts de cada libro (ver [`scripts/README.md`](scripts/README.md)) y valida:
 
    ```bash
-   npm run parse:all
    npm run content:validate
    ```
+
+   No uses `npm run parse:all`: es el primer parser y sobrescribe datos ya corregidos.
 
 ### Calidad del parseo
 
 | Fuente | Calidad típica |
 |--------|----------------|
 | PHB (ES) | Buena en conjuros, clases, dotes, especies |
-| MM (EN) | Nombres desde el índice; stats por OCR (revisar fichas importantes contra el PDF) |
+| MM | 330 monstruos del SRD 5.2.1 (texto oficial en español e inglés) y 173 transcritos del libro |
+| Ravenloft | Bestiario transcrito; los dominios y las guías son resúmenes propios, solo en español |
 
 Para merges manuales o validación fina, ver [`scripts/README.md`](scripts/README.md).
 
@@ -118,9 +120,7 @@ Para merges manuales o validación fina, ver [`scripts/README.md`](scripts/READM
 | `npm run build` / `npm start` | Build y servidor de producción |
 | `npm run lint` | ESLint |
 | `npm run extract:phb` | PDF PHB → `raw/phb/` |
-| `npm run extract:mm` | PDF MM → `raw/mm/` |
-| `npm run parse:all` | `raw/` → `content/` |
-| `npm run content:validate` | Valida todo el JSON con Zod |
+| `npm run content:validate` | Valida todo el JSON con Zod y los enlaces de Ravenloft |
 
 ## Estructura útil
 

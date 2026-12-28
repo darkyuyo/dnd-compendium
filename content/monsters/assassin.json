@@ -1,0 +1,120 @@
+{
+  "id": "monster-assassin",
+  "slug": "assassin",
+  "name": {
+    "es": "Asesino",
+    "en": "Assassin"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "97 (15d8 + 30)",
+  "initiative": "+10 (20)",
+  "speed": {
+    "es": "9 m",
+    "en": "30 ft."
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 18,
+    "con": 14,
+    "int": 16,
+    "wis": 11,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Des +7, Int +6",
+    "en": "Dex +7, Int +6"
+  },
+  "skills": {
+    "es": "Acrobacias +7, Percepción +6, Sigilo +10",
+    "en": "Acrobatics +7, Perception +6, Stealth +10"
+  },
+  "resistances": {
+    "es": "Veneno",
+    "en": "Poison"
+  },
+  "gear": {
+    "es": "Armadura de cuero tachonado, ballesta ligera, espada corta",
+    "en": "Light Crossbow, Shortsword, Studded Leather Armor"
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": "Passive Perception 16"
+  },
+  "languages": {
+    "es": "Común, jerga de ladrones",
+    "en": "Common, Thieves’ Cant"
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": "Evasion"
+      },
+      "description": {
+        "es": "Si el asesino sufre un efecto que le permita hacer una tirada de salvación de Destreza para sufrir solo la mitad de daño, no recibe ningún daño si la supera y solo sufre la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": "If the assassin is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the assassin instead takes no damage if it succeeds on the save and only half damage if it fails. It can’t use this trait if it has the Incapacitated condition."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El asesino realiza tres ataques con su espada corta o su ballesta ligera en cualquier combinación.",
+        "en": "The assassin makes three attacks, using Shortsword or Light Crossbow in any combination."
+      }
+    },
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": "Shortsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 7 (1d6 + 4) de daño perforante más 17 (5d6) de daño de veneno y el objetivo tendrá el estado de envenenado hasta el principio del siguiente turno del asesino.",
+        "en": "Melee Attack Roll: +7, reach 5 ft. Hit: 7 (1d6 + 4) Piercing damage plus 17 (5d6) Poison damage, and the target has the Poisoned condition until the start of the assassin’s next turn."
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta ligera",
+        "en": "Light Crossbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 24/96 m. Acierto: 8 (1d8 + 4) de daño perforante más 21 (6d6) de daño de veneno.",
+        "en": "Ranged Attack Roll: +7, range 80/320 ft. Hit: 8 (1d8 + 4) Piercing damage plus 21 (6d6) Poison damage."
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Acción astuta",
+        "en": "Cunning Action"
+      },
+      "description": {
+        "es": "El asesino realiza las acciones de correr, destrabarse o esconderse.",
+        "en": "The assassin takes the Dash, Disengage, or Hide action."
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "mm"
+}

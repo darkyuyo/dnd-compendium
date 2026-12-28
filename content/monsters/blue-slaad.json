@@ -17,37 +17,85 @@
     "es": "Caótico neutral",
     "en": "Chaotic Neutral"
   },
-  "armorClass": 14,
-  "hitPoints": "93 (11d10 + 33)",
+  "armorClass": 15,
+  "hitPoints": "133 (14d10 + 56)",
+  "initiative": "+2 (12)",
   "speed": {
     "es": "9 m",
-    "en": "30 ft."
+    "en": ""
   },
   "abilityScores": {
     "str": 20,
     "dex": 15,
     "con": 18,
-    "int": 10,
-    "wis": 10,
-    "cha": 10
+    "int": 7,
+    "wis": 7,
+    "cha": 9
   },
-  "senses": {
-    "es": "—",
-    "en": "—"
+  "skills": {
+    "es": "Percepción +1",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Ácido, frío, fuego, relámpago, trueno",
+    "en": ""
   },
   "languages": {
-    "es": "—",
-    "en": "—"
+    "es": "Slaad; telepatía 18 m",
+    "en": ""
   },
-  "challengeRating": "?",
-  "traits": [],
-  "actions": [],
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El slaad tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El slaad recupera 10 puntos de golpe al principio de cada uno de sus turnos si tiene al menos 1 punto de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El slaad realiza tres ataques de garra mutadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra mutadora",
+        "en": "Mutating Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Acierto: 12 (2d6 + 5) de daño cortante más 3 (1d6) de daño de veneno. Si el objetivo es un humanoide que no esté maldito por un slaad, sufrirá el siguiente efecto. Tirada de salvación de Constitución: CD 15. Fallo: el objetivo queda maldito. No puede recuperar puntos de golpe, y sus puntos de golpe máximos se reducen 10 (3d6) cada 24 horas y no vuelven a la normalidad al terminar un descanso largo.\nSi la maldición reduce a 0 los puntos de golpe máximos del objetivo, la maldición termina y, en lugar de morir, el objetivo se transforma al instante en un slaad rojo o, si puede lanzar conjuros de nivel 3 o más, en un slaad verde. Solo el conjuro deseo puede revertir esta transformación.",
+        "en": ""
+      }
+    }
+  ],
   "bonusActions": [],
   "reactions": [],
   "legendaryActions": [],
-  "description": {
-    "es": "Del Manual de Monstruos (libro p.285). Estadísticas extraídas por OCR; verificar con el PDF.",
-    "en": "From Monster Manual (book p.285). Stats OCR-extracted; verify vs PDF."
-  },
   "source": "mm"
 }
