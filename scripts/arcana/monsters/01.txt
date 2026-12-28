@@ -1,0 +1,161 @@
+# Archimago abjurador | Abjurer Archmage
+Humanoide (mago) | MS | N
+16 8 36d8+36 | 9 m
+10 16 12 20 15 16 | Con +6, Int +10, Sab +7
+hab: Conocimiento arcano +15, Historia +10, Percepción +7
+inm: psíquico; hechizado (con mente en blanco)
+eq: bastón
+id: común y otros cinco idiomas
+vd: 15
+$ el archimago
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques de estallido arcano.
+Estallido arcano | Arcane Burst: @x +10 1,5 45: {4d10+5 fuerza}.
+Estallido desterrador (recarga 6) | Banishing Blast (Recharge 6): @s Car 18, cada criatura en un cono de 18 m. Fallo: {10d8 fuerza}, y el objetivo tiene el estado de incapacitado y es transportado a un semiplano inofensivo hasta el principio del siguiente turno de $. Entonces reaparece en el espacio que dejó o, si está ocupado, en el espacio sin ocupar más cercano. Éxito: solo la mitad del daño.
+!CONJ Int 18: A voluntad: *Arcane Lock*, *Detect Magic*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Prestidigitation* // 2/día cada uno: *Fireball* (versión de nivel 7), *Nondetection*, *Otiluke's Resilient Sphere* // 1/día cada uno: *Mind Blank* (lanzado antes del combate), *Teleport*
+[B]
+Fortificarse (recarga 4–6) | Fortify (Recharge 4–6): $$ obtiene 40 puntos de golpe temporales.
+Interrupción mágica (2/día) | Magic Disruption (2/Day): $$ lanza *Dispel Magic* o *Globe of Invulnerability* usando la misma aptitud mágica que para su lanzamiento de conjuros.
+[R]
+Contrahechizo (3/día) | Counterspell (3/Day): $$ lanza *Counterspell* %resp
+
+# Archimago conjurador | Conjurer Archmage
+Humanoide (mago) | MS | N
+16 8 41d8+41 | 9 m
+10 16 12 20 15 16 | Con +6, Int +10, Sab +7
+hab: Conocimiento arcano +15, Historia +10, Percepción +7
+eq: cristal
+id: común y otros cinco idiomas
+vd: 15
+$ el archimago
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques de estallido arcano.
+Estallido arcano | Arcane Burst: @x +10 1,5 45: {4d10+5 fuerza}.
+!CONJ Int 18: A voluntad: *Detect Magic*, *Find Familiar*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Prestidigitation*, *Unseen Servant* // 2/día: *Dimension Door* // 1/día cada uno: *Incendiary Cloud*, *Lightning Bolt* (versión de nivel 8), *Plane Shift*, *Teleport*
+[B]
+Transposición benigna (3/día) | Benign Transposition (3/Day): $$ se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver. Si elige un espacio dentro de ese alcance ocupado por una criatura voluntaria, ambos se teletransportan e intercambian el sitio.
+[R]
+Magia protectora (3/día) | Protective Magic (3/Day): $$ lanza *Counterspell* o *Shield* %resp
+
+# Archimago adivino | Diviner Archmage
+Humanoide (mago) | MS | N
+16 8 32d8+32 | 9 m
+10 16 12 20 15 16 | Con +6, Int +10, Sab +7
+hab: Conocimiento arcano +15, Historia +10, Investigación +10, Percepción +7, Perspicacia +7
+eq: bastón
+id: todos
+vd: 15
+$ el archimago
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques de estallido arcano. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros para lanzar *Mind Spike* (versión de nivel 4).
+Estallido arcano | Arcane Burst: @x +10 1,5 45: {3d12+5 fuerza}.
+!CONJ Int 18: A voluntad: *Detect Magic*, *Detect Thoughts*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Mind Spike* (versión de nivel 4), *Prestidigitation* // 2/día cada uno: *Scrying*, *Sending* // 1/día cada uno: *Foresight* (lanzado antes del combate), *Telepathy*
+[R]
+Magia protectora (3/día) | Protective Magic (3/Day): $$ lanza *Counterspell* o *Shield* %resp
+
+# Archimago encantador | Enchanter Archmage
+Humanoide (mago) | MS | N
+16 8 39d8+39 | 9 m
+10 16 12 20 15 16 | Con +6, Int +10, Sab +7
+hab: Conocimiento arcano +15, Historia +10, Percepción +7, Persuasión +13
+eq: bastón
+id: común y otros cinco idiomas
+vd: 15
+$ el archimago
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques de estallido arcano.
+Estallido arcano | Arcane Burst: @x +10 1,5 45: {3d10+5 fuerza}.
+!CONJ Int 18: A voluntad: *Detect Magic*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Prestidigitation* // 2/día cada uno: *Fireball* (versión de nivel 7), *Geas*, *Modify Memory*
+[B]
+Dominar persona (1/día) | Dominate Person (1/Day): $$ lanza *Dominate Person* usando la misma aptitud mágica que para su lanzamiento de conjuros.
+Magia taimada (2/día) | Duplicitous Magic (2/Day): $$ lanza *Charm Person*, *Hold Person* o *Sleep* usando la misma aptitud mágica que para su lanzamiento de conjuros.
+[R]
+Magia protectora (3/día) | Protective Magic (3/Day): $$ lanza *Counterspell* o *Shield* %resp
+
+# Archimago evocador | Evoker Archmage
+Humanoide (mago) | MS | N
+16 8 39d8+39 | 9 m, volar 9 m
+10 16 12 20 15 16 | Con +6, Int +10, Sab +7
+hab: Conocimiento arcano +15, Historia +10, Intimidación +8, Percepción +7
+eq: orbe
+id: común y otros cinco idiomas
+vd: 15
+$ el archimago
+[T]
+Escultor de evocaciones | Evocation Sculptor: Cuando $ lanza un conjuro que crea un área de efecto, puede elegirse a sí mismo y hasta a otras cinco criaturas que pueda ver. Las elegidas superan automáticamente la tirada de salvación contra el conjuro y no reciben daño si con ello sufrirían la mitad.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques de estallido arcano. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros para lanzar *Shatter*.
+Estallido arcano | Arcane Burst: @x +10 1,5 45: {4d10+5 fuerza}.
+Descarga de evocaciones (recarga 5–6) | Evocation Barrage (Recharge 5–6): $$ lanza dos veces *Fireball*, *Ice Storm* o *Lightning Bolt*, en cualquier combinación, usando la misma aptitud mágica que para su lanzamiento de conjuros.
+!CONJ Int 18: A voluntad: *Detect Magic*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Prestidigitation*, *Shatter* (versión de nivel 3)
+[R]
+Magia protectora (3/día) | Protective Magic (3/Day): $$ lanza *Counterspell* o *Shield* %resp
+
+# Archimago ilusionista | Illusionist Archmage
+Humanoide (mago) | MS | N
+16 8 40d8+40 | 9 m
+10 16 12 20 15 16 | Con +6, Int +10, Sab +7
+hab: Conocimiento arcano +15, Engaño +8, Percepción +7, Sigilo +8
+eq: vara
+id: común y otros cinco idiomas
+vd: 15
+$ el archimago
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques de estallido arcano.
+Estallido arcano | Arcane Burst: @x +10 1,5 45: {3d10+5 fuerza}.
+!CONJ Int 18: A voluntad: *Detect Magic*, *Disguise Self*, *Invisibility*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Minor Illusion*, *Prestidigitation* // 2/día cada uno: *Creation*, *Major Image*, *Nystul's Magic Aura*, *Seeming* // 1/día cada uno: *Mirage Arcane*, *Weird*
+[B]
+Conjuros embaucadores (2/día) | Beguiling Spells (2/Day): $$ lanza *Hypnotic Pattern* o *Mirror Image* usando la misma aptitud mágica que para su lanzamiento de conjuros.
+[R]
+Magia protectora (3/día) | Protective Magic (3/Day): $$ lanza *Counterspell* o *Shield* %resp
+
+# Archimago nigromante | Necromancer Archmage
+Humanoide (mago) | MS | N
+16 8 41d8+41 | 9 m
+10 16 12 20 15 16 | Con +6, Int +10, Sab +7
+hab: Conocimiento arcano +15, Historia +10, Intimidación +8, Percepción +7
+res: necrótico
+eq: cristal
+id: común y otros cinco idiomas
+vd: 15
+$ el archimago
+[T]
+Comandar a los no muertos | Marshal Undead: Los muertos vivientes que $ elija en una emanación de 18 m que se origina en él tienen ventaja en las tiradas de ataque y de salvación, salvo que $ tenga el estado de incapacitado.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques de estallido arcano. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros para lanzar *Blight*.
+Estallido arcano | Arcane Burst: @x +10 1,5 45: {3d10+5 fuerza}.
+!CONJ Int 18: A voluntad: *Blight*, *Detect Magic*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Prestidigitation*, *Speak with Dead* // 1/día cada uno: *Circle of Death* (versión de nivel 7), *Create Undead*
+[R]
+Magia protectora (3/día) | Protective Magic (3/Day): $$ lanza *Counterspell* o *Shield* %resp
+
+# Archimago transmutador | Transmuter Archmage
+Humanoide (mago) | MS | N
+16 8 40d8+40 | 12 m, volar 9 m
+10 16 12 20 15 16 | Con +6, Int +10, Sab +7
+hab: Conocimiento arcano +15, Historia +10, Percepción +7
+eq: bastón
+id: común y otros cinco idiomas
+vd: 15
+$ el archimago
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza cuatro ataques de estallido arcano.
+Estallido arcano | Arcane Burst: @x +10 1,5 45: {4d10+5 fuerza}.
+!CONJ Int 18: A voluntad: *Alter Self*, *Detect Magic*, *Knock*, *Mage Armor* (incluida en la CA), *Mage Hand*, *Polymorph*, *Prestidigitation* // 2/día: *Gaseous Form* // 1/día: *Reverse Gravity*
+[B]
+Ralentizar (2/día) | Slow (2/Day): $$ lanza *Slow* usando la misma aptitud mágica que para su lanzamiento de conjuros.
+[R]
+Magia protectora (3/día) | Protective Magic (3/Day): $$ lanza *Counterspell* o *Shield* %resp

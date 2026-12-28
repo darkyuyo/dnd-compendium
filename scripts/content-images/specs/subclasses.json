@@ -58,5 +58,13 @@
   {"slug": "armero", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 22, "width": 700, "box": [0.118, 0.037, 0.41, 0.49]},
   {"slug": "artillero", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 24, "width": 700, "box": [0.655, 0.037, 0.95, 0.5]},
   {"slug": "herrero-de-batalla", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 25, "width": 700, "box": [0.13, 0.235, 0.398, 0.685]},
-  {"slug": "cartografo", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 27, "width": 700, "box": [0.118, 0.037, 0.41, 0.51]}
+  {"slug": "cartografo", "pdf": "D:/Descargas/Eberron Forge of the Artificer Wizard-of-the-CoastDnDB-PrintOCR.pdf", "page": 27, "width": 700, "box": [0.118, 0.037, 0.41, 0.51]},
+  {"slug": "dominio-de-lo-arcano", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 12, "box": [0.087, 0.305, 0.44, 0.809], "width": 900},
+  {"slug": "arquero-arcano", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 13, "box": [0.56, 0.322, 0.913, 0.874], "width": 900},
+  {"slug": "guerrero-de-las-artes-misticas", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 16, "box": [0.313, 0.034, 0.675, 0.573], "width": 900},
+  {"slug": "patron-vestigio", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 18, "box": [0.553, 0.034, 0.91, 0.602], "width": 900},
+  {"slug": "conjurador", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 20, "box": [0.561, 0.034, 0.91, 0.675], "width": 900},
+  {"slug": "encantador", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 21, "box": [0.092, 0.08, 0.449, 0.715], "width": 900},
+  {"slug": "nigromante", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 22, "box": [0.092, 0.167, 0.449, 0.748], "width": 900},
+  {"slug": "transmutador", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 24, "box": [0.553, 0.034, 0.91, 0.651], "width": 900}
 ]

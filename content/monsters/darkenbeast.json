@@ -1,0 +1,116 @@
+{
+  "id": "monster-darkenbeast",
+  "slug": "darkenbeast",
+  "name": {
+    "es": "Bestia oscurecida",
+    "en": "Darkenbeast"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 15,
+  "hitPoints": "60 (8d8 + 24)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "6 m, volar 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 14,
+    "con": 16,
+    "int": 5,
+    "wis": 10,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Fue +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +2, Sigilo +4",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Impronta de conjuro",
+        "en": "Spell Imprint"
+      },
+      "description": {
+        "es": "Al crear a la bestia oscurecida, su creador puede lanzar un conjuro de nivel 5 o inferior cuyo tiempo de lanzamiento sea una acción. No tiene efecto, pero queda guardado en ella. Mientras esté a 9 m o menos de la bestia oscurecida, el creador puede lanzar ese conjuro sin componentes y con su propia aptitud mágica. El efecto se origina en la bestia oscurecida, como si fuera quien lo lanza, y justo después muere en un destello de llamas moradas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sensibilidad a la luz solar",
+        "en": "Sunlight Sensitivity"
+      },
+      "description": {
+        "es": "Bajo la luz del sol, la bestia oscurecida tiene desventaja en las pruebas de característica y las tiradas de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La bestia oscurecida realiza tres ataques de desgarrar.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Desgarrar",
+        "en": "Rend"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 12 (2d8 + 3) de daño cortante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Acechador de las sombras",
+        "en": "Shadow Stalker"
+      },
+      "description": {
+        "es": "Mientras esté en luz tenue u oscuridad, la bestia oscurecida realiza la acción de destrabarse o de esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "arcana"
+}

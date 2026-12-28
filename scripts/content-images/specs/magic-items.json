@@ -244,5 +244,15 @@
   {"slug": "arma-1-2-o-3", "pdf": "D:/Descargas/Guia del Dungeon Mater (Ingles-DnDBeyond).pdf", "page": 392, "box": [0.194, 0.5517, 0.5351, 0.6803], "plate": [0.194, 0.516, 0.807, 0.819]},
   {"slug": "abanico-del-viento", "pdf": "D:/Descargas/Guia del Dungeon Mater (Ingles-DnDBeyond).pdf", "page": 392, "box": [0.2352, 0.6268, 0.4461, 0.7732], "plate": [0.194, 0.516, 0.807, 0.819]},
   {"slug": "botas-aladas", "pdf": "D:/Descargas/Guia del Dungeon Mater (Ingles-DnDBeyond).pdf", "page": 392, "box": [0.3983, 0.6688, 0.6505, 0.819], "plate": [0.194, 0.516, 0.807, 0.819], "seeds": [[0.5071, 0.6777, 0.5895, 0.8114]]},
-  {"slug": "alas-de-vuelo", "pdf": "D:/Descargas/Guia del Dungeon Mater (Ingles-DnDBeyond).pdf", "page": 392, "box": [0.5005, 0.516, 0.807, 0.7694], "plate": [0.194, 0.516, 0.807, 0.819]}
+  {"slug": "alas-de-vuelo", "pdf": "D:/Descargas/Guia del Dungeon Mater (Ingles-DnDBeyond).pdf", "page": 392, "box": [0.5005, 0.516, 0.807, 0.7694], "plate": [0.194, 0.516, 0.807, 0.819]},
+  {"slug": "amuleto-de-sangre", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 127, "box": [0.354, 0.034, 0.648, 0.327], "width": 900},
+  {"slug": "toldo-del-conjurador", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 127, "box": [0.144, 0.551, 0.858, 0.885], "width": 900},
+  {"slug": "misiva-hechizada", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 129, "box": [0.087, 0.268, 0.44, 0.902], "width": 900},
+  {"slug": "collar-del-familiar-bestial", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 131, "box": [0.144, 0.294, 0.858, 0.621], "width": 900},
+  {"slug": "diadema-del-guardasecretos", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 133, "box": [0.327, 0.336, 0.684, 0.534], "width": 900},
+  {"slug": "pantografo-universal", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 135, "box": [0.316, 0.034, 0.673, 0.331], "width": 900},
+  {"slug": "varita-de-frescura", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 135, "box": [0.312, 0.587, 0.69, 0.903], "width": 900},
+  {"slug": "vara-en-flor", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 138, "box": [0.327, 0.034, 0.684, 0.35], "width": 900},
+  {"slug": "baston-de-calaveras", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 139, "box": [0.318, 0.192, 0.671, 0.498], "width": 900},
+  {"slug": "arma-batida-por-las-olas", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 140, "box": [0.144, 0.05, 0.858, 0.444], "width": 900}
 ]

@@ -1,0 +1,75 @@
+{
+  "id": "subclass-dominio-de-lo-arcano",
+  "slug": "dominio-de-lo-arcano",
+  "name": {
+    "es": "Dominio de lo Arcano",
+    "en": "Arcana Domain"
+  },
+  "classSlug": "clerigo",
+  "className": {
+    "es": "Clérigo",
+    "en": "Cleric"
+  },
+  "description": {
+    "es": "Amplifica tu poder mágico.\n\nLa magia recorre el multiverso y alimenta tanto la destrucción como la creación. Los clérigos de este dominio no ven el saber mágico como una vía para el beneficio propio, sino como un don que deben compartir. Sus dioses conocen los secretos de la magia y suelen estar ligados al conocimiento, el secreto o el poder.",
+    "en": "Amplify your magical power"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del dominio de lo arcano",
+        "en": "Arcana Domain Spells"
+      },
+      "description": {
+        "es": "Al alcanzar cada nivel de clérigo de la lista, a partir de entonces siempre tienes preparados esos conjuros:\n\n• Nivel 3: Detectar magia, Proyectil mágico, Arma mágica, Aura mágica de Nystul\n• Nivel 5: Contrahechizo, Disipar magia\n• Nivel 7: Ojo arcano, Cofre oculto de Leomund\n• Nivel 9: Mano de Bigby, Círculo de teletransportación",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Modificar magia",
+        "en": "Modify Magic"
+      },
+      "description": {
+        "es": "Cuando lances un conjuro, puedes gastar un uso de Canalizar divinidad para alterarlo de una de estas formas, sin emplear ninguna acción.\n\nConjuro fortificante. Un objetivo del conjuro obtiene 2d8 más tu nivel de clérigo puntos de golpe temporales.\n\nConjuro tenaz. Si el conjuro obliga a hacer una tirada de salvación y una criatura que puedas ver la supera, tira 1d6 y réstalo a la primera tirada de salvación de ese objetivo contra el efecto del conjuro.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Estudiante de lo arcano",
+        "en": "Student of Arcana"
+      },
+      "description": {
+        "es": "Saber mágico. Obtienes competencia en Conocimiento arcano o en una habilidad a tu elección de las disponibles para un clérigo de nivel 1.\n\nTrucos. Aprendes dos trucos de mago a tu elección. Cada vez que subas un nivel de clérigo, puedes cambiar uno de ellos por otro truco de mago.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Recuperación disipadora",
+        "en": "Dispelling Recovery"
+      },
+      "description": {
+        "es": "Justo después de lanzar con un espacio de conjuro un conjuro que devuelva puntos de golpe a una criatura o ponga fin a un estado, puedes lanzar disipar magia como parte de esa misma acción, acción adicional o reacción, sin gastar un espacio.\n\nNo puedes repetirlo hasta que finalices un descanso corto o largo. También recuperas el uso si gastas uno de Canalizar divinidad (no requiere acción).",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Maestría mágica",
+        "en": "Magical Mastery"
+      },
+      "description": {
+        "es": "Aprendes cuatro conjuros de mago, uno de cada nivel del 6 al 9, y a partir de entonces siempre los tienes preparados. Cada vez que subas un nivel de clérigo, puedes cambiar uno por otro conjuro de mago del mismo nivel.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

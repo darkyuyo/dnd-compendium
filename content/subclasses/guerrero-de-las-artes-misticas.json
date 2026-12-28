@@ -1,0 +1,75 @@
+{
+  "id": "subclass-guerrero-de-las-artes-misticas",
+  "slug": "guerrero-de-las-artes-misticas",
+  "name": {
+    "es": "Guerrero de las Artes Místicas",
+    "en": "Warrior of the Mystic Arts"
+  },
+  "classSlug": "monje",
+  "className": {
+    "es": "Monje",
+    "en": "Monk"
+  },
+  "description": {
+    "es": "Entrelaza las artes marciales y las místicas.\n\nEstos monjes complementan su destreza marcial con la magia y usan su concentración mística para potenciar tanto sus conjuros como su cuerpo.",
+    "en": "Weave martial and mystic arts"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Has aprendido a lanzar conjuros de hechicero.\n\nTrucos. Conoces dos trucos de hechicero; se recomiendan guardia de cuchillas y tronar. Cada vez que subas un nivel de monje, puedes cambiar uno por otro. Aprendes uno más en el nivel 10.\n\nConjuros preparados y espacios. Empiezas con tres conjuros de hechicero de nivel 1; se recomiendan salto, proyectil mágico y escudo. La cantidad aumenta según la tabla, y deben ser de un nivel para el que tengas espacios. Recuperas los espacios gastados tras finalizar un descanso largo. Cada vez que subas un nivel de monje, puedes cambiar un conjuro de tu lista por otro.\n\nAptitud mágica. Sabiduría es tu aptitud mágica para estos conjuros, y puedes usar un canalizador arcano.\n\nMulticlase. Si tienes Lanzamiento de conjuros por más de una clase, suma un tercio de tus niveles de monje (redondeando hacia abajo) para calcular tus espacios.\n\nProgresión del guerrero de las artes místicas\n\n• Nivel 3 — 3 conjuros preparados; espacios de nivel 1 en adelante: 2\n• Nivel 4 — 4 conjuros preparados; espacios de nivel 1 en adelante: 3\n• Nivel 5 — 4 conjuros preparados; espacios de nivel 1 en adelante: 3\n• Nivel 6 — 4 conjuros preparados; espacios de nivel 1 en adelante: 3\n• Nivel 7 — 5 conjuros preparados; espacios de nivel 1 en adelante: 4/2\n• Nivel 8 — 6 conjuros preparados; espacios de nivel 1 en adelante: 4/2\n• Nivel 9 — 6 conjuros preparados; espacios de nivel 1 en adelante: 4/2\n• Nivel 10 — 7 conjuros preparados; espacios de nivel 1 en adelante: 4/3\n• Nivel 11 — 8 conjuros preparados; espacios de nivel 1 en adelante: 4/3\n• Nivel 12 — 8 conjuros preparados; espacios de nivel 1 en adelante: 4/3\n• Nivel 13 — 9 conjuros preparados; espacios de nivel 1 en adelante: 4/3/2\n• Nivel 14 — 10 conjuros preparados; espacios de nivel 1 en adelante: 4/3/2\n• Nivel 15 — 10 conjuros preparados; espacios de nivel 1 en adelante: 4/3/2\n• Nivel 16 — 11 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3\n• Nivel 17 — 11 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3\n• Nivel 18 — 11 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3\n• Nivel 19 — 12 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3/1\n• Nivel 20 — 13 conjuros preparados; espacios de nivel 1 en adelante: 4/3/3/1",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Estilo de combate místico",
+        "en": "Mystic Fighting Style"
+      },
+      "description": {
+        "es": "Cuando realices la acción de atacar en tu turno, puedes sustituir un ataque sin armas por el lanzamiento de uno de tus trucos de hechicero cuyo tiempo de lanzamiento sea una acción.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Concentración mística",
+        "en": "Mystic Focus"
+      },
+      "description": {
+        "es": "De espacios a puntos de concentración. Puedes gastar un espacio de conjuro para recuperar tantos puntos de concentración como su nivel (no requiere acción).\n\nDe puntos de concentración a espacios. Cuando finalices un descanso corto o uses Metabolismo asombroso, puedes gastar puntos de concentración para recuperar un espacio de conjuro gastado, de nivel 4 como máximo:\n\n• Espacio de nivel 1: 2 puntos (nivel 6 de monje o más)\n• Espacio de nivel 2: 3 puntos (nivel 7 de monje o más)\n• Espacio de nivel 3: 5 puntos (nivel 13 de monje o más)\n• Espacio de nivel 4: 6 puntos (nivel 19 de monje o más)",
+        "en": ""
+      }
+    },
+    {
+      "level": 11,
+      "name": {
+        "es": "Golpe concentrado",
+        "en": "Focused Strike"
+      },
+      "description": {
+        "es": "Cuando uses Golpe aturdidor, supere o falle el objetivo la tirada de salvación, tendrá desventaja en las tiradas de salvación contra tus conjuros hasta el principio de tu siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 17,
+      "name": {
+        "es": "Estilo de combate místico mejorado",
+        "en": "Improved Mystic Fighting Style"
+      },
+      "description": {
+        "es": "Cuando uses Ráfaga de golpes, puedes sustituir dos de los ataques sin armas por el lanzamiento de uno de tus conjuros de hechicero de nivel 1 o 2 cuyo tiempo de lanzamiento sea una acción. Lo lanzas como parte de la misma acción adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

@@ -44,6 +44,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-abono-perenne",
+    "slug": "abono-perenne",
+    "name": {
+      "es": "Abono perenne",
+      "en": "Evergreen Fertilizer"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, común",
+      "en": "Wondrous Item, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Un polvo de olor penetrante. Esparcido en la tierra alrededor de una planta no mágica, la mantiene sana durante los 365 días siguientes.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-aceite-de-afilado",
     "slug": "aceite-de-afilado",
     "name": {
@@ -132,6 +154,28 @@
     "source": "eberron"
   },
   {
+    "id": "magic-aguja-del-nombrador",
+    "slug": "aguja-del-nombrador",
+    "name": {
+      "es": "Aguja del nombrador",
+      "en": "Namer's Needle"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (daga), rara",
+      "en": "Weapon (Dagger), Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Tienes un bonificador de +1 a las tiradas de ataque y de daño con esta arma.\n\n• Identificar objetivo — cuando aciertes a una criatura, puedes obligarla a hacer una tirada de salvación de Sabiduría CD 15. Si la falla, dice o signa su nombre con toda claridad. Si la supera, es inmune a este efecto durante 24 horas. La supera automáticamente si no puede hablar ni signar ningún idioma.\n\n• Objetivo nombrado — cuando aciertes a una criatura, puedes decir o signar su nombre con claridad para convertir el acierto en un crítico. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-agujero-portatil",
     "slug": "agujero-portatil",
     "name": {
@@ -196,6 +240,28 @@
       "en": "You can make this carpet hover and fly by taking a Magic action and using the carpet’s command word. It moves according to your directions if you are within 30 feet of it.\n\nFour sizes of Carpet of Flying exist. The GM chooses the size of a given carpet or determines it randomly by rolling on the following table. A carpet can carry up to twice the weight shown on the table, but its Fly Speed is halved if it carries more than its normal capacity.\n\n• 01–20 — Size: 3 ft. × 5 ft.; Capacity: 200 lb.; Fly Speed: 80 feet\n\n• 21–55 — Size: 4 ft. × 6 ft.; Capacity: 400 lb.; Fly Speed: 60 feet\n\n• 56–80 — Size: 5 ft. × 7 ft.; Capacity: 600 lb.; Fly Speed: 40 feet\n\n• 81–00 — Size: 6 ft. × 9 ft.; Capacity: 800 lb.; Fly Speed: 30 feet"
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-alianzas-de-los-companeros",
+    "slug": "alianzas-de-los-companeros",
+    "name": {
+      "es": "Alianzas de los compañeros",
+      "en": "Boon Companions' Bands"
+    },
+    "category": "ring",
+    "type": {
+      "es": "Anillo, infrecuente",
+      "en": "Ring, Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Son una pareja de anillos con grabados a juego. Si llevas uno y lanzas un conjuro o usas un rasgo que obligue a otras criaturas de su zona a hacer una tirada de salvación, puedes proteger a quien lleve el otro si está en esa zona. Supera automáticamente la salvación y, si con ello recibiría la mitad del daño, no recibe ninguno.\n\nDespués, ninguno de los dos anillos puede volver a usarse hasta el siguiente amanecer. Si uno se destruye, el otro se deshace en polvo.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-aljaba-eficiente",
@@ -307,6 +373,28 @@
       "en": "Your Constitution is 19 while you wear this amulet. It has no effect on you if your Constitution is 19 or higher without it."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-amuleto-de-sangre",
+    "slug": "amuleto-de-sangre",
+    "name": {
+      "es": "Amuleto de sangre",
+      "en": "Blood Amulet"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro (requiere sintonización)",
+      "en": "Wondrous Item, Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un delicado amuleto con forma de corazón diminuto que late, atravesado por púas. Tiene 3 cargas y recupera 1d3 cada día al amanecer.\n\nCuando causes daño a una criatura, puedes gastar 1 carga para causarle 2d10 de daño necrótico adicional y obligarla a hacer una tirada de salvación de Constitución CD 15. Si la falla, sufre 1 nivel de cansancio.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-amuleto-mecanico",
@@ -439,6 +527,50 @@
       "en": "Each Ring of Elemental Command is linked to one of the four Elemental Planes. The GM chooses or randomly determines the linked plane. For example, a Ring of Elemental Command (air) is linked to the Elemental Plane of Air.\n\nEvery Ring of Elemental Command has the following two properties:\n\nElemental Bane. While wearing the ring, you have Advantage on attack rolls against Elementals and they have Disadvantage on attack rolls against you.\n\nElemental Compulsion. While wearing the ring, you can take a Magic action to try to compel an Elemental you see within 60 feet of yourself. The Elemental makes a DC 18 Wisdom saving throw. On a failed save, the Elemental has the Charmed condition until the start your next turn, and you determine what it does with its move and action on its next turn.\n\nElemental Focus. While wearing the ring, you benefit from additional properties corresponding to the ring’s linked Elemental Plane:\n\nAir. You know Auran, you have Resistance to Lightning damage, and you have a Fly Speed equal to your Speed and can hover.\n\nEarth. You know Terran, and you have Resistance to Acid damage. Terrain composed of rubble, rocks, or dirt isn’t Difficult Terrain for you. In addition, you can move through solid earth or rock as if those areas were Difficult Terrain without disturbing the matter through which you pass. If you end your turn in solid earth or rock, you are shunted out to the nearest unoccupied space you last occupied.\n\nFire. You know Ignan, and you have Immunity to Fire damage.\n\nWater. You know Aquan, you gain a Swim Speed of 60 feet, and you can breathe underwater.\n\nSpellcasting. The ring has 5 charges and regains 1d4 + 1 expended charges daily at dawn. While wearing the ring, you can cast a spell from it. Choose the spell from the list of available spells based on the Elemental Plane the ring is linked to, as shown in the following table. The table indicates how many charges you must expend to cast the spell, which has a save DC of 18.\n\n• Air — Chain Lightning (3 charges), Feather Fall (0 charges), Gust of Wind (2 charges), Wind Wall (1 charge)\n\n• Earth — Earthquake (5 charges), Stone Shape (2 charges), Stoneskin (3 charges), Wall of Stone (3 charges)\n\n• Fire — Burning Hands (1 charge), Fireball (2 charges), Fire Storm (4 charges), Wall of Fire (3 charges)\n\n• Water — Create or Destroy Water (1 charge), Ice Storm (2 charges), Tsunami (5 charges), Wall of Ice (3 charges), Water Walk (2 charges)"
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-anillo-de-componentes",
+    "slug": "anillo-de-componentes",
+    "name": {
+      "es": "Anillo de componentes",
+      "en": "Spell Component Ring"
+    },
+    "category": "ring",
+    "type": {
+      "es": "Anillo, común",
+      "en": "Ring, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Un anillo de acero con un discreto compartimento con inscripciones místicas. Con una acción de magia eliges un conjuro que tengas preparado y guardas en él su componente material, que no puede tener un coste ni consumirse.\n\nMientras lleves el anillo, no necesitas una mano libre para acceder a ese componente al lanzar el conjuro. Solo puede guardar los de un conjuro a la vez.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "magic-anillo-de-concentracion-ferrea",
+    "slug": "anillo-de-concentracion-ferrea",
+    "name": {
+      "es": "Anillo de concentración férrea",
+      "en": "Ring of Dedicated Focus"
+    },
+    "category": "ring",
+    "type": {
+      "es": "Anillo, infrecuente (requiere sintonización)",
+      "en": "Ring, Uncommon (Requires Attunement)"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "La púa mágica de este anillo te ayuda a centrarte. Cuando falles una tirada de salvación de Constitución para mantener la concentración, puedes gastar y tirar hasta dos de tus dados de golpe y sumar el total a la salvación, lo que podría convertirla en un éxito.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-anillo-de-escudo-mental",
@@ -1038,6 +1170,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-arma-batida-por-las-olas",
+    "slug": "arma-batida-por-las-olas",
+    "name": {
+      "es": "Arma batida por las olas",
+      "en": "Wave-Swept Weapon"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (cimitarra, espada corta, espada larga, espadón o estoque), rareza variable (requiere sintonización)",
+      "en": "Weapon (Greatsword, Longsword, Rapier, Scimitar, or Shortsword), Rarity Varies (Requires Attunement)"
+    },
+    "rarity": [
+      "varies"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un arma llena de motivos oceánicos, de las olas grabadas en la hoja a los monstruos marinos bordados en la empuñadura. Es un objeto evolutivo: al aumentar de rareza conserva las propiedades anteriores y gana las nuevas; el bonificador más alto sustituye al anterior.\n\n• Con percebes (infrecuente) — tienes un bonificador de +1 a las tiradas de ataque y de daño con ella. Mientras la sostengas, con una acción de magia tocas hasta 4 litros de líquido y los conviertes en salmuera.\n\n• Acuática (rara) — el bonificador es de +2. La hoja emite luz brillante en un radio de 1,5 m y luz tenue 1,5 m más allá. Mientras la sostengas, respiras bajo el agua y tienes una velocidad nadando de 9 m.\n\n• Ascendente (muy rara) — el bonificador es de +3. Mientras la sostengas, tienes una velocidad volando de 9 m, impulsado por una brisa salada.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-arma-con-conjuro",
     "slug": "arma-con-conjuro",
     "name": {
@@ -1480,6 +1634,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-armadura-tramontana",
+    "slug": "armadura-tramontana",
+    "name": {
+      "es": "Armadura tramontana",
+      "en": "Tramontane Armor"
+    },
+    "category": "armor",
+    "type": {
+      "es": "Armadura (cualquiera ligera o media), muy rara (requiere sintonización)",
+      "en": "Armor (Any Light or Medium), Very Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Tienes un bonificador de +1 a la CA mientras la lleves. Está encantada para parecer la túnica de un erudito o de un sacerdote.\n\n• Caminante de montaña — el terreno difícil formado por nieve, hielo, escombros o maleza no te cuesta movimiento adicional.\n\n• Zarcillos apresadores — con una acción de magia la activas durante 1 minuto, o hasta que uses otra para desactivarla, y sus bordes se alargan como cintas. Mientras tanto, puedes usar una acción adicional para obligar a cada criatura que elijas en una emanación de 6 m a hacer una tirada de salvación de Fuerza CD 15. Si la falla, queda agarrada (CD 15 para escapar) y la arrastras hasta 6 m en línea recta hacia ti. No puedes volver a activarla hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-babuchas-de-trepar-cual-aracnido",
     "slug": "babuchas-de-trepar-cual-aracnido",
     "name": {
@@ -1636,6 +1812,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-baston-de-calaveras",
+    "slug": "baston-de-calaveras",
+    "name": {
+      "es": "Bastón de calaveras",
+      "en": "Staff of Skulls"
+    },
+    "category": "staff",
+    "type": {
+      "es": "Bastón, rareza variable (requiere sintonización por parte de un lanzador de conjuros)",
+      "en": "Staff, Rarity Varies (Requires Attunement by a Spellcaster)"
+    },
+    "rarity": [
+      "varies"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un bastón de huesos pulidos y entrelazados, con runas talladas. Es un objeto evolutivo: al aumentar de rareza conserva las propiedades anteriores y gana las nuevas.\n\n• Ominoso (infrecuente) — lo corona una calavera. Mientras lo sostengas, puedes lanzar toque helado con tu bonificador de ataque de conjuro y tienes ventaja en las pruebas de Carisma (Intimidación). Las cuencas brillan con un verde inquietante que da luz tenue en un radio de 1,5 m.\n\n• Castañeteante (raro) — lo coronan varias calaveras unidas. Cuando una criatura que puedas ver a 9 m o menos haga una tirada de ataque, puedes usar una reacción para imponerle desventaja mientras las calaveras castañetean los dientes.\n\n• Pulverizador (muy raro) — es todo de calaveras. Mientras lo sostengas, puedes usar una acción de magia para señalar a un humanoide que puedas ver, que hace una tirada de salvación de Constitución CD 17. Si la falla, recibe 10d8 de daño necrótico y queda derribado; si la supera, solo la mitad del daño. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-baston-de-cantos-de-ave",
     "slug": "baston-de-cantos-de-ave",
     "name": {
@@ -1678,6 +1876,28 @@
       "en": "This staff has 10 charges. While holding the staff, you can cast one of the spells on the following table from it, using your spellcasting ability modifier. The table indicates how many charges you must expend to cast the spell.\n\n• Cure Wounds — 1 charge per spell level (maximum 4 for a level 4 spell)\n\n• Lesser Restoration — 2\n\n• Mass Cure Wounds — 5\n\nRegaining Charges. The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff vanishes in a flash of light, lost forever."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-baston-de-diamante",
+    "slug": "baston-de-diamante",
+    "name": {
+      "es": "Bastón de diamante",
+      "en": "Diamond Staff"
+    },
+    "category": "staff",
+    "type": {
+      "es": "Bastón, legendario (requiere sintonización por parte de un brujo, hechicero o mago)",
+      "en": "Staff, Legendary (Requires Attunement by a Sorcerer, Warlock, or Wizard)"
+    },
+    "rarity": [
+      "legendary"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un cetro de 1,8 m tallado en un único cristal enorme, rematado por una esfera transparente perfecta. Tiene 20 cargas y puede empuñarse como un bastón mágico con un bonificador de +3 a las tiradas de ataque y de daño.\n\n• Adepto — mientras lo sostengas, tienes ventaja en las pruebas de Inteligencia (Conocimiento arcano).\n\n• Luz deslumbrante (1 carga) — con una palabra de mando emite luz brillante en un radio de 12 m y luz tenue 12 m más allá, durante 1 minuto o hasta que lo apagues con otra palabra.\n\n• Golpe aturdidor (2 cargas) — cuando aciertes con él un ataque cuerpo a cuerpo, el objetivo debe superar una tirada de salvación de Constitución CD 17 o queda aturdido hasta el final de tu siguiente turno.\n\n• Conjuros — los lanzas con tu CD de conjuros. Sin coste: detectar magia y luz. 1 carga: identificar. 2 cargas: abrir. 3 cargas: visión veraz. 5 cargas: conocer las leyendas. 8 cargas: laberinto. Sin coste, solo sobre ti: don de lenguas.\n\nRecupera 1d6 + 4 cargas cada día al amanecer. Si gastas la última, tira 1d20: con un 1, se destruye.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-baston-de-enjambre-de-insectos",
@@ -1856,6 +2076,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-baston-de-los-extraviados",
+    "slug": "baston-de-los-extraviados",
+    "name": {
+      "es": "Bastón de los extraviados",
+      "en": "Staff of the Lost"
+    },
+    "category": "staff",
+    "type": {
+      "es": "Bastón, muy raro (requiere sintonización)",
+      "en": "Staff, Very Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Puede empuñarse como un bastón mágico con un bonificador de +1 a las tiradas de ataque y de daño. Tiene 3 cargas: mientras lo sostengas, puedes gastar 1 para lanzar laberinto (CD de salvación 18) o teletransporte. Cuando se queda sin cargas, se convierte en un bastón no mágico.\n\nMaldición. Al sintonizarte quedas maldito: no quieres separarte del bastón y lo llevas siempre encima. Nunca sabes hacia dónde está el norte y tienes desventaja en las pruebas de Sabiduría (Supervivencia) para orientarte. Además, cada vez que gastes una carga, tira 1d20. Con un 1 aparecen 1d4 minotauros de Baphomet en espacios libres a 9 m o menos de ti y te atacan de inmediato.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-baston-de-los-magos",
     "slug": "baston-de-los-magos",
     "name": {
@@ -1944,6 +2186,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-baston-del-artista-marcial",
+    "slug": "baston-del-artista-marcial",
+    "name": {
+      "es": "Bastón del artista marcial",
+      "en": "Martialist's Quarterstaff"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (bastón), infrecuente (requiere sintonización)",
+      "en": "Weapon (Quarterstaff), Uncommon (Requires Attunement)"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Este bastón mágico tiene 4 cargas y recupera 1d4 cada día al amanecer.\n\n• Castigo abrasador (2 cargas) — lanzas castigo abrasador (CD 13).\n\n• Lanzar (1 carga) — cuando realices la acción de atacar, le das velocidad mágica. Hasta el final de tu siguiente turno tiene la propiedad arrojadiza, con alcance normal de 6 m y largo de 18 m, y vuelve volando a tu mano justo después de cada ataque a distancia.\n\n• Zancadilla (1 carga) — cuando hagas con él un ataque cuerpo a cuerpo, tienes ventaja en la tirada. Si aciertas, el objetivo debe superar una tirada de salvación de Fuerza CD 13 o queda derribado.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-baston-del-cautivador",
     "slug": "baston-del-cautivador",
     "name": {
@@ -1986,6 +2250,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-bestiario-del-arcanista",
+    "slug": "bestiario-del-arcanista",
+    "name": {
+      "es": "Bestiario del arcanista",
+      "en": "Arcanist's Bestiary"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro (requiere sintonización)",
+      "en": "Wondrous Item, Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un tomo mágico con cientos de páginas de ilustraciones, tablas y diagramas sobre todo tipo de monstruos.\n\n• Hechizar monstruo — mientras lo sostengas, puedes lanzar hechizar monstruo con él (CD de salvación 15). El objetivo tiene desventaja en la salvación si no es un humanoide. No puedes repetirlo hasta el siguiente amanecer.\n\n• Saber extenso — al sintonizarte ganas competencia en Conocimiento arcano, Historia, Naturaleza o Religión, a tu elección. Puedes cambiarla tras finalizar un descanso largo y la pierdes si termina la sintonización.\n\n• Guía de monstruos — mientras lo lleves encima, si superas una prueba de Inteligencia (Conocimiento arcano) con la acción de estudiar para recordar información sobre una aberración, autómata, elemental, feérico o monstruosidad que puedas ver, descubres también sus inmunidades, resistencias y vulnerabilidades.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-bola-de-cristal",
@@ -2472,6 +2758,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-brazalete-de-anclaje-del-erudito",
+    "slug": "brazalete-de-anclaje-del-erudito",
+    "name": {
+      "es": "Brazalete de anclaje del erudito",
+      "en": "Scholar's Anchoring Bangle"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro (requiere sintonización)",
+      "en": "Wondrous Item, Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Este pesado brazalete protege tu mente de las distracciones.\n\n• Saber profundo — cuando realices la acción de estudiar y hagas una prueba de Inteligencia con una habilidad en la que tengas competencia, puedes tratar un resultado de 9 o menos en el d20 como un 10.\n\n• Concentración absoluta — cuando falles una tirada de salvación de Constitución para mantener la concentración, puedes usar una reacción para superarla. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-broche-de-los-arpistas",
     "slug": "broche-de-los-arpistas",
     "name": {
@@ -2515,6 +2823,28 @@
       "en": "While wearing this brooch, you have Resistance to Force damage, and you have Immunity to damage from the Magic Missile spell."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-brujula-del-regreso",
+    "slug": "brujula-del-regreso",
+    "name": {
+      "es": "Brújula del regreso",
+      "en": "Homeward Compass"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, común",
+      "en": "Wondrous Item, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Con una acción de magia orientas esta pequeña brújula de latón hacia el lugar en el que estás. A partir de entonces, su aguja apunta siempre hacia él. Solo puede tener un destino a la vez, y puedes anularlo con otra acción de magia. Sin destino, o en otro plano de existencia, la aguja gira sin rumbo.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-caldero-del-renacimiento",
@@ -3023,6 +3353,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-collar-del-familiar-bestial",
+    "slug": "collar-del-familiar-bestial",
+    "name": {
+      "es": "Collar del familiar bestial",
+      "en": "Necklace of the Beastly Familiar"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, rareza variable (requiere sintonización por parte de un lanzador de conjuros)",
+      "en": "Wondrous Item, Rarity Varies (Requires Attunement by a Spellcaster)"
+    },
+    "rarity": [
+      "varies"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Este collar enjoyado viene con un colgante a juego para tu familiar. Hay varios tipos, según la gema engastada.\n\n• Familiar — mientras lo lleves, puedes lanzar encontrar familiar con él. No puedes repetirlo hasta el siguiente amanecer.\n\n• Transformación en bestia — con una acción de magia, si tu familiar está a 18 m o menos, se transforma durante 10 minutos en la bestia que corresponda a la gema. Usa su perfil, pero conserva su alineamiento, personalidad, tipo de criatura, puntos de golpe y dados de golpe. El equipo que esa forma no pueda llevar cae al suelo. Obtiene tantos puntos de golpe temporales como los puntos de golpe de la bestia; la transformación termina antes si se queda sin ellos, y los que resten se pierden al acabar.\n\nGema, rareza y bestia:\n\n• Azurita — infrecuente; pulpo gigante.\n\n• Crisoprasa — raro; escorpión gigante.\n\n• Circón — raro; hipopótamo.\n\n• Topacio — muy raro; mamut.\n\n• Ópalo de fuego — legendario; tiranosaurio.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-contundente",
     "slug": "contundente",
     "name": {
@@ -3421,6 +3773,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-daga-de-las-cerraduras",
+    "slug": "daga-de-las-cerraduras",
+    "name": {
+      "es": "Daga de las cerraduras",
+      "en": "Keyholes Dagger"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (daga), rareza variable (requiere sintonización)",
+      "en": "Weapon (Dagger), Rarity Varies (Requires Attunement)"
+    },
+    "rarity": [
+      "varies"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Su empuñadura luce ojos de cerradura perfilados en filigrana de oro. Es un objeto evolutivo: al aumentar de rareza conserva las propiedades anteriores y gana las nuevas; el bonificador más alto sustituye al anterior.\n\n• De tres (infrecuente) — tienes un bonificador de +1 a las tiradas de ataque y de daño con ella. Cuando realices la acción de atacar, puedes transformarla en hacha de mano o maza hasta el principio de tu siguiente turno. Tenga la forma que tenga, puedes usar Fuerza o Destreza, la misma para el ataque y el daño.\n\n• De diez (rara) — el bonificador es de +2 y puede adoptar la forma de cualquier arma sencilla cuerpo a cuerpo.\n\n• De muchas (muy rara) — el bonificador es de +3 y también puede ser un estoque, un hacha de batalla, una cimitarra, una espada larga o un martillo de guerra. Además, cuando falles un ataque con ella, puedes repetir la tirada y debes quedarte con la segunda. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-decantador-de-agua-interminable",
     "slug": "decantador-de-agua-interminable",
     "name": {
@@ -3441,6 +3815,28 @@
       "en": "This stoppered flask sloshes when shaken, as if it contains water. The decanter weighs 2 pounds.\n\nYou can take a Magic action to remove the stopper and issue one of three command words, whereupon an amount of fresh water or salt water (your choice) pours out of the flask. The water stops pouring out at the start of your next turn. Choose from the following command words:\n\nSplash. The decanter produces 1 gallon of water.\n\nFountain. The decanter produces 5 gallons of water.\n\nGeyser. The decanter produces 30 gallons of water that gushes forth in a Line 30 feet long and 1 foot wide. If you’re holding the decanter, you can aim the geyser in one direction (no action required). One creature of your choice in the Line must succeed on a DC 13 Strength saving throw or take 1d4 Bludgeoning damage and have the Prone condition. Instead of a creature, you can target one object in the Line that isn’t being worn or carried and that weighs no more than 200 pounds. The object is knocked over by the geyser."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-dedal-del-ladron",
+    "slug": "dedal-del-ladron",
+    "name": {
+      "es": "Dedal del ladrón",
+      "en": "Thief's Thimble"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente (requiere sintonización)",
+      "en": "Wondrous Item, Uncommon (Requires Attunement)"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Mientras lo lleves, si activas una trampa y fueras a recibir daño, lo recibe el dedal en tu lugar. Tiene 30 puntos de golpe. Si se queda con 0, se rompe y tú recibes el daño restante.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-defensora",
@@ -3487,6 +3883,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-destrozatalleres",
+    "slug": "destrozatalleres",
+    "name": {
+      "es": "Destrozatalleres",
+      "en": "Workshop Wrecker"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, muy raro",
+      "en": "Wondrous Item, Very Rare"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Con una acción de magia activas esta bola de metal de 7,5 cm, que sale disparada, rebota en las paredes y esquiva todo intento de atraparla. Sigue activa 1 minuto o hasta que la detengas con una palabra de mando a 9 m o menos de ella (no requiere acción). No puede volver a usarse hasta el siguiente amanecer.\n\nAl activarla y al principio de cada uno de tus turnos mientras siga activa, cada criatura de la zona debe superar una tirada de salvación de Destreza o recibe daño contundente. También lo reciben los objetos no mágicos de la zona que nadie lleve puestos ni sostenga. La CD y el daño dependen del tamaño aproximado del lugar:\n\n• Cubo de 4,5 m — CD 18; 6d6 + 5.\n\n• Cubo de 9 m — CD 17; 4d6 + 4.\n\n• Cubo de 15 m — CD 15; 2d6 + 2.\n\n• Cubo de 30 m — CD 14; 1d6 + 1.\n\nEn lugares cerrados más grandes el daño es insignificante. En un lugar abierto, sale volando en una dirección aleatoria a 90 m por asalto.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-diadema-de-estallidos",
     "slug": "diadema-de-estallidos",
     "name": {
@@ -3529,6 +3947,28 @@
       "en": "Your Intelligence is 19 while you wear this headband. It has no effect on you if your Intelligence is 19 or higher without it."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-diadema-del-guardasecretos",
+    "slug": "diadema-del-guardasecretos",
+    "name": {
+      "es": "Diadema del guardasecretos",
+      "en": "Secret Keeper's Circlet"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro (requiere sintonización)",
+      "en": "Wondrous Item, Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Borra de tu memoria un hecho o un periodo concreto, lo que la hace muy útil frente a los magos que hurgan en las mentes.\n\nMientras la lleves, puedes usar una acción de magia para fijar un desencadenante, como «cuando salga de este templo». Si ocurre en las 24 horas siguientes, olvidas todo lo sucedido desde que lo fijaste hasta ese momento. Solo deseo puede devolverte esos recuerdos. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-disolvente-universal",
@@ -3575,6 +4015,28 @@
     "source": "eberron"
   },
   {
+    "id": "magic-disuasor",
+    "slug": "disuasor",
+    "name": {
+      "es": "Disuasor",
+      "en": "Dissuader"
+    },
+    "category": "staff",
+    "type": {
+      "es": "Bastón, raro (requiere sintonización)",
+      "en": "Staff, Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Puede empuñarse como un bastón mágico con un bonificador de +1 a las tiradas de ataque y de daño. Tiene además las propiedades siguientes; cada una, una vez usada, no puede repetirse hasta el siguiente amanecer.\n\n• Calmar emociones — lanzas calmar emociones (CD de salvación 15).\n\n• Aura disuasoria — con una acción de magia creas una emanación de inquietud de 9 m durante 1 minuto. Cuando la emanación alcance a una criatura que puedas ver, o cuando esta entre en ella o acabe en ella su turno, puedes obligarla a hacer una tirada de salvación de Sabiduría CD 15. Si la falla, queda asustada hasta el principio de su siguiente turno.\n\n• Repeler — cuando una criatura entre en un espacio a 1,5 m o menos de ti, puedes usar una reacción para crear una onda de fuerza. Cada criatura que elijas en una emanación de 9 m debe superar una tirada de salvación de Fuerza CD 15 o sale empujada hasta 9 m en línea recta.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-elixir-de-salud",
     "slug": "elixir-de-salud",
     "name": {
@@ -3617,6 +4079,28 @@
       "en": "This beetle-shaped medallion provides three benefits while it is on your person.\n\nDefense. You gain a +1 bonus to Armor Class.\n\nPreservation. The scarab has 12 charges. If you fail a saving throw against a Necromancy spell or a harmful effect originating from an Undead, you can take a Reaction to expend 1 charge and turn the failed save into a successful one. The scarab crumbles into powder and is destroyed when its last charge is expended.\n\nSpell Resistance. You have Advantage on saving throws against spells."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-escoba-barredora",
+    "slug": "escoba-barredora",
+    "name": {
+      "es": "Escoba barredora",
+      "en": "Sweeping Broom"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, común",
+      "en": "Wondrous Item, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Con una acción de magia y una palabra de mando, la escoba se anima y barre un cuadrado de 6 m centrado en un punto del suelo que puedas ver a 18 m o menos. Sigue barriendo hasta que la detengas con otra acción de magia.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-escoba-danzante-de-baba-yaga",
@@ -4349,6 +4833,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-fuelle-del-estrangulamiento",
+    "slug": "fuelle-del-estrangulamiento",
+    "name": {
+      "es": "Fuelle del estrangulamiento",
+      "en": "Bellows of Strangulation"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro",
+      "en": "Wondrous Item, Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Este fuelle tiene 6 cargas. Mientras lo sostengas, puedes usar una acción de magia y una de sus tres palabras de mando.\n\n• Primera palabra (1 carga) — absorbe la energía de una criatura que puedas ver a 18 m o menos. Debe superar una tirada de salvación de Constitución CD 15 o queda incapacitada durante 1 minuto. Repite la salvación al final de cada uno de sus turnos y, si la supera, el efecto termina para ella.\n\n• Segunda palabra (3 cargas) — el mismo efecto sobre cada criatura en un cono de 9 m.\n\n• Tercera palabra (5 cargas) — lanzas nube aniquiladora (CD de salvación 17).\n\nRecupera 1d6 + 1 cargas cada día al amanecer. Si gastas la última, tira 1d20: con un 1, revienta en una ráfaga de viento inofensiva y se pierde para siempre.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-garra-silvana",
     "slug": "garra-silvana",
     "name": {
@@ -4503,6 +5009,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-grillete-del-mago",
+    "slug": "grillete-del-mago",
+    "name": {
+      "es": "Grillete del mago",
+      "en": "Mage's Manacle"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro",
+      "en": "Wondrous Item, Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Mientras lleves este brazalete, puedes usar una acción de magia contra una criatura Grande o más pequeña a 1,5 m o menos de ti que esté agarrada o incapacitada. Debe superar una tirada de salvación de Destreza CD 15 o queda unida a ti por una cadena y un grillete espectrales.\n\nMientras lo esté, está apresada y se mueve contigo. Dura 8 horas o hasta que la sueltes (no requiere acción). El grillete solo se destruye si recibe daño de desintegrar. Una vez que ha atrapado a una criatura, no puede volver a usarse así hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-grilletes-dimensionales",
     "slug": "grilletes-dimensionales",
     "name": {
@@ -4611,6 +5139,28 @@
       "en": "While wearing these gloves, you have a Climb Speed and a Swim Speed equal to your Speed, and you gain a +5 bonus to Strength (Athletics) checks made to climb or swim."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-guantes-del-mago-artesano",
+    "slug": "guantes-del-mago-artesano",
+    "name": {
+      "es": "Guantes del mago artesano",
+      "en": "Magewright's Gloves"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente (requiere sintonización)",
+      "en": "Wondrous Item, Uncommon (Requires Attunement)"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Mientras los lleves, cuentas como dos personajes para calcular cuánto tardas en fabricar objetos no mágicos con herramientas de cartógrafo, joyero o soplador de vidrio, o con suministros de alquimista, calígrafo o cervecero.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-hacha-berserker",
@@ -4787,6 +5337,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-idolo-de-la-buena-fortuna",
+    "slug": "idolo-de-la-buena-fortuna",
+    "name": {
+      "es": "Ídolo de la buena fortuna",
+      "en": "Idol of Good Fortunes"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, rareza variable (requiere sintonización)",
+      "en": "Wondrous Item, Rarity Varies (Requires Attunement)"
+    },
+    "rarity": [
+      "varies"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un elefante sentado que sonríe con aire regio tras su trompa alzada. Es un objeto evolutivo: al aumentar de rareza conserva las propiedades anteriores y gana las nuevas.\n\n• Mellado (infrecuente) — es de bronce sin brillo, con golpes y arañazos. Puedes lanzar augurio con él, y el ídolo dice el presagio en voz alta. No puedes repetirlo hasta el siguiente amanecer.\n\n• Deslustrado (raro) — es de oro, con polvo en las grietas. Mientras estés sintonizado, tienes un bonificador de +1 a la CA. Además, si lo sostienes, con una acción de magia puedes tocar un lingote comercial o una gema no mágicos y convertirlos en monedas del mismo valor.\n\n• Dorado (muy raro) — es de oro reluciente, con ojos de rubí. Mientras lo sostengas, puedes lanzar globo de invulnerabilidad. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-incensario-de-controlar-elementales-de-aire",
@@ -5009,6 +5581,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-lexico-del-elocuente",
+    "slug": "lexico-del-elocuente",
+    "name": {
+      "es": "Léxico del elocuente",
+      "en": "Elocutionist's Lexicon"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, común",
+      "en": "Wondrous Item, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Mientras sostengas este diccionario, puedes usar una acción de magia para intentar recordar una palabra. El libro se abre solo por la página en la que está justo la que buscas.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-libro-de-conjuros-duradero",
     "slug": "libro-de-conjuros-duradero",
     "name": {
@@ -5117,6 +5711,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-llavero-arcano",
+    "slug": "llavero-arcano",
+    "name": {
+      "es": "Llavero arcano",
+      "en": "Arcane Chatelaine"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro",
+      "en": "Wondrous Item, Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Un broche ornamentado del que cuelgan seis llaves espectrales. Con una acción de magia tocas con una de ellas una puerta, ventana, verja, recipiente o trampilla que esté cerrada y lanzas cerradura arcana sobre ella. Cada llave desaparece al usarla, y el llavero desaparece con la última.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-maceta-del-despertar",
@@ -5317,6 +5933,50 @@
     "source": "faerun"
   },
   {
+    "id": "magic-maravilloso-ruisenor-de-la-reina-ehlissa",
+    "slug": "maravilloso-ruisenor-de-la-reina-ehlissa",
+    "name": {
+      "es": "Maravilloso ruiseñor de la reina Ehlissa",
+      "en": "Queen Ehlissa's Marvelous Nightingale"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, artefacto (requiere sintonización)",
+      "en": "Wondrous Item, Artifact (Requires Attunement)"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un pájaro cantor mecánico con ojos de cristal, plumas de oro y una llavecita de cuerda en la espalda. Lleva el nombre de su primera dueña, una reina del este de Flanaess, en el mundo de Falcongrís. Según una leyenda, se fabricó para consolarla por la muerte de su pájaro.\n\nCon una acción de magia cobra vida durante 10 minutos y canta una melodía audible a 90 m, o vuelve a su forma mecánica. Una vez que vuelve a ella, no puede cobrar vida de nuevo durante 1 hora.\n\n• Lanzamiento a dúo — tiene 6 cargas y recupera 1d6 + 1 cada día al amanecer. Mientras cante a 18 m o menos de ti, puedes usar una acción adicional para lanzar con él uno de estos conjuros (CD de salvación 18). Sin coste: detectar el bien y el mal y hablar con los animales. 1 carga: calmar emociones. 2 cargas: ralentizar. 3 cargas: compulsión. 4 cargas: restablecimiento mayor. 6 cargas: bola de fuego de explosión retardada y rociada prismática.\n\n• Aura de verdad — mientras canta, el efecto de zona de la verdad (CD de salvación 18) llena una emanación de 4,5 m a su alrededor. Si estás sintonizado, sabes quién supera o falla la salvación.\n\n• Contrahechizo — mientras canta, puedes usar una reacción para lanzar contrahechizo (CD de salvación 18) en respuesta a su desencadenante. No puedes repetirlo hasta el siguiente amanecer.\n\n• Propiedades aleatorias — dos menores y una mayor beneficiosas, y una menor perjudicial.\n\nSe destruye si se suelta en un torbellino del Limbo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "magic-marioneta-del-tejedor-de-conjuros",
+    "slug": "marioneta-del-tejedor-de-conjuros",
+    "name": {
+      "es": "Marioneta del tejedor de conjuros",
+      "en": "Spell-Slinger's Puppet"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente (requiere sintonización)",
+      "en": "Wondrous Item, Uncommon (Requires Attunement)"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Con una acción adicional tiras del cordón de la espalda de este muñeco de ventrílocuo, que levita hasta un espacio libre que puedas ver a 9 m o menos de ti y se queda flotando. Dura 1 minuto o hasta que lo termines con una acción adicional. Mientras tanto, puedes usar una acción adicional para moverlo hasta 9 m a otro espacio libre que puedas ver a 9 m o menos de ti.\n\nMientras esté a 9 m o menos, puedes hablar por su boca en lugar de por la tuya. Así puedes, por ejemplo, lanzar un conjuro con componente verbal aunque no puedas hablar.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-martillo-arrojadizo-enano",
     "slug": "martillo-arrojadizo-enano",
     "name": {
@@ -5493,6 +6153,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-misiva-hechizada",
+    "slug": "misiva-hechizada",
+    "name": {
+      "es": "Misiva hechizada",
+      "en": "Ensorcelled Missive"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, común",
+      "en": "Wondrous Item, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Se usa como una hoja de pergamino. Después de escribir en ella, puedes emplear una acción de magia para doblarla o enrollarla y sellarla mientras dices, de viva voz o por señas, una palabra o frase corta. Si alguien la abre sin usar esa misma clave, el texto aparece en una escritura desconocida e ininteligible.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-moneda-de-rivales",
     "slug": "moneda-de-rivales",
     "name": {
@@ -5628,6 +6310,50 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-municion-disipadora",
+    "slug": "municion-disipadora",
+    "name": {
+      "es": "Munición disipadora",
+      "en": "Dispelling Ammunition"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (cualquier munición), infrecuente",
+      "en": "Weapon (Any Ammunition), Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Cuando esta munición causa daño a un objetivo, termina todo conjuro activo sobre él que sea de nivel 3 o inferior. Después deja de ser mágica.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "magic-municion-provocadora",
+    "slug": "municion-provocadora",
+    "name": {
+      "es": "Munición provocadora",
+      "en": "Goading Ammunition"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (cualquier munición), infrecuente",
+      "en": "Weapon (Any Ammunition), Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Si esta munición acierta a una criatura y le causa daño, el objetivo hace una tirada de salvación de Carisma CD 13. Si la falla, balbucea de rabia y no puede usar reacciones hasta el principio de su siguiente turno. Una vez que acierta, deja de ser mágica.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-ojo-de-saga",
     "slug": "ojo-de-saga",
     "name": {
@@ -5738,6 +6464,28 @@
     "source": "faerun"
   },
   {
+    "id": "magic-orbe-de-hechiceria",
+    "slug": "orbe-de-hechiceria",
+    "name": {
+      "es": "Orbe de hechicería",
+      "en": "Orb of Sorcery"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente (requiere sintonización por parte de un hechicero)",
+      "en": "Wondrous Item, Uncommon (Requires Attunement by a Sorcerer)"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Dentro de esta esfera de vidrio giran cintas de luz de colores. Sirve como canalizador mágico para tus conjuros de hechicero.\n\nMientras la sostengas, puedes usar una acción de magia para recuperar hasta 2 puntos de hechicería gastados. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-orbe-de-orientacion",
     "slug": "orbe-de-orientacion",
     "name": {
@@ -5782,6 +6530,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-orbe-detector-de-adivinacion",
+    "slug": "orbe-detector-de-adivinacion",
+    "name": {
+      "es": "Orbe detector de adivinación",
+      "en": "Orb of Divination Detection"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente (requiere sintonización)",
+      "en": "Wondrous Item, Uncommon (Requires Attunement)"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Una esfera de vidrio útil contra magos entrometidos y espías. Cuando eres el objetivo de un conjuro de adivinación, brilla con un verde intenso mientras dure el conjuro. También sirve como canalizador arcano.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-orbe-dragontino",
     "slug": "orbe-dragontino",
     "name": {
@@ -5803,6 +6573,50 @@
       "en": "An orb is an etched crystal globe about 10 inches in diameter. When used, it grows to about 20 inches in diameter, and mist swirls inside it.\n\nWhile attuned to an orb, you can take a Magic action to peer into the orb’s depths. You must then make a DC 15 Charisma saving throw. On a successful save, you control the orb for as long as you remain attuned to it. On a failed save, the orb imposes the Charmed condition on you for as long as you remain attuned to it.\n\nWhile you are Charmed by the orb, you can’t voluntarily end your Attunement to it, and the orb casts Suggestion on you at will (save DC 18), urging you to work toward the evil ends it desires. The dragon essence within the orb might want many things: the annihilation of a particular society or organization, freedom from the orb, to spread suffering in the world, to advance the worship of Tiamat, or something else the GM decides.\n\nSpells. The orb has 7 charges and regains 1d4 + 3 expended charges daily at dawn. If you control the orb, you can cast one of the spells on the following table from it. The table indicates how many charges you must expend to cast the spell.\n\n• Cure Wounds (level 9 version) — 4\n\n• Daylight — 1\n\n• Death Ward — 2\n\n• Detect Magic — 0\n\n• Scrying (save DC 18) — 3\n\nCall Dragons. While you control the orb, you can take a Magic action to cause the orb to issue a telepathic call that extends in all directions for 40 miles. Chromatic dragons in range feel compelled to come to the orb as soon as possible by the most direct route. Dragon deities such as Tiamat are unaffected by this call. Chromatic dragons drawn to the orb might be Hostile toward you for compelling them against their will. Once you have used this property, it can’t be used again for 1 hour.\n\nDestroying an Orb. A Dragon Orb has AC 20 and is destroyed if it takes damage from a +3 Weapon or a Disintegrate spell. Nothing else can harm it."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-pantografo-universal",
+    "slug": "pantografo-universal",
+    "name": {
+      "es": "Pantógrafo universal",
+      "en": "Universal Pantograph"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, artefacto",
+      "en": "Wondrous Item, Artifact"
+    },
+    "rarity": [
+      "artifact"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Una caja cúbica de 60 cm de lado, que parece de roble con refuerzos de plata, grabada con marionetas y niños que ríen. Cuando se mete en ella un objeto no mágico y se cierra la tapa, aparece al lado un duplicado perfecto.\n\nClon. Con una acción de magia la agrandas hasta que quepa agachada una criatura Mediana, o la devuelves a su tamaño, lo que expulsa sin daño lo que no quepa. Con una criatura dentro, puedes cerrar la tapa y esparcir por encima polvo de diamante que valga al menos 100 po, que se consume, para lanzar clon sobre ella. Al terminar el lanzamiento, la criatura sale sin daño y la tapa no puede abrirse durante 120 días, mientras crece el duplicado. Cuando se completa, sale también y la caja recupera su tamaño. Ese clon no necesita un recipiente y se conserva indefinidamente mientras esté inerte.\n\nSi no contiene un clon, se destruye al pasar 999 años sumergida en una ciénaga de los Parajes Feéricos.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "magic-pata-de-la-suerte",
+    "slug": "pata-de-la-suerte",
+    "name": {
+      "es": "Pata de la suerte",
+      "en": "Lucky Foot"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, común",
+      "en": "Wondrous Item, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Cuando saques un 1 en una tirada de salvación o prueba de característica, puedes usar la magia de esta pata de conejo para repetir el dado. Debes quedarte con la nueva tirada, y la pata se deshace.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-pegamento-soberano",
@@ -5935,6 +6749,28 @@
       "en": "While this pearl is on your person, you can take a Magic action to regain one expended spell slot of level 3 or lower. Once you use the pearl, it can’t be used again until the next dawn."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-perla-del-viajero",
+    "slug": "perla-del-viajero",
+    "name": {
+      "es": "Perla del viajero",
+      "en": "Traveler's Pearl"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, legendario (requiere sintonización)",
+      "en": "Wondrous Item, Legendary (Requires Attunement)"
+    },
+    "rarity": [
+      "legendary"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Mientras la sostengas, puedes usar una palabra de mando para lanzar teletransporte con ella. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-pertiga-de-pesca",
@@ -6112,6 +6948,50 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-pluma-de-dictado",
+    "slug": "pluma-de-dictado",
+    "name": {
+      "es": "Pluma de dictado",
+      "en": "Dictation Quill"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, común",
+      "en": "Wondrous Item, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Con una acción de magia colocas la pluma junto a papel o pergamino y un frasco de tinta y pronuncias una palabra de mando. Escribe lo que digas, de viva voz o por señas, en el idioma que uses y a 25 palabras por minuto. Se detiene tras 1 hora, cuando se queda sin tinta o sin papel, o con otra palabra de mando (no requiere acción).",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "magic-pocion-de-aliento-de-dragon",
+    "slug": "pocion-de-aliento-de-dragon",
+    "name": {
+      "es": "Poción de aliento de dragón",
+      "en": "Potion of Dragon's Breath"
+    },
+    "category": "potion",
+    "type": {
+      "es": "Poción, infrecuente",
+      "en": "Potion, Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Al beberla obtienes durante 1 minuto el efecto de aliento de dragón (CD de salvación 13), sin necesidad de concentración. El tipo de daño depende del color de la poción: ácido (negra), relámpago (azul), veneno (verde), fuego (roja) o frío (blanca).\n\nEl líquido brilla porque contiene escama de dragón cromático en polvo.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-pocion-de-aliento-de-fuego",
@@ -6310,6 +7190,28 @@
       "en": "When you drink this potion, you gain 10 Temporary Hit Points that last for 1 hour. For the same duration, you are under the effect of the Bless spell (no Concentration required).\n\nThis potion’s blue liquid bubbles and steams as if boiling."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-pocion-de-infatigabilidad",
+    "slug": "pocion-de-infatigabilidad",
+    "name": {
+      "es": "Poción de infatigabilidad",
+      "en": "Potion of Tirelessness"
+    },
+    "category": "potion",
+    "type": {
+      "es": "Poción, infrecuente",
+      "en": "Potion, Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Durante 24 horas no necesitas dormir y la magia no puede dormirte. En ese tiempo puedes finalizar un descanso largo en 4 horas si las pasas en calma y concentración, sin perder la consciencia.\n\nEs de color rojo pálido y espesa como la melaza, pero sale de la botella con la facilidad del aceite.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-pocion-de-invisibilidad",
@@ -6752,6 +7654,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-programa-del-actor",
+    "slug": "programa-del-actor",
+    "name": {
+      "es": "Programa del actor",
+      "en": "Thespian's Playbill"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente (requiere sintonización)",
+      "en": "Wondrous Item, Uncommon (Requires Attunement)"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Mientras sostengas este programa de teatro mágico, cuando realices la acción de estudiar y hagas una prueba de Inteligencia, le sumas tu modificador por Carisma (mínimo +1).",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-protesis-magica",
     "slug": "protesis-magica",
     "name": {
@@ -6772,6 +7696,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-rompemagos",
+    "slug": "rompemagos",
+    "name": {
+      "es": "Rompemagos",
+      "en": "Mage Breaker"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (daga), rara",
+      "en": "Weapon (Dagger), Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Tienes un bonificador de +1 a las tiradas de ataque y de daño con esta arma. Cuando aciertas con ella a una criatura que esté concentrándose y le causas daño, tiene desventaja en la tirada de salvación para mantener la concentración.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-ropa-de-remiendos",
@@ -6816,6 +7762,50 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-runa-prismatica",
+    "slug": "runa-prismatica",
+    "name": {
+      "es": "Runa prismática",
+      "en": "Prismatic Rune"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro (requiere sintonización por parte de un lanzador de conjuros)",
+      "en": "Wondrous Item, Rare (Requires Attunement by a Spellcaster)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Una runa grabada en una piedrecita de cuarzo multicolor. Cuando finalizas un descanso largo, elige daño de ácido, frío, fuego, relámpago o trueno: la runa queda imbuida de ese tipo hasta que finalices otro.\n\nTiene 6 cargas y recupera 1d6 cada día al amanecer. Cuando lances un conjuro que cause daño, puedes gastar 1 carga para cambiar su tipo de daño por el de la runa.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "magic-segadora-de-tumbas",
+    "slug": "segadora-de-tumbas",
+    "name": {
+      "es": "Segadora de tumbas",
+      "en": "Grave Reaper"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (hoz), legendaria (requiere sintonización)",
+      "en": "Weapon (Sickle), Legendary (Requires Attunement)"
+    },
+    "rarity": [
+      "legendary"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Tienes un bonificador de +2 a las tiradas de ataque y de daño con esta arma. Cuando aciertas a una criatura con ella, le causas 2d8 de daño necrótico adicional.\n\nFarol de almas. Mientras la sostengas, puedes lanzar farol espiritual (CD de salvación 17). Ese farol puede guardar hasta cinco fragmentos de alma. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-silla-de-montar-del-caballero",
@@ -7060,6 +8050,50 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-tejedor-de-suenos",
+    "slug": "tejedor-de-suenos",
+    "name": {
+      "es": "Tejedor de sueños",
+      "en": "Dream Weaver"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro (requiere sintonización)",
+      "en": "Wondrous Item, Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Un tapiz mágico que se cuelga de una superficie vertical y se desteje y vuelve a tejer para mostrar el contenido y las emociones de tus últimos sueños. Mientras esté colgado y estés a 9 m o menos, obtienes estos beneficios.\n\n• Sabiduría onírica — durante un descanso largo puedes dedicar una hora a estudiarlo. Al acabar el descanso, tira 1d20 y anota el resultado. Una vez antes de finalizar otro descanso largo, puedes sustituir por él una prueba con d20 que hagas, si lo decides antes de tirar.\n\n• Registro de mensajes — si eres el objetivo de ensueño, el tapiz recoge el aspecto y el nombre de quien lo lanzó.\n\n• Muro mental — mientras estés inconsciente, tienes ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carisma.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "magic-toldo-del-conjurador",
+    "slug": "toldo-del-conjurador",
+    "name": {
+      "es": "Toldo del conjurador",
+      "en": "Conjurer's Canopy"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, común",
+      "en": "Wondrous Item, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Con una acción de magia y una palabra de mando clavas en el suelo este bastón de paseo, que se mantiene en pie y proyecta un toldo de fuerza transparente en un cubo de 6 m. Dura 1 hora o hasta que lo termines con otra acción de magia.\n\nProtege de la lluvia, la nieve y demás fenómenos meteorológicos corrientes, y dentro el ambiente es agradable y seco. Criaturas, objetos y efectos mágicos pueden atravesarlo. Cuando desaparece, no se puede volver a usar durante 1d12 horas.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-tomo-de-entendimiento",
     "slug": "tomo-de-entendimiento",
     "name": {
@@ -7190,6 +8224,28 @@
       "en": "This magic weapon has 3 charges, and it regains 1d3 expended charges daily at dawn. While you carry it, you can expend 1 charge to cast Dominate Beast (save DC 15) from it on a Beast that has a Swim Speed."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-trofeo-del-duelista-arcano",
+    "slug": "trofeo-del-duelista-arcano",
+    "name": {
+      "es": "Trofeo del duelista arcano",
+      "en": "Spell Duelist's Trophy"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro (requiere sintonización por parte de un lanzador de conjuros)",
+      "en": "Wondrous Item, Rare (Requires Attunement by a Spellcaster)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Una mano o garra marchita atada a un cordón de cuero, que se lleva como collar o pulsera.\n\n• Toque disipador — cuando aciertes a una criatura con un ataque de conjuro cuerpo a cuerpo, puedes lanzar disipar magia sobre ella como parte del ataque. No puedes repetirlo hasta el siguiente amanecer.\n\n• Mano amiga — cuando lances un conjuro con un espacio, puedes prescindir de sus componentes somáticos.\n\n• Mano de mago — puedes lanzar mano de mago con el trofeo.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-trompetilla-para-el-oido",
@@ -7480,6 +8536,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-vara-en-flor",
+    "slug": "vara-en-flor",
+    "name": {
+      "es": "Vara en flor",
+      "en": "Blossom Rod"
+    },
+    "category": "rod",
+    "type": {
+      "es": "Vara, rareza variable (requiere sintonización por parte de un lanzador de conjuros)",
+      "en": "Rod, Rarity Varies (Requires Attunement by a Spellcaster)"
+    },
+    "rarity": [
+      "varies"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Una vara de tallos vivos entrelazados. Es un objeto evolutivo: al aumentar de rareza conserva las propiedades anteriores y gana las nuevas.\n\n• Con brotes (infrecuente) — mientras la sostengas, puedes lanzar saber druídico y crecimiento vegetal (solo la opción de crecimiento excesivo); este último, una vez hasta el siguiente amanecer. Además, con una acción de magia revives las plantas no mágicas de un cubo de 1,5 m que puedas ver a 4,5 m o menos. Siguen verdes 1d4 días y después crecen o se marchitan con normalidad.\n\n• Florecida (rara) — mientras la sostengas, puedes lanzar plaga de insectos con tu CD de conjuros; los insectos parecen abejorros. No puedes repetirlo hasta el siguiente amanecer.\n\n• Somnífera (muy rara) — con una acción de magia expulsas polen en una emanación de 9 m. Las criaturas que elijas en ella deben superar una tirada de salvación de Constitución CD 17 o quedan inconscientes durante 1 hora. La superan automáticamente las que no duermen, como los elfos, y las inmunes al cansancio. El efecto termina para quien reciba daño o si alguien a 1,5 m o menos usa una acción para despertarlo. No puedes repetirlo hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-vara-inamovible",
     "slug": "vara-inamovible",
     "name": {
@@ -7590,6 +8668,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-varita-de-dientes",
+    "slug": "varita-de-dientes",
+    "name": {
+      "es": "Varita de dientes",
+      "en": "Wand of Teeth"
+    },
+    "category": "wand",
+    "type": {
+      "es": "Varita, rara",
+      "en": "Wand, Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Tiene 10 cargas. Mientras la sostengas, puedes usar una acción de magia para gastar hasta 3 cargas y lanzar una oleada de dientes espectrales. Cada criatura en un cono de 9 m hace una tirada de salvación de Destreza CD 15. Tira tantos d8 como cargas hayas gastado: quien la falle recibe ese daño perforante y queda envenenado hasta el principio de tu siguiente turno; quien la supere, solo la mitad del daño.\n\nRecupera 1d10 cargas cada día al amanecer. Si gastas la última, tira 1d20: con un 1, estalla en astillas inofensivas.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
     "id": "magic-varita-de-dirigir-orquesta",
     "slug": "varita-de-dirigir-orquesta",
     "name": {
@@ -7610,6 +8710,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-varita-de-frescura",
+    "slug": "varita-de-frescura",
+    "name": {
+      "es": "Varita de frescura",
+      "en": "Wand of Freshness"
+    },
+    "category": "wand",
+    "type": {
+      "es": "Varita, infrecuente",
+      "en": "Wand, Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Tiene 4 cargas y recupera 1d4 + 1 cada día al amanecer. Mientras la sostengas, puedes gastar 1 carga para lanzar purificar comida y bebida.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-varita-de-las-maravillas",
@@ -7808,6 +8930,28 @@
       "en": "This wand has 7 charges. While holding it, you can expend 1 charge to cast Web (save DC 13) from it.\n\nRegaining Charges. The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand’s last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-varita-del-letargo",
+    "slug": "varita-del-letargo",
+    "name": {
+      "es": "Varita del letargo",
+      "en": "Wand of Slumber"
+    },
+    "category": "wand",
+    "type": {
+      "es": "Varita, rara (requiere sintonización)",
+      "en": "Wand, Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Tiene 7 cargas. Mientras la sostengas, puedes lanzar con ella dormir (1 carga, CD de salvación 15) o cabezadita (3 cargas).\n\nRecupera 1d6 + 1 cargas cada día al amanecer. Si gastas la última, tira 1d20: con un 1, se deshace en arena.",
+      "en": ""
+    },
+    "source": "arcana"
   },
   {
     "id": "magic-varita-del-mago-de-guerra-1-2-o-3",

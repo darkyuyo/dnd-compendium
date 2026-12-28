@@ -1,0 +1,167 @@
+{
+  "id": "monster-taisus",
+  "slug": "taisus",
+  "name": {
+    "es": "Taisus",
+    "en": "Taisus"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Aberración",
+    "en": "Aberration"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 18,
+  "hitPoints": "310 (27d12 + 135)",
+  "initiative": "+10 (20)",
+  "speed": {
+    "es": "12 m, volar 18 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 18,
+    "con": 20,
+    "int": 25,
+    "wis": 22,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Des +10, Con +11, Int +13, Sab +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +19, Percepción +12, Perspicacia +12",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; agarrado, apresado, asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Todos; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 22",
+    "en": ""
+  },
+  "challengeRating": "19",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Inmortalidad arcana",
+        "en": "Arcane Immortality"
+      },
+      "description": {
+        "es": "Si el taisus muere, su cuerpo se deshace en polvo brillante. Al cabo de 1d10 días obtiene un cuerpo nuevo y revive con todos sus puntos de golpe, salvo que se lance deseo sobre sus restos para impedirlo. Aparece en un espacio sin ocupar a 1,5 m o menos de un lugar que designó al crearse.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (4/día)",
+        "en": "Legendary Resistance (4/Day)"
+      },
+      "description": {
+        "es": "El taisus puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El taisus tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El taisus realiza dos ataques de drenaje cerebral.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Drenaje cerebral",
+        "en": "Brain Drain"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +13, alcance 6 m. Acierto: 20 (3d8 + 7) de daño de fuerza más 16 (3d10) de daño psíquico y, si el objetivo es una criatura con espacios de conjuro, sufre el siguiente efecto. Tirada de salvación de Constitución: CD 21. Fallo: el objetivo gasta su espacio de conjuro disponible de mayor nivel.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El taisus lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 21):\nA voluntad: detectar magia, bola de fuego (versión de nivel 5), invisibilidad, mano de mago\n2/día cada uno: tormenta resplandeciente de Jallarzi, desplazamiento entre planos, escudriñar\n1/día cada uno: ofuscación, desintegrar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora",
+        "en": "Protective Magic"
+      },
+      "description": {
+        "es": "El taisus lanza contrahechizo o escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el taisus puede emplear un uso para llevar a cabo una de las siguientes acciones. El taisus recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Drenaje mortal",
+        "en": "Deadly Drain"
+      },
+      "description": {
+        "es": "El taisus realiza un ataque de drenaje cerebral. El taisus no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": "Teleport"
+      },
+      "description": {
+        "es": "El taisus se teletransporta, o teletransporta a una criatura voluntaria que pueda ver a 3 m o menos de él, hasta 36 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

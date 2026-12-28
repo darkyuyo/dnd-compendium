@@ -14,6 +14,7 @@ const MESSAGES = {
   "dm-guide": "dmGuide",
   eberron: "eberron",
   faerun: "faerun",
+  arcana: "arcana",
 } as const;
 
 function Notice({ text }: { text: string }) {

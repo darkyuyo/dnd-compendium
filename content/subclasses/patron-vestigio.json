@@ -1,0 +1,75 @@
+{
+  "id": "subclass-patron-vestigio",
+  "slug": "patron-vestigio",
+  "name": {
+    "es": "Patrón Vestigio",
+    "en": "Vestige Patron"
+  },
+  "classSlug": "brujo",
+  "className": {
+    "es": "Brujo",
+    "en": "Warlock"
+  },
+  "description": {
+    "es": "Esgrime los restos del poder de un dios moribundo.\n\nTu pacto bebe de un dios al que veneraron multitudes y que hoy está olvidado. Ese vestigio pudo ser benévolo, malvado o incomprensible, pero ahora solo quiere recuperar lo que fue. Necesita tu ayuda, y a cambio comparte contigo la fuerza que le queda.",
+    "en": "Wield the remnants of a dying god's power"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Compañero vestigio",
+        "en": "Vestige Companion"
+      },
+      "description": {
+        "es": "El vestigio se manifiesta como celestial, infernal o muerto viviente, a tu elección, con el perfil de abajo. Tú decides su aspecto, siempre con rasgos sobrenaturales: una calavera enorme con sellos grabados, un círculo de runas brillantes o una forma abstracta que no deja de cambiar. Es amistoso contigo y con tus aliados, y te obedece. Desaparece si mueres.\n\nEn combate. Actúa durante tu turno. Se mueve y usa su reacción por su cuenta, pero solo esquiva salvo que uses una acción adicional para ordenarle otra acción. También puedes renunciar a uno de tus ataques, al realizar la acción de atacar, para que use Golpe del vestigio. Si estás incapacitado, actúa por sí mismo.\n\nDesaparición. Con 0 puntos de golpe desaparece. Con una ceremonia de 1 minuto vuelve con todos sus puntos de golpe a un espacio libre a 1,5 m o menos de ti. Como acción de magia, puedes enviarlo a una dimensión de bolsillo o hacerlo volver a un espacio libre a 9 m o menos. Al irse deja en su espacio lo que llevara.\n\nCambiar de forma. Tras finalizar un descanso largo, puedes invocarlo con otra forma y otro tipo de criatura.\n\nPerfil del compañero vestigio\n• Celestial, infernal o muerto viviente Pequeño, neutral. CA 13 + tu modificador por Carisma; iniciativa +2 (12); puntos de golpe 4 + cuatro veces tu nivel de brujo (tantos dados de golpe d6 como ese nivel); velocidad 1,5 m, volar 9 m (levitar).\n• Características. Fue 1 (−5), Des 14 (+2), Con 10 (+0), Int 15 (+2), Sab 15 (+2), Car 16 (+3).\n• Resistencias. Fuego (infernal), necrótico (muerto viviente) o radiante (celestial).\n• Inmunidades. Asustado, derribado, hechizado.\n• Sentidos e idiomas. Percepción pasiva 12; habla los idiomas que conozcas.\n• Vínculo del pacto. Suma tu bonificador por competencia a sus pruebas de característica y tiradas de salvación.\n• Golpe del vestigio. Ataque cuerpo a cuerpo o a distancia con tu modificador de ataque de conjuro, alcance 1,5 m o 18 m. Acierto: 1d6 + 3 + tu modificador por Carisma de daño de fuego (infernal), necrótico (muerto viviente) o radiante (celestial).\n• Poder divino (acción adicional, 1/día). Según su forma. Invocación maldita (muerto viviente): maldice durante 1 minuto a una criatura que pueda ver a 9 m o menos, que tiene desventaja en los ataques contra ti y contra el vestigio. Intercambio infernal (infernal): si estáis a 18 m o menos, os teletransportáis e intercambiáis el sitio. Toque sanador (celestial): otra criatura que toque recupera 2d8 + tu modificador por Carisma puntos de golpe y se libra de uno de estos estados: cegado, ensordecido o envenenado.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Conjuros del vestigio",
+        "en": "Vestige Spells"
+      },
+      "description": {
+        "es": "Elige uno de estos dominios de clérigo: Engaño, Guerra, Luz o Vida. Sus conjuros de dominio son conjuros de brujo para ti. Cuando tu nivel de brujo alcance un nivel de clérigo de la tabla de ese dominio, a partir de entonces siempre tienes preparados los conjuros correspondientes.\n\nPor ejemplo, con el dominio de la guerra tendrías en el nivel 3 saeta guía, arma mágica, escudo de fe y arma espiritual.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Poder del vestigio",
+        "en": "Vestige Power"
+      },
+      "description": {
+        "es": "Tu compañero vestigio recupera el uso de Poder divino cuando finalizas un descanso corto o largo y cuando usas Astucia mágica. Además, mientras estés a 9 m o menos de él, tienes resistencia a los mismos tipos de daño que él.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Recuperación del vestigio",
+        "en": "Vestige Recovery"
+      },
+      "description": {
+        "es": "Cuando los puntos de golpe de tu vestigio fueran a reducirse a 0, puedes usar una reacción y gastar un espacio de Magia del pacto para que pase a tener todos sus puntos de golpe. Después se teletransporta a un espacio libre que puedas ver a 9 m o menos de él. No puedes repetirlo hasta que finalices un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Apariencia de vida",
+        "en": "Semblance of Life"
+      },
+      "description": {
+        "es": "Como acción de magia, mientras el vestigio esté a 27 m o menos de ti, puedes transformarlo durante 1 hora en el espíritu de invocar celestial, invocar infernal o invocar muerto viviente, según su tipo. Usa ese perfil con un nivel de conjuro igual a la mitad de tu nivel de brujo (redondeando hacia abajo, máximo 9), pero conserva su personalidad, su Poder divino, sus puntos de golpe y sus dados de golpe.\n\nObtiene tantos puntos de golpe temporales como los puntos de golpe de esa forma. La transformación termina antes si se queda sin ellos, y los que resten se pierden al acabar.\n\nNo puedes repetirlo hasta que finalices un descanso largo.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

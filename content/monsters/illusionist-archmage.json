@@ -1,0 +1,127 @@
+{
+  "id": "monster-illusionist-archmage",
+  "slug": "illusionist-archmage",
+  "name": {
+    "es": "Archimago ilusionista",
+    "en": "Illusionist Archmage"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide (mago)",
+    "en": "Humanoid (Wizard)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "220 (40d8 + 40)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 16,
+    "con": 12,
+    "int": 20,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Con +6, Int +10, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +15, Engaño +8, Percepción +7, Sigilo +8",
+    "en": ""
+  },
+  "gear": {
+    "es": "Vara",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otros cinco idiomas",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El archimago tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El archimago realiza cuatro ataques de estallido arcano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido arcano",
+        "en": "Arcane Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +10, alcance 1,5 m o 45 m a distancia. Acierto: 21 (3d10 + 5) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El archimago lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: detectar magia, disfrazarse, invisibilidad, armadura de mago (incluida en la CA), mano de mago, ilusión menor, prestidigitación\n2/día cada uno: creación, imagen mayor, aura mágica de Nystul, apariencia\n1/día cada uno: espejismo arcano, terror abyecto",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Conjuros embaucadores (2/día)",
+        "en": "Beguiling Spells (2/Day)"
+      },
+      "description": {
+        "es": "El archimago lanza patrón hipnótico o imagen múltiple usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora (3/día)",
+        "en": "Protective Magic (3/Day)"
+      },
+      "description": {
+        "es": "El archimago lanza contrahechizo o escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "arcana"
+}

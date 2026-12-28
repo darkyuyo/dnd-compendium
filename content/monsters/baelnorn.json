@@ -1,0 +1,181 @@
+{
+  "id": "monster-baelnorn",
+  "slug": "baelnorn",
+  "name": {
+    "es": "Baelnorn",
+    "en": "Baelnorn"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente (mago)",
+    "en": "Undead (Wizard)"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 18,
+  "hitPoints": "255 (34d8 + 102)",
+  "initiative": "+15 (25)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 16,
+    "con": 16,
+    "int": 21,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +9, Con +9, Int +11, Sab +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +17, Historia +11, Percepción +8, Perspicacia +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Radiante, relámpago",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Todos",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "18",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El baelnorn puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El baelnorn tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El baelnorn realiza tres ataques con cualquier combinación de estallido arcano y toque paralizante. Puede sustituir dos de ellos por un uso de Lanzamiento de conjuros para lanzar relámpago (versión de nivel 4).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido arcano",
+        "en": "Arcane Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +11, alcance 1,5 m o 36 m a distancia. Acierto: 31 (4d12 + 5) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Toque paralizante",
+        "en": "Paralyzing Touch"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 1,5 m. Acierto: 10 (2d4 + 5) de daño de frío, y el objetivo tiene el estado de paralizado hasta el principio del siguiente turno del baelnorn.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El baelnorn lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 19):\nA voluntad: detectar magia, detectar pensamientos, disipar magia, invisibilidad, relámpago (versión de nivel 4), mano de mago, prestidigitación\n2/día cada uno: puerta dimensional, escudriñar\n1/día cada uno: clon, guardas y guardias",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Contrahechizo",
+        "en": "Counterspell"
+      },
+      "description": {
+        "es": "El baelnorn lanza contrahechizo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el baelnorn puede emplear un uso para llevar a cabo una de las siguientes acciones. El baelnorn recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mirada aterradora",
+        "en": "Frightening Glance"
+      },
+      "description": {
+        "es": "El baelnorn lanza terror usando la misma aptitud mágica que para su lanzamiento de conjuros. El baelnorn no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resplandor abrumador",
+        "en": "Overwhelming Radiance"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 19, cada criatura en una emanación de 6 m que se origina en el baelnorn; los muertos vivientes tienen desventaja en esta salvación. Fallo: 11 (2d10) de daño radiante. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte reparador",
+        "en": "Recuperative Teleport"
+      },
+      "description": {
+        "es": "El baelnorn se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver y recupera 11 (2d10) puntos de golpe. El baelnorn no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

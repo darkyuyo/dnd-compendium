@@ -432,6 +432,43 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-anillo-de-relampagos",
+    "slug": "anillo-de-relampagos",
+    "name": {
+      "es": "Anillo de relámpagos",
+      "en": "Lightning Ring"
+    },
+    "level": 8,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (un poco de pelo y un anillo de vidrio)",
+    "duration": {
+      "es": "Concentración, hasta 10 minutos",
+      "en": "Concentration, up to 10 minutes"
+    },
+    "description": {
+      "es": "Un anillo de electricidad llena una emanación de 3 m a tu alrededor. Cuando la emanación entre en el espacio de una criatura, o cuando una criatura entre en ella o acabe en ella su turno, puedes obligarla a hacer una tirada de salvación de Constitución. Si la falla, recibe 3d6 de daño de relámpago más 3d6 de daño de trueno y queda ensordecida durante 1 minuto. Si la supera, solo recibe la mitad del daño.\n\nMientras dure, puedes usar una acción de magia para emitir una línea de 18 m de largo y 1,5 m de ancho en la dirección que elijas. Cada criatura en ella hace una tirada de salvación de Destreza y recibe 6d6 de daño de relámpago si la falla, o la mitad si la supera.",
+      "en": ""
+    },
+    "classes": [
+      "druid",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-animar-a-los-muertos",
     "slug": "animar-a-los-muertos",
     "name": {
@@ -895,6 +932,42 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-aura-de-evasion",
+    "slug": "aura-de-evasion",
+    "name": {
+      "es": "Aura de evasión",
+      "en": "Aura of Evasion"
+    },
+    "level": 7,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Irradias un aura de presteza en una emanación de 9 m. Mientras estéis en ella, tú y tus aliados tenéis ventaja en las tiradas de salvación de Destreza. Si un efecto permite salvar con Destreza para recibir solo la mitad del daño, quien esté protegido no recibe daño si la supera y solo la mitad si la falla.\n\nLas criaturas incapacitadas no obtienen ningún beneficio del aura.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-aura-de-pureza",
@@ -1423,6 +1496,43 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-cabezadita",
+    "slug": "cabezadita",
+    "name": {
+      "es": "Cabezadita",
+      "en": "Catnap"
+    },
+    "level": 3,
+    "school": {
+      "es": "Encantamiento",
+      "en": "Enchantment"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "components": "S, M (una pizca de arena)",
+    "duration": {
+      "es": "10 minutos",
+      "en": "10 minutes"
+    },
+    "description": {
+      "es": "Con un gesto tranquilizador, hasta tres criaturas voluntarias que puedas ver dentro del alcance quedan inconscientes durante el conjuro. Termina para un objetivo si recibe daño o si otra criatura usa una acción para despertarlo.\n\nQuien permanezca inconsciente toda la duración obtiene los beneficios de un descanso corto y no puede volver a verse afectado por este conjuro hasta que finalice un descanso largo.\n\nCon un espacio de conjuro de nivel superior. Puedes elegir una criatura voluntaria más por cada nivel del espacio por encima del 3.",
+      "en": ""
+    },
+    "classes": [
+      "artificer",
+      "bard",
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-caida-de-pluma",
     "slug": "caida-de-pluma",
     "name": {
@@ -1672,6 +1782,48 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-campo-de-duelo",
+    "slug": "campo-de-duelo",
+    "name": {
+      "es": "Campo de duelo",
+      "en": "Dueling Ground"
+    },
+    "level": 2,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "10 minutos o un ritual",
+      "en": "10 minutes or Ritual"
+    },
+    "range": {
+      "es": "Toque",
+      "en": "Touch"
+    },
+    "components": "V, S, M (una bandera de seda que valga al menos 100 po)",
+    "duration": {
+      "es": "1 hora",
+      "en": "1 hour"
+    },
+    "description": {
+      "es": "Creas un campo de duelo delimitado por un círculo de runas brillantes, en una esfera de 4,5 m de radio centrada en el punto del suelo que toques. Al crearlo, designas como objetivos a dos criaturas voluntarias que estén dentro. El conjuro termina antes si entra otra criatura.\n\nSi los puntos de golpe de un objetivo se reducen a 0 en el campo, queda estable y se teletransporta al espacio libre más cercano fuera de él. Si un efecto fuera a matarlo en el acto sin causar daño, no muere: queda con 0 puntos de golpe, inconsciente y estable, y también se teletransporta fuera.\n\nCuando solo queda un objetivo, unas runas como las del suelo brillan un instante alrededor de su cabeza a modo de corona.\n\nCon un espacio de conjuro de nivel superior. Puedes elegir una criatura voluntaria más por cada nivel del espacio por encima del 2.",
+      "en": ""
+    },
+    "classes": [
+      "artificer",
+      "bard",
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-caparazon-antivida",
@@ -2895,6 +3047,43 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-consciencia-fracturada",
+    "slug": "consciencia-fracturada",
+    "name": {
+      "es": "Consciencia fracturada",
+      "en": "Fractured Awareness"
+    },
+    "level": 7,
+    "school": {
+      "es": "Adivinación",
+      "en": "Divination"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Inundas a una criatura que puedas ver dentro del alcance con visiones contradictorias de muchos futuros posibles. Hace una tirada de salvación de Inteligencia. Si la falla, recibe 12d10 de daño psíquico y tiene desventaja en las pruebas con d20 durante el conjuro. Si la supera, solo recibe la mitad del daño y el conjuro termina.\n\nAl final de cada uno de sus turnos, el objetivo afectado repite la salvación y, si la supera, el conjuro termina.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-contactar-con-otro-plano",
     "slug": "contactar-con-otro-plano",
     "name": {
@@ -3530,6 +3719,42 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-cuerpo-de-hierro",
+    "slug": "cuerpo-de-hierro",
+    "name": {
+      "es": "Cuerpo de hierro",
+      "en": "Iron Body"
+    },
+    "level": 8,
+    "school": {
+      "es": "Transmutación",
+      "en": "Transmutation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Toque",
+      "en": "Touch"
+    },
+    "components": "V, S, M (polvo de diamante que valga al menos 250 po y que el conjuro consume)",
+    "duration": {
+      "es": "Concentración, hasta 1 hora",
+      "en": "Concentration, up to 1 hour"
+    },
+    "description": {
+      "es": "Una criatura voluntaria que toques se convierte en metal vivo. Hasta que termine el conjuro, su nivel de cansancio no puede aumentar, tiene resistencia al daño contundente, cortante, de fuego y perforante, y es inmune al daño de veneno y a los estados de envenenado, paralizado y petrificado. Si sufría alguno de esos estados al lanzar el conjuro, se libra de él.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-curar",
@@ -4255,6 +4480,42 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-detonar",
+    "slug": "detonar",
+    "name": {
+      "es": "Detonar",
+      "en": "Detonate"
+    },
+    "level": 9,
+    "school": {
+      "es": "Evocación",
+      "en": "Evocation"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "150 m",
+      "en": "500 feet"
+    },
+    "components": "V, S, M (un trozo de yesca)",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Creas una semilla explosiva dentro de una criatura que puedas ver dentro del alcance. El objetivo hace una tirada de salvación de Constitución y recibe 10d10 de daño de fuego si la falla, o la mitad si la supera.\n\nDespués estalla. Cada criatura en una emanación de 18 m alrededor del objetivo, sin incluirlo, hace una tirada de salvación de Destreza, con desventaja si el conjuro redujo al objetivo a 0 puntos de golpe. Recibe 10d10 de daño de fuego si la falla, o la mitad si la supera.\n\nLos objetos no mágicos de la emanación que nadie lleve puestos ni sostenga también reciben el daño y, si son inflamables, empiezan a arder.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-disco-flotante-de-tenser",
     "slug": "disco-flotante-de-tenser",
     "name": {
@@ -4401,6 +4662,43 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-distancia-distorsionada",
+    "slug": "distancia-distorsionada",
+    "name": {
+      "es": "Distancia distorsionada",
+      "en": "Distorted Distance"
+    },
+    "level": 4,
+    "school": {
+      "es": "Ilusionismo",
+      "en": "Illusion"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 10 minutos",
+      "en": "Concentration, up to 10 minutes"
+    },
+    "description": {
+      "es": "Dilatas el espacio con una ilusión que llena una esfera de 18 m de radio centrada en un punto dentro del alcance. Para cada criatura que puedas ver en ella, puedes elegir uno de estos efectos:\n\n• Alargamiento mareante. Hace una tirada de salvación de Inteligencia. Si la falla, recibe 2d10 de daño psíquico y la esfera es terreno difícil para ella hasta el final de su turno.\n• Espacio acortado. Su velocidad aumenta en 6 m hasta el final de su siguiente turno.\n\nHasta que termine el conjuro, cuando una criatura entre en la esfera o acabe su turno en ella, puedes aplicarle uno de los efectos. Cada criatura solo puede verse afectada una vez por turno.",
+      "en": ""
+    },
+    "classes": [
+      "artificer",
+      "bard",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-dominar-bestia",
@@ -4584,6 +4882,40 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-dragon-ilusorio",
+    "slug": "dragon-ilusorio",
+    "name": {
+      "es": "Dragón ilusorio",
+      "en": "Illusory Dragon"
+    },
+    "level": 8,
+    "school": {
+      "es": "Ilusionismo",
+      "en": "Illusion"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Con hebras de materia del Páramo Sombrío creas un dragón de sombra Enorme en un espacio libre que puedas ver dentro del alcance. Ocupa su espacio como si fuera una criatura y es tangible, pero es inmune a todo el daño y a todos los estados.\n\nCuando aparece, cada enemigo que pueda verlo hace una tirada de salvación de Sabiduría. Si la falla, suelta lo que sostenga y queda asustado durante el conjuro. Si acaba su turno en un lugar sin línea de visión hasta la ilusión, repite la salvación y, si la supera, deja de estar asustado.\n\nComo acción adicional, puedes mover la ilusión hasta 18 m. En cualquier momento de ese movimiento puedes hacer que exhale energía en un cono de 18 m. Cada criatura en él hace una tirada de salvación de Inteligencia y recibe 6d6 de daño de ácido, frío, fuego, necrótico, relámpago o veneno (lo eliges al crear el dragón) si la falla, o la mitad si la supera.\n\nUna criatura que use la acción de estudiar para examinar al dragón descubre que es una ilusión si supera una prueba de Inteligencia (Investigación) contra tu CD de conjuros. A partir de entonces ve a través de él y tiene ventaja en las salvaciones para dejar de estar asustada y para resistir su aliento.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-duelo-forzado",
@@ -4832,6 +5164,42 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-enervacion",
+    "slug": "enervacion",
+    "name": {
+      "es": "Enervación",
+      "en": "Enervation"
+    },
+    "level": 5,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Un tentáculo de oscuridad drena la vida de una criatura que puedas ver dentro del alcance, que hace una tirada de salvación de Destreza. Si la falla, recibe 6d8 de daño necrótico y, en cada uno de tus turnos siguientes, puedes usar una acción adicional para causarle 2d8 de daño necrótico automáticamente. El conjuro termina si el objetivo sale del alcance o tiene cobertura total respecto a ti. Si supera la salvación, solo recibe la mitad del daño inicial y el conjuro termina.\n\nCada vez que el conjuro cause daño, recuperas tantos puntos de golpe como la mitad del daño necrótico causado.\n\nCon un espacio de conjuro de nivel superior. El daño inicial aumenta en 1d8 por cada nivel del espacio por encima del 5.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-enganar",
@@ -5439,6 +5807,43 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-espejos-hipnoticos",
+    "slug": "espejos-hipnoticos",
+    "name": {
+      "es": "Espejos hipnóticos",
+      "en": "Entrancing Mirrors"
+    },
+    "level": 8,
+    "school": {
+      "es": "Ilusionismo",
+      "en": "Illusion"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "27 m",
+      "en": "90 feet"
+    },
+    "components": "V, S, M (un trozo de espejo)",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Creas decenas de espejos ilusorios que confunden a hasta tres criaturas que puedas ver dentro del alcance. Cada una hace una tirada de salvación de Inteligencia. Si la falla, recibe 7d6 de daño psíquico y queda aturdida; mientras lo esté, su velocidad se reduce a la mitad. Si la supera, solo recibe la mitad del daño.\n\nUn objetivo aturdido repite la salvación al final de cada uno de sus turnos y, si la supera, el conjuro termina para él.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-espiritus-guardianes",
     "slug": "espiritus-guardianes",
     "name": {
@@ -5505,6 +5910,43 @@
       "sorcerer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-estallido-purulento",
+    "slug": "estallido-purulento",
+    "name": {
+      "es": "Estallido purulento",
+      "en": "Festering Blast"
+    },
+    "level": 4,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Lanzas un miasma en una línea de 18 m de largo y 3 m de ancho en la dirección que elijas. Cada criatura en la línea hace una tirada de salvación de Constitución. Si la falla, recibe 4d10 de daño necrótico y queda envenenada durante el conjuro; mientras lo esté, recibe 2d10 de daño de veneno al principio de cada uno de sus turnos.\n\nAl final de cada uno de sus turnos, la criatura envenenada repite la salvación y, si la supera, el conjuro termina para ella.\n\nCon un espacio de conjuro de nivel superior. El daño inicial aumenta en 1d10 por cada nivel del espacio por encima del 4.",
+      "en": ""
+    },
+    "classes": [
+      "druid",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-estatica-sinaptica",
@@ -5688,6 +6130,115 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-familiar-de-batalla",
+    "slug": "familiar-de-batalla",
+    "name": {
+      "es": "Familiar de batalla",
+      "en": "Battle Familiar"
+    },
+    "level": 2,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "3 m",
+      "en": "10 feet"
+    },
+    "components": "V, S, M (un diamante que valga al menos 25 po)",
+    "duration": {
+      "es": "1 hora",
+      "en": "1 hour"
+    },
+    "description": {
+      "es": "Invocas un familiar cargado de poder mágico en un espacio libre dentro del alcance. Parece un animal a tu elección, pero es un celestial, un feérico o un infernal, y usa el perfil de abajo. Elige también su forma: acechador, bruto o volador.\n\nCombate. Es tu aliado y el de tus aliados. Tira su propia iniciativa y actúa en su propio turno.\n\nDesaparición. Desaparece al terminar el conjuro, al quedarse con 0 puntos de golpe o si mueres, y deja en su espacio lo que llevara. Si vuelves a lanzar el conjuro, decides si regresa el mismo u otro distinto.\n\nSolo un familiar. Si lo lanzas teniendo ya uno de este conjuro, el nuevo lo reemplaza. Si tienes un familiar de encontrar familiar, en vez de invocar otro lo fortaleces: puede atacar además de realizar otras acciones y usa este perfil, aunque conserva su tipo de criatura, alineamiento, puntos de golpe, dados de golpe y rasgos de aquel conjuro. Obtiene tantos puntos de golpe temporales como los puntos de golpe del familiar de batalla; el conjuro termina si se queda sin ellos, y los que resten se pierden al acabar.\n\nPerfil del familiar de batalla\n• Celestial, feérico o infernal Mediano, neutral. CA 11 + el nivel del conjuro (+2 si es bruto); iniciativa +3 (13); velocidad 12 m, nadar 9 m, volar 9 m (levitar; solo volador).\n• Puntos de golpe. 30 (bruto) o 20 (acechador o volador), más 5 por cada nivel del conjuro por encima del 2.\n• Características. Fue 16 (+3), Des 16 (+3), Con 12 (+1), Int 8 (−1), Sab 13 (+1), Car 10 (+0).\n• Inmunidades, sentidos e idiomas. Asustado y hechizado; Percepción pasiva 11; entiende los idiomas que conozcas.\n• Talentoso. Suma la mitad del nivel del conjuro (redondeando hacia abajo) a sus pruebas de característica y tiradas de salvación.\n• Sobrevolar (solo volador). No provoca ataques de oportunidad al salir volando del alcance de un enemigo.\n• Ataque múltiple. Hace tantos ataques de Desgarrar como la mitad del nivel del conjuro (redondeando hacia abajo). Puede sustituir uno por Merodear, si lo tiene.\n• Desgarrar. Ataque cuerpo a cuerpo con tu modificador de ataque de conjuro, alcance 1,5 m. Acierto: 1d8 + 3 + el nivel del conjuro de daño de fuerza.\n• Merodear (solo acechador). Se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad y después puede esconderse.\n\nCon un espacio de conjuro de nivel superior. El perfil usa el nivel del espacio como nivel del conjuro.",
+      "en": ""
+    },
+    "classes": [
+      "druid",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
+    "id": "spell-farol-espiritual",
+    "slug": "farol-espiritual",
+    "name": {
+      "es": "Farol espiritual",
+      "en": "Spirit Lantern"
+    },
+    "level": 5,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (un farol negro)",
+    "duration": {
+      "es": "10 minutos",
+      "en": "10 minutes"
+    },
+    "description": {
+      "es": "Sobre ti flota un farol negro y fantasmal que emite luz tenue en un radio de 18 m. Cuando un enemigo muere en esa luz, un fragmento de su alma entra en el farol. Caben tantos fragmentos como tu modificador por aptitud mágica, y se disipan al terminar el conjuro.\n\nComo acción adicional, puedes gastar un fragmento para crear uno de estos efectos sobre una criatura que puedas ver a 18 m o menos de ti:\n\n• Drenar vida. La criatura hace una tirada de salvación de Constitución y recibe 4d8 más tu modificador por aptitud mágica de daño necrótico si la falla, o la mitad si la supera.\n• Proteger a un aliado. Las demás criaturas tienen desventaja en las tiradas de ataque contra ella hasta el principio de tu siguiente turno.\n• Reparar a un muerto viviente. Un muerto viviente recupera 4d8 más tu modificador por aptitud mágica puntos de golpe.",
+      "en": ""
+    },
+    "classes": [
+      "artificer",
+      "cleric",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
+    "id": "spell-fascinar",
+    "slug": "fascinar",
+    "name": {
+      "es": "Fascinar",
+      "en": "Transfix"
+    },
+    "level": 7,
+    "school": {
+      "es": "Encantamiento",
+      "en": "Enchantment"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Tu aspecto se vuelve sobrenatural y cautivador. Una criatura que puedas ver a 18 m o menos de ti debe superar una tirada de salvación de Carisma o queda hechizada durante el conjuro.\n\nMientras lo esté, está incapacitada y, si se encuentra a más de 1,5 m de ti, en su turno se acerca por la ruta más directa hasta quedar a esa distancia. Si acaba su turno a 1,5 m o menos de ti, recibe 4d8 de daño psíquico. No evita los ataques de oportunidad, pero antes de entrar en terreno dañino, como lava o un foso, repite la salvación y, si la supera, el conjuro termina para ella.\n\nEn tus turnos siguientes puedes usar una acción de magia para elegir a otra criatura, pero no a una que ya haya superado la salvación contra este lanzamiento.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d8 por cada nivel del espacio por encima del 7.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-favor-divino",
@@ -5977,7 +6528,7 @@
     "slug": "fuente-de-luz-lunar",
     "name": {
       "es": "Fuente de luz lunar",
-      "en": "Moonbeam"
+      "en": "Fount of Moonlight"
     },
     "level": 4,
     "school": {
@@ -7227,6 +7778,43 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-infundir-duda",
+    "slug": "infundir-duda",
+    "name": {
+      "es": "Infundir duda",
+      "en": "Inflict Doubt"
+    },
+    "level": 3,
+    "school": {
+      "es": "Encantamiento",
+      "en": "Enchantment"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Haces que una criatura que puedas ver dentro del alcance dude de sí misma. Debe superar una tirada de salvación de Sabiduría o tiene desventaja en las pruebas con d20 durante el conjuro. Repite la salvación al final de cada uno de sus turnos y, si la supera, el conjuro termina para ella.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-inmovilizar-monstruo",
     "slug": "inmovilizar-monstruo",
     "name": {
@@ -7621,6 +8209,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-invocar-dinosaurio",
+    "slug": "invocar-dinosaurio",
+    "name": {
+      "es": "Invocar dinosaurio",
+      "en": "Summon Dinosaur"
+    },
+    "level": 6,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "27 m",
+      "en": "90 feet"
+    },
+    "components": "V, S, M (una escama pulida que valga al menos 600 po)",
+    "duration": {
+      "es": "Concentración, hasta 1 hora",
+      "en": "Concentration, up to 1 hour"
+    },
+    "description": {
+      "es": "Llamas al espíritu de un dinosaurio primigenio, que aparece en un espacio libre que puedas ver dentro del alcance y usa el perfil de abajo. Elige anquilosaurio, tiranosaurio o triceratops: se parece a él y de ello dependen algunos detalles. Desaparece si se queda con 0 puntos de golpe o al terminar el conjuro.\n\nEs tu aliado y el de tus aliados. En combate comparte tu iniciativa y actúa justo después de ti. Obedece tus órdenes verbales sin que gastes ninguna acción; si no le das ninguna, esquiva y se mueve para evitar el peligro.\n\nPerfil del espíritu dinosaurio\n• Bestia (dinosaurio) Enorme, neutral. CA 11 + el nivel del conjuro (+2 si es anquilosaurio); iniciativa +0 (10); puntos de golpe 60 + 10 por cada nivel del conjuro por encima del 6; velocidad 12 m.\n• Características. Fue 21 (+5), Des 11 (+0), Con 15 (+2), Int 4 (−3), Sab 12 (+1), Car 9 (−1).\n• Sentidos e idiomas. Percepción pasiva 11; entiende los idiomas que conozcas.\n• Monstruo de asedio (solo anquilosaurio). Causa el doble de daño a objetos y estructuras.\n• Robusto. Suma la mitad del nivel del conjuro (redondeando hacia abajo) a sus tiradas de salvación de Fuerza y Constitución.\n• Ataque múltiple. Hace tantos ataques como la mitad del nivel del conjuro (redondeando hacia abajo), todos con tu modificador de ataque de conjuro.\n• Cornada (solo triceratops). Alcance 1,5 m. Acierto: 1d10 + 5 + el nivel del conjuro de daño perforante. Si el objetivo es Enorme o más pequeño y el espíritu se movió al menos 6 m en línea recta hacia él justo antes, recibe 1d10 de daño perforante adicional y queda derribado.\n• Golpe. Alcance 3 m. Acierto: 1d10 + 5 + el nivel del conjuro de daño contundente.\n• Mordisco (solo tiranosaurio). Alcance 3 m. Acierto: 2d10 + 5 + el nivel del conjuro de daño perforante. Si el objetivo es Grande o más pequeño, queda agarrado (la CD para escapar es tu CD de conjuros) y, mientras lo esté, apresado.\n\nCon un espacio de conjuro de nivel superior. El perfil usa el nivel del espacio como nivel del conjuro.",
+      "en": ""
+    },
+    "classes": [
+      "druid"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-invocar-dragon",
     "slug": "invocar-dragon",
     "name": {
@@ -7798,6 +8420,75 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-invocar-planta",
+    "slug": "invocar-planta",
+    "name": {
+      "es": "Invocar planta",
+      "en": "Summon Plant"
+    },
+    "level": 5,
+    "school": {
+      "es": "Conjuración",
+      "en": "Conjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "27 m",
+      "en": "90 feet"
+    },
+    "components": "V, S, M (hierbas que valgan al menos 500 po)",
+    "duration": {
+      "es": "Concentración, hasta 1 hora",
+      "en": "Concentration, up to 1 hour"
+    },
+    "description": {
+      "es": "Llamas al espíritu de una planta animada, que aparece en un espacio libre que puedas ver dentro del alcance y usa el perfil de abajo. Elige árbol, enredadera u hongo: se parece a ello y de ello dependen algunos detalles. Desaparece si se queda con 0 puntos de golpe o al terminar el conjuro.\n\nEs tu aliado y el de tus aliados. En combate comparte tu iniciativa y actúa justo después de ti. Obedece tus órdenes verbales sin que gastes ninguna acción; si no le das ninguna, esquiva y se mueve para evitar el peligro.\n\nPerfil del espíritu planta\n• Planta Grande, neutral. CA 11 + el nivel del conjuro (+2 si es árbol); iniciativa +1 (11); puntos de golpe 50 + 10 por cada nivel del conjuro por encima del 5; velocidad 12 m, trepar 12 m (solo enredadera).\n• Características. Fue 17 (+3), Des 13 (+1), Con 14 (+2), Int 10 (+0), Sab 13 (+1), Car 10 (+0).\n• Vulnerabilidades. Fuego (árbol) o cortante (enredadera u hongo).\n• Sentidos e idiomas. Percepción pasiva 11; entiende los idiomas que conozcas.\n• Monstruo de asedio (solo árbol). Causa el doble de daño a objetos y estructuras.\n• Ataque múltiple. Hace tantos ataques como la mitad del nivel del conjuro (redondeando hacia abajo), todos con tu modificador de ataque de conjuro.\n• Golpe (solo árbol o enredadera). Alcance 1,5 m. Acierto: 1d10 + 3 + el nivel del conjuro de daño contundente.\n• Rociada de esporas (solo hongo). Cuerpo a cuerpo o a distancia, alcance 1,5 m o 9 m. Acierto: 1d4 + el nivel del conjuro de daño de veneno, y el objetivo queda envenenado hasta el final de su siguiente turno. Si ya lo estaba, recibe en cambio 3d4 de daño de veneno adicional.\n• Escabullirse (acción adicional, solo enredadera). Realiza la acción de correr o de destrabarse.\n\nCon un espacio de conjuro de nivel superior. El perfil usa el nivel del espacio como nivel del conjuro.",
+      "en": ""
+    },
+    "classes": [
+      "druid",
+      "ranger"
+    ],
+    "source": "arcana"
+  },
+  {
+    "id": "spell-invulnerabilidad",
+    "slug": "invulnerabilidad",
+    "name": {
+      "es": "Invulnerabilidad",
+      "en": "Invulnerability"
+    },
+    "level": 9,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (un trozo de adamantina que valga al menos 500 po y que el conjuro consume)",
+    "duration": {
+      "es": "Concentración, hasta 10 minutos",
+      "en": "Concentration, up to 10 minutes"
+    },
+    "description": {
+      "es": "Eres inmune a todo el daño hasta que termine el conjuro.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-jaula-de-fuerza",
     "slug": "jaula-de-fuerza",
     "name": {
@@ -7901,6 +8592,42 @@
       "warlock"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-lamento-de-la-banshee",
+    "slug": "lamento-de-la-banshee",
+    "name": {
+      "es": "Lamento de la banshee",
+      "en": "Wail of the Banshee"
+    },
+    "level": 9,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Lanzas un grito terrible que puede matar a quien lo oiga. Elige hasta diez criaturas dentro del alcance. Las que tengan 50 puntos de golpe o menos mueren. Las demás hacen una tirada de salvación de Constitución: si la fallan, reciben 12d10 de daño psíquico y quedan ensordecidas durante 1 hora; si la superan, solo reciben la mitad del daño.\n\nEl conjuro no afecta a quien no pueda oírte.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-latigo-de-espinas",
@@ -8305,6 +9032,40 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-lucubracion-de-mordenkainen",
+    "slug": "lucubracion-de-mordenkainen",
+    "name": {
+      "es": "Lucubración de Mordenkainen",
+      "en": "Mordenkainen's Lucubration"
+    },
+    "level": 5,
+    "school": {
+      "es": "Adivinación",
+      "en": "Divination"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Recuperas hasta dos espacios de conjuro gastados de nivel 2 o inferior.\n\nCon un espacio de conjuro de nivel superior. El nivel máximo de los espacios que recuperas pasa a ser 3 (con un espacio de nivel 6 o 7) o 4 (con uno de nivel 8 o superior).",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-luz",
     "slug": "luz",
     "name": {
@@ -8701,6 +9462,42 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-marchitar-y-florecer",
+    "slug": "marchitar-y-florecer",
+    "name": {
+      "es": "Marchitar y florecer",
+      "en": "Wither and Bloom"
+    },
+    "level": 2,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, S, M (una enredadera marchita trenzada en un aro)",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Invocas a la vez la muerte y la vida en una esfera de 3 m de radio centrada en un punto dentro del alcance. Cada criatura que elijas en la zona hace una tirada de salvación de Constitución y recibe 3d6 de daño necrótico si la falla, o la mitad si la supera. Las plantas no mágicas de la zona que no sean criaturas se marchitan.\n\nAdemás, una criatura de la zona a tu elección puede gastar y tirar uno de sus dados de golpe y recuperar tantos puntos de golpe como el resultado más tu modificador por aptitud mágica.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 y se puede gastar un dado de golpe más por cada nivel del espacio por encima del 2. Tu modificador por aptitud mágica solo se suma una vez.",
+      "en": ""
+    },
+    "classes": [
+      "druid",
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-mastin-fiel-de-mordenkainen",
     "slug": "mastin-fiel-de-mordenkainen",
     "name": {
@@ -8734,6 +9531,42 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-melodia-perturbadora",
+    "slug": "melodia-perturbadora",
+    "name": {
+      "es": "Melodía perturbadora",
+      "en": "Disruptive Tune"
+    },
+    "level": 2,
+    "school": {
+      "es": "Abjuración",
+      "en": "Abjuration"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Una melodía molesta suena un momento en una esfera de 6 m de radio centrada en un punto dentro del alcance. Cada criatura que esté en ella hace una tirada de salvación de Constitución. Si la falla, pierde la concentración y, durante el conjuro, tiene desventaja en las tiradas de salvación de Constitución para mantenerla.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-mensaje",
@@ -8880,6 +9713,40 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-momento-de-presciencia",
+    "slug": "momento-de-presciencia",
+    "name": {
+      "es": "Momento de presciencia",
+      "en": "Moment of Prescience"
+    },
+    "level": 8,
+    "school": {
+      "es": "Adivinación",
+      "en": "Divination"
+    },
+    "castingTime": {
+      "es": "Reacción, que llevas a cabo cuando fallas una prueba con d20 o cuando una criatura te acierta con una tirada de ataque",
+      "en": "Reaction, which you take when you fail a D20 Test or when a creature hits you with an attack roll"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Un sexto sentido te guía en el momento justo. El resultado del dado de tu prueba con d20 fallida pasa a ser un 20, o el de la tirada de ataque que te acertó pasa a ser un 1.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-mover-la-tierra",
@@ -9487,6 +10354,42 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-oleadas-de-cansancio",
+    "slug": "oleadas-de-cansancio",
+    "name": {
+      "es": "Oleadas de cansancio",
+      "en": "Waves of Exhaustion"
+    },
+    "level": 5,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción adicional",
+      "en": "Bonus Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S, M (un trozo de carne seca)",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Te rodea un nimbo de luz gris parpadeante. Mientras dure, puedes usar una acción de magia para emitir una oleada en un cono de 18 m. Las criaturas de la zona deben superar una tirada de salvación de Constitución o sufren 1 nivel de cansancio. El conjuro no puede elevar el cansancio de una criatura por encima del nivel 4, y los niveles que cause desaparecen cuando termina.",
+      "en": ""
+    },
+    "classes": [
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-orbe-cromatico",
     "slug": "orbe-cromatico",
     "name": {
@@ -9700,6 +10603,43 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-palabra-de-poder-dolor",
+    "slug": "palabra-de-poder-dolor",
+    "name": {
+      "es": "Palabra de poder: dolor",
+      "en": "Power Word Pain"
+    },
+    "level": 7,
+    "school": {
+      "es": "Encantamiento",
+      "en": "Enchantment"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Pronuncias una palabra que causa un dolor atroz a una criatura que puedas ver dentro del alcance. Recibe 6d8 de daño de fuerza y, si tiene 100 puntos de golpe o menos, queda además hechizada durante el conjuro.\n\nMientras esté hechizada, su velocidad no puede superar los 3 m y tiene desventaja en las pruebas con d20, salvo en las tiradas de salvación de Constitución. Además, si intenta lanzar un conjuro, antes debe superar una tirada de salvación de Constitución. Si la falla, el conjuro se disipa sin efecto y pierde la acción, acción adicional o reacción empleada, pero no el espacio de conjuro.\n\nAl final de cada uno de sus turnos, el objetivo hechizado hace una tirada de salvación de Constitución y, si la supera, el conjuro termina para él.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-palabra-de-poder-fortalecer",
@@ -11824,6 +12764,43 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-retejer-el-destino",
+    "slug": "retejer-el-destino",
+    "name": {
+      "es": "Retejer el destino",
+      "en": "Reweave Fate"
+    },
+    "level": 7,
+    "school": {
+      "es": "Adivinación",
+      "en": "Divination"
+    },
+    "castingTime": {
+      "es": "Reacción, que llevas a cabo cuando una criatura que puedes ver a 18 m o menos de ti falla una prueba con d20",
+      "en": "Reaction, which you take when a creature you can see within 60 feet of you fails a D20 Test"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "S",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Desenredas un hilo del destino para propiciar otro resultado. La criatura puede repetir la prueba con ventaja y debe usar la nueva tirada. Si tiene éxito, obtiene 6d10 puntos de golpe temporales.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "cleric",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-retirada-expeditiva",
     "slug": "retirada-expeditiva",
     "name": {
@@ -11859,6 +12836,40 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-retrospeccion",
+    "slug": "retrospeccion",
+    "name": {
+      "es": "Retrospección",
+      "en": "Hindsight"
+    },
+    "level": 9,
+    "school": {
+      "es": "Adivinación",
+      "en": "Divination"
+    },
+    "castingTime": {
+      "es": "10 minutos",
+      "en": "10 minutes"
+    },
+    "range": {
+      "es": "150 m",
+      "en": "500 feet"
+    },
+    "components": "V, S, M (un reloj de arena diminuto que valga al menos 500 po y que el conjuro consume)",
+    "duration": {
+      "es": "Concentración, hasta 1 hora",
+      "en": "Concentration, up to 1 hour"
+    },
+    "description": {
+      "es": "Miras hacia atrás en el tiempo. Ves lo que ha ocurrido dentro del alcance durante los últimos 10 años, a un ritmo aproximado de un día por segundo. Mientras dure el conjuro puedes ralentizar, pausar, rebobinar o acelerar las visiones a voluntad.",
+      "en": ""
+    },
+    "classes": [
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-revivir",
@@ -13035,6 +14046,43 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-terreno-incierto",
+    "slug": "terreno-incierto",
+    "name": {
+      "es": "Terreno incierto",
+      "en": "Uncertain Footing"
+    },
+    "level": 2,
+    "school": {
+      "es": "Ilusionismo",
+      "en": "Illusion"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S, M (una lente deformada)",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Creas obstáculos ilusorios, como rocas o púas, para entorpecer a hasta tres criaturas que puedas ver dentro del alcance. Cada una hace una tirada de salvación de Inteligencia. Si la falla, su velocidad se reduce a la mitad y no puede correr. Repite la salvación al final de cada uno de sus turnos y, si la supera, el conjuro termina para ella.",
+      "en": ""
+    },
+    "classes": [
+      "artificer",
+      "bard",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-terror",
     "slug": "terror",
     "name": {
@@ -13141,6 +14189,42 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-tierra-sepulcral",
+    "slug": "tierra-sepulcral",
+    "name": {
+      "es": "Tierra sepulcral",
+      "en": "Grave Ground"
+    },
+    "level": 5,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S, M (un puñado de tierra de una tumba)",
+    "duration": {
+      "es": "Concentración, hasta 1 minuto",
+      "en": "Concentration, up to 1 minute"
+    },
+    "description": {
+      "es": "Unas manos esqueléticas brotan del suelo dentro del alcance, en una zona de hasta cuatro cuadrados de 3 m que colocas como quieras, cada uno contiguo al menos a otro. La zona es terreno difícil para tus enemigos.\n\nTodo enemigo que esté en ella cuando aparecen las manos hace una tirada de salvación de Fuerza. Si la falla, recibe 6d6 de daño necrótico y, hasta el final de su siguiente turno, resta 1d6 a todas sus tiradas de daño. También la hace si entra en la zona o acaba en ella su turno, pero solo una vez por turno.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d6 por cada nivel del espacio por encima del 5.",
+      "en": ""
+    },
+    "classes": [
+      "cleric",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-toque-helado",
@@ -13459,6 +14543,41 @@
       "wizard"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-torrente-de-energia-negativa",
+    "slug": "torrente-de-energia-negativa",
+    "name": {
+      "es": "Torrente de energía negativa",
+      "en": "Negative Energy Flood"
+    },
+    "level": 5,
+    "school": {
+      "es": "Nigromancia",
+      "en": "Necromancy"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "18 m",
+      "en": "60 feet"
+    },
+    "components": "V, M (un hueso roto y un cuadrado de seda negra)",
+    "duration": {
+      "es": "Instantáneo",
+      "en": "Instantaneous"
+    },
+    "description": {
+      "es": "Envías cintas de energía negativa contra una criatura que puedas ver dentro del alcance. Si no es un muerto viviente, hace una tirada de salvación de Constitución y recibe 3d10 + 25 de daño necrótico si la falla, o la mitad si la supera. Un humanoide al que mate este conjuro se alza al principio de tu siguiente turno como un zombi que obedece tus órdenes verbales durante 24 horas; después actúa según su naturaleza.\n\nSi el objetivo es un muerto viviente, obtiene 3d10 puntos de golpe temporales.\n\nCon un espacio de conjuro de nivel superior. El daño aumenta en 1d10 por cada nivel del espacio por encima del 5.",
+      "en": ""
+    },
+    "classes": [
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-trepar-cual-aracnido",
@@ -13816,6 +14935,43 @@
     "source": "phb2024"
   },
   {
+    "id": "spell-vision-de-los-eones",
+    "slug": "vision-de-los-eones",
+    "name": {
+      "es": "Visión de los eones",
+      "en": "Vision of Elapsing Eons"
+    },
+    "level": 9,
+    "school": {
+      "es": "Ilusionismo",
+      "en": "Illusion"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "36 m",
+      "en": "120 feet"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "1 minuto",
+      "en": "1 minute"
+    },
+    "description": {
+      "es": "Haces creer a una criatura que puedas ver dentro del alcance que ella y su entorno se desmoronan, como si pasaran eones en unos instantes. Debe superar una tirada de salvación de Inteligencia o recibe 10d12 de daño psíquico y queda paralizada durante el conjuro.\n\nMientras lo esté, repite la salvación al final de cada uno de sus turnos: si la falla, sufre 1 nivel de cansancio; si la supera, el conjuro termina. También termina si alguien a 1,5 m o menos usa una acción para sacarla de la ilusión.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "source": "arcana"
+  },
+  {
     "id": "spell-vision-en-la-oscuridad",
     "slug": "vision-en-la-oscuridad",
     "name": {
@@ -14000,6 +15156,41 @@
       "artificer"
     ],
     "source": "phb2024"
+  },
+  {
+    "id": "spell-zona-de-cordialidad",
+    "slug": "zona-de-cordialidad",
+    "name": {
+      "es": "Zona de cordialidad",
+      "en": "Zone of Amicability"
+    },
+    "level": 4,
+    "school": {
+      "es": "Encantamiento",
+      "en": "Enchantment"
+    },
+    "castingTime": {
+      "es": "Acción",
+      "en": "Action"
+    },
+    "range": {
+      "es": "Lanzador",
+      "en": "Self"
+    },
+    "components": "V, S",
+    "duration": {
+      "es": "10 minutos",
+      "en": "10 minutes"
+    },
+    "description": {
+      "es": "Irradias cordialidad en una emanación de 18 m. Cuando hagas una prueba de característica para influir en una criatura de esa zona, puedes tratar un resultado de 9 o menos en el d20 como un 10.",
+      "en": ""
+    },
+    "classes": [
+      "bard",
+      "warlock"
+    ],
+    "source": "arcana"
   },
   {
     "id": "spell-zona-de-la-verdad",

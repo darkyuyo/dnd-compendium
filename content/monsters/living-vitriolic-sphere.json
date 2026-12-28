@@ -1,0 +1,107 @@
+{
+  "id": "monster-living-vitriolic-sphere",
+  "slug": "living-vitriolic-sphere",
+  "name": {
+    "es": "Esfera vitriólica viviente",
+    "en": "Living Vitriolic Sphere"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 15,
+  "hitPoints": "76 (8d10 + 32)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "7,5 m, volar 7,5 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 15,
+    "con": 18,
+    "int": 3,
+    "wis": 10,
+    "cha": 6
+  },
+  "immunities": {
+    "es": "Ácido; agarrado, apresado, asustado, cansancio, cegado, derribado, ensordecido, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Amorfo",
+        "en": "Amorphous"
+      },
+      "description": {
+        "es": "El conjuro viviente puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El conjuro viviente tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El conjuro viviente realiza dos ataques de golpe mágico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe mágico",
+        "en": "Magical Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 3 m. Acierto: 21 (5d6 + 4) de daño de ácido.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Imitar conjuro (recarga 5–6)",
+        "en": "Spell Mimicry (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, cada criatura en una esfera de 6 m de radio centrada en un punto a 45 m o menos. Fallo: 25 (10d4) de daño de ácido, y 12 (5d4) de daño de ácido al final del siguiente turno del objetivo. Éxito: solo la mitad del daño inicial.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "arcana"
+}

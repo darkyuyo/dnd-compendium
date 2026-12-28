@@ -40,6 +40,7 @@
     "menu": "Menú",
     "eberron": "Eberron",
     "faerun": "Faerûn",
+    "arcana": "Arcana",
     "dmGuide": "Guía del DM",
     "magicItems": "Objetos mágicos"
   },
@@ -456,7 +457,10 @@
     "eberronNotice": "Contenido de Eberron: Forge of the Artificer. Traducción no oficial al español.",
     "faerun": "Forgotten Realms: Adventures in Faerûn",
     "faerunShort": "Faerûn",
-    "faerunNotice": "Contenido de Forgotten Realms: Adventures in Faerûn. Traducción no oficial al español."
+    "faerunNotice": "Contenido de Forgotten Realms: Adventures in Faerûn. Traducción no oficial al español.",
+    "arcana": "Arcana Unleashed",
+    "arcanaShort": "Arcana",
+    "arcanaNotice": "Contenido de Arcana Unleashed. Traducción no oficial al español."
   },
   "ravenloft": {
     "title": "Dominios del Terror",
@@ -480,6 +484,11 @@
     "title": "Faerûn",
     "subtitle": "Los Valles, el Valle del Viento Helado, Calimshan, las Moonshae y Puerta de Baldur.",
     "notice": "Resumen propio de Forgotten Realms: Adventures in Faerûn. Destripa villanos y secretos: es para el DM."
+  },
+  "arcana": {
+    "title": "Arcana Unleashed",
+    "subtitle": "Mundos mágicos, patrocinadores, facciones y objetos que crecen con su dueño.",
+    "notice": "Resumen propio de Arcana Unleashed. Destripa villanos y secretos: es para el DM."
   },
   "magicItems": {
     "title": "Objetos mágicos",

@@ -1,0 +1,116 @@
+{
+  "id": "monster-spellguard",
+  "slug": "spellguard",
+  "name": {
+    "es": "Guardaconjuros",
+    "en": "Spellguard"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 20,
+  "hitPoints": "105 (14d8 + 42)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 11,
+    "con": 16,
+    "int": 12,
+    "wis": 13,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Con +6, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +7, Conocimiento arcano +4, Percepción +4",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de placas, escudo, jabalinas (6), mangual",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica superior",
+        "en": "Superior Magic Resistance"
+      },
+      "description": {
+        "es": "El guardaconjuros tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos, y las tiradas de ataque de conjuro tienen desventaja contra él.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El guardaconjuros realiza dos ataques con cualquier combinación de jabalina y mangual de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mangual de fuerza",
+        "en": "Force Flail"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 8 (1d8 + 4) de daño contundente más 7 (2d6) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jabalina",
+        "en": "Javelin"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 9/36 m a distancia. Acierto: 14 (3d6 + 4) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Adivinación defensiva",
+        "en": "Defensive Divination"
+      },
+      "description": {
+        "es": "Detonante: una criatura que el guardaconjuros puede ver acierta con una tirada de ataque a un aliado situado a 1,5 m o menos del guardaconjuros, o ese aliado falla una tirada de salvación contra un conjuro u otro efecto mágico. Respuesta: El guardaconjuros tira 1d20 y decide si ese resultado sustituye al d20 de la tirada de ataque o de salvación.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "arcana"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "subclass-arquero-arcano",
+  "slug": "arquero-arcano",
+  "name": {
+    "es": "Arquero Arcano",
+    "en": "Arcane Archer"
+  },
+  "classSlug": "guerrero",
+  "className": {
+    "es": "Guerrero",
+    "en": "Fighter"
+  },
+  "description": {
+    "es": "Desata efectos mágicos con munición encantada.\n\nEl arquero arcano estudia una técnica élfica que teje la magia en cada ataque para lograr efectos sobrenaturales. Con los siglos, otros pueblos la han aprendido y la han ampliado a toda clase de armas a distancia y a situaciones ajenas al combate.",
+    "en": "Deploy magical effects through enchanted ammunition"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Saber del arquero arcano",
+        "en": "Arcane Archer Lore"
+      },
+      "description": {
+        "es": "Truco. Conoces saber druídico o prestidigitación, a tu elección. Inteligencia es tu aptitud mágica para él.\n\nHabilidades. Obtienes competencia en Conocimiento arcano y Naturaleza. Por cada una que ya tuvieras, elige en su lugar otra habilidad de las disponibles para un guerrero de nivel 1.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Disparo arcano",
+        "en": "Arcane Shot"
+      },
+      "description": {
+        "es": "Aprendes a liberar efectos mágicos con tus disparos.\n\nOpciones. Conoces dos opciones de Disparo arcano de la lista de abajo y aprendes otra en los niveles 7, 10, 15 y 18 de guerrero. Cada vez que aprendas una, puedes cambiar además otra que ya conozcas.\n\nUsar un disparo arcano. Una vez por turno, cuando ataques a distancia con un arma que tenga la propiedad munición, puedes aplicar una opción a ese ataque. Lo decides al acertar y causar daño, salvo que la opción no use tirada de ataque. Puedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso corto o largo.\n\nDado de disparo arcano. Es un d6. Pasa a ser un d8 en el nivel 10, un d10 en el nivel 15 y un d12 en el nivel 18.\n\nTiradas de salvación. La CD es 8 más tu modificador por Inteligencia y tu bonificador por competencia.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Opciones de disparo arcano",
+        "en": "Arcane Shot Options"
+      },
+      "description": {
+        "es": "• Disparo apresador. El objetivo recibe 1 dado de daño cortante adicional y hace una salvación de Fuerza. Si la falla, unas zarzas lo dejan apresado durante 1 minuto o hasta que vuelvas a usar esta opción. Él u otra criatura que lo alcance puede usar una acción para superar una prueba de Fuerza (Atletismo) contra tu CD y retirarlas.\n• Disparo buscador. No haces tirada de ataque: eliges una criatura que hayas visto en el último minuto y la munición vuela hacia ella doblando esquinas e ignorando la cobertura media y de tres cuartos. Si está dentro del alcance largo del arma, hace una salvación de Destreza. Si falla, recibe el daño normal más 2 dados de daño de fuerza y descubres dónde está; si la supera, solo la mitad del daño.\n• Disparo debilitador. El objetivo recibe 2 dados de daño necrótico adicional y hace una salvación de Constitución. Si la falla, queda envenenado hasta el final de su siguiente turno y, cada vez que acierte con un ataque, resta 1 dado al daño total.\n• Disparo desterrador. El objetivo recibe 1 dado de daño psíquico adicional y hace una salvación de Carisma. Si la falla, queda desterrado en un semiplano inofensivo, incapacitado y con velocidad 0. Reaparece al final de su siguiente turno en el espacio que dejó o en el libre más cercano.\n• Disparo estallante. Justo después de dañar a la criatura, ella y todas las que estén en una emanación de 3 m a su alrededor reciben 2 dados de daño de fuerza.\n• Disparo hechizante. El objetivo recibe 2 dados de daño psíquico adicional y hace una salvación de Sabiduría. Si la falla, queda hechizado hasta el principio de tu siguiente turno por ti o por un aliado tuyo a 9 m o menos del objetivo, a tu elección. Termina antes si quien lo hechiza lo ataca, lo daña o lo obliga a hacer una salvación.\n• Disparo perforante. No haces tirada de ataque: la munición recorre una línea de 9 m de largo y 30 cm de ancho desde ti, atraviesa objetos sólidos e ignora la cobertura. Cada criatura en la línea hace una salvación de Destreza. Si falla, recibe el daño normal más 2 dados de daño perforante; si la supera, la mitad.\n• Disparo sombrío. El objetivo recibe 1 dado de daño psíquico adicional y hace una salvación de Sabiduría. Si la falla, queda cegado hasta el final de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Disparo curvo",
+        "en": "Curving Shot"
+      },
+      "description": {
+        "es": "Si fallas un ataque a distancia con un arma que tenga la propiedad munición, puedes usar una acción adicional justo después para que el disparo rebote hacia otro objetivo. Debe ser una criatura que puedas ver, dentro del alcance del arma y a 18 m o menos del objetivo original. Haz una tirada de ataque contra ella.",
+        "en": ""
+      }
+    },
+    {
+      "level": 7,
+      "name": {
+        "es": "Munición mágica",
+        "en": "Magical Ammunition"
+      },
+      "description": {
+        "es": "Como acción de magia, imbuyes una munición no mágica con una de estas propiedades y la disparas a una superficie sólida que puedas ver dentro del alcance del arma. Se clava allí y el efecto se activa. Puedes retirarla con otra acción de magia para terminarlo antes. Cuando el efecto acaba, la munición se destruye.\n\nNo puedes repetirlo hasta que finalices un descanso corto o largo. También recuperas el uso si gastas uno de Tomar aliento (no requiere acción).\n\n• Munición de apertura. Un estallido llena una emanación de 4,5 m desde la munición, con un golpe audible a 90 m. Todo objeto de la zona cerrado con una cerradura no mágica, atascado o atrancado se abre. Si tiene varias cerraduras, solo se abre una.\n• Munición de enredadera. De la munición crece una enredadera de 36 m por la que se puede trepar. Se marchita a los 10 minutos.\n• Munición oscurecedora. Unas sombras llenan una emanación de 4,5 m desde la munición durante 1 minuto. Apagan las llamas no mágicas, y las criaturas que estén dentro tienen un −5 a las pruebas de Sabiduría (Percepción) y a la Percepción pasiva.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Disparo siempre a punto",
+        "en": "Ever-Ready Shot"
+      },
+      "description": {
+        "es": "Cuando tiras iniciativa, puedes recuperar un uso gastado de Disparo arcano.",
+        "en": ""
+      }
+    },
+    {
+      "level": 15,
+      "name": {
+        "es": "Teletransporte indomable",
+        "en": "Indomitable Teleport"
+      },
+      "description": {
+        "es": "Cuando uses Indomable y superes la tirada de salvación, puedes teletransportarte hasta 18 m a un espacio sin ocupar que puedas ver.",
+        "en": ""
+      }
+    },
+    {
+      "level": 18,
+      "name": {
+        "es": "Disparos magistrales",
+        "en": "Masterful Shots"
+      },
+      "description": {
+        "es": "Cuando una criatura que puedas ver falle un ataque contra ti, puedes usar una reacción para alejarte de ella hasta la mitad de tu velocidad sin provocar ataques de oportunidad. Como parte de esa reacción, puedes hacerle un ataque a distancia si está dentro del alcance de tu arma.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

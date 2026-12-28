@@ -1,0 +1,107 @@
+{
+  "id": "monster-living-cone-of-cold",
+  "slug": "living-cone-of-cold",
+  "name": {
+    "es": "Cono de frío viviente",
+    "en": "Living Cone of Cold"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 15,
+  "hitPoints": "105 (10d10 + 50)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "7,5 m, volar 7,5 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 15,
+    "con": 20,
+    "int": 3,
+    "wis": 11,
+    "cha": 6
+  },
+  "immunities": {
+    "es": "Frío; agarrado, apresado, asustado, cansancio, cegado, derribado, ensordecido, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Amorfo",
+        "en": "Amorphous"
+      },
+      "description": {
+        "es": "El conjuro viviente puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El conjuro viviente tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El conjuro viviente realiza dos ataques de golpe mágico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe mágico",
+        "en": "Magical Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 3 m. Acierto: 27 (5d8 + 5) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Imitar conjuro (recarga 5–6)",
+        "en": "Spell Mimicry (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 16, cada criatura en un cono de 18 m. Fallo: 36 (8d8) de daño de frío. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "arcana"
+}

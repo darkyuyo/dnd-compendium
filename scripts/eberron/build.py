@@ -112,6 +112,8 @@ Perfil del homúnculo
     todo = {n.strip().lower() for n in re.split(r",\s+", ARTIFICER)}
     for s in spells:
         n = s["name"]["en"].replace("’", "'").lower()
+        if s["source"] == "arcana":  # scripts/arcana sets the classes of its own spells
+            continue
         s["classes"] = [c for c in s["classes"] if c != "artificer"] + (["artificer"] if n in todo else [])
         todo.discard(n)
     assert not todo, todo

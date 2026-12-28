@@ -160,6 +160,8 @@ const SOURCE_ICONS = {
   eberron: "M8 1 12.5 6 8 15 3.5 6 8 1Zm0 2.2L5.6 6.2 8 11.2l2.4-5L8 3.2Z",
   // compass star
   faerun: "M8 1l1.6 5.4L15 8l-5.4 1.6L8 15l-1.6-5.4L1 8l5.4-1.6L8 1Z",
+  // open spellbook
+  arcana: "M1 3c2.5-.8 4.7-.5 6.4.7v9.6C5.7 12.2 3.5 11.9 1 12.7V3Zm14 0c-2.5-.8-4.7-.5-6.4.7v9.6c1.7-1.1 3.9-1.4 6.4-.6V3Z",
 } as const;
 
 /** Banner on detail pages for supplement content (Ravenloft, Multiverso…). */

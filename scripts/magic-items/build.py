@@ -156,12 +156,15 @@ def main(en_pdf, es_pdf):
     names = {k.replace("’", "'"): v.replace("\u00ad", "") for k, v in json.load(open(os.path.join(HERE, "names.json"), encoding="utf8")).items()}
     out = [item(v, k, es[v]["type"], en[k]["type"], es[v]["text"], en[k]["text"], "dmg2024", AKA.get(k)) for k, v in names.items()]
     ten = json.load(open(os.path.join(HERE, "types-en.json"), encoding="utf8"))
+    spells = {x["name"]["en"].replace("’", "'").lower(): x["name"]["es"][0].lower() + x["name"]["es"][1:]  # "*Spell Name*" in extra/
+              for x in json.load(open(os.path.join(HERE, "../../content/spells.json"), encoding="utf8"))}
     for f in sorted(glob.glob(os.path.join(HERE, "extra", "*.txt"))):
-        src = next((s for s in ("eberron", "faerun") if s in os.path.basename(f)), "dmg2024")
+        src = next((s for s in ("eberron", "faerun", "arcana") if s in os.path.basename(f)), "dmg2024")
         for b in re.split(r"^## ", open(f, encoding="utf8").read(), flags=re.M)[1:]:
             head, *lines = b.strip().split("\n")
             n, e, t = [x.strip() for x in head.split(" | ")]
             body = [x for l in lines for x in (ENSPELLED if l == "@enspelled" else [l])]
+            body = [re.sub(r"\*([A-Z][^*]+)\*", lambda m: spells[m[1].lower()], l) for l in body]
             out.append(item(n, e, t, ten[e], "\n\n".join(body), "", src))
     out.sort(key=lambda i: i["slug"])
     assert len({i["slug"] for i in out}) == len(out), "slug repetido"

@@ -1,0 +1,137 @@
+{
+  "id": "monster-enchanter-archmage",
+  "slug": "enchanter-archmage",
+  "name": {
+    "es": "Archimago encantador",
+    "en": "Enchanter Archmage"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide (mago)",
+    "en": "Humanoid (Wizard)"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "214 (39d8 + 39)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 16,
+    "con": 12,
+    "int": 20,
+    "wis": 15,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Con +6, Int +10, Sab +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +15, Historia +10, Percepción +7, Persuasión +13",
+    "en": ""
+  },
+  "gear": {
+    "es": "Bastón",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otros cinco idiomas",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 17",
+    "en": ""
+  },
+  "challengeRating": "15",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El archimago tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El archimago realiza cuatro ataques de estallido arcano.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido arcano",
+        "en": "Arcane Burst"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +10, alcance 1,5 m o 45 m a distancia. Acierto: 21 (3d10 + 5) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El archimago lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: detectar magia, armadura de mago (incluida en la CA), mano de mago, prestidigitación\n2/día cada uno: bola de fuego (versión de nivel 7), geas, alterar los recuerdos",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Dominar persona (1/día)",
+        "en": "Dominate Person (1/Day)"
+      },
+      "description": {
+        "es": "El archimago lanza dominar persona usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Magia taimada (2/día)",
+        "en": "Duplicitous Magic (2/Day)"
+      },
+      "description": {
+        "es": "El archimago lanza hechizar persona, inmovilizar persona o dormir usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora (3/día)",
+        "en": "Protective Magic (3/Day)"
+      },
+      "description": {
+        "es": "El archimago lanza contrahechizo o escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "arcana"
+}

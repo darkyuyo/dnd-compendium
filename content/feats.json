@@ -2344,5 +2344,574 @@
       "en": ""
     },
     "source": "eberron"
+  },
+  {
+    "id": "feat-artista-arcano",
+    "slug": "artista-arcano",
+    "name": {
+      "es": "Artista arcano",
+      "en": "Arcane Artist"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nTruco. Conoces ilusión menor. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él.\n\nMagia inspiradora. Cuando lances un conjuro de ilusionismo, puedes elegir a un aliado que pueda verte a 9 m o menos de ti para que obtenga inspiración heroica. No puedes repetirlo hasta que finalices un descanso largo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-elocuencia-arcana",
+    "slug": "elocuencia-arcana",
+    "name": {
+      "es": "Elocuencia arcana",
+      "en": "Arcane Eloquence"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nTruco. Conoces burla dañina. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él.\n\nLabia. Cuando hagas una prueba de Carisma (Engaño, Intimidación o Persuasión), puedes tirar 1d4 y sumarlo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-infiltrador-arcano",
+    "slug": "infiltrador-arcano",
+    "name": {
+      "es": "Infiltrador arcano",
+      "en": "Arcane Infiltrator"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nTruco. Conoces amistad. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él.\n\nDistracción astuta. Puedes esquivar como acción adicional. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-presagios-arcanos",
+    "slug": "presagios-arcanos",
+    "name": {
+      "es": "Presagios arcanos",
+      "en": "Arcane Omens"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nTruco. Conoces guía. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él.\n\nPremonición útil. Cuando tú o una criatura que puedas ver a 9 m o menos falléis una tirada de salvación, puedes usar una reacción para tirar 1d4 y sumarlo, lo que podría convertirla en un éxito. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-sobrecarga-arcana",
+    "slug": "sobrecarga-arcana",
+    "name": {
+      "es": "Sobrecarga arcana",
+      "en": "Arcane Overload"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nTruco. Conoces descarga de fuego. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él.\n\nOleada de poder. Cuando lances un conjuro de evocación y causes daño con él, puedes sumar tu bonificador por competencia a una de sus tiradas de daño. No puedes repetirlo hasta que finalices un descanso largo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-salvaguarda-arcana",
+    "slug": "salvaguarda-arcana",
+    "name": {
+      "es": "Salvaguarda arcana",
+      "en": "Arcane Safeguard"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nTruco. Conoces resistencia. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él. Puedes lanzarlo como acción adicional. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.\n\nAyuda protectora. Cuando realices la acción de ayudar en la prueba de característica de un aliado, este obtiene tantos puntos de golpe temporales como tu bonificador por competencia.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-sepulturero-arcano",
+    "slug": "sepulturero-arcano",
+    "name": {
+      "es": "Sepulturero arcano",
+      "en": "Arcane Undertaker"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nTruco. Aprendes un truco de nigromancia de clérigo o de mago a tu elección. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él.\n\nSaber de los muertos. Cuando hagas una prueba de Inteligencia (Historia) o Sabiduría (Medicina), puedes tirar 1d4 y sumarlo.\n\nComprensión de la muerte. Cuando realices la acción de ayudar para estabilizar a una criatura con 0 puntos de golpe, obtienes inspiración heroica. No puedes repetirlo hasta que finalices un descanso largo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-amigo-familiar",
+    "slug": "amigo-familiar",
+    "name": {
+      "es": "Amigo familiar",
+      "en": "Familiar Friend"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nCompañero fiel. Siempre tienes preparado encontrar familiar. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él. Puedes lanzarlo una vez sin espacio de conjuro ni componentes materiales, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios.\n\nFamiliar fortalecido. Cuando lances encontrar familiar, los puntos de golpe máximos y actuales de tu familiar aumentan en el doble de tu nivel de personaje.\n\nAmigo servicial. Cuando hagas una prueba con una habilidad en la que tengas competencia y tu familiar esté a 1,5 m o menos de ti, puedes hacerla con ventaja. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-saltador-de-portales",
+    "slug": "saltador-de-portales",
+    "name": {
+      "es": "Saltador de portales",
+      "en": "Portal Jumper"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nResistencia de otro mundo. Tienes resistencia al daño necrótico, psíquico o radiante (a elegir al obtener esta dote).\n\nPaso por el portal. Puedes gastar 4,5 m de movimiento para teletransportarte a un espacio sin ocupar que puedas ver a 4,5 m o menos de ti, una vez por turno como máximo. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-anatomia-transmutada",
+    "slug": "anatomia-transmutada",
+    "name": {
+      "es": "Anatomía transmutada",
+      "en": "Transmuted Anatomy"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nZancada larga. Tu velocidad aumenta en 1,5 m.\n\nAnatomía resistente. Tienes ventaja en las tiradas de salvación contra los efectos que te obligarían a cambiar de forma. Además, cuando falles una tirada de salvación de Constitución, puedes usar una reacción para tirar 1d4 y sumarlo, lo que podría convertirla en un éxito. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-adepto-de-la-abjuracion",
+    "slug": "adepto-de-la-abjuracion",
+    "name": {
+      "es": "Adepto de la abjuración",
+      "en": "Abjuration Adept"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 4+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nConjuros de abjuración. Cuando tienes espacios de conjuro de un nivel de la lista, a partir de entonces siempre tienes preparados los conjuros de ese nivel y de los inferiores:\n\n• Espacio de nivel 1: Escudo\n• Espacio de nivel 2: Restablecimiento menor\n• Espacio de nivel 3: Protección contra energía\n• Espacio de nivel 4: Destierro\n• Espacio de nivel 5: Curar heridas en masa\n\nGuarda protectora. Cuando lances un conjuro de abjuración con un espacio, tú o una criatura que puedas ver a 9 m o menos de ti obtiene tantos puntos de golpe temporales como el doble del nivel del espacio.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-adepto-de-la-conjuracion",
+    "slug": "adepto-de-la-conjuracion",
+    "name": {
+      "es": "Adepto de la conjuración",
+      "en": "Conjuration Adept"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 4+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nConjuros de conjuración. Cuando tienes espacios de conjuro de un nivel de la lista, a partir de entonces siempre tienes preparados los conjuros de ese nivel y de los inferiores:\n\n• Espacio de nivel 1: Enmarañar\n• Espacio de nivel 2: Paso brumoso\n• Espacio de nivel 3: Conjurar animales\n• Espacio de nivel 4: Puerta dimensional\n• Espacio de nivel 5: Conjurar elemental\n\nConjuración persistente. Mientras te concentres en un conjuro de conjuración, sumas a las tiradas de salvación de Constitución para mantener esa concentración el modificador de la característica que aumentaste con esta dote.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-adepto-de-la-adivinacion",
+    "slug": "adepto-de-la-adivinacion",
+    "name": {
+      "es": "Adepto de la adivinación",
+      "en": "Divination Adept"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 4+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nConjuros de adivinación. Cuando tienes espacios de conjuro de un nivel de la lista, a partir de entonces siempre tienes preparados los conjuros de ese nivel y de los inferiores:\n\n• Espacio de nivel 1: Detectar el bien y el mal\n• Espacio de nivel 2: Clavo mental\n• Espacio de nivel 3: Clarividencia\n• Espacio de nivel 4: Adivinación\n• Espacio de nivel 5: Escudriñar\n\nIntervención presciente. Cuando una criatura que puedas ver a 18 m o menos de ti haga una prueba con d20, puedes usar una reacción para darle ventaja o desventaja, a tu elección. No puedes repetirlo hasta que finalices un descanso largo o lances un conjuro de adivinación con un espacio.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-adepto-del-encantamiento",
+    "slug": "adepto-del-encantamiento",
+    "name": {
+      "es": "Adepto del encantamiento",
+      "en": "Enchantment Adept"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 4+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nConjuros de encantamiento. Cuando tienes espacios de conjuro de un nivel de la lista, a partir de entonces siempre tienes preparados los conjuros de ese nivel y de los inferiores:\n\n• Espacio de nivel 1: Susurros discordantes\n• Espacio de nivel 2: Embelesar\n• Espacio de nivel 3: Inmovilizar persona\n• Espacio de nivel 4: Dominar bestia\n• Espacio de nivel 5: Alterar los recuerdos\n\nEncantamientos sutiles. Cuando lances un conjuro de encantamiento con un espacio, puedes prescindir de sus componentes verbales, somáticos y materiales, salvo los materiales que se consuman o tengan un coste.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-adepto-de-la-evocacion",
+    "slug": "adepto-de-la-evocacion",
+    "name": {
+      "es": "Adepto de la evocación",
+      "en": "Evocation Adept"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 4+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nConjuros de evocación. Cuando tienes espacios de conjuro de un nivel de la lista, a partir de entonces siempre tienes preparados los conjuros de ese nivel y de los inferiores:\n\n• Espacio de nivel 1: Orbe cromático\n• Espacio de nivel 2: Hacer añicos\n• Espacio de nivel 3: Bola de fuego\n• Espacio de nivel 4: Esfera vitriólica\n• Espacio de nivel 5: Muro de fuerza\n\nEvocación alimentada. Una vez por turno, cuando lances un conjuro de evocación y causes daño, puedes gastar y tirar hasta dos de tus dados de golpe y sumar el total a una de las tiradas de daño del conjuro.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-adepto-del-ilusionismo",
+    "slug": "adepto-del-ilusionismo",
+    "name": {
+      "es": "Adepto del ilusionismo",
+      "en": "Illusion Adept"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 4+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nConjuros de ilusionismo. Cuando tienes espacios de conjuro de un nivel de la lista, a partir de entonces siempre tienes preparados los conjuros de ese nivel y de los inferiores:\n\n• Espacio de nivel 1: Imagen silenciosa\n• Espacio de nivel 2: Fuerza fantasmal\n• Espacio de nivel 3: Imagen mayor\n• Espacio de nivel 4: Terreno alucinatorio\n• Espacio de nivel 5: Apariencia\n\nIlusiones magistrales. Cuando lances un conjuro de ilusionismo con un espacio, puedes prescindir de sus componentes verbales, somáticos y materiales, salvo los materiales que se consuman o tengan un coste. Además, las criaturas tienen desventaja en las pruebas de Inteligencia (Investigación) para descubrir las ilusiones de tus conjuros.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-adepto-de-la-nigromancia",
+    "slug": "adepto-de-la-nigromancia",
+    "name": {
+      "es": "Adepto de la nigromancia",
+      "en": "Necromancy Adept"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 4+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nConjuros de nigromancia. Cuando tienes espacios de conjuro de un nivel de la lista, a partir de entonces siempre tienes preparados los conjuros de ese nivel y de los inferiores:\n\n• Espacio de nivel 1: Infligir heridas\n• Espacio de nivel 2: Rayo debilitador\n• Espacio de nivel 3: Toque vampírico\n• Espacio de nivel 4: Marchitar\n• Espacio de nivel 5: Alzar a los muertos\n\nManipulación de la vida. Justo después de lanzar un conjuro de nigromancia con un espacio, puedes gastar y tirar hasta dos de tus dados de golpe. Recuperas el total más el nivel del espacio en puntos de golpe.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-adepto-de-la-transmutacion",
+    "slug": "adepto-de-la-transmutacion",
+    "name": {
+      "es": "Adepto de la transmutación",
+      "en": "Transmutation Adept"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 4+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nConjuros de transmutación. Cuando tienes espacios de conjuro de un nivel de la lista, a partir de entonces siempre tienes preparados los conjuros de ese nivel y de los inferiores:\n\n• Espacio de nivel 1: Salto\n• Espacio de nivel 2: Trepar cual arácnido\n• Espacio de nivel 3: Ralentizar\n• Espacio de nivel 4: Polimorfar\n• Espacio de nivel 5: Animar objetos\n\nAumento mágico. Cuando lances en tu turno un conjuro de transmutación con un espacio, tu velocidad aumenta en 1,5 m por nivel del espacio hasta el final del turno.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-familiar-elemental",
+    "slug": "familiar-elemental",
+    "name": {
+      "es": "Familiar elemental",
+      "en": "Elemental Familiar"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Amigo familiar",
+      "en": "Level 4+, Familiar Friend Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nEnergía elemental. Cuando lances encontrar familiar, elige daño de ácido, frío, fuego, relámpago o trueno. Hasta que vuelvas a lanzarlo, tu familiar tiene lo siguiente:\n\n• Resistencia elemental. Resistencia al tipo de daño elegido.\n• Pulso de energía. Como acción adicional, ordenas a tu familiar, que debe estar a 36 m o menos de ti y usar su reacción, que libere un estallido. Cada criatura en una emanación de 1,5 m a su alrededor hace una tirada de salvación de Destreza (CD 8 más tu modificador por la aptitud mágica de encontrar familiar y tu bonificador por competencia). Si falla, recibe 2d4 de daño del tipo elegido y, si es Mediana o más pequeña, queda derribada.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-familiar-de-otro-mundo",
+    "slug": "familiar-de-otro-mundo",
+    "name": {
+      "es": "Familiar de otro mundo",
+      "en": "Otherworldly Familiar"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Amigo familiar",
+      "en": "Level 4+, Familiar Friend Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nPoder de otro mundo. Cuando lances encontrar familiar, puedes imbuir a tu familiar de poder hasta que vuelvas a lanzarlo:\n\n• Resistencia a la energía. Resistencia al daño necrótico, psíquico, radiante, de trueno o de veneno, a tu elección.\n• Paso en fase. Puede atravesar criaturas y objetos como si fueran terreno difícil. Si acaba su turno dentro de un objeto, sale despedido al último espacio libre en el que estuvo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-familiar-reconfortante",
+    "slug": "familiar-reconfortante",
+    "name": {
+      "es": "Familiar reconfortante",
+      "en": "Soothing Familiar"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Amigo familiar",
+      "en": "Level 4+, Familiar Friend Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nFaro sanador. Mientras tu familiar esté a 36 m o menos de ti, emite energía positiva en una emanación de 1,5 m. Cuando un aliado que esté en ella tire dados para devolver puntos de golpe a una criatura, puede tratar los 1 y los 2 como un 3.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-familiar-guerrero",
+    "slug": "familiar-guerrero",
+    "name": {
+      "es": "Familiar guerrero",
+      "en": "Warlike Familiar"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Amigo familiar",
+      "en": "Level 4+, Familiar Friend Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nFamiliar de batalla. Siempre tienes preparado familiar de batalla. Puedes lanzarlo una vez sin espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios del nivel adecuado. Tu aptitud mágica es la que elegiste en la dote Amigo familiar.\n\nInterceptar ataque. Cuando un ataque acierte a una criatura a 1,5 m o menos de tu familiar, este puede usar una reacción para sumar tu bonificador por competencia a la CA de esa criatura contra ese ataque, lo que puede hacer que falle.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-entendido-en-magia",
+    "slug": "entendido-en-magia",
+    "name": {
+      "es": "Entendido en magia",
+      "en": "Magic Connoisseur"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, dote Iniciado en la magia",
+      "en": "Level 4+, Magic Initiate Feat"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nConjuros adicionales. Elige un conjuro de nivel 1 y otro de nivel 2 de la misma lista que elegiste para los trucos de Iniciado en la magia. Siempre los tienes preparados. Puedes lanzar cada uno una vez sin espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlos con tus espacios. La aptitud mágica es la misma que para Iniciado en la magia.\n\nCambiar conjuro. Cada vez que subas de nivel, puedes cambiar uno de ellos por otro del mismo nivel y la misma lista.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-resistente-a-los-conjuros",
+    "slug": "resistente-a-los-conjuros",
+    "name": {
+      "es": "Resistente a los conjuros",
+      "en": "Spell Resistant"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Destreza o Constitución, hasta un máximo de 20.\n\nAguante mágico. Tienes resistencia al daño necrótico, psíquico, radiante o de trueno (a elegir al obtener esta dote).\n\nResistencia a la magia. Cuando fueras a fallar una tirada de salvación contra un conjuro o efecto mágico, puedes tirar 1d6 y sumarlo, lo que podría convertirla en un éxito. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-subterfugio-magico",
+    "slug": "subterfugio-magico",
+    "name": {
+      "es": "Subterfugio mágico",
+      "en": "Spell Subterfuge"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 4+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nConjuros encubridores. Después de lanzar con un espacio un conjuro cuyo tiempo de lanzamiento sea una acción, puedes correr y esconderte con la misma acción adicional. Puedes hacerlo tantas veces como el modificador de la característica que aumentaste con esta dote, y recuperas todos los usos tras finalizar un descanso largo.\n\nLanzamiento furtivo. Si estás invisible por la acción de esconderse, lanzar un conjuro con componente verbal o hacer un ataque de conjuro no pone fin a ese estado, siempre que acabes el turno tras cobertura de tres cuartos o total.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-guerrero-arcano",
+    "slug": "guerrero-arcano",
+    "name": {
+      "es": "Guerrero arcano",
+      "en": "Arcane Warrior"
+    },
+    "category": {
+      "es": "Estilo de combate",
+      "en": "Fighting Style"
+    },
+    "prerequisite": {
+      "es": "rasgo Estilo de combate",
+      "en": "Fighting Style Feature"
+    },
+    "description": {
+      "es": "Aprendes dos trucos de mago a tu elección; se recomiendan mano de mago y rayo de escarcha. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para ellos. Cada vez que subas de nivel, puedes cambiar uno por otro truco de mago.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-don-del-poder-desbordante",
+    "slug": "don-del-poder-desbordante",
+    "name": {
+      "es": "Don del poder desbordante",
+      "en": "Boon of Erupting Spellpower"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 19+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 30.\n\nSobrecarga de conjuro. Cuando lances con un espacio un conjuro que cause daño, puedes tratar los 1 y los 2 de sus dados de daño como un 3, y las criaturas que reciban ese daño quedan además derribadas. No puedes repetirlo hasta que tires iniciativa o finalices un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-don-de-la-maestria-en-una-escuela-de-magia",
+    "slug": "don-de-la-maestria-en-una-escuela-de-magia",
+    "name": {
+      "es": "Don de la maestría en una escuela de magia",
+      "en": "Boon of Magic School Mastery"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más, rasgo Lanzamiento de conjuros o Magia del pacto",
+      "en": "Level 19+, Spellcasting or Pact Magic Feature"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 30.\n\nEscuela dominada. Elige una de las ocho escuelas de magia. Tu elección te da lo siguiente:\n\n• Lanzamiento de memoria. Elige un conjuro de nivel 1 de esa escuela y de la lista de tu clase. Siempre lo tienes preparado y puedes lanzarlo sin espacio de conjuro ni componentes.\n• Arcano distintivo. Elige un conjuro de nivel 7 o inferior de esa escuela. Siempre lo tienes preparado. Puedes lanzarlo una vez sin espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo.\n\nTambién puedes lanzar ambos con tus espacios del nivel adecuado.\n\nRepetible. Puedes obtener esta dote más de una vez, con una escuela distinta en cada ocasión.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "feat-don-de-la-mente-de-hierro",
+    "slug": "don-de-la-mente-de-hierro",
+    "name": {
+      "es": "Don de la mente de hierro",
+      "en": "Boon of the Iron Mind"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 30.\n\nConcentración inquebrantable. Solo pierdes la concentración si lanzas otro conjuro o activas otro efecto que la requiera, si estás inconsciente o petrificado, o si mueres.",
+      "en": ""
+    },
+    "source": "arcana"
   }
 ]

@@ -1,0 +1,212 @@
+{
+  "id": "monster-venger",
+  "slug": "venger",
+  "name": {
+    "es": "Venger",
+    "en": "Venger"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal",
+    "en": "Fiend"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "202 (27d8 + 81)",
+  "initiative": "+17 (27)",
+  "speed": {
+    "es": "9 m, volar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 20,
+    "con": 16,
+    "int": 17,
+    "wis": 14,
+    "cha": 21
+  },
+  "savingThrows": {
+    "es": "Con +9, Sab +8",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +9, Engaño +11, Intimidación +11, Percepción +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío, fuego, relámpago, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, común, infernal",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "17",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación infernal",
+        "en": "Fiendish Restoration"
+      },
+      "description": {
+        "es": "Si Venger muere, su cuerpo se disipa en polvo carmesí. Al cabo de 1d10 días obtiene un cuerpo nuevo y revive con todos sus puntos de golpe en algún lugar de una de sus guaridas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "Venger puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Venger tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Jinete experto",
+        "en": "Mounted Adept"
+      },
+      "description": {
+        "es": "Mientras Venger vaya montado, él y su montura tienen ventaja en las tiradas de salvación de Destreza, y puede hacer que un ataque dirigido a la montura lo tenga a él como objetivo. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Venger realiza tres ataques con cualquier combinación de estallido carmesí y garra carmesí.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra carmesí",
+        "en": "Crimson Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +11, alcance 1,5 m. Acierto: 14 (2d8 + 5) de daño cortante más 10 (3d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido carmesí",
+        "en": "Crimson Blast"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +11, alcance 36 m. Acierto: 24 (3d12 + 5) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Venger lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 19):\nA voluntad: detectar magia, invisibilidad, mano de mago, imagen silenciosa\n2/día cada uno: alterar el propio aspecto, contactar con otro plano, crear muerto viviente, puerta dimensional\n1/día cada uno: controlar el clima, cautiverio",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Telequinesis (2/día)",
+        "en": "Telekinesis (2/Day)"
+      },
+      "description": {
+        "es": "Venger lanza telequinesis usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Magia protectora",
+        "en": "Protective Magic"
+      },
+      "description": {
+        "es": "Venger lanza contrahechizo o escudo en respuesta al desencadenante de ese conjuro, usando la misma aptitud mágica que para su lanzamiento de conjuros.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Venger puede emplear un uso para llevar a cabo una de las siguientes acciones. Venger recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Censura atronadora",
+        "en": "Booming Censure"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 19, una criatura que Venger pueda ver a 18 m o menos. Fallo: 14 (4d6) de daño psíquico, y el objetivo tiene el estado de asustado hasta el final de su siguiente turno. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe carmesí",
+        "en": "Crimson Strike"
+      },
+      "description": {
+        "es": "Venger realiza un ataque de garra carmesí o estallido carmesí.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cadenas atamagos",
+        "en": "Magic-Binding Chains"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 19, una criatura que Venger pueda ver a 9 m o menos. Fallo: el objetivo tiene el estado de apresado hasta el final de su siguiente turno. Mientras esté apresado, no puede realizar la acción de magia. Fallo o éxito: Venger no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

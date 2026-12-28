@@ -1,0 +1,86 @@
+{
+  "id": "subclass-conjurador",
+  "slug": "conjurador",
+  "name": {
+    "es": "Conjurador",
+    "en": "Conjurer"
+  },
+  "classSlug": "mago",
+  "className": {
+    "es": "Mago",
+    "en": "Wizard"
+  },
+  "description": {
+    "es": "Cruza el espacio y llama criaturas de la nada.\n\nPara el conjurador, la distancia y la materia son sugerencias, no leyes. Domina la magia que traslada criaturas en un instante y la que las invoca para luchar a su lado.",
+    "en": "Step across space and call creatures from thin air"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Transposición benigna",
+        "en": "Benign Transposition"
+      },
+      "description": {
+        "es": "Como acción adicional, te teletransportas hasta 9 m a un espacio sin ocupar que puedas ver. También puedes elegir un espacio ocupado por una criatura Mediana o más pequeña: si acepta, ambos os teletransportáis e intercambiáis el sitio.\n\nPuedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Experto en conjuración",
+        "en": "Conjuration Savant"
+      },
+      "description": {
+        "es": "Elige dos conjuros de mago de la escuela de conjuración, de nivel 2 como máximo, y añádelos gratis a tu libro de conjuros.\n\nAdemás, cada vez que obtengas acceso a un nuevo nivel de espacios de conjuro de esta clase, puedes añadir gratis a tu libro un conjuro de mago de la escuela de conjuración. Debe ser de un nivel para el que tengas espacios.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Transposición distante",
+        "en": "Distant Transposition"
+      },
+      "description": {
+        "es": "El alcance de Transposición benigna aumenta a 18 m. Además, puedes recuperar un uso si gastas un espacio de conjuro de nivel 3 o superior (no requiere acción).",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Invocaciones resistentes",
+        "en": "Durable Summons"
+      },
+      "description": {
+        "es": "Cuando lances con un espacio un conjuro de conjuración que invoque o cree una criatura, esta aparece con tantos puntos de golpe temporales como el doble de tu nivel de mago. Mientras le queden, tiene resistencia a todo el daño salvo al de fuerza, necrótico, psíquico y radiante.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Conjuración concentrada",
+        "en": "Focused Conjuration"
+      },
+      "description": {
+        "es": "Recibir daño no puede romper tu concentración en conjuros de conjuración.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Invocaciones divididas",
+        "en": "Splintered Summons"
+      },
+      "description": {
+        "es": "Cuando lances con un espacio un conjuro de conjuración que invoque a un espíritu cuyo perfil venga en el propio conjuro, como invocar aberración, puedes invocar dos en lugar de uno. Son del mismo tipo, siguen las mismas reglas y aparecen en espacios libres distintos dentro del alcance, pero con la mitad de puntos de golpe máximos y actuales. Si pierdes la concentración, desaparecen ambas.\n\nNo puedes repetirlo hasta que finalices un descanso largo. También recuperas el uso si gastas un espacio de conjuro de nivel 5 o superior (no requiere acción).",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "subclass-encantador",
+  "slug": "encantador",
+  "name": {
+    "es": "Encantador",
+    "en": "Enchanter"
+  },
+  "classSlug": "mago",
+  "className": {
+    "es": "Mago",
+    "en": "Wizard"
+  },
+  "description": {
+    "es": "Fascina y embelesa a los demás.\n\nLa magia del encantador nubla la mente o la cautiva. Hay quien la usa para fomentar la paz y suavizar la crueldad, y hay quien la usa solo en beneficio propio.",
+    "en": "Entrance and beguile others"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Conversador cautivador",
+        "en": "Enchanting Conversationalist"
+      },
+      "description": {
+        "es": "Obtienes competencia en Engaño, Intimidación o Persuasión, a tu elección. Cuando hagas una prueba con esa habilidad, súmale tu modificador por Inteligencia (mínimo +1).",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Experto en encantamiento",
+        "en": "Enchantment Savant"
+      },
+      "description": {
+        "es": "Elige dos conjuros de mago de la escuela de encantamiento, de nivel 2 como máximo, y añádelos gratis a tu libro de conjuros.\n\nAdemás, cada vez que obtengas acceso a un nuevo nivel de espacios de conjuro de esta clase, puedes añadir gratis a tu libro un conjuro de mago de la escuela de encantamiento. Debe ser de un nivel para el que tengas espacios.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Presencia hipnótica",
+        "en": "Hypnotic Presence"
+      },
+      "description": {
+        "es": "Como acción de magia, elige a una criatura que puedas ver a 3 m o menos de ti. Si puede verte u oírte, debe superar una tirada de salvación de Sabiduría contra tu CD de conjuros o queda hechizada durante 1 minuto. El efecto termina antes si se aleja más de 3 m de ti, si deja de verte y de oírte o si recibe daño. Mientras esté hechizada, está incapacitada y su velocidad es 0.\n\nPuedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Encantamiento dividido",
+        "en": "Split Enchantment"
+      },
+      "description": {
+        "es": "Cuando lances con un espacio un conjuro de encantamiento que a niveles superiores pueda afectar a una criatura más, como hechizar persona, puedes aumentar en 1 su nivel efectivo.\n\nPuedes hacerlo tantas veces como tu modificador por Inteligencia y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Hechizo instintivo",
+        "en": "Instinctive Charm"
+      },
+      "description": {
+        "es": "Cuando una criatura que puedas ver a 9 m o menos de ti te acierte con un ataque, puedes usar una reacción para que haga una tirada de salvación de Sabiduría contra tu CD de conjuros. Si la falla, el ataque no te acierta y se dirige con la misma tirada a otra criatura que esté a su alcance, distinta del atacante y elegida por ti, si la hay.\n\nNo puedes repetirlo hasta que finalices un descanso largo. También recuperas el uso si lanzas un conjuro de encantamiento con un espacio.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Alterar recuerdos",
+        "en": "Alter Memories"
+      },
+      "description": {
+        "es": "Cuando lances con un espacio un conjuro de encantamiento que deje hechizado, puedes elegir a uno de sus objetivos: no se dará cuenta de que lo has hechizado.\n\nAdemás, una vez antes de que termine el conjuro, puedes usar una acción de magia para que esa criatura haga una tirada de salvación de Inteligencia contra tu CD de conjuros. Si la falla, puedes borrarle hasta 1 + tu modificador por Inteligencia horas de recuerdos (mínimo 1), sin superar la duración del conjuro.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

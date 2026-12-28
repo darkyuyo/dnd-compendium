@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "mundos-magicos",
+    "title": {
+      "es": "Mundos mágicos",
+      "en": "Magical worlds"
+    },
+    "subtitle": {
+      "es": "Qué magia existe, quién la controla y cómo cambia la sociedad",
+      "en": "What magic exists, who controls it and how it changes society"
+    }
+  },
+  {
+    "slug": "patrocinadores",
+    "title": {
+      "es": "Patrocinadores",
+      "en": "Group patrons"
+    },
+    "subtitle": {
+      "es": "Archimagos, círculos, embaucadores y lo que ofrecen al grupo",
+      "en": "Archmages, circles, tricksters and what they offer the party"
+    }
+  },
+  {
+    "slug": "facciones",
+    "title": {
+      "es": "Facciones mágicas",
+      "en": "Magical factions"
+    },
+    "subtitle": {
+      "es": "Nueve sociedades con aliados, secretos, renombre y bastiones",
+      "en": "Nine societies with allies, secrets, renown and bastions"
+    }
+  },
+  {
+    "slug": "objetos-evolutivos",
+    "title": {
+      "es": "Objetos que evolucionan",
+      "en": "Evolving magic items"
+    },
+    "subtitle": {
+      "es": "Reglas y tablas para que un objeto crezca con su dueño",
+      "en": "Rules and tables for items that grow with their owner"
+    }
+  },
+  {
+    "slug": "criaturas-magicas",
+    "title": {
+      "es": "Criaturas y villanos",
+      "en": "Creatures and villains"
+    },
+    "subtitle": {
+      "es": "Hechizos vivientes a medida, guaridas y los planes de Venger",
+      "en": "Custom living spells, lairs and Venger's schemes"
+    }
+  }
+]

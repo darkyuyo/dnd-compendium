@@ -483,5 +483,22 @@
   {"slug": "young-deep-dragon", "pdf": "D:/Descargas/Forgotten Realms - Adventures in Faerûn.pdf", "page": 261, "width": 900, "box": [0, 0, 1, 0.48]},
   {"slug": "young-spirit-dragon", "pdf": "D:/Descargas/Forgotten Realms - Adventures in Faerûn.pdf", "page": 281, "width": 900, "box": [0, 0, 1, 0.39]},
   {"slug": "deep-dragon-wyrmling", "pdf": "D:/Descargas/Forgotten Realms - Adventures in Faerûn.pdf", "page": 261, "width": 900, "box": [0, 0, 1, 0.48]},
-  {"slug": "spirit-dragon-wyrmling", "pdf": "D:/Descargas/Forgotten Realms - Adventures in Faerûn.pdf", "page": 281, "width": 900, "box": [0, 0, 1, 0.39]}
+  {"slug": "spirit-dragon-wyrmling", "pdf": "D:/Descargas/Forgotten Realms - Adventures in Faerûn.pdf", "page": 281, "width": 900, "box": [0, 0, 1, 0.39]},
+  {"slug": "baelnorn", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 155, "box": [0.31, 0.104, 0.692, 0.428], "width": 900},
+  {"slug": "darkenbeast", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 157, "box": [0.316, 0.104, 0.665, 0.539], "width": 900},
+  {"slug": "living-thunderwave", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 162, "box": [0.144, 0.104, 0.858, 0.402], "width": 900},
+  {"slug": "spellguard", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 165, "box": [0.27, 0.104, 0.732, 0.515], "width": 900},
+  {"slug": "taisus", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 167, "box": [0.31, 0.104, 0.692, 0.441], "width": 900},
+  {"slug": "venger", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 169, "box": [0.32, 0.084, 0.69, 0.466], "width": 900},
+  {"slug": "conjurer-archmage", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 147, "box": [0.144, 0.129, 0.298, 0.324], "width": 900},
+  {"slug": "abjurer-archmage", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 147, "box": [0.237, 0.104, 0.444, 0.361], "width": 900},
+  {"slug": "evoker-archmage", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 147, "box": [0.572, 0.104, 0.822, 0.374], "width": 900},
+  {"slug": "necromancer-archmage", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 147, "box": [0.144, 0.104, 0.858, 0.365], "width": 1200},
+  {"slug": "illusionist-archmage", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 147, "box": [0.144, 0.104, 0.858, 0.365], "width": 1200},
+  {"slug": "diviner-archmage", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 147, "box": [0.144, 0.104, 0.858, 0.365], "width": 1200},
+  {"slug": "enchanter-archmage", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 147, "box": [0.144, 0.104, 0.858, 0.365], "width": 1200},
+  {"slug": "transmuter-archmage", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 147, "box": [0.144, 0.104, 0.858, 0.365], "width": 1200},
+  {"slug": "groundling-slayer", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 159, "box": [0.144, 0.32, 0.401, 0.534], "width": 900},
+  {"slug": "groundling-grunt", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 159, "box": [0.33, 0.187, 0.787, 0.497], "width": 900},
+  {"slug": "groundling-stalker", "pdf": "D:/Descargas/Arcana Unleashed.pdf", "page": 159, "box": [0.572, 0.287, 0.858, 0.534], "width": 900}
 ]

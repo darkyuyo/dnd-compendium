@@ -1,0 +1,97 @@
+{
+  "id": "monster-living-thunderwave",
+  "slug": "living-thunderwave",
+  "name": {
+    "es": "Ola atronadora viviente",
+    "en": "Living Thunderwave"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 15,
+  "hitPoints": "30 (4d8 + 12)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "7,5 m, volar 7,5 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 13,
+    "con": 16,
+    "int": 3,
+    "wis": 6,
+    "cha": 6
+  },
+  "immunities": {
+    "es": "Trueno; agarrado, apresado, asustado, cansancio, cegado, derribado, ensordecido, envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Percepción pasiva 8",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Amorfo",
+        "en": "Amorphous"
+      },
+      "description": {
+        "es": "El conjuro viviente puede moverse a través de un espacio de solo 2,5 cm de ancho sin gastar movimiento adicional para hacerlo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El conjuro viviente tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe mágico",
+        "en": "Magical Strike"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño de trueno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Imitar conjuro (recarga 5–6)",
+        "en": "Spell Mimicry (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, cada criatura en un cubo de 4,5 m que se origina en el conjuro viviente. Fallo: 9 (2d8) de daño de trueno, y el objetivo es empujado 3 m lejos del conjuro viviente. Éxito: solo la mitad del daño. Fallo o éxito: un estruendo se oye a 90 m a la redonda.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "arcana"
+}

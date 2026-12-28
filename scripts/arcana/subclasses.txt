@@ -1,0 +1,251 @@
+== dominio-de-lo-arcano | Dominio de lo Arcano | Arcana Domain | clerigo | Amplify your magical power
+Amplifica tu poder mágico.
+
+La magia recorre el multiverso y alimenta tanto la destrucción como la creación. Los clérigos de este dominio no ven el saber mágico como una vía para el beneficio propio, sino como un don que deben compartir. Sus dioses conocen los secretos de la magia y suelen estar ligados al conocimiento, el secreto o el poder.
+#3 Conjuros del dominio de lo arcano | Arcana Domain Spells
+@spells clérigo 3 5 7 9: Detect Magic, Magic Missile, Magic Weapon, Nystul's Magic Aura / Counterspell, Dispel Magic / Arcane Eye, Leomund's Secret Chest / Bigby's Hand, Teleportation Circle
+#3 Modificar magia | Modify Magic
+Cuando lances un conjuro, puedes gastar un uso de Canalizar divinidad para alterarlo de una de estas formas, sin emplear ninguna acción.
+
+Conjuro fortificante. Un objetivo del conjuro obtiene 2d8 más tu nivel de clérigo puntos de golpe temporales.
+
+Conjuro tenaz. Si el conjuro obliga a hacer una tirada de salvación y una criatura que puedas ver la supera, tira 1d6 y réstalo a la primera tirada de salvación de ese objetivo contra el efecto del conjuro.
+#3 Estudiante de lo arcano | Student of Arcana
+Saber mágico. Obtienes competencia en Conocimiento arcano o en una habilidad a tu elección de las disponibles para un clérigo de nivel 1.
+
+Trucos. Aprendes dos trucos de mago a tu elección. Cada vez que subas un nivel de clérigo, puedes cambiar uno de ellos por otro truco de mago.
+#6 Recuperación disipadora | Dispelling Recovery
+Justo después de lanzar con un espacio de conjuro un conjuro que devuelva puntos de golpe a una criatura o ponga fin a un estado, puedes lanzar *Dispel Magic* como parte de esa misma acción, acción adicional o reacción, sin gastar un espacio.
+
+No puedes repetirlo hasta que finalices un descanso corto o largo. También recuperas el uso si gastas uno de Canalizar divinidad (no requiere acción).
+#17 Maestría mágica | Magical Mastery
+Aprendes cuatro conjuros de mago, uno de cada nivel del 6 al 9, y a partir de entonces siempre los tienes preparados. Cada vez que subas un nivel de clérigo, puedes cambiar uno por otro conjuro de mago del mismo nivel.
+== arquero-arcano | Arquero Arcano | Arcane Archer | guerrero | Deploy magical effects through enchanted ammunition
+Desata efectos mágicos con munición encantada.
+
+El arquero arcano estudia una técnica élfica que teje la magia en cada ataque para lograr efectos sobrenaturales. Con los siglos, otros pueblos la han aprendido y la han ampliado a toda clase de armas a distancia y a situaciones ajenas al combate.
+#3 Saber del arquero arcano | Arcane Archer Lore
+Truco. Conoces *Druidcraft* o *Prestidigitation*, a tu elección. Inteligencia es tu aptitud mágica para él.
+
+Habilidades. Obtienes competencia en Conocimiento arcano y Naturaleza. Por cada una que ya tuvieras, elige en su lugar otra habilidad de las disponibles para un guerrero de nivel 1.
+#3 Disparo arcano | Arcane Shot
+Aprendes a liberar efectos mágicos con tus disparos.
+
+Opciones. Conoces dos opciones de Disparo arcano de la lista de abajo y aprendes otra en los niveles 7, 10, 15 y 18 de guerrero. Cada vez que aprendas una, puedes cambiar además otra que ya conozcas.
+
+Usar un disparo arcano. Una vez por turno, cuando ataques a distancia con un arma que tenga la propiedad munición, puedes aplicar una opción a ese ataque. Lo decides al acertar y causar daño, salvo que la opción no use tirada de ataque. Puedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso corto o largo.
+
+Dado de disparo arcano. Es un d6. Pasa a ser un d8 en el nivel 10, un d10 en el nivel 15 y un d12 en el nivel 18.
+
+Tiradas de salvación. La CD es 8 más tu modificador por Inteligencia y tu bonificador por competencia.
+#3 Opciones de disparo arcano | Arcane Shot Options
+• Disparo apresador. El objetivo recibe 1 dado de daño cortante adicional y hace una salvación de Fuerza. Si la falla, unas zarzas lo dejan apresado durante 1 minuto o hasta que vuelvas a usar esta opción. Él u otra criatura que lo alcance puede usar una acción para superar una prueba de Fuerza (Atletismo) contra tu CD y retirarlas.
+• Disparo buscador. No haces tirada de ataque: eliges una criatura que hayas visto en el último minuto y la munición vuela hacia ella doblando esquinas e ignorando la cobertura media y de tres cuartos. Si está dentro del alcance largo del arma, hace una salvación de Destreza. Si falla, recibe el daño normal más 2 dados de daño de fuerza y descubres dónde está; si la supera, solo la mitad del daño.
+• Disparo debilitador. El objetivo recibe 2 dados de daño necrótico adicional y hace una salvación de Constitución. Si la falla, queda envenenado hasta el final de su siguiente turno y, cada vez que acierte con un ataque, resta 1 dado al daño total.
+• Disparo desterrador. El objetivo recibe 1 dado de daño psíquico adicional y hace una salvación de Carisma. Si la falla, queda desterrado en un semiplano inofensivo, incapacitado y con velocidad 0. Reaparece al final de su siguiente turno en el espacio que dejó o en el libre más cercano.
+• Disparo estallante. Justo después de dañar a la criatura, ella y todas las que estén en una emanación de 3 m a su alrededor reciben 2 dados de daño de fuerza.
+• Disparo hechizante. El objetivo recibe 2 dados de daño psíquico adicional y hace una salvación de Sabiduría. Si la falla, queda hechizado hasta el principio de tu siguiente turno por ti o por un aliado tuyo a 9 m o menos del objetivo, a tu elección. Termina antes si quien lo hechiza lo ataca, lo daña o lo obliga a hacer una salvación.
+• Disparo perforante. No haces tirada de ataque: la munición recorre una línea de 9 m de largo y 30 cm de ancho desde ti, atraviesa objetos sólidos e ignora la cobertura. Cada criatura en la línea hace una salvación de Destreza. Si falla, recibe el daño normal más 2 dados de daño perforante; si la supera, la mitad.
+• Disparo sombrío. El objetivo recibe 1 dado de daño psíquico adicional y hace una salvación de Sabiduría. Si la falla, queda cegado hasta el final de su siguiente turno.
+#7 Disparo curvo | Curving Shot
+Si fallas un ataque a distancia con un arma que tenga la propiedad munición, puedes usar una acción adicional justo después para que el disparo rebote hacia otro objetivo. Debe ser una criatura que puedas ver, dentro del alcance del arma y a 18 m o menos del objetivo original. Haz una tirada de ataque contra ella.
+#7 Munición mágica | Magical Ammunition
+Como acción de magia, imbuyes una munición no mágica con una de estas propiedades y la disparas a una superficie sólida que puedas ver dentro del alcance del arma. Se clava allí y el efecto se activa. Puedes retirarla con otra acción de magia para terminarlo antes. Cuando el efecto acaba, la munición se destruye.
+
+No puedes repetirlo hasta que finalices un descanso corto o largo. También recuperas el uso si gastas uno de Tomar aliento (no requiere acción).
+
+• Munición de apertura. Un estallido llena una emanación de 4,5 m desde la munición, con un golpe audible a 90 m. Todo objeto de la zona cerrado con una cerradura no mágica, atascado o atrancado se abre. Si tiene varias cerraduras, solo se abre una.
+• Munición de enredadera. De la munición crece una enredadera de 36 m por la que se puede trepar. Se marchita a los 10 minutos.
+• Munición oscurecedora. Unas sombras llenan una emanación de 4,5 m desde la munición durante 1 minuto. Apagan las llamas no mágicas, y las criaturas que estén dentro tienen un −5 a las pruebas de Sabiduría (Percepción) y a la Percepción pasiva.
+#10 Disparo siempre a punto | Ever-Ready Shot
+Cuando tiras iniciativa, puedes recuperar un uso gastado de Disparo arcano.
+#15 Teletransporte indomable | Indomitable Teleport
+Cuando uses Indomable y superes la tirada de salvación, puedes teletransportarte hasta 18 m a un espacio sin ocupar que puedas ver.
+#18 Disparos magistrales | Masterful Shots
+Cuando una criatura que puedas ver falle un ataque contra ti, puedes usar una reacción para alejarte de ella hasta la mitad de tu velocidad sin provocar ataques de oportunidad. Como parte de esa reacción, puedes hacerle un ataque a distancia si está dentro del alcance de tu arma.
+== guerrero-de-las-artes-misticas | Guerrero de las Artes Místicas | Warrior of the Mystic Arts | monje | Weave martial and mystic arts
+Entrelaza las artes marciales y las místicas.
+
+Estos monjes complementan su destreza marcial con la magia y usan su concentración mística para potenciar tanto sus conjuros como su cuerpo.
+#3 Lanzamiento de conjuros | Spellcasting
+Has aprendido a lanzar conjuros de hechicero.
+
+Trucos. Conoces dos trucos de hechicero; se recomiendan *Blade Ward* y *Thunderclap*. Cada vez que subas un nivel de monje, puedes cambiar uno por otro. Aprendes uno más en el nivel 10.
+
+Conjuros preparados y espacios. Empiezas con tres conjuros de hechicero de nivel 1; se recomiendan *Jump*, *Magic Missile* y *Shield*. La cantidad aumenta según la tabla, y deben ser de un nivel para el que tengas espacios. Recuperas los espacios gastados tras finalizar un descanso largo. Cada vez que subas un nivel de monje, puedes cambiar un conjuro de tu lista por otro.
+
+Aptitud mágica. Sabiduría es tu aptitud mágica para estos conjuros, y puedes usar un canalizador arcano.
+
+Multiclase. Si tienes Lanzamiento de conjuros por más de una clase, suma un tercio de tus niveles de monje (redondeando hacia abajo) para calcular tus espacios.
+
+Progresión del guerrero de las artes místicas
+@monk
+#6 Estilo de combate místico | Mystic Fighting Style
+Cuando realices la acción de atacar en tu turno, puedes sustituir un ataque sin armas por el lanzamiento de uno de tus trucos de hechicero cuyo tiempo de lanzamiento sea una acción.
+#6 Concentración mística | Mystic Focus
+De espacios a puntos de concentración. Puedes gastar un espacio de conjuro para recuperar tantos puntos de concentración como su nivel (no requiere acción).
+
+De puntos de concentración a espacios. Cuando finalices un descanso corto o uses Metabolismo asombroso, puedes gastar puntos de concentración para recuperar un espacio de conjuro gastado, de nivel 4 como máximo:
+
+• Espacio de nivel 1: 2 puntos (nivel 6 de monje o más)
+• Espacio de nivel 2: 3 puntos (nivel 7 de monje o más)
+• Espacio de nivel 3: 5 puntos (nivel 13 de monje o más)
+• Espacio de nivel 4: 6 puntos (nivel 19 de monje o más)
+#11 Golpe concentrado | Focused Strike
+Cuando uses Golpe aturdidor, supere o falle el objetivo la tirada de salvación, tendrá desventaja en las tiradas de salvación contra tus conjuros hasta el principio de tu siguiente turno.
+#17 Estilo de combate místico mejorado | Improved Mystic Fighting Style
+Cuando uses Ráfaga de golpes, puedes sustituir dos de los ataques sin armas por el lanzamiento de uno de tus conjuros de hechicero de nivel 1 o 2 cuyo tiempo de lanzamiento sea una acción. Lo lanzas como parte de la misma acción adicional.
+== patron-vestigio | Patrón Vestigio | Vestige Patron | brujo | Wield the remnants of a dying god's power
+Esgrime los restos del poder de un dios moribundo.
+
+Tu pacto bebe de un dios al que veneraron multitudes y que hoy está olvidado. Ese vestigio pudo ser benévolo, malvado o incomprensible, pero ahora solo quiere recuperar lo que fue. Necesita tu ayuda, y a cambio comparte contigo la fuerza que le queda.
+#3 Compañero vestigio | Vestige Companion
+El vestigio se manifiesta como celestial, infernal o muerto viviente, a tu elección, con el perfil de abajo. Tú decides su aspecto, siempre con rasgos sobrenaturales: una calavera enorme con sellos grabados, un círculo de runas brillantes o una forma abstracta que no deja de cambiar. Es amistoso contigo y con tus aliados, y te obedece. Desaparece si mueres.
+
+En combate. Actúa durante tu turno. Se mueve y usa su reacción por su cuenta, pero solo esquiva salvo que uses una acción adicional para ordenarle otra acción. También puedes renunciar a uno de tus ataques, al realizar la acción de atacar, para que use Golpe del vestigio. Si estás incapacitado, actúa por sí mismo.
+
+Desaparición. Con 0 puntos de golpe desaparece. Con una ceremonia de 1 minuto vuelve con todos sus puntos de golpe a un espacio libre a 1,5 m o menos de ti. Como acción de magia, puedes enviarlo a una dimensión de bolsillo o hacerlo volver a un espacio libre a 9 m o menos. Al irse deja en su espacio lo que llevara.
+
+Cambiar de forma. Tras finalizar un descanso largo, puedes invocarlo con otra forma y otro tipo de criatura.
+
+Perfil del compañero vestigio
+• Celestial, infernal o muerto viviente Pequeño, neutral. CA 13 + tu modificador por Carisma; iniciativa +2 (12); puntos de golpe 4 + cuatro veces tu nivel de brujo (tantos dados de golpe d6 como ese nivel); velocidad 1,5 m, volar 9 m (levitar).
+• Características. Fue 1 (−5), Des 14 (+2), Con 10 (+0), Int 15 (+2), Sab 15 (+2), Car 16 (+3).
+• Resistencias. Fuego (infernal), necrótico (muerto viviente) o radiante (celestial).
+• Inmunidades. Asustado, derribado, hechizado.
+• Sentidos e idiomas. Percepción pasiva 12; habla los idiomas que conozcas.
+• Vínculo del pacto. Suma tu bonificador por competencia a sus pruebas de característica y tiradas de salvación.
+• Golpe del vestigio. Ataque cuerpo a cuerpo o a distancia con tu modificador de ataque de conjuro, alcance 1,5 m o 18 m. Acierto: 1d6 + 3 + tu modificador por Carisma de daño de fuego (infernal), necrótico (muerto viviente) o radiante (celestial).
+• Poder divino (acción adicional, 1/día). Según su forma. Invocación maldita (muerto viviente): maldice durante 1 minuto a una criatura que pueda ver a 9 m o menos, que tiene desventaja en los ataques contra ti y contra el vestigio. Intercambio infernal (infernal): si estáis a 18 m o menos, os teletransportáis e intercambiáis el sitio. Toque sanador (celestial): otra criatura que toque recupera 2d8 + tu modificador por Carisma puntos de golpe y se libra de uno de estos estados: cegado, ensordecido o envenenado.
+#3 Conjuros del vestigio | Vestige Spells
+Elige uno de estos dominios de clérigo: Engaño, Guerra, Luz o Vida. Sus conjuros de dominio son conjuros de brujo para ti. Cuando tu nivel de brujo alcance un nivel de clérigo de la tabla de ese dominio, a partir de entonces siempre tienes preparados los conjuros correspondientes.
+
+Por ejemplo, con el dominio de la guerra tendrías en el nivel 3 *Guiding Bolt*, *Magic Weapon*, *Shield of Faith* y *Spiritual Weapon*.
+#6 Poder del vestigio | Vestige Power
+Tu compañero vestigio recupera el uso de Poder divino cuando finalizas un descanso corto o largo y cuando usas Astucia mágica. Además, mientras estés a 9 m o menos de él, tienes resistencia a los mismos tipos de daño que él.
+#10 Recuperación del vestigio | Vestige Recovery
+Cuando los puntos de golpe de tu vestigio fueran a reducirse a 0, puedes usar una reacción y gastar un espacio de Magia del pacto para que pase a tener todos sus puntos de golpe. Después se teletransporta a un espacio libre que puedas ver a 9 m o menos de él. No puedes repetirlo hasta que finalices un descanso largo.
+#14 Apariencia de vida | Semblance of Life
+Como acción de magia, mientras el vestigio esté a 27 m o menos de ti, puedes transformarlo durante 1 hora en el espíritu de *Summon Celestial*, *Summon Fiend* o *Summon Undead*, según su tipo. Usa ese perfil con un nivel de conjuro igual a la mitad de tu nivel de brujo (redondeando hacia abajo, máximo 9), pero conserva su personalidad, su Poder divino, sus puntos de golpe y sus dados de golpe.
+
+Obtiene tantos puntos de golpe temporales como los puntos de golpe de esa forma. La transformación termina antes si se queda sin ellos, y los que resten se pierden al acabar.
+
+No puedes repetirlo hasta que finalices un descanso largo.
+== conjurador | Conjurador | Conjurer | mago | Step across space and call creatures from thin air
+Cruza el espacio y llama criaturas de la nada.
+
+Para el conjurador, la distancia y la materia son sugerencias, no leyes. Domina la magia que traslada criaturas en un instante y la que las invoca para luchar a su lado.
+#3 Transposición benigna | Benign Transposition
+Como acción adicional, te teletransportas hasta 9 m a un espacio sin ocupar que puedas ver. También puedes elegir un espacio ocupado por una criatura Mediana o más pequeña: si acepta, ambos os teletransportáis e intercambiáis el sitio.
+
+Puedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.
+#3 Experto en conjuración | Conjuration Savant
+@savant conjuración
+#6 Transposición distante | Distant Transposition
+El alcance de Transposición benigna aumenta a 18 m. Además, puedes recuperar un uso si gastas un espacio de conjuro de nivel 3 o superior (no requiere acción).
+#6 Invocaciones resistentes | Durable Summons
+Cuando lances con un espacio un conjuro de conjuración que invoque o cree una criatura, esta aparece con tantos puntos de golpe temporales como el doble de tu nivel de mago. Mientras le queden, tiene resistencia a todo el daño salvo al de fuerza, necrótico, psíquico y radiante.
+#10 Conjuración concentrada | Focused Conjuration
+Recibir daño no puede romper tu concentración en conjuros de conjuración.
+#14 Invocaciones divididas | Splintered Summons
+Cuando lances con un espacio un conjuro de conjuración que invoque a un espíritu cuyo perfil venga en el propio conjuro, como *Summon Aberration*, puedes invocar dos en lugar de uno. Son del mismo tipo, siguen las mismas reglas y aparecen en espacios libres distintos dentro del alcance, pero con la mitad de puntos de golpe máximos y actuales. Si pierdes la concentración, desaparecen ambas.
+
+No puedes repetirlo hasta que finalices un descanso largo. También recuperas el uso si gastas un espacio de conjuro de nivel 5 o superior (no requiere acción).
+== encantador | Encantador | Enchanter | mago | Entrance and beguile others
+Fascina y embelesa a los demás.
+
+La magia del encantador nubla la mente o la cautiva. Hay quien la usa para fomentar la paz y suavizar la crueldad, y hay quien la usa solo en beneficio propio.
+#3 Conversador cautivador | Enchanting Conversationalist
+Obtienes competencia en Engaño, Intimidación o Persuasión, a tu elección. Cuando hagas una prueba con esa habilidad, súmale tu modificador por Inteligencia (mínimo +1).
+#3 Experto en encantamiento | Enchantment Savant
+@savant encantamiento
+#3 Presencia hipnótica | Hypnotic Presence
+Como acción de magia, elige a una criatura que puedas ver a 3 m o menos de ti. Si puede verte u oírte, debe superar una tirada de salvación de Sabiduría contra tu CD de conjuros o queda hechizada durante 1 minuto. El efecto termina antes si se aleja más de 3 m de ti, si deja de verte y de oírte o si recibe daño. Mientras esté hechizada, está incapacitada y su velocidad es 0.
+
+Puedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.
+#6 Encantamiento dividido | Split Enchantment
+Cuando lances con un espacio un conjuro de encantamiento que a niveles superiores pueda afectar a una criatura más, como *Charm Person*, puedes aumentar en 1 su nivel efectivo.
+
+Puedes hacerlo tantas veces como tu modificador por Inteligencia y recuperas todos los usos tras finalizar un descanso largo.
+#10 Hechizo instintivo | Instinctive Charm
+Cuando una criatura que puedas ver a 9 m o menos de ti te acierte con un ataque, puedes usar una reacción para que haga una tirada de salvación de Sabiduría contra tu CD de conjuros. Si la falla, el ataque no te acierta y se dirige con la misma tirada a otra criatura que esté a su alcance, distinta del atacante y elegida por ti, si la hay.
+
+No puedes repetirlo hasta que finalices un descanso largo. También recuperas el uso si lanzas un conjuro de encantamiento con un espacio.
+#14 Alterar recuerdos | Alter Memories
+Cuando lances con un espacio un conjuro de encantamiento que deje hechizado, puedes elegir a uno de sus objetivos: no se dará cuenta de que lo has hechizado.
+
+Además, una vez antes de que termine el conjuro, puedes usar una acción de magia para que esa criatura haga una tirada de salvación de Inteligencia contra tu CD de conjuros. Si la falla, puedes borrarle hasta 1 + tu modificador por Inteligencia horas de recuerdos (mínimo 1), sin superar la duración del conjuro.
+== nigromante | Nigromante | Necromancer | mago | Command the powers of death and undeath
+Domina los poderes de la muerte y la no muerte.
+
+Exploras las fuerzas de la vida, la muerte y la no muerte. Aprendes a manipular la energía que anima a las criaturas y sacas cada vez más poder de los secretos prohibidos de tu libro. Muchos ven a los nigromantes como villanos, pero no todos son malvados.
+#3 Experto en nigromancia | Necromancy Savant
+@savant nigromancia
+#3 Libro de nigromancia | Necromancy Spellbook
+Resistencia necrótica. Tienes resistencia al daño necrótico.
+
+Familiar muerto viviente. *Find Familiar* aparece en tu libro de conjuros. Al lanzarlo puedes elegir una forma normal, que si quieres será un muerto viviente, o una de estas formas especiales: esqueleto o zombi. Además, cuando realices la acción de atacar, puedes renunciar a uno de tus ataques para que tu familiar ataque con su reacción.
+
+Vitalidad de los no muertos. Cuando lances un conjuro de nigromancia con un espacio, puedes hacer que un muerto viviente que puedas ver a 18 m o menos de ti recupere tantos puntos de golpe como el nivel del espacio más tu nivel de mago.
+#6 Poder de la tumba | Grave Power
+Mientras sostengas tu libro de conjuros, obtienes estos beneficios.
+
+Resistencia de la tumba. Cuando uses Recuperación arcana, tu nivel de cansancio, si tienes, se reduce en 1.
+
+Necrosis abrumadora. El daño de tus conjuros y rasgos de mago ignora la resistencia al daño necrótico.
+#6 Siervos muertos vivientes | Undead Thralls
+Siempre tienes preparado *Animate Dead* y puedes lanzarlo sin gastar un espacio; no puedes repetirlo así hasta que finalices un descanso largo. Cada vez que empieces a lanzarlo, puedes aumentar en 1 su nivel efectivo.
+
+Además, mientras sostengas tu libro de conjuros:
+
+Fortaleza de los no muertos. Los muertos vivientes que crees o invoques con un conjuro de nigromancia suman a sus puntos de golpe máximos y actuales tu modificador por Inteligencia más la mitad de tu nivel de mago (redondeando hacia abajo).
+
+Golpe marchitador. Cuando un muerto viviente que controles a 18 m o menos de ti acierte con un ataque, causa daño necrótico adicional igual a tu modificador por Inteligencia (mínimo 1).
+#10 Cosechar muerto viviente | Harvest Undead
+Justo después de quedar maltrecho por un daño que no te reduzca a 0 puntos de golpe, puedes usar una reacción para reducir a 0 los puntos de golpe de un muerto viviente que controles y puedas ver. Recuperas al instante tantos puntos de golpe como tu nivel de mago.
+#14 Maestro de la muerte | Death's Master
+Mientras sostengas tu libro de conjuros, obtienes estos beneficios.
+
+Fortalecer a los no muertos. Como acción adicional, eliges a cualquier número de muertos vivientes que hayas creado o invocado con conjuros de nigromancia y que estén a 18 m o menos de ti. Cada uno obtiene tantos puntos de golpe temporales como tu nivel de mago. No puedes repetirlo hasta que finalices un descanso largo.
+
+Extinguir a un no muerto. Cuando los puntos de golpe de un muerto viviente que puedas ver se reduzcan a 0, puedes hacer que estalle. Tira tantos d6 como la mitad de sus dados de golpe sin gastar (redondeando hacia arriba, mínimo 1). Cada criatura en una emanación de 3 m a su alrededor hace una tirada de salvación de Destreza. Si falla, recibe ese daño necrótico y no puede usar reacciones hasta el principio de su siguiente turno; si la supera, solo la mitad del daño. Si no controlas a ese muerto viviente, debes usar una reacción y gastar un espacio de conjuro de nivel 5 o superior.
+== transmutador | Transmutador | Transmuter | mago | Transform energy and matter
+Transforma la energía y la materia.
+
+Estudias los conjuros que modifican la energía y la materia: para ti el mundo es mudable y tu magia es la forja de la realidad. Algunos transmutadores son inventores y bromistas; otros buscan el poder de crear y destruir mundos.
+#3 Experto en transmutación | Transmutation Savant
+@savant transmutación
+#3 Piedra de transmutador | Transmuter's Stone
+Tras finalizar un descanso largo, puedes crear una piedra mágica, un objeto Diminuto que dura hasta que vuelvas a usar este rasgo y te sirve de canalizador mágico para tus conjuros de mago. Quien la lleve tiene competencia en las tiradas de salvación de Constitución y uno de estos beneficios, que eliges al crearla y puedes cambiar cuando lances un conjuro de transmutación con un espacio:
+
+• Resistencia. A un tipo de daño a tu elección: ácido, frío, fuego, relámpago, trueno o veneno.
+• Velocidad. Su velocidad aumenta en 3 m.
+• Visión en la oscuridad. Hasta 18 m; si ya la tiene, su alcance aumenta en 18 m.
+#3 Alteración prodigiosa | Wondrous Alteration
+Siempre tienes preparado *Alter Self* y puedes lanzarlo una vez sin gastar un espacio. Recuperas esa posibilidad tras finalizar un descanso largo.
+
+Mientras estés bajo su efecto, cada opción te da algo más. Adaptación acuática: bajo el agua puedes correr como acción adicional. Cambiar de apariencia: tienes ventaja en las pruebas de Carisma (Engaño). Armas naturales: el daño de tu nueva forma es de 2d6 y tienes ventaja en las tiradas de salvación de Constitución para mantener la concentración.
+#6 Transmutación potenciada | Empowered Transmutation
+Cuando lances con un espacio un conjuro de transmutación que no use tirada de ataque ni obligue a hacer una salvación, como *Fly* o *Magic Weapon*, puedes aumentar en 1 su nivel efectivo.
+
+Puedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.
+#10 Piedra potente | Potent Stone
+Al crear tu piedra puedes elegir hasta dos beneficios. Solo Resistencia se puede repetir, con tipos de daño distintos. Puedes cambiar uno o ambos cuando lances un conjuro de transmutación con un espacio. Hay además dos opciones nuevas:
+
+• Constitución poderosa. Ventaja en las tiradas de salvación de Fuerza, y cuenta como una categoría de tamaño mayor para su capacidad de carga.
+• Sentido de la vibración. Hasta 9 m.
+#10 Cambiaformas | Shape-Shifter
+Siempre tienes preparado *Polymorph* y puedes lanzarlo una vez sin gastar un espacio. Recuperas esa posibilidad tras finalizar un descanso largo.
+
+Además, una vez por descanso largo, cuando lo lances sobre ti puedes modificarlo así:
+
+Perfil. Aparte de lo que indica el conjuro, conservas tus recuerdos, la capacidad de comunicarte, tus puntuaciones de Inteligencia, Sabiduría y Carisma, tus competencias, tus rasgos de clase y tus dotes.
+
+Conjuros. Puedes lanzar conjuros transformado, pero solo de transmutación y sin componentes materiales que tengan un coste o se consuman.
+#14 Maestro transmutador | Master Transmuter
+Mientras lleves tu piedra, puedes usar una acción de magia para consumir su reserva y elegir uno de estos efectos. Después se deshace en polvo, salvo que gastes un espacio de conjuro de nivel 7 o superior como parte de la acción.
+
+• Gran transformación. Conviertes un objeto no mágico, de hasta un cubo de 3 m u ocho cubos de 1,5 m conectados, en otro no mágico de tamaño y masa parecidos y de igual o menor valor. Debes manipularlo durante 10 minutos.
+• Panacea. Una criatura que toques recupera la mitad de sus puntos de golpe máximos (redondeando hacia abajo). Se cura de los contagios mágicos, se libra de las maldiciones, incluida la sintonización con un objeto maldito, y de los estados de envenenado y petrificado.
+• Devolver la juventud. Una criatura voluntaria que toques pierde todos sus niveles de cansancio y aparenta para siempre 3d10 años menos, hasta el mínimo de un adulto joven.
+• Devolver la vida. Lanzas *Raise Dead* sin gastar un espacio y con la piedra en lugar de los componentes materiales.

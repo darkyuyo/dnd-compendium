@@ -1,0 +1,86 @@
+{
+  "id": "subclass-nigromante",
+  "slug": "nigromante",
+  "name": {
+    "es": "Nigromante",
+    "en": "Necromancer"
+  },
+  "classSlug": "mago",
+  "className": {
+    "es": "Mago",
+    "en": "Wizard"
+  },
+  "description": {
+    "es": "Domina los poderes de la muerte y la no muerte.\n\nExploras las fuerzas de la vida, la muerte y la no muerte. Aprendes a manipular la energía que anima a las criaturas y sacas cada vez más poder de los secretos prohibidos de tu libro. Muchos ven a los nigromantes como villanos, pero no todos son malvados.",
+    "en": "Command the powers of death and undeath"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Experto en nigromancia",
+        "en": "Necromancy Savant"
+      },
+      "description": {
+        "es": "Elige dos conjuros de mago de la escuela de nigromancia, de nivel 2 como máximo, y añádelos gratis a tu libro de conjuros.\n\nAdemás, cada vez que obtengas acceso a un nuevo nivel de espacios de conjuro de esta clase, puedes añadir gratis a tu libro un conjuro de mago de la escuela de nigromancia. Debe ser de un nivel para el que tengas espacios.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Libro de nigromancia",
+        "en": "Necromancy Spellbook"
+      },
+      "description": {
+        "es": "Resistencia necrótica. Tienes resistencia al daño necrótico.\n\nFamiliar muerto viviente. encontrar familiar aparece en tu libro de conjuros. Al lanzarlo puedes elegir una forma normal, que si quieres será un muerto viviente, o una de estas formas especiales: esqueleto o zombi. Además, cuando realices la acción de atacar, puedes renunciar a uno de tus ataques para que tu familiar ataque con su reacción.\n\nVitalidad de los no muertos. Cuando lances un conjuro de nigromancia con un espacio, puedes hacer que un muerto viviente que puedas ver a 18 m o menos de ti recupere tantos puntos de golpe como el nivel del espacio más tu nivel de mago.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Poder de la tumba",
+        "en": "Grave Power"
+      },
+      "description": {
+        "es": "Mientras sostengas tu libro de conjuros, obtienes estos beneficios.\n\nResistencia de la tumba. Cuando uses Recuperación arcana, tu nivel de cansancio, si tienes, se reduce en 1.\n\nNecrosis abrumadora. El daño de tus conjuros y rasgos de mago ignora la resistencia al daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Siervos muertos vivientes",
+        "en": "Undead Thralls"
+      },
+      "description": {
+        "es": "Siempre tienes preparado animar a los muertos y puedes lanzarlo sin gastar un espacio; no puedes repetirlo así hasta que finalices un descanso largo. Cada vez que empieces a lanzarlo, puedes aumentar en 1 su nivel efectivo.\n\nAdemás, mientras sostengas tu libro de conjuros:\n\nFortaleza de los no muertos. Los muertos vivientes que crees o invoques con un conjuro de nigromancia suman a sus puntos de golpe máximos y actuales tu modificador por Inteligencia más la mitad de tu nivel de mago (redondeando hacia abajo).\n\nGolpe marchitador. Cuando un muerto viviente que controles a 18 m o menos de ti acierte con un ataque, causa daño necrótico adicional igual a tu modificador por Inteligencia (mínimo 1).",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Cosechar muerto viviente",
+        "en": "Harvest Undead"
+      },
+      "description": {
+        "es": "Justo después de quedar maltrecho por un daño que no te reduzca a 0 puntos de golpe, puedes usar una reacción para reducir a 0 los puntos de golpe de un muerto viviente que controles y puedas ver. Recuperas al instante tantos puntos de golpe como tu nivel de mago.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Maestro de la muerte",
+        "en": "Death's Master"
+      },
+      "description": {
+        "es": "Mientras sostengas tu libro de conjuros, obtienes estos beneficios.\n\nFortalecer a los no muertos. Como acción adicional, eliges a cualquier número de muertos vivientes que hayas creado o invocado con conjuros de nigromancia y que estén a 18 m o menos de ti. Cada uno obtiene tantos puntos de golpe temporales como tu nivel de mago. No puedes repetirlo hasta que finalices un descanso largo.\n\nExtinguir a un no muerto. Cuando los puntos de golpe de un muerto viviente que puedas ver se reduzcan a 0, puedes hacer que estalle. Tira tantos d6 como la mitad de sus dados de golpe sin gastar (redondeando hacia arriba, mínimo 1). Cada criatura en una emanación de 3 m a su alrededor hace una tirada de salvación de Destreza. Si falla, recibe ese daño necrótico y no puede usar reacciones hasta el principio de su siguiente turno; si la supera, solo la mitad del daño. Si no controlas a ese muerto viviente, debes usar una reacción y gastar un espacio de conjuro de nivel 5 o superior.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

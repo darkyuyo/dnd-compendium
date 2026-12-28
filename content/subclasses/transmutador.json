@@ -1,0 +1,97 @@
+{
+  "id": "subclass-transmutador",
+  "slug": "transmutador",
+  "name": {
+    "es": "Transmutador",
+    "en": "Transmuter"
+  },
+  "classSlug": "mago",
+  "className": {
+    "es": "Mago",
+    "en": "Wizard"
+  },
+  "description": {
+    "es": "Transforma la energía y la materia.\n\nEstudias los conjuros que modifican la energía y la materia: para ti el mundo es mudable y tu magia es la forja de la realidad. Algunos transmutadores son inventores y bromistas; otros buscan el poder de crear y destruir mundos.",
+    "en": "Transform energy and matter"
+  },
+  "features": [
+    {
+      "level": 3,
+      "name": {
+        "es": "Experto en transmutación",
+        "en": "Transmutation Savant"
+      },
+      "description": {
+        "es": "Elige dos conjuros de mago de la escuela de transmutación, de nivel 2 como máximo, y añádelos gratis a tu libro de conjuros.\n\nAdemás, cada vez que obtengas acceso a un nuevo nivel de espacios de conjuro de esta clase, puedes añadir gratis a tu libro un conjuro de mago de la escuela de transmutación. Debe ser de un nivel para el que tengas espacios.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Piedra de transmutador",
+        "en": "Transmuter's Stone"
+      },
+      "description": {
+        "es": "Tras finalizar un descanso largo, puedes crear una piedra mágica, un objeto Diminuto que dura hasta que vuelvas a usar este rasgo y te sirve de canalizador mágico para tus conjuros de mago. Quien la lleve tiene competencia en las tiradas de salvación de Constitución y uno de estos beneficios, que eliges al crearla y puedes cambiar cuando lances un conjuro de transmutación con un espacio:\n\n• Resistencia. A un tipo de daño a tu elección: ácido, frío, fuego, relámpago, trueno o veneno.\n• Velocidad. Su velocidad aumenta en 3 m.\n• Visión en la oscuridad. Hasta 18 m; si ya la tiene, su alcance aumenta en 18 m.",
+        "en": ""
+      }
+    },
+    {
+      "level": 3,
+      "name": {
+        "es": "Alteración prodigiosa",
+        "en": "Wondrous Alteration"
+      },
+      "description": {
+        "es": "Siempre tienes preparado alterar el propio aspecto y puedes lanzarlo una vez sin gastar un espacio. Recuperas esa posibilidad tras finalizar un descanso largo.\n\nMientras estés bajo su efecto, cada opción te da algo más. Adaptación acuática: bajo el agua puedes correr como acción adicional. Cambiar de apariencia: tienes ventaja en las pruebas de Carisma (Engaño). Armas naturales: el daño de tu nueva forma es de 2d6 y tienes ventaja en las tiradas de salvación de Constitución para mantener la concentración.",
+        "en": ""
+      }
+    },
+    {
+      "level": 6,
+      "name": {
+        "es": "Transmutación potenciada",
+        "en": "Empowered Transmutation"
+      },
+      "description": {
+        "es": "Cuando lances con un espacio un conjuro de transmutación que no use tirada de ataque ni obligue a hacer una salvación, como volar o arma mágica, puedes aumentar en 1 su nivel efectivo.\n\nPuedes hacerlo tantas veces como tu modificador por Inteligencia (mínimo una) y recuperas todos los usos tras finalizar un descanso largo.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Piedra potente",
+        "en": "Potent Stone"
+      },
+      "description": {
+        "es": "Al crear tu piedra puedes elegir hasta dos beneficios. Solo Resistencia se puede repetir, con tipos de daño distintos. Puedes cambiar uno o ambos cuando lances un conjuro de transmutación con un espacio. Hay además dos opciones nuevas:\n\n• Constitución poderosa. Ventaja en las tiradas de salvación de Fuerza, y cuenta como una categoría de tamaño mayor para su capacidad de carga.\n• Sentido de la vibración. Hasta 9 m.",
+        "en": ""
+      }
+    },
+    {
+      "level": 10,
+      "name": {
+        "es": "Cambiaformas",
+        "en": "Shape-Shifter"
+      },
+      "description": {
+        "es": "Siempre tienes preparado polimorfar y puedes lanzarlo una vez sin gastar un espacio. Recuperas esa posibilidad tras finalizar un descanso largo.\n\nAdemás, una vez por descanso largo, cuando lo lances sobre ti puedes modificarlo así:\n\nPerfil. Aparte de lo que indica el conjuro, conservas tus recuerdos, la capacidad de comunicarte, tus puntuaciones de Inteligencia, Sabiduría y Carisma, tus competencias, tus rasgos de clase y tus dotes.\n\nConjuros. Puedes lanzar conjuros transformado, pero solo de transmutación y sin componentes materiales que tengan un coste o se consuman.",
+        "en": ""
+      }
+    },
+    {
+      "level": 14,
+      "name": {
+        "es": "Maestro transmutador",
+        "en": "Master Transmuter"
+      },
+      "description": {
+        "es": "Mientras lleves tu piedra, puedes usar una acción de magia para consumir su reserva y elegir uno de estos efectos. Después se deshace en polvo, salvo que gastes un espacio de conjuro de nivel 7 o superior como parte de la acción.\n\n• Gran transformación. Conviertes un objeto no mágico, de hasta un cubo de 3 m u ocho cubos de 1,5 m conectados, en otro no mágico de tamaño y masa parecidos y de igual o menor valor. Debes manipularlo durante 10 minutos.\n• Panacea. Una criatura que toques recupera la mitad de sus puntos de golpe máximos (redondeando hacia abajo). Se cura de los contagios mágicos, se libra de las maldiciones, incluida la sintonización con un objeto maldito, y de los estados de envenenado y petrificado.\n• Devolver la juventud. Una criatura voluntaria que toques pierde todos sus niveles de cansancio y aparenta para siempre 3d10 años menos, hasta el mínimo de un adulto joven.\n• Devolver la vida. Lanzas alzar a los muertos sin gastar un espacio y con la piedra en lugar de los componentes materiales.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "arcana"
+}

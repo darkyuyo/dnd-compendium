@@ -44,7 +44,7 @@ To drop one, remove it from the spec and delete its JPEG, then run `manifest.py`
 - **PHB subclasses**: `phb_captions.py` matches the "Subclase de …" caption printed
   on each picture; a few were set by hand.
 
-- **Eberron, Adventures in Faerûn and the DM guide**: boxes set by hand. Stat blocks that
+- **Eberron, Adventures in Faerûn, Arcana Unleashed and the DM guide**: boxes set by hand. Stat blocks that
   share one picture in the book share the crop here.
 - **DM guide magic items**: many items sit on one white plate, so `crop.py` separates them:
   - `plate`: box of the whole picture. Keep every item of a plate in the same spec file.

@@ -1219,5 +1219,335 @@
       "en": ""
     },
     "source": "eberron"
+  },
+  {
+    "id": "bg-agente-de-la-novena-pluma",
+    "slug": "agente-de-la-novena-pluma",
+    "name": {
+      "es": "Agente de la Novena Pluma",
+      "en": "Agent of the Ninth Quill"
+    },
+    "abilityScores": {
+      "es": "Destreza, Inteligencia, Carisma",
+      "en": "Dexterity, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Infiltrador arcano",
+      "en": "Arcane Infiltrator"
+    },
+    "skillProficiencies": {
+      "es": "Conocimiento arcano y Juego de manos",
+      "en": "Arcana and Sleight of Hand"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de ladrón",
+      "en": "Thieves' Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) daga, martillo ligero, herramientas de ladrón, púas de hierro, cuerda, ropas de viaje y 17 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Dagger, Light Hammer, Thieves' Tools, Iron Spikes, Rope, Traveler's Clothes, and 17 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Tu mente aguda y tu mano para el robo te llevaron a la Novena Pluma, un grupo de ladrones, saboteadores y espías que se apropian del saber y las reliquias mágicas de otros. Entre golpe y golpe aprendiste tretas y algo de magia para el espionaje.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "bg-espia-del-conclave-enjoyado",
+    "slug": "espia-del-conclave-enjoyado",
+    "name": {
+      "es": "Espía del Cónclave Enjoyado",
+      "en": "Bejeweled Conclave Spy"
+    },
+    "abilityScores": {
+      "es": "Destreza, Sabiduría, Carisma",
+      "en": "Dexterity, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Elocuencia arcana",
+      "en": "Arcane Eloquence"
+    },
+    "skillProficiencies": {
+      "es": "Engaño y Percepción",
+      "en": "Deception and Perception"
+    },
+    "toolProficiencies": {
+      "es": "Útiles para disfrazarse",
+      "en": "Disguise Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles para disfrazarse, ropas de calidad, perfume y 5 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Disguise Kit, Fine Clothes, Perfume, and 5 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "De cara al público eres cortesano, mediador o artista. Tras el glamur hay una mente entrenada para reunir secretos. Los encantadores del Cónclave Enjoyado te enseñaron a usar tu encanto, y un poco de magia, para infiltrarte, averiguar y negociar.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "bg-experimento-del-alba-cosmica",
+    "slug": "experimento-del-alba-cosmica",
+    "name": {
+      "es": "Experimento del Alba Cósmica",
+      "en": "Cosmic Dawn Experiment"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Destreza, Constitución",
+      "en": "Strength, Dexterity, Constitution"
+    },
+    "feat": {
+      "es": "Anatomía transmutada",
+      "en": "Transmuted Anatomy"
+    },
+    "skillProficiencies": {
+      "es": "Atletismo y Supervivencia",
+      "en": "Athletics and Survival"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de herramientas de artesano",
+      "en": "Choose one kind of Artisan's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de artesano (las mismas), mochila, túnica, ropas de viaje y 30 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Artisan's Tools (same as above), Backpack, Robe, Traveler's Clothes, and 30 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Las prácticas de los Heraldos del Alba Cósmica deformaron tu cuerpo. Quizá te viste envuelto en uno de sus experimentos sin quererlo, o quizá formabas parte del grupo y buscabas mejorar con la magia. Sea como sea, le sacas partido a tu extraña anatomía.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "bg-recluta-del-pacto-de-la-tumba",
+    "slug": "recluta-del-pacto-de-la-tumba",
+    "name": {
+      "es": "Recluta del Pacto de la Tumba",
+      "en": "Covenant of the Grave Recruit"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Inteligencia, Sabiduría",
+      "en": "Strength, Intelligence, Wisdom"
+    },
+    "feat": {
+      "es": "Sepulturero arcano",
+      "en": "Arcane Undertaker"
+    },
+    "skillProficiencies": {
+      "es": "Historia y Medicina",
+      "en": "History and Medicine"
+    },
+    "toolProficiencies": {
+      "es": "Útiles de herborista",
+      "en": "Herbalism Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) daga, útiles de herborista, libro de anatomía, pala y 16 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Dagger, Herbalism Kit, Book (anatomy), Shovel, and 16 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "La muerte siempre te ha fascinado. La has estudiado junto al Pacto de la Tumba, con precisión científica, y por el camino has aprendido de medicina, nigromancia e historia.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "bg-cazatormentas-del-crisol",
+    "slug": "cazatormentas-del-crisol",
+    "name": {
+      "es": "Cazatormentas del Crisol",
+      "en": "Crucible Storm Chaser"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Constitución, Inteligencia",
+      "en": "Strength, Constitution, Intelligence"
+    },
+    "feat": {
+      "es": "Sobrecarga arcana",
+      "en": "Arcane Overload"
+    },
+    "skillProficiencies": {
+      "es": "Atletismo y Naturaleza",
+      "en": "Athletics and Nature"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de soplador de vidrio",
+      "en": "Glassblower's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de soplador de vidrio, mochila, cuerda, ropas de viaje y 15 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Glassblower's Tools, Backpack, Rope, Traveler's Clothes, and 15 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Tu gusto por el riesgo te llevó a los Guardianes del Crisol, que estudian las catástrofes naturales y mágicas. Has jugado con vidrio fundido y te has metido en el ojo de un huracán: te creces cuando el desastre está a unos pasos.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "bg-adiestrador-de-familiares",
+    "slug": "adiestrador-de-familiares",
+    "name": {
+      "es": "Adiestrador de familiares",
+      "en": "Familiar Trainer"
+    },
+    "abilityScores": {
+      "es": "Constitución, Inteligencia, Sabiduría",
+      "en": "Constitution, Intelligence, Wisdom"
+    },
+    "feat": {
+      "es": "Amigo familiar",
+      "en": "Familiar Friend"
+    },
+    "skillProficiencies": {
+      "es": "Trato con animales y Conocimiento arcano",
+      "en": "Animal Handling and Arcana"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de juego",
+      "en": "Choose one kind of Gaming Set"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) bastón, juego (el mismo), petate, campana, cordel, yesquero, ropas de viaje, odre y 44 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Quarterstaff, Gaming Set (same as above), Bedroll, Bell, String, Tinderbox, Traveler's Clothes, Waterskin, and 44 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Un familiar mágico se unió a ti cuando eras joven y creció contigo. Ya no imaginas la vida sin ese amigo peludo, emplumado, escamoso o viscoso. Trabajáis en equipo, y cuando la aventura se tuerce te recuerda las pequeñas alegrías.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "bg-iniciado-tejehorizontes",
+    "slug": "iniciado-tejehorizontes",
+    "name": {
+      "es": "Iniciado tejehorizontes",
+      "en": "Horizon Weaver Initiate"
+    },
+    "abilityScores": {
+      "es": "Destreza, Constitución, Sabiduría",
+      "en": "Dexterity, Constitution, Wisdom"
+    },
+    "feat": {
+      "es": "Saltador de portales",
+      "en": "Portal Jumper"
+    },
+    "skillProficiencies": {
+      "es": "Acrobacias y Supervivencia",
+      "en": "Acrobatics and Survival"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de tejedor",
+      "en": "Weaver's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) arco corto, 20 flechas, herramientas de tejedor, mapa, carcaj, cuerda, ropas de viaje y 18 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Shortbow, 20 Arrows, Weaver's Tools, Map, Quiver, Rope, Traveler's Clothes, and 18 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Las ganas de ver mundo marcaron tu juventud y te fuiste de casa en cuanto pudiste. En el camino conociste a los Tejehorizontes, unos conjuradores aventureros que te enseñaron parte de su magia de teletransporte para llegar más lejos.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "bg-miembro-del-circo-fantasmico",
+    "slug": "miembro-del-circo-fantasmico",
+    "name": {
+      "es": "Miembro del Circo Fantásmico",
+      "en": "Phantasmic Circus Trouper"
+    },
+    "abilityScores": {
+      "es": "Destreza, Constitución, Carisma",
+      "en": "Dexterity, Constitution, Charisma"
+    },
+    "feat": {
+      "es": "Artista arcano",
+      "en": "Arcane Artist"
+    },
+    "skillProficiencies": {
+      "es": "Engaño e Interpretación",
+      "en": "Deception and Performance"
+    },
+    "toolProficiencies": {
+      "es": "Útiles para disfrazarse",
+      "en": "Disguise Kit"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles para disfrazarse, un juego cualquiera, disfraz, espejo, ropas de viaje y 12 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Disguise Kit, Gaming Set (any), Costume, Mirror, Traveler's Clothes, and 12 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "En la pista o montando la carpa, encontraste un hogar en el Circo Fantásmico. Mientras llevabas magia y asombro de ciudad en ciudad, aprendiste algo de ilusionismo y puliste tu talento para actuar y despistar.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "bg-aprendiz-de-vidente",
+    "slug": "aprendiz-de-vidente",
+    "name": {
+      "es": "Aprendiz de vidente",
+      "en": "Seer Apprentice"
+    },
+    "abilityScores": {
+      "es": "Inteligencia, Sabiduría, Carisma",
+      "en": "Intelligence, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Presagios arcanos",
+      "en": "Arcane Omens"
+    },
+    "skillProficiencies": {
+      "es": "Historia y Perspicacia",
+      "en": "History and Insight"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de navegante",
+      "en": "Navigator's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de navegante, 8 velas, tinta, pluma, pergamino (9 hojas), bolsa, yesquero, ropas de viaje y 11 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Navigator's Tools, 8 Candles, Ink, Ink Pen, Parchment (9 sheets), Pouch, Tinderbox, Traveler's Clothes, and 11 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Con los Videntes del Mar y el Cielo aprendiste a leer pequeños presagios en las nubes y en las profundidades. Sus bibliotecas ampliaron tu formación, y ahora recorres el mundo ofreciendo consejo y ayuda.",
+      "en": ""
+    },
+    "source": "arcana"
+  },
+  {
+    "id": "bg-protegido-de-las-manos-amparadoras",
+    "slug": "protegido-de-las-manos-amparadoras",
+    "name": {
+      "es": "Protegido de las Manos Amparadoras",
+      "en": "Ward of the Sheltering Hands"
+    },
+    "abilityScores": {
+      "es": "Constitución, Sabiduría, Carisma",
+      "en": "Constitution, Wisdom, Charisma"
+    },
+    "feat": {
+      "es": "Salvaguarda arcana",
+      "en": "Arcane Safeguard"
+    },
+    "skillProficiencies": {
+      "es": "Perspicacia y Medicina",
+      "en": "Insight and Medicine"
+    },
+    "toolProficiencies": {
+      "es": "Útiles de cocinero",
+      "en": "Cook's Utensils"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles de cocinero, manta, útiles de sanador, lámpara, aceite (3 frascos), yesquero, ropas de viaje, odre y 40 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Cook's Utensils, Blanket, Healer's Kit, Lamp, Oil (3 flasks), Tinderbox, Traveler's Clothes, Waterskin, and 40 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Un golpe de mala suerte te llevó hasta las Manos Amparadoras, una organización altruista que defiende a los desvalidos. Te ayudaron a recuperarte y te enseñaron parte de su magia protectora, con la esperanza de que un día hagas lo mismo por otros.",
+      "en": ""
+    },
+    "source": "arcana"
   }
 ]

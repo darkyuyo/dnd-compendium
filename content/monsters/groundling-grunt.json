@@ -1,0 +1,99 @@
+{
+  "id": "monster-groundling-grunt",
+  "slug": "groundling-grunt",
+  "name": {
+    "es": "Terrano bruto",
+    "en": "Groundling Grunt"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "45 (7d8 + 14)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m, excavar 3 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 15,
+    "con": 14,
+    "int": 7,
+    "wis": 10,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Con +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +2, Sigilo +4, Supervivencia +2",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Veneno",
+    "en": ""
+  },
+  "gear": {
+    "es": "Honda",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 13 para escapar) por una de sus dos zarpas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Honda",
+        "en": "Sling"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 9/36 m. Acierto: 7 (2d4 + 2) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Pegarse al suelo",
+        "en": "Go to Ground"
+      },
+      "description": {
+        "es": "Detonante: una tirada de ataque acierta al terrano mientras está en el suelo. Respuesta: El terrano reduce a la mitad (redondeando hacia abajo) el daño que recibe de ese ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "arcana"
+}
