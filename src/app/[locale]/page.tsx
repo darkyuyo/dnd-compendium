@@ -77,6 +77,8 @@ export default async function HomePage({ params }: Props) {
         { href: "/arcana", title: t("nav.arcana"), icon: "spark", description: t("arcana.subtitle") },
         { href: "/heroes", title: t("nav.heroes"), icon: "crest", description: t("heroes.subtitle") },
         { href: "/warcraft", title: t("nav.warcraft"), icon: "sword", description: t("warcraft.subtitle") },
+        { href: "/astarion", title: t("nav.astarion"), icon: "claw", description: t("astarion.subtitle") },
+        { href: "/lorwyn", title: t("nav.lorwyn"), icon: "leaf", description: t("lorwyn.subtitle") },
       ],
     },
     {

@@ -564,5 +564,16 @@
   {"slug": "high-inquisitor-sally-whitemane", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 199, "box": [0.0, 0.0, 1.0, 0.4], "width": 900},
   {"slug": "lord-godfrey", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 207, "box": [0.0, 0.15, 0.47, 0.92], "width": 900},
   {"slug": "baron-ashbury", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 210, "box": [0.4, 0.03, 0.97, 0.48], "width": 900},
-  {"slug": "lord-walden", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 213, "box": [0.5, 0.01, 1.0, 0.37], "width": 900}
+  {"slug": "lord-walden", "pdf": "D:/Descargas/World of Warcraft-DnD.pdf", "page": 213, "box": [0.5, 0.01, 1.0, 0.37], "width": 900},
+  {"slug": "fiendish-icon", "pdf": "D:/Descargas/Astarion's Book of Hungers.pdf", "page": 19, "box": [0.365, 0.055, 0.635, 0.295], "width": 900},
+  {"slug": "harvester-devil", "pdf": "D:/Descargas/Astarion's Book of Hungers.pdf", "page": 20, "box": [0.53, 0.49, 0.925, 0.825], "width": 900},
+  {"slug": "speaker-devil", "pdf": "D:/Descargas/Astarion's Book of Hungers.pdf", "page": 23, "box": [0.1, 0.115, 0.425, 0.455], "width": 900},
+  {"slug": "vampire-infernalist", "pdf": "D:/Descargas/Astarion's Book of Hungers.pdf", "page": 25, "box": [0.315, 0.05, 0.685, 0.225], "width": 900},
+  {"slug": "lorwyn-giant", "pdf": "D:/Descargas/Lorwyn - First Light.pdf", "page": 36, "box": [0.07, 0.047, 0.93, 0.408], "width": 900},
+  {"slug": "incarnation-of-transience", "pdf": "D:/Descargas/Lorwyn - First Light.pdf", "page": 38, "box": [0.275, 0.455, 0.785, 0.742], "width": 900},
+  {"slug": "incarnation-of-vibrance", "pdf": "D:/Descargas/Lorwyn - First Light.pdf", "page": 41, "box": [0.06, 0.115, 0.86, 0.565], "width": 900},
+  {"slug": "merrow-haranguer", "pdf": "D:/Descargas/Lorwyn - First Light.pdf", "page": 43, "box": [0.24, 0.04, 0.72, 0.31], "width": 900},
+  {"slug": "merrow-doublespeaker", "pdf": "D:/Descargas/Lorwyn - First Light.pdf", "page": 44, "box": [0.07, 0.368, 0.93, 0.722], "width": 900},
+  {"slug": "noggle-ransacker", "pdf": "D:/Descargas/Lorwyn - First Light.pdf", "page": 46, "box": [0.13, 0.045, 0.935, 0.49], "width": 900},
+  {"slug": "noggle-wild-mage", "pdf": "D:/Descargas/Lorwyn - First Light.pdf", "page": 46, "box": [0.13, 0.045, 0.935, 0.49], "width": 900}
 ]

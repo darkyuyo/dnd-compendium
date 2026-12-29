@@ -3826,5 +3826,363 @@
       "en": ""
     },
     "source": "warcraft"
+  },
+  {
+    "id": "feat-fiestero-incansable",
+    "slug": "fiestero-incansable",
+    "name": {
+      "es": "Fiestero incansable",
+      "en": "Tireless Reveler"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nÁnimo contagioso. Cuando un aliado a 18 m o menos de ti gaste su inspiración heroica, tú obtienes inspiración heroica si no la tenías. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-cazador-de-vampiros",
+    "slug": "cazador-de-vampiros",
+    "name": {
+      "es": "Cazador de vampiros",
+      "en": "Vampire Hunter"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nEscurridizo. Tienes ventaja en las pruebas de característica para librarte de ataduras no mágicas y para poner fin al estado de agarrado.\n\nResistir el drenaje. Cuando recibas daño necrótico, puedes usar una reacción para tirar tantos d6 como tu bonificador por competencia y restar el total a ese daño. No puedes repetirlo hasta que finalices un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-juguete-del-vampiro",
+    "slug": "juguete-del-vampiro",
+    "name": {
+      "es": "Juguete del vampiro",
+      "en": "Vampire's Plaything"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nRemedios caseros. Al finalizar un descanso largo, puedes llenar un vial o frasco vacío con una poción de curación o una antitoxina. Se evapora cuando finalizas tu siguiente descanso largo.\n\nServicio diligente. Como acción adicional, puedes correr o destrabarte. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.\n\nVínculo con tu amo. Un vampiro al que serviste puede hablarte por telepatía mientras estéis en el mismo plano. Si se lo permites, también percibe a través de tus sentidos. El DM decide qué ha sido de ese vampiro.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-sed-de-sangre",
+    "slug": "sed-de-sangre",
+    "name": {
+      "es": "Sed de sangre",
+      "en": "Bloodlust"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Fuerza, Destreza o Constitución, hasta un máximo de 20.\n\nVigor. Cuando tires un dado de golpe, puedes contar un 1 o un 2 como un 3.\n\nFestín. Una vez por turno, cuando aciertes con una tirada de ataque a una criatura maltrecha que no sea un autómata ni un muerto viviente, puedes gastar un dado de golpe, tirarlo y recuperar tantos puntos de golpe como el resultado más tu modificador por Constitución. Puedes hacerlo tantas veces como tu bonificador por competencia y recuperas todos los usos tras finalizar un descanso largo.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-bombardero",
+    "slug": "bombardero",
+    "name": {
+      "es": "Bombardero",
+      "en": "Bomber"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Destreza, hasta un máximo de 20.\n\nLanzafrascos. Cuando lleves a cabo la acción de atacar y arrojes un vial o un frasco, puedes elegir un objetivo a 12 m o menos de ti.\n\nLargo alcance. Atacar a largo alcance no te impone desventaja en las tiradas de ataque con armas que tengan la propiedad arrojadiza.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-brumas-asfixiantes",
+    "slug": "brumas-asfixiantes",
+    "name": {
+      "es": "Brumas asfixiantes",
+      "en": "Cloying Mists"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nLlamar a la niebla. Siempre tienes preparado nube de oscurecimiento. Puedes lanzarlo una vez sin espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Tu aptitud mágica para él es la característica que aumentaste con esta dote.\n\nNiebla densa. La esfera de la nube de oscurecimiento que lances apaga las llamas no mágicas de su interior, y las criaturas que no sean tus aliadas ven reducida en 1,5 m su velocidad mientras estén dentro.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-dolor-delicioso",
+    "slug": "dolor-delicioso",
+    "name": {
+      "es": "Dolor delicioso",
+      "en": "Delicious Pain"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nPlacer del dolor. Justo después de recibir daño contundente, cortante o perforante, puedes usar una reacción para obtener resistencia a esos tres tipos de daño hasta el principio de tu siguiente turno. No puedes repetirlo hasta que finalices un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-portador-de-la-luz",
+    "slug": "portador-de-la-luz",
+    "name": {
+      "es": "Portador de la luz",
+      "en": "Light Bringer"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nAlba en la mano. Conoces luz y puedes lanzarlo sin componentes materiales. Si ya lo conoces, aprendes otro truco de clérigo a tu elección. Tu aptitud mágica para él es la característica que aumentaste con esta dote. Cuando lances luz, puedes hacer que la luz que emite sea luz solar; no puedes repetirlo hasta que finalices un descanso largo.\n\nCalor del sol. Como acción adicional, mientras estés bajo la luz solar, puedes gastar un dado de golpe, tirarlo y recuperar tantos puntos de golpe como el resultado. No puedes repetirlo hasta que finalices un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-mordiscos-de-amor",
+    "slug": "mordiscos-de-amor",
+    "name": {
+      "es": "Mordiscos de amor",
+      "en": "Love Bites"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nHerida embriagadora. Como acción adicional, justo después de causar daño a una criatura con un arma cuerpo a cuerpo o un ataque sin armas, puedes hechizarla hasta el principio de tu siguiente turno. El efecto termina antes si tú o tus aliados le causáis daño. No puedes repetirlo hasta que finalices un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-putrefaccion",
+    "slug": "putrefaccion",
+    "name": {
+      "es": "Putrefacción",
+      "en": "Putrefy"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nCarne corrupta. Cuando tires daño necrótico contra una criatura, puedes envenenarla hasta el principio de tu siguiente turno. No puedes repetirlo hasta que finalices un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-reprimenda",
+    "slug": "reprimenda",
+    "name": {
+      "es": "Reprimenda",
+      "en": "Rebuke"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 20.\n\nDe rodillas. Cuando tires daño radiante contra una criatura Enorme o más pequeña, puedes derribarla. No puedes repetirlo hasta que finalices un descanso corto o largo.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-encanto-traicionero",
+    "slug": "encanto-traicionero",
+    "name": {
+      "es": "Encanto traicionero",
+      "en": "Treacherous Allure"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nPalabras de miel. Siempre tienes preparado hechizar persona. Puedes lanzarlo una vez sin espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Tu aptitud mágica para él es la característica que aumentaste con esta dote.\n\nPuñalada inesperada. Tienes ventaja en las tiradas de ataque contra las criaturas hechizadas.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-influencia-vampirica",
+    "slug": "influencia-vampirica",
+    "name": {
+      "es": "Influencia vampírica",
+      "en": "Vampire Touched"
+    },
+    "category": {
+      "es": "General",
+      "en": "General"
+    },
+    "prerequisite": {
+      "es": "nivel 4 o más",
+      "en": "Level 4+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 20.\n\nMagia vampírica. Elige un conjuro de nivel 1 de las escuelas de encantamiento o ilusionismo. Siempre tienes preparados ese conjuro y trepar cual arácnido. Puedes lanzar cada uno una vez sin espacio de conjuro, aunque así trepar cual arácnido solo puede afectarte a ti, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlos con tus espacios de conjuro. Tu aptitud mágica para ellos es la característica que aumentaste con esta dote.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-don-del-alba-abrasadora",
+    "slug": "don-del-alba-abrasadora",
+    "name": {
+      "es": "Don del alba abrasadora",
+      "en": "Boon of Blazing Dawn"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 30.\n\nHijo del sol. Tienes inmunidad al daño radiante.\n\nArmas del alba. Cuando aciertes con un arma, puedes hacer que su daño sea radiante. Una vez por turno, cuando aciertes con una tirada de ataque y causes daño radiante, puedes emitir luz brillante en un radio de 9 m y luz tenue 9 m más allá hasta tu siguiente turno. Es luz solar.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-don-de-las-sombras-acechantes",
+    "slug": "don-de-las-sombras-acechantes",
+    "name": {
+      "es": "Don de las sombras acechantes",
+      "en": "Boon of Looming Shadows"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 una puntuación de característica a tu elección, hasta un máximo de 30.\n\nSombra alargada. Cuando lleves a cabo la acción de atacar, el alcance de tus armas cuerpo a cuerpo aumenta en 3 m hasta el final del turno.\n\nFundirse en la penumbra. Puedes esquivar como acción adicional.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-don-del-escape-brumoso",
+    "slug": "don-del-escape-brumoso",
+    "name": {
+      "es": "Don del escape brumoso",
+      "en": "Boon of Misty Escape"
+    },
+    "category": {
+      "es": "Don épico",
+      "en": "Epic Boon"
+    },
+    "prerequisite": {
+      "es": "nivel 19 o más",
+      "en": "Level 19+"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMejora de característica. Aumenta en 1 tu Inteligencia, Sabiduría o Carisma, hasta un máximo de 30.\n\nVolverse niebla. Cuando tus puntos de golpe se reduzcan a 0 y no mueras en el acto, puedes quedarte con 1 punto de golpe y lanzar forma gaseosa sobre ti sin espacio de conjuro. Con esa forma tienes una velocidad volando de 6 m y recuperas 10 puntos de golpe al principio de cada uno de tus turnos. No puedes repetirlo hasta que finalices un descanso largo.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "feat-hijo-del-sol",
+    "slug": "hijo-del-sol",
+    "name": {
+      "es": "Hijo del sol",
+      "en": "Child of the Sun"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nOjos de luz. Tú y tus aliados a 3 m o menos de ti tenéis ventaja en las tiradas de salvación para evitar el estado de cegado o ponerle fin.\n\nLuz feérica. Siempre tienes preparado fuego feérico. Puedes lanzarlo una vez sin espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo; cuando lo lanzas así, recibir daño no puede romper tu concentración en él. También puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él.",
+      "en": ""
+    },
+    "source": "lorwyn"
+  },
+  {
+    "id": "feat-maleficiador-de-shadowmoor",
+    "slug": "maleficiador-de-shadowmoor",
+    "name": {
+      "es": "Maleficiador de Shadowmoor",
+      "en": "Shadowmoor Hexer"
+    },
+    "category": {
+      "es": "Origen",
+      "en": "Origin"
+    },
+    "description": {
+      "es": "Obtienes los siguientes beneficios.\n\nMagia maldita. Siempre tienes preparado maleficio. Puedes lanzarlo una vez sin espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlo con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al obtener esta dote) es tu aptitud mágica para él.\n\nRepresalia. Una vez por turno, cuando una criatura maldita por tu maleficio te acierte con una tirada de ataque, recibe tanto daño psíquico como tu bonificador por competencia.",
+      "en": ""
+    },
+    "source": "lorwyn"
   }
 ]

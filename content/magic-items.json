@@ -8182,6 +8182,50 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-relicario-del-alba",
+    "slug": "relicario-del-alba",
+    "name": {
+      "es": "Relicario del alba",
+      "en": "Reliquary of Dawn"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente",
+      "en": "Wondrous Item, Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Este talismán guarda una garra, una escama o un colmillo que mudó Eirdu, a quien muchos tienen por la encarnación del sol de Lorwyn. Mientras lo lleves puesto, eres inmune a los efectos del Eventide, el cambio que sufren los nativos de Lorwyn al entrar en Shadowmoor.\n\nTambién te protege de la calcificación de los reinos eclipsados.",
+      "en": ""
+    },
+    "source": "lorwyn"
+  },
+  {
+    "id": "magic-relicario-del-crepusculo",
+    "slug": "relicario-del-crepusculo",
+    "name": {
+      "es": "Relicario del crepúsculo",
+      "en": "Reliquary of Twilight"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente",
+      "en": "Wondrous Item, Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Este talismán guarda una garra, una escama o un colmillo que mudó Isilu, a quien muchos tienen por la encarnación de la luna de Shadowmoor. Mientras lo lleves puesto, eres inmune a los efectos del Morningtide, el cambio que sufren los nativos de Shadowmoor al entrar en Lorwyn.\n\nTambién te protege de la calcificación de los reinos eclipsados.",
+      "en": ""
+    },
+    "source": "lorwyn"
+  },
+  {
     "id": "magic-rompemagos",
     "slug": "rompemagos",
     "name": {

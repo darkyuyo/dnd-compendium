@@ -1,0 +1,139 @@
+{
+  "id": "monster-harvester-devil",
+  "slug": "harvester-devil",
+  "name": {
+    "es": "Diablo cosechador",
+    "en": "Harvester Devil"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": "Fiend (Devil)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "65 (10d8 + 20)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 17,
+    "con": 14,
+    "int": 14,
+    "wis": 13,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Con +4, Sab +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +3, Persuasión +8, Sigilo +5",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego, veneno; envenenado, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, infernal; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Custodia diabólica",
+        "en": "Diabolic Ward"
+      },
+      "description": {
+        "es": "Las tiradas de ataque contra el diablo tienen desventaja. Si el diablo hace una tirada de ataque, este atributo deja de funcionar hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Recuperación diabólica",
+        "en": "Diabolical Restoration"
+      },
+      "description": {
+        "es": "Si el diablo muere fuera de los Nueve Infiernos, su cuerpo se desvanece en un humo sulfuroso, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El diablo realiza dos ataques con su hoja infernal o su rayo desconcertante, en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hoja infernal",
+        "en": "Infernal Blade"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño cortante más 7 (2d6) de daño de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo desconcertante",
+        "en": "Confounding Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 36 m. Acierto: 13 (2d12) de daño psíquico, y el objetivo no puede realizar ataques de oportunidad hasta el principio del siguiente turno del diablo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Contrato irresistible (1/día)",
+        "en": "Compelling Contract (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 14, una criatura a 9 m o menos. Fallo: el objetivo queda hechizado. Mientras lo esté, también tiene el estado de aturdido, aunque puede hablar. El efecto termina si acepta un contrato con el diablo. Si no, repite la tirada cada vez que recibe daño y al final de cada uno de sus turnos, y el efecto termina si tiene éxito. Tras 1 minuto, tiene éxito automáticamente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "astarion"
+}

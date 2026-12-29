@@ -7,7 +7,7 @@ export const LocalizedStringSchema = z.object({
 
 export type LocalizedString = z.infer<typeof LocalizedStringSchema>;
 
-export const SourceSchema = z.enum(["phb2024", "mm", "ravenloft", "multiverso", "dmg2024", "eberron", "faerun", "arcana", "heroes", "warcraft", "other"]);
+export const SourceSchema = z.enum(["phb2024", "mm", "ravenloft", "multiverso", "dmg2024", "eberron", "faerun", "arcana", "heroes", "warcraft", "astarion", "lorwyn", "other"]);
 export type Source = z.infer<typeof SourceSchema>;
 
 export const SpellSchema = z.object({
@@ -235,7 +235,7 @@ export const MagicItemSchema = z.object({
 export type MagicItem = z.infer<typeof MagicItemSchema>;
 
 /** Books with summary pages: content/<book>/index.json plus <slug>.es.md. */
-export const BOOKS = ["dm-guide", "eberron", "faerun", "arcana", "heroes", "warcraft"] as const;
+export const BOOKS = ["dm-guide", "eberron", "faerun", "arcana", "heroes", "warcraft", "astarion", "lorwyn"] as const;
 export type Book = (typeof BOOKS)[number];
 
 export const BookPageSchema = z.object({

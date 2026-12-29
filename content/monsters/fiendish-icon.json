@@ -1,0 +1,101 @@
+{
+  "id": "monster-fiendish-icon",
+  "slug": "fiendish-icon",
+  "name": {
+    "es": "Icono infernal",
+    "en": "Fiendish Icon"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 13,
+  "hitPoints": "22 (5d6 + 5)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 12,
+    "con": 13,
+    "int": 6,
+    "wis": 11,
+    "cha": 6
+  },
+  "skills": {
+    "es": "Sigilo +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego, veneno; agotado, asustado, ensordecido, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende el común y el infernal, pero no puede hablar",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El icono tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El icono realiza dos ataques de golpe y usa Erupción ígnea.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Erupción ígnea",
+        "en": "Fiery Eruption"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 11, cada criatura en una emanación de 1,5 m que se origina en el icono. Fallo: 7 (2d6) de daño de fuego.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "astarion"
+}

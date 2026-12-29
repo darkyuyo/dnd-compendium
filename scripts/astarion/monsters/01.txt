@@ -1,0 +1,110 @@
+# Icono infernal | Fiendish Icon
+Autómata | S | LE
+13 1 5d6+5 | 9 m
+15 12 13 6 11 6
+hab: Sigilo +5
+inm: fuego, veneno; agotado, asustado, ensordecido, envenenado, hechizado, paralizado, petrificado
+sen: visión en la oscuridad 18 m
+id: entiende el común y el infernal, pero no puede hablar
+vd: 1
+$ el icono
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de golpe y usa Erupción ígnea.
+Golpe | Slam: @c +4 1,5: {1d4+2 contundente}.
+Erupción ígnea | Fiery Eruption: @s Des 11, cada criatura en una emanación de 1,5 m que se origina en $. Fallo: {2d6 fuego}.
+
+# Diablo cosechador | Harvester Devil
+Infernal (diablo) | M | LE
+14 3 10d8+20 | 9 m
+12 17 14 14 13 19 | Con +4, Sab +3
+hab: Percepción +3, Persuasión +8, Sigilo +5
+res: frío
+inm: fuego, veneno; envenenado, hechizado
+sen: visión en la oscuridad 36 m (no afectada por la oscuridad mágica)
+id: común, infernal; telepatía 36 m
+vd: 3
+$ el diablo
+[T]
+Custodia diabólica | Diabolic Ward: Las tiradas de ataque contra $ tienen desventaja. Si $ hace una tirada de ataque, este atributo deja de funcionar hasta el principio de su siguiente turno.
+!INFIERNO
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su hoja infernal o su rayo desconcertante, en cualquier combinación.
+Hoja infernal | Infernal Blade: @c +5 1,5: {1d6+3 cortante} más {2d6 fuego}.
+Rayo desconcertante | Confounding Ray: @d +5 36: {2d12 psíquico}, y el objetivo no puede realizar ataques de oportunidad hasta el principio del siguiente turno de $.
+Contrato irresistible (1/día) | Compelling Contract (1/Day): @s Car 14, una criatura a 9 m o menos. Fallo: el objetivo queda hechizado. Mientras lo esté, también tiene el estado de aturdido, aunque puede hablar. El efecto termina si acepta un contrato con $. Si no, repite la tirada cada vez que recibe daño y al final de cada uno de sus turnos, y el efecto termina si tiene éxito. Tras 1 minuto, tiene éxito automáticamente.
+
+# Diablo orador | Speaker Devil
+Infernal (diablo) | L | LE
+17 4 18d10+90 | 9 m, volando 9 m
+21 19 20 22 18 17 | Int +10, Sab +8, Car +7
+hab: Conocimiento arcano +10, Historia +10, Percepción +8
+res: frío
+inm: fuego, veneno; envenenado
+sen: visión en la oscuridad 36 m (no afectada por la oscuridad mágica)
+id: infernal; telepatía 36 m
+vd: 12
+$ el diablo
+[T]
+!INFIERNO
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su alabarda atronadora.
+Alabarda atronadora | Thundering Halberd: @c +9 3: {2d10+5 cortante} más {4d6 trueno}.
+!CONJ Int 18 nomat: A voluntad: *Detect Magic*, *Detect Thoughts* // 2/día cada uno: *Dimension Door*, *Modify Memory*
+[B]
+Palabra de dolor | Utterance of Pain: @s Sab 18, cada criatura en una emanación de 6 m que se origina en $. Fallo: el objetivo tiene el estado de aturdido hasta el final del siguiente turno de $.
+Palabra de destrucción | Utterance of Unmaking: @s Con 18, cada criatura en una emanación de 6 m que se origina en $. Fallo: {4d10 fuerza}. ½
+
+# Vampiro infernalista | Vampire Infernalist
+Muerto viviente (mago) | MS | LE
+16 13 23d8+69 | 12 m, volando 12 m (levitar)
+19 16 17 20 16 18 | Con +8, Int +10
+hab: Conocimiento arcano +10, Percepción +8, Religión +10, Sigilo +8
+res: fuego, necrótico, veneno
+inm: envenenado
+eq: orbe
+sen: visión en la oscuridad 36 m (no afectada por la oscuridad mágica)
+id: común, infernal
+vd: 14
+$ el vampiro
+[T]
+Debilidad vampírica | Vampire Weakness: $$ tiene estas debilidades: // Agua corriente. Sufre 20 de daño de ácido si termina su turno en agua corriente. // Estaca en el corazón. Si se le clava en el corazón un arma que cause daño perforante mientras tiene el estado de incapacitado en su lugar de descanso, tendrá el estado de paralizado hasta que se retire el arma. // Luz solar. Sufre 20 de daño radiante si empieza su turno bajo la luz solar. Mientras esté bajo ella, tiene desventaja en las tiradas de ataque y las pruebas de característica. // Prohibición. No puede entrar en una residencia sin invitación de un habitante.
+Escape brumoso | Misty Escape: Si los puntos de golpe de $ se reducen a 0 fuera de su lugar de descanso, usará su cambio de forma para convertirse en niebla (no requiere acción). Si no puede hacerlo, será destruido. // Mientras tenga 0 puntos de golpe en forma de niebla, no podrá volver a su forma de vampiro y deberá llegar a su lugar de descanso en 2 horas o será destruido. Una vez allí, recuperará la forma de vampiro y tendrá el estado de paralizado hasta que recupere algún punto de golpe; recuperará 1 punto de golpe tras pasar 1 hora allí.
+!RL 3/día o 4/día en la guarida
+[A]
+Ataque múltiple (solo en forma de vampiro) | Multiattack (Vampire Form Only): $$ realiza dos ataques con su garra de fuego infernal y usa Mordisco.
+Garra de fuego infernal (solo en forma de vampiro) | Hellfire Claw (Vampire Form Only): @c +9 1,5: {2d8+4 cortante} más {3d6 fuego}. %G Mediano 17 por una de las dos garras.
+Mordisco (solo en forma de diablillo o vampiro) | Bite (Imp or Vampire Form Only): @s Con 18, una criatura a 1,5 m o menos que sea voluntaria o tenga el estado de agarrada, apresada o incapacitada. Fallo: {1d4+4 perforante} más {3d10 necrótico}. El objetivo pierde el espacio de conjuro de mayor nivel que tenga disponible. Sus puntos de golpe máximos se reducen en una cantidad igual al daño necrótico recibido, y $ recupera esa misma cantidad. Un humanoide cuyos puntos de golpe se reduzcan a 0 por este daño y sea enterrado se alza en la siguiente puesta de sol como un engendro vampírico bajo el control de $.
+!CONJ Int 18: A voluntad: *Detect Magic*, *Detect Thoughts*, *Dispel Magic*, *Fireball* (versión de nivel 4), *Mage Hand*, *Prestidigitation* // 2/día: *Scrying* // 1/día: *Wall of Fire*
+[B]
+Cambio de forma | Shape-Shift: Si $ no está bajo la luz solar ni en agua corriente, adopta la forma de un diablillo Diminuto (velocidad 6 m, volando 12 m) o de una nube de niebla Mediana (velocidad 1,5 m, volando 6 m [levitar]), o recupera su forma de vampiro. Lo que lleve puesto se transforma con él. // En forma de diablillo conserva su perfil, salvo el tamaño y la velocidad. // En forma de niebla no puede realizar acciones, hablar ni manipular objetos. No pesa nada y puede entrar en el espacio de un enemigo y detenerse allí. Atraviesa cualquier hueco por el que pase el aire, pero no los líquidos. Tiene resistencia a todo el daño, salvo el que recibe de la luz solar.
+[L3/4]
+Golpe infernal | Hellfire Strike: $$ se mueve hasta la mitad de su velocidad y realiza un ataque con su garra de fuego infernal.
+Majestad infernal | Infernal Majesty: @s Car 17, cada criatura en una emanación de 6 m que se origina en $. Fallo: {2d8 psíquico}, y el objetivo tiene el estado de asustado hasta el principio del siguiente turno de $. Éxito: solo la mitad del daño. Fallo o éxito: %1x
+Teletransporte | Teleport: $$ se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver.
+
+# Guardián vampírico | Vampire Warden
+Muerto viviente | M | NE
+18 6 21d8+96 | 9 m
+21 15 18 10 14 17 | Con +8, Sab +6
+hab: Atletismo +9, Percepción +10
+res: necrótico
+inm: agotado, asustado
+sen: visión en la oscuridad 36 m
+id: común
+vd: 10
+$ el vampiro
+[T]
+Debilidad vampírica | Vampire Weakness: $$ tiene estas debilidades: // Agua corriente. Sufre 20 de daño de ácido si termina su turno en agua corriente. // Estaca en el corazón. Si se le clava en el corazón un arma que cause daño perforante mientras tiene el estado de incapacitado, tendrá el estado de paralizado hasta que se retire el arma. // Luz solar. Sufre 20 de daño radiante si empieza su turno bajo la luz solar. Mientras esté bajo ella, tiene desventaja en las tiradas de ataque y las pruebas de característica. // Prohibición. No puede entrar en una residencia sin invitación de un habitante.
+!RM
+Restauración inmóvil | Immobile Restoration: Si los puntos de golpe de $ se reducen a 0 y no tiene el estado de petrificado, se convierte en piedra: recupera 50 puntos de golpe y tiene el estado de petrificado durante 1 hora.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de garra y usa Mordisco u Orden del guardián.
+Garra | Claw: @c +9 1,5: {2d8+5 cortante} más {2d6 necrótico}. %G Grande 16 por una de las dos garras.
+Mordisco | Bite: @s Con 16, una criatura a 1,5 m o menos que sea voluntaria o tenga el estado de agarrada, apresada o incapacitada. Fallo: {1d4+5 perforante} más {2d6 necrótico}. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico recibido, y $ recupera esa misma cantidad.
+Orden del guardián | Guardian's Command: $$ lanza *Compulsion* sin necesidad de componentes y con el Carisma como aptitud mágica (CD de salvación de conjuros 15).
+[R]
+Carne resistente | Resilient Flesh: Detonante: un atacante que $ puede ver le acierta con una tirada de ataque cuerpo a cuerpo. Respuesta: $ reduce el daño del ataque en {2d6+4}.

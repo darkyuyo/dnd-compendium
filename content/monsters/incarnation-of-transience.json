@@ -1,0 +1,132 @@
+{
+  "id": "monster-incarnation-of-transience",
+  "slug": "incarnation-of-transience",
+  "name": {
+    "es": "Encarnación de la fugacidad",
+    "en": "Incarnation of Transience"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 16,
+  "hitPoints": "142 (15d12 + 45)",
+  "initiative": "+8 (18)",
+  "speed": {
+    "es": "12 m, nadando 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 20,
+    "con": 17,
+    "int": 10,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +8, Con +6",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Agarrado, apresado, derribado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Silvano; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "7",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Movimiento efímero",
+        "en": "Ephemeral Movement"
+      },
+      "description": {
+        "es": "La encarnación puede moverse a través de otras criaturas y objetos como si fueran terreno difícil, y su movimiento no provoca ataques de oportunidad. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "La encarnación tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La encarnación realiza tres ataques con su mordisco o su glóbulo miasmático, en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 14 (2d8 + 5) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Glóbulo miasmático",
+        "en": "Miasmic Globule"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +8, alcance 18/36 m. Acierto: 15 (6d4) de daño de ácido, y la velocidad del objetivo se reduce en 3 m hasta el final del siguiente turno de la encarnación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estampida espectral",
+        "en": "Spectral Stampede"
+      },
+      "description": {
+        "es": "La encarnación se mueve hasta 24 m en línea recta. Cada criatura en cuyo espacio entre sufre una vez este efecto. Tirada de salvación de Destreza: CD 16. Fallo: 18 (4d8) de daño de fuerza. Si el objetivo es del tamaño de la encarnación o más pequeño, tendrá el estado de derribado. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "La encarnación cambia su tamaño a Mediano, Grande o Enorme.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "lorwyn"
+}

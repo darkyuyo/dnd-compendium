@@ -1,0 +1,111 @@
+{
+  "id": "monster-merrow-doublespeaker",
+  "slug": "merrow-doublespeaker",
+  "name": {
+    "es": "Merrow de doble lengua",
+    "en": "Merrow Doublespeaker"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "67 (9d8 + 27)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "6 m, nadando 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 17,
+    "con": 16,
+    "int": 12,
+    "wis": 13,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +5, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +5, Sigilo +5",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, primordial (acuano)",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El merrow puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Imitación",
+        "en": "Mimicry"
+      },
+      "description": {
+        "es": "El merrow puede imitar voces y sonidos de animales. Una criatura que los oiga puede darse cuenta de que son imitaciones si supera una prueba de Sabiduría (Perspicacia) CD 15.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El merrow realiza tres ataques con su cola espinosa. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros para lanzar orden imperiosa.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cola espinosa",
+        "en": "Spined Tail"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 6/18 m a distancia. Acierto: 14 (3d6 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El merrow lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: orden imperiosa, mano de mago, ilusión menor",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "lorwyn"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "monster-shadowmoor-giant",
+  "slug": "shadowmoor-giant",
+  "name": {
+    "es": "Gigante de Shadowmoor",
+    "en": "Shadowmoor Giant"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "172 (15d12 + 75)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 22,
+    "dex": 14,
+    "con": 20,
+    "int": 7,
+    "wis": 19,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Con +8, Sab +7",
+    "en": ""
+  },
+  "languages": {
+    "es": "Gigante",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gigante realiza tres ataques con su garrote de árbol o su roca, en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garrote de árbol",
+        "en": "Tree Club"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 4,5 m. Acierto: 17 (2d10 + 6) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Roca",
+        "en": "Boulder"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +9, alcance 18/72 m. Acierto: 13 (2d6 + 6) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cataclismo de magia salvaje (recarga 5–6)",
+        "en": "Wild Magic Cataclysm (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 15, cada criatura en una esfera de 6 m de radio centrada en un punto a 36 m o menos. Fallo: 28 (8d6) de daño. Tira 1d4 para saber de qué tipo: 1, ácido; 2, fuego; 3, relámpago; 4, trueno. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "lorwyn"
+}

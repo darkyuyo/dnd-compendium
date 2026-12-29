@@ -1,0 +1,195 @@
+{
+  "id": "monster-vampire-infernalist",
+  "slug": "vampire-infernalist",
+  "name": {
+    "es": "Vampiro infernalista",
+    "en": "Vampire Infernalist"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Muerto viviente (mago)",
+    "en": "Undead (Wizard)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "172 (23d8 + 69)",
+  "initiative": "+13 (23)",
+  "speed": {
+    "es": "12 m, volando 12 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 19,
+    "dex": 16,
+    "con": 17,
+    "int": 20,
+    "wis": 16,
+    "cha": 18
+  },
+  "savingThrows": {
+    "es": "Con +8, Int +10",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +10, Percepción +8, Religión +10, Sigilo +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Fuego, necrótico, veneno",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Envenenado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Orbe",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, infernal",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "14",
+  "proficiencyBonus": "+5",
+  "traits": [
+    {
+      "name": {
+        "es": "Debilidad vampírica",
+        "en": "Vampire Weakness"
+      },
+      "description": {
+        "es": "El vampiro tiene estas debilidades:\nAgua corriente. Sufre 20 de daño de ácido si termina su turno en agua corriente.\nEstaca en el corazón. Si se le clava en el corazón un arma que cause daño perforante mientras tiene el estado de incapacitado en su lugar de descanso, tendrá el estado de paralizado hasta que se retire el arma.\nLuz solar. Sufre 20 de daño radiante si empieza su turno bajo la luz solar. Mientras esté bajo ella, tiene desventaja en las tiradas de ataque y las pruebas de característica.\nProhibición. No puede entrar en una residencia sin invitación de un habitante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Escape brumoso",
+        "en": "Misty Escape"
+      },
+      "description": {
+        "es": "Si los puntos de golpe del vampiro se reducen a 0 fuera de su lugar de descanso, usará su cambio de forma para convertirse en niebla (no requiere acción). Si no puede hacerlo, será destruido.\nMientras tenga 0 puntos de golpe en forma de niebla, no podrá volver a su forma de vampiro y deberá llegar a su lugar de descanso en 2 horas o será destruido. Una vez allí, recuperará la forma de vampiro y tendrá el estado de paralizado hasta que recupere algún punto de golpe; recuperará 1 punto de golpe tras pasar 1 hora allí.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día o 4/día en la guarida)",
+        "en": "Legendary Resistance (3/Day, or 4/Day in Lair)"
+      },
+      "description": {
+        "es": "El vampiro puede elegir tener éxito en una tirada de salvación que haya fallado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple (solo en forma de vampiro)",
+        "en": "Multiattack (Vampire Form Only)"
+      },
+      "description": {
+        "es": "El vampiro realiza dos ataques con su garra de fuego infernal y usa Mordisco.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra de fuego infernal (solo en forma de vampiro)",
+        "en": "Hellfire Claw (Vampire Form Only)"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 13 (2d8 + 4) de daño cortante más 10 (3d6) de daño de fuego. Si el objetivo es una criatura Mediana o más pequeña, tendrá el estado de agarrada (CD 17 para escapar) por una de las dos garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco (solo en forma de diablillo o vampiro)",
+        "en": "Bite (Imp or Vampire Form Only)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 18, una criatura a 1,5 m o menos que sea voluntaria o tenga el estado de agarrada, apresada o incapacitada. Fallo: 6 (1d4 + 4) de daño perforante más 16 (3d10) de daño necrótico. El objetivo pierde el espacio de conjuro de mayor nivel que tenga disponible. Sus puntos de golpe máximos se reducen en una cantidad igual al daño necrótico recibido, y el vampiro recupera esa misma cantidad. Un humanoide cuyos puntos de golpe se reduzcan a 0 por este daño y sea enterrado se alza en la siguiente puesta de sol como un engendro vampírico bajo el control del vampiro.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El vampiro lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: detectar magia, detectar pensamientos, disipar magia, bola de fuego (versión de nivel 4), mano de mago, prestidigitación\n2/día: escudriñar\n1/día: muro de fuego",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "Si el vampiro no está bajo la luz solar ni en agua corriente, adopta la forma de un diablillo Diminuto (velocidad 6 m, volando 12 m) o de una nube de niebla Mediana (velocidad 1,5 m, volando 6 m [levitar]), o recupera su forma de vampiro. Lo que lleve puesto se transforma con él.\nEn forma de diablillo conserva su perfil, salvo el tamaño y la velocidad.\nEn forma de niebla no puede realizar acciones, hablar ni manipular objetos. No pesa nada y puede entrar en el espacio de un enemigo y detenerse allí. Atraviesa cualquier hueco por el que pase el aire, pero no los líquidos. Tiene resistencia a todo el daño, salvo el que recibe de la luz solar.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3 (4 en la guarida)",
+        "en": "Legendary Action Uses: 3 (4 in Lair)"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, el vampiro puede emplear un uso para llevar a cabo una de las siguientes acciones. El vampiro recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe infernal",
+        "en": "Hellfire Strike"
+      },
+      "description": {
+        "es": "El vampiro se mueve hasta la mitad de su velocidad y realiza un ataque con su garra de fuego infernal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Majestad infernal",
+        "en": "Infernal Majesty"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 17, cada criatura en una emanación de 6 m que se origina en el vampiro. Fallo: 9 (2d8) de daño psíquico, y el objetivo tiene el estado de asustado hasta el principio del siguiente turno del vampiro. Éxito: solo la mitad del daño. Fallo o éxito: El vampiro no puede volver a realizar esta acción hasta el principio de su siguiente turno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": "Teleport"
+      },
+      "description": {
+        "es": "El vampiro se teletransporta hasta 9 m a un espacio sin ocupar que pueda ver.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "astarion"
+}

@@ -159,7 +159,7 @@ def main(en_pdf, es_pdf):
     spells = {x["name"]["en"].replace("’", "'").lower(): x["name"]["es"][0].lower() + x["name"]["es"][1:]  # "*Spell Name*" in extra/
               for x in json.load(open(os.path.join(HERE, "../../content/spells.json"), encoding="utf8"))}
     for f in sorted(glob.glob(os.path.join(HERE, "extra", "*.txt"))):
-        src = next((s for s in ("eberron", "faerun", "arcana", "heroes", "warcraft") if s in os.path.basename(f)), "dmg2024")
+        src = next((s for s in ("eberron", "faerun", "arcana", "heroes", "warcraft", "lorwyn") if s in os.path.basename(f)), "dmg2024")
         for b in re.split(r"^## ", open(f, encoding="utf8").read(), flags=re.M)[1:]:
             head, *lines = b.strip().split("\n")
             n, e, t = [x.strip() for x in head.split(" | ")]

@@ -1,0 +1,97 @@
+{
+  "id": "monster-lorwyn-giant",
+  "slug": "lorwyn-giant",
+  "name": {
+    "es": "Gigante de Lorwyn",
+    "en": "Lorwyn Giant"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Gigante",
+    "en": "Giant"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "115 (11d12 + 44)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 13,
+    "con": 18,
+    "int": 9,
+    "wis": 16,
+    "cha": 8
+  },
+  "savingThrows": {
+    "es": "Con +7, Sab +6",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, gigante",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "6",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gigante realiza dos ataques con su espada de piedra o su roca, en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada de piedra",
+        "en": "Stone Sword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 4,5 m. Acierto: 21 (3d10 + 5) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Roca",
+        "en": "Boulder"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +8, alcance 18/72 m. Acierto: 14 (2d8 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de derribada.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Sueño del nombre (recarga 5–6)",
+        "en": "Name Sleep (Recharge 5–6)"
+      },
+      "description": {
+        "es": "El gigante cae en un sueño reparador. Obtiene 20 puntos de golpe temporales y tiene el estado de inconsciente hasta que reciba daño o hasta el final de su siguiente turno. Durante 1 minuto tiene ventaja en las pruebas de característica y las tiradas de salvación.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "lorwyn"
+}

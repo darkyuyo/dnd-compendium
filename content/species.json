@@ -4523,5 +4523,129 @@
       }
     ],
     "source": "warcraft"
+  },
+  {
+    "id": "species-replicante-de-lorwyn",
+    "slug": "replicante-de-lorwyn",
+    "name": {
+      "es": "Replicante de Lorwyn",
+      "en": "Lorwyn Changeling"
+    },
+    "creatureType": {
+      "es": "Feérico",
+      "en": "Fey"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 0,6 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los replicantes de Lorwyn-Shadowmoor imitan por curiosidad a cuanto ser vivo encuentran. El parecido es solo superficial, así que no engañan a nadie: su piel verde azulada, sus mechones parecidos a tentáculos y sus ojos amarillos se notan bajo cualquier forma.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Moldearse",
+          "en": "Shape Self"
+        },
+        "description": {
+          "es": "Como acción, cambias tu cuerpo para parecerte a un humanoide de dos piernas o a una bestia de cuatro patas. Con forma humanoide puedes llevar ropa y armadura hechas para un humanoide de tu tamaño.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Imitador encantador",
+          "en": "Delightful Imitator"
+        },
+        "description": {
+          "es": "Tienes competencia en la habilidad Interpretación.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Movimiento impredecible",
+          "en": "Unpredictable Movement"
+        },
+        "description": {
+          "es": "Cuando tires iniciativa sin desventaja, puedes usar una reacción para correr.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 36 m.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "lorwyn"
+  },
+  {
+    "id": "species-rimekin",
+    "slug": "rimekin",
+    "name": {
+      "es": "Rimekin",
+      "en": "Rimekin"
+    },
+    "creatureType": {
+      "es": "Humanoide",
+      "en": "Humanoid"
+    },
+    "size": {
+      "es": "Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 0,6 y 1,2 m de altura), a elegir al escoger esta especie",
+      "en": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species"
+    },
+    "speed": {
+      "es": "9 m",
+      "en": "30 feet"
+    },
+    "description": {
+      "es": "Los rimekin descienden de flamekin que, durante la invasión pirexiana, respondieron al caos con calma y razón. Sus llamas se volvieron heladas. Hoy viven tanto en Lorwyn como en Shadowmoor.",
+      "en": ""
+    },
+    "traits": [
+      {
+        "name": {
+          "es": "Magia de fuego frío",
+          "en": "Cold Fire Magic"
+        },
+        "description": {
+          "es": "Conoces rayo de escarcha. Desde el nivel 3 de personaje siempre tienes preparado cuchillo de hielo, y desde el nivel 5, también hoja de fuego, que en tu caso causa daño de frío en lugar de fuego. Puedes lanzar cada uno una vez sin espacio de conjuro, y recuperas esa posibilidad tras finalizar un descanso largo. También puedes lanzarlos con tus espacios de conjuro. Inteligencia, Sabiduría o Carisma (a elegir al escoger esta especie) es tu aptitud mágica para ellos.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Resistencia al frío",
+          "en": "Cold Resistance"
+        },
+        "description": {
+          "es": "Tienes resistencia al daño de frío.",
+          "en": ""
+        }
+      },
+      {
+        "name": {
+          "es": "Visión en la oscuridad",
+          "en": "Darkvision"
+        },
+        "description": {
+          "es": "Tienes visión en la oscuridad con un alcance de 18 m.",
+          "en": ""
+        }
+      }
+    ],
+    "source": "lorwyn"
   }
 ]

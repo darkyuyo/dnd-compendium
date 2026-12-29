@@ -1,0 +1,150 @@
+{
+  "id": "monster-vampire-warden",
+  "slug": "vampire-warden",
+  "name": {
+    "es": "Guardián vampírico",
+    "en": "Vampire Warden"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Muerto viviente",
+    "en": "Undead"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 18,
+  "hitPoints": "190 (21d8 + 96)",
+  "initiative": "+6 (16)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 15,
+    "con": 18,
+    "int": 10,
+    "wis": 14,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Con +8, Sab +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +9, Percepción +10",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Agotado, asustado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m; Percepción pasiva 20",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Debilidad vampírica",
+        "en": "Vampire Weakness"
+      },
+      "description": {
+        "es": "El vampiro tiene estas debilidades:\nAgua corriente. Sufre 20 de daño de ácido si termina su turno en agua corriente.\nEstaca en el corazón. Si se le clava en el corazón un arma que cause daño perforante mientras tiene el estado de incapacitado, tendrá el estado de paralizado hasta que se retire el arma.\nLuz solar. Sufre 20 de daño radiante si empieza su turno bajo la luz solar. Mientras esté bajo ella, tiene desventaja en las tiradas de ataque y las pruebas de característica.\nProhibición. No puede entrar en una residencia sin invitación de un habitante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El vampiro tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Restauración inmóvil",
+        "en": "Immobile Restoration"
+      },
+      "description": {
+        "es": "Si los puntos de golpe del vampiro se reducen a 0 y no tiene el estado de petrificado, se convierte en piedra: recupera 50 puntos de golpe y tiene el estado de petrificado durante 1 hora.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El vampiro realiza dos ataques de garra y usa Mordisco u Orden del guardián.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 1,5 m. Acierto: 14 (2d8 + 5) de daño cortante más 7 (2d6) de daño necrótico. Si el objetivo es una criatura Grande o más pequeña, tendrá el estado de agarrada (CD 16 para escapar) por una de las dos garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 16, una criatura a 1,5 m o menos que sea voluntaria o tenga el estado de agarrada, apresada o incapacitada. Fallo: 7 (1d4 + 5) de daño perforante más 7 (2d6) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico recibido, y el vampiro recupera esa misma cantidad.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Orden del guardián",
+        "en": "Guardian's Command"
+      },
+      "description": {
+        "es": "El vampiro lanza compulsión sin necesidad de componentes y con el Carisma como aptitud mágica (CD de salvación de conjuros 15).",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Carne resistente",
+        "en": "Resilient Flesh"
+      },
+      "description": {
+        "es": "Detonante: un atacante que el vampiro puede ver le acierta con una tirada de ataque cuerpo a cuerpo. Respuesta: el vampiro reduce el daño del ataque en 11 (2d6 + 4).",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "astarion"
+}

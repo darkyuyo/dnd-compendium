@@ -1,0 +1,97 @@
+{
+  "id": "monster-noggle-wild-mage",
+  "slug": "noggle-wild-mage",
+  "name": {
+    "es": "Noggle mago salvaje",
+    "en": "Noggle Wild Mage"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "22 (4d6 + 8)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 16,
+    "con": 14,
+    "int": 10,
+    "wis": 12,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Con +4, Car +5",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Magia salvaje desesperada",
+        "en": "Bloodied Wild Magic"
+      },
+      "description": {
+        "es": "Mientras esté maltrecho, el noggle tiene una velocidad volando de 9 m y puede hacer que cualquier daño que cause sea de fuerza.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El noggle realiza dos ataques con su vara de noggle o su rayo atontador, en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vara de noggle",
+        "en": "Noggling Stick"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 5 (1d4 + 3) de daño contundente más 2 (1d4) de daño psíquico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo atontador",
+        "en": "Befuddling Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 18 m. Acierto: 6 (1d6 + 3) de daño psíquico, y el objetivo resta 1d4 de la siguiente tirada de salvación que haga antes del final del siguiente turno del noggle.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "lorwyn"
+}

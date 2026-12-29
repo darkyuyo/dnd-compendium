@@ -63,5 +63,10 @@
   {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "errante-rashemi", "page": 38, "width": 900, "box": [0.03, 0.015, 0.97, 0.23]},
   {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "exiliado-de-los-amos-de-las-sombras", "page": 38, "width": 900, "box": [0.03, 0.465, 0.97, 0.7]},
   {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "iniciado-en-el-fuego-magico", "page": 39, "width": 900, "box": [0.03, 0.015, 0.97, 0.23]},
-  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "mercenario-zhentarim", "page": 39, "width": 900, "box": [0.03, 0.465, 0.97, 0.7]}
+  {"pdf": "D:/Descargas/Forgotten Realms - Heroes of Faerûn.pdf", "slug": "mercenario-zhentarim", "page": 39, "width": 900, "box": [0.03, 0.465, 0.97, 0.7]},
+  {"slug": "devoto-del-vampiro", "pdf": "D:/Descargas/Astarion's Book of Hungers.pdf", "page": 6, "box": [0.2, 0.652, 0.8, 0.882], "width": 900},
+  {"slug": "superviviente-del-vampiro", "pdf": "D:/Descargas/Astarion's Book of Hungers.pdf", "page": 16, "box": [0.378, 0.168, 0.625, 0.393], "width": 900},
+  {"slug": "juerguista", "pdf": "D:/Descargas/Astarion's Book of Hungers.pdf", "page": 4, "box": [0.268, 0.262, 0.732, 0.735], "width": 900},
+  {"slug": "experto-en-lorwyn", "pdf": "D:/Descargas/Lorwyn - First Light.pdf", "page": 12, "box": [0.05, 0.19, 0.95, 0.575], "width": 900},
+  {"slug": "experto-en-shadowmoor", "pdf": "D:/Descargas/Lorwyn - First Light.pdf", "page": 13, "box": [0.05, 0.035, 0.95, 0.42], "width": 900}
 ]

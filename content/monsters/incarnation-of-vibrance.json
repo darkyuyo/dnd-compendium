@@ -1,0 +1,136 @@
+{
+  "id": "monster-incarnation-of-vibrance",
+  "slug": "incarnation-of-vibrance",
+  "name": {
+    "es": "Encarnación de la vitalidad",
+    "en": "Incarnation of Vibrance"
+  },
+  "size": {
+    "es": "Enorme",
+    "en": "Huge"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral",
+    "en": "Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "230 (20d12 + 100)",
+  "initiative": "+7 (17)",
+  "speed": {
+    "es": "12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 20,
+    "dex": 17,
+    "con": 20,
+    "int": 10,
+    "wis": 16,
+    "cha": 21
+  },
+  "savingThrows": {
+    "es": "Con +9, Car +9",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Radiante",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, cegado, ensordecido, hechizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Silvano; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "10",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "La encarnación tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "La encarnación realiza dos ataques con su enredadera y usa Estallido radiante. Puede sustituir un ataque de enredadera por un uso de Lanzamiento de conjuros para lanzar sordera/ceguera, si lo tiene disponible.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Enredadera",
+        "en": "Vine"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 6 m. Acierto: 18 (3d8 + 5) de daño contundente. Si el objetivo es del tamaño de la encarnación o más pequeño, tendrá el estado de agarrado (CD 15 para escapar) por una de las dos enredaderas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Estallido radiante",
+        "en": "Radiant Blast"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 17, cada criatura que la encarnación elija en una emanación de 6 m que se origina en ella. Fallo: 14 (2d8 + 5) de daño radiante. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "La encarnación lanza uno de los siguientes conjuros, que no requiere componentes y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 17):\nA voluntad: luz del día, saber druídico, crecimiento vegetal\n1/día: sordera/ceguera",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Cambio de forma",
+        "en": "Shape-Shift"
+      },
+      "description": {
+        "es": "La encarnación cambia su tamaño a Mediano, Grande o Enorme.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Teletransporte",
+        "en": "Teleport"
+      },
+      "description": {
+        "es": "La encarnación se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver. No puede hacerlo mientras tenga agarrada a una criatura.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "lorwyn"
+}

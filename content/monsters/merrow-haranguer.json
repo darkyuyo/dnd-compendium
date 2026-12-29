@@ -1,0 +1,111 @@
+{
+  "id": "monster-merrow-haranguer",
+  "slug": "merrow-haranguer",
+  "name": {
+    "es": "Merrow arengador",
+    "en": "Merrow Haranguer"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 14,
+  "hitPoints": "90 (12d8 + 36)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "1,5 m, nadando 12 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 18,
+    "con": 16,
+    "int": 14,
+    "wis": 15,
+    "cha": 19
+  },
+  "savingThrows": {
+    "es": "Des +7, Car +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Interpretación +7, Persuasión +7",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, primordial (acuano)",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El merrow puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El merrow realiza tres ataques con su cetro de coral o su arco largo envenenado, en cualquier combinación.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cetro de coral",
+        "en": "Coral Scepter"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 15 (2d10 + 4) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Arco largo envenenado",
+        "en": "Poisoned Longbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +7, alcance 45/180 m. Acierto: 8 (1d8 + 4) de daño perforante más 7 (2d6) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Invectiva",
+        "en": "Invective"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 15, hasta tres criaturas que el merrow pueda ver a 18 m o menos. Fallo: 14 (4d6) de daño psíquico, y el objetivo tiene desventaja en la siguiente tirada de ataque que haga antes del final del siguiente turno del merrow. Éxito: solo la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "lorwyn"
+}

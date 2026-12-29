@@ -2143,5 +2143,170 @@
       "en": ""
     },
     "source": "heroes"
+  },
+  {
+    "id": "bg-juerguista",
+    "slug": "juerguista",
+    "name": {
+      "es": "Juerguista",
+      "en": "Carouser"
+    },
+    "abilityScores": {
+      "es": "Destreza, Inteligencia, Carisma",
+      "en": "Dexterity, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Fiestero incansable",
+      "en": "Tireless Reveler"
+    },
+    "skillProficiencies": {
+      "es": "Engaño y Persuasión",
+      "en": "Deception and Persuasion"
+    },
+    "toolProficiencies": {
+      "es": "Elige un tipo de juego",
+      "en": "Choose one kind of Gaming Set"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) daga, juego (el mismo), ropas de calidad, botella de vidrio, espejo, perfume, bolsa, yesquero y 19 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Dagger, Gaming Set (same as above), Fine Clothes, Glass Bottle, Mirror, Perfume, Pouch, Tinderbox, and 19 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "En la ciudad no hay baile, taberna ni partida de cartas que no conozcas. Sabes a quién adular, cuándo mentir y cómo salir por la puerta de atrás, y cuando los demás se van a dormir, tú apenas empiezas.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "bg-devoto-del-vampiro",
+    "slug": "devoto-del-vampiro",
+    "name": {
+      "es": "Devoto del vampiro",
+      "en": "Vampire Devotee"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Constitución, Carisma",
+      "en": "Strength, Constitution, Charisma"
+    },
+    "feat": {
+      "es": "Juguete del vampiro",
+      "en": "Vampire's Plaything"
+    },
+    "skillProficiencies": {
+      "es": "Persuasión y Sigilo",
+      "en": "Persuasion and Stealth"
+    },
+    "toolProficiencies": {
+      "es": "Útiles de cocinero",
+      "en": "Cook's Utensils"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) útiles de cocinero, ropas de calidad, 2 botellas de vidrio, útiles de sanador, perfume, lámpara, aceite (3 frascos), odre y 19 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Cook's Utensils, Fine Clothes, 2 Glass Bottles, Healer's Kit, Perfume, Lamp, Oil (3 flasks), Waterskin, and 19 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Serviste a un vampiro: le llevabas la casa, le buscabas invitados y curabas a quienes salían con vida. Quizá fue por miedo, por amor o porque te prometió la eternidad. Ya no vives bajo su techo, pero su sombra aún te acompaña.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "bg-superviviente-del-vampiro",
+    "slug": "superviviente-del-vampiro",
+    "name": {
+      "es": "Superviviente del vampiro",
+      "en": "Vampire Survivor"
+    },
+    "abilityScores": {
+      "es": "Destreza, Constitución, Sabiduría",
+      "en": "Dexterity, Constitution, Wisdom"
+    },
+    "feat": {
+      "es": "Cazador de vampiros",
+      "en": "Vampire Hunter"
+    },
+    "skillProficiencies": {
+      "es": "Perspicacia y Religión",
+      "en": "Insight and Religion"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de tallista de madera",
+      "en": "Woodcarver's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) herramientas de tallista de madera, palanqueta, linterna sorda, símbolo sagrado (relicario), agua bendita, espejo, aceite (3 frascos), yesquero, ropas de viaje, odre y 4 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Woodcarver's Tools, Crowbar, Hooded Lantern, Holy Symbol (reliquary), Holy Water, Mirror, Oil (3 flasks), Tinderbox, Traveler's Clothes, Waterskin, and 4 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Un vampiro te atacó y viviste para contarlo. Desde esa noche estudias sus costumbres, tallas tus propias estacas y desconfías de quien no se refleja en el espejo. La próxima vez no te pillará por sorpresa.",
+      "en": ""
+    },
+    "source": "astarion"
+  },
+  {
+    "id": "bg-experto-en-lorwyn",
+    "slug": "experto-en-lorwyn",
+    "name": {
+      "es": "Experto en Lorwyn",
+      "en": "Lorwyn Expert"
+    },
+    "abilityScores": {
+      "es": "Fuerza, Constitución, Sabiduría",
+      "en": "Strength, Constitution, Wisdom"
+    },
+    "feat": {
+      "es": "Hijo del sol",
+      "en": "Child of the Sun"
+    },
+    "skillProficiencies": {
+      "es": "Atletismo y Naturaleza",
+      "en": "Athletics and Nature"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de cartógrafo",
+      "en": "Cartographer's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) bastón, herramientas de cartógrafo, mochila, cesta, pergamino (4 hojas), cuerda, ropas de viaje y 29 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Quarterstaff, Cartographer's Tools, Backpack, Basket, Parchment (4 sheets), Rope, Traveler's Clothes, and 29 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Has recorrido los prados y bosques de Lorwyn, donde siempre es de día. Conoces sus caminos, sabes tratar a sus pueblos y has aprendido a orientarte bajo un sol que nunca se pone.",
+      "en": ""
+    },
+    "source": "lorwyn"
+  },
+  {
+    "id": "bg-experto-en-shadowmoor",
+    "slug": "experto-en-shadowmoor",
+    "name": {
+      "es": "Experto en Shadowmoor",
+      "en": "Shadowmoor Expert"
+    },
+    "abilityScores": {
+      "es": "Destreza, Inteligencia, Carisma",
+      "en": "Dexterity, Intelligence, Charisma"
+    },
+    "feat": {
+      "es": "Maleficiador de Shadowmoor",
+      "en": "Shadowmoor Hexer"
+    },
+    "skillProficiencies": {
+      "es": "Acrobacias y Engaño",
+      "en": "Acrobatics and Deception"
+    },
+    "toolProficiencies": {
+      "es": "Herramientas de soplador de vidrio",
+      "en": "Glassblower's Tools"
+    },
+    "equipment": {
+      "es": "Elige A o B: (A) daga, herramientas de soplador de vidrio, mochila, trampa de caza, lámpara, aceite (3 frascos), ropas de viaje, odre y 8 po; o (B) 50 po",
+      "en": "Choose A or B: (A) Dagger, Glassblower's Tools, Backpack, Hunting Trap, Lamp, Oil (3 flasks), Traveler's Clothes, Waterskin, and 8 GP; or (B) 50 GP"
+    },
+    "description": {
+      "es": "Has sobrevivido en Shadowmoor, donde siempre es de noche. Sabes qué luces conviene no seguir, cuándo una sonrisa esconde un cuchillo y cómo devolver una maldición a quien te la desea.",
+      "en": ""
+    },
+    "source": "lorwyn"
   }
 ]

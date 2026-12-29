@@ -1,0 +1,140 @@
+{
+  "id": "monster-speaker-devil",
+  "slug": "speaker-devil",
+  "name": {
+    "es": "Diablo orador",
+    "en": "Speaker Devil"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Infernal (diablo)",
+    "en": "Fiend (Devil)"
+  },
+  "alignment": {
+    "es": "Legal malvado",
+    "en": "Lawful Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "189 (18d10 + 90)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m, volando 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 21,
+    "dex": 19,
+    "con": 20,
+    "int": 22,
+    "wis": 18,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Int +10, Sab +8, Car +7",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento arcano +10, Historia +10, Percepción +8",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Frío",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Fuego, veneno; envenenado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Infernal; telepatía 36 m",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 18",
+    "en": ""
+  },
+  "challengeRating": "12",
+  "proficiencyBonus": "+4",
+  "traits": [
+    {
+      "name": {
+        "es": "Recuperación diabólica",
+        "en": "Diabolical Restoration"
+      },
+      "description": {
+        "es": "Si el diablo muere fuera de los Nueve Infiernos, su cuerpo se desvanece en un humo sulfuroso, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El diablo realiza dos ataques con su alabarda atronadora.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Alabarda atronadora",
+        "en": "Thundering Halberd"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +9, alcance 3 m. Acierto: 16 (2d10 + 5) de daño cortante más 14 (4d6) de daño de trueno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El diablo lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 18):\nA voluntad: detectar magia, detectar pensamientos\n2/día cada uno: puerta dimensional, alterar los recuerdos",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Palabra de dolor",
+        "en": "Utterance of Pain"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 18, cada criatura en una emanación de 6 m que se origina en el diablo. Fallo: el objetivo tiene el estado de aturdido hasta el final del siguiente turno del diablo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Palabra de destrucción",
+        "en": "Utterance of Unmaking"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 18, cada criatura en una emanación de 6 m que se origina en el diablo. Fallo: 22 (4d10) de daño de fuerza. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "astarion"
+}

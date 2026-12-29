@@ -1,0 +1,88 @@
+{
+  "id": "monster-noggle-ransacker",
+  "slug": "noggle-ransacker",
+  "name": {
+    "es": "Noggle saqueador",
+    "en": "Noggle Ransacker"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 12,
+  "hitPoints": "13 (3d6 + 3)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 15,
+    "con": 13,
+    "int": 8,
+    "wis": 10,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Sigilo +4",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Monstruo de asedio",
+        "en": "Siege Monster"
+      },
+      "description": {
+        "es": "El noggle inflige el doble de daño a objetos y estructuras.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Zarpazo saboteador",
+        "en": "Sabotaging Swipe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño cortante. Si el objetivo lleva armadura, sufre este efecto. Tirada de salvación de Destreza: CD 12. Fallo: la armadura sufre un penalizador de −1 a la CA que proporciona. El objetivo puede usar una acción para eliminarlo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Huida veloz",
+        "en": "Nimble Escape"
+      },
+      "description": {
+        "es": "El noggle realiza las acciones de destrabarse o esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "lorwyn"
+}

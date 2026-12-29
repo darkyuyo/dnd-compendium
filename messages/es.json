@@ -43,6 +43,8 @@
     "arcana": "Arcana",
     "heroes": "Héroes de Faerûn",
     "warcraft": "World of Warcraft",
+    "astarion": "Astarion",
+    "lorwyn": "Lorwyn",
     "dmGuide": "Guía del DM",
     "magicItems": "Objetos mágicos"
   },
@@ -468,7 +470,13 @@
     "heroesNotice": "Contenido de Forgotten Realms: Heroes of Faerûn. Traducción no oficial al español.",
     "warcraft": "D&D: World of Warcraft",
     "warcraftShort": "Warcraft",
-    "warcraftNotice": "Contenido de D&D: World of Warcraft. Traducción no oficial al español."
+    "warcraftNotice": "Contenido de D&D: World of Warcraft. Traducción no oficial al español.",
+    "astarion": "Astarion’s Book of Hungers",
+    "astarionShort": "Astarion",
+    "astarionNotice": "Contenido de Astarion’s Book of Hungers. Traducción no oficial al español.",
+    "lorwyn": "Lorwyn: First Light",
+    "lorwynShort": "Lorwyn",
+    "lorwynNotice": "Contenido de Lorwyn: First Light. Traducción no oficial al español."
   },
   "ravenloft": {
     "title": "Dominios del Terror",
@@ -507,6 +515,16 @@
     "title": "World of Warcraft",
     "subtitle": "Azeroth en D&D: clases, orígenes, profesiones, facciones, regiones y mazmorras.",
     "notice": "Resumen propio de D&D: World of Warcraft. La página de conflictos y mazmorras destripa villanos y secretos: es para el DM."
+  },
+  "astarion": {
+    "title": "El hambre de Astarion",
+    "subtitle": "Vampiros en D&D: opciones para jugadores, la familia de Cazador y una taberna de Puerta de Baldur.",
+    "notice": "Resumen propio de Astarion’s Book of Hungers. Las páginas de los vampiros y de la taberna destripan secretos: son para el DM."
+  },
+  "lorwyn": {
+    "title": "Lorwyn",
+    "subtitle": "El reino de hadas donde un lado vive de día y el otro de noche: historia, pueblos y lugares.",
+    "notice": "Resumen propio de Lorwyn: First Light. La página de lugares destripa secretos: es para el DM."
   },
   "magicItems": {
     "title": "Objetos mágicos",

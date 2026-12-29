@@ -1,0 +1,132 @@
+# Gigante de Lorwyn | Lorwyn Giant
+Gigante | H | CN
+13 1 11d12+44 | 12 m
+21 13 18 9 16 8 | Con +7, Sab +6
+id: común, gigante
+vd: 6
+$ el gigante
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su espada de piedra o su roca, en cualquier combinación.
+Espada de piedra | Stone Sword: @c +8 4,5: {3d10+5 cortante}.
+Roca | Boulder: @d +8 18/72: {2d8+5 contundente}. %D Grande
+[B]
+Sueño del nombre (recarga 5–6) | Name Sleep (Recharge 5–6): $$ cae en un sueño reparador. Obtiene 20 puntos de golpe temporales y tiene el estado de inconsciente hasta que reciba daño o hasta el final de su siguiente turno. Durante 1 minuto tiene ventaja en las pruebas de característica y las tiradas de salvación.
+
+# Gigante de Shadowmoor | Shadowmoor Giant
+Gigante | H | CE
+14 2 15d12+75 | 12 m
+22 14 20 7 19 8 | Con +8, Sab +7
+sen: visión en la oscuridad 36 m
+id: gigante
+vd: 8
+$ el gigante
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con su garrote de árbol o su roca, en cualquier combinación.
+Garrote de árbol | Tree Club: @c +9 4,5: {2d10+6 contundente}.
+Roca | Boulder: @d +9 18/72: {2d6+6 contundente}. %D Grande
+Cataclismo de magia salvaje (recarga 5–6) | Wild Magic Cataclysm (Recharge 5–6): @s Des 15, cada criatura en una esfera de 6 m de radio centrada en un punto a 36 m o menos. Fallo: {8d6} de daño. Tira 1d4 para saber de qué tipo: 1, ácido; 2, fuego; 3, relámpago; 4, trueno. ½
+
+# Encarnación de la fugacidad | Incarnation of Transience
+Feérico | H | N
+16 8 15d12+45 | 12 m, nadando 12 m
+21 20 17 10 14 16 | Des +8, Con +6
+inm: agarrado, apresado, derribado, paralizado, petrificado
+sen: visión en la oscuridad 18 m
+id: silvano; telepatía 36 m
+vd: 7
+$ la encarnación
+[T]
+Movimiento efímero | Ephemeral Movement: $$ puede moverse a través de otras criaturas y objetos como si fueran terreno difícil, y su movimiento no provoca ataques de oportunidad. Recibe {1d10 fuerza} si acaba su turno dentro de un objeto.
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con su mordisco o su glóbulo miasmático, en cualquier combinación.
+Mordisco | Bite: @c +8 1,5: {2d8+5 perforante}.
+Glóbulo miasmático | Miasmic Globule: @d +8 18/36: {6d4 ácido}, y la velocidad del objetivo se reduce en 3 m hasta el final del siguiente turno de $.
+Estampida espectral | Spectral Stampede: $$ se mueve hasta 24 m en línea recta. Cada criatura en cuyo espacio entre sufre una vez este efecto. @s Des 16. Fallo: {4d8 fuerza}. Si el objetivo es del tamaño de $ o más pequeño, tendrá el estado de derribado. Éxito: solo la mitad del daño.
+[B]
+Cambio de forma | Shape-Shift: $$ cambia su tamaño a Mediano, Grande o Enorme.
+
+# Encarnación de la vitalidad | Incarnation of Vibrance
+Feérico | H | N
+14 7 20d12+100 | 12 m
+20 17 20 10 16 21 | Con +9, Car +9
+res: radiante
+inm: asustado, cegado, ensordecido, hechizado
+sen: visión en la oscuridad 18 m
+id: silvano; telepatía 36 m
+vd: 10
+$ la encarnación
+[T]
+!RM
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su enredadera y usa Estallido radiante. Puede sustituir un ataque de enredadera por un uso de Lanzamiento de conjuros para lanzar *Blindness/Deafness*, si lo tiene disponible.
+Enredadera | Vine: @c +9 6: {3d8+5 contundente}. Si el objetivo es del tamaño de $ o más pequeño, tendrá el estado de agarrado (CD 15 para escapar) por una de las dos enredaderas.
+Estallido radiante | Radiant Blast: @s Con 17, cada criatura que $ elija en una emanación de 6 m que se origina en ella. Fallo: {2d8+5 radiante}. ½
+!CONJ Car 17 nocomp: A voluntad: *Daylight*, *Druidcraft*, *Plant Growth* // 1/día: *Blindness/Deafness*
+[B]
+Cambio de forma | Shape-Shift: $$ cambia su tamaño a Mediano, Grande o Enorme.
+Teletransporte | Teleport: $$ se teletransporta hasta 18 m a un espacio sin ocupar que pueda ver. No puede hacerlo mientras tenga agarrada a una criatura.
+
+# Merrow arengador | Merrow Haranguer
+Monstruosidad | M | LN
+14 4 12d8+36 | 1,5 m, nadando 12 m
+18 18 16 14 15 19 | Des +7, Car +7
+hab: Interpretación +7, Persuasión +7
+id: común, primordial (acuano)
+vd: 5
+$ el merrow
+[T]
+!ANF
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con su cetro de coral o su arco largo envenenado, en cualquier combinación.
+Cetro de coral | Coral Scepter: @c +7 1,5: {2d10+4 contundente}.
+Arco largo envenenado | Poisoned Longbow: @d +7 45/180: {1d8+4 perforante} más {2d6 veneno}.
+Invectiva | Invective: @s Sab 15, hasta tres criaturas que $ pueda ver a 18 m o menos. Fallo: {4d6 psíquico}, y el objetivo tiene desventaja en la siguiente tirada de ataque que haga antes del final del siguiente turno de $. Éxito: solo la mitad del daño.
+
+# Merrow de doble lengua | Merrow Doublespeaker
+Monstruosidad | M | LE
+14 3 9d8+27 | 6 m, nadando 12 m
+18 17 16 12 13 16 | Des +5, Car +5
+hab: Engaño +5, Sigilo +5
+sen: visión en la oscuridad 36 m
+id: común, primordial (acuano)
+vd: 4
+$ el merrow
+[T]
+!ANF
+Imitación | Mimicry: $$ puede imitar voces y sonidos de animales. Una criatura que los oiga puede darse cuenta de que son imitaciones si supera una prueba de Sabiduría (Perspicacia) CD 15.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con su cola espinosa. Puede sustituir uno de ellos por un uso de Lanzamiento de conjuros para lanzar *Command*.
+Cola espinosa | Spined Tail: @x +6 1,5 6/18: {3d6+4 perforante}.
+!CONJ Car 13 nomat: A voluntad: *Command*, *Mage Hand*, *Minor Illusion*
+
+# Noggle saqueador | Noggle Ransacker
+Feérico | S | CN
+12 2 3d6+3 | 9 m
+14 15 13 8 10 12
+hab: Sigilo +4
+sen: visión en la oscuridad 18 m
+id: común, silvano
+vd: 1/4
+$ el noggle
+[T]
+!ASEDIO
+[A]
+Zarpazo saboteador | Sabotaging Swipe: @c +4 1,5: {1d8+2 cortante}. Si el objetivo lleva armadura, sufre este efecto. @s Des 12. Fallo: la armadura sufre un penalizador de −1 a la CA que proporciona. El objetivo puede usar una acción para eliminarlo.
+[B]
+!HUIDA
+
+# Noggle mago salvaje | Noggle Wild Mage
+Feérico | S | CN
+13 3 4d6+8 | 9 m
+11 16 14 10 12 17 | Con +4, Car +5
+sen: visión en la oscuridad 18 m
+id: común, silvano
+vd: 1
+$ el noggle
+[T]
+Magia salvaje desesperada | Bloodied Wild Magic: Mientras esté maltrecho, $ tiene una velocidad volando de 9 m y puede hacer que cualquier daño que cause sea de fuerza.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su vara de noggle o su rayo atontador, en cualquier combinación.
+Vara de noggle | Noggling Stick: @c +5 1,5: {1d4+3 contundente} más {1d4 psíquico}.
+Rayo atontador | Befuddling Ray: @d +5 18: {1d6+3 psíquico}, y el objetivo resta 1d4 de la siguiente tirada de salvación que haga antes del final del siguiente turno de $.

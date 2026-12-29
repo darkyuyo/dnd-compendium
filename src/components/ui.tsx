@@ -166,6 +166,10 @@ const SOURCE_ICONS = {
   heroes: "M3 1h10v14l-5-3.5L3 15V1Zm5 2.2-.9 2.2-2.3.2 1.7 1.5L6 9.4l2-1.2 2 1.2-.5-2.3 1.7-1.5-2.3-.2L8 3.2Z",
   // war hammer
   warcraft: "M3 1.5h10v5H9.2V15H6.8V6.5H3v-5Zm1.6 1.6v1.8h6.8V3.1H4.6Z",
+  // drop of blood
+  astarion: "M8 1c2.6 3.4 4.5 6 4.5 8.6A4.5 4.5 0 0 1 8 14.2a4.5 4.5 0 0 1-4.5-4.6C3.5 7 5.4 4.4 8 1Z",
+  // leaf
+  lorwyn: "M14 2c.6 6.6-2.3 10.8-7.3 10.8-1 0-1.9-.2-2.7-.6L2.6 14 1.5 13l1.6-1.9C1.7 6.2 6.5 2.4 14 2Z",
 } as const;
 
 /** Banner on detail pages for supplement content (Ravenloft, Multiverso…). */

@@ -17,6 +17,8 @@ const MESSAGES = {
   arcana: "arcana",
   heroes: "heroes",
   warcraft: "warcraft",
+  astarion: "astarion",
+  lorwyn: "lorwyn",
 } as const;
 
 function Notice({ text }: { text: string }) {
