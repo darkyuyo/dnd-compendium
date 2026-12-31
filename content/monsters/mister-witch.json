@@ -1,0 +1,130 @@
+{
+  "id": "monster-mister-witch",
+  "slug": "mister-witch",
+  "name": {
+    "es": "Señor Bruja",
+    "en": "Mister Witch"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (elfo, shadar-kai)",
+    "en": "Humanoid (Elf, Shadar-kai)"
+  },
+  "alignment": {
+    "es": "Caótico bueno",
+    "en": "Chaotic Good"
+  },
+  "armorClass": 10,
+  "hitPoints": "82 (11d8 + 33)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 11,
+    "con": 16,
+    "int": 16,
+    "wis": 13,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Int +5, Sab +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +5, Engaño +4, Percepción +3",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Necrótico",
+    "en": ""
+  },
+  "gear": {
+    "es": "Reloj de Brujaluz",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, elfo, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Equipo especial",
+        "en": "Special Equipment"
+      },
+      "description": {
+        "es": "Bruja lleva el reloj de Brujaluz y está sintonizado con él.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Linaje feérico",
+        "en": "Fey Ancestry"
+      },
+      "description": {
+        "es": "Bruja tiene ventaja en las tiradas de salvación que haga para evitar o poner fin al estado de hechizado, y la magia no puede dormir a Bruja.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Bruja realiza dos ataques con su bastón.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón",
+        "en": "Cane"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño contundente más 6 (1d12) de daño necrótico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Bruja lanza uno de los siguientes conjuros, que no requiere componentes y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 13, +5 a acertar con ataques de conjuro):\nA voluntad: descarga de fuego, invisibilidad (después de lanzarlo tira 1d8; con un 3 o un 8 no puede repetirlo hasta el siguiente amanecer), mensaje. Solo puede lanzarlos mientras lleve el reloj de Brujaluz.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Bendición de la Reina Cuervo (1/día)",
+        "en": "Blessing of the Raven Queen (1/Day)"
+      },
+      "description": {
+        "es": "Bruja se teletransporta hasta 9 m, con el equipo que vista o lleve, a un espacio sin ocupar que pueda ver. Hasta el principio de su siguiente turno parece un espectro y tiene resistencia a todo el daño.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

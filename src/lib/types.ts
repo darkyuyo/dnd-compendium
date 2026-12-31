@@ -7,7 +7,7 @@ export const LocalizedStringSchema = z.object({
 
 export type LocalizedString = z.infer<typeof LocalizedStringSchema>;
 
-export const SourceSchema = z.enum(["phb2024", "mm", "ravenloft", "multiverso", "dmg2024", "eberron", "faerun", "arcana", "heroes", "warcraft", "astarion", "lorwyn", "other"]);
+export const SourceSchema = z.enum(["phb2024", "mm", "ravenloft", "multiverso", "dmg2024", "eberron", "faerun", "arcana", "heroes", "warcraft", "astarion", "lorwyn", "witchlight", "other"]);
 export type Source = z.infer<typeof SourceSchema>;
 
 export const SpellSchema = z.object({

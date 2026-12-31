@@ -1,0 +1,137 @@
+{
+  "id": "monster-agdon-longscarf",
+  "slug": "agdon-longscarf",
+  "name": {
+    "es": "Agdon Bufandón",
+    "en": "Agdon Longscarf"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Feérico (liebrén)",
+    "en": "Fey (Harengon)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 19,
+  "hitPoints": "36 (8d8)",
+  "initiative": "+5 (15)",
+  "speed": {
+    "es": "10,5 m, o 21 m mientras lleve su bufanda",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 11,
+    "dex": 20,
+    "con": 11,
+    "int": 11,
+    "wis": 14,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +7, Sab +4",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +7, Juego de Manos +7, Percepción +6, Sigilo +7",
+    "en": ""
+  },
+  "gear": {
+    "es": "Cuero tachonado, escudo, hierro candente, daga, bufanda",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": "Evasion"
+      },
+      "description": {
+        "es": "Si un efecto permite a Agdon hacer una tirada de salvación de Destreza para sufrir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Saltar sin carrera",
+        "en": "Standing Leap"
+      },
+      "description": {
+        "es": "Agdon puede saltar hasta 6 m de longitud o 3 m de altura, con o sin carrerilla.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Agdon realiza dos ataques con su hierro candente o su daga.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hierro candente",
+        "en": "Branding Iron"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 10 (3d6) de daño de fuego, y el objetivo queda marcado mágicamente. Agdon es invisible para las criaturas marcadas así. La marca desaparece tras 24 horas o si se quita con un conjuro que levante una maldición.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +7, alcance 1,5 m o 6/18 m a distancia. Acierto: 7 (1d4 + 5) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Dedos veloces",
+        "en": "Fleet Fingers"
+      },
+      "description": {
+        "es": "Agdon elige a una criatura que pueda ver a 1,5 m o menos y hace una prueba de Destreza (Juego de Manos) con una CD igual a 1 más la Percepción pasiva del objetivo. Si la supera, le roba sin que se dé cuenta un objeto de 0,5 kg o menos que no tenga en las manos.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Esquiva asombrosa",
+        "en": "Uncanny Dodge"
+      },
+      "description": {
+        "es": "Detonante: un atacante que Agdon puede ver le acierta con una tirada de ataque. Respuesta: Agdon reduce a la mitad el daño de ese ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

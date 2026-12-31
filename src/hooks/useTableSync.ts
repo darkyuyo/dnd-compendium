@@ -49,10 +49,13 @@ export function useTableSync(initial: TableView) {
   const channelRef = useRef<RealtimeChannel | null>(null);
   const url = `/api/tables/${initial.id}`;
 
-  const [refresh] = useState(() =>
-    coalesce(async () => {
+  const [{ refresh, openScene }] = useState(() => {
+    /** Map the DM is preparing, instead of the one on everyone's screen. */
+    let scene: string | null = null;
+    const refresh = coalesce(async () => {
       try {
-        const res = await fetch(url, { cache: "no-store" });
+        const query = scene ? `?scene=${encodeURIComponent(scene)}` : "";
+        const res = await fetch(url + query, { cache: "no-store" });
         if (res.status === 404 || res.status === 401) return setGone(true);
         if (!res.ok) return;
         const next = ((await res.json()) as { view: TableView }).view;
@@ -60,8 +63,15 @@ export function useTableSync(initial: TableView) {
       } catch {
         /* offline: the next poll tries again */
       }
-    }),
-  );
+    });
+    return {
+      refresh,
+      openScene(sceneId: string | null) {
+        scene = sceneId;
+        return refresh();
+      },
+    };
+  });
 
   const showPing = useCallback((ping: Ping) => {
     setPings((list) => [...list, ping].slice(-MAX_PINGS));
@@ -131,5 +141,5 @@ export function useTableSync(initial: TableView) {
     };
   }, [live, gone, refresh]);
 
-  return { view, live, gone, refresh, online, pings, sendPing };
+  return { view, live, gone, refresh, openScene, online, pings, sendPing };
 }

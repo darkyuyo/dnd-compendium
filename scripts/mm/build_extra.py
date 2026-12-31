@@ -133,7 +133,7 @@ def parse_block(block):
     slug = slugify(en)
     mt = re.fullmatch(r"(.+?)(?: \((.+)\))?", typ)
     if typ.startswith("Enjambre"):
-        ten = {"bestias": "Beasts", "muertos vivientes": "Undead", "infernales": "Fiends", "monstruosidades": "Monstrosities"}
+        ten = {"bestias": "Beasts", "muertos vivientes": "Undead", "infernales": "Fiends", "monstruosidades": "Monstrosities", "plantas": "Plants"}
         k = next(k for k in ten if k in typ)
         unit = next(e for w, e in (("Diminut", "Tiny"), ("Pequeñ", "Small"), ("Median", "Medium")) if w in typ.split(" de ", 1)[1])
         ten = f"Swarm of {unit} {ten[k]}"

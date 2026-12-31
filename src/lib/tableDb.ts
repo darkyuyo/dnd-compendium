@@ -1,9 +1,11 @@
 import { randomInt, randomUUID } from "crypto";
-import { getMonsters } from "@/lib/content";
+import { getAdventure, mapPath, portraitPath } from "@/lib/adventures";
 import { updateCharacter } from "@/lib/db";
+import { cachedMonsters, toMonsterOption } from "@/lib/monsterOptions";
 import type { FogZone, GameMap } from "@/lib/mapTypes";
 import {
   BUCKETS,
+  type Bucket,
   downloadObject,
   pathFromPublicUrl,
   removeFolder,
@@ -12,6 +14,7 @@ import {
 } from "@/lib/supabase";
 import { clampCell, freeCellNear, isTokenFogged, pxToCell, sizeToCells } from "@/lib/tableGrid";
 import { reconcile, type Combat } from "@/lib/tableCombat";
+import { TableError } from "@/lib/tableError";
 import { monsterInitiative, type DieSides, type RollData } from "@/lib/tableDice";
 import { DRAWING_SECONDS, type Drawing } from "@/lib/tableDrawing";
 import { maskMapImage, normalizeMapImage } from "@/lib/tableImage";
@@ -31,14 +34,7 @@ import type {
 
 /** Online tables. Supabase only: there is no local file version. */
 
-export class TableError extends Error {
-  constructor(
-    public status: number,
-    message: string,
-  ) {
-    super(message);
-  }
-}
+export { TableError };
 
 type DbError = { message: string; code?: string } | null;
 
@@ -49,7 +45,11 @@ function check<T>(result: { data: T; error: DbError }): T {
 
 const UNIQUE_VIOLATION = "23505";
 
-const TABLE_COLUMNS = "id, dm_id, name, join_code, channel, version, active_scene_id";
+/**
+ * All of them: naming adventure_slug would fail on projects where
+ * supabase/schema.sql has not been run again since it was added.
+ */
+const TABLE_COLUMNS = "*";
 const SCENE_COLUMNS =
   "id, name, width, height, grid, fog_zones, image_path, player_image_path";
 
@@ -118,21 +118,44 @@ export async function listTables(userId: string): Promise<TableSummary[]> {
   ];
 }
 
-export async function createTable(dmId: string, name: string): Promise<string> {
+/** The column was added after the table; the project may not have it yet. */
+const checkAdventureColumn = (error: DbError) => {
+  if (error?.code === "PGRST204" || error?.code === "42703") {
+    throw new TableError(
+      503,
+      "Para usar libros de aventuras, ejecuta de nuevo supabase/schema.sql en Supabase.",
+    );
+  }
+};
+
+export async function createTable(
+  dmId: string,
+  name: string,
+  adventure: string | null,
+): Promise<string> {
   const id = randomUUID();
-  check(
-    await supabase()
-      .from("game_tables")
-      .insert({ id, dm_id: dmId, name, join_code: newJoinCode(), channel: newChannel() }),
-  );
+  const result = await supabase()
+    .from("game_tables")
+    .insert({
+      id,
+      dm_id: dmId,
+      name,
+      join_code: newJoinCode(),
+      channel: newChannel(),
+      ...(adventure ? { adventure_slug: adventure } : {}),
+    });
+  checkAdventureColumn(result.error);
+  check(result);
   return id;
 }
 
 export async function updateTable(
   id: string,
-  patch: { name?: string; active_scene_id?: string | null },
+  patch: { name?: string; active_scene_id?: string | null; adventure_slug?: string | null },
 ) {
-  check(await supabase().from("game_tables").update(patch).eq("id", id));
+  const result = await supabase().from("game_tables").update(patch).eq("id", id);
+  checkAdventureColumn(result.error);
+  check(result);
 }
 
 export async function deleteTable(id: string) {
@@ -321,8 +344,14 @@ export async function getScene(tableId: string, sceneId: string): Promise<SceneS
   return row && toScene(row);
 }
 
-/** `table` must be read before calling, so its version is never too new. */
-export async function loadState(table: TableRow): Promise<TableState> {
+/**
+ * `table` must be read before calling, so its version is never too new.
+ * `sceneId` is another scene for the DM to prepare; players get the active one.
+ */
+export async function loadState(
+  table: TableRow,
+  sceneId: string | null = table.active_scene_id,
+): Promise<TableState> {
   const [members, scenes, { tokens, dmCharacters }, dm, drawings, combat, rolls] = await Promise.all([
     listMembers(table.id),
     supabase()
@@ -332,13 +361,13 @@ export async function loadState(table: TableRow): Promise<TableState> {
       .order("created_at")
       .overrideTypes<SceneRow[], { merge: false }>(),
     (async () => {
-      if (!table.active_scene_id) return { tokens: [], dmCharacters: [] };
-      const list = await listTokens(table.id, table.active_scene_id);
+      if (!sceneId) return { tokens: [], dmCharacters: [] };
+      const list = await listTokens(table.id, sceneId);
       return { tokens: list, dmCharacters: await listDmCharacters(table.dm_id, list) };
     })(),
     supabase().from("users").select("name").eq("id", table.dm_id).maybeSingle(),
-    table.active_scene_id ? listDrawings(table.id, table.active_scene_id) : [],
-    table.active_scene_id ? getCombat(table.id, table.active_scene_id) : null,
+    sceneId ? listDrawings(table.id, sceneId) : [],
+    sceneId ? getCombat(table.id, sceneId) : null,
     listRolls(table.id),
   ]);
   return {
@@ -346,6 +375,7 @@ export async function loadState(table: TableRow): Promise<TableState> {
     dmName: (check(dm)?.name as string) ?? "",
     members,
     scenes: (check(scenes) ?? []).map(toScene),
+    sceneId,
     tokens,
     dmCharacters,
     drawings,
@@ -363,37 +393,80 @@ async function uploadPrivate(path: string, body: Buffer) {
   if (error) throw error;
 }
 
+type BaseImage = Awaited<ReturnType<typeof normalizeMapImage>>;
+
 /** Copy one of the DM's maps into the table. Later edits to the map don't affect it. */
 export async function createScene(tableId: string, map: GameMap): Promise<string> {
   const source = pathFromPublicUrl(BUCKETS.maps, map.imageUrl);
   if (!source) throw new TableError(400, "Ese mapa no tiene imagen. Súbela en Mapas.");
+  return addScene(tableId, {
+    name: map.name || "Mapa",
+    source: [BUCKETS.maps, source],
+    fogZones: map.fogZones ?? [],
+    grid(base) {
+      // Reuse the calibration of the map editor when it was saved there.
+      const { viewport } = map;
+      const scale = base.width / (map.imageWidth || base.width);
+      const calibrated = viewport?.refWidth
+        ? (((viewport.gridCellCm / 2.54) * 96) / viewport.zoom) * scale
+        : base.width / 30;
+      return { cellPx: calibrated, offsetX: 0, offsetY: 0, visible: true };
+    },
+  });
+}
 
-  let base: Awaited<ReturnType<typeof normalizeMapImage>>;
+/** Copy a map of the adventure book. Players see nothing of it until the DM uncovers it. */
+export async function createAdventureScene(
+  tableId: string,
+  slug: string,
+  mapId: string,
+): Promise<string> {
+  const map = (await getAdventure(slug)).maps.find((m) => m.id === mapId);
+  if (!map) throw new TableError(404, "Mapa no encontrado.");
+  return addScene(tableId, {
+    name: map.name,
+    source: [BUCKETS.adventures, mapPath(slug, map.id)],
+    fogZones: [{ id: randomUUID(), x: 0, y: 0, width: 100, height: 100 }],
+    grid(base) {
+      const scale = base.width / map.width;
+      return {
+        ...map.grid,
+        cellPx: map.grid.cellPx * scale,
+        offsetX: map.grid.offsetX * scale,
+        offsetY: map.grid.offsetY * scale,
+      };
+    },
+  });
+}
+
+async function addScene(
+  tableId: string,
+  input: {
+    name: string;
+    source: [Bucket, string];
+    fogZones: FogZone[];
+    grid: (base: BaseImage) => SceneGrid;
+  },
+): Promise<string> {
+  let base: BaseImage;
   try {
-    base = await normalizeMapImage(await downloadObject(BUCKETS.maps, source));
+    base = await normalizeMapImage(await downloadObject(...input.source));
   } catch (err) {
     console.error("[tables] map image", err);
     throw new TableError(422, "No se pudo leer la imagen del mapa.");
   }
 
   const id = randomUUID();
-  const fogZones = map.fogZones ?? [];
+  const { fogZones } = input;
   const imagePath = `${tableId}/${id}/${randomUUID()}.webp`;
   const playerImagePath = `${tableId}/${id}/${randomUUID()}.webp`;
   const masked = await maskMapImage(base.data, base, fogZones);
   await Promise.all([uploadPrivate(imagePath, base.data), uploadPrivate(playerImagePath, masked)]);
 
-  // Reuse the calibration of the map editor when it was saved there.
-  const { viewport } = map;
-  const scale = base.width / (map.imageWidth || base.width);
-  const calibrated = viewport?.refWidth
-    ? (((viewport.gridCellCm / 2.54) * 96) / viewport.zoom) * scale
-    : base.width / 30;
+  const wanted = input.grid(base);
   const grid: SceneGrid = {
-    cellPx: Math.round(Math.max(8, Math.min(2000, calibrated)) * 100) / 100,
-    offsetX: 0,
-    offsetY: 0,
-    visible: true,
+    ...wanted,
+    cellPx: Math.round(Math.max(8, Math.min(2000, wanted.cellPx)) * 100) / 100,
   };
 
   check(
@@ -402,7 +475,7 @@ export async function createScene(tableId: string, map: GameMap): Promise<string
       .insert({
         id,
         table_id: tableId,
-        name: map.name || "Mapa",
+        name: input.name,
         width: base.width,
         height: base.height,
         grid,
@@ -527,13 +600,17 @@ export async function createToken(table: TableRow, scene: SceneState, input: New
     // Name and size are only used if the character is deleted later.
     const name = sheet.name || "Personaje";
     data = { characterId, kind, hidden, name, size: sizeToCells(sheet.size ?? "") };
+  } else if ("npcId" in input) {
+    data = await npcTokenData(table, input);
   } else {
     const { kind, size, hidden, hp, monsterSlug } = input;
+    data = { kind, name: input.name, size, hidden, hp, monsterSlug };
+  }
+  if (!("characterId" in input)) {
     // "Goblin", "Goblin 2", "Goblin 3"…
     const names = new Set(tokens.map((t) => t.data.name));
-    let name = input.name;
-    for (let n = 2; names.has(name); n++) name = `${input.name} ${n}`;
-    data = { kind, name, size, hidden, hp, monsterSlug };
+    const { name } = data;
+    for (let n = 2; names.has(data.name); n++) data.name = `${name} ${n}`;
   }
   check(
     await supabase()
@@ -546,6 +623,29 @@ export async function createToken(table: TableRow, scene: SceneState, input: New
         data,
       }),
   );
+}
+
+/** Token of someone from the adventure book, with their stat block's numbers. */
+async function npcTokenData(
+  table: TableRow,
+  { npcId, kind, hidden }: { npcId: string; kind: "ally" | "enemy"; hidden: boolean },
+): Promise<TokenData> {
+  const slug = table.adventure_slug;
+  const npc = slug && (await getAdventure(slug)).npcs.find((n) => n.id === npcId);
+  if (!npc) throw new TableError(404, "Personaje no encontrado en el libro.");
+  const monster = (await cachedMonsters()).find((m) => m.slug === npc.monster);
+  const base = monster && toMonsterOption(monster, "es");
+  const max = npc.hp ?? base?.hp ?? 0;
+  return {
+    npcId,
+    kind,
+    hidden,
+    name: npc.name,
+    size: npc.size ?? base?.size ?? 1,
+    hp: max ? { max, current: max, temp: 0 } : null,
+    monsterSlug: npc.monster,
+    ...(npc.portrait ? { portrait: portraitPath(slug, npc.id) } : {}),
+  };
 }
 
 type TokenDetail = TokenState & {
@@ -748,9 +848,9 @@ const needsSchema = () =>
 
 /** Initiative modifiers of tokens without a character sheet, by token id. */
 export async function npcInitiatives(tokens: TokenState[]): Promise<Map<string, number>> {
-  // Every monster is read from disk at once, so only when some token needs it.
+  // The first time, every monster is read from disk: only when some token needs it.
   const needed = tokens.some((t) => t.data.initiative === undefined && t.data.monsterSlug);
-  const monsters = needed ? await getMonsters() : [];
+  const monsters = needed ? await cachedMonsters() : [];
   return new Map(
     tokens.map((t) => {
       const monster = monsters.find((m) => m.slug === t.data.monsterSlug);

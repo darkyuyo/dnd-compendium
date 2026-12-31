@@ -5,28 +5,15 @@ import {
   getEquipment,
   getFeats,
   getMagicItems,
-  getMonsters,
   getSpells,
   getSubclasses,
   getWeapons,
   getBackgrounds,
   getSpecies,
 } from "@/lib/content";
-import { contentImage } from "@/lib/contentImages";
 import { t } from "@/lib/localized";
-import { sizeToCells } from "@/lib/tableGrid";
-import { parseHitPoints } from "@/lib/tableHp";
+import { cachedMonsters, toMonsterOption } from "@/lib/monsterOptions";
 import type { Locale } from "@/i18n/routing";
-
-// 578 files: read once per server instance, not on every keystroke.
-let monsters: ReturnType<typeof getMonsters> | null = null;
-function cachedMonsters() {
-  monsters ??= getMonsters().catch((err) => {
-    monsters = null;
-    throw err;
-  });
-  return monsters;
-}
 
 /** Lower case, without accents: "dragon" finds "Dragón". */
 const fold = (s: string) =>
@@ -51,14 +38,7 @@ async function searchMonsters(q: string, locale: Locale) {
     .filter((x) => x.rank < 2)
     .sort((a, b) => a.rank - b.rank)
     .slice(0, 30)
-    .map(({ m }) => ({
-      slug: m.slug,
-      name: t(m.name, locale),
-      subtitle: `${locale === "es" ? "VD" : "CR"} ${m.challengeRating} · ${t(m.type, locale)}`,
-      imageUrl: contentImage("monsters", m.slug)?.src ?? "",
-      size: sizeToCells(m.size.es || m.size.en),
-      hp: parseHitPoints(m.hitPoints),
-    }));
+    .map(({ m }) => toMonsterOption(m, locale));
 }
 
 export async function GET(request: Request) {

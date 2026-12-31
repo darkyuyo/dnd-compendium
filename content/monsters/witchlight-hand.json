@@ -1,0 +1,107 @@
+{
+  "id": "monster-witchlight-hand",
+  "slug": "witchlight-hand",
+  "name": {
+    "es": "Peón de Brujaluz",
+    "en": "Witchlight Hand"
+  },
+  "size": {
+    "es": "Mediano o Pequeño",
+    "en": "Medium or Small"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Cualquier alineamiento",
+    "en": "Any Alignment"
+  },
+  "armorClass": 12,
+  "hitPoints": "9 (2d8)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 14,
+    "con": 11,
+    "int": 12,
+    "wis": 13,
+    "cha": 12
+  },
+  "skills": {
+    "es": "Juego de Manos +6",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común y otro cualquiera",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Tamaño",
+        "en": "Size"
+      },
+      "description": {
+        "es": "Un peón Pequeño tiene 7 (2d6) puntos de golpe en lugar de 9 (2d8).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Pericia secreta",
+        "en": "Secret Skill"
+      },
+      "description": {
+        "es": "El peón tiene una habilidad adicional de esta lista: Acrobacias +6, Atletismo +4, Conocimiento Arcano +5, Interpretación +5, Medicina +5 o Trato con Animales +5.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +4, alcance 1,5 m o 6/18 m a distancia. Acierto: 4 (1d4 + 2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El peón lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 11):\nA voluntad: luces danzantes, mensaje, prestidigitación",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Polvo de pixie (1/día)",
+        "en": "Pixie Dust (1/Day)"
+      },
+      "description": {
+        "es": "El peón espolvorea una pizca de polvo de pixie sobre sí o sobre otra criatura que pueda ver a 1,5 m o menos. La criatura obtiene una velocidad volando de 9 m durante 1 minuto. Si sigue en el aire cuando termina el efecto, baja al suelo sin sufrir daño y cae de pie.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

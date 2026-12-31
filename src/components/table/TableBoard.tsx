@@ -52,6 +52,8 @@ type Props = {
   snapRect: boolean;
   /** Token being placed: a preview follows the pointer. */
   ghost: { name: string; kind: TokenKind; size: number; imageUrl: string } | null;
+  /** The ghost comes from a panel, being dragged, and is placed where it drops. */
+  dropping: boolean;
   drawings: DrawingView[];
   /** Drawings sent but not yet confirmed by the server. */
   unsaved: Drawing[];
@@ -113,6 +115,7 @@ export function TableBoard({
   tool,
   snapRect,
   ghost,
+  dropping,
   drawings,
   unsaved,
   brush,
@@ -211,7 +214,7 @@ export function TableBoard({
     setView((v) => v && zoomAt(v, v.zoom * factor, at));
   }
 
-  function boxPoint(e: PointerEvent): Point {
+  function boxPoint(e: { clientX: number; clientY: number }): Point {
     const r = boxRef.current!.getBoundingClientRect();
     return { x: e.clientX - r.left, y: e.clientY - r.top };
   }
@@ -422,6 +425,19 @@ export function TableBoard({
       onPointerLeave={() => setHover(null)}
       onPointerCancel={(e) => endPointer(e, true)}
       onContextMenu={(e) => e.preventDefault()}
+      onDragOver={(e) => {
+        if (!dropping) return;
+        e.preventDefault();
+        e.dataTransfer.dropEffect = "copy";
+        setHover(toImage(boxPoint(e)));
+      }}
+      onDragLeave={() => setHover(null)}
+      onDrop={(e) => {
+        if (!dropping || !ghost) return;
+        e.preventDefault();
+        setHover(null);
+        onPlace(placeCell(toImage(boxPoint(e)), ghost.size));
+      }}
     >
       {view ? (
         <div

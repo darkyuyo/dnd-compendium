@@ -35,6 +35,7 @@ next-env.d.ts
 
 # PDF extraction raw output (large, private)
 /raw/
+/adventures/
 *.pdf
 
 # Local user data & uploads

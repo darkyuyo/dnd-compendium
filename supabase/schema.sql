@@ -179,3 +179,20 @@ create index if not exists game_rolls_table_id_idx on public.game_rolls(table_id
 alter table public.game_rolls enable row level security;
 revoke all on table public.game_rolls from anon, authenticated;
 grant select, insert, update, delete on table public.game_rolls to service_role;
+
+-- ─── Adventure books ──────────────────────────────────────
+-- Book attached to a table, if any: a folder of the bucket below.
+alter table public.game_tables add column if not exists adventure_slug text;
+
+-- Private: texts, maps and portraits full of secrets, filled by
+-- `npm run adventures:publish`. Only the server reads them.
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('adventures', 'adventures', false, 20971520,
+  array['image/webp', 'application/json', 'text/plain'])
+on conflict (id) do update set
+  public = excluded.public,
+  file_size_limit = excluded.file_size_limit,
+  allowed_mime_types = excluded.allowed_mime_types;
+
+-- Make the API see the new column right away.
+notify pgrst, 'reload schema';

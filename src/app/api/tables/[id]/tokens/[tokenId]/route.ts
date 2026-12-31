@@ -25,7 +25,8 @@ export function PATCH(request: Request, ctx: Ctx) {
     if (!isDm && !mine && (token?.data.kind !== "ally" || token.data.hidden)) {
       throw new TableError(403, "No puedes mover esa ficha.");
     }
-    if (!token || token.sceneId !== table.active_scene_id) {
+    // The DM may also move tokens on a map that is being prepared.
+    if (!token || (!isDm && token.sceneId !== table.active_scene_id)) {
       throw new TableError(404, "Ficha no encontrada.");
     }
     const patch: z.infer<typeof TokenPatchSchema> = isDm

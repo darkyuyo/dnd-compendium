@@ -38,6 +38,14 @@ export const NewTokenSchema = z.union([
     x: cell,
     y: cell,
   }),
+  /** Someone from the table's adventure book; the rest comes from the book. */
+  z.strictObject({
+    npcId: z.string().max(64),
+    kind,
+    hidden: tokenFields.hidden,
+    x: cell,
+    y: cell,
+  }),
   z.strictObject({
     ...tokenFields,
     x: cell,
@@ -73,6 +81,10 @@ export type TokenData = {
   monsterSlug?: string | null;
   /** One of the DM's own characters. */
   characterId?: string;
+  /** Someone from the adventure book. */
+  npcId?: string;
+  /** Their picture, in the private adventures bucket. */
+  portrait?: string;
   /** Initiative modifier. Missing: taken from the monster. */
   initiative?: number;
 };
@@ -99,7 +111,10 @@ export type TableRow = {
   join_code: string;
   channel: string;
   version: number;
+  /** What players see. */
   active_scene_id: string | null;
+  /** Missing until supabase/schema.sql is run again. */
+  adventure_slug?: string | null;
 };
 
 export type MemberState = {
@@ -141,13 +156,15 @@ export type TableState = {
   dmName: string;
   members: MemberState[];
   scenes: SceneState[];
-  /** Tokens of the active scene. */
+  /** Scene that was loaded: the active one, or another the DM is preparing. */
+  sceneId: string | null;
+  /** Tokens of that scene. */
   tokens: TokenState[];
   /** The DM's characters used by those tokens. */
   dmCharacters: CharacterState[];
-  /** Drawings on the active scene that have not expired. */
+  /** Drawings on that scene that have not expired. */
   drawings: DrawingState[];
-  /** Fight on the active scene. */
+  /** Fight on that scene. */
   combat: Combat | null;
   /** Latest first. */
   rolls: (RollData & { id: number })[];
@@ -174,6 +191,8 @@ export type TokenView = {
   fromSheet: boolean;
   /** DM only: compendium entry of the monster. */
   monsterSlug: string | null;
+  /** DM only: person of the adventure book. */
+  npcId: string | null;
   /** DM only: modifier set on the token, if any. */
   initiative: number | null;
 };
@@ -228,6 +247,10 @@ export type TableView = {
   } | null;
   /** DM only. */
   scenes: { id: string; name: string }[];
+  /** DM only: the scene players see, when it may differ from `scene`. */
+  activeSceneId: string | null;
+  /** DM only: book attached to the table. */
+  adventure: string | null;
   tokens: TokenView[];
   drawings: DrawingView[];
   combat: CombatView | null;

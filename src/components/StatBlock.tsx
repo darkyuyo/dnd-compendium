@@ -1,7 +1,7 @@
 import type { Locale } from "@/i18n/routing";
 import type { Monster } from "@/lib/types";
 import { t } from "@/lib/localized";
-import { getTranslations } from "next-intl/server";
+import { useTranslations } from "next-intl";
 
 function mod(score: number): string {
   const m = Math.floor((score - 10) / 2);
@@ -13,8 +13,9 @@ type Props = {
   locale: Locale;
 };
 
-export async function StatBlock({ monster, locale }: Props) {
-  const m = await getTranslations("monsters");
+/** Used by server pages and inside the online table. */
+export function StatBlock({ monster, locale }: Props) {
+  const m = useTranslations("monsters");
   const scores = [
     [m("str"), monster.abilityScores.str],
     [m("dex"), monster.abilityScores.dex],

@@ -29,6 +29,8 @@ import { applyDamage, applyHealing, mergeSheetHp, parseHitPoints } from "@/lib/t
 import { PingSchema, countOnline, liveKey, liveName } from "@/lib/tableLive";
 import { maskMapImage, normalizeMapImage } from "@/lib/tableImage";
 import type { TableState } from "@/lib/tableTypes";
+import { adventuresFor, canUseAdventures } from "@/lib/adventures";
+import { requireAdventure } from "@/lib/tableApi";
 import { viewFor } from "@/lib/tableView";
 
 const grid = { cellPx: 100, offsetX: 20, offsetY: 0, visible: true };
@@ -129,6 +131,7 @@ function state(): TableState {
       version: 7,
       active_scene_id: "S1",
     },
+    sceneId: "S1",
     dmName: "Dana",
     members: [
       {
@@ -370,5 +373,55 @@ test("dice: every solid has the right faces", () => {
       assert.ok(Math.abs(dot(f.normal, f.up)) < 1e-6);
       assert.ok(f.room > 0.15);
     }
+  }
+});
+
+test("adventure: players get no trace of the book, only portraits of tokens they see", () => {
+  const s = state();
+  s.table.adventure_slug = "brujaluz";
+  const npc = { kind: "enemy" as const, name: "Anciana", size: 1, npcId: "NPC-SECRET", portrait: "brujaluz/npcs/NPC-SECRET.webp" };
+  s.tokens.push(
+    { id: "npc-seen", memberId: null, x: 4, y: 1, data: { ...npc, hidden: false } },
+    { id: "npc-hidden", memberId: null, x: 4, y: 2, data: { ...npc, hidden: true } },
+  );
+  const player = viewFor(s, "USER-1", null);
+  assert.equal(
+    player.tokens.find((t) => t.id === "npc-seen")!.imageUrl,
+    "/api/tables/T/tokens/npc-seen/image",
+  );
+  assert.ok(!/brujaluz|NPC-SECRET|npc-hidden/i.test(JSON.stringify(player)));
+  const dm = viewFor(s, "USER-DM", null);
+  assert.equal(dm.adventure, "brujaluz");
+  assert.equal(dm.tokens.find((t) => t.id === "npc-hidden")!.npcId, "NPC-SECRET");
+});
+
+test("adventure: a scene being prepared is only for the DM", () => {
+  const s = { ...state(), sceneId: "S2", tokens: [], drawings: [] };
+  assert.equal(viewFor(s, "USER-DM", null).scene!.id, "S2");
+  assert.throws(() => viewFor(s, "USER-1", null), /NOT_THE_ACTIVE_SCENE/);
+});
+
+test("adventure: a map covered in full reaches the players in black", async () => {
+  const white = await sharp({ create: { width: 90, height: 60, channels: 3, background: "#ffffff" } }).png().toBuffer();
+  const base = await normalizeMapImage(white);
+  const masked = await maskMapImage(base.data, base, [zone(0, 0, 100, 100)]);
+  const { channels } = await sharp(masked).stats();
+  assert.ok(channels.slice(0, 3).every((c) => c.max < 5));
+});
+
+test("adventure: only the listed accounts may use the books", () => {
+  const before = process.env.ADVENTURE_DM_EMAILS;
+  try {
+    delete process.env.ADVENTURE_DM_EMAILS;
+    assert.equal(canUseAdventures({ email: "dm@example.com" }), false);
+    process.env.ADVENTURE_DM_EMAILS = " DM@example.com, other@example.com ";
+    assert.equal(canUseAdventures({ email: "dm@Example.com" }), true);
+    assert.deepEqual(adventuresFor({ email: "player@example.com" }), []);
+    const table = { ...state().table, adventure_slug: "brujaluz" };
+    assert.throws(() => requireAdventure(table, { email: "player@example.com" }), { status: 403 });
+    assert.equal(requireAdventure(table, { email: "dm@example.com" }), "brujaluz");
+  } finally {
+    if (before === undefined) delete process.env.ADVENTURE_DM_EMAILS;
+    else process.env.ADVENTURE_DM_EMAILS = before;
   }
 });

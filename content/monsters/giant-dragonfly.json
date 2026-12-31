@@ -1,0 +1,84 @@
+{
+  "id": "monster-giant-dragonfly",
+  "slug": "giant-dragonfly",
+  "name": {
+    "es": "Libélula gigante",
+    "en": "Giant Dragonfly"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 16,
+  "hitPoints": "22 (4d10)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "3 m, volar 18 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 18,
+    "con": 11,
+    "int": 3,
+    "wis": 10,
+    "cha": 3
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Zumbido",
+        "en": "Droning"
+      },
+      "description": {
+        "es": "Cuando bate las alas, la libélula hace un ruido que se oye a 36 m.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Mordisco",
+        "en": "Bite"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 6 (1d4 + 4) de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Esquiva asombrosa",
+        "en": "Uncanny Dodge"
+      },
+      "description": {
+        "es": "Detonante: un atacante que la libélula puede ver le acierta con una tirada de ataque. Respuesta: la libélula reduce a la mitad el daño de ese ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

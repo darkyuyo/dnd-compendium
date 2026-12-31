@@ -1,0 +1,122 @@
+{
+  "id": "monster-bullywug-knight",
+  "slug": "bullywug-knight",
+  "name": {
+    "es": "Caballero bullywug",
+    "en": "Bullywug Knight"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide",
+    "en": "Humanoid"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 18,
+  "hitPoints": "66 (12d8 + 12)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m, nadar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 12,
+    "con": 13,
+    "int": 9,
+    "wis": 11,
+    "cha": 14
+  },
+  "savingThrows": {
+    "es": "Con +3, Sab +2",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de placas, guja",
+    "en": ""
+  },
+  "languages": {
+    "es": "Bullywug, común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Anfibio",
+        "en": "Amphibious"
+      },
+      "description": {
+        "es": "El caballero puede respirar tanto dentro como fuera del agua.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Hablar con sapos y ranas",
+        "en": "Speak with Frogs and Toads"
+      },
+      "description": {
+        "es": "Cuando habla en bullywug, el caballero puede comunicar ideas sencillas a ranas y sapos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Saltar sin carrera",
+        "en": "Standing Leap"
+      },
+      "description": {
+        "es": "El caballero puede saltar hasta 6 m de longitud o 3 m de altura, con o sin carrerilla.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El caballero realiza dos ataques con su guja.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Guja",
+        "en": "Glaive"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 3 m. Acierto: 8 (1d10 + 3) de daño cortante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Croar encantador (se recarga tras un descanso corto o largo)",
+        "en": "Glamorous Croak (Recharges after a Short or Long Rest)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 12, una criatura que el caballero pueda ver a 9 m o menos. Fallo: el objetivo tiene el estado de hechizado por el caballero hasta el final del siguiente turno del caballero.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

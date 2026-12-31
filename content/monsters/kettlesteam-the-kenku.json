@@ -1,0 +1,111 @@
+{
+  "id": "monster-kettlesteam-the-kenku",
+  "slug": "kettlesteam-the-kenku",
+  "name": {
+    "es": "Calderina",
+    "en": "Kettlesteam the Kenku"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (kenku, brujo)",
+    "en": "Humanoid (Kenku, Warlock)"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 13,
+  "hitPoints": "22 (5d8)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 16,
+    "con": 10,
+    "int": 11,
+    "wis": 10,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Sab +2, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +2, Engaño +5, Investigación +2, Percepción +2, Persuasión +5, Sigilo +5",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende aurano y común, pero solo habla mediante su atributo Imitación",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "1",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Imitación",
+        "en": "Mimicry"
+      },
+      "description": {
+        "es": "Calderina puede imitar cualquier sonido que haya oído, incluidas las voces. Una criatura que oiga la imitación reconoce el engaño si supera una prueba de Sabiduría (Perspicacia) con CD 13.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Calderina realiza dos ataques con su daga.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 6/18 m a distancia. Acierto: 5 (1d4 + 3) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Calderina lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: amistad, disfrazarse, ilusión menor, mano de mago\n1/día cada uno: fuego feérico, hablar con los animales, imponer maldición",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Sueño crepuscular (2/día)",
+        "en": "Twilight Sleep (2/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 13, una criatura que Calderina pueda ver a 3 m o menos. Fallo: el objetivo tiene el estado de inconsciente durante 1 minuto, o hasta que reciba daño o alguien use una acción para despertarlo.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

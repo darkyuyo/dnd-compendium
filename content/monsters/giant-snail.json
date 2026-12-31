@@ -1,0 +1,83 @@
+{
+  "id": "monster-giant-snail",
+  "slug": "giant-snail",
+  "name": {
+    "es": "Caracol gigante",
+    "en": "Giant Snail"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 11,
+  "hitPoints": "22 (4d10)",
+  "initiative": "−4 (6)",
+  "speed": {
+    "es": "3 m, trepar 3 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 3,
+    "con": 11,
+    "int": 3,
+    "wis": 10,
+    "cha": 3
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Ósmosis salina",
+        "en": "Salt Osmosis"
+      },
+      "description": {
+        "es": "Si el caracol empieza su turno en contacto con 0,5 kg de sal o más, recibe 2 (1d4) de daño necrótico. Rociarlo con 0,5 kg de sal requiere una acción: recibe 2 (1d4) de daño necrótico en el momento y otra vez al principio de su siguiente turno, tras lo cual la sal se limpia. No le afecta si está dentro de su caparazón.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 5 (1d6 + 2) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Defensa con caparazón",
+        "en": "Shell Defense"
+      },
+      "description": {
+        "es": "El caracol se mete en su caparazón y suma +4 a su CA hasta que salga. Puede salir como acción adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

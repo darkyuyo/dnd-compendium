@@ -1,5 +1,6 @@
 import { notFound, redirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
+import { adventuresFor } from "@/lib/adventures";
 import { getSessionUser } from "@/lib/session";
 import { listCharacters, listMaps } from "@/lib/db";
 import { isSupabaseConfigured, realtimeConfig } from "@/lib/supabase";
@@ -30,6 +31,7 @@ export default async function TablePage({ params }: Props) {
   return (
     <TableClient
       initial={viewFor(state, user.id, realtimeConfig())}
+      adventures={isDm ? adventuresFor(user) : []}
       maps={maps.filter((m) => m.imageUrl).map((m) => ({ id: m.id, name: m.name }))}
       characters={characters.map((c) => ({
         id: c.id,

@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation";
 import {
   Avatar,
   Button,
@@ -30,12 +29,24 @@ type Props = {
   onClose: () => void;
   onChange: (patch: Patch) => Promise<boolean>;
   onDelete: () => void;
+  onSheet: (monsterSlug: string) => void;
+  /** Missing when the table has no adventure book. */
+  onBiography?: (npcId: string) => void;
 };
 
 const NO_HP: Hp = { max: 0, current: 0, temp: 0 };
 
 /** Details of the selected token, with the controls this person may use. */
-export function TokenCard({ token, isDm, busy, onClose, onChange, onDelete }: Props) {
+export function TokenCard({
+  token,
+  isDm,
+  busy,
+  onClose,
+  onChange,
+  onDelete,
+  onSheet,
+  onBiography,
+}: Props) {
   const t = useTranslations("tables");
   const [name, setName] = useState(token.name);
   const newName = name.trim();
@@ -131,13 +142,14 @@ export function TokenCard({ token, isDm, busy, onClose, onChange, onDelete }: Pr
             {kind === "enemy" ? t("hpSecret") : token.fromSheet ? t("fromSheet") : null}
           </p>
           {token.monsterSlug ? (
-            <Link
-              href={`/monsters/${encodeURIComponent(token.monsterSlug)}`}
-              target="_blank"
-              className="block text-sm text-[var(--gold)] underline"
-            >
+            <Button icon="book" className="w-full" onClick={() => onSheet(token.monsterSlug!)}>
               {t("seeMonster")}
-            </Link>
+            </Button>
+          ) : null}
+          {token.npcId && onBiography ? (
+            <Button icon="players" className="w-full" onClick={() => onBiography(token.npcId!)}>
+              {t("biography")}
+            </Button>
           ) : null}
         </>
       ) : null}

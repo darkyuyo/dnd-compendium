@@ -1,0 +1,105 @@
+{
+  "id": "monster-harengon-brigand",
+  "slug": "harengon-brigand",
+  "name": {
+    "es": "Bandido liebrén",
+    "en": "Harengon Brigand"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (liebrén)",
+    "en": "Humanoid (Harengon)"
+  },
+  "alignment": {
+    "es": "Cualquier alineamiento",
+    "en": "Any Alignment"
+  },
+  "armorClass": 14,
+  "hitPoints": "9 (2d8)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 17,
+    "con": 11,
+    "int": 10,
+    "wis": 11,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Des +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +5, Percepción +4",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero, garrote, honda",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Atacar en manada",
+        "en": "Pack Tactics"
+      },
+      "description": {
+        "es": "El bandido tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados se encuentra a 1,5 m o menos de la criatura y no tiene el estado de incapacitado.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Saltar sin carrera",
+        "en": "Standing Leap"
+      },
+      "description": {
+        "es": "El bandido puede saltar hasta 6 m de longitud o 3 m de altura, con o sin carrerilla.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garrote",
+        "en": "Club"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Honda",
+        "en": "Sling"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 9/36 m. Acierto: 5 (1d4 + 3) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

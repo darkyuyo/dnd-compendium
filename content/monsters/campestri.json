@@ -1,0 +1,87 @@
+{
+  "id": "monster-campestri",
+  "slug": "campestri",
+  "name": {
+    "es": "Campestri",
+    "en": "Campestri"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 12,
+  "hitPoints": "2 (1d4)",
+  "initiative": "−2 (8)",
+  "speed": {
+    "es": "1,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 7,
+    "con": 10,
+    "int": 4,
+    "wis": 10,
+    "cha": 8
+  },
+  "skills": {
+    "es": "Percepción +4",
+    "en": ""
+  },
+  "languages": {
+    "es": "Entiende común, pero solo habla mediante su atributo Imitación",
+    "en": ""
+  },
+  "senses": {
+    "es": "Sentir vibraciones 9 m; Percepción pasiva 14",
+    "en": ""
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Imitación",
+        "en": "Mimicry"
+      },
+      "description": {
+        "es": "El campestri puede imitar cualquier voz o canción que haya oído, con un falsete nasal.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cabezazo",
+        "en": "Head Butt"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +0, alcance 1,5 m. Acierto: 1 de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Esporas (1/día)",
+        "en": "Spores (1/Day)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 10, todas las criaturas en una nube de esporas de 1,5 m de radio alrededor del campestri, que dobla las esquinas. No afecta a autómatas, elementales, muertos vivientes ni plantas. Fallo: el objetivo tiene el estado de incapacitado y su velocidad se reduce a la mitad durante 1 minuto. Repite la tirada al final de cada uno de sus turnos y se libra del efecto si la supera.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "monster-clapperclaw-the-scarecrow",
+  "slug": "clapperclaw-the-scarecrow",
+  "name": {
+    "es": "Pellizco, el espantapájaros",
+    "en": "Clapperclaw the Scarecrow"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Legal neutral",
+    "en": "Lawful Neutral"
+  },
+  "armorClass": 12,
+  "hitPoints": "14 (4d6)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "7,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 14,
+    "dex": 13,
+    "con": 11,
+    "int": 7,
+    "wis": 10,
+    "cha": 10
+  },
+  "skills": {
+    "es": "Sigilo +3, Supervivencia +2",
+    "en": ""
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; asustado, cansancio, envenenado, hechizado, inconsciente, paralizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Naturaleza inusual",
+        "en": "Unusual Nature"
+      },
+      "description": {
+        "es": "Pellizco no necesita respirar, comer, beber ni dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Pinzas",
+        "en": "Claws"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 7 (2d4 + 2) de daño cortante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Relleno",
+        "en": "Stuffing"
+      },
+      "description": {
+        "es": "Pellizco se rellena con paja u otra materia vegetal muerta y recupera 2d4 + 4 puntos de golpe. Luego tira 1d6: con un 1 o un 2 se queda sin relleno y no puede repetir esta acción hasta que pase 8 horas buscando más.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Presencia inquietante (recarga 6)",
+        "en": "Unsettling Presence (Recharge 6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 11, una criatura que Pellizco pueda ver a 4,5 m o menos. Fallo: el objetivo tiene el estado de asustado hasta el final del siguiente turno de Pellizco.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

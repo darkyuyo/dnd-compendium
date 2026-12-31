@@ -1,0 +1,92 @@
+# Señor Bruja | Mister Witch
+Humanoide (elfo, shadar-kai) | M | CG
+10 0 11d8+33 | 9 m
+14 11 16 16 13 14 | Int +5, Sab +3
+hab: Conocimiento Arcano +5, Engaño +4, Percepción +3
+res: necrótico
+eq: reloj de Brujaluz
+sen: visión en la oscuridad 18 m
+id: común, elfo, silvano
+vd: 3
+$ Bruja
+[T]
+Equipo especial | Special Equipment: $$ lleva el reloj de Brujaluz y está sintonizado con él.
+!FEER
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su bastón.
+Bastón | Cane: @c +4 1,5: {1d4+2 contundente} más {1d12 necrótico}.
+!CONJ Int 13 +5 nocomp: A voluntad: *Fire Bolt*, *Invisibility* (después de lanzarlo tira 1d8; con un 3 o un 8 no puede repetirlo hasta el siguiente amanecer), *Message*. Solo puede lanzarlos mientras lleve el reloj de Brujaluz.
+[B]
+!CUERVO
+
+# Señor Luz | Mister Light
+Humanoide (elfo, shadar-kai) | M | CG
+13 3 14d8+14 | 9 m
+10 16 12 12 13 17 | Des +5, Car +5
+hab: Interpretación +5, Juego de Manos +5, Percepción +3
+vul: relámpago
+res: necrótico
+inm: aturdido, cegado, ensordecido, petrificado
+eq: veleta de Brujaluz
+sen: visión en la oscuridad 18 m
+id: común, elfo, silvano
+vd: 3
+$ Luz
+[T]
+Equipo especial | Special Equipment: $$ lleva la veleta de Brujaluz y está sintonizado con ella. En sus manos es un arma sutil.
+!FEER
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con la veleta de Brujaluz.
+Veleta de Brujaluz | Witchlight Vane: @c +5 1,5: {1d6+3 contundente} más {1d8 radiante}.
+!CONJ Car 13 +5 nocomp: A voluntad: *Dancing Lights*, *Polymorph* (después de lanzarlo tira 1d8; con un 3 o un 8 no puede repetirlo hasta el siguiente amanecer), *Ray of Frost*. Solo puede lanzarlos mientras lleve la veleta.
+[B]
+!CUERVO
+
+# Peón de Brujaluz | Witchlight Hand
+Humanoide | MS | ANY
+12 2 2d8 | 9 m
+10 14 11 12 13 12
+hab: Juego de Manos +6
+id: común y otro cualquiera
+vd: 1/8
+$ el peón
+[T]
+Tamaño | Size: Un peón Pequeño tiene 7 (2d6) puntos de golpe en lugar de 9 (2d8).
+Pericia secreta | Secret Skill: $$ tiene una habilidad adicional de esta lista: Acrobacias +6, Atletismo +4, Conocimiento Arcano +5, Interpretación +5, Medicina +5 o Trato con Animales +5.
+[A]
+Daga | Dagger: @x +4 1,5 6/18: {1d4+2 perforante}.
+!CONJ Car 11: A voluntad: *Dancing Lights*, *Message*, *Prestidigitation*
+Polvo de pixie (1/día) | Pixie Dust (1/Day): $$ espolvorea una pizca de polvo de pixie sobre sí o sobre otra criatura que pueda ver a 1,5 m o menos. La criatura obtiene una velocidad volando de 9 m durante 1 minuto. Si sigue en el aire cuando termina el efecto, baja al suelo sin sufrir daño y cae de pie.
+
+# Retoño de ent | Treant Sapling
+Planta | L | CG
+14 -1 6d10+12 | 9 m
+17 8 15 12 12 10
+vul: fuego
+res: contundente, perforante
+id: común, druídico, elfo, silvano
+vd: 2
+$ el retoño
+[T]
+Apariencia falsa | False Appearance: Si $ está quieto al empezar el combate, tiene ventaja en su tirada de iniciativa. Quien no lo haya visto moverse ni actuar debe superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que está vivo.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques de golpe.
+Golpe | Slam: @c +5 1,5: {1d10+3 contundente}.
+Piedra | Rock: @d +5 6/18: {2d10+3 contundente}.
+Animar árboles (1/día) | Animate Trees (1/Day): $$ anima uno o dos árboles que pueda ver a 18 m o menos. Usan el perfil del árbol despertado, pero no pueden hablar. Siguen animados durante 1 día, hasta que $ muera, hasta que se alejen más de 36 m o hasta que $ les devuelva su estado normal con una acción adicional. Entonces echan raíces si pueden.
+
+# Calderina | Kettlesteam the Kenku
+Humanoide (kenku, brujo) | M | CN
+13 3 5d8 | 9 m
+10 16 10 11 10 16 | Sab +2, Car +5
+hab: Conocimiento Arcano +2, Engaño +5, Investigación +2, Percepción +2, Persuasión +5, Sigilo +5
+id: entiende aurano y común, pero solo habla mediante su atributo Imitación
+vd: 1
+$ Calderina
+[T]
+Imitación | Mimicry: $$ puede imitar cualquier sonido que haya oído, incluidas las voces. Una criatura que oiga la imitación reconoce el engaño si supera una prueba de Sabiduría (Perspicacia) con CD 13.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su daga.
+Daga | Dagger: @x +5 1,5 6/18: {1d4+3 perforante}.
+!CONJ Car 13: A voluntad: *Friends*, *Disguise Self*, *Minor Illusion*, *Mage Hand* // 1/día cada uno: *Faerie Fire*, *Speak with Animals*, *Bestow Curse*
+Sueño crepuscular (2/día) | Twilight Sleep (2/Day): @s Con 13, una criatura que $ pueda ver a 3 m o menos. Fallo: el objetivo tiene el estado de inconsciente durante 1 minuto, o hasta que reciba daño o alguien use una acción para despertarlo.

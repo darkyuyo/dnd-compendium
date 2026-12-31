@@ -2308,5 +2308,71 @@
       "en": ""
     },
     "source": "lorwyn"
+  },
+  {
+    "id": "bg-extraviado-feerico",
+    "slug": "extraviado-feerico",
+    "name": {
+      "es": "Extraviado feérico",
+      "en": "Feylost"
+    },
+    "abilityScores": {
+      "es": "A tu elección: aumenta una en 2 y otra en 1, o tres en 1",
+      "en": "Your choice: increase one by 2 and another by 1, or three by 1"
+    },
+    "feat": {
+      "es": "Una dote de origen a tu elección",
+      "en": "An Origin feat of your choice"
+    },
+    "skillProficiencies": {
+      "es": "Engaño y Supervivencia",
+      "en": "Deception and Survival"
+    },
+    "toolProficiencies": {
+      "es": "Un tipo de instrumento musical",
+      "en": "One kind of Musical Instrument"
+    },
+    "equipment": {
+      "es": "Un instrumento musical a tu elección, ropas de viaje, tres bagatelas de los Parajes Feéricos y una bolsa con 8 po",
+      "en": "A Musical Instrument of your choice, Traveler's Clothes, three Feywild trinkets, and a pouch with 8 GP"
+    },
+    "description": {
+      "es": "Desapareciste de tu mundo siendo muy pequeño y creciste en los Parajes Feéricos. Volviste, pero algo en ti había cambiado, y los recuerdos se borran un poco más cada día.\n\nIdioma. Aprendes elfo, gnomo, goblin o silvano.\n\nMarca feérica (1d8): 1, ojos iridiscentes; 2, olor dulce, como a miel; 3, bigotes de gato; 4, orejas cubiertas de pelo suave; 5, piel que brilla a la luz de la luna; 6, las flores se abren o se marchitan en tu presencia; 7, cabello de enredaderas que recupera su largo 1 hora después de cortarlo; 8, cola de animal.\n\nVisitante feérico. Durante un descanso largo, si el DM quiere, un espíritu inofensivo puede visitarte en sueños y darte consejos, mensajes o pistas falsas.\n\nConexión con los Parajes Feéricos. Las criaturas feéricas amistosas te consideran de los suyos y suelen ayudarte si te pierdes o lo necesitas en su plano.",
+      "en": ""
+    },
+    "source": "witchlight"
+  },
+  {
+    "id": "bg-peon-de-brujaluz",
+    "slug": "peon-de-brujaluz",
+    "name": {
+      "es": "Peón de Brujaluz",
+      "en": "Witchlight Hand"
+    },
+    "abilityScores": {
+      "es": "A tu elección: aumenta una en 2 y otra en 1, o tres en 1",
+      "en": "Your choice: increase one by 2 and another by 1, or three by 1"
+    },
+    "feat": {
+      "es": "Una dote de origen a tu elección",
+      "en": "An Origin feat of your choice"
+    },
+    "skillProficiencies": {
+      "es": "Interpretación y Juego de manos",
+      "en": "Performance and Sleight of Hand"
+    },
+    "toolProficiencies": {
+      "es": "Útiles para disfrazarse o un tipo de instrumento musical",
+      "en": "Disguise Kit or one kind of Musical Instrument"
+    },
+    "equipment": {
+      "es": "Útiles para disfrazarse o un instrumento musical a tu elección, una baraja de cartas, un uniforme o disfraz de la feria, una bagatela de los Parajes Feéricos y una bolsa con 8 po",
+      "en": "A Disguise Kit or a Musical Instrument of your choice, a deck of cards, a carnival uniform or costume, one Feywild trinket, and a pouch with 8 GP"
+    },
+    "description": {
+      "es": "Llegaste de joven a la feria Brujaluz y te ganaste un sitio entre quienes trabajan entre bastidores. Has pasado por muchos mundos, pero apenas los conoces, y la rutina empieza a pesarte.\n\nIdioma. Aprendes uno a tu elección.\n\nCompañero de la feria (1d8): 1, un peón viejo y cascarrabias; 2, un peón joven e impresionable; 3, un artista; 4, un artista retirado; 5, un entrenador de animales; 6, un perro intermitente viejo; 7, un duende alegre; 8, una lucecita voladora e inofensiva. Te ayuda en la feria, pero no sale de ella por su voluntad.\n\nIntegrante de la feria. Tienes comida y alojamiento modestos gratis en la feria, y puedes disfrutar de sus atracciones sin pagar si no molestas.",
+      "en": ""
+    },
+    "source": "witchlight"
   }
 ]

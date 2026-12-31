@@ -1,0 +1,189 @@
+# Agdon Bufandón | Agdon Longscarf
+Feérico (liebrén) | M | CE
+19 5 8d8 | 10,5 m, o 21 m mientras lleve su bufanda
+11 20 11 11 14 16 | Des +7, Sab +4
+hab: Acrobacias +7, Juego de Manos +7, Percepción +6, Sigilo +7
+eq: cuero tachonado, escudo, hierro candente, daga, bufanda
+id: común, silvano
+vd: 2
+$ Agdon
+[T]
+!EVA
+!SALTO
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su hierro candente o su daga.
+Hierro candente | Branding Iron: @c +7 1,5: {3d6 fuego}, y el objetivo queda marcado mágicamente. Agdon es invisible para las criaturas marcadas así. La marca desaparece tras 24 horas o si se quita con un conjuro que levante una maldición.
+Daga | Dagger: @x +7 1,5 6/18: {1d4+5 perforante}.
+[B]
+Dedos veloces | Fleet Fingers: $$ elige a una criatura que pueda ver a 1,5 m o menos y hace una prueba de Destreza (Juego de Manos) con una CD igual a 1 más la Percepción pasiva del objetivo. Si la supera, le roba sin que se dé cuenta un objeto de 0,5 kg o menos que no tenga en las manos.
+[R]
+!ESQ
+
+# Pellizco, el espantapájaros | Clapperclaw the Scarecrow
+Autómata | S | LN
+12 1 4d6 | 7,5 m
+14 13 11 7 10 10
+hab: Sigilo +3, Supervivencia +2
+vul: fuego
+inm: veneno; asustado, cansancio, envenenado, hechizado, inconsciente, paralizado
+sen: visión en la oscuridad 18 m
+id: común, silvano
+vd: 1/2
+$ Pellizco
+[T]
+Naturaleza inusual | Unusual Nature: $$ no necesita respirar, comer, beber ni dormir.
+[A]
+Pinzas | Claws: @c +5 1,5: {2d4+2 cortante}.
+Relleno | Stuffing: $$ se rellena con paja u otra materia vegetal muerta y recupera 2d4 + 4 puntos de golpe. Luego tira 1d6: con un 1 o un 2 se queda sin relleno y no puede repetir esta acción hasta que pase 8 horas buscando más.
+[B]
+Presencia inquietante (recarga 6) | Unsettling Presence (Recharge 6): @s Sab 11, una criatura que $ pueda ver a 4,5 m o menos. Fallo: el objetivo tiene el estado de asustado hasta el final del siguiente turno de $.
+
+# Bavlorna Briznamarchita | Bavlorna Blightstraw
+Feérico (saga) | M | NE
+15 0 13d8+52 | 9 m, nadar 9 m
+22 11 18 16 12 15 | Con +7, Int +6, Sab +4, Car +5
+hab: Conocimiento Arcano +9, Engaño +5, Percepción +4, Sigilo +3
+sen: visión verdadera 18 m
+id: común, elfo, silvano
+vd: 7
+$ Bavlorna
+[T]
+Alergia al sentido antihorario | Widdershins Allergy: Si una criatura a 3 m o menos de $ gasta al menos 3 m de movimiento en correr en sentido contrario a las agujas del reloj, $ sufre un ataque de estornudos y no puede lanzar conjuros hasta el final de su siguiente turno. Además, expulsa a cualquier criatura que haya engullido, que cae derribada en un espacio sin ocupar a 1,5 m o menos de ella.
+!ANF
+Don de la inmortalidad | Boon of Immortality: $$ es inmune a cualquier efecto que la haga envejecer y no puede morir de vieja.
+[A]
+Ataque múltiple | Multiattack: $$ realiza un ataque de mordisco y otro de rayo marchitador.
+Mordisco | Bite: @c +9 1,5: {2d6+6 perforante}, y si el objetivo es una criatura Mediana o más pequeña tendrá el estado de agarrada (CD 16 para escapar). Hasta que termine el agarre también tendrá el estado de apresada, y $ no puede morder a otro objetivo.
+Rayo marchitador | Withering Ray: Tirada de ataque de conjuro a distancia: +6, alcance 18 m. Acierto: {4d6+3 necrótico}.
+Crear lornitas (recarga 5–6) | Create Lornlings (Recharge 5–6): $$ crea una o dos copias de sí misma de 30 cm, llamadas lornitas, que usan el perfil del velocista. Cada una aparece en un espacio sin ocupar a 1,5 m o menos, obedece sus órdenes y actúa justo después de ella. Dura 1 hora, hasta que muera la lornita o $, o hasta que $ la haga desaparecer con una acción. No puede tener más de ocho a la vez.
+!CONJ Int 14 nomat: A voluntad: *Detect Magic* // 2/día cada uno: *Create Food and Water*, *Remove Curse*, *Polymorph* // 1/día: *Plane Shift* (solo ella)
+[B]
+Engullir | Swallow: $$ engulle a una criatura Pequeña o Diminuta a la que esté agarrando, y el agarre termina. La criatura engullida tiene los estados de cegada y apresada, tiene cobertura completa contra los ataques y efectos de fuera, y recibe {3d6 ácido} al principio de cada uno de sus turnos. Solo puede tener engullida a una criatura a la vez. // Si el ácido reduce a 0 los puntos de golpe de una lornita engullida, $ obtiene todos sus recuerdos. Si $ muere, la criatura engullida deja de estar apresada y puede salir del cadáver con 1,5 m de movimiento, derribada.
+
+# Caballero bullywug | Bullywug Knight
+Humanoide | M | LG
+18 1 12d8+12 | 9 m, nadar 9 m
+16 12 13 9 11 14 | Con +3, Sab +2
+eq: armadura de placas, guja
+id: bullywug, común
+vd: 3
+$ el caballero
+[T]
+!ANF
+!SAPOS
+!SALTO
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su guja.
+Guja | Glaive: @c +5 3: {1d10+3 cortante}.
+[B]
+Croar encantador (se recarga tras un descanso corto o largo) | Glamorous Croak (Recharges after a Short or Long Rest): @s Sab 12, una criatura que $ pueda ver a 9 m o menos. Fallo: el objetivo tiene el estado de hechizado por $ hasta el final del siguiente turno de $.
+
+# Sangrerreal bullywug | Bullywug Royal
+Humanoide | M | ANY
+15 1 10d8+20 | 9 m, nadar 9 m
+16 12 14 10 11 14 | Fue +5, Des +3
+hab: Atletismo +5, Intimidación +4, Sigilo +3
+eq: armadura de pieles, escudo, lanza
+id: bullywug, común
+vd: 3
+$ el sangrerreal
+[T]
+!ANF
+!SAPOS
+Jinete de sapos | Toad Rider: $$ tiene ventaja en las tiradas de ataque cuerpo a cuerpo mientras monte en un sapo.
+!SALTO
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su lanza.
+Lanza | Spear: @x +5 3 6/18: {1d6+3 perforante}, o {1d8+3 perforante} si la usa a dos manos cuerpo a cuerpo. Si el objetivo es una criatura Mediana o más pequeña, debe superar una tirada de salvación de Fuerza con CD 13 o tendrá el estado de derribada.
+[B]
+Decreto croado (recarga 5–6) | Croaked Decree (Recharge 5–6): $$ proclama algo a voz en grito. Cada aliado que esté a 18 m o menos y pueda oírlo tiene ventaja en la primera tirada de ataque de su siguiente turno.
+
+# Campestri | Campestri
+Planta | T | U
+12 -2 1d4 | 1,5 m
+1 7 10 4 10 8
+hab: Percepción +4
+sen: sentir vibraciones 9 m
+id: entiende común, pero solo habla mediante su atributo Imitación
+vd: 0
+$ el campestri
+[T]
+Imitación | Mimicry: $$ puede imitar cualquier voz o canción que haya oído, con un falsete nasal.
+[A]
+Cabezazo | Head Butt: Tirada de ataque cuerpo a cuerpo: +0, alcance 1,5 m. Acierto: 1 de daño contundente.
+Esporas (1/día) | Spores (1/Day): @s Sab 10, todas las criaturas en una nube de esporas de 1,5 m de radio alrededor de $, que dobla las esquinas. No afecta a autómatas, elementales, muertos vivientes ni plantas. Fallo: el objetivo tiene el estado de incapacitado y su velocidad se reduce a la mitad durante 1 minuto. Repite la tirada al final de cada uno de sus turnos y se libra del efecto si la supera.
+
+# Enjambre de campestris | Swarm of Campestris
+Enjambre Mediano de plantas Diminutas | M | U
+12 -2 6d8 | 1,5 m
+3 7 10 4 10 8
+hab: Percepción +4
+res: contundente, cortante, perforante
+inm: agarrado, apresado, aturdido, derribado, hechizado, paralizado, petrificado
+sen: sentir vibraciones 9 m
+id: entiende común, pero solo habla mediante su atributo Imitación
+vd: 1
+$ el enjambre
+[T]
+!ENJ
+Imitación | Mimicry: Cada campestri del enjambre puede imitar cualquier voz o canción que haya oído, con un falsete nasal.
+[A]
+Cabezazos | Head Butts: @c +0 1,5: {4d4 contundente}, o {2d4 contundente} si al enjambre le queda la mitad de sus puntos de golpe o menos.
+Esporas (1/día) | Spores (1/Day): @s Sab 10, todas las criaturas en una nube de esporas de 6 m de radio alrededor de $, que dobla las esquinas. No afecta a autómatas, elementales, muertos vivientes ni plantas. Fallo: el objetivo tiene el estado de incapacitado y su velocidad se reduce a la mitad durante 1 minuto. Repite la tirada al final de cada uno de sus turnos y se libra del efecto si la supera.
+
+# Caracol gigante | Giant Snail
+Bestia | L | U
+11 -4 4d10 | 3 m, trepar 3 m
+15 3 11 3 10 3
+sen: visión en la oscuridad 18 m
+vd: 1/4
+$ el caracol
+[T]
+Ósmosis salina | Salt Osmosis: Si $ empieza su turno en contacto con 0,5 kg de sal o más, recibe {1d4 necrótico}. Rociarlo con 0,5 kg de sal requiere una acción: recibe {1d4 necrótico} en el momento y otra vez al principio de su siguiente turno, tras lo cual la sal se limpia. No le afecta si está dentro de su caparazón.
+[A]
+Golpe | Slam: @c +4 1,5: {1d6+2 contundente}.
+Defensa con caparazón | Shell Defense: $$ se mete en su caparazón y suma +4 a su CA hasta que salga. Puede salir como acción adicional.
+
+# Libélula gigante | Giant Dragonfly
+Bestia | L | U
+16 4 4d10 | 3 m, volar 18 m
+15 18 11 3 10 3
+vd: 1/2
+$ la libélula
+[T]
+Zumbido | Droning: Cuando bate las alas, $ hace un ruido que se oye a 36 m.
+[A]
+Mordisco | Bite: @c +6 1,5: {1d4+4 perforante}.
+[R]
+!ESQ
+
+# Bandido liebrén | Harengon Brigand
+Humanoide (liebrén) | M | ANY
+14 3 2d8 | 9 m
+14 17 11 10 11 10 | Des +5
+hab: Acrobacias +5, Percepción +4
+eq: armadura de cuero, garrote, honda
+id: común, silvano
+vd: 1/8
+$ el bandido
+[T]
+!MANADA
+!SALTO
+[A]
+Garrote | Club: @c +4 1,5: {1d4+2 contundente}.
+Honda | Sling: @d +5 9/36: {1d4+3 contundente}.
+
+# Francotirador liebrén | Harengon Sniper
+Humanoide (liebrén) | M | ANY
+14 3 2d8 | 9 m
+10 17 11 10 13 10 | Des +5
+hab: Atletismo +2, Percepción +5, Sigilo +5
+eq: armadura de cuero, garrote, ballesta ligera
+id: común, silvano
+vd: 1/4
+$ el francotirador
+[T]
+!SALTO
+[A]
+Garrote | Club: @c +2 1,5: {1d4 contundente}.
+Ballesta ligera | Light Crossbow: @d +5 96: {1d8+3 perforante}. El objetivo solo se beneficia de la cobertura si es completa. // Acierte o falle, $ puede realizar la acción de esconderse justo después del ataque.

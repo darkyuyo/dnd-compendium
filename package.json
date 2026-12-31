@@ -18,6 +18,7 @@
     "fill:i18n": "tsx scripts/fill-missing-translations.ts",
     "content:validate": "tsx scripts/curate-from-raw.ts validate-all",
     "migrate:supabase": "tsx scripts/migrate-to-supabase.ts",
+    "adventures:publish": "tsx scripts/adventures/publish.ts",
     "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {

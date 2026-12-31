@@ -1,0 +1,95 @@
+{
+  "id": "monster-harengon-sniper",
+  "slug": "harengon-sniper",
+  "name": {
+    "es": "Francotirador liebrén",
+    "en": "Harengon Sniper"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (liebrén)",
+    "en": "Humanoid (Harengon)"
+  },
+  "alignment": {
+    "es": "Cualquier alineamiento",
+    "en": "Any Alignment"
+  },
+  "armorClass": 14,
+  "hitPoints": "9 (2d8)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 17,
+    "con": 11,
+    "int": 10,
+    "wis": 13,
+    "cha": 10
+  },
+  "savingThrows": {
+    "es": "Des +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +2, Percepción +5, Sigilo +5",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero, garrote, ballesta ligera",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 15",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Saltar sin carrera",
+        "en": "Standing Leap"
+      },
+      "description": {
+        "es": "El francotirador puede saltar hasta 6 m de longitud o 3 m de altura, con o sin carrerilla.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Garrote",
+        "en": "Club"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 2 (1d4) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Ballesta ligera",
+        "en": "Light Crossbow"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 96 m. Acierto: 7 (1d8 + 3) de daño perforante. El objetivo solo se beneficia de la cobertura si es completa.\nAcierte o falle, el francotirador puede realizar la acción de esconderse justo después del ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

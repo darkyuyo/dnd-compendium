@@ -9,6 +9,8 @@ import { DiceBar, DiceColors } from "@/components/table/DiceBar";
 import { DiceStage } from "@/components/table/DiceStage";
 import { Button, Icon, IconButton, Segmented, TOKEN_COLOR } from "@/components/table/controls";
 import { TablePanel, type Placement, type PanelTab } from "@/components/table/TablePanel";
+import { MonsterSheet } from "@/components/table/MonsterSheet";
+import type { NpcRequest } from "@/components/table/adventure/AdventureTab";
 import { TokenCard } from "@/components/table/TokenCard";
 import {
   TableBoard,
@@ -29,6 +31,7 @@ import {
   type DrawShape,
   type Drawing,
 } from "@/lib/tableDrawing";
+import type { AdventureOption } from "@/lib/adventureTypes";
 import type { FogZone } from "@/lib/mapTypes";
 import type { CombatAction } from "@/lib/tableCombat";
 import { signed, type DiceColor, type DieSides } from "@/lib/tableDice";
@@ -36,7 +39,16 @@ import { DM_KEY, countOnline, liveName } from "@/lib/tableLive";
 import type { SceneGrid, TableView } from "@/lib/tableTypes";
 
 type Option = { id: string; name: string };
-type Props = { initial: TableView; maps: Option[]; characters: CharacterOption[] };
+type Props = {
+  initial: TableView;
+  maps: Option[];
+  characters: CharacterOption[];
+  /** Books this DM may attach to the table. */
+  adventures: AdventureOption[];
+};
+
+/** People who are only once on the map. */
+const isUnique = ({ body }: Placement) => "characterId" in body || "npcId" in body;
 
 /** What dragging or clicking on the board does now. Drafts belong to one scene. */
 type Mode =
@@ -60,16 +72,21 @@ const BOARD_TOOL: Record<Mode["kind"], BoardTool> = {
 const floating =
   "absolute z-50 rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-lg";
 
-export function TableClient({ initial, maps, characters }: Props) {
+export function TableClient({ initial, maps, characters, adventures }: Props) {
   const t = useTranslations("tables");
   const router = useRouter();
-  const { view, live, gone, refresh, online, pings, sendPing } = useTableSync(initial);
+  const { view, live, gone, refresh, openScene, online, pings, sendPing } = useTableSync(initial);
   const [storedMode, setMode] = useState<Mode>(MOVE);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [inviteNote, setInviteNote] = useState("");
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [tab, setTab] = useState<PanelTab>("players");
+  const [tab, setTab] = useState<PanelTab>(initial.adventure ? "adventure" : "players");
+  /** Creature being dragged from the panel to the map. */
+  const [dragged, setDragged] = useState<Placement | null>(null);
+  /** Monster whose stat block is open. */
+  const [sheet, setSheet] = useState<string | null>(null);
+  const [npcRequest, setNpcRequest] = useState<NpcRequest | null>(null);
   /** null: open on wide screens, closed on phones. */
   const [panelOpen, setPanelOpen] = useState<boolean | null>(null);
   const [pen, setPen] = useState<{ shape: DrawShape | "erase"; color: DrawColor; fixed: boolean }>({
@@ -102,6 +119,8 @@ export function TableClient({ initial, maps, characters }: Props) {
 
   const isDm = view.role === "dm";
   const { scene, combat } = view;
+  /** The DM is looking at a map that players can't see. */
+  const preparing = isDm && scene !== null && scene.id !== view.activeSceneId;
   const me = view.members.find((m) => m.isMe);
   const api = `/api/tables/${view.id}`;
   // A draft for a map that is no longer on screen is dropped.
@@ -169,6 +188,13 @@ export function TableClient({ initial, maps, characters }: Props) {
       const rest = subtractFogRect(mode.zones, zone, () => crypto.randomUUID());
       setMode({ ...mode, zones: mode.brush === "hide" ? [...rest, zone] : rest });
     }
+  }
+
+  /** Look at a map without showing it; null goes back to the one players see. */
+  function showScene(sceneId: string | null) {
+    setSelectedId(null);
+    setMode(MOVE);
+    void openScene(sceneId);
   }
 
   async function draw(drawing: Drawing) {
@@ -313,7 +339,7 @@ export function TableClient({ initial, maps, characters }: Props) {
           <span className="max-sm:sr-only">{statusText}</span>
         </span>
         <span className="ml-auto flex shrink-0 items-center gap-2">
-          {isDm && scene ? (
+          {isDm && scene && !preparing ? (
             <Button
               icon="swords"
               disabled={busy}
@@ -352,7 +378,8 @@ export function TableClient({ initial, maps, characters }: Props) {
                   mode.kind === "draw" && pen.shape === "erase" ? "erase" : BOARD_TOOL[mode.kind]
                 }
                 snapRect={mode.kind === "fog"}
-                ghost={mode.kind === "place" ? mode.token.preview : null}
+                ghost={(dragged ?? (mode.kind === "place" ? mode.token : null))?.preview ?? null}
+                dropping={dragged !== null}
                 drawings={view.drawings}
                 unsaved={unsaved.filter((x) => x.sceneId === scene.id).map((x) => x.drawing)}
                 brush={{ shape: pen.shape === "erase" ? "pen" : pen.shape, color: pen.color }}
@@ -370,14 +397,14 @@ export function TableClient({ initial, maps, characters }: Props) {
                 onMoveToken={moveToken}
                 onRect={onRect}
                 onPlace={(cell) => {
-                  if (mode.kind !== "place") return;
-                  const { body } = mode.token;
-                  void run(() => send("POST", `${api}/tokens`, { ...body, ...cell })).then(
-                    (done) => {
-                      // A character can only be placed once.
-                      if (done && "characterId" in body) setMode(MOVE);
-                    },
-                  );
+                  const token = dragged ?? (mode.kind === "place" ? mode.token : null);
+                  if (!token) return;
+                  setDragged(null);
+                  void run(() =>
+                    send("POST", `${api}/tokens?scene=${scene.id}`, { ...token.body, ...cell }),
+                  ).then((done) => {
+                    if (done && isUnique(token)) setMode(MOVE);
+                  });
                 }}
               />
             ) : (
@@ -412,6 +439,7 @@ export function TableClient({ initial, maps, characters }: Props) {
                 <IconButton
                   icon="draw"
                   label={t("toolDraw")}
+                  disabled={preparing}
                   active={mode.kind === "draw"}
                   onClick={() => {
                     setSelectedId(null);
@@ -431,7 +459,7 @@ export function TableClient({ initial, maps, characters }: Props) {
                   icon="ping"
                   label={live ? t("toolPing") : t("pingOffline")}
                   active={mode.kind === "ping"}
-                  disabled={!live}
+                  disabled={!live || preparing}
                   onClick={() => {
                     setSelectedId(null);
                     setMode({ kind: "ping", sceneId: scene.id });
@@ -473,6 +501,29 @@ export function TableClient({ initial, maps, characters }: Props) {
                 combat ? "md:pr-72" : ""
               }`}
             >
+              {preparing ? (
+                <div
+                  role="status"
+                  className="pointer-events-auto flex max-w-2xl flex-wrap items-center justify-center gap-2 rounded-xl border-2 border-[var(--gold)] bg-[var(--surface)] p-2 text-sm shadow-lg"
+                >
+                  <span>{t("preparing", { name: scene.name })}</span>
+                  <Button
+                    tone="on"
+                    icon="eye"
+                    disabled={busy}
+                    onClick={() =>
+                      void run(() => send("PATCH", api, { activeSceneId: scene.id })).then(
+                        (done) => done && showScene(null),
+                      )
+                    }
+                  >
+                    {t("showToPlayers")}
+                  </Button>
+                  {view.activeSceneId ? (
+                    <Button onClick={() => showScene(null)}>{t("backToActive")}</Button>
+                  ) : null}
+                </div>
+              ) : null}
               {mode.kind !== "move" ? (
                 <div className="pointer-events-auto max-w-2xl space-y-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-2 shadow-lg">
                   <div className="flex flex-wrap items-center justify-center gap-2">
@@ -626,12 +677,12 @@ export function TableClient({ initial, maps, characters }: Props) {
                     {mode.kind === "place" ? (
                       <>
                         <p className="text-sm">
-                          {t("characterId" in mode.token.body ? "placeOneHint" : "placeHint", {
+                          {t(isUnique(mode.token) ? "placeOneHint" : "placeHint", {
                             name: mode.token.preview.name,
                           })}
                         </p>
                         <Button tone="on" onClick={() => setMode(MOVE)}>
-                          {"characterId" in mode.token.body ? t("cancel") : t("done")}
+                          {isUnique(mode.token) ? t("cancel") : t("done")}
                         </Button>
                       </>
                     ) : null}
@@ -715,6 +766,16 @@ export function TableClient({ initial, maps, characters }: Props) {
                   )
                 }
                 onDelete={() => run(() => send("DELETE", `${api}/tokens/${selected.id}`))}
+                onSheet={setSheet}
+                onBiography={
+                  view.adventure
+                    ? (npcId) => {
+                        setNpcRequest({ npcId });
+                        setTab("adventure");
+                        setPanelOpen(true);
+                      }
+                    : undefined
+                }
               />
             ) : null}
 
@@ -807,6 +868,11 @@ export function TableClient({ initial, maps, characters }: Props) {
           rolls={shownRolls}
           maps={maps}
           characters={characters}
+          adventures={adventures}
+          npcRequest={npcRequest}
+          onDrag={setDragged}
+          onSheet={setSheet}
+          onOpenScene={showScene}
           busy={busy}
           run={run}
           tab={tab}
@@ -826,6 +892,7 @@ export function TableClient({ initial, maps, characters }: Props) {
           }}
         />
       </div>
+      {sheet ? <MonsterSheet key={sheet} slug={sheet} onClose={() => setSheet(null)} /> : null}
     </div>
   );
 }

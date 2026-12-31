@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type { z } from "zod";
+import { canUseAdventures } from "@/lib/adventures";
 import type { UserRecord } from "@/lib/db";
 import { getSessionUser } from "@/lib/session";
 import { isSupabaseConfigured } from "@/lib/supabase";
@@ -48,6 +49,15 @@ export function handleTable(
     if (who === "dm" && !isDm) throw new TableError(403, "Solo el DM puede hacer esto.");
     return fn({ user, table, isDm, memberId: member?.id ?? null });
   });
+}
+
+/** The table's adventure book, if this DM may use it. */
+export function requireAdventure(table: TableRow, user: Pick<UserRecord, "email">): string {
+  if (!canUseAdventures(user)) {
+    throw new TableError(403, "Tu cuenta no puede usar libros de aventuras.");
+  }
+  if (!table.adventure_slug) throw new TableError(404, "Esta mesa no tiene libro de aventuras.");
+  return table.adventure_slug;
 }
 
 export async function readBody<T>(request: Request, schema: z.ZodType<T>): Promise<T> {

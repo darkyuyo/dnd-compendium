@@ -292,8 +292,12 @@ body {
   --border: #44352a;
   --border-strong: #655040;
   --accent: #a83625;
+  /* Titles and bold text: must be readable on the dark surface. */
+  --accent-strong: #f0cf8e;
+  --accent-soft: #43221a;
   --accent-fg: #fff8f0;
   --gold: #d9ab57;
+  --gold-soft: #32271f;
   background: var(--bg);
   color: var(--foreground);
   color-scheme: dark;

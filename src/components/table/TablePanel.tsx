@@ -12,17 +12,19 @@ import {
   TOKEN_COLOR,
   type IconName,
 } from "@/components/table/controls";
+import { AdventureTab, type NpcRequest } from "@/components/table/adventure/AdventureTab";
 import { AddToken, type Placement } from "@/components/table/AddToken";
 import { CharacterList } from "@/components/table/CharacterList";
 import { RollLog } from "@/components/table/RollLog";
 import { HpText } from "@/components/table/HpEditor";
 import type { CharacterOption } from "@/components/table/types";
+import type { AdventureOption } from "@/lib/adventureTypes";
 import { DM_KEY } from "@/lib/tableLive";
 import type { RollView } from "@/lib/tableDice";
 import type { TableView, TokenView } from "@/lib/tableTypes";
 
 export type { Placement };
-export type PanelTab = "players" | "maps" | "tokens" | "rolls";
+export type PanelTab = "adventure" | "players" | "maps" | "tokens" | "rolls";
 
 type Option = { id: string; name: string };
 type Props = {
@@ -34,6 +36,9 @@ type Props = {
   /** Rolls whose dice have stopped. */
   rolls: RollView[];
   maps: Option[];
+  /** Books this DM may attach to the table. */
+  adventures: AdventureOption[];
+  npcRequest: NpcRequest | null;
   characters: CharacterOption[];
   busy: boolean;
   run: (action: () => Promise<unknown>) => Promise<boolean>;
@@ -42,6 +47,10 @@ type Props = {
   onLeave: () => void;
   onShowToken: (token: TokenView) => void;
   onPlace: (token: Placement) => void;
+  onDrag: (token: Placement | null) => void;
+  onSheet: (monsterSlug: string) => void;
+  /** Look at a map without showing it to the players; null for the one they see. */
+  onOpenScene: (sceneId: string | null) => void;
 };
 
 const field = "h-10 w-full rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 text-sm";
@@ -53,7 +62,12 @@ export function TablePanel(props: Props) {
   const { className, view, tab, onTab } = props;
   const t = useTranslations("tables");
   const isDm = view.role === "dm";
+  const reading = tab === "adventure" && view.adventure !== null;
+  // Kept once opened, so the DM comes back to the page they were reading.
+  const [opened, setOpened] = useState(reading);
+  if (reading && !opened) setOpened(true);
   const tabs: { id: PanelTab; icon: IconName; label: string }[] = [
+    ...(view.adventure ? ([{ id: "adventure", icon: "book", label: t("adventure") }] as const) : []),
     { id: "players", icon: "players", label: t("players") },
     ...(isDm
       ? ([
@@ -66,7 +80,9 @@ export function TablePanel(props: Props) {
 
   return (
     <aside
-      className={`${className} flex-col border-[var(--border)] bg-[var(--surface)] max-md:absolute max-md:inset-x-0 max-md:bottom-0 max-md:z-[60] max-md:h-[60%] max-md:rounded-t-2xl max-md:border-t md:w-80 md:border-l`}
+      className={`${className} flex-col border-[var(--border)] bg-[var(--surface)] max-md:absolute max-md:inset-x-0 max-md:bottom-0 max-md:z-[60] max-md:h-[60%] max-md:rounded-t-2xl max-md:border-t md:border-l ${
+        reading ? "md:w-[30rem] md:max-w-[45vw]" : "md:w-80"
+      }`}
     >
       <div role="tablist" className="flex border-b border-[var(--border)]">
         {tabs.map((x) => (
@@ -88,6 +104,22 @@ export function TablePanel(props: Props) {
         ))}
       </div>
       <div className="flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto p-4">
+        {opened && view.adventure ? (
+          <div className={reading ? "contents" : "hidden"}>
+            <AdventureTab
+              key={view.adventure}
+              tableId={view.id}
+              busy={props.busy}
+              hasScene={view.scene !== null}
+              request={props.npcRequest}
+              run={props.run}
+              onPlace={props.onPlace}
+              onDrag={props.onDrag}
+              onSheet={props.onSheet}
+              onOpenScene={props.onOpenScene}
+            />
+          </div>
+        ) : null}
         {tab === "players" ? <Players {...props} /> : null}
         {isDm && tab === "maps" ? <Maps {...props} /> : null}
         {isDm && tab === "tokens" ? <Tokens {...props} /> : null}
@@ -114,7 +146,7 @@ function OnlineDot({ online }: { online: boolean | undefined }) {
   );
 }
 
-function Players({ view, online, characters, busy, run, onLeave }: Props) {
+function Players({ view, online, characters, adventures, busy, run, onLeave }: Props) {
   const t = useTranslations("tables");
   const isDm = view.role === "dm";
   const api = `/api/tables/${view.id}`;
@@ -185,6 +217,27 @@ function Players({ view, online, characters, busy, run, onLeave }: Props) {
         </section>
       ) : null}
 
+      {isDm && (adventures.length > 0 || view.adventure) ? (
+        <label className="block space-y-2">
+          <span className={heading}>{t("adventure")}</span>
+          <select
+            value={view.adventure ?? ""}
+            disabled={busy}
+            onChange={(e) =>
+              void run(() => send("PATCH", api, { adventure: e.target.value || null }))
+            }
+            className={field}
+          >
+            <option value="">{t("noAdventure")}</option>
+            {adventures.map((a) => (
+              <option key={a.slug} value={a.slug}>
+                {a.name}
+              </option>
+            ))}
+          </select>
+        </label>
+      ) : null}
+
       <Button tone="danger" disabled={busy} onClick={onLeave} className="mt-auto w-full">
         {isDm ? t("closeTable") : t("leave")}
       </Button>
@@ -192,7 +245,7 @@ function Players({ view, online, characters, busy, run, onLeave }: Props) {
   );
 }
 
-function Maps({ view, maps, busy, run }: Props) {
+function Maps({ view, maps, busy, run, onOpenScene }: Props) {
   const t = useTranslations("tables");
   const [adding, setAdding] = useState(false);
   const api = `/api/tables/${view.id}`;
@@ -210,12 +263,13 @@ function Maps({ view, maps, busy, run }: Props) {
           <h2 className={heading}>{t("maps")}</h2>
           <ul className="space-y-1.5">
             {view.scenes.map((s) => {
-              const current = s.id === view.scene?.id;
+              const open = s.id === view.scene?.id;
+              const current = s.id === view.activeSceneId;
               return (
                 <li
                   key={s.id}
                   className={`flex items-center gap-2 rounded-lg border p-2 ${
-                    current ? "border-[var(--gold)]" : "border-[var(--border)]"
+                    open ? "border-[var(--gold)]" : "border-[var(--border)]"
                   }`}
                 >
                   <span className="min-w-0 flex-1 leading-tight">
@@ -224,10 +278,22 @@ function Maps({ view, maps, busy, run }: Props) {
                       <span className="text-xs text-[var(--gold)]">{t("showing")}</span>
                     ) : null}
                   </span>
+                  {!open ? (
+                    <IconButton
+                      icon="eye"
+                      label={`${t("openForDm")}: ${s.name}`}
+                      className="h-9 w-9"
+                      onClick={() => onOpenScene(current ? null : s.id)}
+                    />
+                  ) : null}
                   {!current ? (
                     <Button
                       disabled={busy}
-                      onClick={() => run(() => send("PATCH", api, { activeSceneId: s.id }))}
+                      onClick={() =>
+                        void run(() => send("PATCH", api, { activeSceneId: s.id })).then(
+                          (done) => done && onOpenScene(null),
+                        )
+                      }
                     >
                       {t("show")}
                     </Button>

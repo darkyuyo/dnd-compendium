@@ -1,0 +1,111 @@
+{
+  "id": "monster-treant-sapling",
+  "slug": "treant-sapling",
+  "name": {
+    "es": "Retoño de ent",
+    "en": "Treant Sapling"
+  },
+  "size": {
+    "es": "Grande",
+    "en": "Large"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Caótico bueno",
+    "en": "Chaotic Good"
+  },
+  "armorClass": 14,
+  "hitPoints": "45 (6d10 + 12)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 17,
+    "dex": 8,
+    "con": 15,
+    "int": 12,
+    "wis": 12,
+    "cha": 10
+  },
+  "vulnerabilities": {
+    "es": "Fuego",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Contundente, perforante",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, druídico, elfo, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Apariencia falsa",
+        "en": "False Appearance"
+      },
+      "description": {
+        "es": "Si el retoño está quieto al empezar el combate, tiene ventaja en su tirada de iniciativa. Quien no lo haya visto moverse ni actuar debe superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que está vivo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El retoño realiza dos ataques de golpe.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 8 (1d10 + 3) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Piedra",
+        "en": "Rock"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +5, alcance 6/18 m. Acierto: 14 (2d10 + 3) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Animar árboles (1/día)",
+        "en": "Animate Trees (1/Day)"
+      },
+      "description": {
+        "es": "El retoño anima uno o dos árboles que pueda ver a 18 m o menos. Usan el perfil del árbol despertado, pero no pueden hablar. Siguen animados durante 1 día, hasta que el retoño muera, hasta que se alejen más de 36 m o hasta que el retoño les devuelva su estado normal con una acción adicional. Entonces echan raíces si pueden.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

@@ -132,6 +132,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-acero",
+    "slug": "acero",
+    "name": {
+      "es": "Acero",
+      "en": "Steel"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (espada larga), muy rara (requiere sintonización por parte de una criatura de alineamiento bueno)",
+      "en": "Weapon (Longsword), Very Rare (Requires Attunement by a Creature of Good Alignment)"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Tienes un bonificador de +2 a las tiradas de ataque y de daño que hagas con esta arma mágica.\n\nConsciencia. Acero es una espada larga legal buena con Inteligencia 8, Sabiduría 11 y Carisma 15. Ve y oye hasta 18 m, y habla, lee y entiende común y dracónico. Se preocupa por el bienestar de su portador y no le gusta retirarse de un combate.\n\nRevivir. Como acción de magia, puedes tocar al objetivo con la espada para lanzar revivir desde ella. Una vez usada, esta propiedad no vuelve a estar disponible hasta el siguiente amanecer.",
+      "en": ""
+    },
+    "source": "witchlight"
+  },
+  {
     "id": "magic-agonia-de-escarcha",
     "slug": "agonia-de-escarcha",
     "name": {
@@ -2360,6 +2382,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-baston-sobrenatural",
+    "slug": "baston-sobrenatural",
+    "name": {
+      "es": "Bastón sobrenatural",
+      "en": "Eldritch Staff"
+    },
+    "category": "staff",
+    "type": {
+      "es": "Bastón, muy raro (requiere sintonización)",
+      "en": "Staff, Very Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Este bastón sirve como bastón mágico que otorga un bonificador de +1 a las tiradas de ataque y de daño. Tiene 10 cargas y recupera 1d6 + 4 cada día al amanecer. Si gastas la última, tira 1d20: con un 1, el bastón se destruye en un estallido inofensivo.\n\nAtaque sobrenatural. Cuando aciertes con un ataque cuerpo a cuerpo con el bastón, puedes gastar hasta 3 cargas. El objetivo recibe 1d8 de daño de relámpago adicional por cada una.\n\nHuida sobrenatural. Si recibes daño mientras sostienes el bastón, puedes usar una reacción y gastar 3 cargas para volverte invisible y teletransportarte, con lo que vistas o lleves, hasta 18 m a un espacio sin ocupar que puedas ver. Sigues invisible hasta el principio de tu siguiente turno o hasta que ataques, lances un conjuro o inflijas daño.",
+      "en": ""
+    },
+    "source": "witchlight"
   },
   {
     "id": "magic-bestiario-del-arcanista",
@@ -5493,6 +5537,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-hacha-de-lenador",
+    "slug": "hacha-de-lenador",
+    "name": {
+      "es": "Hacha de leñador",
+      "en": "Woodcutter's Axe"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (hacha a dos manos), rara",
+      "en": "Weapon (Greataxe), Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Tienes un bonificador de +1 a las tiradas de ataque y de daño que hagas con esta arma mágica.\n\nCuando ataques con ella a una planta, sea una criatura o una planta normal, o a un objeto de madera que nadie vista ni lleve, infliges 2d6 de daño cortante adicional si aciertas.",
+      "en": ""
+    },
+    "source": "witchlight"
+  },
+  {
     "id": "magic-hacha-de-los-senores-enanos",
     "slug": "hacha-de-los-senores-enanos",
     "name": {
@@ -6728,6 +6794,28 @@
     "source": "arcana"
   },
   {
+    "id": "magic-nenufar-oscilante",
+    "slug": "nenufar-oscilante",
+    "name": {
+      "es": "Nenúfar oscilante",
+      "en": "Flying Lily Pad"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, muy raro (requiere sintonización)",
+      "en": "Wondrous Item, Very Rare (Requires Attunement)"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Este vehículo es una hoja de 3 m de diámetro con zarcillos que la impulsan por tierra, por aire y sobre el agua, aunque no por debajo. Se mueve a 6 m caminando, nadando y volando, puede levitar y obedece las órdenes habladas de quien va montado.\n\nTransporta hasta 150 kg sin problemas. Puede llevar hasta el doble, pero entonces su velocidad se reduce a la mitad.",
+      "en": ""
+    },
+    "source": "witchlight"
+  },
+  {
     "id": "magic-ojo-de-saga",
     "slug": "ojo-de-saga",
     "name": {
@@ -6947,6 +7035,28 @@
       "en": "An orb is an etched crystal globe about 10 inches in diameter. When used, it grows to about 20 inches in diameter, and mist swirls inside it.\n\nWhile attuned to an orb, you can take a Magic action to peer into the orb’s depths. You must then make a DC 15 Charisma saving throw. On a successful save, you control the orb for as long as you remain attuned to it. On a failed save, the orb imposes the Charmed condition on you for as long as you remain attuned to it.\n\nWhile you are Charmed by the orb, you can’t voluntarily end your Attunement to it, and the orb casts Suggestion on you at will (save DC 18), urging you to work toward the evil ends it desires. The dragon essence within the orb might want many things: the annihilation of a particular society or organization, freedom from the orb, to spread suffering in the world, to advance the worship of Tiamat, or something else the GM decides.\n\nSpells. The orb has 7 charges and regains 1d4 + 3 expended charges daily at dawn. If you control the orb, you can cast one of the spells on the following table from it. The table indicates how many charges you must expend to cast the spell.\n\n• Cure Wounds (level 9 version) — 4\n\n• Daylight — 1\n\n• Death Ward — 2\n\n• Detect Magic — 0\n\n• Scrying (save DC 18) — 3\n\nCall Dragons. While you control the orb, you can take a Magic action to cause the orb to issue a telepathic call that extends in all directions for 40 miles. Chromatic dragons in range feel compelled to come to the orb as soon as possible by the most direct route. Dragon deities such as Tiamat are unaffected by this call. Chromatic dragons drawn to the orb might be Hostile toward you for compelling them against their will. Once you have used this property, it can’t be used again for 1 hour.\n\nDestroying an Orb. A Dragon Orb has AC 20 and is destroyed if it takes damage from a +3 Weapon or a Disintegrate spell. Nothing else can harm it."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-ornitoptero-volante",
+    "slug": "ornitoptero-volante",
+    "name": {
+      "es": "Ornitóptero volante",
+      "en": "Ornithopter of Flying"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, muy raro",
+      "en": "Wondrous Item, Very Rare"
+    },
+    "rarity": [
+      "very-rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Puedes volar con este artefacto siempre que tu peso, con todo lo que lleves, no supere los 150 kg. Vuela a 9 m y sigue las órdenes habladas de su piloto. No puede levitar.\n\nSi se queda sin piloto en el aire, cae y no puede volver a volar durante 1d6 + 4 días. Mide 2,4 m de largo y 4,2 m de envergadura, y pesa 12,5 kg.",
+      "en": ""
+    },
+    "source": "witchlight"
   },
   {
     "id": "magic-pantografo-universal",
@@ -7940,6 +8050,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-pocion-de-ventaja",
+    "slug": "pocion-de-ventaja",
+    "name": {
+      "es": "Poción de ventaja",
+      "en": "Potion of Advantage"
+    },
+    "category": "potion",
+    "type": {
+      "es": "Poción, infrecuente",
+      "en": "Potion, Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Al beberla, tienes ventaja en una prueba de característica, tirada de ataque o tirada de salvación que elijas y que hagas durante la siguiente hora.\n\nParece una neblina dorada y burbujeante, pero se vierte como el agua.",
+      "en": ""
+    },
+    "source": "witchlight"
+  },
+  {
     "id": "magic-pocion-de-vitalidad",
     "slug": "pocion-de-vitalidad",
     "name": {
@@ -8006,6 +8138,28 @@
     "source": "dmg2024"
   },
   {
+    "id": "magic-polvo-corrosivo",
+    "slug": "polvo-corrosivo",
+    "name": {
+      "es": "Polvo corrosivo",
+      "en": "Dust of Corrosion"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente",
+      "en": "Wondrous Item, Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Como acción de magia, lanzas el polvo al aire y llenas un cubo de 3 m que se origina en ti. Las superficies y los objetos de metal férrico no mágico de la zona se corroen al instante y se deshacen sin remedio.\n\nLas criaturas de la zona que estén hechas total o parcialmente de metal férrico hacen una tirada de salvación de Constitución con CD 13. Sufren 4d8 de daño necrótico si la fallan, o la mitad si la superan.\n\nEl paquete contiene antenas de monstruo corrosivo molidas y sirve para un solo uso.",
+      "en": ""
+    },
+    "source": "witchlight"
+  },
+  {
     "id": "magic-polvo-de-desaparicion",
     "slug": "polvo-de-desaparicion",
     "name": {
@@ -8048,6 +8202,28 @@
       "en": "Found in a small container, this powder resembles Dust of Disappearance, and Identify reveals it to be such. There is enough of it for one use.\n\nAs a Utilize action, you can throw the dust into the air, forcing yourself and every creature in a 30-foot Emanation originating from you to make a DC 15 Constitution saving throw. Constructs, Elementals, Oozes, Plants, and Undead succeed on the save automatically.\n\nOn a failed save, a creature begins sneezing uncontrollably; it has the Incapacitated condition and is suffocating. The creature repeats the save at the end of each of its turns, ending the effect on itself on a success. The effect also ends on any creature targeted by a Lesser Restoration spell."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-polvo-de-pixie",
+    "slug": "polvo-de-pixie",
+    "name": {
+      "es": "Polvo de pixie",
+      "en": "Pixie Dust"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, infrecuente",
+      "en": "Wondrous Item, Uncommon"
+    },
+    "rarity": [
+      "uncommon"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Como acción de magia, espolvoreas este polvo sobre ti o sobre otra criatura que puedas ver a 1,5 m o menos. El receptor obtiene una velocidad volando de 9 m y puede levitar durante 1 minuto. Si está en el aire al terminar el efecto, baja sin sufrir daño y cae de pie.\n\nUn paquete pequeño sirve para un solo uso.",
+      "en": ""
+    },
+    "source": "witchlight"
   },
   {
     "id": "magic-polvo-de-sequedad",
@@ -8268,6 +8444,28 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-rosa-cromatica",
+    "slug": "rosa-cromatica",
+    "name": {
+      "es": "Rosa cromática",
+      "en": "Chromatic Rose"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro",
+      "en": "Wondrous Item, Rare"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Mientras sostengas esta rosa por el tallo, tienes resistencia al tipo de daño de su color y se ve un efecto visual inofensivo.\n\n• Azul — relámpago; crepita con relámpagos\n\n• Blanca — frío; está cubierta de escarcha\n\n• Negra — ácido; gotea ácido\n\n• Roja — fuego; está envuelta en llamas\n\n• Verde — veneno; emite gas verde\n\nSi una sola fuente fuera a infligirte más de 10 de daño de ese tipo, ya aplicada la resistencia, la rosa se desintegra y tú no recibes ningún daño.\n\nComo acción de magia, puedes soplar los pétalos para crear un cono de 6 m. Las criaturas de la zona hacen una tirada de salvación de Constitución con CD 15. Sufren 3d10 de daño del tipo de la rosa si la fallan, o la mitad si la superan. La rosa se destruye.",
+      "en": ""
+    },
+    "source": "witchlight"
   },
   {
     "id": "magic-rubi-del-mago-de-guerra",
@@ -8664,6 +8862,28 @@
       "en": ""
     },
     "source": "arcana"
+  },
+  {
+    "id": "magic-tijeras-cortasombras",
+    "slug": "tijeras-cortasombras",
+    "name": {
+      "es": "Tijeras cortasombras",
+      "en": "Scissors of Shadow Snipping"
+    },
+    "category": "wondrous",
+    "type": {
+      "es": "Objeto maravilloso, raro (requiere sintonización por parte de un feérico o un lanzador de conjuros)",
+      "en": "Wondrous Item, Rare (Requires Attunement by a Fey or a Spellcaster)"
+    },
+    "rarity": [
+      "rare"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Como acción de magia, puedes separar con estas tijeras de hierro la sombra de un humanoide que puedas ver a 1,5 m o menos. Si no quiere perderla, la conserva si supera una tirada de salvación de Carisma con CD 15. En cualquier caso, no puedes volver a usar esta propiedad hasta el siguiente amanecer.\n\nLa sombra se queda donde la cortaste hasta que uses una acción adicional para darle una de estas órdenes, siempre que puedas verla:\n\n• Controlarla — la mueves hasta 9 m por cualquier superficie sólida o líquida, incluidas las verticales, sin perderla de vista. Es inofensiva, no se la puede dañar, no habla y es invisible en la oscuridad.\n\n• Liberarla — se vuelve autónoma y la dirige el DM. Usa el perfil de la sombra, pero es de tipo feérico. Si reduce a 0 la Fuerza de una criatura, esta queda inconsciente en lugar de morir, y se recupera al finalizar un descanso corto o largo.\n\nLa criatura sin sombra está maldita. Recupera la suya al instante si recibe un conjuro que ponga fin a una maldición o si los puntos de golpe de la sombra separada se reducen a 0.",
+      "en": ""
+    },
+    "source": "witchlight"
   },
   {
     "id": "magic-toldo-del-conjurador",
@@ -9350,6 +9570,28 @@
     "source": "arcana"
   },
   {
+    "id": "magic-varita-de-fruncimiento",
+    "slug": "varita-de-fruncimiento",
+    "name": {
+      "es": "Varita de fruncimiento",
+      "en": "Wand of Scowls"
+    },
+    "category": "wand",
+    "type": {
+      "es": "Varita, común",
+      "en": "Wand, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Tiene 3 cargas. Como acción de magia, gastas 1 y eliges a un humanoide que puedas ver a 9 m o menos. Debe superar una tirada de salvación de Carisma con CD 10 o fruncirá el ceño durante 1 minuto.\n\nRecupera todas las cargas cada día al amanecer. Si gastas la última, tira 1d20: con un 1, se transforma en una varita de sonrisas.",
+      "en": ""
+    },
+    "source": "witchlight"
+  },
+  {
     "id": "magic-varita-de-las-maravillas",
     "slug": "varita-de-las-maravillas",
     "name": {
@@ -9524,6 +9766,28 @@
       "en": "This wand has 3 charges and regains 1d3 expended charges daily at dawn. While holding it, you can take a Magic action to expend 1 charge, and if a secret door or trap is within 60 feet of you, the wand pulses and points at the one nearest to you."
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-varita-de-sonrisas",
+    "slug": "varita-de-sonrisas",
+    "name": {
+      "es": "Varita de sonrisas",
+      "en": "Wand of Smiles"
+    },
+    "category": "wand",
+    "type": {
+      "es": "Varita, común",
+      "en": "Wand, Common"
+    },
+    "rarity": [
+      "common"
+    ],
+    "attunement": false,
+    "description": {
+      "es": "Tiene 3 cargas. Como acción de magia, gastas 1 y eliges a un humanoide que puedas ver a 9 m o menos. Debe superar una tirada de salvación de Carisma con CD 10 o sonreirá durante 1 minuto.\n\nRecupera todas las cargas cada día al amanecer. Si gastas la última, tira 1d20: con un 1, se transforma en una varita de fruncimiento.",
+      "en": ""
+    },
+    "source": "witchlight"
   },
   {
     "id": "magic-varita-de-telarana",
@@ -9880,5 +10144,27 @@
       "en": ""
     },
     "source": "dmg2024"
+  },
+  {
+    "id": "magic-zis-zas",
+    "slug": "zis-zas",
+    "name": {
+      "es": "Zis Zas",
+      "en": "Snicker-Snack"
+    },
+    "category": "weapon",
+    "type": {
+      "es": "Arma (espadón), legendaria (requiere sintonización por parte de una criatura que no sea malvada)",
+      "en": "Weapon (Greatsword), Legendary (Requires Attunement by a Non-Evil Creature)"
+    },
+    "rarity": [
+      "legendary"
+    ],
+    "attunement": true,
+    "description": {
+      "es": "Tienes un bonificador de +3 a las tiradas de ataque y de daño que hagas con esta espada vorpal, que además ignora la resistencia al daño cortante. Mientras estés en sintonía con ella eres competente con espadones y puedes usar Carisma en lugar de Fuerza para sus tiradas de ataque y de daño.\n\nCortar cabezas. Si atacas a una criatura que tenga cabeza y sacas un 20 en el dado, le cortas una. Muere si no puede vivir sin ella. No funciona con criaturas inmunes al daño cortante, que no tengan o no necesiten cabeza, que tengan acciones legendarias o que el DM considere demasiado grandes: estas reciben 6d8 de daño cortante adicional.\n\nConsciencia. Zis Zas es caótica buena, con Inteligencia 9, Sabiduría 14 y Carisma 18. Oye y ve en la oscuridad hasta 36 m, y habla, lee y entiende común con una voz melodiosa. Ansía destruir dragones malvados.\n\nCarácter voluble. Si fallas tres ataques seguidos con ella, rompe la sintonización. Al final de cada descanso largo puedes intentar recuperar su confianza con una prueba enfrentada de Carisma; es la única forma de volver a sintonizarte.",
+      "en": ""
+    },
+    "source": "witchlight"
   }
 ]

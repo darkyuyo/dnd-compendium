@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import { send } from "@/components/table/api";
 import { PageHeader } from "@/components/ui";
+import type { AdventureOption } from "@/lib/adventureTypes";
 
 const input =
   "min-w-0 flex-1 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 py-2";
@@ -13,12 +14,16 @@ const button =
 
 export function TablesClient({
   tables,
+  adventures,
 }: {
   tables: { id: string; name: string; isDm: boolean }[];
+  /** Books this account may use; usually none. */
+  adventures: AdventureOption[];
 }) {
   const t = useTranslations("tables");
   const router = useRouter();
   const [name, setName] = useState("");
+  const [adventure, setAdventure] = useState("");
   const [code, setCode] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -28,7 +33,10 @@ export function TablesClient({
     setBusy(true);
     setError("");
     try {
-      const { id } = await send<{ id: string }>("POST", "/api/tables", { name });
+      const { id } = await send<{ id: string }>("POST", "/api/tables", {
+        name,
+        adventure: adventure || null,
+      });
       router.push(`/tables/${id}`);
     } catch (err) {
       setError(err instanceof Error ? err.message : t("networkError"));
@@ -46,7 +54,7 @@ export function TablesClient({
       <PageHeader title={t("title")} subtitle={t("subtitle")} />
 
       <div className="grid gap-4 md:grid-cols-2">
-        <form onSubmit={create} className="card flex gap-2 p-4">
+        <form onSubmit={create} className="card flex flex-wrap gap-2 p-4">
           <input
             value={name}
             onChange={(e) => setName(e.target.value)}
@@ -59,8 +67,25 @@ export function TablesClient({
           <button type="submit" disabled={busy} className={button}>
             {t("create")}
           </button>
+          {adventures.length > 0 ? (
+            <label className="w-full space-y-1 text-sm">
+              <span className="text-[var(--muted)]">{t("adventureOptional")}</span>
+              <select
+                value={adventure}
+                onChange={(e) => setAdventure(e.target.value)}
+                className={`${input} block w-full`}
+              >
+                <option value="">{t("noAdventure")}</option>
+                {adventures.map((a) => (
+                  <option key={a.slug} value={a.slug}>
+                    {a.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          ) : null}
         </form>
-        <form onSubmit={join} className="card flex gap-2 p-4">
+        <form onSubmit={join} className="card flex items-start gap-2 p-4">
           <input
             value={code}
             onChange={(e) => setCode(e.target.value)}

@@ -10,6 +10,8 @@ export const BUCKETS = {
   characters: "character-photos",
   /** Private: reach it only through createDownloadUrl. */
   tables: "table-images",
+  /** Private: adventure books, full of secrets. Only the server reads it. */
+  adventures: "adventures",
 } as const;
 export type Bucket = (typeof BUCKETS)[keyof typeof BUCKETS];
 

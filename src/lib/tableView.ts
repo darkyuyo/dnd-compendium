@@ -47,7 +47,10 @@ export function viewFor(
   const me = members.find((m) => m.userId === userId);
   if (!isDm && !me) throw new Error("NOT_A_MEMBER");
 
-  const scene = scenes.find((s) => s.id === table.active_scene_id) ?? null;
+  // Only the DM may look at a scene that is not on everyone's screen.
+  if (!isDm && state.sceneId !== table.active_scene_id) throw new Error("NOT_THE_ACTIVE_SCENE");
+
+  const scene = scenes.find((s) => s.id === state.sceneId) ?? null;
 
   const tokens = !scene
     ? []
@@ -70,6 +73,8 @@ export function viewFor(
             hidden,
             imageUrl:
               sheet?.photoUrl ||
+              // The address must not tell who it is.
+              (tk.data.portrait && `/api/tables/${table.id}/tokens/${tk.id}/image`) ||
               (monsterSlug && contentImage("monsters", monsterSlug)?.src) ||
               "",
             canMove: isDm || mine || kind === "ally",
@@ -79,6 +84,7 @@ export function viewFor(
             canEditHp: isDm ? !owner || sheet != null : mine && sheet != null,
             fromSheet: owner !== undefined || sheet != null,
             monsterSlug: isDm ? monsterSlug : null,
+            npcId: isDm ? (tk.data.npcId ?? null) : null,
             initiative: isDm ? (tk.data.initiative ?? null) : null,
           },
         ];
@@ -129,12 +135,14 @@ export function viewFor(
       width: scene.width,
       height: scene.height,
       grid: scene.grid,
-      imageUrl: `/api/tables/${table.id}/image?v=${imageVersion(
+      imageUrl: `/api/tables/${table.id}/image?${isDm ? `scene=${scene.id}&` : ""}v=${imageVersion(
         isDm ? scene.imagePath : scene.playerImagePath,
       )}`,
       fogZones: isDm ? scene.fogZones : [],
     },
     scenes: isDm ? scenes.map((s) => ({ id: s.id, name: s.name })) : [],
+    activeSceneId: isDm ? table.active_scene_id : null,
+    adventure: isDm ? (table.adventure_slug ?? null) : null,
     tokens,
     drawings: state.drawings.map((d) => {
       const author = members.find((m) => m.id === d.memberId);
