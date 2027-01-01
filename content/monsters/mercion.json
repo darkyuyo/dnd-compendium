@@ -1,0 +1,114 @@
+{
+  "id": "monster-mercion",
+  "slug": "mercion",
+  "name": {
+    "es": "Mercion",
+    "en": "Mercion"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano, clérigo)",
+    "en": "Humanoid (Human, Cleric)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 19,
+  "hitPoints": "31 (9d8 − 9)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 10,
+    "con": 9,
+    "int": 12,
+    "wis": 17,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Sab +5, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Medicina +5, Perspicacia +5",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de placas, bastón +1",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, enano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Mercion realiza un ataque de resplandor divino y otro con su bastón +1. Puede sustituir uno de ellos por su lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón +1",
+        "en": "+1 Quarterstaff"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño contundente, o 7 (1d8 + 3) de daño contundente si lo usa a dos manos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resplandor divino",
+        "en": "Divine Radiance"
+      },
+      "description": {
+        "es": "Tirada de ataque de conjuro cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 18 m a distancia. Acierto: 13 (3d8) de daño radiante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Fuego radiante (recarga 5–6)",
+        "en": "Radiant Fire (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 13, todas las criaturas en una esfera de 6 m de radio centrada en un punto que Mercion pueda ver a 36 m o menos. Fallo: 28 (8d6) de daño radiante. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Mercion lanza uno de los siguientes conjuros, que utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: luz, piedad con los moribundos\n2/día cada uno: crear comida y agua, curar heridas, fuego feérico, inmovilizar persona, orden imperiosa, revivir\n1/día: guarda contra la muerte",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "monster-skabatha-nightshade",
+  "slug": "skabatha-nightshade",
+  "name": {
+    "es": "Skabatha Belladona",
+    "en": "Skabatha Nightshade"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Feérico (saga)",
+    "en": "Fey (Hag)"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 16,
+  "hitPoints": "150 (20d8 + 60)",
+  "initiative": "−1 (9)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 18,
+    "dex": 9,
+    "con": 16,
+    "int": 12,
+    "wis": 16,
+    "cha": 15
+  },
+  "savingThrows": {
+    "es": "Con +6, Int +4, Sab +6, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +7, Engaño +5, Percepción +6, Sigilo +2",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, elfo, infernal, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 18 m; Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "8",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Don de la inmortalidad",
+        "en": "Boon of Immortality"
+      },
+      "description": {
+        "es": "Skabatha es inmune a cualquier efecto que la haga envejecer y no puede morir de vieja.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Olvido",
+        "en": "Forgetfulness"
+      },
+      "description": {
+        "es": "La primera criatura que Skabatha ve tras terminar un descanso largo es invisible para ella. No recuerda haberla visto ni puede percibirla, tampoco con su visión verdadera, hasta el final de su siguiente descanso largo.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Skabatha realiza dos ataques con sus garras.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Garra",
+        "en": "Claw"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +7, alcance 1,5 m. Acierto: 25 (6d6 + 4) de daño de veneno.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Skabatha lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 14):\nA voluntad: detectar magia, hablar con los animales, saber druídico\n2/día cada uno: hablar con las plantas, levantar maldición, polimorfar\n1/día cada uno: despertar (como acción), desplazamiento entre planos (solo ella)",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Alterar el tamaño",
+        "en": "Alter Size"
+      },
+      "description": {
+        "es": "Skabatha se encoge mágicamente hasta ser Diminuta (entre 10 y 20 cm de alto) o recupera su tamaño normal, con todo lo que vista o lleve. Si no cabe, crece todo lo que permita el espacio.\nMientras es Diminuta, sus garras infligen 2 (1d4) de daño de veneno, tiene ventaja en las pruebas de Destreza (Sigilo) y desventaja en las pruebas y las tiradas de salvación de Fuerza.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

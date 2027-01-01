@@ -1,0 +1,112 @@
+{
+  "id": "monster-living-doll",
+  "slug": "living-doll",
+  "name": {
+    "es": "Muñeca viviente",
+    "en": "Living Doll"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Neutral malvado",
+    "en": "Neutral Evil"
+  },
+  "armorClass": 11,
+  "hitPoints": "28 (8d4 + 8)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 3,
+    "dex": 11,
+    "con": 13,
+    "int": 10,
+    "wis": 10,
+    "cha": 7
+  },
+  "savingThrows": {
+    "es": "Int +2, Sab +2, Car +0",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Veneno; envenenado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 9 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Apariencia falsa",
+        "en": "False Appearance"
+      },
+      "description": {
+        "es": "Si la muñeca está quieta al empezar el combate, tiene ventaja en su tirada de iniciativa. Quien no la haya visto moverse ni actuar debe superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que está viva.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza inusual",
+        "en": "Unusual Nature"
+      },
+      "description": {
+        "es": "La muñeca no necesita respirar, comer, beber ni dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "La muñeca recupera 5 puntos de golpe al principio de su turno. Si recibe daño de fuego o psíquico, este atributo no funciona al principio de su siguiente turno. Solo se destruye si empieza su turno con 0 puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Manos apresadoras",
+        "en": "Grasping Hands"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: el objetivo tiene el estado de agarrado (CD 6 para escapar) y recibe 11 (2d10) de daño psíquico al principio de cada uno de sus turnos hasta que termine el agarre. La muñeca solo puede agarrar a una criatura a la vez.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Carcajada (recarga 4–6)",
+        "en": "Cackle (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 11, una o dos criaturas que la muñeca pueda ver a 9 m o menos y que puedan oírla. Quien tenga Inteligencia 4 o menos la supera automáticamente. Fallo: 5 (2d4) de daño psíquico, y el objetivo tiene el estado de incapacitado durante 1 minuto por un ataque de risa. Repite la tirada al final de cada uno de sus turnos. Éxito: se libra del efecto y es inmune a las carcajadas de la muñeca durante 24 horas.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

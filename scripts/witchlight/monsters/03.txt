@@ -1,0 +1,345 @@
+# Skabatha Belladona | Skabatha Nightshade
+Feérico (saga) | M | NE
+16 -1 20d8+60 | 9 m
+18 9 16 12 16 15 | Con +6, Int +4, Sab +6, Car +5
+hab: Conocimiento Arcano +7, Engaño +5, Percepción +6, Sigilo +2
+sen: visión verdadera 18 m
+id: común, elfo, infernal, silvano
+vd: 8
+$ Skabatha
+[T]
+Don de la inmortalidad | Boon of Immortality: $$ es inmune a cualquier efecto que la haga envejecer y no puede morir de vieja.
+Olvido | Forgetfulness: La primera criatura que $ ve tras terminar un descanso largo es invisible para ella. No recuerda haberla visto ni puede percibirla, tampoco con su visión verdadera, hasta el final de su siguiente descanso largo.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con sus garras.
+Garra | Claw: @c +7 1,5: {6d6+4 veneno}.
+!CONJ Sab 14 nomat: A voluntad: *Detect Magic*, *Speak with Animals*, *Druidcraft* // 2/día cada uno: *Speak with Plants*, *Remove Curse*, *Polymorph* // 1/día cada uno: *Awaken* (como acción), *Plane Shift* (solo ella)
+[B]
+Alterar el tamaño | Alter Size: $$ se encoge mágicamente hasta ser Diminuta (entre 10 y 20 cm de alto) o recupera su tamaño normal, con todo lo que vista o lleve. Si no cabe, crece todo lo que permita el espacio. // Mientras es Diminuta, sus garras infligen {1d4 veneno}, tiene ventaja en las pruebas de Destreza (Sigilo) y desventaja en las pruebas y las tiradas de salvación de Fuerza.
+
+# Endelyn Tumbalunar | Endelyn Moongrave
+Feérico (saga) | M | NE
+17 1 12d8+60 | 9 m, trepar 9 m
+20 13 20 13 10 17 | Con +8, Int +4, Sab +3, Car +6
+hab: Conocimiento Arcano +7, Engaño +6, Percepción +3, Sigilo +4
+sen: visión verdadera 18 m
+id: común, elfo, silvano
+vd: 6
+$ Endelyn
+[T]
+Don de la inmortalidad | Boon of Immortality: $$ es inmune a cualquier efecto que la haga envejecer y no puede morir de vieja.
+Muerte eclipsada | Eclipsed Doom: $$ solo puede morir si sus puntos de golpe se reducen a 0 durante un eclipse solar o a 18 m o menos de una representación simbólica de uno. Si no, se convierte en una nube de humo negro con todo lo que vista o lleve, y reaparece 24 horas después en el mismo lugar o en el espacio sin ocupar más cercano.
+Percepción asombrosa | Uncanny Awareness: $$ no puede ser sorprendida.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su golpe de titiritera.
+Golpe de titiritera | Puppeteer's Lash: Tirada de ataque de conjuro cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 18 m a distancia. Acierto: {4d6+3 psíquico}. Si el objetivo es Grande o más pequeño, $ lo mueve con telequinesis hasta 3 m en cualquier dirección.
+!CONJ Car 14 nomat: A voluntad: *Detect Magic*, *Mage Hand* // 2/día cada uno: *Augury*, *Polymorph* // 1/día: *Plane Shift* (solo ella)
+
+# Duque de la Guerra | Warduke
+Humanoide (humano) | M | CE
+17 0 12d8+24 | 9 m
+16 11 14 9 11 11 | Fue +6, Con +5
+hab: Atletismo +6, Intimidación +3
+eq: media armadura, escudo, daga, yelmo temible, espada larga lengua de fuego
+id: común
+vd: 5
+$ el Duque de la Guerra
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con su daga o su lengua de fuego.
+Daga | Dagger: @x +6 1,5 6/18: {1d4+3 perforante}.
+Lengua de fuego | Flame Tongue: @c +6 1,5: {1d8+3 cortante}, o {1d10+3 cortante} si la usa a dos manos, más {2d6 fuego} si el arma está en llamas.
+[B]
+Hoja llameante | Blazing Blade: $$ enciende o apaga las llamas de su lengua de fuego. Encendida, emite luz brillante en un radio de 12 m y luz tenue 12 m más allá.
+Tomar aliento (se recarga tras un descanso corto o largo) | Second Wind (Recharges after a Short or Long Rest): $$ recupera 13 puntos de golpe.
+
+# Kelek | Kelek
+Humanoide (humano, hechicero) | M | CE
+12 0 7d8+14 | 9 m
+15 10 14 15 13 17 | Con +5, Car +6
+hab: Engaño +6, Intimidación +6
+eq: brazales de defensa, bastón de impacto
+id: común, dracónico, elfo
+vd: 5
+$ Kelek
+[T]
+Equipo especial | Special Equipment: El bastón de impacto de $ tiene 10 cargas y recupera 1d6 + 4 cada día al amanecer. Si gasta la última, tira 1d20: con un 1, el bastón deja de ser mágico.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con su rayo de hechicero, su bastón de impacto o una combinación de ambos. Puede sustituir uno de ellos por su lanzamiento de conjuros.
+Bastón de impacto | Staff of Striking: @c +8 1,5: {1d6+5 contundente}, o {1d8+5 contundente} si lo usa a dos manos. $$ puede gastar hasta 3 cargas del bastón: cada una añade {1d6 fuerza}.
+Rayo de hechicero | Sorcerer's Bolt: Tirada de ataque de conjuro cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 18 m a distancia. Acierto: {2d12 fuerza}.
+Explosión ígnea (recarga 4–6) | Fiery Explosion (Recharge 4–6): @s Des 14, todas las criaturas en una esfera de 6 m de radio centrada en un punto que $ pueda ver a 36 m o menos. Fallo: {10d6 fuego}. ½
+!CONJ Car 14: A voluntad: *Light*, *Mage Hand*, *Prestidigitation* // 1/día cada uno: *Dominate Beast*, *Mirror Image*, *Web*, *Fly*
+[R]
+Defensa arcana (3/día) | Arcane Defense (3/Day): Detonante: un ataque acierta a $. Respuesta: hasta el final de su siguiente turno suma +5 a su CA, también contra ese ataque.
+
+# Skylla | Skylla
+Humanoide (humano, brujo) | M | CE
+10 0 6d8+12 | 9 m
+9 11 14 12 15 17 | Sab +4, Car +5
+hab: Engaño +5, Intimidación +5, Naturaleza +3, Persuasión +5
+eq: bastón sobrenatural
+id: común, elfo
+vd: 2
+$ Skylla
+[T]
+Equipo especial | Special Equipment: El bastón sobrenatural de $ tiene 10 cargas y recupera 1d6 + 4 cada día al amanecer. Si gasta la última, tira 1d20: con un 1, el bastón se destruye.
+Armadura de mago | Mage Armor: La CA de $ es 13 mientras dure su conjuro armadura de mago.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su bastón sobrenatural. Puede sustituir uno de ellos por su lanzamiento de conjuros.
+Bastón sobrenatural | Eldritch Staff: @c +2 1,5: {1d6 contundente}, o {1d8 contundente} si lo usa a dos manos. $$ puede gastar hasta 3 cargas del bastón: cada una añade {1d8 relámpago}.
+!CONJ Car 13 nomat: 1/día cada uno: *Mage Armor*, *Detect Magic*, *Disguise Self*, *Faerie Fire*, *Invisibility*, *Hypnotic Pattern*, *Fly*
+[R]
+Huida sobrenatural | Eldritch Escape: Detonante: $ recibe daño. Respuesta: gasta 3 cargas de su bastón para volverse invisible y teletransportarse, con lo que vista o lleve, hasta 18 m a un espacio sin ocupar que pueda ver. Sigue invisible hasta el principio de su siguiente turno o hasta que ataque, lance un conjuro o inflija daño.
+
+# Zarak | Zarak
+Humanoide (orco) | M | CE
+14 3 5d8+15 | 9 m
+13 16 16 11 15 6 | Des +5, Int +2
+hab: Acrobacias +7, Percepción +6, Perspicacia +6, Sigilo +7
+eq: armadura de cuero, dagas, cuerda de estrangular, poción de invisibilidad
+sen: visión en la oscuridad 18 m
+id: común, orco
+vd: 2
+$ Zarak
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su daga.
+Cuerda de estrangular | Strangling Cord: @c +5 1,5: {2d4+3 cortante}, y si el objetivo es un humanoide tiene el estado de agarrado (CD 11 para escapar). Hasta que termine el agarre, recibe {2d4+3 cortante} al principio de cada uno de sus turnos, y $ no puede agarrar a otra criatura ni usar su capricho del asesino.
+Daga | Dagger: @x +5 1,5 6/18: {1d4+3 perforante}, más {2d4 perforante} si el objetivo es una criatura y a $ le quedan al menos 18 puntos de golpe.
+[B]
+Capricho del asesino | Assassin's Whim: $$ realiza las acciones de correr, destrabarse o esconderse.
+[R]
+!ESQ
+
+# Zargash | Zargash
+Humanoide (humano, clérigo) | M | CE
+13 0 7d8+14 | 9 m
+14 10 14 12 16 15 | Sab +5, Car +4
+hab: Engaño +6, Perspicacia +5
+eq: camisa de malla, martillo de guerra, amuleto de murciélago que funciona como un anillo de caída de pluma
+id: común
+vd: 3
+$ Zargash
+[T]
+Aferrarse a la vida (se recarga tras un descanso largo) | Cling to Life (Recharges after a Long Rest): La primera vez que el daño fuera a reducir a 0 los puntos de golpe de $, se queda con 1.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con su martillo de guerra.
+Martillo de guerra | Warhammer: @c +4 1,5: {1d8+2 contundente}, o {1d10+2 contundente} si lo usa a dos manos.
+Rayo letal | Deadly Ray: Tirada de ataque de conjuro a distancia: +5, alcance 18 m. Acierto: {4d10+3 necrótico}.
+!CONJ Sab 13: A voluntad: *Light*, *Thaumaturgy* // 1/día cada uno: *Gaseous Form*, *Speak with Dead*, *Hold Person*, *Command*, *Silence*
+[B]
+Animar cadáver (1/día) | Animate Corpse (1/Day): $$ elige el cadáver de un humanoide que pueda ver a 9 m o menos y lo convierte en un zombi bajo su control, que actúa justo después de él. Debe concentrarse como en un conjuro. Vuelve a ser un cadáver tras 10 minutos, si sus puntos de golpe se reducen a 0 o si $ pierde la concentración.
+
+# Cuernoalce | Elkhorn
+Humanoide (enano) | M | LG
+18 1 7d8+21 | 7,5 m
+9 13 16 9 10 11 | Fue +1, Con +5
+hab: Percepción +2, Supervivencia +2
+res: veneno
+eq: cota de malla, escudo, daga, espada larga +1
+sen: visión en la oscuridad 18 m
+id: común, enano
+vd: 2
+$ Cuernoalce
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su daga o su espada larga +1.
+Daga | Dagger: @x +3 1,5 6/18: {1d4+1 perforante}, más {1d10 perforante} si el objetivo es una criatura Grande o mayor.
+Espada larga +1 | +1 Longsword: @c +2 1,5: {1d8 cortante}, o {1d10 cortante} si la usa a dos manos. Si el objetivo es una criatura Grande o mayor, recibe {1d10 cortante} adicional.
+[B]
+Finta (recarga 5–6) | Feint (Recharge 5–6): $$ elige a una criatura que pueda ver a 1,5 m o menos. Tiene ventaja en la siguiente tirada de ataque que haga contra ella antes del final de su turno y, si acierta, inflige {2d6} de daño adicional del tipo del arma.
+Tomar aliento (se recarga tras un descanso corto o largo) | Second Wind (Recharges after a Short or Long Rest): $$ recupera 12 puntos de golpe.
+
+# Fortecor | Strongheart
+Humanoide (humano, paladín) | M | LG
+20 1 10d8+10 | 9 m
+15 12 13 12 13 17 | Sab +3, Car +5
+hab: Perspicacia +3, Persuasión +5
+inm: asustado
+eq: armadura de placas, escudo, Acero (espada larga consciente)
+id: común, enano
+vd: 4
+$ Fortecor
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con Acero.
+Acero | Steel: @c +6 1,5: {1d8+4 cortante}, o {1d10+4 cortante} si la usa a dos manos. Una vez en cada uno de sus turnos, $ puede hacer que la hoja brille con luz sagrada: el objetivo tiene el estado de cegado hasta el principio del siguiente turno de $.
+!CONJ Car 13: 3/día cada uno: *Detect Evil and Good*, *Command*, *Protection from Evil and Good* // 1/día cada uno: *Remove Curse*, *Lesser Restoration*, *Zone of Truth*
+Revivir (se recarga al amanecer) | Revivify (Recharges at Dawn): Si empuña a Acero, $ lanza *Revivify*.
+[R]
+Proteger a otro | Protect Another: Detonante: una criatura que $ puede ver ataca a otra que está a 1,5 m o menos de él. Respuesta: si lleva su escudo, $ impone desventaja a esa tirada de ataque.
+
+# Mercion | Mercion
+Humanoide (humano, clérigo) | M | LG
+19 0 9d8-9 | 9 m
+15 10 9 12 17 17 | Sab +5, Car +5
+hab: Medicina +5, Perspicacia +5
+eq: armadura de placas, bastón +1
+id: común, enano
+vd: 3
+$ Mercion
+[A]
+Ataque múltiple | Multiattack: $$ realiza un ataque de resplandor divino y otro con su bastón +1. Puede sustituir uno de ellos por su lanzamiento de conjuros.
+Bastón +1 | +1 Quarterstaff: @c +4 1,5: {1d6+3 contundente}, o {1d8+3 contundente} si lo usa a dos manos.
+Resplandor divino | Divine Radiance: Tirada de ataque de conjuro cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 18 m a distancia. Acierto: {3d8 radiante}.
+Fuego radiante (recarga 5–6) | Radiant Fire (Recharge 5–6): @s Des 13, todas las criaturas en una esfera de 6 m de radio centrada en un punto que $ pueda ver a 36 m o menos. Fallo: {8d6 radiante}. ½
+!CONJ Sab 13: A voluntad: *Light*, *Spare the Dying* // 2/día cada uno: *Create Food and Water*, *Cure Wounds*, *Faerie Fire*, *Hold Person*, *Command*, *Revivify* // 1/día: *Death Ward*
+
+# Molliver | Molliver
+Humanoide (humano) | M | CG
+15 3 8d8+24 | 9 m
+9 17 16 10 9 16 | Des +5, Int +2
+hab: Acrobacias +7, Juego de Manos +7, Sigilo +7
+eq: armadura de cuero +1, botas de levitación, daga, espada corta
+id: común
+vd: 3
+$ Molliver
+[T]
+!EVA
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su daga o con su espada corta, o uno con cada arma.
+Daga | Dagger: @x +5 1,5 6/18: {1d4+3 perforante}, más {2d6 perforante} si $ tiene ventaja en la tirada de ataque o si el objetivo está a 1,5 m o menos de un aliado de $.
+Espada corta | Shortsword: @c +5 1,5: {1d6+3 perforante}, más {2d6 perforante} si $ tiene ventaja en la tirada de ataque o si el objetivo está a 1,5 m o menos de un aliado de $.
+Levitar | Levitate: Si lleva sus botas de levitación, $ lanza *Levitate* sobre sí.
+[R]
+!ESQ
+
+# Ringlerun | Ringlerun
+Humanoide (humano, mago) | M | LG
+12 0 12d8-12 | 9 m
+9 10 9 17 13 11 | Fue +1, Des +2, Con +1, Int +7, Sab +5, Car +2
+hab: Conocimiento Arcano +5, Historia +5
+eq: bastón de poder
+id: común, dracónico, elfo, enano
+vd: 5
+$ Ringlerun
+[T]
+Equipo especial | Special Equipment: El bastón de poder de $ tiene un máximo de 20 cargas y recupera 2d8 + 4 cada día al amanecer. Si gasta la última, tira 1d20. Con un 1, el bastón conserva su bonificador de +2 a las tiradas de ataque y de daño, pero pierde todo lo demás. Con un 20, recupera 1d8 + 2 cargas.
+[A]
+Ataque múltiple | Multiattack: $$ realiza tres ataques con su bastón de poder o su rayo congelador. Puede sustituir uno de ellos por su lanzamiento de conjuros.
+Bastón de poder | Staff of Power: @c +3 1,5: {1d6+1 contundente}, o {1d8+1 contundente} si lo usa a dos manos. $$ puede gastar 1 carga del bastón para infligir {1d6 fuerza} adicional.
+Rayo congelador | Freezing Ray: Tirada de ataque de conjuro a distancia: +7, alcance 36 m. Acierto: {6d8 frío}.
+Conjuro del bastón | Staff Spell: $$ gasta cargas de su bastón para lanzar uno de estos conjuros (CD 13, +7 a acertar con ataques de conjuro): *Fireball* (10d6 de fuego; 5 cargas), *Cone of Cold* (8d8 de frío; 5 cargas), *Globe of Invulnerability* (6 cargas), *Hold Monster* (5 cargas), *Levitate* (2 cargas), *Wall of Force* (5 cargas), *Magic Missile* (1 carga), *Ray of Enfeeblement* (1 carga) o *Lightning Bolt* (10d6 de relámpago; 5 cargas).
+!CONJ Int 13: A voluntad: *Light*, *Mage Hand*, *Prestidigitation* // 3/día cada uno: *Detect Magic*, *Sleep*, *Charm Person* // 1/día cada uno: *Knock*, *Banishment*, *Dispel Magic*, *Fly*
+
+# Brigganock | Brigganock
+Feérico | T | NG
+12 2 2d4+4 | 4,5 m
+4 15 14 10 11 13 | Des +4, Con +4
+inm: cansancio
+eq: pico
+id: común, silvano
+vd: 1/8
+$ el brigganock
+[T]
+Excavador | Burrower: Con un pico o una herramienta parecida, $ excava en piedra sólida a 1,5 m y deja un túnel de 15 cm de diámetro.
+!FEER
+Luz del alma | Soul Light: Acompaña a $ una esfera de luz incorpórea e invulnerable que contiene su alma. Emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. $$ no puede apagarla ni controlar su brillo, y se apaga si muere.
+[A]
+Pico | Pickaxe: @c +4 1,5: {1d4+2 perforante}.
+!CONJ Car 11 nomat: A voluntad: *Minor Illusion*, *Spare the Dying* // 1/día cada uno: *Animal Friendship*, *Faerie Fire*, *Meld into Stone*, *Silence*
+Lapso temporal (se recarga tras un descanso corto o largo) | Time Lapse (Recharges after a Short or Long Rest): $$ acelera el tiempo a su alrededor y hace hasta 1 hora de trabajo en unos segundos, dentro de un cubo de 3 m. La labor no puede afectar a otra criatura ni a los objetos que vista o lleve.
+[B]
+Mover la luz del alma | Move Soul Light: $$ mueve su luz del alma hasta 9 m a un espacio sin ocupar que pueda ver. Al final del turno, la luz vuelve con él.
+
+# Gemela del selenelion | Selenelion Twin
+Humanoide (elfo) | M | CG
+14 4 6d8+6 | 9 m
+7 18 13 12 10 17 | Des +6, Car +5
+hab: Acrobacias +8, Juego de Manos +6, Sigilo +6
+eq: dagas
+sen: visión en la oscuridad 18 m
+id: común, elfo
+vd: 2
+$ la gemela
+[T]
+!FEER
+Regeneración | Regeneration: $$ recupera 5 puntos de golpe al principio de su turno si las dos gemelas están vivas y a 18 m o menos una de otra. Solo muere si empieza su turno con 0 puntos de golpe y no se regenera.
+Vínculo con su gemela | Twin Bond: Mientras las dos gemelas estén vivas y en el mismo plano, cada una percibe las emociones de la otra.
+[A]
+Daga | Dagger: @x +6 1,5 6/18: {1d4+4 perforante}.
+Rayo de la luna (solo Destello, 3/día) | Moon Ray (Gleam Only, 3/Day): Tirada de ataque de conjuro a distancia: +5, alcance 18 m. Acierto: {2d8+3 radiante}, y el objetivo debe superar una tirada de salvación de Sabiduría con CD 13 o se transforma en un murciélago durante 1 minuto, como con polimorfar. Repite la tirada al final de cada uno de sus turnos y se libra del efecto si la supera.
+Rayo del sol (solo Fulgor, 3/día) | Sun Ray (Glister Only, 3/Day): Tirada de ataque de conjuro a distancia: +5, alcance 18 m. Acierto: {2d8+3 radiante}, y el objetivo debe superar una tirada de salvación de Sabiduría con CD 13 o tiene el estado de cegado durante 1 minuto. Repite la tirada al final de cada uno de sus turnos y se libra del efecto si la supera.
+Visión gemela (se recarga tras un descanso corto o largo) | Twin Sight (Recharges after a Short or Long Rest): Si las dos gemelas están vivas y en el mismo plano, $ ve lo que ve la otra durante un máximo de 1 minuto. Debe concentrarse como en un conjuro.
+
+# Jabberwock | Jabberwock
+Dragón | H | CE
+18 1 10d12+50 | 9 m, nadar 9 m, trepar 9 m, volar 18 m
+20 12 20 4 7 11 | Fue +10, Des +6, Con +10, Int +2, Sab +3, Car +5
+hab: Percepción +8
+vul: cortante de una espada vorpal
+inm: veneno; asustado, envenenado, hechizado
+sen: visión verdadera 36 m
+vd: 13
+$ el jabberwock
+[T]
+Balbuceo desconcertante | Confusing Burble: Si no tiene el estado de incapacitado, $ balbucea sin parar. Cada criatura que empiece su turno a 9 m o menos y pueda oírlo debe superar una tirada de salvación de Carisma con CD 18 o no puede usar reacciones hasta el principio de su siguiente turno y tira 1d4 para saber qué hace en este: // 1–2. Nada. // 3. Usa todo su movimiento para ir en una dirección al azar y no hace nada más. // 4. Hace un ataque cuerpo a cuerpo contra una criatura al azar que pueda ver, o no hace nada si no tiene ninguna a su alcance.
+Rastreador asombroso | Uncanny Tracker: $$ rastrea sin fallo a cualquier criatura a la que haya herido en las últimas 24 horas. Sabe a qué distancia y en qué dirección está si se encuentra en su mismo plano.
+Regeneración | Regeneration: $$ recupera 10 puntos de golpe al principio de su turno. Si recibe daño cortante, este atributo no funciona al principio de su siguiente turno. Solo muere si empieza su turno con 0 puntos de golpe y no se regenera.
+!RL 3/día
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su desgarro.
+Cola | Tail: @c +10 4,5: {1d10+5 contundente}.
+Desgarro | Rend: @c +10 3: {3d10+5 cortante}.
+Mirada ardiente (recarga 5–6) | Fiery Gaze (Recharge 5–6): Si no está cegado, $ lanza fuego por los ojos. @s Des 18, todas las criaturas en una línea de 36 m de largo y 1,5 m de ancho. Fallo: {7d8 fuego}. ½
+[L3]
+Coletazo | Tail Attack: $$ realiza un ataque con su cola.
+Desgarrar (cuesta 2 usos) | Rend (Costs 2 Actions): $$ realiza un ataque con su desgarro.
+Atacar con las alas (cuesta 3 usos) | Wing Attack (Costs 3 Actions): @s Des 18, todas las criaturas a 3 m o menos de $. Fallo: {1d6+5 contundente}, y el objetivo tiene el estado de derribado.
+
+# Muñeca viviente | Living Doll
+Autómata | T | NE
+11 0 8d4+8 | 9 m
+3 11 13 10 10 7 | Int +2, Sab +2, Car +0
+inm: veneno; envenenado, paralizado, petrificado
+sen: visión en la oscuridad 9 m
+id: común
+vd: 2
+$ la muñeca
+[T]
+Apariencia falsa | False Appearance: Si $ está quieta al empezar el combate, tiene ventaja en su tirada de iniciativa. Quien no la haya visto moverse ni actuar debe superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que está viva.
+Naturaleza inusual | Unusual Nature: $$ no necesita respirar, comer, beber ni dormir.
+Regeneración | Regeneration: $$ recupera 5 puntos de golpe al principio de su turno. Si recibe daño de fuego o psíquico, este atributo no funciona al principio de su siguiente turno. Solo se destruye si empieza su turno con 0 puntos de golpe y no se regenera.
+[A]
+Manos apresadoras | Grasping Hands: @c +2 1,5: el objetivo tiene el estado de agarrado (CD 6 para escapar) y recibe {2d10 psíquico} al principio de cada uno de sus turnos hasta que termine el agarre. $$ solo puede agarrar a una criatura a la vez.
+[B]
+Carcajada (recarga 4–6) | Cackle (Recharge 4–6): @s Sab 11, una o dos criaturas que $ pueda ver a 9 m o menos y que puedan oírla. Quien tenga Inteligencia 4 o menos la supera automáticamente. Fallo: {2d4 psíquico}, y el objetivo tiene el estado de incapacitado durante 1 minuto por un ataque de risa. Repite la tirada al final de cada uno de sus turnos. Éxito: se libra del efecto y es inmune a las carcajadas de $ durante 24 horas.
+
+# Cría de bestia trémula | Displacer Beast Kitten
+Monstruosidad | S | U
+12 1 2d6+2 | 9 m
+12 13 12 4 10 6
+sen: visión en la oscuridad 18 m
+vd: 1/8
+$ la cría
+[T]
+Desplazamiento | Displacement: $$ proyecta una ilusión y parece estar un poco al lado de donde está. Las tiradas de ataque contra ella tienen desventaja. Si un ataque le acierta, este atributo deja de funcionar hasta el final de su siguiente turno. Tampoco funciona si tiene el estado de incapacitada o su velocidad es 0.
+[A]
+Tentáculos | Tentacles: @c +3 1,5: 2 de daño contundente más 2 de daño perforante.
+
+# Grasita, la aceitera | Squirt the Oilcan
+Autómata | T | CN
+15 2 7d4 | 0 m, volar 9 m (levitar)
+3 15 10 11 8 15
+inm: veneno; cansancio, envenenado, inconsciente, paralizado
+id: común, enano, silvano
+vd: 1/4
+$ Grasita
+[T]
+Apariencia falsa | False Appearance: Si $ está quieta al empezar el combate, tiene ventaja en su tirada de iniciativa. Quien no la haya visto moverse ni actuar debe superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que está viva.
+Naturaleza inusual | Unusual Nature: $$ no necesita respirar, comer, beber ni dormir.
+[A]
+Golpe | Slam: @c +4 1,5: {1d4+2 contundente}.
+Aceite de boggle (3 cargas) | Boggle Oil (3 Charges): $$ gasta 1 carga y crea en el suelo, a 1,5 m o menos, un charco de 3 m de lado de aceite resbaladizo que no arde. Es terreno difícil y dura 1 hora. Quien entre en él o empiece ahí su turno debe superar una tirada de salvación de Destreza con CD 11 o tiene el estado de derribado. No afecta a los boggles. Sin cargas, $ no puede usar esta acción hasta que la rellenen.
+
+# Caballito de madera volador | Flying Rocking Horse
+Autómata | M | U
+15 0 4d8+4 | 0 m, volar 12 m (solo con un jinete; levitar)
+10 10 13 1 3 1
+inm: psíquico, veneno; asustado, cansancio, cegado, ensordecido, envenenado, hechizado, paralizado, petrificado
+sen: visión ciega 18 m (ciego más allá de este radio)
+vd: 1/8
+$ el caballito
+[T]
+Apariencia falsa | False Appearance: Si $ está quieto al empezar el combate, tiene ventaja en su tirada de iniciativa. Quien no lo haya visto moverse ni actuar debe superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que está vivo.
+Montura voladora | Flying Mount: $$ sirve de montura a una criatura Mediana o más pequeña, y solo puede volar con un jinete.
+Naturaleza inusual | Unusual Nature: $$ no necesita respirar, comer, beber ni dormir. No recupera puntos de golpe ni dados de golpe con los descansos largos.
+[A]
+Cabezazo | Head Butt: @c +2 1,5: {1d6 contundente}.

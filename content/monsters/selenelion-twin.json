@@ -1,0 +1,135 @@
+{
+  "id": "monster-selenelion-twin",
+  "slug": "selenelion-twin",
+  "name": {
+    "es": "Gemela del selenelion",
+    "en": "Selenelion Twin"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (elfo)",
+    "en": "Humanoid (Elf)"
+  },
+  "alignment": {
+    "es": "Caótico bueno",
+    "en": "Chaotic Good"
+  },
+  "armorClass": 14,
+  "hitPoints": "33 (6d8 + 6)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 7,
+    "dex": 18,
+    "con": 13,
+    "int": 12,
+    "wis": 10,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Des +6, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +8, Juego de Manos +6, Sigilo +6",
+    "en": ""
+  },
+  "gear": {
+    "es": "Dagas",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, elfo",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Linaje feérico",
+        "en": "Fey Ancestry"
+      },
+      "description": {
+        "es": "La gemela tiene ventaja en las tiradas de salvación que haga para evitar o poner fin al estado de hechizado, y la magia no puede dormir a la gemela.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "La gemela recupera 5 puntos de golpe al principio de su turno si las dos gemelas están vivas y a 18 m o menos una de otra. Solo muere si empieza su turno con 0 puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Vínculo con su gemela",
+        "en": "Twin Bond"
+      },
+      "description": {
+        "es": "Mientras las dos gemelas estén vivas y en el mismo plano, cada una percibe las emociones de la otra.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 6/18 m a distancia. Acierto: 6 (1d4 + 4) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo de la luna (solo Destello, 3/día)",
+        "en": "Moon Ray (Gleam Only, 3/Day)"
+      },
+      "description": {
+        "es": "Tirada de ataque de conjuro a distancia: +5, alcance 18 m. Acierto: 12 (2d8 + 3) de daño radiante, y el objetivo debe superar una tirada de salvación de Sabiduría con CD 13 o se transforma en un murciélago durante 1 minuto, como con polimorfar. Repite la tirada al final de cada uno de sus turnos y se libra del efecto si la supera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo del sol (solo Fulgor, 3/día)",
+        "en": "Sun Ray (Glister Only, 3/Day)"
+      },
+      "description": {
+        "es": "Tirada de ataque de conjuro a distancia: +5, alcance 18 m. Acierto: 12 (2d8 + 3) de daño radiante, y el objetivo debe superar una tirada de salvación de Sabiduría con CD 13 o tiene el estado de cegado durante 1 minuto. Repite la tirada al final de cada uno de sus turnos y se libra del efecto si la supera.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Visión gemela (se recarga tras un descanso corto o largo)",
+        "en": "Twin Sight (Recharges after a Short or Long Rest)"
+      },
+      "description": {
+        "es": "Si las dos gemelas están vivas y en el mismo plano, la gemela ve lo que ve la otra durante un máximo de 1 minuto. Debe concentrarse como en un conjuro.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

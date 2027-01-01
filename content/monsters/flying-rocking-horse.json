@@ -1,0 +1,97 @@
+{
+  "id": "monster-flying-rocking-horse",
+  "slug": "flying-rocking-horse",
+  "name": {
+    "es": "Caballito de madera volador",
+    "en": "Flying Rocking Horse"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 15,
+  "hitPoints": "22 (4d8 + 4)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "0 m, volar 12 m (solo con un jinete; levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 10,
+    "con": 13,
+    "int": 1,
+    "wis": 3,
+    "cha": 1
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; asustado, cansancio, cegado, ensordecido, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión ciega 18 m (ciego más allá de este radio); Percepción pasiva 6",
+    "en": ""
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Apariencia falsa",
+        "en": "False Appearance"
+      },
+      "description": {
+        "es": "Si el caballito está quieto al empezar el combate, tiene ventaja en su tirada de iniciativa. Quien no lo haya visto moverse ni actuar debe superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que está vivo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Montura voladora",
+        "en": "Flying Mount"
+      },
+      "description": {
+        "es": "El caballito sirve de montura a una criatura Mediana o más pequeña, y solo puede volar con un jinete.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza inusual",
+        "en": "Unusual Nature"
+      },
+      "description": {
+        "es": "El caballito no necesita respirar, comer, beber ni dormir. No recupera puntos de golpe ni dados de golpe con los descansos largos.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Cabezazo",
+        "en": "Head Butt"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 3 (1d6) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

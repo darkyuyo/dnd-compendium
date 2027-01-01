@@ -1,0 +1,132 @@
+{
+  "id": "monster-glass-golem",
+  "slug": "glass-golem",
+  "name": {
+    "es": "Gólem de vidrio",
+    "en": "Glass Golem"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "36 (8d8)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 10,
+    "con": 10,
+    "int": 1,
+    "wis": 10,
+    "cha": 1
+  },
+  "savingThrows": {
+    "es": "Des +2, Con +2, Sab +2",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Psíquico, veneno; asustado, cansancio, cegado, ensordecido, envenenado, hechizado, paralizado, petrificado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión ciega 18 m (ciego más allá de este radio); Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Apariencia falsa",
+        "en": "False Appearance"
+      },
+      "description": {
+        "es": "Si el gólem está quieto en una ventana al empezar el combate, tiene ventaja en su tirada de iniciativa. Quien no lo haya visto moverse ni actuar debe superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que está vivo.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Forma inmutable",
+        "en": "Immutable Form"
+      },
+      "description": {
+        "es": "El gólem es inmune a cualquier conjuro o efecto que fuera a alterar su forma.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza inusual",
+        "en": "Unusual Nature"
+      },
+      "description": {
+        "es": "El gólem no necesita respirar, comer, beber ni dormir.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Regeneración",
+        "en": "Regeneration"
+      },
+      "description": {
+        "es": "El gólem recupera 10 puntos de golpe al principio de su turno. Si recibe daño contundente o de trueno, este atributo no funciona al principio de su siguiente turno. Solo es destruido si empieza su turno con 0 puntos de golpe y no se regenera.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El gólem realiza dos ataques con su espada de cristal.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada de cristal",
+        "en": "Glass Sword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 5 (1d8 + 1) de daño cortante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Luz deslumbrante (recarga 5–6)",
+        "en": "Dazzling Light (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 10, todas las criaturas en un cono de 4,5 m que sale del gólem. Fallo: el objetivo tiene el estado de cegado durante 1 minuto. Repite la tirada de salvación al final de cada uno de sus turnos y, si la supera, el efecto termina.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

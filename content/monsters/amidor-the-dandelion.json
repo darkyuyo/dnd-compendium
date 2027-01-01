@@ -1,0 +1,102 @@
+{
+  "id": "monster-amidor-the-dandelion",
+  "slug": "amidor-the-dandelion",
+  "name": {
+    "es": "Amidor, el diente de león",
+    "en": "Amidor the Dandelion"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Planta",
+    "en": "Plant"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 12,
+  "hitPoints": "28 (8d6)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 6,
+    "dex": 15,
+    "con": 10,
+    "int": 13,
+    "wis": 12,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Fue +0, Des +4, Con +2, Sab +3",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +3, Persuasión +5, Sigilo +4",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 13",
+    "en": ""
+  },
+  "challengeRating": "1/2",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Hablar con las bestias y las plantas",
+        "en": "Speak with Beasts and Plants"
+      },
+      "description": {
+        "es": "Amidor se comunica con bestias y plantas como si compartieran un idioma.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Estoque",
+        "en": "Rapier"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 6 (1d8 + 2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de semillas",
+        "en": "Seed Toss"
+      },
+      "description": {
+        "es": "Tirada de ataque a distancia: +4, alcance 9/36 m. Acierto: 4 (1d4 + 2) de daño contundente.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Parada",
+        "en": "Parry"
+      },
+      "description": {
+        "es": "Amidor suma 2 a su CA contra un ataque cuerpo a cuerpo que fuera a acertarle. Debe ver a quien ataca y empuñar un arma cuerpo a cuerpo.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

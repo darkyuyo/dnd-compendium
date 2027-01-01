@@ -1,0 +1,97 @@
+{
+  "id": "monster-squirt-the-oilcan",
+  "slug": "squirt-the-oilcan",
+  "name": {
+    "es": "Grasita, la aceitera",
+    "en": "Squirt the Oilcan"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Autómata",
+    "en": "Construct"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 15,
+  "hitPoints": "17 (7d4)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "0 m, volar 9 m (levitar)",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 3,
+    "dex": 15,
+    "con": 10,
+    "int": 11,
+    "wis": 8,
+    "cha": 15
+  },
+  "immunities": {
+    "es": "Veneno; cansancio, envenenado, inconsciente, paralizado",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, enano, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 9",
+    "en": ""
+  },
+  "challengeRating": "1/4",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Apariencia falsa",
+        "en": "False Appearance"
+      },
+      "description": {
+        "es": "Si Grasita está quieta al empezar el combate, tiene ventaja en su tirada de iniciativa. Quien no la haya visto moverse ni actuar debe superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que está viva.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Naturaleza inusual",
+        "en": "Unusual Nature"
+      },
+      "description": {
+        "es": "Grasita no necesita respirar, comer, beber ni dormir.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Golpe",
+        "en": "Slam"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño contundente.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Aceite de boggle (3 cargas)",
+        "en": "Boggle Oil (3 Charges)"
+      },
+      "description": {
+        "es": "Grasita gasta 1 carga y crea en el suelo, a 1,5 m o menos, un charco de 3 m de lado de aceite resbaladizo que no arde. Es terreno difícil y dura 1 hora. Quien entre en él o empiece ahí su turno debe superar una tirada de salvación de Destreza con CD 11 o tiene el estado de derribado. No afecta a los boggles. Sin cargas, Grasita no puede usar esta acción hasta que la rellenen.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

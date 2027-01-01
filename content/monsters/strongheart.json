@@ -1,0 +1,119 @@
+{
+  "id": "monster-strongheart",
+  "slug": "strongheart",
+  "name": {
+    "es": "Fortecor",
+    "en": "Strongheart"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano, paladín)",
+    "en": "Humanoid (Human, Paladin)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 20,
+  "hitPoints": "55 (10d8 + 10)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 12,
+    "con": 13,
+    "int": 12,
+    "wis": 13,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Sab +3, Car +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Perspicacia +3, Persuasión +5",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de placas, escudo, Acero (espada larga consciente)",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, enano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "4",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Fortecor realiza tres ataques con Acero.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Acero",
+        "en": "Steel"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 8 (1d8 + 4) de daño cortante, o 9 (1d10 + 4) de daño cortante si la usa a dos manos. Una vez en cada uno de sus turnos, Fortecor puede hacer que la hoja brille con luz sagrada: el objetivo tiene el estado de cegado hasta el principio del siguiente turno de Fortecor.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Fortecor lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 13):\n3/día cada uno: detectar el bien y el mal, orden imperiosa, protección contra el bien y el mal\n1/día cada uno: levantar maldición, restablecimiento menor, zona de la verdad",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Revivir (se recarga al amanecer)",
+        "en": "Revivify (Recharges at Dawn)"
+      },
+      "description": {
+        "es": "Si empuña a Acero, Fortecor lanza revivir.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Proteger a otro",
+        "en": "Protect Another"
+      },
+      "description": {
+        "es": "Detonante: una criatura que Fortecor puede ver ataca a otra que está a 1,5 m o menos de él. Respuesta: si lleva su escudo, Fortecor impone desventaja a esa tirada de ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

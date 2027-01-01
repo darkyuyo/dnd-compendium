@@ -1,0 +1,202 @@
+{
+  "id": "monster-iggwilv-the-witch-queen",
+  "slug": "iggwilv-the-witch-queen",
+  "name": {
+    "es": "Iggwilv la Reina Bruja",
+    "en": "Iggwilv the Witch Queen"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Feérico (mago)",
+    "en": "Fey (Wizard)"
+  },
+  "alignment": {
+    "es": "Caótico neutral",
+    "en": "Chaotic Neutral"
+  },
+  "armorClass": 19,
+  "hitPoints": "255 (30d8 + 120)",
+  "initiative": "+4 (14)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 10,
+    "dex": 18,
+    "con": 18,
+    "int": 27,
+    "wis": 12,
+    "cha": 23
+  },
+  "savingThrows": {
+    "es": "Int +14, Sab +7, Car +12",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +20, Historia +14, Naturaleza +14",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Asustado, hechizado",
+    "en": ""
+  },
+  "gear": {
+    "es": "Amuleto de los planos, túnica del archimago",
+    "en": ""
+  },
+  "languages": {
+    "es": "Abisal, celestial, común, dracónico, elfo, infernal, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión verdadera 18 m; Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "20",
+  "proficiencyBonus": "+6",
+  "traits": [
+    {
+      "name": {
+        "es": "Don de la inmortalidad",
+        "en": "Boon of Immortality"
+      },
+      "description": {
+        "es": "Iggwilv es inmune a cualquier efecto que la haga envejecer y no puede morir de vieja.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia legendaria (3/día)",
+        "en": "Legendary Resistance (3/Day)"
+      },
+      "description": {
+        "es": "Si Iggwilv falla una tirada de salvación, puede elegir superarla.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Resistencia mágica",
+        "en": "Magic Resistance"
+      },
+      "description": {
+        "es": "Iggwilv tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos. Se lo concede su túnica del archimago.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Iggwilv realiza dos ataques con su rayo embrujador.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo embrujador",
+        "en": "Hexing Bolt"
+      },
+      "description": {
+        "es": "Tirada de ataque de conjuro cuerpo a cuerpo o a distancia: +16, alcance 1,5 m o 36 m a distancia. Acierto: 25 (5d6 + 8) de daño de relámpago. Si el objetivo es una criatura, debe superar una tirada de salvación de Sabiduría con CD 22 o tiene el estado de hechizado por Iggwilv hasta el principio del siguiente turno de esta.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Grieta abisal (recarga 5–6)",
+        "en": "Abyssal Rift (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Constitución: CD 22, todas las criaturas en una esfera de 6 m de radio a 36 m o menos de Iggwilv. Fallo: 40 (9d8) de daño necrótico. Éxito: la mitad del daño. Además, hay un 50 % de probabilidad de que aparezcan 3 hezrous en espacios sin ocupar de la esfera. Son aliados de Iggwilv, actúan justo después de ella y no pueden invocar a otros demonios. Permanecen hasta que mueran o hasta que Iggwilv los despida con una acción.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Iggwilv lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 24, +16 a acertar con ataques de conjuro):\nA voluntad: detectar magia, disfrazarse, invisibilidad, luz, mano de mago, mensaje, prestidigitación, risa horrible de Tasha\n3/día cada uno: disipar magia, polimorfar, volar\n1/día cada uno: deseo, laberinto, telequinesis, teletransporte",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Paso feérico",
+        "en": "Fey Step"
+      },
+      "description": {
+        "es": "Iggwilv se teletransporta, con el equipo que vista o lleve, a un espacio sin ocupar que pueda ver a 9 m o menos.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Negar conjuro (2/día)",
+        "en": "Negate Spell (2/Day)"
+      },
+      "description": {
+        "es": "Detonante: una criatura que Iggwilv puede ver a 18 m o menos lanza un conjuro. Respuesta: si usa un espacio de conjuro de nivel 8 o inferior, el conjuro falla y no tiene efecto. Si es de nivel 9, su lanzador debe superar una tirada de salvación de Inteligencia con CD 22 o el conjuro falla y no tiene efecto.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [
+    {
+      "name": {
+        "es": "Usos de acciones legendarias: 3",
+        "en": "Legendary Action Uses: 3"
+      },
+      "description": {
+        "es": "Justo después del turno de otra criatura, Iggwilv puede emplear un uso para llevar a cabo una de las siguientes acciones. Iggwilv recupera todos los usos al principio de cada uno de sus turnos.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Brujería",
+        "en": "Witchcraft"
+      },
+      "description": {
+        "es": "Iggwilv utiliza su lanzamiento de conjuros o su paso feérico.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lengua oscura (cuesta 2 usos)",
+        "en": "Dark Speech (Costs 2 Uses)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Sabiduría: CD 22, una o dos criaturas que Iggwilv pueda ver a 18 m o menos. Fallo: 11 (2d10) de daño psíquico y el objetivo tiene el estado de asustado por Iggwilv durante 1 minuto. Repite la tirada de salvación al final de cada uno de sus turnos. Si la supera, el efecto termina y es inmune a la lengua oscura de Iggwilv durante 24 horas.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Embeleso feérico (cuesta 3 usos)",
+        "en": "Fey Beguilement (Costs 3 Uses)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Carisma: CD 22, una criatura que Iggwilv pueda ver a 18 m o menos. Fallo: un espíritu feérico posee al objetivo, que debe obedecer las órdenes de Iggwilv. Repite la tirada de salvación al final de cada uno de sus turnos y, si la supera, expulsa al espíritu y el efecto termina.",
+        "en": ""
+      }
+    }
+  ],
+  "source": "witchlight"
+}

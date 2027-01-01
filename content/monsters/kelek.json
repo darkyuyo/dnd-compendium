@@ -1,0 +1,136 @@
+{
+  "id": "monster-kelek",
+  "slug": "kelek",
+  "name": {
+    "es": "Kelek",
+    "en": "Kelek"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano, hechicero)",
+    "en": "Humanoid (Human, Sorcerer)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 12,
+  "hitPoints": "45 (7d8 + 14)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 15,
+    "dex": 10,
+    "con": 14,
+    "int": 15,
+    "wis": 13,
+    "cha": 17
+  },
+  "savingThrows": {
+    "es": "Con +5, Car +6",
+    "en": ""
+  },
+  "skills": {
+    "es": "Engaño +6, Intimidación +6",
+    "en": ""
+  },
+  "gear": {
+    "es": "Brazales de defensa, bastón de impacto",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, elfo",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Equipo especial",
+        "en": "Special Equipment"
+      },
+      "description": {
+        "es": "El bastón de impacto de Kelek tiene 10 cargas y recupera 1d6 + 4 cada día al amanecer. Si gasta la última, tira 1d20: con un 1, el bastón deja de ser mágico.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Kelek realiza tres ataques con su rayo de hechicero, su bastón de impacto o una combinación de ambos. Puede sustituir uno de ellos por su lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón de impacto",
+        "en": "Staff of Striking"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +8, alcance 1,5 m. Acierto: 8 (1d6 + 5) de daño contundente, o 9 (1d8 + 5) de daño contundente si lo usa a dos manos. Kelek puede gastar hasta 3 cargas del bastón: cada una añade 3 (1d6) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo de hechicero",
+        "en": "Sorcerer's Bolt"
+      },
+      "description": {
+        "es": "Tirada de ataque de conjuro cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 18 m a distancia. Acierto: 13 (2d12) de daño de fuerza.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Explosión ígnea (recarga 4–6)",
+        "en": "Fiery Explosion (Recharge 4–6)"
+      },
+      "description": {
+        "es": "Tirada de salvación de Destreza: CD 14, todas las criaturas en una esfera de 6 m de radio centrada en un punto que Kelek pueda ver a 36 m o menos. Fallo: 35 (10d6) de daño de fuego. Éxito: la mitad del daño.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Kelek lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 14):\nA voluntad: luz, mano de mago, prestidigitación\n1/día cada uno: dominar bestia, imagen múltiple, telaraña, volar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Defensa arcana (3/día)",
+        "en": "Arcane Defense (3/Day)"
+      },
+      "description": {
+        "es": "Detonante: un ataque acierta a Kelek. Respuesta: hasta el final de su siguiente turno suma +5 a su CA, también contra ese ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "monster-ringlerun",
+  "slug": "ringlerun",
+  "name": {
+    "es": "Ringlerun",
+    "en": "Ringlerun"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano, mago)",
+    "en": "Humanoid (Human, Wizard)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 12,
+  "hitPoints": "42 (12d8 − 12)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 10,
+    "con": 9,
+    "int": 17,
+    "wis": 13,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Fue +1, Des +2, Con +1, Int +7, Sab +5, Car +2",
+    "en": ""
+  },
+  "skills": {
+    "es": "Conocimiento Arcano +5, Historia +5",
+    "en": ""
+  },
+  "gear": {
+    "es": "Bastón de poder",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, dracónico, elfo, enano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 11",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [
+    {
+      "name": {
+        "es": "Equipo especial",
+        "en": "Special Equipment"
+      },
+      "description": {
+        "es": "El bastón de poder de Ringlerun tiene un máximo de 20 cargas y recupera 2d8 + 4 cada día al amanecer. Si gasta la última, tira 1d20. Con un 1, el bastón conserva su bonificador de +2 a las tiradas de ataque y de daño, pero pierde todo lo demás. Con un 20, recupera 1d8 + 2 cargas.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Ringlerun realiza tres ataques con su bastón de poder o su rayo congelador. Puede sustituir uno de ellos por su lanzamiento de conjuros.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Bastón de poder",
+        "en": "Staff of Power"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 4 (1d6 + 1) de daño contundente, o 5 (1d8 + 1) de daño contundente si lo usa a dos manos. Ringlerun puede gastar 1 carga del bastón para infligir 3 (1d6) de daño de fuerza adicional.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Rayo congelador",
+        "en": "Freezing Ray"
+      },
+      "description": {
+        "es": "Tirada de ataque de conjuro a distancia: +7, alcance 36 m. Acierto: 27 (6d8) de daño de frío.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Conjuro del bastón",
+        "en": "Staff Spell"
+      },
+      "description": {
+        "es": "Ringlerun gasta cargas de su bastón para lanzar uno de estos conjuros (CD 13, +7 a acertar con ataques de conjuro): bola de fuego (10d6 de fuego; 5 cargas), cono de frío (8d8 de frío; 5 cargas), globo de invulnerabilidad (6 cargas), inmovilizar monstruo (5 cargas), levitar (2 cargas), muro de fuerza (5 cargas), proyectil mágico (1 carga), rayo debilitador (1 carga) o relámpago (10d6 de relámpago; 5 cargas).",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "Ringlerun lanza uno de los siguientes conjuros, que utiliza la Inteligencia como aptitud mágica (CD de salvación de conjuros 13):\nA voluntad: luz, mano de mago, prestidigitación\n3/día cada uno: detectar magia, dormir, hechizar persona\n1/día cada uno: abrir, destierro, disipar magia, volar",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

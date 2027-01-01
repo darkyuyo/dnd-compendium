@@ -1,0 +1,119 @@
+{
+  "id": "monster-elkhorn",
+  "slug": "elkhorn",
+  "name": {
+    "es": "Cuernoalce",
+    "en": "Elkhorn"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (enano)",
+    "en": "Humanoid (Dwarf)"
+  },
+  "alignment": {
+    "es": "Legal bueno",
+    "en": "Lawful Good"
+  },
+  "armorClass": 18,
+  "hitPoints": "52 (7d8 + 21)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "7,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 13,
+    "con": 16,
+    "int": 9,
+    "wis": 10,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Fue +1, Con +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Percepción +2, Supervivencia +2",
+    "en": ""
+  },
+  "resistances": {
+    "es": "Veneno",
+    "en": ""
+  },
+  "gear": {
+    "es": "Cota de malla, escudo, daga, espada larga +1",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, enano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 12",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Cuernoalce realiza dos ataques con su daga o su espada larga +1.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +3, alcance 1,5 m o 6/18 m a distancia. Acierto: 3 (1d4 + 1) de daño perforante, más 5 (1d10) de daño perforante si el objetivo es una criatura Grande o mayor.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada larga +1",
+        "en": "+1 Longsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +2, alcance 1,5 m. Acierto: 4 (1d8) de daño cortante, o 5 (1d10) de daño cortante si la usa a dos manos. Si el objetivo es una criatura Grande o mayor, recibe 5 (1d10) de daño cortante adicional.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Finta (recarga 5–6)",
+        "en": "Feint (Recharge 5–6)"
+      },
+      "description": {
+        "es": "Cuernoalce elige a una criatura que pueda ver a 1,5 m o menos. Tiene ventaja en la siguiente tirada de ataque que haga contra ella antes del final de su turno y, si acierta, inflige 7 (2d6) de daño adicional del tipo del arma.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tomar aliento (se recarga tras un descanso corto o largo)",
+        "en": "Second Wind (Recharges after a Short or Long Rest)"
+      },
+      "description": {
+        "es": "Cuernoalce recupera 12 puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

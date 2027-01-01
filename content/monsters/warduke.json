@@ -1,0 +1,115 @@
+{
+  "id": "monster-warduke",
+  "slug": "warduke",
+  "name": {
+    "es": "Duque de la Guerra",
+    "en": "Warduke"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 17,
+  "hitPoints": "78 (12d8 + 24)",
+  "initiative": "+0 (10)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 16,
+    "dex": 11,
+    "con": 14,
+    "int": 9,
+    "wis": 11,
+    "cha": 11
+  },
+  "savingThrows": {
+    "es": "Fue +6, Con +5",
+    "en": ""
+  },
+  "skills": {
+    "es": "Atletismo +6, Intimidación +3",
+    "en": ""
+  },
+  "gear": {
+    "es": "Media armadura, escudo, daga, yelmo temible, espada larga lengua de fuego",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "5",
+  "proficiencyBonus": "+3",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "El Duque de la Guerra realiza tres ataques con su daga o su lengua de fuego.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +6, alcance 1,5 m o 6/18 m a distancia. Acierto: 5 (1d4 + 3) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lengua de fuego",
+        "en": "Flame Tongue"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +6, alcance 1,5 m. Acierto: 7 (1d8 + 3) de daño cortante, o 8 (1d10 + 3) de daño cortante si la usa a dos manos, más 7 (2d6) de daño de fuego si el arma está en llamas.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Hoja llameante",
+        "en": "Blazing Blade"
+      },
+      "description": {
+        "es": "El Duque de la Guerra enciende o apaga las llamas de su lengua de fuego. Encendida, emite luz brillante en un radio de 12 m y luz tenue 12 m más allá.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Tomar aliento (se recarga tras un descanso corto o largo)",
+        "en": "Second Wind (Recharges after a Short or Long Rest)"
+      },
+      "description": {
+        "es": "El Duque de la Guerra recupera 13 puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

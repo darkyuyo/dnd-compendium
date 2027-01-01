@@ -12,7 +12,8 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.join(HERE, "../mm"))
 import build_extra as mm
 
-mm.TAGS.update({"elfo": "Elf", "shadar-kai": "Shadar-kai", "brujo": "Warlock", "saga": "Hag", "liebrén": "Harengon", "kenku": "Kenku"})
+mm.TAGS.update({"elfo": "Elf", "shadar-kai": "Shadar-kai", "brujo": "Warlock", "saga": "Hag", "liebrén": "Harengon", "kenku": "Kenku",
+                "humano": "Human", "enano": "Dwarf", "orco": "Orc", "paladín": "Paladin", "hechicero": "Sorcerer"})
 mm.ALIGN.update({"ANY": ("Cualquier alineamiento", "Any Alignment")})
 mm.COMMON.update({
     "FEER": ("Linaje feérico", "Fey Ancestry", "$$ tiene ventaja en las tiradas de salvación que haga para evitar o poner fin al estado de hechizado, y la magia no puede dormir a $."),

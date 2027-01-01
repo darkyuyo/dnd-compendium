@@ -1,0 +1,116 @@
+{
+  "id": "monster-zarak",
+  "slug": "zarak",
+  "name": {
+    "es": "Zarak",
+    "en": "Zarak"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (orco)",
+    "en": "Humanoid (Orc)"
+  },
+  "alignment": {
+    "es": "Caótico malvado",
+    "en": "Chaotic Evil"
+  },
+  "armorClass": 14,
+  "hitPoints": "37 (5d8 + 15)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 13,
+    "dex": 16,
+    "con": 16,
+    "int": 11,
+    "wis": 15,
+    "cha": 6
+  },
+  "savingThrows": {
+    "es": "Des +5, Int +2",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +7, Percepción +6, Perspicacia +6, Sigilo +7",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero, dagas, cuerda de estrangular, poción de invisibilidad",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, orco",
+    "en": ""
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 16",
+    "en": ""
+  },
+  "challengeRating": "2",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Zarak realiza dos ataques con su daga.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Cuerda de estrangular",
+        "en": "Strangling Cord"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 8 (2d4 + 3) de daño cortante, y si el objetivo es un humanoide tiene el estado de agarrado (CD 11 para escapar). Hasta que termine el agarre, recibe 8 (2d4 + 3) de daño cortante al principio de cada uno de sus turnos, y Zarak no puede agarrar a otra criatura ni usar su capricho del asesino.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 6/18 m a distancia. Acierto: 5 (1d4 + 3) de daño perforante, más 5 (2d4) de daño perforante si el objetivo es una criatura y a Zarak le quedan al menos 18 puntos de golpe.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Capricho del asesino",
+        "en": "Assassin's Whim"
+      },
+      "description": {
+        "es": "Zarak realiza las acciones de correr, destrabarse o esconderse.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": {
+        "es": "Esquiva asombrosa",
+        "en": "Uncanny Dodge"
+      },
+      "description": {
+        "es": "Detonante: un atacante que Zarak puede ver le acierta con una tirada de ataque. Respuesta: Zarak reduce a la mitad el daño de ese ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

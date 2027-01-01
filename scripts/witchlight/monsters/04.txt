@@ -1,0 +1,72 @@
+# Amidor, el diente de león | Amidor the Dandelion
+Planta | S | NG
+12 2 8d6 | 9 m
+6 15 10 13 12 17 | Fue +0, Des +4, Con +2, Sab +3
+hab: Percepción +3, Persuasión +5, Sigilo +4
+id: común, silvano
+vd: 1/2
+$ Amidor
+[T]
+Hablar con las bestias y las plantas | Speak with Beasts and Plants: $$ se comunica con bestias y plantas como si compartieran un idioma.
+[A]
+Estoque | Rapier: @c +4 1,5: {1d8+2 perforante}.
+Lanzamiento de semillas | Seed Toss: @d +4 9/36: {1d4+2 contundente}.
+[R]
+Parada | Parry: $$ suma 2 a su CA contra un ataque cuerpo a cuerpo que fuera a acertarle. Debe ver a quien ataca y empuñar un arma cuerpo a cuerpo.
+
+# Polenita, la abeja | Pollenella the Honeybee
+Bestia | T | U
+13 3 1d4-1 | 1,5 m, volar 9 m
+1 16 8 1 10 1
+vd: 0
+$ Polenita
+[A]
+Aguijón | Sting: @c +5 1,5: 3 de daño perforante.
+
+# Gólem de vidrio | Glass Golem
+Autómata | M | U
+13 0 8d8 | 9 m
+13 10 10 1 10 1 | Des +2, Con +2, Sab +2
+inm: psíquico, veneno; asustado, cansancio, cegado, ensordecido, envenenado, hechizado, paralizado, petrificado
+sen: visión ciega 18 m (ciego más allá de este radio)
+vd: 2
+$ el gólem
+[T]
+Apariencia falsa | False Appearance: Si $ está quieto en una ventana al empezar el combate, tiene ventaja en su tirada de iniciativa. Quien no lo haya visto moverse ni actuar debe superar una prueba de Inteligencia (Investigación) con CD 18 para darse cuenta de que está vivo.
+Forma inmutable | Immutable Form: $$ es inmune a cualquier conjuro o efecto que fuera a alterar su forma.
+Naturaleza inusual | Unusual Nature: $$ no necesita respirar, comer, beber ni dormir.
+Regeneración | Regeneration: $$ recupera 10 puntos de golpe al principio de su turno. Si recibe daño contundente o de trueno, este atributo no funciona al principio de su siguiente turno. Solo es destruido si empieza su turno con 0 puntos de golpe y no se regenera.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su espada de cristal.
+Espada de cristal | Glass Sword: @c +3 1,5: {1d8+1 cortante}.
+[B]
+Luz deslumbrante (recarga 5–6) | Dazzling Light (Recharge 5–6): @s Con 10, todas las criaturas en un cono de 4,5 m que sale de $. Fallo: el objetivo tiene el estado de cegado durante 1 minuto. Repite la tirada de salvación al final de cada uno de sus turnos y, si la supera, el efecto termina.
+
+# Iggwilv la Reina Bruja | Iggwilv the Witch Queen
+Feérico (mago) | M | CN
+19 4 30d8+120 | 9 m
+10 18 18 27 12 23 | Int +14, Sab +7, Car +12
+hab: Conocimiento Arcano +20, Historia +14, Naturaleza +14
+inm: asustado, hechizado
+eq: amuleto de los planos, túnica del archimago
+sen: visión verdadera 18 m
+id: abisal, celestial, común, dracónico, elfo, infernal, silvano
+vd: 20
+$ Iggwilv
+[T]
+Don de la inmortalidad | Boon of Immortality: $$ es inmune a cualquier efecto que la haga envejecer y no puede morir de vieja.
+Resistencia legendaria (3/día) | Legendary Resistance (3/Day): Si $ falla una tirada de salvación, puede elegir superarla.
+Resistencia mágica | Magic Resistance: $$ tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos. Se lo concede su túnica del archimago.
+[A]
+Ataque múltiple | Multiattack: $$ realiza dos ataques con su rayo embrujador.
+Rayo embrujador | Hexing Bolt: Tirada de ataque de conjuro cuerpo a cuerpo o a distancia: +16, alcance 1,5 m o 36 m a distancia. Acierto: {5d6+8 relámpago}. Si el objetivo es una criatura, debe superar una tirada de salvación de Sabiduría con CD 22 o tiene el estado de hechizado por $ hasta el principio del siguiente turno de esta.
+Grieta abisal (recarga 5–6) | Abyssal Rift (Recharge 5–6): @s Con 22, todas las criaturas en una esfera de 6 m de radio a 36 m o menos de $. Fallo: {9d8 necrótico}. ½ Además, hay un 50 % de probabilidad de que aparezcan 3 hezrous en espacios sin ocupar de la esfera. Son aliados de $, actúan justo después de ella y no pueden invocar a otros demonios. Permanecen hasta que mueran o hasta que $ los despida con una acción.
+!CONJ Int 24 nomat +16: A voluntad: *Detect Magic*, *Disguise Self*, *Invisibility*, *Light*, *Mage Hand*, *Message*, *Prestidigitation*, *Tasha's Hideous Laughter* // 3/día cada uno: *Dispel Magic*, *Polymorph*, *Fly* // 1/día cada uno: *Wish*, *Maze*, *Telekinesis*, *Teleport*
+[B]
+Paso feérico | Fey Step: $$ se teletransporta, con el equipo que vista o lleve, a un espacio sin ocupar que pueda ver a 9 m o menos.
+[R]
+Negar conjuro (2/día) | Negate Spell (2/Day): Detonante: una criatura que $ puede ver a 18 m o menos lanza un conjuro. Respuesta: si usa un espacio de conjuro de nivel 8 o inferior, el conjuro falla y no tiene efecto. Si es de nivel 9, su lanzador debe superar una tirada de salvación de Inteligencia con CD 22 o el conjuro falla y no tiene efecto.
+[L3]
+Brujería | Witchcraft: $$ utiliza su lanzamiento de conjuros o su paso feérico.
+Lengua oscura (cuesta 2 usos) | Dark Speech (Costs 2 Uses): @s Sab 22, una o dos criaturas que $ pueda ver a 18 m o menos. Fallo: {2d10 psíquico} y el objetivo tiene el estado de asustado por $ durante 1 minuto. Repite la tirada de salvación al final de cada uno de sus turnos. Si la supera, el efecto termina y es inmune a la lengua oscura de $ durante 24 horas.
+Embeleso feérico (cuesta 3 usos) | Fey Beguilement (Costs 3 Uses): @s Car 22, una criatura que $ pueda ver a 18 m o menos. Fallo: un espíritu feérico posee al objetivo, que debe obedecer las órdenes de $. Repite la tirada de salvación al final de cada uno de sus turnos y, si la supera, expulsa al espíritu y el efecto termina.

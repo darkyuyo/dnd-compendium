@@ -1,0 +1,126 @@
+{
+  "id": "monster-molliver",
+  "slug": "molliver",
+  "name": {
+    "es": "Molliver",
+    "en": "Molliver"
+  },
+  "size": {
+    "es": "Mediano",
+    "en": "Medium"
+  },
+  "type": {
+    "es": "Humanoide (humano)",
+    "en": "Humanoid (Human)"
+  },
+  "alignment": {
+    "es": "Caótico bueno",
+    "en": "Chaotic Good"
+  },
+  "armorClass": 15,
+  "hitPoints": "60 (8d8 + 24)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 9,
+    "dex": 17,
+    "con": 16,
+    "int": 10,
+    "wis": 9,
+    "cha": 16
+  },
+  "savingThrows": {
+    "es": "Des +5, Int +2",
+    "en": ""
+  },
+  "skills": {
+    "es": "Acrobacias +7, Juego de Manos +7, Sigilo +7",
+    "en": ""
+  },
+  "gear": {
+    "es": "Armadura de cuero +1, botas de levitación, daga, espada corta",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 9",
+    "en": ""
+  },
+  "challengeRating": "3",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Evasión",
+        "en": "Evasion"
+      },
+      "description": {
+        "es": "Si un efecto permite a Molliver hacer una tirada de salvación de Destreza para sufrir solo la mitad del daño, no recibe daño si la supera y solo la mitad si la falla. No puede usar este atributo si tiene el estado de incapacitado.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Ataque múltiple",
+        "en": "Multiattack"
+      },
+      "description": {
+        "es": "Molliver realiza dos ataques con su daga o con su espada corta, o uno con cada arma.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Daga",
+        "en": "Dagger"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo o a distancia: +5, alcance 1,5 m o 6/18 m a distancia. Acierto: 5 (1d4 + 3) de daño perforante, más 7 (2d6) de daño perforante si Molliver tiene ventaja en la tirada de ataque o si el objetivo está a 1,5 m o menos de un aliado de Molliver.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Espada corta",
+        "en": "Shortsword"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 6 (1d6 + 3) de daño perforante, más 7 (2d6) de daño perforante si Molliver tiene ventaja en la tirada de ataque o si el objetivo está a 1,5 m o menos de un aliado de Molliver.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Levitar",
+        "en": "Levitate"
+      },
+      "description": {
+        "es": "Si lleva sus botas de levitación, Molliver lanza levitar sobre sí.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [
+    {
+      "name": {
+        "es": "Esquiva asombrosa",
+        "en": "Uncanny Dodge"
+      },
+      "description": {
+        "es": "Detonante: un atacante que Molliver puede ver le acierta con una tirada de ataque. Respuesta: Molliver reduce a la mitad el daño de ese ataque.",
+        "en": ""
+      }
+    }
+  ],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

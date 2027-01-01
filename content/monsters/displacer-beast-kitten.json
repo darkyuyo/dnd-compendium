@@ -1,0 +1,73 @@
+{
+  "id": "monster-displacer-beast-kitten",
+  "slug": "displacer-beast-kitten",
+  "name": {
+    "es": "Cría de bestia trémula",
+    "en": "Displacer Beast Kitten"
+  },
+  "size": {
+    "es": "Pequeño",
+    "en": "Small"
+  },
+  "type": {
+    "es": "Monstruosidad",
+    "en": "Monstrosity"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 12,
+  "hitPoints": "9 (2d6 + 2)",
+  "initiative": "+1 (11)",
+  "speed": {
+    "es": "9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 12,
+    "dex": 13,
+    "con": 12,
+    "int": 4,
+    "wis": 10,
+    "cha": 6
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Visión en la oscuridad 18 m; Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Desplazamiento",
+        "en": "Displacement"
+      },
+      "description": {
+        "es": "La cría proyecta una ilusión y parece estar un poco al lado de donde está. Las tiradas de ataque contra ella tienen desventaja. Si un ataque le acierta, este atributo deja de funcionar hasta el final de su siguiente turno. Tampoco funciona si tiene el estado de incapacitada o su velocidad es 0.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Tentáculos",
+        "en": "Tentacles"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +3, alcance 1,5 m. Acierto: 2 de daño contundente más 2 de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

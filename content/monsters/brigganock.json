@@ -1,0 +1,136 @@
+{
+  "id": "monster-brigganock",
+  "slug": "brigganock",
+  "name": {
+    "es": "Brigganock",
+    "en": "Brigganock"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Feérico",
+    "en": "Fey"
+  },
+  "alignment": {
+    "es": "Neutral bueno",
+    "en": "Neutral Good"
+  },
+  "armorClass": 12,
+  "hitPoints": "9 (2d4 + 4)",
+  "initiative": "+2 (12)",
+  "speed": {
+    "es": "4,5 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 4,
+    "dex": 15,
+    "con": 14,
+    "int": 10,
+    "wis": 11,
+    "cha": 13
+  },
+  "savingThrows": {
+    "es": "Des +4, Con +4",
+    "en": ""
+  },
+  "immunities": {
+    "es": "Cansancio",
+    "en": ""
+  },
+  "gear": {
+    "es": "Pico",
+    "en": ""
+  },
+  "languages": {
+    "es": "Común, silvano",
+    "en": ""
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "1/8",
+  "proficiencyBonus": "+2",
+  "traits": [
+    {
+      "name": {
+        "es": "Excavador",
+        "en": "Burrower"
+      },
+      "description": {
+        "es": "Con un pico o una herramienta parecida, el brigganock excava en piedra sólida a 1,5 m y deja un túnel de 15 cm de diámetro.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Linaje feérico",
+        "en": "Fey Ancestry"
+      },
+      "description": {
+        "es": "El brigganock tiene ventaja en las tiradas de salvación que haga para evitar o poner fin al estado de hechizado, y la magia no puede dormir al brigganock.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Luz del alma",
+        "en": "Soul Light"
+      },
+      "description": {
+        "es": "Acompaña al brigganock una esfera de luz incorpórea e invulnerable que contiene su alma. Emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. El brigganock no puede apagarla ni controlar su brillo, y se apaga si muere.",
+        "en": ""
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": {
+        "es": "Pico",
+        "en": "Pickaxe"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +4, alcance 1,5 m. Acierto: 4 (1d4 + 2) de daño perforante.",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lanzamiento de conjuros",
+        "en": "Spellcasting"
+      },
+      "description": {
+        "es": "El brigganock lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 11):\nA voluntad: ilusión menor, piedad con los moribundos\n1/día cada uno: encantar animal, fuego feérico, fundirse con la piedra, silencio",
+        "en": ""
+      }
+    },
+    {
+      "name": {
+        "es": "Lapso temporal (se recarga tras un descanso corto o largo)",
+        "en": "Time Lapse (Recharges after a Short or Long Rest)"
+      },
+      "description": {
+        "es": "El brigganock acelera el tiempo a su alrededor y hace hasta 1 hora de trabajo en unos segundos, dentro de un cubo de 3 m. La labor no puede afectar a otra criatura ni a los objetos que vista o lleve.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [
+    {
+      "name": {
+        "es": "Mover la luz del alma",
+        "en": "Move Soul Light"
+      },
+      "description": {
+        "es": "El brigganock mueve su luz del alma hasta 9 m a un espacio sin ocupar que pueda ver. Al final del turno, la luz vuelve con él.",
+        "en": ""
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "monster-pollenella-the-honeybee",
+  "slug": "pollenella-the-honeybee",
+  "name": {
+    "es": "Polenita, la abeja",
+    "en": "Pollenella the Honeybee"
+  },
+  "size": {
+    "es": "Diminuto",
+    "en": "Tiny"
+  },
+  "type": {
+    "es": "Bestia",
+    "en": "Beast"
+  },
+  "alignment": {
+    "es": "Sin alineamiento",
+    "en": "Unaligned"
+  },
+  "armorClass": 13,
+  "hitPoints": "1 (1d4 − 1)",
+  "initiative": "+3 (13)",
+  "speed": {
+    "es": "1,5 m, volar 9 m",
+    "en": ""
+  },
+  "abilityScores": {
+    "str": 1,
+    "dex": 16,
+    "con": 8,
+    "int": 1,
+    "wis": 10,
+    "cha": 1
+  },
+  "languages": {
+    "es": "Ninguno",
+    "en": "None"
+  },
+  "senses": {
+    "es": "Percepción pasiva 10",
+    "en": ""
+  },
+  "challengeRating": "0",
+  "proficiencyBonus": "+2",
+  "traits": [],
+  "actions": [
+    {
+      "name": {
+        "es": "Aguijón",
+        "en": "Sting"
+      },
+      "description": {
+        "es": "Tirada de ataque cuerpo a cuerpo: +5, alcance 1,5 m. Acierto: 3 de daño perforante.",
+        "en": ""
+      }
+    }
+  ],
+  "bonusActions": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "source": "witchlight"
+}
