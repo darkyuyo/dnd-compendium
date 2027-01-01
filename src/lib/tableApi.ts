@@ -52,8 +52,11 @@ export function handleTable(
 }
 
 /** The table's adventure book, if this DM may use it. */
-export function requireAdventure(table: TableRow, user: Pick<UserRecord, "email">): string {
-  if (!canUseAdventures(user)) {
+export async function requireAdventure(
+  table: TableRow,
+  user: Pick<UserRecord, "id">,
+): Promise<string> {
+  if (!(await canUseAdventures(user))) {
     throw new TableError(403, "Tu cuenta no puede usar libros de aventuras.");
   }
   if (!table.adventure_slug) throw new TableError(404, "Esta mesa no tiene libro de aventuras.");

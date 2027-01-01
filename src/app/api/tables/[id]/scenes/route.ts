@@ -29,7 +29,7 @@ export function POST(request: Request, ctx: Ctx) {
   return handleTable(ctx.params, "dm", async ({ table, user }) => {
     const body = await readBody(request, Body);
     if ("adventureMapId" in body) {
-      const slug = requireAdventure(table, user);
+      const slug = await requireAdventure(table, user);
       const id = await createAdventureScene(table.id, slug, body.adventureMapId);
       await notifyChange(table);
       return NextResponse.json({ id }, { status: 201 });

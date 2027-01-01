@@ -31,7 +31,7 @@ export default async function TablePage({ params }: Props) {
   return (
     <TableClient
       initial={viewFor(state, user.id, realtimeConfig())}
-      adventures={isDm ? adventuresFor(user) : []}
+      adventures={isDm ? await adventuresFor(user) : []}
       maps={maps.filter((m) => m.imageUrl).map((m) => ({ id: m.id, name: m.name }))}
       characters={characters.map((c) => ({
         id: c.id,

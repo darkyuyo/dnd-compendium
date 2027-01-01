@@ -4,7 +4,17 @@
     "description": "Private reference for your Dungeons & Dragons table",
     "srdNotice": "Many of the 2024 Monster Manual statistics and magic items, and the Shield spell, come from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd and licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/legalcode). They have been adapted to the format of this site."
   },
+  "admin": {
+    "title": "Administration",
+    "subtitle": "Choose which accounts may use the adventure books. Anyone with access sees all their secrets and maps.",
+    "search": "Search by name or email",
+    "isAdmin": "Administrator",
+    "adventures": "Adventure books",
+    "empty": "No account matches.",
+    "error": "The change could not be saved."
+  },
   "nav": {
+    "admin": "Admin",
     "home": "Home",
     "characters": "Characters",
     "maps": "Maps",

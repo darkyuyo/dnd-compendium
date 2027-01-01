@@ -194,5 +194,11 @@ on conflict (id) do update set
   file_size_limit = excluded.file_size_limit,
   allowed_mime_types = excluded.allowed_mime_types;
 
--- Make the API see the new column right away.
+-- What an account may do besides using the site. The admin manages the rest
+-- at /admin; the first admin is set by hand:
+--   update public.users set is_admin = true where email = '...';
+alter table public.users add column if not exists is_admin boolean not null default false;
+alter table public.users add column if not exists can_use_adventures boolean not null default false;
+
+-- Make the API see the new columns right away.
 notify pgrst, 'reload schema';

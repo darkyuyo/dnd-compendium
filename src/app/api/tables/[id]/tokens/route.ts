@@ -8,7 +8,7 @@ type Ctx = { params: Promise<{ id: string }> };
 export function POST(request: Request, ctx: Ctx) {
   return handleTable(ctx.params, "dm", async ({ table, user }) => {
     const input = await readBody(request, NewTokenSchema);
-    if ("npcId" in input) requireAdventure(table, user);
+    if ("npcId" in input) await requireAdventure(table, user);
     const sceneId = new URL(request.url).searchParams.get("scene") ?? table.active_scene_id;
     const scene = sceneId ? await getScene(table.id, sceneId) : null;
     if (!scene) throw new TableError(409, "Primero elige un mapa.");

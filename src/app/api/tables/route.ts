@@ -13,7 +13,7 @@ const Body = z.object({
 export function POST(request: Request) {
   return handle(async (user) => {
     const { name, adventure = null } = await readBody(request, Body);
-    if (adventure && !canUseAdventures(user)) {
+    if (adventure && !(await canUseAdventures(user))) {
       throw new TableError(403, "Tu cuenta no puede usar libros de aventuras.");
     }
     return NextResponse.json({ id: await createTable(user.id, name, adventure) }, { status: 201 });

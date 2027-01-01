@@ -38,7 +38,7 @@ const Patch = z.object({
 export function PATCH(request: Request, ctx: Ctx) {
   return handleTable(ctx.params, "dm", async ({ table, user }) => {
     const { name, activeSceneId, adventure } = await readBody(request, Patch);
-    if (adventure && !canUseAdventures(user)) {
+    if (adventure && !(await canUseAdventures(user))) {
       throw new TableError(403, "Tu cuenta no puede usar libros de aventuras.");
     }
     if (activeSceneId) {

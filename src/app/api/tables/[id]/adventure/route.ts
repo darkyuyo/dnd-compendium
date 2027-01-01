@@ -21,7 +21,7 @@ async function options(slugs: string[], locale: "es" | "en"): Promise<MonsterOpt
 /** The table's adventure book: its index, or one chapter with `?chapter=`. DM only. */
 export function GET(request: Request, ctx: Ctx) {
   return handleTable(ctx.params, "dm", async ({ table, user }) => {
-    const slug = requireAdventure(table, user);
+    const slug = await requireAdventure(table, user);
     const { searchParams } = new URL(request.url);
     const locale = searchParams.get("locale") === "en" ? "en" : "es";
     const chapterId = searchParams.get("chapter");

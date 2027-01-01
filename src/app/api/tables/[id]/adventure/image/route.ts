@@ -11,7 +11,7 @@ const LINK_SECONDS = 60 * 60;
 /** A map (`?map=`) or portrait (`?npc=`) of the book, without showing it to anyone. DM only. */
 export function GET(request: Request, ctx: Ctx) {
   return handleTable(ctx.params, "dm", async ({ table, user }) => {
-    const slug = requireAdventure(table, user);
+    const slug = await requireAdventure(table, user);
     const { searchParams } = new URL(request.url);
     const { maps, npcs } = await getAdventure(slug);
     const map = maps.find((m) => m.id === searchParams.get("map"));

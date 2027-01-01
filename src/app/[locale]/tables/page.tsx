@@ -17,5 +17,5 @@ export default async function TablesPage({ params }: Props) {
     const t = await getTranslations("tables");
     return <p className="card p-8 text-center text-[var(--muted)]">{t("needsSupabase")}</p>;
   }
-  return <TablesClient tables={await listTables(user.id)} adventures={adventuresFor(user)} />;
+  return <TablesClient tables={await listTables(user.id)} adventures={await adventuresFor(user)} />;
 }

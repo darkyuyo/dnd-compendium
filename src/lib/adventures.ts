@@ -6,23 +6,20 @@ import {
   type AdventureChapter,
   type AdventureOption,
 } from "@/lib/adventureTypes";
+import { getPermissions } from "@/lib/permissions";
 import { BUCKETS, downloadObject } from "@/lib/supabase";
 import { TableError } from "@/lib/tableError";
 
 /**
  * Server only. Adventure books are full of secrets, so they are kept in a
- * private bucket and given only to the DMs listed in ADVENTURE_DM_EMAILS.
+ * private bucket and given only to the accounts the admin allows (/admin).
  */
-export function canUseAdventures(user: { email: string }): boolean {
-  const allowed = (process.env.ADVENTURE_DM_EMAILS ?? "")
-    .split(",")
-    .map((e) => e.trim().toLowerCase())
-    .filter(Boolean);
-  return allowed.includes(user.email.trim().toLowerCase());
+export async function canUseAdventures(user: { id: string }): Promise<boolean> {
+  return (await getPermissions(user.id)).adventures;
 }
 
-export function adventuresFor(user: { email: string }): AdventureOption[] {
-  return canUseAdventures(user) ? ADVENTURES.map(({ slug, name }) => ({ slug, name })) : [];
+export async function adventuresFor(user: { id: string }): Promise<AdventureOption[]> {
+  return (await canUseAdventures(user)) ? ADVENTURES.map(({ slug, name }) => ({ slug, name })) : [];
 }
 
 export const mapPath = (slug: string, mapId: string) => `${slug}/maps/${mapId}.webp`;

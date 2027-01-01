@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 
 type NavKey =
+  | "admin"
   | "characters"
   | "maps"
   | "tables"
@@ -140,7 +141,7 @@ export function SiteHeader() {
   const pathname = usePathname();
   const locale = useLocale();
   const otherLocale = locale === "es" ? "en" : "es";
-  const [user, setUser] = useState<{ name: string } | null | undefined>(
+  const [user, setUser] = useState<{ name: string; admin?: boolean } | null | undefined>(
     undefined,
   );
   const [openGroup, setOpenGroup] = useState<string | null>(null);
@@ -268,6 +269,15 @@ export function SiteHeader() {
           </Link>
           {user === undefined ? null : user ? (
             <>
+              {user.admin ? (
+                <Link
+                  href="/admin"
+                  onClick={close}
+                  className="hidden rounded-md px-2 py-1 text-sm font-semibold text-[var(--gold)] hover:text-white lg:block"
+                >
+                  {t("admin")}
+                </Link>
+              ) : null}
               <span className="hidden text-sm text-[var(--header-muted)] sm:inline">
                 {user.name}
               </span>
@@ -324,7 +334,10 @@ export function SiteHeader() {
               {
                 key: "main",
                 title: null,
-                links: nav.filter((e): e is NavLink => !isGroup(e)),
+                links: [
+                  ...nav.filter((e): e is NavLink => !isGroup(e)),
+                  ...(user?.admin ? [{ href: "/admin", key: "admin" } as const] : []),
+                ],
               },
               ...nav.filter(isGroup).map((g) => ({ key: g.key, title: t(g.key), links: g.links })),
             ].map((section) => (

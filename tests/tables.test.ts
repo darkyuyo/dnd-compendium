@@ -29,8 +29,7 @@ import { applyDamage, applyHealing, mergeSheetHp, parseHitPoints } from "@/lib/t
 import { PingSchema, countOnline, liveKey, liveName } from "@/lib/tableLive";
 import { maskMapImage, normalizeMapImage } from "@/lib/tableImage";
 import type { TableState } from "@/lib/tableTypes";
-import { adventuresFor, canUseAdventures } from "@/lib/adventures";
-import { requireAdventure } from "@/lib/tableApi";
+import { toPermissions } from "@/lib/permissions";
 import { viewFor } from "@/lib/tableView";
 
 const grid = { cellPx: 100, offsetX: 20, offsetY: 0, visible: true };
@@ -409,19 +408,10 @@ test("adventure: a map covered in full reaches the players in black", async () =
   assert.ok(channels.slice(0, 3).every((c) => c.max < 5));
 });
 
-test("adventure: only the listed accounts may use the books", () => {
-  const before = process.env.ADVENTURE_DM_EMAILS;
-  try {
-    delete process.env.ADVENTURE_DM_EMAILS;
-    assert.equal(canUseAdventures({ email: "dm@example.com" }), false);
-    process.env.ADVENTURE_DM_EMAILS = " DM@example.com, other@example.com ";
-    assert.equal(canUseAdventures({ email: "dm@Example.com" }), true);
-    assert.deepEqual(adventuresFor({ email: "player@example.com" }), []);
-    const table = { ...state().table, adventure_slug: "brujaluz" };
-    assert.throws(() => requireAdventure(table, { email: "player@example.com" }), { status: 403 });
-    assert.equal(requireAdventure(table, { email: "dm@example.com" }), "brujaluz");
-  } finally {
-    if (before === undefined) delete process.env.ADVENTURE_DM_EMAILS;
-    else process.env.ADVENTURE_DM_EMAILS = before;
-  }
+test("adventure: only allowed accounts and the admin may use the books", async () => {
+  const row = (is_admin: boolean, can_use_adventures: boolean) => ({ is_admin, can_use_adventures });
+  assert.deepEqual(toPermissions(null), { admin: false, adventures: false });
+  assert.deepEqual(toPermissions(row(false, false)), { admin: false, adventures: false });
+  assert.deepEqual(toPermissions(row(false, true)), { admin: false, adventures: true });
+  assert.deepEqual(toPermissions(row(true, false)), { admin: true, adventures: true });
 });

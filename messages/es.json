@@ -4,7 +4,17 @@
     "description": "Referencia privada para tu mesa de Dungeons & Dragons",
     "srdNotice": "Las estadísticas de monstruos del Manual de Monstruos 2024, los objetos mágicos y el conjuro Escudo proceden en gran parte del System Reference Document 5.2.1 («SRD 5.2.1») de Wizards of the Coast LLC, disponible en https://www.dndbeyond.com/srd y con licencia Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Se han adaptado al formato de este sitio."
   },
+  "admin": {
+    "title": "Administración",
+    "subtitle": "Elige qué cuentas pueden usar los libros de aventuras. Quien tenga acceso verá todos sus secretos y mapas.",
+    "search": "Buscar por nombre o correo",
+    "isAdmin": "Administrador",
+    "adventures": "Libros de aventuras",
+    "empty": "Ninguna cuenta coincide.",
+    "error": "No se pudo guardar el cambio."
+  },
   "nav": {
+    "admin": "Administrar",
     "home": "Inicio",
     "characters": "Personajes",
     "maps": "Mapas",
